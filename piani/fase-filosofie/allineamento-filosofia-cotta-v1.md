@@ -1,18 +1,18 @@
 # Allineamento filosofia-cotta-v1 → filosofia-al-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs filosofia-cotta-v1 filosofia-al-iuris-v1 --scostamento 131` (2026-11-12).
-Documento vecchio: storia git, commit d261ddf. Modo: pagina per pagina (p-1…p+1), pagine vecchie spostate di 131: le pagine qui sotto sono quelle del testo nuovo. Soglia: 40.
+Generato da `node scripts/allinea-originali.mjs filosofia-cotta-v1 filosofia-al-iuris-v1 --scostamento 131` (2026-11-17).
+Documento vecchio: storia git, commit 8b74d70. Modo: pagina per pagina (p-1…p+1), pagine vecchie spostate di 131: le pagine qui sotto sono quelle del testo nuovo. Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 209 / 777 |
-| Blocchi / frasi nuove | 1984 / 4242 |
+| Blocchi / frasi nuove | 1998 / 4243 |
 | Frasi vecchie con almeno 3 parole piene | 726 |
-| … con corrispondenza sicura (≥ 40) | 712 (98,1%) |
-| … pesate per parole piene | 99,1% |
+| … con corrispondenza sicura (≥ 40) | 711 (97,9%) |
+| … pesate per parole piene | 99,0% |
 | Senza alcuna corrispondenza | 0 |
-| Recuperate fuori ordine | 35 |
-| Punteggio mediano | 79 |
+| Recuperate fuori ordine | 34 |
+| Punteggio mediano | 78 |
 
 ## Frasi vecchie con punteggio basso, pagina per pagina
 
@@ -34,7 +34,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 143 · 1 su 22
 
-- 38 · «Non sembra possibile, in quanto propria della» → p. 143 «Non pare, perché appartiene»
+- 32 · «Non sembra possibile, in quanto propria della» → p. 141 «Non sempre l'esistenza realizza la coesistenza in modo uniforme e …»
 
 ### p. 147 · 1 su 24
 
@@ -53,10 +53,14 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 39 · «È chiaro che le regole giuridiche si collocano in quest’ultima categoria.» → p. 152 «Anche queste regole hanno una struttura simile a quella giuridica, …»
 
+### p. 155 · 1 su 32
+
+- 38 · «Per questo sono dette «cardinali»;» → p. 155 «Platone colloca la giustizia tra le quattro virtù fondamentali, che …»
+
 ### p. 156 · 2 su 25
 
 - 38 · «Perché esse si basano sul principio detto della “GIUSTIFICAZIONE”.» → p. 156 «Perché poggiano sul principio della giustificazione, che conviene ora esaminare …»
-- 32 · «La giustificazione è costituita in 3 parti:» → p. 156 «Le tre componenti della giustificazione»
+- 31 · «La giustificazione è costituita in 3 parti:» → p. 156 «Scopo: nessuna giustificazione, per quanto solida, può impedire ogni violazione;»
 
 ### p. 157 · 1 su 23
 

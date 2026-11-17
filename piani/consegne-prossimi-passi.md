@@ -651,3 +651,79 @@ sono verdi dopo. Verifica manuale sulla porta 7101, con finestra bassa e con il 
 Build e collaudo completo `check:build` superati: inclusi **2.453 controlli su 11 dispositivi**, 952 sulla mappa
 personale e le 402 verifiche di navigazione, oltre a backup e migrazioni. La modifica preesistente di Carlo
 a `Percorso.tsx` è rimasta intatta. Nessun commit o push.
+
+
+## Revisione generale: Originali riletti per intero, Filosofia SSG e M-Z approfondite (17 novembre 2026)
+
+Richiesta di Carlo: gli Originali andavano riletti, e le filosofie di SSG e M-Z sembravano «meno studiate» delle
+altre materie. Le misure lo confermavano (sintesi: circa 200 parole per pagina di fonte in SSG e 285 in M-Z, contro
+382 di Filosofia A-L e 368 di Romano). Coordinatore con subagenti Opus; istruzioni e resoconti in
+[`fase-revisione/`](fase-revisione/) (`brief-*.md`, un resoconto per blocco o gruppo).
+
+1. **Originali, rilettura integrale** (22 blocchi, tutte le 1.254 pagine contro la fonte, non più a campione):
+   circa 900 correzioni. Oltre a lingua e forma, errori di fatto (per esempio pandettistica nel XVIII secolo, il
+   passo del *De oratore* attribuito a Cicerone invece che a Crasso, art. 68 del Codice del consumo dato per abrogato,
+   beni della comunione legale presentati come personali, lo specchio di *Las Meninas*) e frasi o esempi aggiunti
+   senza base nella fonte, tolti. Costituzionale e privato ricontrollati sul diritto vigente a novembre 2026.
+2. **Unità di Filosofia SSG e M-Z** (8 gruppi): sintesi riscritte sul livello di Filosofia A-L (SSG da circa 43.800 a
+   71.000 parole, M-Z da 37.600 a 55.300), 75 voci nuove, 308 domande nuove, definizioni tutte sopra le 40 parole,
+   31 approfondimenti nuovi (`oltre-15`, `oltre-24` in M-Z; `oltre-52` in SSG), glossario SSG da 93 a 120 voci.
+   Nessun id cambiato o perso.
+3. **Riporto e verifiche** (7 subagenti): ogni errore di fatto trovato negli Originali corretto anche in unità,
+   glossario, approfondimenti e schede inverse (e viceversa); dubbi verificati in rete; in costituzionale tolta
+   l'etichetta «Nel percorso A-L.» da 318 capoversi del testo e dalle unità u02–u23 dove era visibile.
+4. **Verifica indipendente** delle unità riscritte (4 revisori che non le avevano scritte): trovati e corretti altri
+   errori introdotti dalla riscrittura (esempio del camion attribuito a Hart invece che a Fuller, titoli italiani
+   inventati, una citazione inventata, caso di Nordhausen, MacPherson, Griswold) e una ventina di alias in conflitto.
+5. **Originali nell'app** rigenerati dai testi nuovi: sezioni e confini invariati, edizione 1, segni ritrovati al
+   98,9–99,9% su circa 37.000 segni di prova ([`fase-revisione/originali-rigenerati.md`](fase-revisione/originali-rigenerati.md)).
+   Soglia di `check-mappa-corpus` per Romano abbassata da 287 a 285 segni ritrovati.
+6. Strumento nuovo `piani/strumenti/collega-voci.py` (collega nelle sintesi la prima occorrenza di ogni voce): 531
+   collegamenti aggiunti in SSG e M-Z. `AGENTS.md`: nota sul node aggiornata (ora arm64).
+
+Misure in [`stato-qualita.md`](stato-qualita.md). Build e `check:build` completo superati. Nessun commit o push.
+
+**Punti lasciati con formulazione prudente** (non verificabili con certezza; il testo non afferma il fatto incerto):
+- costituzionale: deroghe del d.l. 36/2025, raccolta degli usi, vitalizio, anno di abolizione della censura teatrale,
+  sciopero dei magistrati;
+- privato: recepimento della direttiva (UE) 2024/2853, cittadinanza (art. 9 l. 91/1992), Cass. 14188/2016;
+- romano: littori degli edili, titoli di Lenel, responso di Saufeio, *Quinquaginta decisiones*, due titoli «7.» alle
+  pp. 211–212;
+- Filosofia A-L: terne di linguaggi attribuite ad Austin, etimologia *ius*/*iungere*, carità «priva di giuridicità»;
+- Filosofia SSG: data del saggio di J.-A. Miller sul Panopticon (1973 nel testo, 1975 in varie bibliografie), anno
+  convenzionale 1975 dell'evento sulla crisi dello Stato-nazione, passi oscuri delle pp. 180–190 della sbobinatura;
+- Filosofia M-Z: due indirizzi web degli approfondimenti (HUDOC, Senato) non verificabili in automatico; in u01 le
+  aggiunte fuori fonte sono state controllate senza ricerca in rete.
+
+Da sapere: i file di gruppo `00 - Appunti e fonti/testo-iuris/*.txt` (fuori da git) non sono stati aggiornati: il
+testo valido è quello unico in `studio/letture-src/testi/`.
+
+
+## Secondo giro del 17 novembre 2026: glossari, approfondimenti, cronologia di privato, mappa
+
+Su richiesta di Carlo, dopo la revisione generale (resoconti in [`fase-revisione/`](fase-revisione/)):
+
+- **Cronologia di Diritto privato**: da 70 a 197 eventi, ognuno citato nel testo con la pagina; tre date esistenti
+  corrette (`privato-cronologia.md`).
+- **Glossario e approfondimenti**, un revisore indipendente per materia (`audit-*.md`): Filosofia A-L (243
+  approfondimenti letti, 28 nuovi, nessuna definizione sotto 40 parole), Filosofia SSG (227 letti, circa 30 errori di
+  fatto, 69 approfondimenti vuoti riscritti, glossario 128 voci, 2,06 relazioni per voce), Filosofia M-Z (251 letti,
+  53 corretti), Diritto privato (268 letti, nessun articolo sbagliato; 156 approfondimenti di `oltre-40…52` riscritti
+  con casi concreti, `privato-oltre.md`), Diritto romano (correzioni puntuali a unità e approfondimenti, nuovi approfondimenti in `oltre-03.json`; controllo
+  **interrotto** prima del resoconto, su indicazione di Carlo di chiudere), Diritto costituzionale (residui
+  redazionali visibili da 417 a 1, 12 errori di fatto, 339 schede inverse rilette a mano; la rilettura voce per voce
+  delle unità è stata **interrotta** su indicazione di Carlo: `audit-costituzionale*.md`).
+- **Parole collegate al glossario negli Originali** (`glossario-testi.md`): voci curate Filosofia A-L 27 → 399,
+  SSG 54 → 376, M-Z 63 → 351, Romano 0 → 525, costituzionale 248 → 669, privato 361 → 429; collegamenti ogni 100
+  parole da 1,5–2,5 a 3,1–4,3. Campione letto per M-Z, SSG, Romano e A-L; costituzionale e privato non campionati.
+- **Mappa dalle sottolineature** (`mappa.md`): provata con 724 segni; corretti due difetti (riga di tabella
+  sottolineata = una scheda per riga; segni «da ricollocare» con la pagina giusta); il controllo su iPad ora tocca
+  come un dito ed è stabile sotto carico.
+- **Romano, età regia** (richiesta di Carlo: sette re, curie, tribù, ordinamento centuriato con l'armamento delle
+  classi, tribuni della plebe): oggi questi temi sono solo nella scheda di `u02-l3`. È pronta una nuova unità
+  (5 lezioni, 81 domande, 15 pagine di testo, pp. 236–250) ma **non è ancora pubblicata**: è in
+  `fase-revisione/in-attesa/` finché la verifica indipendente dei fatti non è finita (`romano-eta-regia.md`,
+  `verifica-romano-u16.md`). Per integrarla: rimettere `u16.json` in `Diritto Romano /05 - Contenuti/` con `ordine` 2
+  (e +1 alle altre), aggiungere le pagine al testo IURIS e rigenerare l'Originale, aggiornare i conteggi dei controlli
+  (235 → 250 pagine, 15 → 16 unità), collegare la traccia `esame-starace-03`.
+

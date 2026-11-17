@@ -163,6 +163,9 @@ for (const doc of catalogo) {
     const ids = rev ? [...new Set((sec.lezioni ?? [sec.lezione]).flatMap((id) => lezioni.get(id)?.concetti ?? []))] : [];
     const auto = ids.filter((id) => concetti.has(id)).flatMap((id) => etichette(concetti.get(id)).map((label) => ({ id, label })))
       .sort((a, b) => b.label.length - a.label.length);
+    // Le etichette curate si ripetono nei capoversi; le automatiche una volta nella sezione.
+    const voci = [...curati.flatMap((e) => e.etichette.map((label) => ({ id: e.id, label, curata: true }))),
+      ...auto.map((e) => ({ ...e, curata: false }))].sort((x, y) => y.label.length - x.label.length);
     const giaCollegati = new Set();
     let ultimoIlleggibile = false;
     const blocchi = matches.map((m) => {
@@ -193,13 +196,12 @@ for (const doc of catalogo) {
         // blocco rimasto senza parole (il suo testo è confluito in quello accanto): resta al suo posto, vuoto
         if (FITTI.has(doc.id) && !/\p{L}{2}/u.test(markdown.replace(/&nbsp;/g, ''))) markdown = VUOTO;
         if (FITTI.has(doc.id) && markdown !== VUOTO) markdown = markdown.split(/\n\s*\n/).map(impagina).join('\n\n');
-        // Le etichette curate si ripetono nei capoversi; le automatiche una volta nella sezione.
-        const voci = [...curati.flatMap((e) => e.etichette.map((label) => ({ id: e.id, label, curata: true }))),
-          ...auto.map((e) => ({ ...e, curata: false }))].sort((x, y) => y.label.length - x.label.length);
         if (curati.length) markdown = markdown.split(/\n\s*\n/).map((capoverso) => {
           const nelCapoverso = new Set([...capoverso.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)].map((m) => m[1]));
+          // il testo senza collegamenti non cambia aggiungendone: si calcola una volta per capoverso
+          const testo = piano(capoverso);
           for (const { id: cid, label, curata } of voci) {
-            if (!parola(label).test(piano(capoverso))) continue;
+            if (!parola(label).test(testo)) continue;
             tag.add(cid);
             if (nelCapoverso.has(cid) || (!curata && giaCollegati.has(cid))) continue;
             const nuovo = collega(capoverso, cid, label);

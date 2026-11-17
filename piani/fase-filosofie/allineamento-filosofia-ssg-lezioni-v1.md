@@ -1,17 +1,17 @@
 # Allineamento filosofia-ssg-lezioni-v1 → filosofia-ssg-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs filosofia-ssg-lezioni-v1 filosofia-ssg-iuris-v1` (2026-11-12).
-Documento vecchio: storia git, commit d261ddf. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
+Generato da `node scripts/allinea-originali.mjs filosofia-ssg-lezioni-v1 filosofia-ssg-iuris-v1` (2026-11-17).
+Documento vecchio: storia git, commit 8b74d70. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 443 / 4128 |
-| Blocchi / frasi nuove | 2329 / 5107 |
+| Blocchi / frasi nuove | 2327 / 5097 |
 | Frasi vecchie con almeno 3 parole piene | 3699 |
-| … con corrispondenza sicura (≥ 40) | 3490 (94,3%) |
-| … pesate per parole piene | 96,6% |
+| … con corrispondenza sicura (≥ 40) | 3495 (94,5%) |
+| … pesate per parole piene | 96,8% |
 | Senza alcuna corrispondenza | 4 |
-| Recuperate fuori ordine | 545 |
+| Recuperate fuori ordine | 542 |
 | Punteggio mediano | 71 |
 
 ## Frasi vecchie con punteggio basso, pagina per pagina
@@ -30,10 +30,9 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 - 32 · «e lì che si inizia a costruire un certo tipo di ordine.» → p. 3 «È proprio qui che comincia a formarsi un ordine, e …»
 - 38 · «Poi vi fate un’altra domanda, qual è la domanda successiva che vi dovete porre?» → p. 3 «Il passo successivo è chiedersi che cosa sia ciò che …»
 
-### p. 4 · 2 su 26
+### p. 4 · 1 su 26
 
 - 28 · «Qual è secondo voi adesso la domanda da porsi?» → p. 5 «Questo porta a quella che si può chiamare «la madre …»
-- 39 · «ci sono due questioni che balzano ai nostri occhi:» → p. 5 «Prima questione: come funziona una proposizione prescrittiva»
 
 ### p. 6 · 2 su 20
 
@@ -46,11 +45,12 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 - 38 · «A questa domanda è possibile rispondere in tanti modi diversi.» → p. 8 «Dai presocratici in avanti, la filosofia del diritto ruota intorno …»
 - 39 · «In entrambi i casi, ciò che deve attirare la nostra attenzione è il modo …» → p. 8 «nella storia della disciplina si usa distinguere le teorie dei …»
 
-### p. 9 · 3 su 32
+### p. 9 · 4 su 32
 
 - 38 · «Questo è un problema di carattere logico.» → p. 9 «Il problema è di natura logica, e il positivismo giuridico …»
 - 0 · «Tutte le porte sono o aperte o chiuse.» → —
-- 37 · «Il problema in entrambi gli esempi è che dal punto di vista logico, questi …» → p. 9 «Anche qui il sillogismo cade.»
+- 31 · «Il problema in entrambi gli esempi è che dal punto di vista logico, questi …» → p. 9 «Secondo Moore tutti i filosofi, Hume escluso, hanno sbagliato nel …»
+- 37 · «Ciò si verifica quando entrambe le premesse sono entrambe valide, ma la conclusione è …» → p. 9 «In logica questi ragionamenti si chiamano fallaci: le premesse possono …»
 
 ### p. 10 · 1 su 37
 
@@ -60,11 +60,10 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 36 · «CHE COS’È LA VALIDITÀ DI UNA NORMA?» → p. 11 «Per validità si intende l'esistenza specifica della norma all'interno di …»
 
-### p. 12 · 3 su 27
+### p. 12 · 2 su 27
 
 - 34 · «Perché abbiamo fatto e come siamo riusciti tutto sommato a effettuare il cambiamento di …» → p. 12 «Che cosa sostengono le teorie giusnaturalistiche, e come si è …»
 - 37 · «Come lo abbiamo formalizzato questo sistema di ragionamento?» → p. 12 «Studiando il modo di ragionare del giusnaturalista.»
-- 39 · «Che tipo di schema di ragionamento è questo?» → p. 12 «Lo schema del sillogismo»
 
 ### p. 15 · 2 su 41
 
@@ -100,7 +99,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 28 · «Adesso lo vedrete, è abbastanza semplice in realtà.» → p. 24 «La sintassi è il modo in cui si compone una …»
 - 38 · «Chi mi sa dare la definizione della sintassi?» → p. 24 «La sintassi del linguaggio giuridico»
-- 35 · «Vi sto dicendo adesso, lo vedrete che però se entrate nel meccanismo è più …» → p. 24 «possono aiutare a ricordare il concetto, ma non è obbligatorio …»
+- 31 · «Vi sto dicendo adesso, lo vedrete che però se entrate nel meccanismo è più …» → p. 24 «possono aiutare a ricordare il concetto, ma non è obbligatorio …»
 
 ### p. 25 · 5 su 41
 
@@ -328,7 +327,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 ### p. 103 · 2 su 11
 
 - 35 · «Anche qui l'origine non lo dimentichiamo, il panopticon chi lo ha ideato?» → p. 103 «L'origine va ricordata: il Panopticon è un'invenzione di Bentham, padre …»
-- 31 · «Esatto, vedremo proprio una serie di applicazioni moderne del tema del panoptico Intervento I: …» → p. 103 «l'efficacia è la proprietà della pressione psicosociale esercitata dalle regole …»
+- 35 · «Esatto, vedremo proprio una serie di applicazioni moderne del tema del panoptico Intervento I: …» → p. 103 «l'efficacia è la proprietà della pressione psicosociale esercitata dalle regole …»
 
 ### p. 104 · 1 su 20
 
@@ -380,14 +379,10 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 - 28 · «Ora ve le sto dicendo per sommi capi, giusto per farvi capire, oggi abbiamo …» → p. 130 «Serve certo a discutere di processo indiziario, di argomentazione giuridica, …»
 - 37 · «Che vuol dire che il diritto è come il cinema, secondo voi?» → p. 130 «In che senso diritto e cinema si somigliano?»
 
-### p. 133 · 1 su 15
-
-- 39 · «Nell’altro verso però il diritto si è costruito non sulla realtà ma sulla rappresentazione …» → p. 133 «Un esempio di casa nostra riguarda un genere che il …»
-
 ### p. 136 · 2 su 18
 
 - 0 · «Che differenza c'è fra quei due fatti che state guardando?» → —
-- 34 · «Nel momento in cui ci sono i tre elementi costitutivi, il linguaggio performativo, l'intenzionalità …» → p. 136 «Il punto è dunque l'intenzionalità collettiva: lo spirito di collaborazione, …»
+- 38 · «Nel momento in cui ci sono i tre elementi costitutivi, il linguaggio performativo, l'intenzionalità …» → p. 136 «Il punto, dunque, è l'intenzionalità collettiva: lo spirito di collaborazione, …»
 
 ### p. 137 · 3 su 25
 
@@ -447,10 +442,9 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 - 29 · «L'osservatore predilige comunque che cosa?» → p. 158 «l'osservatore privilegia le ragioni, cioè la spiegazione razionale;»
 - 25 · «Pensate a Kelsen, che cosa ha prodotto?» → p. 158 «Kelsen si è preoccupato di delimitare un discorso giuridico del …»
 
-### p. 159 · 2 su 23
+### p. 159 · 1 su 23
 
-- 27 · «Perché la realtà funziona in maniera prescrittiva?» → p. 159 «Il diritto non nasce con il positivismo ma nel teatro: …»
-- 37 · «In moltissimi di questi passi c'è che cosa?» → p. 159 «Lasciando da parte la questione omerica sull'autore, in molti passi …»
+- 39 · «Perché la realtà funziona in maniera prescrittiva?» → p. 159 «Per i poemi omerici, una parte recente della critica letteraria …»
 
 ### p. 162 · 2 su 22
 
@@ -460,10 +454,6 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 ### p. 166 · 1 su 18
 
 - 37 · «Insomma, va inteso sempre come una collettività.» → p. 166 «Un tratto essenziale: lo spettatore non è mai uno solo, …»
-
-### p. 167 · 1 su 25
-
-- 38 · «Questa idea è tutta racchiusa nell’immagine di Hobbes.» → p. 167 «L'incisione hobbesiana condensa questa idea: il gigante è composto per …»
 
 ### p. 172 · 3 su 23
 
@@ -475,7 +465,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 33 · «Passiamo subito al tema invece di low-and film.» → p. 176 «Law and Film: oltre il film come illustrazione»
 - 30 · «Nell'ambito, diciamo, delle teorie post-moderne del diritto, e quindi adesso rimettiamo anche qualche concetto …» → p. 176 «Tra le teorie postmoderne del diritto, a partire dagli anni …»
-- 37 · «C'è scritto lì, non lo leggete, proviamo a ragionarci in realtà insieme, no?» → p. 176 «Il concetto non compare in Barocco giuridico, il volume in …»
+- 38 · «C'è scritto lì, non lo leggete, proviamo a ragionarci in realtà insieme, no?» → p. 176 «Il concetto non compare in Barocco giuridico, il volume in …»
 
 ### p. 178 · 6 su 31
 
@@ -491,17 +481,16 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 - 35 · «Pensate da dove siamo partiti, no?» → p. 180 «Il corso era partito dal rapporto tra giusnaturalismo e positivismo …»
 - 34 · «Pensate dove siamo arrivati in questo caso.» → p. 180 «Ora si arriva a contaminare il discorso giuridico non con …»
 
-### p. 182 · 9 su 30
+### p. 182 · 8 su 30
 
-- 30 · «Sogniamo di essere in questo caso, come loro, ma in questo, in questa situazione.» → p. 182 «Per questo l'approccio empatico-cognitivo è un mezzo valido per conoscere …»
+- 25 · «Sogniamo di essere in questo caso, come loro, ma in questo, in questa situazione.» → p. 182 «La differenza nasce dal modo in cui la cosa viene …»
 - 26 · «Vedete, torniamo al tema dello spettatore.» → p. 182 «Si torna così alla figura dello spettatore: si costruisce un'epistemologia …»
 - 29 · «Ancora non l'avete fatto, non lo farete, no?» → p. 182 «La differenza nasce dal modo in cui la cosa viene …»
-- 23 · «Iniziamo a guardare e a commentare però alcune immagini.» → p. 182 «È un'immagine disegnata apposta per la locandina, non tratta dal …»
-- 37 · «Approccio empatico cognitivo.» → p. 182 «L'immagine introduce subito una dimensione che un articolo di denuncia …»
+- 29 · «Iniziamo a guardare e a commentare però alcune immagini.» → p. 182 «La differenza nasce dal modo in cui la cosa viene …»
 - 35 · «Si, vi chiarisco una serie di immagini, questa volta di locandine di cinema, va …» → p. 182 «L'analisi che segue usa le locandine cinematografiche anziché le sequenze …»
-- 37 · «Perché ho costruito questo seminario passando attraverso la visualizzazione di questo tipo di immagine …» → p. 182 «L'analisi che segue usa le locandine cinematografiche anziché le sequenze …»
+- 38 · «Perché ho costruito questo seminario passando attraverso la visualizzazione di questo tipo di immagine …» → p. 182 «L'analisi che segue usa le locandine cinematografiche anziché le sequenze …»
 - 33 · «Ma la cosa interessante, ragazzi, guardate la locandina, poi vi dirò qualcosa in più …» → p. 182 «Che cosa colpisce nelle due locandine del film?»
-- 30 · «Qual è l'elemento che torna in entrambe le locandine che la rende assolutamente singolare …» → p. 182 «Che cosa colpisce nelle due locandine del film?»
+- 29 · «Qual è l'elemento che torna in entrambe le locandine che la rende assolutamente singolare …» → p. 182 «Che cosa colpisce nelle due locandine del film?»
 
 ### **p. 183** · 1 su 3
 
@@ -509,24 +498,24 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 184 · 3 su 23
 
-- 25 · «Questo lasciatelo, la lettura della slide come di, non potete tranquillamente bypassata, perché sono …» → p. 184 «Questi temi sono un approfondimento, non materia d'esame, e alcuni …»
+- 25 · «Questo lasciatelo, la lettura della slide come di, non potete tranquillamente bypassata, perché sono …» → p. 184 «Questi temi, che riguardano anche film non trattati, sono un …»
 - 39 · «E vada lì a fare la sua ricerca d'archivio.» → p. 184 «Da qui è partita, insieme all'Università di Torino, una ricerca …»
-- 39 · «Il paratesto, tutte queste cose che vi sto dicendo ovviamente non è che non …» → p. 185 «non di argomenti d'esame.»
+- 32 · «Il paratesto, tutte queste cose che vi sto dicendo ovviamente non è che non …» → p. 185 «Un paratesto è un testo la cui esistenza dipende logicamente …»
 
 ### p. 185 · 1 su 5
 
-- 32 · «o per darvi ulteriori informazioni.» → p. 184 «Si tratta di nozioni offerte per curiosità e completezza,»
+- 29 · «o per darvi ulteriori informazioni.» → p. 184 «Per il semiologo Gérard Genette, uno dei maggiori del Novecento, …»
 
 ### p. 186 · 4 su 34
 
 - 39 · «Avete visto prima nella precedente locandina che abbiamo analizzato, no?» → p. 186 «Nella locandina di Io sono un evaso la dimensione era …»
 - 32 · «Un pubblico maschile, diciamo, a recarsi a vedere, probabilmente, dei corpi di donna che …» → p. 186 «La locandina vuole attirare spettatori maschi promettendo corpi femminili.»
-- 14 · «Nella narrazione, ragazzi, non c'è niente di tutto questo.» → p. 185 «non di argomenti d'esame.»
+- 13 · «Nella narrazione, ragazzi, non c'è niente di tutto questo.» → p. 184 «Lo scopo della locandina non coincide con quello del film.»
 - 33 · «Vedete come è interessante, l'analisi in questo caso della locandina rispetto alla realtà cinematografica?» → p. 186 «Lo mostrano alcuni casi, nei quali conviene confrontare l'immagine della …»
 
 ### p. 188 · 4 su 26
 
-- 35 · «Allora passiamo al secondo approccio, 'law as film', dicevo la volta scorsa.» → p. 188 «il film di Leonardo Di Costanzo;»
+- 32 · «Allora passiamo al secondo approccio, 'law as film', dicevo la volta scorsa.» → p. 188 «il film Ariaferma (2021) di Leonardo Di Costanzo;»
 - 13 · «Quindi, come anche su questo è come dire, si potrebbe aprire un enorme spazio …» → p. 190 «Nei processi americani, sulla scia dell'enorme successo di serie come …»
 - 39 · «Passiamo al secondo approccio, quello di 'Law as a film'.» → p. 188 «Law as film»
 - 39 · «E dunque le loro strategie cambiano sempre in tensione di che cosa?» → p. 188 «Chi si muove nel cerchio magico del diritto, per usare …»

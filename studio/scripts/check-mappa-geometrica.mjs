@@ -2,10 +2,11 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import ts from 'typescript';
+import { documento } from './lib/mini-dom.mjs';
 
 const src = await readFile(new URL('../src/lib/mappa-geometrica.ts', import.meta.url), 'utf8');
 const js = ts.transpileModule(src, { compilerOptions: { target: ts.ScriptTarget.ES2020, module: ts.ModuleKind.ESNext } }).outputText;
-const { alberoGeometrico, primoSegno, semanticaGeometrica, etichetteConcetto, corsieArchi, accensione, daRicollocare, inquadra, altezzaVista, inLocale, tracciaArco, fasceGeometriche, aspettoSegno, scalaTitoli, curvaFra, posaEtichetta, SCHEDE_PER_RIGA } = await import(`data:text/javascript;base64,${Buffer.from(js).toString('base64')}`);
+const { strutturaBlocco, alberoGeometrico, primoSegno, semanticaGeometrica, etichetteConcetto, corsieArchi, accensione, daRicollocare, inquadra, altezzaVista, inLocale, tracciaArco, fasceGeometriche, aspettoSegno, scalaTitoli, curvaFra, posaEtichetta, SCHEDE_PER_RIGA } = await import(`data:text/javascript;base64,${Buffer.from(js).toString('base64')}`);
 
 // Pagina «Premesse» degli appunti: titolo, frase che introduce l'elenco, cinque voci, due paragrafi.
 const testi = [['titolo', 2, 'Premesse'], ['paragrafo', 0, 'I cinque significati di Diritto Romano'],
@@ -233,6 +234,28 @@ let checks = 0;
   assert.equal(m.segni, 1); assert.equal(m.radici[0].unita.tipo, 'titolo');
   assert.equal(m.radici[0].figli[0].pezzi.map((p) => p.testo).join(''), 'Diritto romano come romanistico');
   assert.deepEqual(daRicollocare([], 1), { unita: [], segni: [] });
+  // Ogni segno da ricollocare porta la pagina in cui era stato fatto (non l'ultima della lezione), in ordine di pagina.
+  const d = daRicollocare([
+    { id: 'b', testo: 'secondo', colore: 'giallo', tipo: 'evidenziato', pagina: 16 },
+    { id: 'a', testo: 'primo', colore: 'verde', tipo: 'evidenziato', pagina: 15 },
+    { id: 'c', testo: 'senza pagina', colore: 'rosa', tipo: 'evidenziato' },
+  ], 17);
+  const md = alberoGeometrico(d.unita, d.segni);
+  assert.deepEqual(md.radici[0].figli.map((n) => [n.unita.pagina, n.segni[0]]), [[15, 'a'], [16, 'b'], [17, 'c']], 'pagine e ordine dei segni da ricollocare');
+  assert.equal(md.radici[0].unita.pagina, 15);
+  assert.equal(md.segni, 3);
+  checks++;
+}
+{
+  // Tabella (come la scrive marked): l'intestazione è un capoverso, ogni riga una voce; le celle di righe diverse non si fondono.
+  const html = '<p>I criteri sono tre:</p>\n<table>\n<thead>\n<tr>\n<th>Criterio</th>\n<th>Effetto</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Cronologico</td>\n<td>la norma successiva prevale</td>\n</tr>\n<tr>\n<td>Gerarchico</td>\n<td>prevale la fonte superiore</td>\n</tr>\n</tbody></table>\n';
+  const u = strutturaBlocco({ id: 'p15-b1', pagina: 15, html }, documento);
+  assert.deepEqual(u.map((x) => [x.tipo, x.testo.replace(/\s+/g, ' ')]), [['paragrafo', 'I criteri sono tre:'], ['paragrafo', 'Criterio Effetto'], ['voce', 'Cronologico la norma successiva prevale'], ['voce', 'Gerarchico prevale la fonte superiore']]);
+  const testo = documento.createElement('div'); testo.innerHTML = html; const tutto = testo.textContent;
+  for (const x of u) assert.equal(tutto.slice(x.inizio, x.fine), x.testo, 'offset delle righe nel testo del blocco');
+  const r = alberoGeometrico(u, [{ id: 's', tipo: 'evidenziato', colore: 'giallo', ancore: [{ blocco: 'p15-b1', inizio: u[3].inizio, fine: u[3].fine }] }]);
+  assert.equal(r.radici[0].unita.testo.replace(/\s+/g, ' '), 'Criterio Effetto', 'la riga sta sotto l’intestazione della tabella');
+  assert.equal(r.radici[0].figli[0].pezzi.filter((p) => p.segnato).map((p) => p.testo).join(''), u[3].testo, 'la riga segnata, senza le celle delle altre righe');
   checks++;
 }
 console.log(`Mappa geometrica verificata: ${checks} scenari su gerarchia, ordine del testo, doppio segno, frammenti, potatura, concetti collegati, instradamento, passaggio del mouse, affidabilità dei legami, zoom, ridisegno delle linee, riquadro attivo, layout a fasce, etichette fuori dalle schede e segni da ricollocare.`);

@@ -1,17 +1,17 @@
 # Allineamento filosofia-incampo-v1 → filosofia-al-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs filosofia-incampo-v1 filosofia-al-iuris-v1` (2026-11-12).
-Documento vecchio: storia git, commit d261ddf. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
+Generato da `node scripts/allinea-originali.mjs filosofia-incampo-v1 filosofia-al-iuris-v1` (2026-11-17).
+Documento vecchio: storia git, commit 8b74d70. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 1037 / 2238 |
-| Blocchi / frasi nuove | 1984 / 4242 |
+| Blocchi / frasi nuove | 1998 / 4243 |
 | Frasi vecchie con almeno 3 parole piene | 2174 |
-| … con corrispondenza sicura (≥ 40) | 2138 (98,3%) |
-| … pesate per parole piene | 99,2% |
+| … con corrispondenza sicura (≥ 40) | 2137 (98,3%) |
+| … pesate per parole piene | 99,1% |
 | Senza alcuna corrispondenza | 2 |
-| Recuperate fuori ordine | 113 |
+| Recuperate fuori ordine | 112 |
 | Punteggio mediano | 80 |
 
 ## Frasi vecchie con punteggio basso, pagina per pagina
@@ -88,7 +88,11 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 55 · 1 su 25
 
-- 24 · «Conclusione sulla Necessità: Di tutto ciò che è necessario, la negazione è impossibile.» → p. 55 «Impossibile è ciò che implica contraddizione: pensare Socrate come un …»
+- 29 · «Conclusione sulla Necessità: Di tutto ciò che è necessario, la negazione è impossibile.» → p. 55 «Ne segue che ciò che è necessario non si può …»
+
+### p. 56 · 1 su 21
+
+- 39 · «Esito Finale: In Italia, un fatto è prevalso sull'ipotesi normativa precedente.» → p. 56 «In Italia i fatti hanno confermato che quella regola era …»
 
 ### p. 60 · 1 su 23
 

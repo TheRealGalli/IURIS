@@ -1,12 +1,12 @@
 # Allineamento romano-manuale-integrazioni-v1 → romano-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs romano-manuale-integrazioni-v1 romano-iuris-v1 --stesse-lezioni` (2026-11-12).
-Documento vecchio: storia git, commit d261ddf. Modo: per lezione (stessi id di lezione). Soglia: 40.
+Generato da `node scripts/allinea-originali.mjs romano-manuale-integrazioni-v1 romano-iuris-v1 --stesse-lezioni` (2026-11-17).
+Documento vecchio: storia git, commit 8b74d70. Modo: per lezione (stessi id di lezione). Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 108 / 561 |
-| Blocchi / frasi nuove | 3186 / 5956 |
+| Blocchi / frasi nuove | 3180 / 5956 |
 | Frasi vecchie con almeno 3 parole piene | 431 |
 | … con corrispondenza sicura (≥ 40) | 410 (95,1%) |
 | … pesate per parole piene | 95,1% |
@@ -65,7 +65,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 ### p. 10 · 2 su 40
 
 - 17 · «Unità ricostruita dall'indice del manuale di Bretone e dalle fonti romane: ripassa i punti …» → p. 233 «L'aequitas è l'idea di ciò che è equo, di una …»
-- 32 · «Costantino: prevale la ratio iustitiae aequitatisque su quella stricti iuris» → p. 233 «Costantino (C. 3.1.8, 314 d.C.) stabilisce che in omnibus rebus …»
+- 33 · «Costantino: prevale la ratio iustitiae aequitatisque su quella stricti iuris» → p. 233 «Costantino (C. 3.1.8, 314 d.C.) stabilisce che in omnibus rebus …»
 
 ### p. 11 · 2 su 33
 

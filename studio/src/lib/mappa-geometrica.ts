@@ -71,6 +71,14 @@ export function strutturaBlocco(b: { id: string; pagina: number; html: string },
     const tag = (el as Element).tagName;
     if (/^H[1-6]$/.test(tag)) aggiungi('titolo', Number(tag[1]), el);
     else if (tag === 'OL' || tag === 'UL') lista(el as Element, 1);
+    // Tabella: una riga per unità (l'intestazione introduce, le righe sono voci), non un unico capoverso in cui le
+    // celle di tutte le righe si fondono («… chiede Effetto tipico Cronologico Una norma…»).
+    else if (tag === 'TABLE') {
+      const righe = Array.from((el as Element).children).flatMap((p) => p.tagName === 'TR' ? [{ tr: p, testa: false }]
+        : Array.from(p.children).filter((r) => r.tagName === 'TR').map((tr) => ({ tr, testa: p.tagName === 'THEAD' })));
+      if (righe.length) for (const { tr, testa } of righe) aggiungi(testa ? 'paragrafo' : 'voce', testa ? 0 : 1, tr);
+      else aggiungi('paragrafo', 0, el);
+    }
     else if (tag !== 'HR') aggiungi('paragrafo', 0, el);
   }
   if (!out.length && tutto.trim()) out.push({ id: `${b.id}#0`, blocco: b.id, pagina: b.pagina, tipo: 'paragrafo', livello: 0, inizio: 0, fine: tutto.length, testo: tutto });
@@ -79,15 +87,17 @@ export function strutturaBlocco(b: { id: string; pagina: number; html: string },
 
 /** Blocco virtuale dei segni che non si ritrovano più nel testo: non spariscono, vanno in coda alla lezione. */
 export const BLOCCO_RICOLLOCARE = 'da-ricollocare';
-export function daRicollocare(segni: { id: string; testo: string; colore: ColoreSegno; tipo: SegnoGeo['tipo']; creata?: string }[], pagina: number): { unita: UnitaTesto[]; segni: SegnoGeo[] } {
+/** `pagina` del singolo segno (dove era stato fatto) se nota, altrimenti quella data per tutti; in coda nell'ordine delle pagine. */
+export function daRicollocare(segni: { id: string; testo: string; colore: ColoreSegno; tipo: SegnoGeo['tipo']; creata?: string; pagina?: number }[], pagina: number): { unita: UnitaTesto[]; segni: SegnoGeo[] } {
   if (!segni.length) return { unita: [], segni: [] };
   const titolo = 'Segni da ricollocare (il testo è cambiato)';
-  const unita: UnitaTesto[] = [{ id: `${BLOCCO_RICOLLOCARE}#0`, blocco: BLOCCO_RICOLLOCARE, pagina, tipo: 'titolo', livello: 1, inizio: 0, fine: titolo.length, testo: titolo }];
+  const unita: UnitaTesto[] = [{ id: `${BLOCCO_RICOLLOCARE}#0`, blocco: BLOCCO_RICOLLOCARE, pagina: Math.min(...segni.map((s) => s.pagina ?? pagina)), tipo: 'titolo', livello: 1, inizio: 0, fine: titolo.length, testo: titolo }];
   const out: SegnoGeo[] = [];
   let off = titolo.length + 1;
-  segni.forEach((s, i) => {
+  // ordinamento stabile: a parità di pagina resta l'ordine ricevuto
+  [...segni].sort((a, b) => (a.pagina ?? pagina) - (b.pagina ?? pagina)).forEach((s, i) => {
     const testo = s.testo.replace(/\s+/g, ' ').trim() || '(segno senza testo)';
-    unita.push({ id: `${BLOCCO_RICOLLOCARE}#${i + 1}`, blocco: BLOCCO_RICOLLOCARE, pagina, tipo: 'paragrafo', livello: 0, inizio: off, fine: off + testo.length, testo });
+    unita.push({ id: `${BLOCCO_RICOLLOCARE}#${i + 1}`, blocco: BLOCCO_RICOLLOCARE, pagina: s.pagina ?? pagina, tipo: 'paragrafo', livello: 0, inizio: off, fine: off + testo.length, testo });
     out.push({ id: s.id, colore: s.colore, tipo: s.tipo, creata: s.creata, ancore: [{ blocco: BLOCCO_RICOLLOCARE, inizio: off, fine: off + testo.length }] });
     off += testo.length + 1;
   });

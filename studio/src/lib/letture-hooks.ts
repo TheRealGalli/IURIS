@@ -142,7 +142,7 @@ function alberoSezione(doc: DocumentoLettura, meta: DocumentoLettura['sezioni'][
     return valore;
   };
   // Ogni segno della lezione compare nella mappa: nel suo punto, ritrovato nella sezione, o in coda «da ricollocare».
-  const persi: { id: string; testo: string; colore: SegnoOriginale['colore']; tipo: SegnoOriginale['tipo']; creata?: string }[] = [];
+  const persi: { id: string; testo: string; colore: SegnoOriginale['colore']; tipo: SegnoOriginale['tipo']; creata?: string; pagina?: number }[] = [];
   const geo: SegnoGeo[] = qui.flatMap((s) => {
     const pr = proiettaSegnoTesto(s, blocchi, doc.edizione, meta, altrove);
     if (pr.stato === 'proiettato') return [{ id: s.id, colore: s.colore, tipo: s.tipo, creata: s.creata, ancore: pr.ancore }];
@@ -150,7 +150,8 @@ function alberoSezione(doc: DocumentoLettura, meta: DocumentoLettura['sezioni'][
     const citazione = s.ancoreTesto?.length ? s.ancoreTesto.map((a) => a.citazione).join('\n\n') : s.testo;
     const ritrovate = ritrovaNellaSezione(citazione, blocchi, doc.edizione);
     if (ritrovate) return [{ id: s.id, colore: s.colore, tipo: s.tipo, creata: s.creata, ancore: ritrovate }];
-    persi.push({ id: s.id, testo: citazione, colore: s.colore, tipo: s.tipo, creata: s.creata });
+    // la pagina in cui era stato fatto (dentro la lezione), non l'ultima della lezione
+    persi.push({ id: s.id, testo: citazione, colore: s.colore, tipo: s.tipo, creata: s.creata, pagina: pagineSegno(s).find((pg) => pg >= meta.da && pg <= meta.a) });
     return [];
   });
   if (!geo.length && !persi.length) return salva(null, []);

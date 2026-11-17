@@ -1,0 +1,3501 @@
+{
+  "id": "u16",
+  "ordine": 2,
+  "titolo": "Le origini: l'età regia e l'ordinamento della città",
+  "capitolo": "Le origini",
+  "pagine": [
+    236,
+    250
+  ],
+  "abstract": "Il quadro dell'età più antica, che gli altri capitoli danno per presupposto: come conosciamo l'età regia e i sette re; tribù gentilizie, curie, rex, interregnum e senato; la riforma attribuita a Servio Tullio, con classi, centurie e armamento; il voto per centurie, le tribù territoriali e il passaggio alla Repubblica; il conflitto tra patrizi e plebei fino alla lex Hortensia. Numeri e date vanno saputi con precisione e sempre distinguendo tradizione e ricostruzione storica.",
+  "note": "Le date dell'età regia sono tradizionali: all'esame distingui ciò che racconta la tradizione da ciò che ricostruiscono gli storici. Dove le fonti divergono (censo della quinta classe, numero dei primi tribuni) conviene citare entrambe le versioni.",
+  "noteRedazione": "Unità scritta per IURIS (novembre 2026) su richiesta del corso A-L: l'età regia e l'ordinamento più antico mancano negli appunti. Testo-manuale per gli Originali in piani/fase-revisione/romano-eta-regia.txt, pp. 236–250 (da aggiungere in coda al testo IURIS). Fonti verificate: Livio I 8, 13, 17, 18, 35, 42–43, 60; II 1, 21, 32–33, 56–58; III 30 (dieci tribuni nel 457); VI 5 (quattro tribù nel 387); X 6–9 (plebiscito Ogulnio); Dionigi di Alicarnasso IV 14–21 (tribù urbane e rustiche secondo Fabio Pittore 26 e Vennonio 31; classi in mine; fabri con la II classe, suonatori con la IV; anziani oltre 45 anni; 193 centurie); Cicerone, De re publica II 23–40 (interregnum, lex curiata di ciascun re, 89 centurie + 8, proletarii fino a 1.500 assi); Gellio X 28 (iuniores fino a 46 anni, da Tuberone); Varrone, De lingua Latina V 55 e 89 (nomi etruschi delle tribù, mille fanti per tribù); voci «Re di Roma» e «Lapis niger» (Wikipedia italiana) per le date convenzionali e il cippo. Scelte: date dei regni secondo la tabella convenzionale 753–716, 715–673, 672–641, 640–617, 616–579, 578–535, 534–509 (alcuni manuali: 673–641 per Tullo, 641–616 per Anco); censo della V classe 11.000 assi (Livio, coerente con u02-l3), con la variante 12.500 di Dionigi; 193 centurie = 18 + 170 + 5 come in u02-l3 (le 5 «inermi» sono 2 fabri, 2 suonatori, 1 capite censi: in Livio i suonatori sono due centurie); la maggioranza è 97, le 98 centurie di cavalieri e prima classe la superano (u02-l3 dice «98 bastano»). Tribù: il «4 urbane e 16 rustiche» di u02-l3 è letto come le sole tribù gentilizie; nel 495 Livio conta 21 tribù (16 gentilizie + Clustumina + 4 urbane). Tribuni: Livio II 33 (2 che cooptano 3; per alcuni solo 2), Pisone in Livio II 58 (da 2 a 5 nel 471), 10 dal 457. Plebiscito Ogulnio: secondo Livio pontefici da 4 a 8 e auguri da 4 a 9 (altri contano 9 pontefici con il pontefice massimo). Leges Liciniae Sextiae: Livio dice che uno dei consoli doveva essere plebeo; pretura aperta ai plebei dal 337 (coerente con oltre-01). Riforma dei comizi centuriati del III sec. a.C. (70 centurie, centuria praerogativa) presentata come ricostruzione corrente, con data discussa. Lapis niger: «recei» = regi; se indichi il re o il rex sacrorum è discusso. Lucio Giunio Bruto ha un id proprio (lucio-giunio-bruto), distinto dal giurista Marco Giunio Bruto (giunio-bruto). Le cifre in assi sono anacronistiche per il VI sec. a.C. (moneta coniata dalla fine del IV sec.): lo si dice nel testo. Revisione indipendente (romano-u16, 17 novembre 2026): ricontrollati su Livio I 17, 36, 42–43, Dionigi IV 15–21 (LacusCurtius), Cicerone rep. II 25–40 (The Latin Library), Wikipedia «Re di Roma» e «Lapis niger»; corretti: Tarquinio Prisco avvia (non completa) il tempio capitolino; l'idea della costituzione di molte generazioni è di Catone riferita da Scipione; Cicerone (rep. II 40) non dice quale centuria avesse più iscritti della prima classe; Dionigi: l'ultima centuria vota solo in caso di parità tra le altre 192, la IV classe ha scudo, spada e lancia, la V giavellotti e fionde; aggiunte le vedove (2.000 assi l'anno, Livio I 43), lo scopo della riforma (Livio I 42: carichi non più a testa ma secondo il patrimonio), il confronto curiati/centuriati e la lex Publilia Philonis (339, Livio VIII 12) con la clausola sui plebisciti delle leggi del 449 (Livio III 55).",
+  "lezioni": [
+    {
+      "id": "u16-l1",
+      "titolo": "Le fonti sull'età regia e i sette re",
+      "pagine": [
+        236,
+        238
+      ],
+      "minuti": 35,
+      "sintesi": "*Pagine scritte per IURIS: il quadro dell'età più antica, che gli altri capitoli danno per presupposto.*\n\n### Come conosciamo l'età regia\nL'[[eta-regia|età regia]] va, secondo la cronologia **tradizionale**, dalla fondazione di Roma (**753 a.C.**) alla cacciata dell'ultimo re (**509 a.C.**). Per questi due secoli e mezzo non abbiamo racconti contemporanei: le narrazioni che leggiamo sono molto posteriori.\n\n| Fonte | Opera | Che cosa dà |\n|---|---|---|\n| [[livio|Tito Livio]] (età augustea) | *[[ab-urbe-condita|Ab urbe condita]]*, **libro I** | il racconto continuo dei sette regni |\n| [[dionigi-di-alicarnasso|Dionigi di Alicarnasso]] (retore greco a Roma, età augustea) | *Antichità romane*, **libri I–IV** | molti particolari istituzionali |\n| [[cicerone|Cicerone]] | *[[de-re-publica|De re publica]]*, **libro II** (54–51 a.C.) | la costituzione cresciuta re dopo re |\n| Plutarco, [[varrone|Varrone]], Festo | *Vite* di Romolo e di Numa; opere antiquarie | etimologie, riti, notizie erudite |\n\nTutti dipendono dagli **[[annalisti]]**, i primi storici di Roma, a partire da **[[fabio-pittore|Fabio Pittore]]** (fine III sec. a.C.), che lavoravano su liste di magistrati, archivi dei sacerdoti, memorie di famiglia e racconti orali. Tra i fatti e la loro prima narrazione scritta passano **tre o quattro secoli**.\n\n### Tradizione e ricostruzione\nLa regola di metodo: distinguere sempre ciò che **la tradizione racconta** da ciò che **la ricerca storica ricostruisce**.\n- Molti istituti si sono formati **per gradi** e sono stati poi attribuiti a un re fondatore.\n- Le **date** dei regni sono convenzionali: 7 regni in circa 245 anni danno una media di **35 anni**, troppo lunga per una monarchia reale; la cronologia è costruita a posteriori.\n- L'**archeologia** conferma i dati di fondo: abitato sul **Palatino** già nell'VIII sec. a.C., vera città nel VII sec. a.C., forte presenza **etrusca** nel VI sec. a.C.\n- Sotto il **[[lapis-niger|lapis niger]]** del Foro (scoperto da Giacomo Boni nel **1899**) c'è un cippo con un'iscrizione latina arcaica del **VI sec. a.C.** in cui si legge *recei* (= *regi*, «al re»): una testimonianza diretta dell'esistenza di un re.\n\n### I sette re secondo la tradizione\nI primi quattro sono **latini o sabini**, gli ultimi tre legati all'**Etruria**: fase «latino-sabina» e fase «etrusca» della monarchia. Le date sono quelle della cronologia convenzionale («varroniana»).\n\n| Re | Date tradizionali (a.C.) | Che cosa gli attribuisce la tradizione |\n|---|---|---|\n| [[romolo|Romolo]] | 753–716 | fondazione sul Palatino (21 aprile 753); **3 tribù, 30 curie, senato di 100 *patres***, prima cavalleria; regna per un tempo con il sabino Tito Tazio |\n| [[numa-pompilio|Numa Pompilio]] | 715–673 | sabino di Cures, re **legislatore e sacerdote**: calendario di 12 mesi, collegi sacerdotali (pontefici, flamini, vestali, salii), tempio di Giano |\n| [[tullo-ostilio|Tullo Ostilio]] | 672–641 | re **guerriero**: distrugge Alba Longa (Orazi e Curiazi), costruisce la Curia Hostilia; nel processo all'Orazio il primo appello al popolo |\n| [[anco-marcio|Anco Marcio]] | 640–617 | nipote di Numa; *ius fetiale* (Livio); Aventino e Gianicolo, ponte Sublicio, **Ostia** e le saline |\n| [[tarquinio-prisco|Tarquinio Prisco]] | 616–579 | primo re **etrusco** (da Tarquinia): +100 senatori (*patres minorum gentium*), cavalleria raddoppiata, bonifica del Foro, Circo Massimo, avvio del tempio di Giove Capitolino |\n| [[servio-tullio|Servio Tullio]] | 578–535 | il re **riformatore**: censo, classi e centurie, tribù territoriali, mura «serviane» |\n| [[tarquinio-il-superbo|Tarquinio il Superbo]] | 534–509 | **tiranno**, governa senza il senato; completa il tempio capitolino e la Cloaca Massima; cacciato dopo la violenza del figlio Sesto contro Lucrezia |\n\nLa serie ha una logica: **Romolo** crea le strutture politiche e militari, **Numa** quelle religiose, **Tullo e Anco** la guerra e l'espansione, i **Tarquini** la città monumentale, **Servio** l'ordinamento per censo. Roma racconta la propria costituzione come opera di **molte generazioni** e non di un solo legislatore: è l'idea che nel *De re publica* Cicerone, per bocca di Scipione, attribuisce a Catone (il [[tradizionalismo]] del capitolo II).\n\n### Latini, Sabini, Etruschi\nI re **sabini** (Numa, e prima Tito Tazio) riflettono la popolazione mista dei colli; la fase dei **Tarquini** corrisponde all'influenza dell'Etruria sul Lazio: Roma diventa una città con edifici pubblici, opere idrauliche e grandi templi. Già Livio fa risalire agli **Etruschi** alcuni simboli del potere poi ereditati dalla Repubblica: i **littori** con i **fasci**, la ***sella curulis***, la toga orlata di porpora.\n\n### Che cosa resta della monarchia\nLa fine della monarchia non cancella le istituzioni regie (le «realtà di lunga durata» delle Premesse):\n- il [[senato]], portato a **300** membri all'inizio della Repubblica;\n- i [[comizi-curiati|comizi curiati]], che conferiscono l'*imperium* con la [[lex-curiata-de-imperio|lex curiata]] e assistono agli atti sacrali;\n- l'[[interregnum]], per uscire dai vuoti di potere;\n- il [[rex-sacrorum|rex sacrorum]], erede del titolo e delle funzioni religiose del re, senza potere politico;\n- l'[[imperium]] dei consoli, la potestà regia divisa tra due e limitata a un anno.\n\n### Perché proprio sette re?\nSette regni per quasi 250 anni sono pochi: per alcuni studiosi la memoria ha conservato solo i re più importanti o ha raccolto sotto un nome sviluppi più lunghi; per altri la sequenza è accettabile nelle linee generali, non nelle date. Davanti a ogni notizia conviene chiedersi **chi** la riferisce e quando (autori del I sec. a.C., che usano il passato per parlare del presente), **quale riscontro** ha (scavi, iscrizioni, riti sopravvissuti) e se descrive un'**origine** o un **risultato**. Le date dei regni oscillano nei manuali di un anno (per esempio 673 o 672 a.C. per l'inizio di Tullo Ostilio).",
+      "puntiChiave": [
+        "Età regia: 753–509 a.C. secondo la cronologia tradizionale (convenzionale, «varroniana»).",
+        "Fonti: Livio libro I, Dionigi di Alicarnasso libri I–IV, Cicerone De re publica II; tutte tarde e dipendenti dagli annalisti (da Fabio Pittore).",
+        "Sempre distinguere tradizione e ricostruzione: istituti formati per gradi vengono attribuiti a un re fondatore.",
+        "Sette re: Romolo, Numa Pompilio, Tullo Ostilio, Anco Marcio (fase latino-sabina); Tarquinio Prisco, Servio Tullio, Tarquinio il Superbo (fase etrusca).",
+        "Romolo: tribù, curie, senato; Numa: culti e calendario; Servio: censo, classi, centurie, tribù territoriali.",
+        "Il lapis niger (VI sec. a.C., parola recei = regi) è una testimonianza diretta di un re.",
+        "Della monarchia restano senato, comizi curiati, interregnum, rex sacrorum e l'imperium passato ai consoli."
+      ],
+      "memoria": [
+        {
+          "voce": "753 a.C. (21 aprile)",
+          "dettaglio": "fondazione tradizionale di Roma, data fissata da Varrone"
+        },
+        {
+          "voce": "509 a.C.",
+          "dettaglio": "cacciata di Tarquinio il Superbo: fine tradizionale della monarchia"
+        },
+        {
+          "voce": "Livio I · Dionigi I–IV · Cicerone rep. II",
+          "dettaglio": "le tre fonti principali sull'età regia"
+        },
+        {
+          "voce": "Ordine dei re",
+          "dettaglio": "Romolo, Numa Pompilio, Tullo Ostilio, Anco Marcio, Tarquinio Prisco, Servio Tullio, Tarquinio il Superbo"
+        },
+        {
+          "voce": "Lapis niger",
+          "dettaglio": "Foro, scoperto nel 1899; cippo del VI sec. a.C. con «recei» (= regi)"
+        },
+        {
+          "voce": "Fabio Pittore",
+          "dettaglio": "primo annalista romano (fine III sec. a.C.)"
+        },
+        {
+          "voce": "Fase etrusca",
+          "dettaglio": "Tarquinio Prisco, Servio Tullio, Tarquinio il Superbo (VI sec. a.C.)"
+        }
+      ],
+      "concetti": [
+        "eta-regia",
+        "livio",
+        "ab-urbe-condita",
+        "dionigi-di-alicarnasso",
+        "cicerone",
+        "de-re-publica",
+        "varrone",
+        "annalisti",
+        "fabio-pittore",
+        "lapis-niger",
+        "romolo",
+        "numa-pompilio",
+        "tullo-ostilio",
+        "anco-marcio",
+        "tarquinio-prisco",
+        "servio-tullio",
+        "tarquinio-il-superbo",
+        "tradizionalismo",
+        "senato",
+        "comizi-curiati",
+        "lex-curiata-de-imperio",
+        "interregnum",
+        "rex-sacrorum",
+        "imperium"
+      ]
+    },
+    {
+      "id": "u16-l2",
+      "titolo": "Tribù, curie, re e senato: l'ordinamento più antico",
+      "pagine": [
+        239,
+        241
+      ],
+      "minuti": 35,
+      "sintesi": "### Le tre tribù gentilizie\nSecondo la tradizione Romolo divise il popolo in **tre [[tribu-gentilizie|tribù]]**: ***Ramnes*** (*Ramnenses*), ***Tities*** (*Titienses*) e ***Luceres***.\n- Livio spiega *Ramnes* con **Romolo** e *Tities* con il sabino **Tito Tazio**; ammette di non sapere l'origine di *Luceres* (altri la collegavano a un capo etrusco).\n- Già [[varrone|Varrone]] riferiva che i tre nomi erano **etruschi**: i moderni diffidano delle etimologie antiche.\n- Si dicono **gentilizie** perché si fondano sull'appartenenza personale e familiare, non sul luogo: si distinguono così dalle [[tribu-territoriali|tribù territoriali]] serviane. Gli antichi collegavano *tribus* al numero **tre**.\n- Contingente militare: per Varrone **1.000 fanti** per tribù, quindi una legione primitiva di **3.000** uomini; per Livio **tre centurie di cavalieri**, una per tribù e con il suo nome. Romolo avrebbe avuto anche una guardia di **300 *celeres***.\n\n### Le trenta curie\nOgni tribù era divisa in **10 [[curie]]**: **30** in tutto (il conto 3 × 10 della scheda sulle assemblee del capitolo II). Livio racconta che Romolo diede alle curie nomi di donne sabine, ma non sa con quale criterio.\n\nLa curia è un gruppo di famiglie con **culti comuni**, un capo (il ***curio***; sopra tutti il ***curio maximus***) e un luogo di riunione; l'etimologia è incerta (una proposta è *co-viria*, «riunione di uomini»). È insieme:\n\n| Funzione | In che cosa consiste |\n|---|---|\n| religiosa | feste e sacrifici comuni |\n| militare | contributo alla leva |\n| politica | **unità di voto** nei [[comizi-curiati|comizi curiati]] |\n\nLo schema **3 tribù → 30 curie → 3.000 fanti e 300 cavalieri** è troppo regolare per essere originario: molti studiosi lo ritengono una sistemazione successiva, forse dell'età dei Tarquini. Resta però il quadro con cui i Romani pensavano la città più antica. Il popolo così ordinato è il ***populus*** (in origine il popolo in armi); nelle formule solenni i cittadini sono i ***Quirites***.\n\n### Il rex\nAl vertice sta il [[rex]], con tre poteri:\n- **militare**: comanda l'esercito in guerra;\n- **religioso**: è il primo sacerdote, prende gli **[[auspicia]]** (i segni della volontà degli dèi) e presiede i culti pubblici;\n- **giudiziario**: decide le controversie e punisce i crimini più gravi.\n\nGli auspici restano il fondamento di ogni potere pubblico: nella Repubblica i magistrati superiori li prendono prima di ogni atto importante, e il diritto di prenderli resta a lungo **privilegio dei patrizi**. Le insegne del re (littori con i fasci, *sella curulis*, toga di porpora) passano ai magistrati.\n\nLa monarchia **non è ereditaria**: nessun re succede direttamente al padre (anche il Superbo, figlio o nipote di Prisco, prende il trono con la violenza, dopo Servio). Il re viene **scelto**.\n\n### L'interregnum e la scelta del re\nAlla morte del re «gli auspici tornano ai *patres*» (*auspicia ad patres redeunt*) e si apre l'**[[interregnum]]**:\n1. i senatori, divisi in **decurie**, si alternano come ***interrex***, **cinque giorni** ciascuno (Livio I 17); per Cicerone così la città non resta mai senza capo e nessuno tiene il potere troppo a lungo;\n2. l'*interrex* propone al popolo il nome del nuovo re;\n3. il popolo, nei **comizi curiati**, lo approva; i *patres* ne diventano garanti con la loro [[auctoritas]];\n4. **[[inauguratio|inauguratio]]**: un **augure**, sulla rocca, chiede a Giove un segno favorevole (Livio la racconta per Numa);\n5. il re fa votare ai curiati la **[[lex-curiata-de-imperio|lex curiata de imperio]]** sul proprio potere (Cicerone la ricorda per Numa e per i re successivi).\n\nGià qui ci sono i tre elementi che [[polibio|Polibio]] vedrà nella [[costituzione-mista|costituzione mista]] della Repubblica: un vertice monocratico, un consiglio aristocratico, un popolo che approva (capitolo II).\n\nL'istituto **sopravvive**: nella Repubblica, se mancano entrambi i consoli senza successori, gli auspici tornano ai senatori patrizi; si nomina un *interrex* per cinque giorni, poi un altro, finché uno di loro convoca i comizi per eleggere i consoli.\n\n### Il senato dei patres\nIl [[senato]] (da *senex*, «anziano») è il consiglio dei capi delle famiglie più importanti, i **[[patres]]**.\n\n| Momento | Senatori | Notizia (Livio) |\n|---|---|---|\n| Romolo | **100** | i loro discendenti sono i **[[patrizi]]** |\n| Tarquinio Prisco | **+100** | i *patres minorum gentium* («delle famiglie minori») |\n| inizio della Repubblica | **300** | Bruto aggiunge i ***conscripti***, scelti tra i cavalieri: di qui ***patres conscripti*** |\n\nIl senato **consiglia** il re, che non è obbligato a seguirlo ma di norma lo consulta (il Superbo, che non lo fa, è il modello del tiranno); custodisce gli **auspici** nell'interregno ed esprime l'*interrex*; conferma con l'*auctoritas* le decisioni del popolo.\n\n### I comizi curiati\nSi vota **per curie**: in ogni curia decide la maggioranza dei presenti, poi conta la maggioranza delle 30 curie. L'assemblea si riunisce nel **Comizio**, lo spazio davanti alla curia. Funzioni tradizionali:\n- **approvare** il re designato e votare la *lex curiata de imperio*;\n- assistere agli atti sacrali e familiari: l'[[adrogatio]] e il [[testamentum-calatis-comitiis|testamentum calatis comitiis]], davanti all'assemblea convocata due volte l'anno sotto la presidenza del pontefice (capitolo IV);\n- secondo Dionigi, decidere sulla **guerra** su proposta del re.\n\nCon l'ordinamento centuriato le funzioni politiche passano ai [[comizi-centuriati|comizi centuriati]]; alla fine della Repubblica le 30 curie sono rappresentate da **30 littori** (Cicerone). È un esempio di [[tradizionalismo]]: l'istituzione antica non si abolisce, si affianca alla nuova.",
+      "puntiChiave": [
+        "Tre tribù gentilizie attribuite a Romolo: Ramnes, Tities, Luceres; fondate sulla stirpe, non sul territorio.",
+        "Ogni tribù ha 10 curie: 30 curie, unità religiose, militari e di voto dei comizi curiati.",
+        "Schema tradizionale: 3 tribù, 30 curie, 3.000 fanti, 300 cavalieri; probabilmente una sistemazione successiva.",
+        "Il rex ha potere militare, religioso (auspicia) e giudiziario; la monarchia non è ereditaria.",
+        "Interregnum: auspicia ad patres redeunt; interrex di 5 giorni a turno; il re è proposto, approvato dai curiati, confermato dai patres.",
+        "Inauguratio dell'augure e lex curiata de imperio completano l'investitura.",
+        "Senato: 100 patres sotto Romolo, +100 con Tarquinio Prisco, 300 all'inizio della Repubblica (patres conscripti).",
+        "I comizi curiati perdono le funzioni politiche ma sopravvivono per lex curiata, adrogatio e testamento: alla fine 30 littori."
+      ],
+      "memoria": [
+        {
+          "voce": "Ramnes · Tities · Luceres",
+          "dettaglio": "le tre tribù gentilizie (Romolo, Tito Tazio, origine incerta)"
+        },
+        {
+          "voce": "3 × 10 = 30",
+          "dettaglio": "dieci curie per tribù, trenta curie in tutto"
+        },
+        {
+          "voce": "3.000 + 300",
+          "dettaglio": "fanti (Varrone: mille per tribù) e cavalieri della legione primitiva"
+        },
+        {
+          "voce": "Auspicia ad patres redeunt",
+          "dettaglio": "alla morte del re gli auspici tornano ai senatori: si apre l'interregnum"
+        },
+        {
+          "voce": "Interrex",
+          "dettaglio": "senatore in carica per 5 giorni a turno; propone il nuovo re"
+        },
+        {
+          "voce": "100 → 200 → 300",
+          "dettaglio": "senatori: Romolo, Tarquinio Prisco, Bruto (patres conscripti)"
+        },
+        {
+          "voce": "30 littori",
+          "dettaglio": "rappresentano le curie nei comizi curiati della tarda Repubblica"
+        }
+      ],
+      "concetti": [
+        "tribu-gentilizie",
+        "varrone",
+        "tribu-territoriali",
+        "curie",
+        "comizi-curiati",
+        "rex",
+        "auspicia",
+        "interregnum",
+        "auctoritas",
+        "inauguratio",
+        "lex-curiata-de-imperio",
+        "polibio",
+        "costituzione-mista",
+        "senato",
+        "patres",
+        "patrizi",
+        "adrogatio",
+        "testamentum-calatis-comitiis",
+        "comizi-centuriati",
+        "tradizionalismo",
+        "tarquinio-prisco",
+        "romolo"
+      ]
+    },
+    {
+      "id": "u16-l3",
+      "titolo": "La riforma serviana: censo, classi, centurie e armamento",
+      "pagine": [
+        242,
+        244
+      ],
+      "minuti": 40,
+      "sintesi": "### Il censo\nLa tradizione attribuisce a [[servio-tullio|Servio Tullio]] il primo [[census|censo]] e, con esso, l'**[[ordinamento-centuriato|ordinamento centuriato]]**: ogni cittadino dichiara sotto giuramento famiglia e **patrimonio** ed è iscritto in una **classe**. Per Livio, che segue [[fabio-pittore|Fabio Pittore]], il primo censo contò **80.000** cittadini atti alle armi. Nella Repubblica il censo passa ai [[censore|censori]] (dal **443 a.C.**, capitolo V).\n\nIl patrimonio è espresso in **assi**, moneta di bronzo; ma a Roma la moneta coniata compare tra la fine del IV e il III sec. a.C.: le cifre in assi sono una **traduzione posteriore** di valutazioni più antiche (forse in terra o in bronzo a peso).\n\n### Il principio timocratico\nÈ la [[timocrazia]] già vista nel capitolo II: la ricchezza decide quale **armamento** ciascuno può procurarsi a proprie spese; chi più ha, più dà alla guerra e più pesa nel voto. Livio: i gradi furono disposti perché **nessuno sembrasse escluso dal voto**, ma tutta la forza restasse ai cittadini più ragguardevoli.\n\n### Perché una riforma\nLivio (I 42) dice anche che cosa cambia: da allora i carichi della guerra e della pace si ripartiscono **non più a testa**, come prima, ma **secondo il patrimonio**. Gli storici aggiungono tre ragioni, che sono una ricostruzione:\n- **militare**: la falange oplitica (sotto) richiede fanti che si armino a proprie spese; conta chi può pagarsi l'armatura, non a quale gruppo familiare appartiene;\n- **sociale**: la città dei Tarquini è cresciuta con artigiani, mercanti e nuovi venuti estranei alle curie; censo e [[tribu-territoriali|tribù territoriali]] li inquadrano nell'esercito e nel voto;\n- **politica**: il peso nel voto segue il contributo alla guerra, e i ricchi conservano il controllo pur allargando la base dei cittadini in armi.\n\n### Classi, centurie, iuniores e seniores\nOgni [[classi-di-censo|classe]] è divisa in **[[centuria|centurie]]**: in origine reparti di cento uomini, ma nel sistema serviano non contengono necessariamente cento cittadini; sono **unità di leva** e **unità di voto**. In ogni classe metà delle centurie sono di [[iuniores-e-seniores|iuniores]] e metà di seniores:\n- **iuniores**, dai **17 ai 46 anni**: l'esercito da campo, che combatte fuori città;\n- **seniores**, oltre i **46** e fino ai 60 circa: la difesa della città.\n\nIl limite dei 46 anni è in Gellio (che cita Tuberone); Dionigi considera anziani quelli oltre i **45**. I seniores sono meno numerosi ma hanno lo stesso numero di centurie: il loro voto pesa di più. Il sistema premia **ricchezza ed età**.\n\n### Le cinque classi secondo Livio (I 43)\n\n| Classe | Censo minimo | Centurie | Armamento |\n|---|---|---|---|\n| I | **100.000 assi** | **80** (40 + 40) | tutto di bronzo: elmo (*galea*), scudo rotondo (*clipeus*), schinieri (*ocreae*), corazza (*lorica*); lancia (*hasta*) e spada (*gladius*) |\n| II | 75.000 | 20 | scudo lungo (*scutum*) al posto del *clipeus*, **niente corazza**; il resto come la I |\n| III | 50.000 | 20 | come la II, ma **senza schinieri** |\n| IV | 25.000 | 20 | solo **lancia e giavellotto** (*verutum*) |\n| V | **11.000** | 30 | **fionde e pietre** |\n| sotto la V | — | **1** | nullatenenti esenti dal servizio: [[capite-censi|capite censi]] o *proletarii* |\n\nCenturie **senza armi**: **2 di *fabri*** (artigiani e carpentieri, portano le macchine da guerra), aggiunte alla I classe; **2 di suonatori** di corno e tromba (*cornicines*, *tubicines*), aggiunte alla V. Scendendo di classe si perde prima la corazza, poi gli schinieri, poi lo scudo: censo e armatura vanno studiati insieme.\n\n### I cavalieri\nGli [[equites|equites]] hanno **18 centurie**, formate dai cittadini più ricchi e in vista. Livio distingue **12** centurie create da Servio e **6** più antiche, che conservano i nomi delle tribù romulee (*Tities, Ramnes, Luceres*, già raddoppiate da Tarquinio Prisco): i ***sex suffragia***, «i sei voti». Lo Stato dava **10.000 assi** per comprare il cavallo e ne addossava il mantenimento alle vedove, che versavano 2.000 assi l'anno.\n\n### Il conto: 193 centurie\n**18** cavalieri + **170** delle cinque classi (80 + 20 + 20 + 20 + 30) + **5** senza armi (2 *fabri*, 2 suonatori, 1 di *capite censi*) = **193**: sono i numeri della scheda sulle assemblee del capitolo II, che chiama «inermi» le ultime cinque.\n\n### Le divergenze tra le fonti\n\n| Punto | Livio | [[dionigi-di-alicarnasso|Dionigi]] (IV 16–18) |\n|---|---|---|\n| censo della V classe | **11.000 assi** | **12 mine e mezza**, di solito tradotte in **12.500 assi** |\n| *fabri* | con la I classe | con la II |\n| suonatori | con la V | con la IV |\n| armi della IV classe | lancia e giavellotto | scudo, spada e lancia |\n| armi della V classe | fionde e pietre | giavellotti e fionde |\n| età degli anziani | — (Gellio: oltre 46) | oltre 45 |\n\nIl totale resta **193** in entrambi. **[[cicerone|Cicerone]]** (*De re publica* II 39–40) descrive invece un sistema in cui cavalieri, prima classe e una centuria di *fabri* fanno **89** centurie, e ne bastano altre **8** per la maggioranza: la prima classe ha quindi **70** centurie. Si ritiene che descriva l'ordinamento **riformato nel III sec. a.C.** (lezione successiva). Cicerone chiama ***assidui*** i possidenti e ***proletarii*** chi ha al massimo **1.500 assi**, e osserva che in una sola delle centurie inferiori (si pensa a quella dei più poveri) erano iscritti più cittadini che in quasi tutta la prima classe.\n\n### Esercito oplitico e ricostruzione\nL'ordinamento è anzitutto **militare**: corrisponde alla **falange** dell'[[esercito-oplitico|esercito oplitico]] (fanteria pesante in file serrate, diffusa in Grecia ed Etruria tra VII e VI sec. a.C.); i più ricchi nelle prime file, i poveri ai lati o fuori linea con armi leggere. Il popolo in armi che si riunisce per votare è l'assemblea centuriata.\n\nPer molti storici le **193 centurie** sono un **punto d'arrivo**: all'inizio una sola ***classis*** (gli opliti) contrapposta a chi stava ***infra classem***; le altre classi aggiunte tra V e IV sec. a.C.; le cifre in assi fissate solo quando Roma ebbe una moneta. È coerente con il capitolo II: i [[comizi-centuriati|comizi centuriati]] si formano **gradualmente tra VI e IV sec. a.C.** Anche le mura «serviane» oggi visibili sono del **IV sec. a.C.**, posteriori al sacco gallico del 390.",
+      "puntiChiave": [
+        "Servio Tullio: censo, classi e centurie secondo la tradizione; il primo censo conta 80.000 armati (Livio da Fabio Pittore).",
+        "Principio timocratico: la ricchezza decide armamento e peso nel voto.",
+        "Ogni classe ha centurie di iuniores (17–46 anni, campo) e seniores (oltre 46, difesa della città) in pari numero.",
+        "I classe: 100.000 assi, 80 centurie, armatura completa di bronzo (galea, clipeus, ocreae, lorica, hasta, gladius).",
+        "Poi 75.000, 50.000, 25.000, 11.000 assi; 20, 20, 20, 30 centurie; armamento sempre più leggero fino a fionde e pietre.",
+        "18 centurie di equites (12 + 6 sex suffragia), 5 senza armi (2 fabri, 2 suonatori, 1 capite censi): 193 in tutto.",
+        "Divergenze: V classe 11.000 assi (Livio) o 12.500 (Dionigi); Cicerone conosce l'ordinamento riformato (prima classe di 70).",
+        "Le 193 centurie sono probabilmente il risultato di un'evoluzione (VI–IV sec. a.C.) dalla sola classis oplitica."
+      ],
+      "memoria": [
+        {
+          "voce": "100.000 · 75.000 · 50.000 · 25.000 · 11.000",
+          "dettaglio": "censo minimo in assi delle cinque classi (Livio)"
+        },
+        {
+          "voce": "80 · 20 · 20 · 20 · 30",
+          "dettaglio": "centurie delle cinque classi: 170 in tutto"
+        },
+        {
+          "voce": "18 + 170 + 5 = 193",
+          "dettaglio": "cavalieri + classi + senza armi (2 fabri, 2 suonatori, 1 capite censi)"
+        },
+        {
+          "voce": "Galea, clipeus, ocreae, lorica",
+          "dettaglio": "elmo, scudo rotondo, schinieri, corazza: armatura della prima classe"
+        },
+        {
+          "voce": "17–46 / oltre 46",
+          "dettaglio": "iuniores e seniores (Gellio; Dionigi: 45)"
+        },
+        {
+          "voce": "12.500 assi",
+          "dettaglio": "censo della quinta classe in Dionigi (12 mine e mezza)"
+        },
+        {
+          "voce": "Sex suffragia",
+          "dettaglio": "le 6 centurie equestri più antiche, con i nomi delle tribù romulee"
+        },
+        {
+          "voce": "1.500 assi",
+          "dettaglio": "soglia dei proletarii in Cicerone (De re publica II 40)"
+        }
+      ],
+      "concetti": [
+        "servio-tullio",
+        "census",
+        "ordinamento-centuriato",
+        "fabio-pittore",
+        "censore",
+        "timocrazia",
+        "classi-di-censo",
+        "centuria",
+        "iuniores-e-seniores",
+        "capite-censi",
+        "equites",
+        "dionigi-di-alicarnasso",
+        "cicerone",
+        "esercito-oplitico",
+        "comizi-centuriati",
+        "livio"
+      ]
+    },
+    {
+      "id": "u16-l4",
+      "titolo": "Il voto per centurie, le tribù territoriali e la nascita della Repubblica",
+      "pagine": [
+        245,
+        247
+      ],
+      "minuti": 40,
+      "sintesi": "### Come si vota nei comizi centuriati\nOgni centuria ha **un voto**, deciso dalla maggioranza dei suoi presenti; si vota **per classi, in ordine gerarchico**:\n1. per primi i **cavalieri** (18 centurie) e la **prima classe** (80): insieme **98** centurie, già più della maggioranza (**97** su 193);\n2. se tra loro non c'è accordo, si chiama la **seconda classe**, poi la terza e così via;\n3. raggiunta la maggioranza, il voto **si interrompe**.\n\nLivio osserva che quasi mai si scendeva fino agli ultimi; Dionigi, che l'ultima centuria, quella dei nullatenenti, votava solo se le altre 192 si dividevano esattamente a metà, cosa quasi impossibile. Il sistema è **formalmente** aperto a tutti, ma decidono i ricchi: pochi, con molte centurie, mentre i poveri, numerosissimi, sono chiusi in poche centurie. Le funzioni repubblicane dei [[comizi-centuriati|comizi centuriati]] (leggi; elezione di consoli, pretori e censori; processi capitali) sono nella scheda del capitolo II.\n\n### Dai comizi curiati ai comizi centuriati\n\n| | Comizi curiati | Comizi centuriati |\n|---|---|---|\n| chi ne fa parte | i membri delle curie, per famiglie e culti | tutti i cittadini censiti, per patrimonio ed età |\n| unità di voto | 30 curie di pari peso | 193 centurie di peso diverso |\n| legame con l'esercito | contingenti per tribù (1.000 fanti) | leva per classi: la falange oplitica |\n| dove si riuniscono | nel Comizio, in città | nel **Campo Marzio**, fuori del *pomerium*: è l'esercito, che non entra in armi nel confine sacro |\n| chi decide | i *patres* e i gruppi gentilizi | i ricchi: cavalieri e prima classe (98) |\n| che cosa resta loro | *lex curiata*, atti sacrali | leggi, elezioni maggiori, processi capitali |\n\nIl passaggio è il cuore della riforma: il peso politico non dipende più dalla famiglia ma dal **patrimonio**.\n\n### La riforma del III secolo a.C.\nDopo il completamento delle **35 tribù (241 a.C.)** l'ordinamento centuriato viene collegato alle tribù. Livio avverte che l'ordinamento del suo tempo, con le 35 tribù e le centurie di giovani e anziani raddoppiate, non corrisponde più al numero fissato da Servio. Nella ricostruzione corrente:\n- la prima classe scende a **70** centurie, **due per tribù** (una di iuniores, una di seniores);\n- il totale resta **193** (è il sistema descritto da Cicerone);\n- il voto si apre con una centuria della prima classe **estratta a sorte**, la **[[centuria-praerogativa|centuria praerogativa]]**, il cui voto, annunciato per primo, orienta gli altri.\n\nData esatta e particolari della riforma sono discussi.\n\n### Le tribù territoriali\nLa tradizione attribuisce a [[servio-tullio|Servio Tullio]] anche la divisione del territorio in [[tribu-territoriali|tribù territoriali]]:\n- **4 tribù urbane**, dai quartieri abitati: **Palatina, Suburana, Esquilina, Collina**;\n- **tribù rustiche** nel territorio fuori città, di numero iniziale incerto: secondo Dionigi, [[fabio-pittore|Fabio Pittore]] ne contava 26 (30 in tutto) e Vennonio 31 (35 in tutto); Catone non dava un numero.\n\nLivio precisa che tribù e centurie sono **due ordinamenti distinti**: uno per **luogo**, l'altro per **censo**. La tribù territoriale cambia il criterio di appartenenza: non più la **stirpe** (come nelle [[tribu-gentilizie|tribù gentilizie]]) ma la **residenza** e la **proprietà fondiaria**. Censo e leva si fanno per tribù; poi la tribù diventa il distretto d'iscrizione, che resta anche se si cambia casa.\n\n| Anno | Tribù | Che cosa succede |\n|---|---|---|\n| 495 a.C. | **21** | 4 urbane + 17 rustiche: 16 con nomi gentilizi (Claudia, Cornelia, Fabia…) + la **Clustumina** |\n| 387 a.C. | **25** | quattro nuove tribù nel territorio di Veio |\n| IV–III sec. a.C. | crescono | espansione in Italia |\n| **241 a.C.** | **35** | **Quirina** e **Velina**; il numero non crescerà più |\n\n(Il «4 urbane e 16 rustiche» del capitolo II conta le sole tribù con nomi gentilizi.) Anche dopo la guerra sociale i nuovi cittadini saranno iscritti nelle 35 tribù esistenti.\n\n### Due assemblee per tribù\n- [[comizi-tributi|Comizi tributi]]: tutto il popolo per tribù, convocati da consoli e pretori; eleggono edili curuli e questori;\n- [[concilia-plebis|Concilia plebis]]: la sola plebe per tribù, convocata dai tribuni; vota i [[plebiscito|plebisciti]].\n\nOgni tribù vale uno a prescindere dal censo, quindi la disparità a favore dei ricchi è minore. Ma le **4 tribù urbane**, dove finivano i nullatenenti di città e i liberti, contano solo 4 voti su 35, e le rustiche sono dominate dai proprietari che possono venire a Roma a votare.\n\n| Assemblea | Unità di voto | Criterio |\n|---|---|---|\n| comizi curiati | 30 curie | stirpe |\n| comizi centuriati | 193 centurie | censo ed età |\n| comizi tributi | 35 tribù | residenza |\n| concilia plebis | tribù, sola plebe | residenza |\n\n### Dalla monarchia alla Repubblica\nNel **509 a.C.**, secondo la tradizione, Sesto, figlio di [[tarquinio-il-superbo|Tarquinio il Superbo]], fa violenza a **Lucrezia**, moglie di Lucio Tarquinio Collatino; Lucrezia si uccide e [[lucio-giunio-bruto|Lucio Giunio Bruto]] guida la rivolta: è la [[fine-della-monarchia|cacciata dei re]]. I primi [[console|consoli]], eletti per Livio nei comizi centuriati, sono **Bruto e Collatino**. Nello stesso anno la tradizione colloca la prima [[lex-valeria-de-provocatione|lex Valeria de provocatione]] (Publio Valerio Publicola) e la dedica del tempio di Giove Capitolino; Polibio vi data il primo trattato con Cartagine. Molti storici pensano a un passaggio **più graduale** (forse con il re di Chiusi **Porsenna**) e a primi magistrati detti ***praetores*** (capitolo V).\n\n| Potere del re | Nella Repubblica |\n|---|---|\n| comando militare e civile ([[imperium]]) | **2 consoli** annuali: [[annualita|annualità]] e [[collegialita|collegialità]], con il veto reciproco ([[intercessio]]) |\n| funzioni religiose | [[rex-sacrorum|rex sacrorum]] (titolo senza potere politico) e [[pontefice-massimo|pontefice massimo]] |\n| consiglio dei *patres* | [[senato]] completato a 300 con i *conscripti* |\n| approvazione del popolo | comizi centuriati (leggi, elezioni); i curiati votano la *lex curiata* |\n\nNei momenti di grave pericolo si torna per breve tempo (al massimo **6 mesi**) a un comando unico: il [[dittatore]], con il [[magister-equitum|magister equitum]]. Il nome di *rex* diventa odioso: l'accusa di **aspirare al regno** (*adfectatio regni*) resta per secoli la più grave. Eppure la Repubblica conserva quasi tutto ciò che la monarchia aveva costruito (senato, curie, censo, centurie, insegne): una città che cambia **senza cesure**.",
+      "puntiChiave": [
+        "Nei comizi centuriati si vota per classi in ordine di censo: cavalieri + prima classe = 98 centurie, oltre la maggioranza di 97.",
+        "Raggiunta la maggioranza il voto si ferma: le classi basse votano di rado.",
+        "Riforma del III sec. a.C.: prima classe di 70 centurie (2 per tribù), totale sempre 193, centuria praerogativa estratta a sorte.",
+        "Tribù territoriali di Servio: 4 urbane (Palatina, Suburana, Esquilina, Collina) e le rustiche; criterio della residenza, non della stirpe.",
+        "21 tribù nel 495, 25 nel 387, 35 nel 241 a.C. (Quirina e Velina): poi il numero non cresce più.",
+        "Comizi tributi (tutto il popolo) e concilia plebis (sola plebe) votano per tribù.",
+        "509 a.C.: cacciata dei Tarquini (Lucrezia, Bruto); primi consoli Bruto e Collatino.",
+        "I poteri del re si dividono: imperium a 2 consoli annuali e collegiali, culto al rex sacrorum e ai pontefici; dittatore per 6 mesi al massimo."
+      ],
+      "memoria": [
+        {
+          "voce": "98 su 193",
+          "dettaglio": "cavalieri (18) + prima classe (80): basta per la maggioranza (97)"
+        },
+        {
+          "voce": "Centuria praerogativa",
+          "dettaglio": "centuria della prima classe estratta a sorte che vota per prima (ordinamento riformato)"
+        },
+        {
+          "voce": "Palatina, Suburana, Esquilina, Collina",
+          "dettaglio": "le 4 tribù urbane"
+        },
+        {
+          "voce": "495 → 21 · 387 → 25 · 241 → 35",
+          "dettaglio": "crescita del numero delle tribù"
+        },
+        {
+          "voce": "Quirina e Velina",
+          "dettaglio": "le ultime due tribù, create nel 241 a.C."
+        },
+        {
+          "voce": "509 a.C.",
+          "dettaglio": "primi consoli: Lucio Giunio Bruto e Lucio Tarquinio Collatino"
+        },
+        {
+          "voce": "Rex sacrorum",
+          "dettaglio": "eredita il titolo e il culto del re, senza potere politico"
+        },
+        {
+          "voce": "6 mesi",
+          "dettaglio": "durata massima della dittatura"
+        }
+      ],
+      "concetti": [
+        "comizi-centuriati",
+        "centuria-praerogativa",
+        "servio-tullio",
+        "tribu-territoriali",
+        "fabio-pittore",
+        "tribu-gentilizie",
+        "comizi-tributi",
+        "concilia-plebis",
+        "plebiscito",
+        "tarquinio-il-superbo",
+        "lucio-giunio-bruto",
+        "fine-della-monarchia",
+        "console",
+        "lex-valeria-de-provocatione",
+        "imperium",
+        "annualita",
+        "collegialita",
+        "intercessio",
+        "rex-sacrorum",
+        "pontefice-massimo",
+        "senato",
+        "dittatore",
+        "magister-equitum"
+      ]
+    },
+    {
+      "id": "u16-l5",
+      "titolo": "Patrizi e plebei: secessione, tribuni e pareggiamento degli ordini",
+      "pagine": [
+        248,
+        250
+      ],
+      "minuti": 40,
+      "sintesi": "### Due ordini\nNella Roma dei primi secoli i cittadini sono divisi in due **ordini**:\n- i [[patrizi]] (*patricii*), discendenti dei [[patres]]: famiglie ([[gentes]]) che si trasmettono per nascita l'accesso a **senato**, **magistrature**, **sacerdozi** e **auspici**;\n- la [[plebe]] (*plebs*): tutti gli altri, non solo i poveri (contadini e artigiani benestanti, commercianti, famiglie ricche escluse dal potere: capitolo III).\n\nL'origine della distinzione è discussa: gli antichi la fanno risalire ai cento *patres* di Romolo; i moderni propongono differenze etniche, economiche o religiose, oppure una **chiusura** del patriziato avvenuta solo all'inizio della Repubblica. Nessuna spiegazione è sicura. Certo è che nel V sec. a.C. il patriziato è un ceto **chiuso**: le [[xii-tavole|XII Tavole]] vietano perfino il matrimonio tra patrizi e plebei.\n\n### Le ragioni del conflitto\n\n| Problema | Che cosa chiede la plebe |\n|---|---|\n| **debiti** | la fine dell'esecuzione sulla persona e dell'asservimento ([[nexum]]) |\n| **terra** | la distribuzione dell'[[ager-publicus|ager publicus]], il territorio conquistato |\n| **certezza del diritto** | leggi scritte invece di consuetudini gestite da magistrati e pontefici patrizi |\n| **cariche** | l'accesso a magistrature e sacerdozi |\n\nÈ il **[[conflitto-degli-ordini|conflitto degli ordini]]** (lotta patrizio-plebea): **494–287 a.C.** nella cronologia tradizionale.\n\n### La prima secessione (494 a.C.)\nI plebei arruolati, oppressi dai debiti, abbandonano la città e si ritirano sul **Monte Sacro**, oltre l'Aniene (per l'annalista Pisone, riferito da Livio, sull'**Aventino**): è la [[secessione-della-plebe|secessione]], il rifiuto in massa di servire una città che li escludeva. Il senato manda a trattare [[menenio-agrippa|Menenio Agrippa]], che secondo Livio convince la plebe con l'**apologo delle membra e dello stomaco**: le membra che smettono di nutrire lo stomaco si indeboliscono esse stesse; così le parti della città hanno bisogno l'una dell'altra. La plebe si organizza come una città nella città, con magistrati, assemblea e santuario propri («di una città sola se ne fecero due», capitolo III).\n\n### I tribuni della plebe\nL'accordo crea i [[tribuno-della-plebe|tribuni della plebe]], magistrati **solo plebei**. Sul **numero** le fonti divergono:\n\n| Fonte | Notizia |\n|---|---|\n| Livio | i primi furono **2** (Gaio Licinio e Lucio Albino), che si scelsero altri **3** colleghi; per alcuni sul Monte Sacro ne furono creati solo 2 |\n| Pisone, citato da Livio | da **2 a 5** nel **471 a.C.**, con la proposta di **Publilio Volerone** ([[lex-publilia-voleronis|lex Publilia]]): elezione per tribù |\n| tradizione concorde | **10** dal **457 a.C.**: il «collegio di 10 membri» del capitolo II |\n\nCon i tribuni nascono, secondo la tradizione, due [[edili-della-plebe|edili della plebe]], custodi del tempio di **Cerere** sull'Aventino, santuario e archivio della plebe.\n\n**Poteri**:\n- **[[ius-auxilii|ius auxilii]]**: aiuto al singolo plebeo contro l'atto di un magistrato; per questo la casa del tribuno resta aperta giorno e notte ed egli non può pernottare fuori Roma;\n- **[[intercessio]]**: **veto** contro gli atti dei magistrati e, col tempo, contro proposte di legge e deliberazioni del senato; un tribuno può bloccare anche i colleghi;\n- ***ius agendi cum plebe***: convocare i [[concilia-plebis|concilia plebis]] e far votare **plebisciti**;\n- ***coercitio***: punire chi si oppone, nei casi più gravi fino alla morte.\n\nIl potere tribunizio vale **solo in città**: niente *imperium*, niente eserciti.\n\n**La [[sacrosanctitas|sacrosanctitas]].** Con una **[[lex-sacrata|lex sacrata]]** la plebe giura che chi fa violenza a un tribuno è ***sacer***: consacrato agli dèi, può essere ucciso da chiunque senza colpa e i suoi beni vanno al tempio di Cerere. In origine la garanzia vale per la forza del giuramento plebeo; è poi riconosciuta da tutta la città con le [[lex-valeria-horatia|leges Valeriae Horatiae]] del **449 a.C.** (capitoli III e V).\n\n**Concilia plebis**: eleggono i magistrati plebei e votano plebisciti validi **solo per la plebe**; dal **471** i tribuni si eleggono per tribù (prima, secondo Dionigi, per curie).\n\n### Le tappe del pareggiamento\n\n| Anno (a.C.) | Tappa |\n|---|---|\n| 471 | proposta di Publilio Volerone: magistrati plebei eletti per tribù |\n| 451–450 | [[xii-tavole|XII Tavole]]: un diritto scritto, conoscibile da tutti |\n| 449 | seconda secessione; *leges Valeriae Horatiae* (provocatio, inviolabilità dei tribuni; per Livio anche i plebisciti validi per tutti) |\n| 445 | [[lex-canuleia|lex Canuleia]]: cade il divieto di matrimonio tra patrizi e plebei |\n| 444 | primi [[tribuni-militari-con-potesta-consolare|tribuni militari con potestà consolare]], aperti ai plebei (si alternano ai consoli fino al 367) |\n| 367 | [[leges-liciniae-sextiae|leges Liciniae Sextiae]]: uno dei consoli plebeo (il primo, **Lucio Sestio Laterano**, nel 366); limiti all'*ager publicus*; debiti; nasce il [[pretore]] (aperto ai plebei dal 337) |\n| 339 | *lex Publilia Philonis* (dittatore Quinto Publilio Filone): i plebisciti vincolano tutti; i *patres* danno l'*auctoritas* prima del voto delle leggi centuriate; un censore deve essere plebeo |\n| ≈ 326 | [[lex-poetelia-papiria|lex Poetelia Papiria]]: fine dell'asservimento per debiti del *nexum* |\n| 300 | [[plebiscito-ogulnio|plebiscito Ogulnio]]: plebei pontefici e auguri (Livio: pontefici da 4 a 8, auguri da 4 a 9; 4 pontefici e 5 auguri plebei) |\n| 287 | ultima secessione, sul **Gianicolo**; [[lex-hortensia|lex Hortensia]]: i plebisciti vincolano tutto il popolo |\n\nLa validità dei plebisciti per tutto il popolo è dunque attribuita a **tre** leggi (449, 339, 287): gli storici discutono che cosa stabilissero davvero le prime due, ma la parificazione piena e definitiva si collega alla *lex Hortensia*.\n\nNello stesso arco di tempo i plebei arrivano anche alla dittatura e alla censura; verso il **254 a.C.** [[tiberio-coruncanio|Tiberio Coruncanio]] è il primo pontefice massimo plebeo (capitolo VI).\n\n### Il risultato\nLa distinzione tra patrizi e plebei perde gran parte del suo peso politico, ma **non nasce una democrazia**: le famiglie plebee più ricche si uniscono al patriziato nella [[nobilitas]] patrizio-plebea, che guida Roma nei secoli successivi (capitolo V). Il tribunato, nato per difendere la plebe dai magistrati, diventa una tappa della carriera dei nobili.",
+      "puntiChiave": [
+        "Patrizi: ordine ereditario con accesso esclusivo a senato, magistrature, sacerdozi e auspici; plebe: tutti gli altri, non solo i poveri.",
+        "Cause del conflitto degli ordini: debiti (nexum), terra (ager publicus), certezza del diritto, accesso alle cariche.",
+        "494 a.C.: prima secessione sul Monte Sacro (o Aventino); Menenio Agrippa e l'apologo; nascono tribuni ed edili della plebe.",
+        "Tribuni: 2 (o 5) all'inizio, 5 dal 471 secondo Pisone, 10 dal 457 a.C.",
+        "Poteri: ius auxilii, intercessio, ius agendi cum plebe, coercitio; solo in città.",
+        "Sacrosanctitas: lex sacrata, chi viola il tribuno è sacer; riconosciuta nel 449 a.C.",
+        "Tappe: 451–450 XII Tavole, 445 Canuleia, 367 Licinie Sestie, 339 Publilia Philonis, 300 Ogulnio, 287 Hortensia (plebisciti per tutti: 449, 339, 287).",
+        "Esito: nobilitas patrizio-plebea, non democrazia."
+      ],
+      "memoria": [
+        {
+          "voce": "494 a.C.",
+          "dettaglio": "prima secessione (Monte Sacro; per Pisone Aventino); nascono i tribuni della plebe"
+        },
+        {
+          "voce": "2 → 5 → 10",
+          "dettaglio": "tribuni: all'inizio, nel 471 (Pisone), dal 457 a.C."
+        },
+        {
+          "voce": "Lex sacrata",
+          "dettaglio": "giuramento plebeo: chi viola il tribuno è sacer"
+        },
+        {
+          "voce": "445 a.C.",
+          "dettaglio": "lex Canuleia: conubium tra patrizi e plebei"
+        },
+        {
+          "voce": "366 a.C.",
+          "dettaglio": "Lucio Sestio Laterano, primo console plebeo"
+        },
+        {
+          "voce": "300 a.C.",
+          "dettaglio": "plebiscito Ogulnio: 4 pontefici e 5 auguri plebei"
+        },
+        {
+          "voce": "287 a.C.",
+          "dettaglio": "secessione sul Gianicolo e lex Hortensia: plebisciti validi per tutti"
+        },
+        {
+          "voce": "Ius auxilii · intercessio",
+          "dettaglio": "aiuto al singolo; veto contro i magistrati"
+        }
+      ],
+      "concetti": [
+        "patrizi",
+        "patres",
+        "gentes",
+        "plebe",
+        "xii-tavole",
+        "nexum",
+        "ager-publicus",
+        "conflitto-degli-ordini",
+        "secessione-della-plebe",
+        "menenio-agrippa",
+        "tribuno-della-plebe",
+        "lex-publilia-voleronis",
+        "edili-della-plebe",
+        "ius-auxilii",
+        "intercessio",
+        "concilia-plebis",
+        "sacrosanctitas",
+        "lex-sacrata",
+        "lex-valeria-horatia",
+        "lex-canuleia",
+        "tribuni-militari-con-potesta-consolare",
+        "leges-liciniae-sextiae",
+        "pretore",
+        "lex-poetelia-papiria",
+        "plebiscito-ogulnio",
+        "lex-hortensia",
+        "tiberio-coruncanio",
+        "nobilitas"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "eta-regia",
+      "nome": "Età regia",
+      "tipo": "periodo",
+      "breve": "753–509 a.C. secondo la tradizione: i sette re, le tribù, le curie, il senato e la riforma serviana.",
+      "definizione": "L'età della **monarchia**, che la cronologia **tradizionale** fa andare dalla fondazione di Roma (**753 a.C.**) alla cacciata di Tarquinio il Superbo (**509 a.C.**). La conosciamo da fonti molto tarde: [[livio|Livio]] (libro I), [[dionigi-di-alicarnasso|Dionigi di Alicarnasso]] (libri I–IV) e [[cicerone|Cicerone]] (*De re publica* II), che dipendono dagli [[annalisti]]. La tradizione vi colloca sette re, le tre [[tribu-gentilizie|tribù gentilizie]], le 30 [[curie]], il [[senato]] dei *patres* e la riforma di [[servio-tullio|Servio Tullio]]; l'archeologia e il [[lapis-niger|lapis niger]] confermano i dati di fondo, non i particolari.",
+      "pagine": [
+        236,
+        247
+      ]
+    },
+    {
+      "id": "servio-tullio",
+      "nome": "Servio Tullio",
+      "tipo": "persona",
+      "breve": "Sesto re di Roma (578–535 a.C. per la tradizione): censo, classi e centurie, tribù territoriali.",
+      "definizione": "Sesto re nella serie tradizionale (**578–535 a.C.**), il re **riformatore** della fase etrusca. La tradizione gli attribuisce il primo [[census|censo]] (80.000 cittadini atti alle armi secondo Livio), la divisione dei cittadini in **cinque classi** e **193 centurie** secondo il patrimonio ([[ordinamento-centuriato]]), le [[tribu-territoriali|tribù territoriali]] (4 urbane e le rustiche) e le mura che portano il suo nome. Fu ucciso per far salire al trono [[tarquinio-il-superbo|Tarquinio il Superbo]]. Gli storici ritengono che molte di queste istituzioni si siano formate per gradi tra VI e IV sec. a.C.",
+      "pagine": [
+        237,
+        245
+      ]
+    },
+    {
+      "id": "comizi-curiati",
+      "nome": "Comizi curiati",
+      "tipo": "organo",
+      "breve": "L'assemblea più antica: vota per 30 curie, approva il re e la lex curiata de imperio, assiste agli atti sacrali.",
+      "definizione": "L'assemblea del popolo divisa in **30 [[curie]]**, dieci per ciascuna delle tre [[tribu-gentilizie|tribù gentilizie]]: in ogni curia decide la maggioranza dei presenti, poi la maggioranza delle curie. In età regia approvano il re proposto dall'[[interregnum|interrex]] e votano la [[lex-curiata-de-imperio|lex curiata de imperio]]; assistono all'[[adrogatio]] e al [[testamentum-calatis-comitiis|testamento davanti ai comizi]]; per Dionigi decidono sulla guerra su proposta del re. Con l'ordinamento centuriato perdono le funzioni politiche, ma sopravvivono per gli atti formali: alla fine della Repubblica le curie sono rappresentate da **30 littori**.",
+      "pagine": [
+        239,
+        241
+      ]
+    },
+    {
+      "id": "comizi-centuriati",
+      "nome": "Comizi centuriati",
+      "tipo": "organo",
+      "breve": "Il popolo in armi che vota per 193 centurie ordinate per censo: prima cavalieri e prima classe.",
+      "definizione": "L'assemblea che nasce dall'[[ordinamento-centuriato|ordinamento centuriato]] attribuito a [[servio-tullio|Servio Tullio]]: è l'esercito dei cittadini riunito per votare, perciò si raduna fuori dal confine sacro della città. Le **193 centurie** sono 18 di cavalieri, 170 delle cinque [[classi-di-censo|classi]] (80 la prima) e 5 senza armi; si vota per classi in ordine di censo e ci si ferma raggiunta la maggioranza (97): cavalieri e prima classe, 98 centurie, bastano da soli. Dopo il 241 a.C. la prima classe scende a 70 centurie, due per tribù, e vota per prima una [[centuria-praerogativa|centuria praerogativa]] estratta a sorte.",
+      "pagine": [
+        242,
+        245
+      ]
+    },
+    {
+      "id": "equites",
+      "nome": "Cavalieri (equites)",
+      "tipo": "gruppo",
+      "breve": "Nell'ordinamento serviano 18 centurie di cittadini ricchi e in vista: 12 di Servio e 6 più antiche (sex suffragia).",
+      "definizione": "Nell'[[ordinamento-centuriato|ordinamento centuriato]] i cavalieri stanno fuori dalle classi e hanno **18 centurie**: secondo Livio **12** create da [[servio-tullio|Servio Tullio]] tra i cittadini più in vista e **6** più antiche, che conservano i nomi delle tribù romulee (*Tities*, *Ramnes*, *Luceres*, raddoppiate da [[tarquinio-prisco|Tarquinio Prisco]]): i ***sex suffragia***. Lo Stato dava 10.000 assi per l'acquisto del cavallo e ne addossava il mantenimento alle vedove. Votando per primi insieme alla prima classe (18 + 80 = 98) superavano già la maggioranza.",
+      "pagine": [
+        243,
+        245
+      ]
+    },
+    {
+      "id": "lex-curiata-de-imperio",
+      "nome": "Lex curiata de imperio",
+      "tipo": "norma",
+      "breve": "Legge votata dai comizi curiati sul potere del re e poi dei magistrati: chiude la loro investitura.",
+      "definizione": "Legge con cui i [[comizi-curiati|comizi curiati]] riconoscevano il potere di comando (l'[[imperium]]) di chi era stato scelto. Secondo [[cicerone|Cicerone]] (*De re publica* II) già i re, a cominciare da Numa, la facevano votare sul proprio potere dopo essere stati approvati dal popolo e inaugurati dall'augure; nella Repubblica la si votava per i magistrati eletti. È uno degli atti che i comizi curiati conservano anche quando le funzioni politiche passano ai comizi centuriati: alla fine della Repubblica la votano i **30 littori** che rappresentano le curie.",
+      "pagine": [
+        240,
+        241
+      ]
+    },
+    {
+      "id": "patrizi",
+      "nome": "Patrizi",
+      "tipo": "gruppo",
+      "breve": "Ordine ereditario dei discendenti dei patres: accesso esclusivo a senato, magistrature, sacerdozi e auspici.",
+      "definizione": "Secondo Livio i discendenti dei cento [[patres]] scelti da [[romolo|Romolo]] si chiamarono *patricii*. Nei primi secoli della Repubblica formano un **ordine ereditario** di famiglie ([[gentes]]) che si riservano il [[senato]], le magistrature, i sacerdozi e il diritto di prendere gli [[auspicia|auspici]]; nel V sec. a.C. il ceto è **chiuso**, tanto che le XII Tavole vietano il matrimonio con i plebei. L'origine della distinzione è discussa. Il [[conflitto-degli-ordini|conflitto degli ordini]] (494–287 a.C.) ne erode i privilegi, e le famiglie patrizie confluiscono con quelle plebee più ricche nella [[nobilitas]].",
+      "pagine": [
+        241,
+        250
+      ]
+    },
+    {
+      "id": "plebe",
+      "nome": "Plebe",
+      "tipo": "gruppo",
+      "breve": "Tutti i cittadini non patrizi: con le secessioni conquista tribuni, assemblee e, per gradi, la parità con i patrizi.",
+      "definizione": "La plebe (*plebs*) comprende tutti i cittadini che non sono [[patrizi]]: non solo poveri, ma anche contadini e artigiani benestanti, commercianti e famiglie ricche escluse dal potere. Con la prima [[secessione-della-plebe|secessione]] del **494 a.C.** ottiene magistrati propri, i [[tribuno-della-plebe|tribuni]] e gli [[edili-della-plebe|edili]], protetti dalla [[lex-sacrata|lex sacrata]], e un'assemblea propria, i [[concilia-plebis]]. Le sue rivendicazioni riguardano debiti, terra, certezza del diritto e accesso alle cariche; il [[conflitto-degli-ordini|conflitto degli ordini]] si chiude convenzionalmente con la [[lex-hortensia]] del **287 a.C.**",
+      "pagine": [
+        248,
+        250
+      ]
+    },
+    {
+      "id": "tribuno-della-plebe",
+      "nome": "Tribuno della plebe",
+      "tipo": "magistratura",
+      "breve": "Magistrato solo plebeo nato con la secessione del 494 a.C.: inviolabile, con auxilium e veto; 10 dal 457 a.C.",
+      "definizione": "Magistrato **solo plebeo** creato con la prima [[secessione-della-plebe|secessione]] (**494 a.C.**). Sul numero iniziale le fonti divergono: per Livio 2 che ne cooptano altri 3, per altri 2; secondo Pisone diventano 5 nel **471 a.C.** con la [[lex-publilia-voleronis|lex Publilia]], e dal **457 a.C.** sono **10**. Poteri: [[ius-auxilii|ius auxilii]] (aiuto al singolo contro il magistrato), [[intercessio]] (veto), convocazione dei [[concilia-plebis]], *coercitio*; valgono solo in città. La forza del tribuno sta nella [[sacrosanctitas]], garantita dalla [[lex-sacrata|lex sacrata]] e riconosciuta nel 449 a.C.",
+      "pagine": [
+        249,
+        250
+      ]
+    },
+    {
+      "id": "romolo",
+      "nome": "Romolo",
+      "tipo": "persona",
+      "breve": "Fondatore e primo re di Roma per la tradizione (753–716 a.C.): tribù, curie, senato di 100 patres.",
+      "definizione": "Primo re di Roma nella tradizione, che ne colloca il regno nel **753–716 a.C.** e la fondazione della città sul Palatino il **21 aprile 753 a.C.** (data fissata da Varrone). Gli si attribuiscono le tre [[tribu-gentilizie|tribù gentilizie]] (i *Ramnes* prenderebbero nome da lui), le **30 [[curie]]**, un [[senato]] di **100 *patres*** (da cui i [[patrizi]]), le prime centurie di cavalieri e una guardia di 300 *celeres*; dopo il ratto delle Sabine regna per un tempo con il sabino Tito Tazio. È una figura leggendaria: le istituzioni che porta il suo nome si formarono per gradi.",
+      "pagine": [
+        236,
+        241
+      ]
+    },
+    {
+      "id": "numa-pompilio",
+      "nome": "Numa Pompilio",
+      "tipo": "persona",
+      "breve": "Secondo re (715–673 a.C. per la tradizione), sabino di Cures: il re dei culti, dei sacerdozi e del calendario.",
+      "definizione": "Secondo re di Roma nella tradizione (**715–673 a.C.**), sabino di Cures, scelto dopo un [[interregnum]] e approvato dai [[comizi-curiati|comizi curiati]]; Livio ne racconta l'[[inauguratio]] da parte di un augure e Cicerone ricorda la [[lex-curiata-de-imperio|lex curiata]] che fece votare sul proprio potere. È il re **legislatore e sacerdote**: gli si attribuiscono il calendario di dodici mesi, i collegi dei pontefici, dei flamini, delle vestali e dei salii e il tempio di Giano, chiuso in tempo di pace. Le norme sacre «di Numa» saranno ripubblicate, secondo la leggenda, da Gaio Papirio.",
+      "pagine": [
+        237,
+        240
+      ]
+    },
+    {
+      "id": "tullo-ostilio",
+      "nome": "Tullo Ostilio",
+      "tipo": "persona",
+      "breve": "Terzo re (672–641 a.C. per la tradizione): il re guerriero di Alba Longa e della Curia Hostilia.",
+      "definizione": "Terzo re di Roma nella tradizione (**672–641 a.C.**; altri manuali 673–641). È il re **guerriero**: dopo il duello tra Orazi e Curiazi distrugge Alba Longa e ne trasferisce gli abitanti a Roma; costruisce la **Curia Hostilia**, sede del [[senato]], che da lui prende il nome. Nel processo all'Orazio superstite, che aveva ucciso la sorella, la tradizione colloca il primo appello al popolo ([[provocatio-ad-populum|provocatio]]). Come per gli altri re, il racconto è leggendario, ma conserva il ricordo dell'espansione di Roma nel Lazio.",
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "anco-marcio",
+      "nome": "Anco Marcio",
+      "tipo": "persona",
+      "breve": "Quarto re (640–617 a.C. per la tradizione): ius fetiale, ponte Sublicio, Ostia e le saline.",
+      "definizione": "Quarto re di Roma nella tradizione (**640–617 a.C.**), nipote di [[numa-pompilio|Numa Pompilio]] e ultimo della fase latino-sabina. Secondo Livio introduce lo *ius fetiale*, il rito con cui i sacerdoti feziali chiedevano riparazione e dichiaravano guerra; estende la città all'Aventino e al Gianicolo, costruisce il ponte Sublicio sul Tevere e fonda **Ostia**, presso le saline alla foce del fiume. Le sue imprese spiegano, nel racconto tradizionale, l'apertura di Roma verso il mare e il controllo della via del sale.",
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "tarquinio-prisco",
+      "nome": "Tarquinio Prisco",
+      "tipo": "persona",
+      "breve": "Quinto re e primo re etrusco (616–579 a.C. per la tradizione): +100 senatori, Circo Massimo, tempio capitolino.",
+      "definizione": "Quinto re di Roma nella tradizione (**616–579 a.C.**) e **primo re di origine etrusca**: veniva da Tarquinia ed era figlio del corinzio Demarato. Aggiunge **cento senatori**, i *patres minorum gentium*, raddoppia le centurie dei cavalieri (da cui i *sex suffragia* dell'ordinamento serviano), avvia la bonifica del Foro, il Circo Massimo e il tempio di Giove Capitolino. Con lui comincia la fase etrusca della monarchia, che fa di Roma una città monumentale. Gli succede [[servio-tullio|Servio Tullio]].",
+      "pagine": [
+        237,
+        243
+      ]
+    },
+    {
+      "id": "tarquinio-il-superbo",
+      "nome": "Tarquinio il Superbo",
+      "tipo": "persona",
+      "breve": "Settimo e ultimo re (534–509 a.C. per la tradizione): il tiranno cacciato dopo la violenza a Lucrezia.",
+      "definizione": "Ultimo re di Roma nella tradizione (**534–509 a.C.**), figlio o nipote di [[tarquinio-prisco|Tarquinio Prisco]]. Prende il trono facendo uccidere [[servio-tullio|Servio Tullio]] e governa da **tiranno**, senza consultare il [[senato]]; completa il tempio di Giove Capitolino e la Cloaca Massima. La violenza del figlio Sesto contro Lucrezia provoca la rivolta guidata da [[lucio-giunio-bruto|Lucio Giunio Bruto]] e la [[fine-della-monarchia|cacciata dei re]] (509 a.C.). La sua figura diventa il modello negativo del re: da allora a Roma l'accusa di aspirare al regno è la più grave.",
+      "pagine": [
+        237,
+        247
+      ]
+    },
+    {
+      "id": "lucio-giunio-bruto",
+      "nome": "Lucio Giunio Bruto",
+      "tipo": "persona",
+      "breve": "Capo della rivolta del 509 a.C. contro i Tarquini e, per la tradizione, primo console con Collatino.",
+      "definizione": "Secondo la tradizione guidò nel **509 a.C.** la rivolta che cacciò [[tarquinio-il-superbo|Tarquinio il Superbo]], dopo la violenza di Sesto Tarquinio contro Lucrezia; fu con Lucio Tarquinio Collatino il primo [[console]], eletto (per Livio) nei comizi centuriati, e completò il [[senato]] fino a trecento membri con i *conscripti*. Non va confuso con **Marco Giunio Bruto**, giurista del II secolo a.C. della triade dei fondatori dello *ius civile* ([[giunio-bruto]]), né con il Bruto cesaricida del I secolo a.C.",
+      "pagine": [
+        247,
+        247
+      ]
+    },
+    {
+      "id": "dionigi-di-alicarnasso",
+      "nome": "Dionigi di Alicarnasso",
+      "tipo": "persona",
+      "breve": "Retore e storico greco a Roma in età augustea: Antichità romane, libri I–IV sull'età regia.",
+      "definizione": "Retore e storico greco vissuto a Roma in **età augustea**, autore delle ***Antichità romane***, una storia di Roma dalle origini alla prima guerra punica, di cui ci restano i primi dieci libri e parte dell'undicesimo. Ai re dedica i **libri I–IV**, con molti particolari istituzionali: per l'ordinamento serviano (IV 16–21) dà il censo in mine (la quinta classe a 12 mine e mezza), colloca i *fabri* con la seconda classe e i suonatori con la quarta, riferisce le diverse cifre di Fabio Pittore e Vennonio sulle tribù rustiche. Con [[livio|Livio]] e [[cicerone|Cicerone]] è una delle tre fonti principali sull'[[eta-regia|età regia]].",
+      "pagine": [
+        236,
+        245
+      ]
+    },
+    {
+      "id": "varrone",
+      "nome": "Varrone",
+      "tipo": "persona",
+      "breve": "Marco Terenzio Varrone (116–27 a.C.), erudito: fissò al 753 a.C. la fondazione di Roma; etimologie delle istituzioni.",
+      "definizione": "Marco Terenzio Varrone (**116–27 a.C.**), il più grande erudito della Roma repubblicana, autore tra l'altro del *De lingua Latina* e delle *Antiquitates*. A lui si deve la data della fondazione di Roma più usata, il **753 a.C.** (la cronologia «varroniana»), e molte notizie sulle istituzioni più antiche: riferiva che i nomi delle tre [[tribu-gentilizie|tribù gentilizie]] erano etruschi e che ogni tribù forniva mille fanti alla legione primitiva. È una fonte antiquaria preziosa, ma lontana di secoli dai fatti che descrive.",
+      "pagine": [
+        236,
+        239
+      ]
+    },
+    {
+      "id": "annalisti",
+      "nome": "Annalisti",
+      "tipo": "gruppo",
+      "breve": "I primi storici di Roma (da Fabio Pittore, fine III sec. a.C.): narrano anno per anno, fonti di Livio e Dionigi.",
+      "definizione": "I primi storici romani, che raccontavano la storia della città **anno per anno**, a partire da [[fabio-pittore|Fabio Pittore]] (fine III sec. a.C., in greco) e poi, in latino, da autori come Calpurnio Pisone, citato da Livio per le varianti sulla prima secessione e sul numero dei tribuni. Lavoravano su liste di magistrati, archivi sacerdotali, memorie delle famiglie e tradizioni orali. [[livio|Livio]] e [[dionigi-di-alicarnasso|Dionigi]] dipendono da loro: per l'età regia tra i fatti e la prima narrazione scritta passano tre o quattro secoli.",
+      "pagine": [
+        236,
+        236
+      ]
+    },
+    {
+      "id": "fabio-pittore",
+      "nome": "Fabio Pittore",
+      "tipo": "persona",
+      "breve": "Quinto Fabio Pittore, il primo storico romano (fine III sec. a.C.), che scriveva in greco.",
+      "definizione": "Quinto Fabio Pittore, senatore della fine del **III secolo a.C.**, è considerato il primo storico di Roma: scrisse in greco una storia della città dalle origini ai suoi tempi, capostipite degli [[annalisti]]. Livio lo cita per il numero dei cittadini del primo censo di [[servio-tullio|Servio Tullio]] (80.000 atti alle armi); secondo [[dionigi-di-alicarnasso|Dionigi]] contava 26 tribù rustiche serviane (30 tribù con le urbane). La sua opera, perduta, è all'origine della tradizione sull'età regia.",
+      "pagine": [
+        236,
+        245
+      ]
+    },
+    {
+      "id": "lapis-niger",
+      "nome": "Lapis niger",
+      "tipo": "fonte",
+      "breve": "Pietra nera del Foro (scoperta nel 1899) che copre un cippo del VI sec. a.C. con la parola recei (= regi).",
+      "definizione": "Pavimentazione di marmo nero nel Foro romano, presso il Comizio, che i Romani della tarda Repubblica consideravano luogo sacro e inviolabile. Sotto di essa Giacomo Boni scoprì nel **1899** un cippo con un'**iscrizione latina arcaica** del **VI secolo a.C.**, una delle più antiche conosciute, scritta in andamento alterno (bustrofedico): contiene una prescrizione sacrale e la parola ***recei***, cioè *regi*, «al re». È discusso se si tratti del re o di un re sacerdote, ma è comunque una delle rare testimonianze dirette dell'[[eta-regia|età regia]].",
+      "pagine": [
+        236,
+        238
+      ]
+    },
+    {
+      "id": "tribu-gentilizie",
+      "nome": "Tribù gentilizie",
+      "tipo": "gruppo",
+      "alias": [
+        "Ramnes, Tities, Luceres",
+        "tribù romulee"
+      ],
+      "breve": "Le tre tribù attribuite a Romolo (Ramnes, Tities, Luceres), fondate sulla stirpe: 10 curie ciascuna.",
+      "definizione": "Le tre tribù più antiche, attribuite a [[romolo|Romolo]]: ***Ramnes***, ***Tities*** e ***Luceres***. Livio spiega i primi due nomi con Romolo e Tito Tazio e ignora l'origine del terzo; [[varrone|Varrone]] li considerava etruschi. Si dicono gentilizie perché si fondano sull'appartenenza personale e familiare, non sul territorio. Ognuna comprende **10 [[curie]]** e fornisce mille fanti e una centuria di cavalieri: 3.000 fanti e 300 cavalieri in tutto. Lo schema regolare è forse una sistemazione posteriore; le tribù sono superate dalle [[tribu-territoriali|tribù territoriali]] di Servio Tullio.",
+      "pagine": [
+        239,
+        239
+      ]
+    },
+    {
+      "id": "curie",
+      "nome": "Curie",
+      "tipo": "gruppo",
+      "latino": "curiae",
+      "breve": "Le 30 suddivisioni del popolo (10 per tribù): unità religiose, militari e di voto dei comizi curiati.",
+      "definizione": "Le **30 curie** sono le suddivisioni delle tre [[tribu-gentilizie|tribù gentilizie]], dieci per tribù. Ognuna è un gruppo di famiglie con culti comuni, un capo (il ***curio***; sopra tutti il *curio maximus*) e un luogo di riunione; è insieme unità religiosa, unità militare per la leva e **unità di voto** nei [[comizi-curiati|comizi curiati]]. Livio racconta che Romolo diede loro nomi di donne sabine. L'etimologia è incerta (una proposta è *co-viria*, «riunione di uomini»). Nella tarda Repubblica le curie sono rappresentate da trenta littori.",
+      "pagine": [
+        239,
+        241
+      ]
+    },
+    {
+      "id": "rex",
+      "nome": "Rex",
+      "tipo": "organo",
+      "alias": [
+        "re"
+      ],
+      "breve": "Il re dell'età arcaica: comando militare, funzioni religiose (auspici), giurisdizione; scelto, non ereditario.",
+      "definizione": "Il ***rex*** è il vertice della comunità nell'[[eta-regia|età regia]]. Ha potere **militare** (comanda l'esercito), **religioso** (è il primo sacerdote e prende gli [[auspicia]]) e **giudiziario**. Non è ereditario: alla morte del re si apre l'[[interregnum]], l'*interrex* propone il successore, i [[comizi-curiati|comizi curiati]] lo approvano, i *patres* danno l'*auctoritas*, segue l'[[inauguratio]] e la [[lex-curiata-de-imperio|lex curiata]]. Con la Repubblica l'[[imperium]] passa ai consoli e le funzioni religiose al [[rex-sacrorum|rex sacrorum]]; le insegne (littori, fasci, *sella curulis*) ai magistrati.",
+      "pagine": [
+        240,
+        241
+      ]
+    },
+    {
+      "id": "auspicia",
+      "nome": "Auspicia",
+      "tipo": "concetto",
+      "breve": "I segni (soprattutto il volo degli uccelli) con cui si interroga la volontà degli dèi prima di ogni atto pubblico.",
+      "definizione": "Gli ***auspicia*** (da *avis*, «uccello», e *specere*, «osservare») sono la consultazione della volontà degli dèi attraverso segni, soprattutto il volo degli uccelli, prima di ogni atto pubblico importante. In età regia li prende il [[rex]]; alla sua morte «tornano ai *patres*» (*auspicia ad patres redeunt*) e si apre l'[[interregnum]]. Nella Repubblica li prendono i magistrati superiori prima di convocare un'assemblea o dare battaglia; il diritto di prenderli resta a lungo un privilegio dei [[patrizi]], ed è uno dei motivi addotti contro l'accesso dei plebei al consolato.",
+      "pagine": [
+        240,
+        241
+      ]
+    },
+    {
+      "id": "interregnum",
+      "nome": "Interregnum",
+      "tipo": "istituto",
+      "alias": [
+        "interrex",
+        "interreges"
+      ],
+      "breve": "Periodo tra due re: i senatori, come interreges per 5 giorni a turno, tengono gli auspici e propongono il successore.",
+      "definizione": "Alla morte del [[rex]] gli auspici tornano ai *patres* e si apre l'***interregnum***: secondo Livio (I 17) i senatori, divisi in decurie, governano a turno come ***interrex*** per **cinque giorni** ciascuno; l'*interrex* propone il nuovo re, che i [[comizi-curiati|comizi curiati]] approvano e i [[patres]] confermano con l'[[auctoritas]]. Cicerone vi vede un modo per non lasciare mai la città senza capo e per non affidare a nessuno il potere troppo a lungo. Nella Repubblica l'istituto resta: se mancano entrambi i consoli, un *interrex* convoca i comizi per eleggerli.",
+      "pagine": [
+        240,
+        240
+      ]
+    },
+    {
+      "id": "inauguratio",
+      "nome": "Inauguratio",
+      "tipo": "procedura",
+      "breve": "Cerimonia in cui un augure chiede a Giove un segno favorevole al nuovo re (o a certi sacerdoti).",
+      "definizione": "Rito con cui un **augure**, sulla rocca del Campidoglio, chiedeva a Giove un segno favorevole per chi era stato scelto come re: solo dopo un responso positivo degli [[auspicia]] il nuovo [[rex]] poteva esercitare le sue funzioni sacre. Livio descrive l'inaugurazione di [[numa-pompilio|Numa Pompilio]], con l'augure che, velato il capo, osserva il cielo e attende il segno. Viene dopo l'approvazione dei [[comizi-curiati|comizi curiati]] e prima della [[lex-curiata-de-imperio|lex curiata de imperio]]. Nella Repubblica l'inaugurazione si conserva per il *rex sacrorum* e per alcuni sacerdoti.",
+      "pagine": [
+        240,
+        241
+      ]
+    },
+    {
+      "id": "patres",
+      "nome": "Patres",
+      "tipo": "gruppo",
+      "alias": [
+        "patres conscripti"
+      ],
+      "breve": "I capi delle famiglie più importanti che formano il senato: 100 sotto Romolo; poi patres conscripti.",
+      "definizione": "I ***patres*** sono i capi delle famiglie più importanti che compongono il [[senato]] dell'età regia: secondo Livio [[romolo|Romolo]] ne scelse **cento** e i loro discendenti furono detti [[patrizi]]; [[tarquinio-prisco|Tarquinio Prisco]] ne aggiunse cento (*patres minorum gentium*); all'inizio della Repubblica [[lucio-giunio-bruto|Bruto]] portò il senato a **trecento** con i *conscripti*, da cui la formula ***patres conscripti***. Durante l'[[interregnum]] custodiscono gli auspici ed esprimono l'*interrex*; con la loro [[auctoritas]] confermano le decisioni del popolo.",
+      "pagine": [
+        241,
+        248
+      ]
+    },
+    {
+      "id": "rex-sacrorum",
+      "nome": "Rex sacrorum",
+      "tipo": "organo",
+      "breve": "Sacerdote della Repubblica che conserva il titolo di re e i suoi riti, senza alcun potere politico.",
+      "definizione": "Dopo la cacciata dei re (509 a.C.) le funzioni religiose del [[rex]] vengono affidate a un sacerdote, il ***rex sacrorum*** («re dei riti»), che conserva il titolo regio per non interrompere i sacrifici che spettavano al re, ma non ha **alcun potere politico** e non può ricoprire magistrature. Nella gerarchia dei sacerdoti ha il primo posto d'onore, ma la vera guida del culto pubblico passa al [[pontefice-massimo|pontefice massimo]] e al collegio dei [[pontefici]]. È uno dei segni della continuità tra monarchia e Repubblica.",
+      "pagine": [
+        238,
+        247
+      ]
+    },
+    {
+      "id": "ordinamento-centuriato",
+      "nome": "Ordinamento centuriato (riforma serviana)",
+      "tipo": "istituto",
+      "alias": [
+        "riforma serviana",
+        "costituzione serviana"
+      ],
+      "breve": "La divisione dei cittadini in classi di censo e 193 centurie, base dell'esercito e dei comizi centuriati.",
+      "definizione": "L'ordinamento che la tradizione attribuisce a [[servio-tullio|Servio Tullio]]: con il [[census|censo]] i cittadini sono distribuiti in **cinque [[classi-di-censo|classi]]** secondo il patrimonio (100.000, 75.000, 50.000, 25.000, 11.000 assi in Livio), ciascuna divisa in [[centuria|centurie]] di [[iuniores-e-seniores|iuniores e seniores]]; fuori dalle classi stanno 18 centurie di [[equites|cavalieri]] e 5 centurie senza armi: **193** in tutto. È insieme un ordinamento **militare** (l'[[esercito-oplitico]]) e politico, perché le centurie sono le unità di voto dei [[comizi-centuriati|comizi centuriati]]. Per molti storici è il risultato di un'evoluzione tra VI e IV sec. a.C.",
+      "pagine": [
+        242,
+        245
+      ]
+    },
+    {
+      "id": "census",
+      "nome": "Censo (census)",
+      "tipo": "istituto",
+      "latino": "census",
+      "breve": "Censimento dei cittadini e dei loro patrimoni, attribuito a Servio Tullio; nella Repubblica compito dei censori.",
+      "definizione": "Il ***census*** è la registrazione dei cittadini, delle loro famiglie e dei loro **patrimoni**, dichiarati sotto giuramento; in base ad esso ciascuno è iscritto in una [[classi-di-censo|classe]] e in una tribù. La tradizione lo attribuisce a [[servio-tullio|Servio Tullio]], il cui primo censo avrebbe contato 80.000 cittadini atti alle armi (Livio da [[fabio-pittore|Fabio Pittore]]). Dal **443 a.C.** se ne occupano i [[censore|censori]]. Le cifre in assi attribuite all'età serviana sono una traduzione posteriore, perché la moneta coniata a Roma è di fine IV–III sec. a.C.",
+      "pagine": [
+        242,
+        242
+      ]
+    },
+    {
+      "id": "classi-di-censo",
+      "nome": "Classi di censo (classi serviane)",
+      "tipo": "concetto",
+      "alias": [
+        "classi serviane",
+        "classis"
+      ],
+      "breve": "Le cinque classi in cui i cittadini sono divisi per patrimonio: decidono armamento e peso nel voto.",
+      "definizione": "Le **cinque classi** dell'[[ordinamento-centuriato|ordinamento centuriato]]. In Livio: I classe da **100.000 assi** (80 centurie, armatura completa di bronzo), II da **75.000** (20, scudo lungo e niente corazza), III da **50.000** (20, senza schinieri), IV da **25.000** (20, lancia e giavellotto), V da **11.000** (30, fionde e pietre); per Dionigi la quinta parte da 12 mine e mezza, cioè 12.500 assi. Sotto la quinta stanno i [[capite-censi|capite censi]]. In origine la sola *classis* era forse la fanteria oplitica, contrapposta agli *infra classem*.",
+      "pagine": [
+        242,
+        244
+      ]
+    },
+    {
+      "id": "centuria",
+      "nome": "Centuria",
+      "tipo": "istituto",
+      "latino": "centuria",
+      "breve": "Unità di leva e di voto dell'ordinamento serviano; il nome indica cento uomini, ma il numero reale variava.",
+      "definizione": "La **centuria** è insieme l'unità di **leva** militare e l'unità di **voto** dei [[comizi-centuriati|comizi centuriati]]. Il nome indica un reparto di cento uomini, ma nell'[[ordinamento-centuriato|ordinamento serviano]] le centurie non contengono necessariamente cento cittadini: le classi ricche hanno molte centurie con pochi membri, i poveri sono concentrati in poche centurie affollate (Cicerone: in una sola delle centurie inferiori più cittadini che in quasi tutta la prima classe). Ogni centuria ha un voto, deciso dalla maggioranza dei suoi membri: è il meccanismo che dà il potere ai ricchi.",
+      "pagine": [
+        242,
+        245
+      ]
+    },
+    {
+      "id": "iuniores-e-seniores",
+      "nome": "Iuniores e seniores",
+      "tipo": "concetto",
+      "breve": "In ogni classe metà centurie di giovani (17–46 anni, campo) e metà di anziani (oltre 46, difesa della città).",
+      "definizione": "Nell'[[ordinamento-centuriato|ordinamento centuriato]] ogni classe è divisa per età in due metà con lo **stesso numero di centurie**: gli ***iuniores***, dai 17 ai 46 anni secondo Gellio (che cita Tuberone), formano l'esercito da campo; i ***seniores***, oltre i 46 anni e fino ai 60 circa, difendono la città. Dionigi pone il passaggio dopo i 45 anni. Poiché gli anziani sono meno numerosi ma hanno tante centurie quante i giovani, il loro voto pesa di più: il sistema premia, oltre alla ricchezza, l'età. Nella riforma del III sec. a.C. ogni tribù ha una centuria di iuniores e una di seniores della prima classe.",
+      "pagine": [
+        242,
+        245
+      ]
+    },
+    {
+      "id": "capite-censi",
+      "nome": "Capite censi (proletarii)",
+      "tipo": "gruppo",
+      "alias": [
+        "proletarii"
+      ],
+      "breve": "I nullatenenti censiti «per la sola testa»: una sola centuria, esente dal servizio militare.",
+      "definizione": "Sotto la quinta classe stanno i cittadini senza patrimonio, censiti soltanto per la loro persona (***capite censi***) e detti anche ***proletarii***, perché utili allo Stato solo per la prole (*proles*). Nell'[[ordinamento-centuriato|ordinamento serviano]] formano **una sola centuria**, esente dal servizio militare, che non era quasi mai chiamata a votare. [[cicerone|Cicerone]] chiama proletari quelli con non più di 1.500 assi e li contrappone agli *assidui*, i possidenti; osserva che una sola delle centurie inferiori, si pensa proprio questa, contava più cittadini di quasi tutta la prima classe.",
+      "pagine": [
+        243,
+        244
+      ]
+    },
+    {
+      "id": "esercito-oplitico",
+      "nome": "Esercito oplitico",
+      "tipo": "concetto",
+      "alias": [
+        "falange oplitica"
+      ],
+      "breve": "Fanteria pesante in file serrate (elmo, scudo, lancia): il modello militare dell'ordinamento centuriato.",
+      "definizione": "L'**oplita** è il fante pesante armato di elmo, scudo, schinieri, corazza e lancia, che combatte nella **falange**, uno schieramento compatto in più file: diffuso in Grecia e in Etruria tra VII e VI sec. a.C., arriva a Roma nella fase etrusca. L'[[ordinamento-centuriato|ordinamento centuriato]] ne è la traduzione politica: chi può pagarsi l'armatura completa (la prima classe) sta nelle prime file e vota per primo; i poveri combattono con armi leggere ai margini. Per molti storici all'origine c'era una sola *classis*, quella degli opliti, contrapposta agli *infra classem*.",
+      "pagine": [
+        242,
+        244
+      ]
+    },
+    {
+      "id": "centuria-praerogativa",
+      "nome": "Centuria praerogativa",
+      "tipo": "istituto",
+      "breve": "Centuria della prima classe estratta a sorte che vota per prima nei comizi centuriati riformati.",
+      "definizione": "Nei [[comizi-centuriati|comizi centuriati]] riformati del III sec. a.C. (dopo il 241 a.C.), quando la prima classe ha **70** centurie, due per ciascuna delle 35 tribù, il voto si apre con una centuria della prima classe **estratta a sorte**: la ***centuria praerogativa***. Il suo voto viene annunciato per primo e, avendo il valore di un presagio, orienta le centurie successive. Sostituisce il primato di voto che nell'ordinamento serviano spettava ai cavalieri. Data e particolari della riforma sono discussi; le notizie vengono soprattutto da Livio e Cicerone.",
+      "pagine": [
+        245,
+        245
+      ]
+    },
+    {
+      "id": "tribu-territoriali",
+      "nome": "Tribù territoriali",
+      "tipo": "istituto",
+      "alias": [
+        "tribù urbane",
+        "tribù rustiche"
+      ],
+      "breve": "Distretti in cui Servio Tullio divise città e campagna: 4 urbane e le rustiche, fino a 35 nel 241 a.C.",
+      "definizione": "Le tribù fondate sulla **residenza** e sulla proprietà fondiaria, che la tradizione attribuisce a [[servio-tullio|Servio Tullio]]: **4 urbane** (Palatina, Suburana, Esquilina, Collina) e le **rustiche**, di numero iniziale incerto (26 per Fabio Pittore, 31 per Vennonio, secondo Dionigi). Nel **495 a.C.** sono 21, nel **387** 25, nel **241 a.C.** arrivano a **35** con la Quirina e la Velina, e non cresceranno più. Sostituiscono le [[tribu-gentilizie|tribù gentilizie]] fondate sulla stirpe; vi si fanno censo e leva e sono le unità di voto dei [[comizi-tributi|comizi tributi]] e dei [[concilia-plebis]].",
+      "pagine": [
+        245,
+        246
+      ]
+    },
+    {
+      "id": "fine-della-monarchia",
+      "nome": "Cacciata dei re (509 a.C.)",
+      "tipo": "evento",
+      "breve": "509 a.C. secondo la tradizione: dopo la violenza a Lucrezia, Bruto caccia i Tarquini; nascono i consoli.",
+      "definizione": "Secondo la tradizione nel **509 a.C.** la violenza di Sesto, figlio di [[tarquinio-il-superbo|Tarquinio il Superbo]], contro Lucrezia provoca la rivolta guidata da [[lucio-giunio-bruto|Lucio Giunio Bruto]], che caccia il re e la sua famiglia; i primi [[console|consoli]] sono Bruto e Collatino. La Repubblica divide i poteri del re: l'[[imperium]] a due consoli annuali, il culto al [[rex-sacrorum|rex sacrorum]] e ai pontefici; il senato sale a 300. Molti storici pensano a un passaggio più graduale, con l'intervento del re etrusco Porsenna e magistrati detti all'inizio *praetores*.",
+      "pagine": [
+        247,
+        247
+      ]
+    },
+    {
+      "id": "conflitto-degli-ordini",
+      "nome": "Conflitto degli ordini",
+      "tipo": "evento",
+      "alias": [
+        "lotta patrizio-plebea"
+      ],
+      "breve": "La lotta tra patrizi e plebei (494–287 a.C. per la tradizione) per debiti, terra, leggi scritte e cariche.",
+      "definizione": "Il **conflitto degli ordini** (o lotta patrizio-plebea) è lo scontro tra [[patrizi]] e [[plebe]] che la tradizione colloca tra la prima [[secessione-della-plebe|secessione]] (**494 a.C.**) e la [[lex-hortensia]] (**287 a.C.**). La plebe chiede la fine dell'asservimento per debiti ([[nexum]]), la distribuzione dell'[[ager-publicus|ager publicus]], leggi scritte ([[xii-tavole]]) e l'accesso alle cariche. Le tappe: tribuni (494), XII Tavole (451–450), [[lex-canuleia]] (445), [[leges-liciniae-sextiae]] (367), [[plebiscito-ogulnio]] (300), lex Hortensia (287). L'esito non è una democrazia ma la [[nobilitas]] patrizio-plebea.",
+      "pagine": [
+        248,
+        250
+      ]
+    },
+    {
+      "id": "secessione-della-plebe",
+      "nome": "Secessione della plebe",
+      "tipo": "evento",
+      "alias": [
+        "secessione",
+        "secessio plebis"
+      ],
+      "breve": "Ritiro in massa della plebe dalla città: 494 (Monte Sacro o Aventino), 449, 287 a.C. (Gianicolo).",
+      "definizione": "La **secessione** è l'abbandono della città da parte della plebe, che rifiuta così di servire nell'esercito: una forma di lotta che costringe i patrizi a trattare. La prima, nel **494 a.C.**, porta i plebei sul **Monte Sacro**, oltre l'Aniene (per Pisone sull'Aventino), e si chiude con l'apologo di [[menenio-agrippa|Menenio Agrippa]] e la creazione dei [[tribuno-della-plebe|tribuni della plebe]]. La seconda, nel **449 a.C.**, è contro i decemviri e porta alle [[lex-valeria-horatia|leges Valeriae Horatiae]]; l'ultima, sul **Gianicolo**, si conclude con la [[lex-hortensia]] del **287 a.C.**",
+      "pagine": [
+        248,
+        250
+      ]
+    },
+    {
+      "id": "menenio-agrippa",
+      "nome": "Menenio Agrippa",
+      "tipo": "persona",
+      "breve": "Mandato dal senato alla plebe in secessione (494 a.C.): l'apologo delle membra e dello stomaco.",
+      "definizione": "Agrippa Menenio Lanato, console nel 503 a.C. secondo la tradizione, fu mandato dal senato a trattare con la plebe ritirata sul Monte Sacro durante la prima [[secessione-della-plebe|secessione]] (**494 a.C.**). Livio gli attribuisce l'**apologo delle membra e dello stomaco**: le membra, ribellatesi allo stomaco che sembrava godere senza lavorare, smisero di nutrirlo e finirono per indebolirsi esse stesse; così patrizi e plebei hanno bisogno gli uni degli altri. L'accordo che seguì creò i [[tribuno-della-plebe|tribuni della plebe]].",
+      "pagine": [
+        248,
+        248
+      ]
+    },
+    {
+      "id": "lex-sacrata",
+      "nome": "Lex sacrata",
+      "tipo": "norma",
+      "breve": "Giuramento della plebe (494 a.C.): chi fa violenza a un tribuno è sacer, uccidibile senza colpa.",
+      "definizione": "Con una ***lex sacrata*** la plebe, al tempo della prima [[secessione-della-plebe|secessione]], giurò collettivamente che chiunque avesse fatto violenza a un [[tribuno-della-plebe|tribuno della plebe]] sarebbe stato ***sacer***: consacrato agli dèi, poteva essere ucciso da chiunque senza colpa, e i suoi beni andavano al tempio di Cerere. Non è una legge votata dal popolo ma un vincolo giurato della sola plebe: da esso nasce la [[sacrosanctitas]] dei tribuni, che fu poi riconosciuta da tutta la città con le [[lex-valeria-horatia|leges Valeriae Horatiae]] del 449 a.C.",
+      "pagine": [
+        249,
+        249
+      ]
+    },
+    {
+      "id": "ius-auxilii",
+      "nome": "Ius auxilii",
+      "tipo": "concetto",
+      "alias": [
+        "auxilium"
+      ],
+      "breve": "Potere del tribuno di soccorrere il singolo plebeo contro l'atto di un magistrato.",
+      "definizione": "Lo ***ius auxilii*** (o *auxilium*) è il primo potere del [[tribuno-della-plebe|tribuno della plebe]]: portare aiuto al singolo plebeo minacciato da un magistrato, interponendosi tra il magistrato e il cittadino. Funziona grazie alla [[sacrosanctitas]]: nessuno può toccare il tribuno. Per renderlo effettivo la casa del tribuno resta aperta giorno e notte e il tribuno non può pernottare fuori da Roma; il potere vale solo in città. Accanto all'*auxilium* il tribuno ha l'[[intercessio]], il veto, che col tempo si estende agli atti dei magistrati, alle proposte di legge e alle deliberazioni del senato.",
+      "pagine": [
+        249,
+        249
+      ]
+    },
+    {
+      "id": "edili-della-plebe",
+      "nome": "Edili della plebe",
+      "tipo": "magistratura",
+      "breve": "Due magistrati plebei creati con i tribuni (494 a.C.): custodi del tempio di Cerere e dell'archivio plebeo.",
+      "definizione": "Secondo la tradizione, insieme ai [[tribuno-della-plebe|tribuni]] nacquero due **edili della plebe** (*aediles plebis*), custodi del tempio di **Cerere** sull'Aventino, che era il santuario e l'archivio della plebe; al tempio andavano anche i beni di chi violava la [[lex-sacrata|lex sacrata]]. Erano eletti dai [[concilia-plebis]]. Dal 367 a.C. a essi si affiancano gli [[edile-curule|edili curuli]], e le due edilità finiscono per avere compiti simili: cura della città, dei mercati e dei giochi.",
+      "pagine": [
+        249,
+        249
+      ]
+    },
+    {
+      "id": "lex-publilia-voleronis",
+      "nome": "Lex Publilia Voleronis",
+      "tipo": "norma",
+      "alias": [
+        "lex Publilia (471 a.C.)"
+      ],
+      "breve": "471 a.C.: su proposta del tribuno Publilio Volerone i magistrati plebei sono eletti per tribù.",
+      "definizione": "Nel **471 a.C.** il tribuno **Publilio Volerone** propose che i magistrati della plebe fossero eletti nell'assemblea organizzata **per tribù**: prima, secondo Dionigi, l'elezione avveniva per curie, dove i patrizi potevano influire con il voto dei loro clienti. Secondo l'annalista Pisone, citato da Livio, in quell'anno il numero dei [[tribuno-della-plebe|tribuni]] passò da due a cinque. È la tappa che dà forma ai [[concilia-plebis]] per tribù, base dei futuri plebisciti.",
+      "pagine": [
+        249,
+        250
+      ]
+    },
+    {
+      "id": "tribuni-militari-con-potesta-consolare",
+      "nome": "Tribuni militari con potestà consolare",
+      "tipo": "magistratura",
+      "latino": "tribuni militum consulari potestate",
+      "breve": "Collegio che dal 444 al 367 a.C. sostituisce in alcuni anni i consoli; aperto anche ai plebei.",
+      "definizione": "Dal **444 a.C.**, un anno dopo la [[lex-canuleia]], in alcuni anni il comando supremo non fu affidato a due consoli ma a un collegio di **tribuni militari con potestà consolare** (*tribuni militum consulari potestate*), in numero variabile, carica a cui potevano accedere anche i plebei. Si alternarono con i consoli fino alle [[leges-liciniae-sextiae]] del **367 a.C.**, che ristabilirono stabilmente il consolato aprendolo alla plebe. Le ragioni dell'istituto (esigenze militari o compromesso politico) sono discusse.",
+      "pagine": [
+        250,
+        250
+      ]
+    },
+    {
+      "id": "ager-publicus",
+      "nome": "Ager publicus",
+      "tipo": "istituto",
+      "breve": "La terra di proprietà del popolo romano, soprattutto quella conquistata: oggetto del conflitto tra patrizi e plebei.",
+      "definizione": "L'***ager publicus*** è il territorio di proprietà del popolo romano, in gran parte tolto ai nemici vinti. Poteva essere assegnato ai cittadini, dato in affitto o lasciato all'occupazione di chi lo coltivava, e di fatto i più potenti ne occupavano grandi estensioni. La sua distribuzione è una delle cause del [[conflitto-degli-ordini|conflitto degli ordini]]: secondo la tradizione le [[leges-liciniae-sextiae]] del 367 a.C. posero un limite all'occupazione. Il problema tornerà al centro della politica con i Gracchi, nel II sec. a.C.",
+      "pagine": [
+        248,
+        250
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "romolo",
+      "a": "tribu-gentilizie",
+      "tipo": "crea",
+      "etichetta": "istituisce per la tradizione le"
+    },
+    {
+      "da": "tribu-gentilizie",
+      "a": "curie",
+      "tipo": "parte-di",
+      "etichetta": "si dividono ciascuna in 10"
+    },
+    {
+      "da": "curie",
+      "a": "comizi-curiati",
+      "tipo": "parte-di",
+      "etichetta": "sono le unità di voto dei"
+    },
+    {
+      "da": "romolo",
+      "a": "patres",
+      "tipo": "crea",
+      "etichetta": "sceglie i cento"
+    },
+    {
+      "da": "patres",
+      "a": "senato",
+      "tipo": "parte-di",
+      "etichetta": "compongono il"
+    },
+    {
+      "da": "patres",
+      "a": "patrizi",
+      "tipo": "evolve-in",
+      "etichetta": "hanno per discendenti i"
+    },
+    {
+      "da": "interregnum",
+      "a": "rex",
+      "tipo": "crea",
+      "etichetta": "porta alla scelta del"
+    },
+    {
+      "da": "auspicia",
+      "a": "interregnum",
+      "tipo": "causa",
+      "etichetta": "tornando ai patres aprono l'"
+    },
+    {
+      "da": "inauguratio",
+      "a": "rex",
+      "tipo": "collegato",
+      "etichetta": "consacra il nuovo"
+    },
+    {
+      "da": "comizi-curiati",
+      "a": "lex-curiata-de-imperio",
+      "tipo": "crea",
+      "etichetta": "votano la"
+    },
+    {
+      "da": "lex-curiata-de-imperio",
+      "a": "imperium",
+      "tipo": "collegato",
+      "etichetta": "riconosce l'"
+    },
+    {
+      "da": "rex",
+      "a": "rex-sacrorum",
+      "tipo": "evolve-in",
+      "etichetta": "nelle funzioni religiose diventa il"
+    },
+    {
+      "da": "rex",
+      "a": "console",
+      "tipo": "evolve-in",
+      "etichetta": "nel comando passa a due"
+    },
+    {
+      "da": "servio-tullio",
+      "a": "ordinamento-centuriato",
+      "tipo": "crea",
+      "etichetta": "è indicato come autore dell'"
+    },
+    {
+      "da": "servio-tullio",
+      "a": "tribu-territoriali",
+      "tipo": "crea",
+      "etichetta": "divide il territorio nelle"
+    },
+    {
+      "da": "census",
+      "a": "classi-di-censo",
+      "tipo": "causa",
+      "etichetta": "distribuisce i cittadini nelle"
+    },
+    {
+      "da": "classi-di-censo",
+      "a": "centuria",
+      "tipo": "parte-di",
+      "etichetta": "si dividono in"
+    },
+    {
+      "da": "ordinamento-centuriato",
+      "a": "comizi-centuriati",
+      "tipo": "evolve-in",
+      "etichetta": "diventa l'assemblea dei"
+    },
+    {
+      "da": "esercito-oplitico",
+      "a": "ordinamento-centuriato",
+      "tipo": "influenza",
+      "etichetta": "dà il modello militare all'"
+    },
+    {
+      "da": "ordinamento-centuriato",
+      "a": "timocrazia",
+      "tipo": "esempio-di",
+      "etichetta": "applica il principio della"
+    },
+    {
+      "da": "capite-censi",
+      "a": "ordinamento-centuriato",
+      "tipo": "parte-di",
+      "etichetta": "formano l'ultima centuria dell'"
+    },
+    {
+      "da": "iuniores-e-seniores",
+      "a": "centuria",
+      "tipo": "parte-di",
+      "etichetta": "dividono per età le"
+    },
+    {
+      "da": "centuria-praerogativa",
+      "a": "comizi-centuriati",
+      "tipo": "parte-di",
+      "etichetta": "apre il voto nei"
+    },
+    {
+      "da": "tribu-territoriali",
+      "a": "tribu-gentilizie",
+      "tipo": "supera",
+      "etichetta": "sostituiscono, con la residenza, le"
+    },
+    {
+      "da": "tribu-territoriali",
+      "a": "comizi-tributi",
+      "tipo": "parte-di",
+      "etichetta": "sono le unità di voto dei"
+    },
+    {
+      "da": "tribu-territoriali",
+      "a": "concilia-plebis",
+      "tipo": "parte-di",
+      "etichetta": "sono le unità di voto dei"
+    },
+    {
+      "da": "dionigi-di-alicarnasso",
+      "a": "ordinamento-centuriato",
+      "tipo": "testimonia",
+      "etichetta": "descrive con cifre diverse da Livio l'"
+    },
+    {
+      "da": "livio",
+      "a": "eta-regia",
+      "tipo": "testimonia",
+      "etichetta": "narra nel libro I l'"
+    },
+    {
+      "da": "lapis-niger",
+      "a": "rex",
+      "tipo": "testimonia",
+      "etichetta": "attesta con «recei» il"
+    },
+    {
+      "da": "fabio-pittore",
+      "a": "annalisti",
+      "tipo": "parte-di",
+      "etichetta": "è il primo degli"
+    },
+    {
+      "da": "annalisti",
+      "a": "livio",
+      "tipo": "influenza",
+      "etichetta": "sono le fonti di"
+    },
+    {
+      "da": "tarquinio-il-superbo",
+      "a": "fine-della-monarchia",
+      "tipo": "causa",
+      "etichetta": "con la sua tirannide provoca la"
+    },
+    {
+      "da": "lucio-giunio-bruto",
+      "a": "fine-della-monarchia",
+      "tipo": "crea",
+      "etichetta": "guida la rivolta della"
+    },
+    {
+      "da": "secessione-della-plebe",
+      "a": "tribuno-della-plebe",
+      "tipo": "causa",
+      "etichetta": "porta alla creazione dei"
+    },
+    {
+      "da": "lex-sacrata",
+      "a": "sacrosanctitas",
+      "tipo": "crea",
+      "etichetta": "fonda la"
+    },
+    {
+      "da": "menenio-agrippa",
+      "a": "secessione-della-plebe",
+      "tipo": "collegato",
+      "etichetta": "tratta con la plebe durante la"
+    },
+    {
+      "da": "lex-publilia-voleronis",
+      "a": "concilia-plebis",
+      "tipo": "influenza",
+      "etichetta": "fa eleggere per tribù i magistrati dei"
+    },
+    {
+      "da": "tribuno-della-plebe",
+      "a": "ius-auxilii",
+      "tipo": "collegato",
+      "etichetta": "esercita lo"
+    },
+    {
+      "da": "conflitto-degli-ordini",
+      "a": "nobilitas",
+      "tipo": "evolve-in",
+      "etichetta": "si chiude con la formazione della"
+    },
+    {
+      "da": "conflitto-degli-ordini",
+      "a": "lex-hortensia",
+      "tipo": "collegato",
+      "etichetta": "si conclude con la"
+    },
+    {
+      "da": "tribuni-militari-con-potesta-consolare",
+      "a": "leges-liciniae-sextiae",
+      "tipo": "collegato",
+      "etichetta": "sono aboliti con le"
+    },
+    {
+      "da": "ager-publicus",
+      "a": "conflitto-degli-ordini",
+      "tipo": "causa",
+      "etichetta": "è una delle cause del"
+    },
+    {
+      "da": "edili-della-plebe",
+      "a": "tribuno-della-plebe",
+      "tipo": "collegato",
+      "etichetta": "nascono insieme ai"
+    },
+    {
+      "da": "numa-pompilio",
+      "a": "pontefici",
+      "tipo": "crea",
+      "etichetta": "istituisce per la tradizione i"
+    },
+    {
+      "da": "tarquinio-prisco",
+      "a": "senato",
+      "tipo": "influenza",
+      "etichetta": "aggiunge cento membri al"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-fondazione-di-roma",
+      "anno": -753,
+      "approssimato": true,
+      "data": "21 aprile 753 a.C. (data tradizionale)",
+      "titolo": "Fondazione di Roma",
+      "descrizione": "Data della fondazione fissata da Varrone e diventata convenzionale; l'archeologia attesta un abitato sul Palatino già nell'VIII sec. a.C.",
+      "tipo": "politica",
+      "concetti": [
+        "romolo",
+        "eta-regia",
+        "varrone"
+      ],
+      "pagine": [
+        236,
+        237
+      ]
+    },
+    {
+      "id": "ev-regno-di-romolo",
+      "anno": -753,
+      "annoFine": -716,
+      "approssimato": true,
+      "data": "753–716 a.C. (tradizione)",
+      "titolo": "Regno di Romolo",
+      "descrizione": "Tre tribù, trenta curie, senato di cento patres secondo la tradizione.",
+      "tipo": "politica",
+      "concetti": [
+        "romolo",
+        "tribu-gentilizie",
+        "curie",
+        "patres"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "ev-regno-di-numa-pompilio",
+      "anno": -715,
+      "annoFine": -673,
+      "approssimato": true,
+      "data": "715–673 a.C. (tradizione)",
+      "titolo": "Regno di Numa Pompilio",
+      "descrizione": "Il re dei culti: calendario, collegi sacerdotali, tempio di Giano.",
+      "tipo": "politica",
+      "concetti": [
+        "numa-pompilio"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "ev-regno-di-tullo-ostilio",
+      "anno": -672,
+      "annoFine": -641,
+      "approssimato": true,
+      "data": "672–641 a.C. (tradizione)",
+      "titolo": "Regno di Tullo Ostilio",
+      "descrizione": "Distruzione di Alba Longa e Curia Hostilia.",
+      "tipo": "politica",
+      "concetti": [
+        "tullo-ostilio"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "ev-regno-di-anco-marcio",
+      "anno": -640,
+      "annoFine": -617,
+      "approssimato": true,
+      "data": "640–617 a.C. (tradizione)",
+      "titolo": "Regno di Anco Marcio",
+      "descrizione": "Ius fetiale, ponte Sublicio, fondazione di Ostia.",
+      "tipo": "politica",
+      "concetti": [
+        "anco-marcio"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "ev-regno-di-tarquinio-prisco",
+      "anno": -616,
+      "annoFine": -579,
+      "approssimato": true,
+      "data": "616–579 a.C. (tradizione)",
+      "titolo": "Regno di Tarquinio Prisco",
+      "descrizione": "Primo re etrusco: cento nuovi senatori, Circo Massimo, tempio capitolino avviato.",
+      "tipo": "politica",
+      "concetti": [
+        "tarquinio-prisco"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "ev-regno-di-servio-tullio",
+      "anno": -578,
+      "annoFine": -535,
+      "approssimato": true,
+      "data": "578–535 a.C. (tradizione)",
+      "titolo": "Regno di Servio Tullio",
+      "descrizione": "Censo, classi e centurie, tribù territoriali: la riforma che la tradizione gli attribuisce.",
+      "tipo": "istituzione",
+      "concetti": [
+        "servio-tullio",
+        "ordinamento-centuriato",
+        "census",
+        "tribu-territoriali"
+      ],
+      "pagine": [
+        237,
+        245
+      ]
+    },
+    {
+      "id": "ev-regno-di-tarquinio-il-superbo",
+      "anno": -534,
+      "annoFine": -509,
+      "approssimato": true,
+      "data": "534–509 a.C. (tradizione)",
+      "titolo": "Regno di Tarquinio il Superbo",
+      "descrizione": "L'ultimo re, governa da tiranno senza il senato.",
+      "tipo": "politica",
+      "concetti": [
+        "tarquinio-il-superbo"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "ev-lapis-niger",
+      "anno": -575,
+      "annoFine": -550,
+      "approssimato": true,
+      "data": "VI sec. a.C. (circa 575–550 a.C.)",
+      "titolo": "Cippo del lapis niger",
+      "descrizione": "Iscrizione latina arcaica del Foro con la parola recei (= regi): testimonianza diretta di un re.",
+      "tipo": "altro",
+      "concetti": [
+        "lapis-niger",
+        "rex"
+      ],
+      "pagine": [
+        236,
+        236
+      ]
+    },
+    {
+      "id": "ev-fine-della-monarchia",
+      "anno": -509,
+      "approssimato": true,
+      "data": "509 a.C. (data tradizionale)",
+      "titolo": "Cacciata dei re e primi consoli",
+      "descrizione": "Bruto caccia Tarquinio il Superbo; primi consoli Bruto e Collatino.",
+      "tipo": "politica",
+      "concetti": [
+        "fine-della-monarchia",
+        "lucio-giunio-bruto",
+        "tarquinio-il-superbo",
+        "console"
+      ],
+      "pagine": [
+        247,
+        247
+      ]
+    },
+    {
+      "id": "ev-ventuno-tribu",
+      "anno": -495,
+      "data": "495 a.C.",
+      "titolo": "Le tribù sono 21",
+      "descrizione": "Livio registra 21 tribù: 4 urbane e 17 rustiche (16 gentilizie e la Clustumina).",
+      "tipo": "istituzione",
+      "concetti": [
+        "tribu-territoriali"
+      ],
+      "pagine": [
+        246,
+        246
+      ]
+    },
+    {
+      "id": "ev-secessione-della-plebe",
+      "anno": -494,
+      "data": "494 a.C.",
+      "titolo": "Prima secessione della plebe",
+      "descrizione": "La plebe si ritira sul Monte Sacro (o sull'Aventino); nascono i tribuni e gli edili della plebe.",
+      "tipo": "politica",
+      "concetti": [
+        "secessione-della-plebe",
+        "tribuno-della-plebe",
+        "menenio-agrippa",
+        "lex-sacrata"
+      ],
+      "pagine": [
+        248,
+        249
+      ]
+    },
+    {
+      "id": "ev-lex-publilia-voleronis",
+      "anno": -471,
+      "data": "471 a.C.",
+      "titolo": "Proposta di Publilio Volerone",
+      "descrizione": "I magistrati plebei sono eletti per tribù; per Pisone i tribuni passano da 2 a 5.",
+      "tipo": "legge",
+      "concetti": [
+        "lex-publilia-voleronis",
+        "concilia-plebis",
+        "tribuno-della-plebe"
+      ],
+      "pagine": [
+        249,
+        250
+      ]
+    },
+    {
+      "id": "ev-dieci-tribuni",
+      "anno": -457,
+      "data": "457 a.C.",
+      "titolo": "Dieci tribuni della plebe",
+      "descrizione": "Il collegio dei tribuni sale a dieci membri, numero che resterà stabile.",
+      "tipo": "istituzione",
+      "concetti": [
+        "tribuno-della-plebe"
+      ],
+      "pagine": [
+        249,
+        249
+      ]
+    },
+    {
+      "id": "ev-tribuni-militari-consolari",
+      "anno": -444,
+      "data": "444 a.C.",
+      "titolo": "Primi tribuni militari con potestà consolare",
+      "descrizione": "In alcuni anni il comando supremo va a un collegio aperto anche ai plebei (fino al 367).",
+      "tipo": "istituzione",
+      "concetti": [
+        "tribuni-militari-con-potesta-consolare"
+      ],
+      "pagine": [
+        250,
+        250
+      ]
+    },
+    {
+      "id": "ev-venticinque-tribu",
+      "anno": -387,
+      "data": "387 a.C.",
+      "titolo": "Le tribù sono 25",
+      "descrizione": "Quattro nuove tribù nel territorio di Veio.",
+      "tipo": "istituzione",
+      "concetti": [
+        "tribu-territoriali"
+      ],
+      "pagine": [
+        246,
+        246
+      ]
+    },
+    {
+      "id": "ev-primo-console-plebeo",
+      "anno": -366,
+      "data": "366 a.C.",
+      "titolo": "Primo console plebeo",
+      "descrizione": "Lucio Sestio Laterano, in applicazione delle leges Liciniae Sextiae.",
+      "tipo": "politica",
+      "concetti": [
+        "leges-liciniae-sextiae",
+        "plebe",
+        "console"
+      ],
+      "pagine": [
+        250,
+        250
+      ]
+    },
+    {
+      "id": "ev-conflitto-degli-ordini",
+      "anno": -494,
+      "annoFine": -287,
+      "data": "494–287 a.C.",
+      "titolo": "Conflitto degli ordini",
+      "descrizione": "Dalla prima secessione alla lex Hortensia: la plebe conquista per gradi la parità.",
+      "tipo": "politica",
+      "concetti": [
+        "conflitto-degli-ordini",
+        "patrizi",
+        "plebe"
+      ],
+      "pagine": [
+        248,
+        250
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Le origini: età regia e ordinamento della città",
+    "figli": [
+      {
+        "testo": "Fonti e sette re",
+        "concetto": "eta-regia",
+        "figli": [
+          {
+            "testo": "Livio I · Dionigi I–IV · Cicerone rep. II",
+            "concetto": "annalisti",
+            "nota": "tutte tarde: tradizione ≠ ricostruzione"
+          },
+          {
+            "testo": "Fase latino-sabina",
+            "figli": [
+              {
+                "testo": "Romolo · Numa",
+                "concetto": "romolo"
+              },
+              {
+                "testo": "Tullo Ostilio · Anco Marcio",
+                "concetto": "tullo-ostilio"
+              }
+            ]
+          },
+          {
+            "testo": "Fase etrusca",
+            "figli": [
+              {
+                "testo": "Tarquinio Prisco",
+                "concetto": "tarquinio-prisco"
+              },
+              {
+                "testo": "Servio Tullio",
+                "concetto": "servio-tullio"
+              },
+              {
+                "testo": "Tarquinio il Superbo",
+                "concetto": "tarquinio-il-superbo"
+              }
+            ]
+          },
+          {
+            "testo": "Lapis niger: «recei»",
+            "concetto": "lapis-niger",
+            "nota": "VI sec. a.C., scoperto nel 1899"
+          }
+        ]
+      },
+      {
+        "testo": "Ordinamento più antico",
+        "concetto": "tribu-gentilizie",
+        "figli": [
+          {
+            "testo": "3 tribù → 30 curie",
+            "concetto": "curie",
+            "nota": "Ramnes, Tities, Luceres"
+          },
+          {
+            "testo": "Rex: guerra, culto, giustizia",
+            "concetto": "rex",
+            "figli": [
+              {
+                "testo": "Interregnum: interrex 5 giorni",
+                "concetto": "interregnum"
+              },
+              {
+                "testo": "Inauguratio + lex curiata",
+                "concetto": "inauguratio"
+              }
+            ]
+          },
+          {
+            "testo": "Senato dei patres",
+            "concetto": "patres",
+            "nota": "100 → 200 → 300 (patres conscripti)"
+          },
+          {
+            "testo": "Comizi curiati",
+            "concetto": "comizi-curiati",
+            "nota": "poi solo atti formali: 30 littori"
+          }
+        ]
+      },
+      {
+        "testo": "Riforma serviana",
+        "concetto": "ordinamento-centuriato",
+        "figli": [
+          {
+            "testo": "Censo → 5 classi",
+            "concetto": "classi-di-censo",
+            "nota": "100.000 … 11.000 assi (Dionigi: 12.500)"
+          },
+          {
+            "testo": "193 centurie",
+            "concetto": "centuria",
+            "figli": [
+              {
+                "testo": "18 cavalieri",
+                "concetto": "equites"
+              },
+              {
+                "testo": "170 delle classi (80 la prima)"
+              },
+              {
+                "testo": "5 senza armi",
+                "concetto": "capite-censi"
+              }
+            ]
+          },
+          {
+            "testo": "Iuniores / seniores",
+            "concetto": "iuniores-e-seniores"
+          },
+          {
+            "testo": "Modello: falange oplitica",
+            "concetto": "esercito-oplitico"
+          }
+        ]
+      },
+      {
+        "testo": "Voto, tribù, Repubblica",
+        "concetto": "comizi-centuriati",
+        "figli": [
+          {
+            "testo": "Voto per classi: 98 > 97",
+            "nota": "ci si ferma alla maggioranza"
+          },
+          {
+            "testo": "Tribù territoriali: 4 urbane + rustiche",
+            "concetto": "tribu-territoriali",
+            "nota": "21 (495) → 25 (387) → 35 (241)"
+          },
+          {
+            "testo": "509 a.C.: cacciata dei re",
+            "concetto": "fine-della-monarchia",
+            "figli": [
+              {
+                "testo": "2 consoli annuali",
+                "concetto": "console"
+              },
+              {
+                "testo": "Rex sacrorum",
+                "concetto": "rex-sacrorum"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Patrizi e plebei",
+        "concetto": "conflitto-degli-ordini",
+        "figli": [
+          {
+            "testo": "494: secessione, tribuni",
+            "concetto": "secessione-della-plebe"
+          },
+          {
+            "testo": "Tribuni: auxilium, intercessio",
+            "concetto": "tribuno-della-plebe",
+            "nota": "sacrosanctitas da lex sacrata; 10 dal 457"
+          },
+          {
+            "testo": "Tappe 451 → 287 a.C.",
+            "concetto": "lex-hortensia",
+            "nota": "XII Tavole, Canuleia, Licinie Sestie, Ogulnio, Hortensia"
+          },
+          {
+            "testo": "Esito: nobilitas",
+            "concetto": "nobilitas"
+          }
+        ]
+      }
+    ]
+  },
+  "domande": [
+    {
+      "id": "u16-q001",
+      "tipo": "flashcard",
+      "lezione": "u16-l1",
+      "livello": "base",
+      "domanda": "Quali sono gli estremi cronologici tradizionali dell'età regia?",
+      "risposta": "Secondo la cronologia tradizionale l'età regia va dalla fondazione di Roma, il 21 aprile 753 a.C. (data fissata da Varrone), alla cacciata di Tarquinio il Superbo nel 509 a.C. Sono date convenzionali, costruite a posteriori.",
+      "concetti": [
+        "eta-regia"
+      ],
+      "pagine": [
+        236,
+        236
+      ]
+    },
+    {
+      "id": "u16-q002",
+      "tipo": "flashcard",
+      "lezione": "u16-l1",
+      "livello": "base",
+      "domanda": "Quali sono le tre fonti letterarie principali sull'età regia?",
+      "risposta": "Tito Livio, libro I dell'Ab urbe condita; Dionigi di Alicarnasso, libri I–IV delle Antichità romane; Cicerone, libro II del De re publica. Tutti scrivono nel I sec. a.C. e dipendono dagli annalisti.",
+      "concetti": [
+        "livio",
+        "dionigi-di-alicarnasso",
+        "cicerone"
+      ],
+      "pagine": [
+        236,
+        236
+      ]
+    },
+    {
+      "id": "u16-q003",
+      "tipo": "flashcard",
+      "lezione": "u16-l1",
+      "livello": "medio",
+      "domanda": "Perché le notizie sull'età regia vanno lette con prudenza?",
+      "risposta": "Perché sono state scritte tre o quattro secoli dopo i fatti, da autori che dipendevano dagli annalisti (da Fabio Pittore, fine III sec. a.C.); molti istituti formati per gradi sono attribuiti a un re fondatore e le date dei regni sono convenzionali (media di 35 anni per regno).",
+      "concetti": [
+        "annalisti",
+        "fabio-pittore"
+      ],
+      "pagine": [
+        236,
+        236
+      ]
+    },
+    {
+      "id": "u16-q004",
+      "tipo": "flashcard",
+      "lezione": "u16-l1",
+      "livello": "base",
+      "domanda": "Elenca i sette re di Roma nell'ordine tradizionale.",
+      "risposta": "Romolo, Numa Pompilio, Tullo Ostilio, Anco Marcio (fase latino-sabina); Tarquinio Prisco, Servio Tullio, Tarquinio il Superbo (fase etrusca).",
+      "concetti": [
+        "romolo",
+        "numa-pompilio",
+        "tullo-ostilio",
+        "anco-marcio",
+        "tarquinio-prisco",
+        "servio-tullio",
+        "tarquinio-il-superbo"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "u16-q005",
+      "tipo": "flashcard",
+      "lezione": "u16-l1",
+      "livello": "medio",
+      "domanda": "Che cos'è il lapis niger e perché interessa lo storico dell'età regia?",
+      "risposta": "È la pietra nera del Foro sotto cui Giacomo Boni scoprì nel 1899 un cippo con un'iscrizione latina arcaica del VI sec. a.C.; vi si legge recei, cioè regi, «al re»: una delle rare testimonianze dirette dell'esistenza di un re.",
+      "concetti": [
+        "lapis-niger"
+      ],
+      "pagine": [
+        236,
+        236
+      ]
+    },
+    {
+      "id": "u16-q006",
+      "tipo": "flashcard",
+      "lezione": "u16-l1",
+      "livello": "medio",
+      "domanda": "Quali istituzioni della monarchia sopravvivono nella Repubblica?",
+      "risposta": "Il senato (portato a 300 membri), i comizi curiati (lex curiata e atti sacrali), l'interregnum, il rex sacrorum (erede delle funzioni religiose del re) e l'imperium, passato ai consoli diviso tra due e limitato a un anno.",
+      "concetti": [
+        "senato",
+        "comizi-curiati",
+        "interregnum",
+        "rex-sacrorum",
+        "imperium"
+      ],
+      "pagine": [
+        238,
+        238
+      ]
+    },
+    {
+      "id": "u16-q007",
+      "tipo": "multipla",
+      "lezione": "u16-l1",
+      "livello": "base",
+      "domanda": "A quale re la tradizione attribuisce il calendario e i principali collegi sacerdotali?",
+      "opzioni": [
+        "Romolo",
+        "Numa Pompilio",
+        "Anco Marcio",
+        "Tarquinio Prisco"
+      ],
+      "corretta": 1,
+      "spiegazione": "Numa Pompilio, sabino di Cures, è il re legislatore e sacerdote: calendario di 12 mesi, pontefici, flamini, vestali, salii, tempio di Giano.",
+      "concetti": [
+        "numa-pompilio"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "u16-q008",
+      "tipo": "multipla",
+      "lezione": "u16-l1",
+      "livello": "medio",
+      "domanda": "Quale di queste opere NON è attribuita dalla tradizione a Tarquinio Prisco?",
+      "opzioni": [
+        "Il Circo Massimo",
+        "L'aggiunta di cento senatori",
+        "La fondazione di Ostia",
+        "L'avvio del tempio di Giove Capitolino"
+      ],
+      "corretta": 2,
+      "spiegazione": "Ostia è attribuita ad Anco Marcio, insieme al ponte Sublicio e alle saline.",
+      "concetti": [
+        "tarquinio-prisco",
+        "anco-marcio"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "u16-q009",
+      "tipo": "multipla",
+      "lezione": "u16-l1",
+      "livello": "medio",
+      "domanda": "In quali libri Dionigi di Alicarnasso tratta l'età regia?",
+      "opzioni": [
+        "Libri I–IV delle Antichità romane",
+        "Libro I dell'Ab urbe condita",
+        "Libro II del De re publica",
+        "Libri I–V delle Storie"
+      ],
+      "corretta": 0,
+      "spiegazione": "Dionigi dedica ai re i libri I–IV delle Antichità romane; il libro I dell'Ab urbe condita è di Livio, il II del De re publica di Cicerone.",
+      "concetti": [
+        "dionigi-di-alicarnasso"
+      ],
+      "pagine": [
+        236,
+        236
+      ]
+    },
+    {
+      "id": "u16-q010",
+      "tipo": "verofalso",
+      "lezione": "u16-l1",
+      "livello": "base",
+      "affermazione": "Tarquinio Prisco, Servio Tullio e Tarquinio il Superbo appartengono alla fase «etrusca» della monarchia.",
+      "vero": true,
+      "spiegazione": "Esatto: i primi quattro re sono latini o sabini, gli ultimi tre legati all'Etruria.",
+      "concetti": [
+        "tarquinio-prisco",
+        "servio-tullio",
+        "tarquinio-il-superbo"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "u16-q011",
+      "tipo": "verofalso",
+      "lezione": "u16-l1",
+      "livello": "medio",
+      "affermazione": "Le date dei regni dei sette re sono state ricavate da documenti contemporanei e sono quindi sicure.",
+      "vero": false,
+      "spiegazione": "Falso: sono convenzionali e costruite a posteriori; non esistono racconti contemporanei e sette regni in circa 245 anni danno una durata media improbabile.",
+      "concetti": [
+        "eta-regia"
+      ],
+      "pagine": [
+        236,
+        236
+      ]
+    },
+    {
+      "id": "u16-q012",
+      "tipo": "verofalso",
+      "lezione": "u16-l1",
+      "livello": "medio",
+      "affermazione": "Secondo la tradizione Tullo Ostilio distrusse Alba Longa e costruì la Curia Hostilia.",
+      "vero": true,
+      "spiegazione": "Esatto: è il re guerriero; dopo il duello tra Orazi e Curiazi distrugge Alba Longa e dà il nome alla curia sede del senato.",
+      "concetti": [
+        "tullo-ostilio"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "u16-q013",
+      "tipo": "completa",
+      "lezione": "u16-l1",
+      "livello": "base",
+      "testo": "La fondazione tradizionale di Roma è fissata al 21 aprile {{753|753 a.C.}} a.C.; l'ultimo re, Tarquinio il {{Superbo}}, viene cacciato nel {{509|509 a.C.}} a.C.",
+      "concetti": [
+        "eta-regia",
+        "tarquinio-il-superbo"
+      ],
+      "pagine": [
+        236,
+        237
+      ]
+    },
+    {
+      "id": "u16-q014",
+      "tipo": "completa",
+      "lezione": "u16-l1",
+      "livello": "medio",
+      "testo": "Il primo storico di Roma, capostipite degli annalisti, è {{Fabio Pittore|Quinto Fabio Pittore}}, vissuto alla fine del {{III}} secolo a.C.",
+      "concetti": [
+        "fabio-pittore",
+        "annalisti"
+      ],
+      "pagine": [
+        236,
+        236
+      ]
+    },
+    {
+      "id": "u16-q015",
+      "tipo": "aperta",
+      "lezione": "u16-l1",
+      "livello": "medio",
+      "domanda": "Che cosa sappiamo dell'età regia e come lo sappiamo?",
+      "traccia": "L'**età regia** va, per la cronologia **tradizionale**, dal **753 a.C.** (fondazione, 21 aprile, data di Varrone) al **509 a.C.** (cacciata di Tarquinio il Superbo). Le fonti sono tarde: **Livio** (libro I), **Dionigi di Alicarnasso** (libri I–IV), **Cicerone** (*De re publica* II), che dipendono dagli **annalisti**, a partire da **Fabio Pittore** (fine III sec. a.C.). Bisogna quindi distinguere **tradizione** e **ricostruzione**: molti istituti formati per gradi sono attribuiti a un re fondatore e le date dei regni sono convenzionali.\n\nLa tradizione conta **sette re**: Romolo, Numa Pompilio, Tullo Ostilio, Anco Marcio (fase latino-sabina), Tarquinio Prisco, Servio Tullio, Tarquinio il Superbo (fase etrusca). A Romolo si attribuiscono tribù, curie e senato, a Numa i culti, a Servio censo e centurie. L'**archeologia** conferma i dati di fondo (Palatino nell'VIII sec. a.C., città nel VII sec. a.C., presenza etrusca nel VI sec. a.C.) e il **lapis niger** conserva un'iscrizione del VI sec. a.C. con *recei*, «al re». Della monarchia restano nella Repubblica senato, comizi curiati, interregnum e rex sacrorum.",
+      "punti": [
+        {
+          "testo": "Date tradizionali 753–509 a.C.",
+          "chiavi": [
+            "753",
+            "509"
+          ]
+        },
+        {
+          "testo": "Fonti: Livio, Dionigi, Cicerone",
+          "chiavi": [
+            "livio",
+            "dionigi",
+            "cicerone"
+          ]
+        },
+        {
+          "testo": "Dipendenza dagli annalisti e distinzione tradizione/ricostruzione",
+          "chiavi": [
+            "annalist",
+            "pittore",
+            "tradizion",
+            "ricostru"
+          ]
+        },
+        {
+          "testo": "I sette re e le due fasi",
+          "chiavi": [
+            "sette",
+            "romolo",
+            "servio",
+            "etrusc"
+          ]
+        },
+        {
+          "testo": "Riscontri: archeologia e lapis niger",
+          "chiavi": [
+            "archeolog",
+            "lapis",
+            "recei"
+          ]
+        }
+      ],
+      "concetti": [
+        "eta-regia",
+        "livio",
+        "dionigi-di-alicarnasso",
+        "annalisti",
+        "lapis-niger"
+      ],
+      "pagine": [
+        236,
+        238
+      ]
+    },
+    {
+      "id": "u16-q016",
+      "tipo": "ordina",
+      "lezione": "u16-l1",
+      "livello": "base",
+      "consegna": "Metti in ordine i sette re di Roma secondo la tradizione.",
+      "elementi": [
+        "Romolo",
+        "Numa Pompilio",
+        "Tullo Ostilio",
+        "Anco Marcio",
+        "Tarquinio Prisco",
+        "Servio Tullio",
+        "Tarquinio il Superbo"
+      ],
+      "spiegazione": "753–716, 715–673, 672–641, 640–617, 616–579, 578–535, 534–509 a.C. (date convenzionali).",
+      "concetti": [
+        "romolo",
+        "numa-pompilio",
+        "tullo-ostilio",
+        "anco-marcio",
+        "tarquinio-prisco",
+        "servio-tullio",
+        "tarquinio-il-superbo"
+      ],
+      "pagine": [
+        237,
+        237
+      ]
+    },
+    {
+      "id": "u16-q017",
+      "tipo": "flashcard",
+      "lezione": "u16-l2",
+      "livello": "base",
+      "domanda": "Quali sono le tre tribù gentilizie attribuite a Romolo?",
+      "risposta": "Ramnes (o Ramnenses), Tities (o Titienses) e Luceres. Livio spiega i primi due nomi con Romolo e Tito Tazio, ignora l'origine del terzo; Varrone li considerava nomi etruschi.",
+      "concetti": [
+        "tribu-gentilizie"
+      ],
+      "pagine": [
+        239,
+        239
+      ]
+    },
+    {
+      "id": "u16-q018",
+      "tipo": "flashcard",
+      "lezione": "u16-l2",
+      "livello": "base",
+      "domanda": "Quante sono le curie e come sono distribuite?",
+      "risposta": "Sono 30: dieci per ciascuna delle tre tribù gentilizie. Ogni curia è un gruppo di famiglie con culti comuni e un capo (curio), unità religiosa, militare e di voto nei comizi curiati.",
+      "concetti": [
+        "curie"
+      ],
+      "pagine": [
+        239,
+        239
+      ]
+    },
+    {
+      "id": "u16-q019",
+      "tipo": "flashcard",
+      "lezione": "u16-l2",
+      "livello": "medio",
+      "domanda": "Quali sono i poteri del rex?",
+      "risposta": "Militare (comanda l'esercito), religioso (è il primo sacerdote e prende gli auspici) e giudiziario (decide le controversie e punisce i crimini gravi). Non è ereditario: viene scelto.",
+      "concetti": [
+        "rex",
+        "auspicia"
+      ],
+      "pagine": [
+        240,
+        240
+      ]
+    },
+    {
+      "id": "u16-q020",
+      "tipo": "flashcard",
+      "lezione": "u16-l2",
+      "livello": "medio",
+      "domanda": "Come funziona l'interregnum alla morte del re?",
+      "risposta": "Gli auspici tornano ai patres; i senatori, divisi in decurie, governano a turno come interrex per cinque giorni ciascuno; l'interrex propone il nuovo re, che il popolo approva nei comizi curiati e i patres confermano con l'auctoritas.",
+      "concetti": [
+        "interregnum",
+        "patres"
+      ],
+      "pagine": [
+        240,
+        240
+      ]
+    },
+    {
+      "id": "u16-q021",
+      "tipo": "flashcard",
+      "lezione": "u16-l2",
+      "livello": "medio",
+      "domanda": "Come cresce il numero dei senatori secondo Livio?",
+      "risposta": "Romolo sceglie 100 patres; Tarquinio Prisco ne aggiunge 100 (patres minorum gentium); all'inizio della Repubblica Bruto porta il senato a 300 con i conscripti, da cui la formula patres conscripti.",
+      "concetti": [
+        "senato",
+        "patres"
+      ],
+      "pagine": [
+        241,
+        241
+      ]
+    },
+    {
+      "id": "u16-q022",
+      "tipo": "flashcard",
+      "lezione": "u16-l2",
+      "livello": "medio",
+      "domanda": "Quali funzioni conservano i comizi curiati dopo l'ordinamento centuriato?",
+      "risposta": "Perdono le funzioni politiche ma restano per gli atti formali e sacrali: votano la lex curiata de imperio e assistono all'adrogatio e al testamento calatis comitiis; alla fine della Repubblica le 30 curie sono rappresentate da 30 littori.",
+      "concetti": [
+        "comizi-curiati",
+        "lex-curiata-de-imperio",
+        "adrogatio"
+      ],
+      "pagine": [
+        241,
+        241
+      ]
+    },
+    {
+      "id": "u16-q023",
+      "tipo": "multipla",
+      "lezione": "u16-l2",
+      "livello": "medio",
+      "domanda": "Quanto dura, secondo Livio, il turno di ciascun interrex?",
+      "opzioni": [
+        "Un giorno",
+        "Cinque giorni",
+        "Un mese",
+        "Un anno"
+      ],
+      "corretta": 1,
+      "spiegazione": "Livio (I 17): ciascun senatore tiene il potere come interrex per cinque giorni.",
+      "concetti": [
+        "interregnum"
+      ],
+      "pagine": [
+        240,
+        240
+      ]
+    },
+    {
+      "id": "u16-q024",
+      "tipo": "multipla",
+      "lezione": "u16-l2",
+      "livello": "medio",
+      "domanda": "Che cos'è l'inauguratio?",
+      "opzioni": [
+        "La legge con cui i curiati conferiscono l'imperium",
+        "Il rito in cui un augure chiede a Giove un segno favorevole al nuovo re",
+        "La proposta del nome del re fatta dall'interrex",
+        "L'ingresso dei conscripti in senato"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'inauguratio è il rito augurale; la legge sul potere è la lex curiata de imperio.",
+      "concetti": [
+        "inauguratio"
+      ],
+      "pagine": [
+        240,
+        240
+      ]
+    },
+    {
+      "id": "u16-q025",
+      "tipo": "multipla",
+      "lezione": "u16-l2",
+      "livello": "base",
+      "domanda": "Quanti fanti forniva ciascuna tribù gentilizia secondo Varrone?",
+      "opzioni": [
+        "Cento",
+        "Trecento",
+        "Mille",
+        "Tremila"
+      ],
+      "corretta": 2,
+      "spiegazione": "Mille per tribù: la legione primitiva conta così 3.000 fanti; i cavalieri erano 300 (tre centurie).",
+      "concetti": [
+        "tribu-gentilizie",
+        "varrone"
+      ],
+      "pagine": [
+        239,
+        239
+      ]
+    },
+    {
+      "id": "u16-q026",
+      "tipo": "multipla",
+      "lezione": "u16-l2",
+      "livello": "avanzato",
+      "domanda": "Chi erano i patres minorum gentium?",
+      "opzioni": [
+        "I cento senatori aggiunti da Tarquinio Prisco",
+        "I senatori plebei ammessi dal plebiscito Ovinio",
+        "I capi delle curie",
+        "I senatori aggiunti da Bruto nel 509 a.C."
+      ],
+      "corretta": 0,
+      "spiegazione": "Sono i cento senatori aggiunti da Tarquinio Prisco; quelli aggiunti da Bruto sono i conscripti.",
+      "concetti": [
+        "patres",
+        "tarquinio-prisco"
+      ],
+      "pagine": [
+        241,
+        241
+      ]
+    },
+    {
+      "id": "u16-q027",
+      "tipo": "verofalso",
+      "lezione": "u16-l2",
+      "livello": "base",
+      "affermazione": "La monarchia romana era ereditaria: ogni re succedeva al proprio padre.",
+      "vero": false,
+      "spiegazione": "Falso: il re era scelto (interregnum, approvazione dei curiati, auctoritas dei patres); nessuno dei sette re succede direttamente al padre.",
+      "concetti": [
+        "rex"
+      ],
+      "pagine": [
+        240,
+        240
+      ]
+    },
+    {
+      "id": "u16-q028",
+      "tipo": "verofalso",
+      "lezione": "u16-l2",
+      "livello": "medio",
+      "affermazione": "Le tribù gentilizie si fondavano sul luogo di residenza dei cittadini.",
+      "vero": false,
+      "spiegazione": "Falso: si fondavano sull'appartenenza personale e familiare; il criterio della residenza è quello delle tribù territoriali di Servio Tullio.",
+      "concetti": [
+        "tribu-gentilizie",
+        "tribu-territoriali"
+      ],
+      "pagine": [
+        239,
+        239
+      ]
+    },
+    {
+      "id": "u16-q029",
+      "tipo": "verofalso",
+      "lezione": "u16-l2",
+      "livello": "medio",
+      "affermazione": "L'interregnum sopravvive nella Repubblica come mezzo per eleggere i consoli quando mancano entrambi.",
+      "vero": true,
+      "spiegazione": "Esatto: un interrex, dopo l'altro, finché uno di loro convoca i comizi per eleggere i consoli.",
+      "concetti": [
+        "interregnum"
+      ],
+      "pagine": [
+        240,
+        240
+      ]
+    },
+    {
+      "id": "u16-q030",
+      "tipo": "completa",
+      "lezione": "u16-l2",
+      "livello": "base",
+      "testo": "Alla morte del re «gli auspici tornano ai {{patres}}»: in latino *auspicia ad patres {{redeunt}}*.",
+      "concetti": [
+        "auspicia",
+        "interregnum"
+      ],
+      "pagine": [
+        240,
+        240
+      ]
+    },
+    {
+      "id": "u16-q031",
+      "tipo": "completa",
+      "lezione": "u16-l2",
+      "livello": "medio",
+      "testo": "All'inizio della Repubblica il senato sale a {{300|trecento}} membri; i nuovi senatori sono detti {{conscripti}}, da cui la formula *patres conscripti*.",
+      "concetti": [
+        "senato",
+        "patres"
+      ],
+      "pagine": [
+        241,
+        241
+      ]
+    },
+    {
+      "id": "u16-q032",
+      "tipo": "aperta",
+      "lezione": "u16-l2",
+      "livello": "medio",
+      "domanda": "Come era organizzata la comunità romana nell'età regia?",
+      "traccia": "La tradizione attribuisce a **Romolo** la divisione del popolo in **tre tribù gentilizie** (*Ramnes, Tities, Luceres*), fondate sulla stirpe; ciascuna comprende **10 curie**, per un totale di **30**, unità religiose, militari e di voto; ogni tribù fornisce mille fanti e una centuria di cavalieri (3.000 + 300). Lo schema regolare è forse una sistemazione posteriore.\n\nAl vertice sta il **rex**, con potere militare, religioso (**auspicia**) e giudiziario; la monarchia **non è ereditaria**. Alla morte del re gli auspici tornano ai **patres** e si apre l'**interregnum**: un **interrex** per cinque giorni a turno propone il successore, che i **comizi curiati** approvano e i patres confermano con l'**auctoritas**; seguono l'**inauguratio** dell'augure e la **lex curiata de imperio**.\n\nIl **senato** dei patres (100 con Romolo, +100 con Tarquinio Prisco, 300 all'inizio della Repubblica, *patres conscripti*) consiglia il re. I **comizi curiati** votano per curie; con l'ordinamento centuriato si riducono ad atti formali (30 littori).",
+      "punti": [
+        {
+          "testo": "Tre tribù gentilizie e 30 curie",
+          "chiavi": [
+            "ramnes",
+            "tities",
+            "luceres",
+            "curie",
+            "30"
+          ]
+        },
+        {
+          "testo": "Rex: poteri militari, religiosi, giudiziari; non ereditario",
+          "chiavi": [
+            "rex",
+            "auspic",
+            "ereditar"
+          ]
+        },
+        {
+          "testo": "Interregnum e interrex di cinque giorni",
+          "chiavi": [
+            "interregnum",
+            "interrex",
+            "cinque"
+          ]
+        },
+        {
+          "testo": "Approvazione dei curiati, auctoritas, inauguratio, lex curiata",
+          "chiavi": [
+            "curiat",
+            "auctoritas",
+            "inaugura",
+            "lex curiata"
+          ]
+        },
+        {
+          "testo": "Senato dei patres: 100 → 300",
+          "chiavi": [
+            "senato",
+            "patres",
+            "300",
+            "conscripti"
+          ]
+        }
+      ],
+      "concetti": [
+        "tribu-gentilizie",
+        "curie",
+        "rex",
+        "interregnum",
+        "senato",
+        "comizi-curiati"
+      ],
+      "pagine": [
+        239,
+        241
+      ]
+    },
+    {
+      "id": "u16-q033",
+      "tipo": "multipla",
+      "lezione": "u16-l2",
+      "livello": "medio",
+      "domanda": "Dove si riunivano i comizi curiati?",
+      "opzioni": [
+        "Nel Campo Marzio, fuori dal pomerio",
+        "Nel Comizio, davanti alla curia",
+        "Sul Monte Sacro",
+        "Sull'Aventino, presso il tempio di Cerere"
+      ],
+      "corretta": 1,
+      "spiegazione": "I curiati si riuniscono nel Comizio; i centuriati, popolo in armi, nel Campo Marzio; Monte Sacro e Aventino sono i luoghi della secessione e della plebe.",
+      "concetti": [
+        "comizi-curiati"
+      ],
+      "pagine": [
+        241,
+        241
+      ]
+    },
+    {
+      "id": "u16-q034",
+      "tipo": "flashcard",
+      "lezione": "u16-l3",
+      "livello": "base",
+      "domanda": "Quali sono il censo minimo e il numero di centurie della prima classe serviana?",
+      "risposta": "Almeno 100.000 assi e 80 centurie, 40 di iuniores e 40 di seniores; vi sono aggiunte due centurie di fabri senza armi.",
+      "concetti": [
+        "classi-di-censo"
+      ],
+      "pagine": [
+        243,
+        243
+      ]
+    },
+    {
+      "id": "u16-q035",
+      "tipo": "flashcard",
+      "lezione": "u16-l3",
+      "livello": "medio",
+      "domanda": "Com'era armata la prima classe secondo Livio?",
+      "risposta": "Armatura completa di bronzo: elmo (galea), scudo rotondo (clipeus), schinieri (ocreae), corazza (lorica); come armi d'offesa lancia (hasta) e spada (gladius).",
+      "concetti": [
+        "classi-di-censo",
+        "esercito-oplitico"
+      ],
+      "pagine": [
+        243,
+        243
+      ]
+    },
+    {
+      "id": "u16-q036",
+      "tipo": "flashcard",
+      "lezione": "u16-l3",
+      "livello": "medio",
+      "domanda": "Come cambia l'armamento scendendo dalla seconda alla quinta classe?",
+      "risposta": "II: scudo lungo (scutum) invece del clipeus e niente corazza; III: come la II ma senza schinieri; IV: solo lancia e giavellotto (verutum); V: fionde e pietre.",
+      "concetti": [
+        "classi-di-censo"
+      ],
+      "pagine": [
+        243,
+        243
+      ]
+    },
+    {
+      "id": "u16-q037",
+      "tipo": "flashcard",
+      "lezione": "u16-l3",
+      "livello": "base",
+      "domanda": "Come si arriva al totale di 193 centurie?",
+      "risposta": "18 centurie di cavalieri + 170 delle cinque classi (80 + 20 + 20 + 20 + 30) + 5 senza armi (2 di fabri, 2 di suonatori, 1 di capite censi) = 193.",
+      "concetti": [
+        "ordinamento-centuriato",
+        "centuria"
+      ],
+      "pagine": [
+        243,
+        243
+      ]
+    },
+    {
+      "id": "u16-q038",
+      "tipo": "flashcard",
+      "lezione": "u16-l3",
+      "livello": "medio",
+      "domanda": "Chi sono iuniores e seniores e perché il loro rapporto favorisce gli anziani?",
+      "risposta": "Iuniores: dai 17 ai 46 anni, esercito da campo; seniores: oltre i 46, difesa della città. Hanno lo stesso numero di centurie, ma gli anziani sono meno numerosi: il loro voto pesa di più.",
+      "concetti": [
+        "iuniores-e-seniores"
+      ],
+      "pagine": [
+        242,
+        242
+      ]
+    },
+    {
+      "id": "u16-q039",
+      "tipo": "flashcard",
+      "lezione": "u16-l3",
+      "livello": "avanzato",
+      "domanda": "In che cosa divergono Livio e Dionigi sull'ordinamento serviano?",
+      "risposta": "Censo della quinta classe: 11.000 assi in Livio, 12 mine e mezza (12.500 assi) in Dionigi; fabri con la prima classe (Livio) o con la seconda (Dionigi); suonatori con la quinta o con la quarta; Dionigi dà alla quarta classe scudo, spada e lancia e alla quinta giavellotti e fionde. Il totale resta 193.",
+      "concetti": [
+        "dionigi-di-alicarnasso",
+        "classi-di-censo"
+      ],
+      "pagine": [
+        244,
+        244
+      ]
+    },
+    {
+      "id": "u16-q040",
+      "tipo": "multipla",
+      "lezione": "u16-l3",
+      "livello": "base",
+      "domanda": "Qual è il censo minimo della quinta classe secondo Livio?",
+      "opzioni": [
+        "25.000 assi",
+        "12.500 assi",
+        "11.000 assi",
+        "1.500 assi"
+      ],
+      "corretta": 2,
+      "spiegazione": "11.000 assi in Livio; 12.500 è la cifra di Dionigi (12 mine e mezza); 1.500 è la soglia dei proletarii in Cicerone.",
+      "concetti": [
+        "classi-di-censo"
+      ],
+      "pagine": [
+        243,
+        243
+      ]
+    },
+    {
+      "id": "u16-q041",
+      "tipo": "multipla",
+      "lezione": "u16-l3",
+      "livello": "medio",
+      "domanda": "Che cosa sono i sex suffragia?",
+      "opzioni": [
+        "Le sei centurie senza armi",
+        "Le sei centurie equestri più antiche, con i nomi delle tribù romulee",
+        "I sei voti di maggioranza nei comizi tributi",
+        "Le sei classi di censo"
+      ],
+      "corretta": 1,
+      "spiegazione": "Sono le sei centurie di cavalieri che conservano i nomi di Tities, Ramnes e Luceres; le altre dodici furono create da Servio.",
+      "concetti": [
+        "equites"
+      ],
+      "pagine": [
+        243,
+        243
+      ]
+    },
+    {
+      "id": "u16-q042",
+      "tipo": "multipla",
+      "lezione": "u16-l3",
+      "livello": "avanzato",
+      "domanda": "Perché Cicerone conta 89 centurie tra cavalieri, prima classe e fabri?",
+      "opzioni": [
+        "Perché assegna alla prima classe 70 centurie, secondo l'ordinamento riformato",
+        "Perché esclude i cavalieri dal conto",
+        "Perché segue le cifre di Dionigi",
+        "Perché i fabri hanno 18 centurie"
+      ],
+      "corretta": 0,
+      "spiegazione": "18 + 70 + 1 = 89: la prima classe di 70 centurie è quella dell'ordinamento riformato nel III sec. a.C.",
+      "concetti": [
+        "cicerone",
+        "ordinamento-centuriato"
+      ],
+      "pagine": [
+        244,
+        244
+      ]
+    },
+    {
+      "id": "u16-q043",
+      "tipo": "verofalso",
+      "lezione": "u16-l3",
+      "livello": "medio",
+      "affermazione": "Le cifre in assi del censo serviano risalgono certamente al VI secolo a.C.",
+      "vero": false,
+      "spiegazione": "Falso: a Roma la moneta coniata compare tra la fine del IV e il III sec. a.C.; le cifre sono una traduzione posteriore di valutazioni più antiche.",
+      "concetti": [
+        "census"
+      ],
+      "pagine": [
+        242,
+        242
+      ]
+    },
+    {
+      "id": "u16-q044",
+      "tipo": "verofalso",
+      "lezione": "u16-l3",
+      "livello": "base",
+      "affermazione": "I capite censi formavano una sola centuria, esente dal servizio militare.",
+      "vero": true,
+      "spiegazione": "Esatto: i nullatenenti, censiti per la sola testa, detti anche proletarii.",
+      "concetti": [
+        "capite-censi"
+      ],
+      "pagine": [
+        243,
+        243
+      ]
+    },
+    {
+      "id": "u16-q045",
+      "tipo": "verofalso",
+      "lezione": "u16-l3",
+      "livello": "medio",
+      "affermazione": "Nel sistema serviano ogni centuria conteneva esattamente cento cittadini.",
+      "vero": false,
+      "spiegazione": "Falso: il nome indica cento uomini, ma le centurie dei ricchi avevano pochi membri e quella dei poveri moltissimi.",
+      "concetti": [
+        "centuria"
+      ],
+      "pagine": [
+        242,
+        242
+      ]
+    },
+    {
+      "id": "u16-q046",
+      "tipo": "completa",
+      "lezione": "u16-l3",
+      "livello": "base",
+      "testo": "La prima classe ha {{80}} centurie, le classi seconda, terza e quarta {{20}} ciascuna, la quinta {{30}}: in tutto 170.",
+      "concetti": [
+        "classi-di-censo"
+      ],
+      "pagine": [
+        243,
+        243
+      ]
+    },
+    {
+      "id": "u16-q047",
+      "tipo": "completa",
+      "lezione": "u16-l3",
+      "livello": "medio",
+      "testo": "Le centurie dei cavalieri sono {{18|diciotto}}; le centurie senza armi sono {{5|cinque}}; il totale delle centurie è {{193}}.",
+      "concetti": [
+        "equites",
+        "ordinamento-centuriato"
+      ],
+      "pagine": [
+        243,
+        244
+      ]
+    },
+    {
+      "id": "u16-q048",
+      "tipo": "aperta",
+      "lezione": "u16-l3",
+      "livello": "medio",
+      "domanda": "Mi descriva l'ordinamento centuriato attribuito a Servio Tullio: classi, centurie, armamento.",
+      "traccia": "La tradizione attribuisce a **Servio Tullio** il **censo**: ogni cittadino dichiara il patrimonio ed è iscritto in una **classe**. Il principio è **timocratico**: la ricchezza decide l'armamento e il peso nel voto. Ogni classe è divisa in **centurie**, unità di leva e di voto, per metà di **iuniores** (17–46 anni) e per metà di **seniores**.\n\nIn Livio: **I classe** 100.000 assi, **80** centurie, armatura completa di bronzo (galea, clipeus, ocreae, lorica, hasta, gladius); **II** 75.000, 20, scutum e niente corazza; **III** 50.000, 20, senza schinieri; **IV** 25.000, 20, lancia e giavellotto; **V** 11.000, 30, fionde e pietre. Si aggiungono **18 centurie di cavalieri** e **5 senza armi** (2 di fabri, 2 di suonatori, 1 di **capite censi**): **193** in tutto.\n\nDionigi diverge (quinta classe a **12.500 assi**, diversa collocazione di fabri e suonatori); Cicerone descrive la prima classe di 70 centurie dell'ordinamento riformato. È un ordinamento modellato sulla **falange oplitica**; per molti storici è il risultato di un'evoluzione tra VI e IV sec. a.C.",
+      "punti": [
+        {
+          "testo": "Censo e principio timocratico",
+          "chiavi": [
+            "censo",
+            "timocra",
+            "ricchezz"
+          ]
+        },
+        {
+          "testo": "Cinque classi con le soglie in assi",
+          "chiavi": [
+            "100.000",
+            "11.000",
+            "classi"
+          ]
+        },
+        {
+          "testo": "Armamento decrescente",
+          "chiavi": [
+            "bronzo",
+            "corazz",
+            "fionde",
+            "schinier"
+          ]
+        },
+        {
+          "testo": "193 centurie: 18 cavalieri, 170, 5 senza armi",
+          "chiavi": [
+            "193",
+            "18",
+            "170"
+          ]
+        },
+        {
+          "testo": "Iuniores e seniores",
+          "chiavi": [
+            "iuniores",
+            "seniores"
+          ]
+        },
+        {
+          "testo": "Divergenze (Dionigi 12.500) ed evoluzione oplitica",
+          "chiavi": [
+            "dionigi",
+            "12.500",
+            "oplit",
+            "evoluz"
+          ]
+        }
+      ],
+      "concetti": [
+        "ordinamento-centuriato",
+        "classi-di-censo",
+        "centuria",
+        "equites",
+        "servio-tullio"
+      ],
+      "pagine": [
+        242,
+        244
+      ]
+    },
+    {
+      "id": "u16-q049",
+      "tipo": "abbina",
+      "lezione": "u16-l3",
+      "livello": "medio",
+      "consegna": "Abbina ogni classe al suo censo minimo e armamento (Livio).",
+      "coppie": [
+        [
+          "Prima classe",
+          "100.000 assi: elmo, clipeus, schinieri, corazza, lancia e spada"
+        ],
+        [
+          "Seconda classe",
+          "75.000 assi: scutum, niente corazza"
+        ],
+        [
+          "Terza classe",
+          "50.000 assi: come la seconda, senza schinieri"
+        ],
+        [
+          "Quarta classe",
+          "25.000 assi: lancia e giavellotto"
+        ],
+        [
+          "Quinta classe",
+          "11.000 assi: fionde e pietre"
+        ]
+      ],
+      "concetti": [
+        "classi-di-censo"
+      ],
+      "pagine": [
+        243,
+        243
+      ]
+    },
+    {
+      "id": "u16-q050",
+      "tipo": "flashcard",
+      "lezione": "u16-l4",
+      "livello": "base",
+      "domanda": "Come si vota nei comizi centuriati?",
+      "risposta": "Ogni centuria ha un voto; si vota per classi in ordine di censo: prima cavalieri e prima classe (98 centurie, oltre la maggioranza di 97), poi le altre classi solo se serve; raggiunta la maggioranza il voto si interrompe.",
+      "concetti": [
+        "comizi-centuriati"
+      ],
+      "pagine": [
+        245,
+        245
+      ]
+    },
+    {
+      "id": "u16-q051",
+      "tipo": "flashcard",
+      "lezione": "u16-l4",
+      "livello": "medio",
+      "domanda": "Che cos'è la centuria praerogativa?",
+      "risposta": "Nei comizi centuriati riformati dopo il 241 a.C. è la centuria della prima classe estratta a sorte che vota per prima: il suo voto, annunciato subito, orienta gli altri.",
+      "concetti": [
+        "centuria-praerogativa"
+      ],
+      "pagine": [
+        245,
+        245
+      ]
+    },
+    {
+      "id": "u16-q052",
+      "tipo": "flashcard",
+      "lezione": "u16-l4",
+      "livello": "base",
+      "domanda": "Quali sono le quattro tribù urbane?",
+      "risposta": "Palatina, Suburana, Esquilina e Collina, dai quartieri abitati della città.",
+      "concetti": [
+        "tribu-territoriali"
+      ],
+      "pagine": [
+        245,
+        245
+      ]
+    },
+    {
+      "id": "u16-q053",
+      "tipo": "flashcard",
+      "lezione": "u16-l4",
+      "livello": "medio",
+      "domanda": "Come cresce il numero delle tribù territoriali?",
+      "risposta": "21 nel 495 a.C. (4 urbane e 17 rustiche), 25 nel 387 dopo la conquista di Veio, 35 nel 241 a.C. con la Quirina e la Velina; poi il numero non cresce più.",
+      "concetti": [
+        "tribu-territoriali"
+      ],
+      "pagine": [
+        246,
+        246
+      ]
+    },
+    {
+      "id": "u16-q054",
+      "tipo": "flashcard",
+      "lezione": "u16-l4",
+      "livello": "base",
+      "domanda": "Chi furono i primi consoli secondo la tradizione?",
+      "risposta": "Lucio Giunio Bruto e Lucio Tarquinio Collatino, nel 509 a.C., eletti secondo Livio nei comizi centuriati.",
+      "concetti": [
+        "lucio-giunio-bruto",
+        "console"
+      ],
+      "pagine": [
+        247,
+        247
+      ]
+    },
+    {
+      "id": "u16-q055",
+      "tipo": "flashcard",
+      "lezione": "u16-l4",
+      "livello": "medio",
+      "domanda": "Come si distribuiscono nella Repubblica i poteri del re?",
+      "risposta": "L'imperium passa a due consoli annuali e collegiali (con l'intercessio); le funzioni religiose al rex sacrorum e al pontefice massimo; il senato resta (300 membri); il popolo vota leggi ed elezioni nei comizi centuriati.",
+      "concetti": [
+        "imperium",
+        "console",
+        "rex-sacrorum",
+        "senato"
+      ],
+      "pagine": [
+        247,
+        247
+      ]
+    },
+    {
+      "id": "u16-q056",
+      "tipo": "multipla",
+      "lezione": "u16-l4",
+      "livello": "medio",
+      "domanda": "Quante centurie servono per la maggioranza nei comizi centuriati di 193 centurie?",
+      "opzioni": [
+        "89",
+        "97",
+        "98",
+        "170"
+      ],
+      "corretta": 1,
+      "spiegazione": "97 è la maggioranza; cavalieri e prima classe ne hanno 98, quindi bastano da soli.",
+      "concetti": [
+        "comizi-centuriati"
+      ],
+      "pagine": [
+        245,
+        245
+      ]
+    },
+    {
+      "id": "u16-q057",
+      "tipo": "multipla",
+      "lezione": "u16-l4",
+      "livello": "medio",
+      "domanda": "In quale anno le tribù arrivano a 35?",
+      "opzioni": [
+        "495 a.C.",
+        "387 a.C.",
+        "287 a.C.",
+        "241 a.C."
+      ],
+      "corretta": 3,
+      "spiegazione": "Nel 241 a.C., con la Quirina e la Velina; nel 495 erano 21, nel 387 25.",
+      "concetti": [
+        "tribu-territoriali"
+      ],
+      "pagine": [
+        246,
+        246
+      ]
+    },
+    {
+      "id": "u16-q058",
+      "tipo": "multipla",
+      "lezione": "u16-l4",
+      "livello": "medio",
+      "domanda": "Che cos'è il rex sacrorum?",
+      "opzioni": [
+        "Il magistrato che sostituisce i consoli in caso di crisi",
+        "Un sacerdote che conserva il titolo di re e i suoi riti senza potere politico",
+        "Il capo del collegio dei pontefici",
+        "Il re eletto dai comizi curiati durante l'interregno"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il rex sacrorum eredita le funzioni religiose del re, ma non ha potere politico; la guida del culto passa al pontefice massimo.",
+      "concetti": [
+        "rex-sacrorum"
+      ],
+      "pagine": [
+        247,
+        247
+      ]
+    },
+    {
+      "id": "u16-q059",
+      "tipo": "verofalso",
+      "lezione": "u16-l4",
+      "livello": "medio",
+      "affermazione": "Secondo Livio le tribù territoriali non avevano alcun rapporto con il numero e la distribuzione delle centurie.",
+      "vero": true,
+      "spiegazione": "Esatto: sono due ordinamenti distinti, uno per luogo e uno per censo (fino alla riforma del III sec. a.C.).",
+      "concetti": [
+        "tribu-territoriali",
+        "ordinamento-centuriato"
+      ],
+      "pagine": [
+        245,
+        245
+      ]
+    },
+    {
+      "id": "u16-q060",
+      "tipo": "verofalso",
+      "lezione": "u16-l4",
+      "livello": "medio",
+      "affermazione": "Nei comizi tributi le 4 tribù urbane, dove finivano nullatenenti e liberti, avevano lo stesso peso delle 31 rustiche.",
+      "vero": false,
+      "spiegazione": "Falso: ogni tribù vale un voto, quindi le 4 urbane contavano 4 voti su 35; le rustiche erano dominate dai proprietari terrieri.",
+      "concetti": [
+        "comizi-tributi",
+        "tribu-territoriali"
+      ],
+      "pagine": [
+        246,
+        246
+      ]
+    },
+    {
+      "id": "u16-q061",
+      "tipo": "verofalso",
+      "lezione": "u16-l4",
+      "livello": "base",
+      "affermazione": "Il dittatore poteva restare in carica al massimo sei mesi.",
+      "vero": true,
+      "spiegazione": "Esatto: era un comando unico straordinario per i momenti di grave pericolo, affiancato dal magister equitum.",
+      "concetti": [
+        "dittatore"
+      ],
+      "pagine": [
+        247,
+        247
+      ]
+    },
+    {
+      "id": "u16-q062",
+      "tipo": "completa",
+      "lezione": "u16-l4",
+      "livello": "base",
+      "testo": "Nel {{241|241 a.C.}} a.C. le tribù diventano {{35|trentacinque}} con la creazione della Quirina e della {{Velina}}.",
+      "concetti": [
+        "tribu-territoriali"
+      ],
+      "pagine": [
+        246,
+        246
+      ]
+    },
+    {
+      "id": "u16-q063",
+      "tipo": "completa",
+      "lezione": "u16-l4",
+      "livello": "medio",
+      "testo": "Cavalieri ({{18}} centurie) e prima classe ({{80}} centurie) fanno insieme 98 centurie, più della maggioranza di {{97}}.",
+      "concetti": [
+        "comizi-centuriati",
+        "equites"
+      ],
+      "pagine": [
+        245,
+        245
+      ]
+    },
+    {
+      "id": "u16-q064",
+      "tipo": "aperta",
+      "lezione": "u16-l4",
+      "livello": "medio",
+      "domanda": "Mi parli delle assemblee popolari: come si vota nei comizi centuriati e che cosa cambia con le tribù territoriali?",
+      "traccia": "Nei **comizi centuriati** ogni **centuria** ha un voto; si vota **per classi in ordine di censo**: prima i **cavalieri** (18) e la **prima classe** (80), che insieme fanno **98** centurie su 193, già oltre la maggioranza di 97; le altre classi votano solo se serve e quasi mai si arriva agli ultimi. Il sistema è formalmente aperto, ma decidono i ricchi. Dopo il **241 a.C.** la prima classe ha **70** centurie (due per tribù) e vota per prima una **centuria praerogativa** estratta a sorte.\n\nLe **tribù territoriali** attribuite a Servio Tullio dividono i cittadini per **residenza**: 4 urbane (Palatina, Suburana, Esquilina, Collina) e le rustiche; **21** nel 495, **25** nel 387, **35** nel **241 a.C.** Sono le unità di voto dei **comizi tributi** (tutto il popolo, convocati da consoli e pretori; eleggono edili curuli e questori) e dei **concilia plebis** (sola plebe, convocati dai tribuni; plebisciti). Ogni tribù vale uno, ma le 4 urbane pesano poco. Accanto sopravvivono i **comizi curiati** (30 curie).",
+      "punti": [
+        {
+          "testo": "Voto per centurie e per classi in ordine di censo",
+          "chiavi": [
+            "centuri",
+            "classi",
+            "censo"
+          ]
+        },
+        {
+          "testo": "98 centurie di cavalieri e prima classe, maggioranza 97",
+          "chiavi": [
+            "98",
+            "97",
+            "cavalier"
+          ]
+        },
+        {
+          "testo": "Riforma: 70 centurie e centuria praerogativa",
+          "chiavi": [
+            "70",
+            "praerogativa"
+          ]
+        },
+        {
+          "testo": "Tribù territoriali: 4 urbane, rustiche, 35 nel 241",
+          "chiavi": [
+            "urban",
+            "rustic",
+            "35",
+            "241"
+          ]
+        },
+        {
+          "testo": "Comizi tributi e concilia plebis votano per tribù",
+          "chiavi": [
+            "tributi",
+            "concilia",
+            "plebisc"
+          ]
+        }
+      ],
+      "esame": [
+        "starace"
+      ],
+      "concetti": [
+        "comizi-centuriati",
+        "tribu-territoriali",
+        "comizi-tributi",
+        "concilia-plebis",
+        "centuria-praerogativa"
+      ],
+      "pagine": [
+        245,
+        247
+      ]
+    },
+    {
+      "id": "u16-q065",
+      "tipo": "abbina",
+      "lezione": "u16-l4",
+      "livello": "base",
+      "consegna": "Abbina ogni assemblea alla sua unità di voto.",
+      "coppie": [
+        [
+          "Comizi curiati",
+          "30 curie"
+        ],
+        [
+          "Comizi centuriati",
+          "193 centurie per censo"
+        ],
+        [
+          "Comizi tributi",
+          "35 tribù, tutto il popolo"
+        ],
+        [
+          "Concilia plebis",
+          "tribù, sola plebe"
+        ]
+      ],
+      "concetti": [
+        "comizi-curiati",
+        "comizi-centuriati",
+        "comizi-tributi",
+        "concilia-plebis"
+      ],
+      "pagine": [
+        246,
+        246
+      ]
+    },
+    {
+      "id": "u16-q066",
+      "tipo": "flashcard",
+      "lezione": "u16-l5",
+      "livello": "base",
+      "domanda": "Chi sono i patrizi e chi i plebei?",
+      "risposta": "I patrizi sono i discendenti dei patres, famiglie che si trasmettono per nascita l'accesso a senato, magistrature, sacerdozi e auspici; la plebe comprende tutti gli altri cittadini, non solo i poveri.",
+      "concetti": [
+        "patrizi",
+        "plebe"
+      ],
+      "pagine": [
+        248,
+        248
+      ]
+    },
+    {
+      "id": "u16-q067",
+      "tipo": "flashcard",
+      "lezione": "u16-l5",
+      "livello": "medio",
+      "domanda": "Quali sono le cause del conflitto degli ordini?",
+      "risposta": "I debiti e l'asservimento del debitore (nexum), la distribuzione dell'ager publicus, la certezza del diritto (leggi scritte) e l'accesso alle cariche e ai sacerdozi.",
+      "concetti": [
+        "conflitto-degli-ordini",
+        "nexum",
+        "ager-publicus"
+      ],
+      "pagine": [
+        248,
+        248
+      ]
+    },
+    {
+      "id": "u16-q068",
+      "tipo": "flashcard",
+      "lezione": "u16-l5",
+      "livello": "base",
+      "domanda": "Che cosa accade nel 494 a.C.?",
+      "risposta": "La prima secessione: i plebei si ritirano sul Monte Sacro (per Pisone sull'Aventino); Menenio Agrippa li convince con l'apologo delle membra e dello stomaco e nascono i tribuni della plebe.",
+      "concetti": [
+        "secessione-della-plebe",
+        "menenio-agrippa",
+        "tribuno-della-plebe"
+      ],
+      "pagine": [
+        248,
+        248
+      ]
+    },
+    {
+      "id": "u16-q069",
+      "tipo": "flashcard",
+      "lezione": "u16-l5",
+      "livello": "medio",
+      "domanda": "Quanti erano i tribuni della plebe e come cambia il loro numero?",
+      "risposta": "Per Livio all'inizio 2, che ne cooptano altri 3 (per alcuni solo 2); secondo Pisone da 2 a 5 nel 471 a.C.; dal 457 a.C. 10, numero stabile.",
+      "concetti": [
+        "tribuno-della-plebe"
+      ],
+      "pagine": [
+        249,
+        249
+      ]
+    },
+    {
+      "id": "u16-q070",
+      "tipo": "flashcard",
+      "lezione": "u16-l5",
+      "livello": "medio",
+      "domanda": "Che cos'è la lex sacrata?",
+      "risposta": "Il giuramento collettivo della plebe per cui chi faceva violenza a un tribuno diventava sacer: uccidibile senza colpa, con i beni consacrati al tempio di Cerere. Da esso nasce la sacrosanctitas, riconosciuta dalla città nel 449 a.C.",
+      "concetti": [
+        "lex-sacrata",
+        "sacrosanctitas"
+      ],
+      "pagine": [
+        249,
+        249
+      ]
+    },
+    {
+      "id": "u16-q071",
+      "tipo": "flashcard",
+      "lezione": "u16-l5",
+      "livello": "medio",
+      "domanda": "Quali sono i poteri dei tribuni della plebe?",
+      "risposta": "Ius auxilii (aiuto al singolo contro il magistrato), intercessio (veto), ius agendi cum plebe (convocare i concilia plebis e far votare plebisciti) e coercitio; valgono solo in città, senza imperium.",
+      "concetti": [
+        "tribuno-della-plebe",
+        "ius-auxilii",
+        "intercessio"
+      ],
+      "pagine": [
+        249,
+        249
+      ]
+    },
+    {
+      "id": "u16-q072",
+      "tipo": "multipla",
+      "lezione": "u16-l5",
+      "livello": "base",
+      "domanda": "Da quale anno i tribuni della plebe sono dieci?",
+      "opzioni": [
+        "494 a.C.",
+        "471 a.C.",
+        "457 a.C.",
+        "367 a.C."
+      ],
+      "corretta": 2,
+      "spiegazione": "Dal 457 a.C.; nel 494 nascono, nel 471 (per Pisone) passano a cinque.",
+      "concetti": [
+        "tribuno-della-plebe"
+      ],
+      "pagine": [
+        249,
+        249
+      ]
+    },
+    {
+      "id": "u16-q073",
+      "tipo": "multipla",
+      "lezione": "u16-l5",
+      "livello": "medio",
+      "domanda": "Che cosa stabilisce il plebiscito Ogulnio del 300 a.C.?",
+      "opzioni": [
+        "Equipara i plebisciti alle leggi",
+        "Apre ai plebei i collegi dei pontefici e degli auguri",
+        "Consente il matrimonio tra patrizi e plebei",
+        "Abolisce il nexum"
+      ],
+      "corretta": 1,
+      "spiegazione": "Livio: pontefici da 4 a 8 e auguri da 4 a 9, con 4 pontefici e 5 auguri plebei. L'equiparazione è della lex Hortensia, il matrimonio della Canuleia, il nexum della Poetelia Papiria.",
+      "concetti": [
+        "plebiscito-ogulnio"
+      ],
+      "pagine": [
+        250,
+        250
+      ]
+    },
+    {
+      "id": "u16-q074",
+      "tipo": "multipla",
+      "lezione": "u16-l5",
+      "livello": "medio",
+      "domanda": "Chi fu il primo console plebeo?",
+      "opzioni": [
+        "Lucio Giunio Bruto",
+        "Gaio Canuleio",
+        "Lucio Sestio Laterano",
+        "Tiberio Coruncanio"
+      ],
+      "corretta": 2,
+      "spiegazione": "Lucio Sestio Laterano, nel 366 a.C., dopo le leges Liciniae Sextiae; Coruncanio fu il primo pontefice massimo plebeo.",
+      "concetti": [
+        "leges-liciniae-sextiae"
+      ],
+      "pagine": [
+        250,
+        250
+      ]
+    },
+    {
+      "id": "u16-q075",
+      "tipo": "verofalso",
+      "lezione": "u16-l5",
+      "livello": "medio",
+      "affermazione": "La plebe era composta soltanto da cittadini poveri.",
+      "vero": false,
+      "spiegazione": "Falso: comprendeva anche contadini e artigiani benestanti, commercianti e famiglie ricche escluse dal potere, che guidarono il conflitto.",
+      "concetti": [
+        "plebe"
+      ],
+      "pagine": [
+        248,
+        248
+      ]
+    },
+    {
+      "id": "u16-q076",
+      "tipo": "verofalso",
+      "lezione": "u16-l5",
+      "livello": "medio",
+      "affermazione": "La lex Hortensia del 287 a.C. fu approvata dopo una secessione della plebe sul Gianicolo.",
+      "vero": true,
+      "spiegazione": "Esatto: è l'ultima secessione; la legge rende i plebisciti vincolanti per tutto il popolo.",
+      "concetti": [
+        "lex-hortensia",
+        "secessione-della-plebe"
+      ],
+      "pagine": [
+        250,
+        250
+      ]
+    },
+    {
+      "id": "u16-q077",
+      "tipo": "verofalso",
+      "lezione": "u16-l5",
+      "livello": "avanzato",
+      "affermazione": "I tribuni militari con potestà consolare compaiono per la prima volta dopo le leges Liciniae Sextiae del 367 a.C.",
+      "vero": false,
+      "spiegazione": "Falso: compaiono nel 444 a.C. e si alternano ai consoli fino al 367, quando le Licinie Sestie ristabiliscono il consolato aperto ai plebei.",
+      "concetti": [
+        "tribuni-militari-con-potesta-consolare"
+      ],
+      "pagine": [
+        250,
+        250
+      ]
+    },
+    {
+      "id": "u16-q078",
+      "tipo": "completa",
+      "lezione": "u16-l5",
+      "livello": "base",
+      "testo": "Nel {{494|494 a.C.}} a.C. la plebe si ritira sul Monte {{Sacro}}; il senato manda a trattare {{Menenio Agrippa|Agrippa Menenio}}.",
+      "concetti": [
+        "secessione-della-plebe",
+        "menenio-agrippa"
+      ],
+      "pagine": [
+        248,
+        248
+      ]
+    },
+    {
+      "id": "u16-q079",
+      "tipo": "completa",
+      "lezione": "u16-l5",
+      "livello": "medio",
+      "testo": "La lex {{Canuleia}} (445 a.C.) permette il matrimonio tra patrizi e plebei; la lex {{Hortensia}} (287 a.C.) rende i plebisciti vincolanti per tutti.",
+      "concetti": [
+        "lex-canuleia",
+        "lex-hortensia"
+      ],
+      "pagine": [
+        250,
+        250
+      ]
+    },
+    {
+      "id": "u16-q080",
+      "tipo": "aperta",
+      "lezione": "u16-l5",
+      "livello": "medio",
+      "domanda": "Mi parli del conflitto tra patrizi e plebei e del tribunato della plebe.",
+      "traccia": "Nei primi secoli i cittadini sono divisi in **patrizi**, discendenti dei patres, con accesso esclusivo a senato, magistrature, sacerdozi e auspici, e **plebe**, tutti gli altri (non solo poveri). La plebe chiede la fine dell'asservimento per **debiti** (*nexum*), la distribuzione dell'**ager publicus**, **leggi scritte** e l'accesso alle **cariche**.\n\nNel **494 a.C.** la prima **secessione** sul **Monte Sacro** (o Aventino) si chiude, dopo l'apologo di **Menenio Agrippa**, con la creazione dei **tribuni della plebe**, magistrati solo plebei: 2 (o 5) all'inizio, 5 nel 471 secondo Pisone, **10 dal 457**. Hanno lo **ius auxilii**, l'**intercessio**, il potere di convocare i **concilia plebis** e la *coercitio*, solo in città; sono **inviolabili** (*sacrosanctitas*) per la **lex sacrata**, riconosciuta nel 449.\n\nTappe del pareggiamento: **XII Tavole** (451–450), **lex Canuleia** (445), **Licinie Sestie** (367, console plebeo), **Ogulnio** (300, sacerdozi), **lex Hortensia** (287, plebisciti per tutti). L'esito è la **nobilitas** patrizio-plebea.",
+      "punti": [
+        {
+          "testo": "Patrizi e plebei: due ordini",
+          "chiavi": [
+            "patrizi",
+            "plebe",
+            "ordin"
+          ]
+        },
+        {
+          "testo": "Cause: debiti, terra, leggi scritte, cariche",
+          "chiavi": [
+            "debit",
+            "ager",
+            "scritt",
+            "caric"
+          ]
+        },
+        {
+          "testo": "Secessione del 494 e nascita dei tribuni",
+          "chiavi": [
+            "494",
+            "secession",
+            "monte sacro"
+          ]
+        },
+        {
+          "testo": "Poteri e sacrosanctitas dei tribuni",
+          "chiavi": [
+            "auxili",
+            "intercessio",
+            "sacrosanct",
+            "sacrata"
+          ]
+        },
+        {
+          "testo": "Tappe fino alla lex Hortensia del 287",
+          "chiavi": [
+            "canuleia",
+            "licini",
+            "ogulni",
+            "hortensia",
+            "287"
+          ]
+        }
+      ],
+      "concetti": [
+        "conflitto-degli-ordini",
+        "tribuno-della-plebe",
+        "secessione-della-plebe",
+        "lex-hortensia"
+      ],
+      "pagine": [
+        248,
+        250
+      ]
+    },
+    {
+      "id": "u16-q081",
+      "tipo": "ordina",
+      "lezione": "u16-l5",
+      "livello": "medio",
+      "consegna": "Metti in ordine cronologico le tappe del pareggiamento tra patrizi e plebei.",
+      "elementi": [
+        "Prima secessione e tribuni della plebe (494 a.C.)",
+        "XII Tavole (451–450 a.C.)",
+        "Lex Canuleia (445 a.C.)",
+        "Leges Liciniae Sextiae (367 a.C.)",
+        "Plebiscito Ogulnio (300 a.C.)",
+        "Lex Hortensia (287 a.C.)"
+      ],
+      "spiegazione": "Dalla secessione del 494 alla lex Hortensia del 287 a.C.: il conflitto degli ordini nella cronologia tradizionale.",
+      "concetti": [
+        "conflitto-degli-ordini"
+      ],
+      "pagine": [
+        250,
+        250
+      ]
+    },
+    {
+      "id": "u16-q082",
+      "tipo": "flashcard",
+      "lezione": "u16-l3",
+      "livello": "medio",
+      "concetti": [
+        "ordinamento-centuriato",
+        "census",
+        "esercito-oplitico"
+      ],
+      "pagine": [
+        242,
+        243
+      ],
+      "domanda": "Perché si fa la riforma attribuita a Servio Tullio?",
+      "risposta": "Livio dice che da allora i carichi della guerra e della pace si ripartiscono non più a testa ma secondo il patrimonio. Gli storici aggiungono ragioni militari (la falange oplitica richiede chi si armi a proprie spese), sociali (inquadrare artigiani, mercanti e nuovi venuti estranei alle curie) e politiche (peso nel voto proporzionato al contributo, con il controllo lasciato ai ricchi)."
+    },
+    {
+      "id": "u16-q083",
+      "tipo": "flashcard",
+      "lezione": "u16-l4",
+      "livello": "avanzato",
+      "concetti": [
+        "comizi-curiati",
+        "comizi-centuriati"
+      ],
+      "pagine": [
+        245,
+        245
+      ],
+      "domanda": "Che cosa cambia passando dai comizi curiati ai comizi centuriati?",
+      "risposta": "Nei curiati si vota per 30 curie di pari peso, fondate su famiglie e culti, e ci si riunisce nel Comizio; nei centuriati si vota per 193 centurie di peso diverso, fondate su patrimonio ed età, e ci si riunisce nel Campo Marzio, fuori del pomerium, perché è l'esercito. Il peso politico passa dalla famiglia al patrimonio: decidono cavalieri e prima classe."
+    },
+    {
+      "id": "u16-q084",
+      "tipo": "multipla",
+      "lezione": "u16-l5",
+      "livello": "avanzato",
+      "concetti": [
+        "plebiscito",
+        "lex-hortensia",
+        "lex-valeria-horatia"
+      ],
+      "pagine": [
+        250,
+        250
+      ],
+      "domanda": "Quali leggi sono ricordate dalle fonti come quelle che rendono i plebisciti validi per tutto il popolo?",
+      "opzioni": [
+        "Leges Valeriae Horatiae (449), lex Publilia Philonis (339), lex Hortensia (287)",
+        "Lex Canuleia (445), leges Liciniae Sextiae (367), lex Hortensia (287)",
+        "Lex sacrata (494), lex Publilia Voleronis (471), plebiscito Ogulnio (300)",
+        "Lex Valeria de provocatione (509), XII Tavole (451–450), lex Poetelia Papiria (326)"
+      ],
+      "corretta": 0,
+      "spiegazione": "La clausola compare tre volte (449, 339, 287); la parificazione piena e definitiva si collega alla lex Hortensia del 287 a.C."
+    }
+  ]
+}

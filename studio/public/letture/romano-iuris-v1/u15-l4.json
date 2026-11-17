@@ -29,13 +29,14 @@
     {
       "id": "p233-b003",
       "pagina": 233,
-      "markdown": "- l'***[[aequitas-civilis|aequitas civilis]]***, l'equità **incorporata nel diritto di una comunità**. **[[cicerone|Cicerone]]** nei *[[topica|Topica]]* (9) definisce lo *ius civile* come «*aequitas constituta eis qui eiusdem civitatis sunt ad res suas obtinendas*»: un'equità stabilita per i membri della stessa città, perché ottengano ciò che è loro;\n- l'***[[aequitas-naturalis|aequitas naturalis]]***, l'equità fondata sulla **natura** e sulla ragione comune a tutti gli uomini, che può andare oltre la regola civile e correggerla.",
+      "markdown": "- l'***[[aequitas-civilis|aequitas civilis]]***, l'equità **incorporata nel diritto di una comunità**. **[[cicerone|Cicerone]]** nei *[[topica|Topica]]* (9) definisce lo *[[ius-civile|ius civile]]* come «*[[aequitas|aequitas]] constituta eis qui eiusdem civitatis sunt ad res suas obtinendas*»: un'equità stabilita per i membri della stessa città, perché ottengano ciò che è loro;\n- l'***[[aequitas-naturalis|aequitas naturalis]]***, l'equità fondata sulla **natura** e sulla ragione comune a tutti gli uomini, che può andare oltre la regola civile e correggerla.",
       "concetti": [
         "aequitas-civilis",
         "cicerone",
         "topica",
-        "aequitas-naturalis",
-        "aequitas"
+        "ius-civile",
+        "aequitas",
+        "aequitas-naturalis"
       ]
     },
     {
@@ -57,13 +58,16 @@
     {
       "id": "p233-b006",
       "pagina": 233,
-      "markdown": "- in un senso è «*id quod semper aequum ac bonum est*» (ciò che è sempre equo e buono), cioè lo ***ius naturale***;\n- in un altro è «*quod omnibus aut pluribus in quaque civitate utile est*» (ciò che è utile a tutti o ai più in ciascuna città), cioè lo ***ius civile***.",
-      "concetti": []
+      "markdown": "- in un senso è «*id quod semper aequum ac bonum est*» (ciò che è sempre equo e buono), cioè lo ***[[ius-naturale|ius naturale]]***;\n- in un altro è «*quod omnibus aut pluribus in quaque civitate utile est*» (ciò che è utile a tutti o ai più in ciascuna città), cioè lo ***[[ius-civile|ius civile]]***.",
+      "concetti": [
+        "ius-naturale",
+        "ius-civile"
+      ]
     },
     {
       "id": "p233-b007",
       "pagina": 233,
-      "markdown": "L'equità naturale è **permanente**, l'utilità civile **cambia** da città a città.",
+      "markdown": "L'[[aequitas|equità]] naturale è **permanente**, l'utilità civile **cambia** da città a città.",
       "concetti": [
         "aequitas"
       ]
@@ -80,12 +84,19 @@
     {
       "id": "p233-b009",
       "pagina": 233,
-      "markdown": "- **Arricchimento senza causa.** **[[pomponio|Pomponio]]**: «*iure naturae aequum est neminem cum alterius detrimento et iniuria fieri locupletiorem*» (D. 50.17.206): per natura è equo che nessuno si arricchisca a danno altrui. Su questa base chi ha pagato ciò che non doveva può ripeterlo (*condictio indebiti*).\n- **Obbligazioni naturali.** Lo schiavo non si obbliga secondo lo *ius civile*, ma *naturaliter et obligantur et obligant* (Ulpiano, D. 44.7.14): è un'***[[obligatio-naturalis|obligatio naturalis]]***, che non dà azione ma impedisce di ripetere quanto è stato pagato.\n- **Correzioni pretorie.** Il **pretore** corregge le *iniquitates* dello *ius civile*: con la *[[bonorum-possessio|bonorum possessio]]* chiama all'eredità anche i parenti di sangue che lo *ius civile* escludeva; con l'*[[exceptio|exceptio]] doli* paralizza chi agisce secondo il diritto stretto ma contro buona fede.",
+      "markdown": "- **Arricchimento senza causa.** **[[pomponio|Pomponio]]**: «*iure naturae aequum est neminem cum alterius detrimento et [[iniuria|iniuria]] fieri locupletiorem*» ([[de-diversis-regulis-iuris-antiqui|D. 50.17]].206): per natura è equo che nessuno si arricchisca a danno altrui. Su questa base chi ha pagato ciò che non doveva può ripeterlo (*condictio indebiti*).\n- **[[obligatio-naturalis|Obbligazioni naturali]].** Lo schiavo non si obbliga secondo lo *[[ius-civile|ius civile]]*, ma *naturaliter et obligantur et obligant* ([[ulpiano|Ulpiano]], D. 44.7.14): è un'***obligatio naturalis***, che non dà azione ma impedisce di ripetere quanto è stato pagato.\n- **Correzioni pretorie.** Il **[[pretore|pretore]]** corregge le *iniquitates* dello *ius civile*: con la *[[bonorum-possessio|bonorum possessio]]* chiama all'eredità anche i parenti di sangue che lo *ius civile* escludeva; con l'*[[exceptio|exceptio]] doli* paralizza chi agisce secondo il diritto stretto ma contro [[bona-fides|buona fede]].",
       "concetti": [
         "pomponio",
+        "iniuria",
+        "de-diversis-regulis-iuris-antiqui",
         "obligatio-naturalis",
+        "ius-civile",
+        "ulpiano",
+        "pretore",
         "bonorum-possessio",
-        "exceptio"
+        "exceptio",
+        "bona-fides",
+        "possesso"
       ]
     },
     {
@@ -99,18 +110,21 @@
     {
       "id": "p233-b011",
       "pagina": 233,
-      "markdown": "**Cicerone** ricorda il proverbio «*[[summum-ius-summa-iniuria|summum ius summa iniuria]]*» (*De officiis* 1.33): il diritto applicato fino in fondo può diventare la massima ingiustizia. **Paolo**: «*in omnibus quidem, maxime tamen in iure aequitas spectanda est*» (D. 50.17.90): in tutto, ma soprattutto nel diritto, bisogna guardare all'equità.",
+      "markdown": "**[[cicerone|Cicerone]]** ricorda il proverbio «*[[summum-ius-summa-iniuria|summum ius summa iniuria]]*» (*[[de-officiis|De officiis]]* 1.33): il diritto applicato fino in fondo può diventare la massima ingiustizia. **Paolo**: «*in omnibus quidem, maxime tamen in iure [[aequitas|aequitas]] spectanda est*» ([[de-diversis-regulis-iuris-antiqui|D. 50.17]].90): in tutto, ma soprattutto nel diritto, bisogna guardare all'equità.",
       "concetti": [
-        "summum-ius-summa-iniuria",
-        "aequitas",
         "cicerone",
+        "summum-ius-summa-iniuria",
+        "de-officiis",
+        "aequitas",
+        "de-diversis-regulis-iuris-antiqui",
+        "iniuria",
         "paolo"
       ]
     },
     {
       "id": "p233-b012",
       "pagina": 233,
-      "markdown": "Per i classici l'equità non è un sentimento: è una **ragione tecnica**, il criterio che il giurista usa per trovare la soluzione giusta del caso e che lo porta, se serve, a estendere o a limitare la regola.",
+      "markdown": "Per i classici l'[[aequitas|equità]] non è un sentimento: è una **ragione tecnica**, il criterio che il giurista usa per trovare la soluzione giusta del caso e che lo porta, se serve, a estendere o a limitare la regola.",
       "concetti": [
         "aequitas"
       ]
@@ -126,16 +140,16 @@
     {
       "id": "p233-b014",
       "pagina": 233,
-      "markdown": "Nel tardo antico l'equità diventa un attributo del **potere imperiale**. **[[costantino|Costantino]]** (C. 3.1.8, 314 d.C.) stabilisce che *in omnibus rebus* prevalga la ragione della giustizia e dell'equità su quella del diritto stretto; ma riserva soltanto all'imperatore il compito di interpretare tra equità e diritto (C. 1.14.1).",
+      "markdown": "Nel tardo antico l'[[aequitas|equità]] diventa un attributo del **potere imperiale**. **[[costantino|Costantino]]** (C. 3.1.8, 314 d.C.) stabilisce che *in omnibus rebus* prevalga la ragione della giustizia e dell'equità su quella del diritto stretto; ma riserva soltanto all'imperatore il compito di interpretare tra equità e diritto (C. 1.14.1).",
       "concetti": [
-        "costantino",
-        "aequitas"
+        "aequitas",
+        "costantino"
       ]
     },
     {
       "id": "p233-b015",
       "pagina": 233,
-      "markdown": "L'equità, che i giuristi avevano usato come strumento del loro lavoro, passa così al legislatore.",
+      "markdown": "L'[[aequitas|equità]], che i giuristi avevano usato come strumento del loro lavoro, passa così al legislatore.",
       "concetti": [
         "aequitas"
       ]

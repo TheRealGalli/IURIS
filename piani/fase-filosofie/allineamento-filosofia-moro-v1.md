@@ -1,12 +1,12 @@
 # Allineamento filosofia-moro-v1 → filosofia-al-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs filosofia-moro-v1 filosofia-al-iuris-v1 --scostamento 100` (2026-11-12).
-Documento vecchio: storia git, commit c39171d. Modo: pagina per pagina (p-1…p+1), pagine vecchie spostate di 100: le pagine qui sotto sono quelle del testo nuovo. Soglia: 40.
+Generato da `node scripts/allinea-originali.mjs filosofia-moro-v1 filosofia-al-iuris-v1 --scostamento 100` (2026-11-17).
+Documento vecchio: storia git, commit 8b74d70. Modo: pagina per pagina (p-1…p+1), pagine vecchie spostate di 100: le pagine qui sotto sono quelle del testo nuovo. Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 238 / 592 |
-| Blocchi / frasi nuove | 1984 / 4242 |
+| Blocchi / frasi nuove | 1998 / 4243 |
 | Frasi vecchie con almeno 3 parole piene | 579 |
 | … con corrispondenza sicura (≥ 40) | 576 (99,5%) |
 | … pesate per parole piene | 99,7% |

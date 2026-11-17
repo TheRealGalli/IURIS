@@ -2,7 +2,7 @@
   "documento": "costituzionale-iuris-v1",
   "edizione": 1,
   "id": "u16-l3",
-  "titolo": "Il riparto fra giudici, i ricorsi amministrativi e le giurisdizioni non statali",
+  "titolo": "Riparto fra giudici, ricorsi amministrativi e giurisdizioni non statali",
   "da": 150,
   "a": 153,
   "lezione": "u16-l3",
@@ -19,16 +19,21 @@
     {
       "id": "p150-b011",
       "pagina": 150,
-      "markdown": "| [[funzione-giurisdizionale|Giurisdizione]] | Organi |\n|---|---|\n| Civile | giudici di pace, tribunale, Corte d'appello, [[corte-di-cassazione|Corte di cassazione]] (tutti [[giurisdizione-ordinaria|magistrati ordinari]]) |\n| Penale | giudici di pace, tribunale, Corte d'assise e Corte d'appello, Cassazione; inoltre tribunali militari, Camere in seduta comune (accusa) e [[corte-costituzionale|Corte costituzionale]] (giudizio) per i reati del [[presidente-della-repubblica|Presidente della Repubblica]] |\n| Amministrativa | [[consiglio-di-stato|Consiglio di Stato]], [[corte-dei-conti|Corte dei conti]], TAR, Consiglio di [[giurisdizione-amministrativa|giustizia amministrativa]] siciliano, tribunale regionale di giustizia amministrativa del Trentino-Alto Adige |\n| Costituzionale | Corte costituzionale: legittimità di leggi e atti con forza di legge, conflitti di attribuzione, [[ammissibilita-referendum|ammissibilità del referendum]] abrogativo |",
+      "markdown": "| [[funzione-giurisdizionale|Giurisdizione]] | Organi |\n|---|---|\n| Civile | [[giudice-di-pace|giudici di pace]], tribunale, Corte d'appello, [[corte-di-cassazione|Corte di cassazione]] (tutti magistrati ordinari) |\n| Penale | giudici di pace, tribunale, Corte d'assise e Corte d'appello, Cassazione; inoltre [[tribunali-militari|tribunali militari]], Camere in [[parlamento-in-seduta-comune|seduta comune]] (accusa) e [[corte-costituzionale|Corte costituzionale]] (giudizio) per i reati del [[presidente-della-repubblica|Presidente della Repubblica]] |\n| Amministrativa | [[consiglio-di-stato|Consiglio di Stato]], [[corte-dei-conti|Corte dei conti]], [[tar|TAR]], Consiglio di [[giurisdizione-amministrativa|giustizia amministrativa]] siciliano, tribunale regionale di giustizia amministrativa del Trentino-Alto Adige |\n| Costituzionale | Corte costituzionale: legittimità di leggi e atti con [[forza-di-legge|forza di legge]], [[conflitto-di-attribuzione|conflitti di attribuzione]], [[ammissibilita-referendum|ammissibilità del referendum]] abrogativo |",
       "concetti": [
         "funzione-giurisdizionale",
+        "giudice-di-pace",
         "corte-di-cassazione",
-        "giurisdizione-ordinaria",
+        "tribunali-militari",
+        "parlamento-in-seduta-comune",
         "corte-costituzionale",
         "presidente-della-repubblica",
         "consiglio-di-stato",
         "corte-dei-conti",
+        "tar",
         "giurisdizione-amministrativa",
+        "forza-di-legge",
+        "conflitto-di-attribuzione",
         "ammissibilita-referendum",
         "referendum-abrogativo"
       ]
@@ -36,10 +41,12 @@
     {
       "id": "p150-b012",
       "pagina": 150,
-      "markdown": "**Nel percorso A-L.** Al vertice della giurisdizione ordinaria sta la **[[corte-di-cassazione|Corte di cassazione]]**. È **giudice di legittimità**: conosce soltanto delle violazioni di legge e non riesamina liberamente i fatti, sicché non è un terzo grado di merito. Garantisce l'uniforme interpretazione del diritto e, a **Sezioni unite**, decide sia le questioni di competenza fra giudici ordinari sia quelle di giurisdizione tra giudice ordinario e giudici speciali.",
+      "markdown": "Al vertice della [[giurisdizione-ordinaria|giurisdizione ordinaria]] sta la **[[corte-di-cassazione|Corte di cassazione]]**. È **giudice di legittimità**: conosce soltanto delle [[violazione-di-legge|violazioni di legge]] e non riesamina liberamente i fatti, sicché non è un terzo grado di merito. Garantisce l'uniforme interpretazione del diritto e, a **Sezioni unite**, decide sia le questioni di competenza fra giudici ordinari sia quelle di giurisdizione tra giudice ordinario e [[giudici-speciali|giudici speciali]].",
       "concetti": [
-        "corte-di-cassazione",
         "giurisdizione-ordinaria",
+        "corte-di-cassazione",
+        "violazione-di-legge",
+        "giudici-speciali",
         "funzione-giurisdizionale"
       ]
     },
@@ -55,8 +62,9 @@
     {
       "id": "p150-b014",
       "pagina": 150,
-      "markdown": "Quando un cittadino lamenta che la pubblica amministrazione ha leso una sua situazione giuridica, occorre stabilire se debba rivolgersi al giudice ordinario (civile) o a quello amministrativo. Il criterio di fondo assegna al **giudice ordinario** le cause…",
+      "markdown": "Quando un cittadino lamenta che la [[pubblica-amministrazione|pubblica amministrazione]] ha leso una sua situazione giuridica, occorre stabilire se debba rivolgersi al [[giurisdizione-ordinaria|giudice ordinario]] (civile) o a quello amministrativo. Il criterio di fondo assegna al **giudice ordinario** le cause…",
       "concetti": [
+        "pubblica-amministrazione",
         "giurisdizione-ordinaria"
       ]
     },
@@ -72,28 +80,30 @@
     {
       "id": "p151-b002",
       "pagina": 151,
-      "markdown": "…in cui si lamenta la lesione di un **[[diritto-soggettivo|diritto soggettivo]]** da parte di un atto amministrativo, che si sostiene **illegittimo**; al **giudice amministrativo** quelle in cui è leso un **[[interesse-legittimo|interesse legittimo]]**.",
+      "markdown": "…in cui si lamenta la lesione di un **[[diritto-soggettivo|diritto soggettivo]]** da parte di un [[atto-amministrativo|atto amministrativo]], che si sostiene **illegittimo**; al **[[giurisdizione-amministrativa|giudice amministrativo]]** quelle in cui è leso un **[[interesse-legittimo|interesse legittimo]]**.",
       "concetti": [
         "diritto-soggettivo",
-        "interesse-legittimo",
-        "giurisdizione-amministrativa"
+        "atto-amministrativo",
+        "giurisdizione-amministrativa",
+        "interesse-legittimo"
       ]
     },
     {
       "id": "p151-b003",
       "pagina": 151,
-      "markdown": "Chi si rivolge al giudice ordinario per difendere un [[diritto-soggettivo|diritto soggettivo]] incontra però un limite: non può ottenere che il giudice **revochi, modifichi o annulli** l'atto amministrativo. Sarebbe un'intromissione del potere giudiziario nell'attività dell'amministrazione, contraria alla **[[separazione-dei-poteri|separazione dei poteri]]**. Il giudice può soltanto **dichiarare** che l'atto è illegittimo e accertarne le conseguenze; ritirarlo, cambiarlo o annullarlo resta compito dell'amministrazione stessa.",
+      "markdown": "Chi si rivolge al [[giurisdizione-ordinaria|giudice ordinario]] per difendere un [[diritto-soggettivo|diritto soggettivo]] incontra però un limite: non può ottenere che il giudice **revochi, modifichi o annulli** l'[[atto-amministrativo|atto amministrativo]]. Sarebbe un'intromissione del [[funzione-giurisdizionale|potere giudiziario]] nell'attività dell'amministrazione, contraria alla **[[separazione-dei-poteri|separazione dei poteri]]**. Il giudice può soltanto **dichiarare** che l'atto è illegittimo e accertarne le conseguenze; ritirarlo, cambiarlo o annullarlo resta compito dell'amministrazione stessa.",
       "concetti": [
+        "giurisdizione-ordinaria",
         "diritto-soggettivo",
-        "separazione-dei-poteri",
+        "atto-amministrativo",
         "funzione-giurisdizionale",
-        "giurisdizione-ordinaria"
+        "separazione-dei-poteri"
       ]
     },
     {
       "id": "p151-b004",
       "pagina": 151,
-      "markdown": "La [[corte-costituzionale|Corte costituzionale]] (sent. 275 del 2001) ha però chiarito che questo divieto tradizionale **non ha rango costituzionale**: è il legislatore a scegliere, con discrezionalità, se dare il potere di annullare al giudice amministrativo o a quello ordinario.",
+      "markdown": "La [[corte-costituzionale|Corte costituzionale]] (sent. 275 del 2001) ha però chiarito che questo divieto tradizionale **non ha rango costituzionale**: è il legislatore a scegliere, con discrezionalità, se dare il potere di annullare al [[giurisdizione-amministrativa|giudice amministrativo]] o a quello ordinario.",
       "concetti": [
         "corte-costituzionale",
         "giurisdizione-amministrativa"
@@ -108,7 +118,7 @@
     {
       "id": "p151-b006",
       "pagina": 151,
-      "markdown": "Il sistema presenta inconvenienti seri. Nella società di oggi è spesso difficile separare i diritti dagli interessi, e così una causa può restare ferma per anni prima che la Cassazione dica quale giudice deve deciderla. Secondo una parte della dottrina, la distinzione è ormai **superata**.",
+      "markdown": "Il sistema presenta inconvenienti seri. Nella società di oggi è spesso difficile separare i diritti dagli interessi, e così una causa può restare ferma per anni prima che la [[corte-di-cassazione|Cassazione]] dica quale giudice deve deciderla. Secondo una parte della dottrina, la distinzione è ormai **superata**.",
       "concetti": [
         "corte-di-cassazione"
       ]
@@ -122,9 +132,10 @@
     {
       "id": "p151-b008",
       "pagina": 151,
-      "markdown": "- con la **[[giurisdizione-esclusiva|giurisdizione esclusiva]]**, TAR e [[consiglio-di-stato|Consiglio di Stato]] decidono anche sulla lesione di diritti soggettivi, nelle materie elencate dall'art. 133 del Codice del processo amministrativo;",
+      "markdown": "- con la **[[giurisdizione-esclusiva|giurisdizione esclusiva]]**, [[tar|TAR]] e [[consiglio-di-stato|Consiglio di Stato]] decidono anche sulla lesione di [[diritto-soggettivo|diritti soggettivi]], nelle materie elencate dall'art. 133 del Codice del processo amministrativo;",
       "concetti": [
         "giurisdizione-esclusiva",
+        "tar",
         "consiglio-di-stato",
         "diritto-soggettivo",
         "funzione-giurisdizionale"
@@ -133,7 +144,7 @@
     {
       "id": "p151-b009",
       "pagina": 151,
-      "markdown": "- all'opposto, al **giudice ordinario** spettano tutte le controversie sul **rapporto di lavoro dei dipendenti pubblici**.",
+      "markdown": "- all'opposto, al **[[giurisdizione-ordinaria|giudice ordinario]]** spettano tutte le controversie sul **rapporto di lavoro dei dipendenti pubblici**.",
       "concetti": [
         "giurisdizione-ordinaria"
       ]
@@ -141,7 +152,7 @@
     {
       "id": "p151-b010",
       "pagina": 151,
-      "markdown": "Il riparto tende quindi a farsi **per materia**, abbandonando poco a poco il vecchio criterio fondato sulla coppia [[diritto-soggettivo|diritto soggettivo]]–interesse legittimo.",
+      "markdown": "Il riparto tende quindi a farsi **per materia**, abbandonando poco a poco il vecchio criterio fondato sulla coppia [[diritto-soggettivo|diritto soggettivo]]–[[interesse-legittimo|interesse legittimo]].",
       "concetti": [
         "diritto-soggettivo",
         "interesse-legittimo"
@@ -150,13 +161,13 @@
     {
       "id": "p151-b011",
       "pagina": 151,
-      "markdown": "**Nel percorso A-L.** Il criterio di base resta enunciato così: al giudice ordinario i diritti soggettivi, al giudice amministrativo gli interessi legittimi. Proprio per la giurisdizione esclusiva, però, non è vero che ogni [[diritto-soggettivo|diritto soggettivo]] vada sempre davanti al giudice ordinario.",
+      "markdown": "Il criterio di base resta comunque questo: al [[giurisdizione-ordinaria|giudice ordinario]] i diritti soggettivi, al [[giurisdizione-amministrativa|giudice amministrativo]] gli [[interesse-legittimo|interessi legittimi]]. Proprio per la [[giurisdizione-esclusiva|giurisdizione esclusiva]], però, non è vero che ogni [[diritto-soggettivo|diritto soggettivo]] vada sempre davanti al giudice ordinario.",
       "concetti": [
-        "diritto-soggettivo",
-        "giurisdizione-esclusiva",
+        "giurisdizione-ordinaria",
         "giurisdizione-amministrativa",
         "interesse-legittimo",
-        "giurisdizione-ordinaria",
+        "giurisdizione-esclusiva",
+        "diritto-soggettivo",
         "funzione-giurisdizionale"
       ]
     },
@@ -172,8 +183,9 @@
     {
       "id": "p151-b013",
       "pagina": 151,
-      "markdown": "A TAR e [[consiglio-di-stato|Consiglio di Stato]] spetta anche la **[[giurisdizione-di-merito|giurisdizione di merito]]**: nelle sole materie indicate tassativamente dalla legge, il giudice amministrativo valuta non solo se l'atto è legittimo ma anche se è **opportuno, conveniente, utile ed equo**.",
+      "markdown": "A [[tar|TAR]] e [[consiglio-di-stato|Consiglio di Stato]] spetta anche la **[[giurisdizione-di-merito|giurisdizione di merito]]**: nelle sole materie indicate tassativamente dalla legge, il [[giurisdizione-amministrativa|giudice amministrativo]] valuta non solo se l'atto è legittimo ma anche se è **opportuno, conveniente, utile ed equo**.",
       "concetti": [
+        "tar",
         "consiglio-di-stato",
         "giurisdizione-di-merito",
         "giurisdizione-amministrativa",
@@ -192,12 +204,15 @@
     {
       "id": "p151-b015",
       "pagina": 151,
-      "markdown": "In alternativa alla via giurisdizionale esiste il **[[ricorso-straordinario-al-presidente-della-repubblica|ricorso straordinario al Presidente della Repubblica]]**; in Sicilia lo si rivolge al vertice della Regione. Lo si può usare contro atti amministrativi che si ritengono lesivi di interessi legittimi o anche di diritti soggettivi. Il ricorso è deciso con **decreto presidenziale**, che può arrivare ad annullare l'atto.",
+      "markdown": "In alternativa alla via giurisdizionale esiste il **[[ricorso-straordinario-al-presidente-della-repubblica|ricorso straordinario al Presidente della Repubblica]]**; in Sicilia lo si rivolge al vertice della [[regioni|Regione]]. Lo si può usare contro [[atto-amministrativo|atti amministrativi]] che si ritengono lesivi di [[interesse-legittimo|interessi legittimi]] o anche di [[diritto-soggettivo|diritti soggettivi]]. Il ricorso è deciso con **[[decreto-del-presidente-della-repubblica|decreto presidenziale]]**, che può arrivare ad annullare l'atto.",
       "concetti": [
         "ricorso-straordinario-al-presidente-della-repubblica",
-        "presidente-della-repubblica",
+        "regioni",
+        "atto-amministrativo",
         "interesse-legittimo",
-        "diritto-soggettivo"
+        "diritto-soggettivo",
+        "decreto-del-presidente-della-repubblica",
+        "presidente-della-repubblica"
       ]
     },
     {
@@ -211,12 +226,12 @@
     {
       "id": "p151-b017",
       "pagina": 151,
-      "markdown": "Una linea giurisprudenziale sempre più seguita ammette che possano essere difesi in giudizio anche gli **[[interessi-diffusi|interessi diffusi]]**. Per la Cassazione questa nozione indica un insieme di interessi che hanno lo stesso contenuto e che non escludono, per questo, le posizioni individuali di interesse legittimo o di [[diritto-soggettivo|diritto soggettivo]] dei singoli.",
+      "markdown": "Una linea giurisprudenziale sempre più seguita ammette che possano essere difesi in giudizio anche gli **[[interessi-diffusi|interessi diffusi]]**. Per la [[corte-di-cassazione|Cassazione]] questa nozione indica un insieme di interessi che hanno lo stesso contenuto e che non escludono, per questo, le posizioni individuali di [[interesse-legittimo|interesse legittimo]] o di [[diritto-soggettivo|diritto soggettivo]] dei singoli.",
       "concetti": [
         "interessi-diffusi",
-        "diritto-soggettivo",
+        "corte-di-cassazione",
         "interesse-legittimo",
-        "corte-di-cassazione"
+        "diritto-soggettivo"
       ]
     },
     {
@@ -238,10 +253,10 @@
     {
       "id": "p152-b002",
       "pagina": 152,
-      "markdown": "…può essere fatto valere davanti al giudice ordinario; può trovare protezione anche davanti al giudice amministrativo, specie quando a farlo valere sono associazioni o comitati.",
+      "markdown": "…può essere fatto valere davanti al [[giurisdizione-ordinaria|giudice ordinario]]; può trovare protezione anche davanti al [[giurisdizione-amministrativa|giudice amministrativo]], specie quando a farlo valere sono associazioni o comitati.",
       "concetti": [
-        "giurisdizione-amministrativa",
-        "giurisdizione-ordinaria"
+        "giurisdizione-ordinaria",
+        "giurisdizione-amministrativa"
       ]
     },
     {
@@ -255,8 +270,9 @@
     {
       "id": "p152-b004",
       "pagina": 152,
-      "markdown": "Il cittadino non si difende dagli atti della pubblica amministrazione soltanto rivolgendosi ai giudici, ordinari o speciali. Esistono anche i **[[ricorsi-amministrativi|ricorsi amministrativi]]**. In senso ampio rientrano nella «giustizia amministrativa», ma **non sono giurisdizionali**: si presentano alla stessa amministrazione, e chi li decide non ha la posizione di **imparzialità** che è propria del giudice.",
+      "markdown": "Il cittadino non si difende dagli atti della [[pubblica-amministrazione|pubblica amministrazione]] soltanto rivolgendosi ai giudici, ordinari o speciali. Esistono anche i **[[ricorsi-amministrativi|ricorsi amministrativi]]**. In senso ampio rientrano nella «[[giurisdizione-amministrativa|giustizia amministrativa]]», ma **non sono giurisdizionali**: si presentano alla stessa amministrazione, e chi li decide non ha la posizione di **imparzialità** che è propria del giudice.",
       "concetti": [
+        "pubblica-amministrazione",
         "ricorsi-amministrativi",
         "giurisdizione-amministrativa"
       ]
@@ -271,26 +287,27 @@
       "id": "p152-b006",
       "pagina": 152,
       "markdown": "- **Opposizione**: ammessa solo dove la legge la prevede espressamente; è la domanda con cui l'interessato chiede all'autorità che ha adottato l'atto di riesaminarlo ed eventualmente eliminarlo. L'amministrazione è tenuta a pronunciarsi.",
-      "concetti": [
-        "ricorsi-amministrativi"
-      ]
+      "concetti": []
     },
     {
       "id": "p152-b007",
       "pagina": 152,
-      "markdown": "- **[[ricorso-gerarchico|Ricorso gerarchico]]**: l'interessato si rivolge all'autorità **superiore** a quella che ha emesso l'atto, rispettando un termine perentorio: **30 giorni**, che decorrono da quando l'atto è stato notificato o comunicato in via amministrativa, per chiederne il riesame; può far valere vizi di **legittimità o di merito** e la lesione tanto di un [[diritto-soggettivo|diritto soggettivo]] quanto di un interesse legittimo.",
+      "markdown": "- **[[ricorso-gerarchico|Ricorso gerarchico]]**: l'interessato si rivolge all'autorità **superiore** a quella che ha emesso l'atto, rispettando un termine perentorio: **30 giorni**, che decorrono da quando l'atto è stato notificato o comunicato in via amministrativa, per chiederne il riesame; può far valere vizi di **legittimità o di merito** e la lesione tanto di un [[diritto-soggettivo|diritto soggettivo]] quanto di un [[interesse-legittimo|interesse legittimo]].",
       "concetti": [
         "ricorso-gerarchico",
         "diritto-soggettivo",
-        "interesse-legittimo"
+        "interesse-legittimo",
+        "vizi-di-legittimita"
       ]
     },
     {
       "id": "p152-b008",
       "pagina": 152,
-      "markdown": "- **Ricorso gerarchico improprio**: nei soli casi fissati dalla legge, consente di impugnare atti di organi collegiali, di enti pubblici o di organi che stanno in cima alla gerarchia statale, come i ministri, il capo del Governo o il Capo dello Stato. Si rivolge quindi a un'autorità che non è, in senso proprio, il superiore di chi ha deciso.",
+      "markdown": "- **[[ricorso-gerarchico|Ricorso gerarchico improprio]]**: nei soli casi fissati dalla legge, consente di impugnare atti di organi collegiali, di [[ente-pubblico|enti pubblici]] o di organi che stanno in cima alla gerarchia statale, come i ministri, il capo del Governo o il [[presidente-della-repubblica|Capo dello Stato]]. Si rivolge quindi a un'autorità che non è, in senso proprio, il superiore di chi ha deciso.",
       "concetti": [
-        "ricorso-gerarchico"
+        "ricorso-gerarchico",
+        "ente-pubblico",
+        "presidente-della-repubblica"
       ]
     },
     {
@@ -304,7 +321,7 @@
     {
       "id": "p152-b010",
       "pagina": 152,
-      "markdown": "Il ricorso gerarchico presuppone un superiore. È quindi escluso, di regola, quando l'atto proviene:",
+      "markdown": "Il [[ricorso-gerarchico|ricorso gerarchico]] presuppone un superiore. È quindi escluso, di regola, quando l'atto proviene:",
       "concetti": [
         "ricorso-gerarchico"
       ]
@@ -332,7 +349,7 @@
     {
       "id": "p152-b014",
       "pagina": 152,
-      "markdown": "Non si può proporre neppure contro gli atti **definitivi**. Un atto diventa definitivo per il ruolo o il carattere dell'organo da cui proviene, perché la legge lo dichiara tale, perché così lo considera una giurisprudenza costante (**definitività implicita**) oppure perché contro di esso è già stato presentato un ricorso gerarchico, poi respinto.",
+      "markdown": "Non si può proporre neppure contro gli atti **definitivi**. Un atto diventa definitivo per il ruolo o il carattere dell'organo da cui proviene, perché la legge lo dichiara tale, perché così lo considera una giurisprudenza costante (**definitività implicita**) oppure perché contro di esso è già stato presentato un [[ricorso-gerarchico|ricorso gerarchico]], poi respinto.",
       "concetti": [
         "ricorso-gerarchico"
       ]
@@ -341,7 +358,9 @@
       "id": "p152-b015",
       "pagina": 152,
       "markdown": "### Controlli e annullamento governativo",
-      "concetti": []
+      "concetti": [
+        "annullamento"
+      ]
     },
     {
       "id": "p152-b016",
@@ -352,32 +371,46 @@
     {
       "id": "p152-b017",
       "pagina": 152,
-      "markdown": "Una tutela **indiretta** del cittadino viene dai **controlli** sugli atti amministrativi dello Stato e degli enti pubblici, affidati a organi appositi come la [[corte-dei-conti|Corte dei conti]], e dalle forme di **autocontrollo** dell'amministrazione.",
+      "markdown": "Una tutela **indiretta** del cittadino viene dai **controlli** sugli [[atto-amministrativo|atti amministrativi]] dello Stato e degli [[ente-pubblico|enti pubblici]], affidati a organi appositi come la [[corte-dei-conti|Corte dei conti]], e dalle forme di **autocontrollo** dell'amministrazione.",
       "concetti": [
+        "atto-amministrativo",
+        "ente-pubblico",
         "corte-dei-conti"
       ]
     },
     {
       "id": "p152-b018",
       "pagina": 152,
-      "markdown": "Va ricordato infine il potere generale di **annullamento** che il Governo traeva dall'art. 6 del [[testo-unico|testo unico]] comunale e provinciale (r.d. 383 del 1934): permetteva di eliminare ogni atto amministrativo illegittimo, dello Stato o di qualunque altra [[persona-giuridica|persona giuridica]] pubblica, che presentasse uno dei tre vizi tipici (incompetenza, violazione di legge, eccesso di potere). Era uno strumento di vigilanza dell'esecutivo su tutta l'amministrazione. L'art. 2 della legge 400 del 1988 lo ha confermato, anche per gli atti illegittimi di Regioni e Province; la [[corte-costituzionale|Corte costituzionale]], però,",
+      "markdown": "Va ricordato infine il potere generale di **[[annullamento|annullamento]]** che il Governo traeva dall'art. 6 del [[testo-unico|testo unico]] comunale e provinciale (r.d. 383 del 1934): permetteva di eliminare ogni [[atto-amministrativo|atto amministrativo]] illegittimo, dello Stato o di qualunque altra [[ente-pubblico|persona giuridica pubblica]], che presentasse uno dei tre vizi tipici ([[incompetenza|incompetenza]], [[violazione-di-legge|violazione di legge]], [[eccesso-di-potere|eccesso di potere]]). Era uno strumento di vigilanza dell'esecutivo su tutta l'amministrazione. L'art. 2 della legge 400 del 1988 lo ha confermato, anche per gli atti illegittimi di [[regioni|Regioni]] e [[provincia|Province]]; la [[corte-costituzionale|Corte costituzionale]], però,",
       "concetti": [
+        "annullamento",
         "testo-unico",
-        "persona-giuridica",
-        "corte-costituzionale"
+        "atto-amministrativo",
+        "ente-pubblico",
+        "incompetenza",
+        "violazione-di-legge",
+        "eccesso-di-potere",
+        "regioni",
+        "provincia",
+        "corte-costituzionale",
+        "persona-giuridica"
       ]
     },
     {
       "id": "p153-b001",
       "pagina": 153,
       "markdown": "### La fine dell'annullamento governativo sugli atti regionali",
-      "concetti": []
+      "concetti": [
+        "annullamento"
+      ]
     },
     {
       "id": "p153-b002",
       "pagina": 153,
-      "markdown": "…ha dichiarato incostituzionale la norma nella parte riferita alle Regioni, perché contrastava con l'art. 125 Cost. allora vigente, che affidava il controllo sugli atti regionali a un organo dello Stato operante **in forma decentrata**.",
-      "concetti": []
+      "markdown": "…ha dichiarato incostituzionale la norma nella parte riferita alle [[regioni|Regioni]], perché contrastava con l'art. 125 Cost. allora vigente, che affidava il controllo sugli atti regionali a un organo dello Stato operante **in forma decentrata**.",
+      "concetti": [
+        "regioni"
+      ]
     },
     {
       "id": "p153-b003",
@@ -388,7 +421,7 @@
     {
       "id": "p153-b004",
       "pagina": 153,
-      "markdown": "Il codice di procedura civile consente alle parti di affidare ad **[[arbitrato|arbitri]]** la decisione delle liti sorte fra loro. Gli arbitri pronunciano un **lodo**, che produce gli effetti di una sentenza e che, per poter essere eseguito, deve essere dichiarato esecutivo dal tribunale. Sono privati, scelti normalmente dalle parti stesse. La fonte li indica come cittadini italiani; il codice vigente non richiede più questo requisito.",
+      "markdown": "Il codice di procedura civile consente alle parti di affidare ad **[[arbitrato|arbitri]]** la decisione delle liti sorte fra loro. Gli arbitri pronunciano un **lodo**, che produce gli effetti di una sentenza e che, per poter essere eseguito, deve essere dichiarato esecutivo dal tribunale. Sono privati, scelti normalmente dalle parti stesse; un tempo dovevano essere cittadini italiani, ma dal 1994 il codice non richiede più questo requisito.",
       "concetti": [
         "arbitrato"
       ]
@@ -396,7 +429,7 @@
     {
       "id": "p153-b005",
       "pagina": 153,
-      "markdown": "Oggi si ricorre spesso all'**arbitrato**, soprattutto quando la lite ha un grande valore economico, perché è più rapido della giustizia ordinaria.",
+      "markdown": "Oggi si ricorre spesso all'**[[arbitrato|arbitrato]]**, soprattutto quando la lite ha un grande valore economico, perché è più rapido della giustizia ordinaria.",
       "concetti": [
         "arbitrato"
       ]
@@ -404,8 +437,10 @@
     {
       "id": "p153-b006",
       "pagina": 153,
-      "markdown": "Fuori dallo Stato operano inoltre i **tribunali ecclesiastici**, gli organi della **giustizia sportiva** e, con il peso maggiore, le **corti internazionali**. Davanti a queste agisce di norma lo Stato, in quanto membro della comunità internazionale; ma alla **Corte europea dei diritti dell'uomo** può ricorrere anche il singolo individuo.",
-      "concetti": []
+      "markdown": "Fuori dallo Stato operano inoltre i **tribunali ecclesiastici**, gli organi della **giustizia sportiva** e, con il peso maggiore, le **corti internazionali**. Davanti a queste agisce di norma lo Stato, in quanto membro della [[comunita-internazionale|comunità internazionale]]; ma alla **Corte europea dei diritti dell'uomo** può ricorrere anche il singolo individuo.",
+      "concetti": [
+        "comunita-internazionale"
+      ]
     },
     {
       "id": "p153-b007",
@@ -427,8 +462,9 @@
     {
       "id": "p153-b009",
       "pagina": 153,
-      "markdown": "- La **Convenzione europea dei diritti dell'uomo** aveva creato due organi: una **Commissione** e la **Corte** di Strasburgo. La Commissione è stata soppressa nel 1998 (Protocollo n. 11): oggi il ricorso individuale va direttamente alla [[corte-europea-dei-diritti-dell-uomo|Corte di Strasburgo]].",
+      "markdown": "- La **[[cedu|Convenzione europea dei diritti dell'uomo]]** aveva creato due organi: una **Commissione** e la **Corte** di Strasburgo. La Commissione è stata soppressa nel 1998 (Protocollo n. 11): oggi il ricorso individuale va direttamente alla [[corte-europea-dei-diritti-dell-uomo|Corte di Strasburgo]].",
       "concetti": [
+        "cedu",
         "corte-europea-dei-diritti-dell-uomo"
       ]
     }

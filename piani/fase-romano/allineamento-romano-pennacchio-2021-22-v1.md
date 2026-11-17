@@ -1,17 +1,17 @@
 # Allineamento romano-pennacchio-2021-22-v1 → romano-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs romano-pennacchio-2021-22-v1 romano-iuris-v1` (2026-11-12).
+Generato da `node scripts/allinea-originali.mjs romano-pennacchio-2021-22-v1 romano-iuris-v1` (2026-11-17).
 Documento vecchio: storia git, commit bfa7814. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 652 / 3893 |
-| Blocchi / frasi nuove | 3186 / 5956 |
+| Blocchi / frasi nuove | 3180 / 5956 |
 | Frasi vecchie con almeno 3 parole piene | 3413 |
-| … con corrispondenza sicura (≥ 40) | 3319 (97,2%) |
-| … pesate per parole piene | 97,4% |
+| … con corrispondenza sicura (≥ 40) | 3315 (97,1%) |
+| … pesate per parole piene | 97,3% |
 | Senza alcuna corrispondenza | 4 |
-| Recuperate fuori ordine | 269 |
+| Recuperate fuori ordine | 272 |
 | Punteggio mediano | 73 |
 
 ## Frasi vecchie con punteggio basso, pagina per pagina
@@ -84,7 +84,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 42 · 1 su 21
 
-- 39 · «→ Nella mancipatio occorreva che fossero presenti determinati soggetti:» → p. 42 «Anche qui il formalismo è rigoroso, come nelle legis actiones: …»
+- 38 · «→ Nella mancipatio occorreva che fossero presenti determinati soggetti:» → p. 42 «Anche qui il formalismo è rigoroso, come nelle legis actiones: …»
 
 ### p. 48 · 2 su 22
 
@@ -95,6 +95,10 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 31 · «→ Le loro attività erano, però, assai più importanti:» → p. 49 «Le loro funzioni erano in realtà molto più ampie:»
 - 29 · «Annunciavano al popolo il novilunio, il plenilunio ed i giorni festivi» → p. 49 «rendevano noti ai cittadini la luna nuova, la luna piena …»
+
+### p. 50 · 1 su 18
+
+- 38 · «Il solo momento comunicativo era costituito dal responso.» → p. 50 «Il responso»
 
 ### p. 51 · 1 su 16
 
@@ -175,22 +179,22 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 38 · «→ Vediamo, quindi, come liberamente sta dando molta rilevanza alla produzione normativa che viene …» → p. 113 «Pomponio vuole mettere in luce la funzione normativa dell'interpretazione: i …»
 
-### p. 114 · 1 su 20
+### p. 114 · 2 su 20
 
+- 38 · «→ Leggi - Plebisciti - Senatoconsulti - Costituzioni imperiali - Editti di coloro che …» → p. 114 «costituzioni imperiali;»
 - 39 · «nel momento in cui le opinioni dei giuristi su un determinato caso sono tutte …» → p. 114 «se tutti i giuristi concordano su un caso, il loro …»
 
 ### p. 115 · 1 su 10
 
-- 36 · «In ogni caso è considerato tra i più grandi giuristi.» → p. 115 «Emilio Papiniano, vissuto nell'ultima fase dell'età classica, è annoverato tra …»
+- 38 · «In ogni caso è considerato tra i più grandi giuristi.» → p. 115 «Emilio Papiniano, vissuto nell'ultima fase dell'età classica, è annoverato tra …»
 
 ### p. 116 · 1 su 14
 
 - 33 · «E tutto ciò sfugge da piramidi concettuali, da concettualizzazioni eccessive.» → p. 116 «È un pensiero in movimento, che parte da un problema …»
 
-### p. 117 · 4 su 23
+### p. 117 · 3 su 23
 
 - 22 · «Questo dettaglio, fece sorgere un dibattito:» → p. 116 «Il dibattito e la memoria»
-- 35 · «Ma questa è solo un’arguta insinuazione, diretta ad alimentare la polemica contro i giuristi.» → p. 117 «È però soltanto una battuta maliziosa, utile a tenere viva …»
 - 33 · «Troviamo le prime tracce di questa letteratura proprio presso la scuola Serviana.» → p. 117 «Le prime testimonianze di questo genere si trovano nella scuola …»
 - 36 · «Con questi auditores naturalmente si discuteva di casi concreti e venivano date una molteplicità …» → p. 117 «Sappiamo che il maestro riuniva intorno a sé degli auditores, …»
 
@@ -262,18 +266,21 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 - 38 · «(Altri motivi per cui si pensa ad un contrasto\ competizione)» → p. 161 «Per spiegare la contrapposizione fra le scuole sono state proposte …»
 - 36 · «Un’altra chiave di lettura vede il contrapporsi:» → p. 161 «Un'altra lettura oppone il tradizionalismo dei sabiniani all'innovazione dei proculiani.»
 
+### p. 164 · 1 su 6
+
+- 35 · «(Possibile domanda d’esame)» → p. 164 «È possibile tracciare una linea che va dalla repubblica al …»
+
 ### p. 165 · 2 su 26
 
 - 38 · «Dall’altro la forma del commento edittale» → p. 165 «il commento all'editto.»
-- 33 · «E anche se rare, sono presenti alcune monografie.» → p. 165 «alcune monografie, poche, come il De usurpationibus di Appio Claudio …»
+- 33 · «E anche se rare, sono presenti alcune monografie.» → p. 165 «poche monografie: per esempio il De usurpationibus attribuito ad Appio …»
 
 ### p. 166 · 1 su 17
 
 - 18 · «Dopodiché viene posto il quesito.» → p. 165 «Occupano poi un posto a parte le opere di diritto …»
 
-### p. 169 · 2 su 22
+### p. 169 · 1 su 22
 
-- 39 · «il cammino era già stato indicato da alcuni decenni.)» → p. 169 «Almeno per il diritto penale, comunque, la novità non è …»
 - 31 · «Ulpiano (Deappellationibus)ediModestino(Depoenis) sono scritti significativi.» → p. 169 «di Ulpiano, il De appellationibus;»
 
 ### **p. 174** · 1 su 1
@@ -292,9 +299,14 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 23 · «Ma questa non è l’unica divisione che frammenta la società: si distinguono senatori e …» → p. 180 «più in generale tutti i mestieri assumono un forte carattere …»
 
-### p. 183 · 1 su 16
+### p. 181 · 1 su 16
+
+- 36 · «Generale Quando si parla di costituzione ad efficacia generale, si fa riferimento a quelle …» → p. 181 «Queste forme provengono dal principato, nel quale l'imperatore stabiliva le …»
+
+### p. 183 · 2 su 16
 
 - 37 · «Se a partire dall’età tardo antica il diritto romano si era sempre caratterizzato per …» → p. 183 «Per secoli il diritto romano era stato un sistema a …»
+- 37 · «tant'è che nel testo, quando parla di “coloro che considerano leggi le usanze ancestrali”, …» → p. 183 «chi tratta come leggi le usanze degli antenati è detto …»
 
 ### p. 184 · 1 su 11
 
@@ -306,7 +318,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 197 · 2 su 18
 
-- 35 · «→ Lo scopo di queste compilazioni era vario:» → p. 197 «Gli scopi di queste compilazioni erano diversi:»
+- 36 · «→ Lo scopo di queste compilazioni era vario:» → p. 197 «Gli scopi di queste compilazioni erano diversi:»
 - 39 · «Altre invece furono volte a rendere più facile la gestione delle popolazioni assoggettate di …» → p. 197 «altre ancora servivano a rendere più semplice il governo delle …»
 
 ### p. 198 · 1 su 16
@@ -321,7 +333,8 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 37 · «Il tutto quasi con una subordinazione formale ai testi: veniva svolta un’analisi pedissequa, che …» → p. 214 «L'atteggiamento è di sottomissione formale ai testi: un'analisi fedele e …»
 
-### p. 221 · 2 su 24
+### p. 221 · 3 su 24
 
 - 19 · «391 Il discorso di Bretone viene intervallato da alcune parole della Const.» → p. 221 «Il diritto è vivo e in movimento: interpretazioni e interventi …»
 - 35 · «Tanta relative alla giustificazione che Giustignano tenta di dare a questi suoi interventi.» → p. 221 «Restava però la coscienza della natura delle cose umane, che …»
+- 29 · «E quindi è capito della “fortuna imperiale ... smette mai di imitarlo”» → p. 222 «L'imperatore arriva a imitare il compito divino di ricondurre ogni …»

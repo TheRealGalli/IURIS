@@ -238,15 +238,21 @@ try {
         } else {
           await p.evaluate((d) => { location.hash = `#/originali?doc=${d}&modo=testo`; }, doc);
           await p.waitForSelector('[data-lettura-block]', { timeout: 20000 });
-          if (!(await p.locator('button[aria-label="Mappa personale"]').first().isVisible())) { await p.click('button[aria-label="Scegli testo e sezione"]'); await p.waitForTimeout(300); }
-          await p.locator('button[aria-label="Mappa personale"]').filter({ visible: true }).first().click();
+          // Su iPad si tocca (come col dito): con il clic del mouse il puntatore resterebbe fermo dove poi compare il
+          // foglio della mappa, e WebKit, ridisegnando, manda un mouseover su una scheda (un passaggio vero, ~100 ms dopo).
+          const premi = (l) => cfg.touch ? l.tap() : l.click();
+          if (!(await p.locator('button[aria-label="Mappa personale"]').first().isVisible())) { await premi(p.locator('button[aria-label="Scegli testo e sezione"]').first()); await p.waitForTimeout(300); }
+          await premi(p.locator('button[aria-label="Mappa personale"]').filter({ visible: true }).first());
           const t1 = Date.now();
           await p.waitForSelector('.lettura-pannello .mg-scheda', { timeout: 30000 });
           tempi.push({ dove: `${dove} pannello`, disegno: Date.now() - t1 });
+          // Si misura a mappa assestata (lezioni calcolate, eventuali passaggi sintetici già arrivati), non al primo fotogramma.
+          await mappaCompleta(p);
+          await p.waitForTimeout(500);
           const q = await p.evaluate(misuraLayout);
           for (const g of q.righe) if (g.n >= 2) verifica(g.perRiga >= 2, `${dove} pannello: schede della stessa sezione in colonna`);
           if (FOTO && materia === 'diritto-romano' && cfg.id !== 'pc-chromium') await p.screenshot({ path: path.join(FOTO, `${PREFISSO}-pannello-lettore-${cfg.id}.png`) });
-          verifica(q.archi === 0, `${dove} pannello: collegamenti accesi senza passaggio`);
+          verifica(q.archi === 0 && q.etichette === 0, `${dove} pannello: collegamenti accesi senza passaggio (${q.archi} archi, ${q.etichette} etichette)`);
           if (FOTO && cfg.id === 'pc-chromium' && materia === 'diritto-romano') await p.screenshot({ path: path.join(FOTO, `${PREFISSO}-pannello-lettore.png`) });
         }
         await ctx.close();

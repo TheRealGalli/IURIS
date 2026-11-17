@@ -37,24 +37,28 @@
     {
       "id": "p064-b010",
       "pagina": 64,
-      "markdown": "**Legittimazione.** È **legittimato attivo** chi si dichiara proprietario e non ha il [[possesso|possesso]] della cosa. È **legittimato passivo** chi la possiede o la detiene, e dunque è in grado di restituirla. Il detentore può chiedere di essere estromesso dal processo indicando la persona per conto della quale detiene (*laudatio auctoris*), perché l'attore prosegua contro di lei.",
+      "markdown": "**Legittimazione.** È **legittimato attivo** chi si dichiara proprietario e non ha il [[possesso|possesso]] della cosa. È **legittimato passivo** chi la possiede o la detiene, e dunque è in grado di restituirla. Il [[detenzione|detentore]] può chiedere di essere estromesso dal processo indicando la persona per conto della quale detiene (*laudatio auctoris*), perché l'attore prosegua contro di lei.",
       "concetti": [
-        "possesso"
+        "possesso",
+        "detenzione"
       ]
     },
     {
       "id": "p064-b011",
       "pagina": 64,
-      "markdown": "È sufficiente che il convenuto abbia il [[possesso|possesso]] o la detenzione al momento della domanda. Se poi smette di averla per fatto proprio (ad esempio perché l'ha venduta",
+      "markdown": "È sufficiente che il convenuto abbia il [[possesso|possesso]] o la [[detenzione|detenzione]] al momento della domanda. Se poi smette di averla per fatto proprio (ad esempio perché l'ha venduta",
       "concetti": [
-        "possesso"
+        "possesso",
+        "detenzione"
       ]
     },
     {
       "id": "p065-b001",
       "pagina": 65,
-      "markdown": "a un terzo), l'azione continua contro di lui, anche se non potrà più condurre alla restituzione diretta. Il convenuto dovrà recuperare il bene per l'attore a proprie spese oppure, se non vi riesce, pagargliene il valore, e in ogni caso risarcire il danno. L'attore resta comunque libero di agire direttamente contro il nuovo possessore per riavere la cosa; se la ottiene, deve restituire al precedente convenuto la somma ricevuta in sostituzione.",
-      "concetti": []
+      "markdown": "a un terzo), l'azione continua contro di lui, anche se non potrà più condurre alla restituzione diretta. Il convenuto dovrà recuperare il bene per l'attore a proprie spese oppure, se non vi riesce, pagargliene il valore, e in ogni caso risarcire il danno. L'attore resta comunque libero di agire direttamente contro il nuovo [[possesso|possessore]] per riavere la cosa; se la ottiene, deve restituire al precedente convenuto la somma ricevuta in sostituzione.",
+      "concetti": [
+        "possesso"
+      ]
     },
     {
       "id": "p065-b002",
@@ -65,7 +69,7 @@
     {
       "id": "p065-b003",
       "pagina": 65,
-      "markdown": "- Se ha acquistato **a titolo originario**, basta provare il fatto che ha prodotto l'acquisto (ad esempio l'[[usucapione|usucapione]] o l'[[accessione|accessione]]).\n- Se ha acquistato **a titolo derivativo** (ad esempio comprando), non basta produrre il proprio titolo, perché il venditore potrebbe non essere stato proprietario e quindi non aver potuto trasferire nulla. L'attore dovrebbe provare anche gli acquisti dei suoi predecessori, risalendo fino a un acquisto originario: una prova quasi impossibile, detta per questo ***probatio diabolica***.",
+      "markdown": "- Se ha acquistato **a titolo originario**, basta provare il fatto che ha prodotto l'acquisto (ad esempio l'[[usucapione|usucapione]] o l'[[accessione|accessione]]).\n- Se ha acquistato **a titolo derivativo** (ad esempio comprando), non basta produrre il proprio titolo, perché il venditore potrebbe non essere stato proprietario e quindi non aver potuto trasferire nulla. L'attore dovrebbe provare anche gli acquisti dei suoi predecessori, risalendo fino a un acquisto originario: una prova quasi impossibile, detta per questo ***[[azione-di-rivendicazione|probatio diabolica]]***.",
       "concetti": [
         "usucapione",
         "accessione",
@@ -81,16 +85,19 @@
     {
       "id": "p065-b005",
       "pagina": 65,
-      "markdown": "- Per i **[[beni-mobili|beni mobili]]** basta dimostrare che, anche se si fosse acquistato da chi non era proprietario (acquisto *a non domino*), la [[proprieta|proprietà]] sarebbe comunque passata per la regola «[[possesso-vale-titolo|possesso vale titolo]]» (art. 1153 c.c.): l'attore ha ricevuto il [[possesso|possesso]] in buona fede e in base a un titolo idoneo a trasferire la proprietà.\n- Per i **[[beni-immobili|beni immobili]]**, e per i mobili ai quali quella regola non si applica ([[beni-mobili-registrati|beni mobili registrati]], [[universalita-di-mobili|universalità di mobili]]), occorre provare che, anche nell'ipotesi di acquisto *a non domino*, la proprietà sarebbe stata acquistata per **[[usucapione|usucapione]]**: l'attore ha posseduto il bene, da solo o sommando il proprio possesso a quello dei suoi danti causa (successione e [[accessione|accessione]] nel possesso, art. 1146 c.c.), per tutto il tempo necessario (art. 1158 e seguenti c.c.).",
+      "markdown": "- Per i **[[beni-mobili|beni mobili]]** basta dimostrare che, anche se si fosse acquistato da chi non era proprietario (acquisto *a non domino*), la [[proprieta|proprietà]] sarebbe comunque passata per la regola «[[possesso-vale-titolo|possesso vale titolo]]» (art. 1153 c.c.): l'attore ha ricevuto il [[possesso|possesso]] in [[buona-fede-possessoria|buona fede]] e in base a un [[titolo-idoneo|titolo idoneo]] a trasferire la proprietà.\n- Per i **[[beni-immobili|beni immobili]]**, e per i mobili ai quali quella regola non si applica ([[beni-mobili-registrati|beni mobili registrati]], [[universalita-di-mobili|universalità di mobili]]), occorre provare che, anche nell'ipotesi di acquisto *a non domino*, la proprietà sarebbe stata acquistata per **[[usucapione|usucapione]]**: l'attore ha posseduto il bene, da solo o sommando il proprio possesso a quello dei suoi danti causa ([[successione|successione]] e [[accessione|accessione]] nel possesso, art. 1146 c.c.), per tutto il tempo necessario (art. 1158 e seguenti c.c.).",
       "concetti": [
         "beni-mobili",
         "proprieta",
         "possesso-vale-titolo",
         "possesso",
+        "buona-fede-possessoria",
+        "titolo-idoneo",
         "beni-immobili",
         "beni-mobili-registrati",
         "universalita-di-mobili",
         "usucapione",
+        "successione",
         "accessione"
       ]
     },
@@ -126,8 +133,10 @@
     {
       "id": "p065-b009",
       "pagina": 65,
-      "markdown": "La disciplina della rivendicazione è nell'art. 948 c.c.: «Il proprietario può rivendicare la cosa da chiunque la possiede o detiene e può proseguire l'esercizio dell'azione anche se costui, dopo la domanda, ha cessato, per fatto proprio, di possedere o detenere la cosa. In tal caso il convenuto è obbligato a ricuperarla per l'attore a proprie spese, o, in mancanza, a corrispondergliene il valore, oltre a risarcirgli il danno. Il proprietario, se consegue direttamente dal nuovo possessore o detentore la restituzione della cosa, è tenuto a restituire al precedente possessore o detentore la somma ricevuta in luogo di essa. L'[[azione-di-rivendicazione|azione di rivendicazione]] non si prescrive, salvi gli effetti dell'acquisto della [[proprieta|proprietà]] da parte di altri per [[usucapione|usucapione]]».",
+      "markdown": "La disciplina della rivendicazione è nell'art. 948 c.c.: «Il proprietario può rivendicare la cosa da chiunque la possiede o detiene e può proseguire l'esercizio dell'azione anche se costui, dopo la domanda, ha cessato, per fatto proprio, di possedere o detenere la cosa. In tal caso il convenuto è obbligato a ricuperarla per l'attore a proprie spese, o, in mancanza, a corrispondergliene il valore, oltre a risarcirgli il danno. Il proprietario, se consegue direttamente dal nuovo [[possesso|possessore]] o [[detenzione|detentore]] la restituzione della cosa, è tenuto a restituire al precedente possessore o detentore la somma ricevuta in luogo di essa. L'[[azione-di-rivendicazione|azione di rivendicazione]] non si prescrive, salvi gli effetti dell'acquisto della [[proprieta|proprietà]] da parte di altri per [[usucapione|usucapione]]».",
       "concetti": [
+        "possesso",
+        "detenzione",
         "azione-di-rivendicazione",
         "proprieta",
         "usucapione"
@@ -136,10 +145,11 @@
     {
       "id": "p065-b010",
       "pagina": 65,
-      "markdown": "**b) L'accertamento della [[proprieta|proprietà]].** L'azione di mero accertamento è ammessa dalla [[giurisprudenza|giurisprudenza]] a favore di chi, possessore o no, ha interesse a ottenere una sentenza che dichiari con forza di giudicato che egli è proprietario di un bene, ad esempio perché altri lo contestano. Non mira a recuperare la cosa (che magari l'attore ha già), ma solo a eliminare l'incertezza sulla sua appartenenza.",
+      "markdown": "**b) L'accertamento della [[proprieta|proprietà]].** L'azione di mero accertamento è ammessa dalla [[giurisprudenza|giurisprudenza]] a favore di chi, [[possesso|possessore]] o no, ha interesse a ottenere una sentenza che dichiari con forza di giudicato che egli è proprietario di un bene, ad esempio perché altri lo contestano. Non mira a recuperare la cosa (che magari l'attore ha già), ma solo a eliminare l'incertezza sulla sua appartenenza.",
       "concetti": [
         "proprieta",
-        "giurisprudenza"
+        "giurisprudenza",
+        "possesso"
       ]
     },
     {

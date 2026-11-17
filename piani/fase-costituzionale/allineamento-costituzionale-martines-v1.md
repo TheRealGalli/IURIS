@@ -1,17 +1,17 @@
 # Allineamento costituzionale-martines-v1 → costituzionale-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs costituzionale-martines-v1 costituzionale-iuris-v1` (2026-11-12).
+Generato da `node scripts/allinea-originali.mjs costituzionale-martines-v1 costituzionale-iuris-v1` (2026-11-17).
 Documento vecchio: storia git, commit 0c530ab. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 517 / 4740 |
-| Blocchi / frasi nuove | 4469 / 8615 |
+| Blocchi / frasi nuove | 4463 / 8291 |
 | Frasi vecchie con almeno 3 parole piene | 4185 |
-| … con corrispondenza sicura (≥ 40) | 4011 (95,8%) |
-| … pesate per parole piene | 96,2% |
+| … con corrispondenza sicura (≥ 40) | 4021 (96,1%) |
+| … pesate per parole piene | 96,5% |
 | Senza alcuna corrispondenza | 0 |
-| Recuperate fuori ordine | 471 |
+| Recuperate fuori ordine | 478 |
 | Punteggio mediano | 70 |
 
 ## Frasi vecchie con punteggio basso, pagina per pagina
@@ -60,7 +60,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 14 · 1 su 13
 
-- 38 · «17 della legge n.400 del 1988 dispone che con D.P.R., previa deliberazione del Consiglio …» → p. 14 «Il modello è fissato dalla legge n. 400 del 1988, …»
+- 39 · «17 della legge n.400 del 1988 dispone che con D.P.R., previa deliberazione del Consiglio …» → p. 14 «Il modello è fissato dalla legge n. 400 del 1988, …»
 
 ### p. 15 · 1 su 20
 
@@ -77,11 +77,11 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 ### p. 18 · 2 su 21
 
 - 26 · «esecuzione a norme in essa contenute.» → p. 18 «il CNEL adotta regolamenti propri in alcune materie, approvati con …»
-- 30 · «È un fatto produttivo di diritto e in ciò sta la sua peculiarità.» → p. 18 «È diritto creato dagli stessi destinatari.»
+- 29 · «È un fatto produttivo di diritto e in ciò sta la sua peculiarità.» → p. 18 «È diritto creato dagli stessi destinatari.»
 
 ### p. 23 · 1 su 18
 
-- 29 · «Infatti, alla modifica del principio non può non aver partecipato anche lo Stato italiano, …» → p. 23 «Si precisa che l'adattamento dell'art. 10 non equivale alla ratifica …»
+- 28 · «Infatti, alla modifica del principio non può non aver partecipato anche lo Stato italiano, …» → p. 23 «L'adattamento dell'art. 10, del resto, non equivale alla ratifica di …»
 
 ### p. 25 · 1 su 18
 
@@ -105,12 +105,9 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 36 · «il decreto legge che, a norma dell’art.» → p. 31 «il decreto-legge, per l'art. 77, perde efficacia se non è …»
 
-### p. 38 · 1 su 12
+### p. 40 · 3 su 15
 
-- 35 · «autonomamente il loro ordinamento soltanto nei limiti preventivamente stabiliti dallo Stato.» → p. 37 «Tornando alla definizione di Stato: le circoscrizioni territoriali minori nelle …»
-
-### p. 40 · 2 su 15
-
+- 28 · «Stato chi non facesse parte di tale classe.» → p. 38 «Spesso lo Stato è diventato lo strumento di fini non …»
 - 38 · «Questo fenomeno trova il suo fondamento nella realtà economico-sociale a cavallo tra 800 e …» → p. 40 «Alla base vi sono le trasformazioni economiche e sociali tra …»
 - 30 · «Un’ulteriore forma di Stato,propria,fino a qualche tempo fa,soprattutto dei paesi dell’Est europeo,era data dallo …» → p. 40 «Un'altra forma, diffusa fino a tempi recenti soprattutto nell'Europa dell'Est, …»
 
@@ -120,12 +117,11 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 45 · 1 su 17
 
-- 36 · «L’immunità territoriale si ha quando una porzione del territorio statale risulta parzialmente immune o …» → p. 45 «Si ha immunità territoriale quando una parte del territorio dello …»
+- 35 · «L’immunità territoriale si ha quando una porzione del territorio statale risulta parzialmente immune o …» → p. 45 «Si ha immunità territoriale quando una parte del territorio dello …»
 
-### p. 50 · 2 su 25
+### p. 50 · 1 su 25
 
 - 39 · «Lo Stato apparato e la sua organizzazione: a) le funzioni dello Stato» → p. 50 «Si chiama funzione l'attività complessiva rivolta a produrre gli atti …»
-- 37 · «17. b) le forme di governo» → p. 50 «Le forme di governo»
 
 ### p. 53 · 1 su 19
 
@@ -133,13 +129,13 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 55 · 2 su 19
 
-- 24 · «IN BASE ALLA LORO FORMAZIONE:» → p. 55 «Classificazione degli organi: la formazione»
-- 34 · «Se tali organi venissero a mancare o fosse mutato il loro modo di formazione …» → p. 55 «Se questi organi mancassero, o cambiassero il modo in cui …»
+- 28 · «IN BASE ALLA LORO FORMAZIONE:» → p. 55 «Classificazione degli organi: la formazione»
+- 38 · «Se tali organi venissero a mancare o fosse mutato il loro modo di formazione …» → p. 55 «Se questi organi mancassero, o cambiassero il modo in cui …»
 
 ### p. 58 · 2 su 15
 
 - 37 · «Rispetto a queste norme e a questa struttura,la restante organizzazione appare come complementare anche …» → p. 58 «In ogni gruppo sociale si possono riconoscere alcune regole e …»
-- 35 · «Premesso questo,va però detto che è possibile individuare in determinate epoche storiche un concetto …» → p. 58 «Si possono così raggruppare le costituzioni di impronta liberaldemocratica, proprie …»
+- 39 · «Premesso questo,va però detto che è possibile individuare in determinate epoche storiche un concetto …» → p. 58 «Si possono così raggruppare le costituzioni di impronta liberaldemocratica, proprie …»
 
 ### p. 64 · 1 su 21
 
@@ -174,10 +170,6 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 ### p. 72 · 1 su 9
 
 - 38 · «Ora,poiché il bicameralismo ha portato a giudizio di molti a diversi aspetti negativi(“il Senato …» → p. 72 «strutturali, come la trasformazione del Senato in una «Camera delle …»
-
-### p. 73 · 1 su 17
-
-- 38 · «b) persone che abbiano impiego da governi esteri,al fine di impedire possibili interferenze straniere …» → p. 73 «chi ha un impiego alle dipendenze di governi stranieri, per …»
 
 ### p. 74 · 2 su 13
 
@@ -223,7 +215,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 92 · 2 su 18
 
-- 38 · «e ciò in ragione dell’incidenza di queste materie sull’indirizzo politico.» → p. 92 «In prima battuta si potrebbe pensare a tutto ciò che …»
+- 37 · «e ciò in ragione dell’incidenza di queste materie sull’indirizzo politico.» → p. 92 «In prima battuta si potrebbe pensare a tutto ciò che …»
 - 33 · «In tal modo però viene fatta anche cadere la riserva di legge dell’Assemblea per …» → p. 92 «L'art. 72 consente ai regolamenti di prevedere procedimenti abbreviati per …»
 
 ### p. 94 · 3 su 16
@@ -278,10 +270,9 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 - 34 · «nel caso di risultato contrario all’abrogazione,ne è data notizia;» → p. 117 «Se prevale validamente il No, se ne dà notizia, e …»
 - 33 · «Se prima della data di svolgimento, la legge o l’atto avente forza di legge …» → p. 117 «L'Ufficio accerta anche se, prima del voto, la legge o …»
 
-### p. 120 · 2 su 23
+### p. 120 · 1 su 23
 
-- 38 · «il parere del Consiglio dei ministri.» → p. 120 «Il Consiglio di gabinetto»
-- 39 · «Non è da escludere infatti che il concreto funzionamento del Consiglio di Gabinetto finisca …» → p. 120 «una gerarchia di fatto tra ministri di serie A («superministri») …»
+- 39 · «Non è da escludere infatti che il concreto funzionamento del Consiglio di Gabinetto finisca …» → p. 120 «In ogni caso il Consiglio di gabinetto resta una sede …»
 
 ### p. 121 · 1 su 14
 
@@ -291,11 +282,9 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 28 · «La Corte ha precisato(con la sent.103 e 104 del 2007)che questa possibilità deve ritenersi …» → p. 122 «La Corte ha inoltre posto limiti severi allo spoil system, …»
 
-### **p. 124** · 3 su 9
+### p. 124 · 1 su 9
 
 - 24 · «assunto,anche se con somma cautela,dal Presidente della Repubblica in caso di “crisi del sistema” …» → p. 124 «Terminato questo giro, il Presidente ha gli elementi per affidare …»
-- 19 · «L’incaricato di regola non accetta semplicemente la nomina,ma si riserva di accettare,o meglio,accetta l’incarico …» → p. 124 «Terminato questo giro, il Presidente ha gli elementi per affidare …»
-- 38 · «Qualora poi la rinuncia all’incarico sia dovuta» → p. 124 «Se il tentativo fallisce, l'incaricato torna dal Presidente della Repubblica …»
 
 ### p. 130 · 2 su 12
 
@@ -330,10 +319,6 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 35 · «I TRIBUNALI AMMINISTRATIVI REGIONALI:» → p. 148 «I tribunali militari»
 
-### p. 151 · 1 su 18
-
-- 39 · «Si vede dunque come i criteri di riparto delle controversie tra giurisprudenza ordinaria e …» → p. 151 «Il riparto tende quindi a farsi per materia, abbandonando poco …»
-
 ### p. 154 · 1 su 19
 
 - 33 · «La Costituzione italiana del ’48 ha segnato una svolta fondamentale perché,come si è visto,ha …» → p. 154 «La Costituzione ha cambiato le cose, trasferendo gran parte di …»
@@ -347,6 +332,10 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 30 · «ha una serie di competenze in ordine» → p. 161 «Il Presidente della Repubblica non risponde politicamente in sede istituzionale: …»
 
+### p. 163 · 1 su 17
+
+- 37 · «può nominare 5 senatori a vita.» → p. 162 «nomina i senatori a vita, entro il limite di cinque …»
+
 ### p. 164 · 1 su 13
 
 - 37 · «Nel caso in cui il Governo venga battuto da un voto di sfiducia,il Presidente …» → p. 164 «Quando l'esecutivo perde la fiducia, il Presidente considera le ragioni …»
@@ -357,16 +346,8 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 168 · 2 su 12
 
-- 33 · «Il carattere rigido di una costituzione richiede che le sue norme vengano garantite contro …» → p. 168 «Una Costituzione rigida pone al legislatore ordinario dei limiti, sia …»
+- 32 · «Il carattere rigido di una costituzione richiede che le sue norme vengano garantite contro …» → p. 168 «Una Costituzione rigida pone al legislatore ordinario dei limiti, sia …»
 - 28 · «E’ da rilevare che nel nostro ordinamento non è ammesso il ricorso individuale alla …» → p. 168 «Per questo è stato sì affidato alla Corte, ma con …»
-
-### p. 172 · 1 su 11
-
-- 39 · «Si ha invece VIZIO MATERIALE quando la norma contenuta in una legge ordinaria o …» → p. 172 «Contrasto con la Costituzione: la disposizione di legge, o di …»
-
-### p. 173 · 1 su 17
-
-- 39 · «D’altra parte,l’illegittimità costituzionale di un regolamento può sempre essere accertata in sede giurisdizionale(ordinaria o …» → p. 173 «Il regolamento incostituzionale, del resto, non resta senza rimedio: lo …»
 
 ### p. 174 · 1 su 14
 
@@ -374,15 +355,11 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 175 · 1 su 17
 
-- 27 · «costituzionale sia nel caso di giudizio sulle accuse.» → p. 176 «La pubblicazione serve a far sapere a tutti che si …»
+- 26 · «costituzionale sia nel caso di giudizio sulle accuse.» → p. 176 «La pubblicazione serve a far sapere a tutti che si …»
 
 ### p. 176 · 1 su 13
 
 - 26 · «Il modo di instaurazione del giudizio incidentale presenta dunque l’evidente inconveniente di essere strettamente …» → p. 176 «La pubblicazione serve a far sapere a tutti che si …»
-
-### p. 177 · 1 su 15
-
-- 35 · «Con la nuova normativa costituzionale,Stato e Regione vengono posti sullo stesso piano per quanto …» → p. 177 «Per le leggi regionali il termine decorre dalla pubblicazione nel …»
 
 ### p. 178 · 1 su 14
 
@@ -390,7 +367,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 180 · 2 su 13
 
-- 28 · «Occorre a questo punto chiedersi fino a che punto si estenda l’efficacia retroattiva della …» → p. 180 «L'art. 136, primo comma, gli impone di accettare la cessazione …»
+- 30 · «Occorre a questo punto chiedersi fino a che punto si estenda l’efficacia retroattiva della …» → p. 180 «Un esempio: dichiarata illegittima una norma di un decreto legislativo, …»
 - 39 · «L’ILLEGITTIMITA’ COSTITUZIONALE CONSEGUENZIALE:» → p. 180 «Con la medesima pronuncia di accoglimento la Corte ha facoltà …»
 
 ### p. 182 · 1 su 11
@@ -401,25 +378,25 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 31 · «Sezione II- I CONFLITTI DI ATTRIBUZIONE» → p. 184 «In base all'art. 134 Cost. la Corte decide anche «sui …»
 
-### p. 186 · 3 su 14
+### p. 186 · 2 su 14
 
-- 33 · «La regola ha però le sue eccezioni:la Corte ha infatti ammesso che un ministro,nella …» → p. 186 «Con la sentenza n. 7 del 1996, sul caso Mancuso, …»
 - 29 · «Ricapitolando,soggetti del conflitto possono essere:» → p. 186 «Ne segue che possono essere parti del conflitto:»
 - 37 · «le Camere(singolarmente e nel loro complesso);» → p. 186 «le commissioni d'inchiesta delle Camere;»
 
-### p. 188 · 2 su 17
+### p. 188 · 3 su 17
 
 - 37 · «Ne consegue che l’atto che dà luogo a conflitto può essere un qualsiasi atto …» → p. 188 «In ogni caso, perché nasca un conflitto fra Stato e …»
+- 35 · «I REATI PRESIDENZIALI (RINVIO)» → p. 188 «I reati presidenziali, cioè alto tradimento e attentato alla Costituzione …»
 - 37 · «La deliberazione è adottata a scrutinio segreto.» → p. 188 «Il voto è segreto e richiede la maggioranza assoluta dei …»
 
 ### p. 189 · 2 su 17
 
-- 19 · «Sezione IV CONSIDERAZIONI CONCLUSIVE» → p. 189 «Sezione IV: uno sguardo d'insieme»
-- 36 · «dei conflitti fra Stato e Regioni riguardanti anch’essi la delimitazione costituzionale delle rispettive attribuzioni;» → p. 187 «Dalla formula dell'art. 37 della legge 87 del 1953 si …»
+- 20 · «Sezione IV CONSIDERAZIONI CONCLUSIVE» → p. 189 «Sezione IV: uno sguardo d'insieme»
+- 35 · «dei conflitti fra Stato e Regioni riguardanti anch’essi la delimitazione costituzionale delle rispettive attribuzioni;» → p. 189 «Alla Corte spetta dunque l'interpretazione finale della Costituzione: in base …»
 
 ### p. 190 · 1 su 11
 
-- 33 · «Ormai da oltre 50 anni, non funziona più.» → p. 190 «Perché non opera più»
+- 32 · «Ormai da oltre 50 anni, non funziona più.» → p. 190 «Perché non opera più»
 
 ### p. 191 · 1 su 14
 
@@ -429,10 +406,9 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 38 · «La “pari dignità sociale”consacrata nella norma sta inoltre a significare che non esistono più …» → p. 192 «L'eguaglianza davanti alla legge non è una novità: la proclamavano …»
 
-### p. 193 · 2 su 16
+### p. 193 · 1 su 16
 
-- 36 · «Nella specie,l’uso del canone della ragionevolezza da parte della Corte costituzionali mira a valutare …» → p. 193 «Situazioni uguali e situazioni diverse»
-- 35 · «La Costituzione infine contiene numerose applicazioni del principio di eguaglianza formale,quali l’eguale libertà di …» → p. 193 «Art. 29: limiti all'eguaglianza dei coniugi, posti dalla legge a …»
+- 31 · «La Costituzione infine contiene numerose applicazioni del principio di eguaglianza formale,quali l’eguale libertà di …» → p. 193 «Art. 29: limiti all'eguaglianza dei coniugi, posti dalla legge a …»
 
 ### p. 198 · 1 su 15
 
@@ -457,10 +433,6 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 ### p. 206 · 1 su 14
 
 - 31 · «La libertà di associarsi è stata ulteriormente limitata dalla legge n.205 del 1993,che ha …» → p. 206 «La legge n. 205/1993 ha modificato la normativa del 1975 …»
-
-### p. 210 · 1 su 10
-
-- 37 · «Né vale ad incidere sulla libertà di stampa la REGISTRAZIONE presso la cancelleria del …» → p. 210 «Non contrasta con la libertà di stampa l'obbligo di registrazione …»
 
 ### p. 211 · 1 su 8
 
@@ -521,26 +493,26 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 245 · 2 su 15
 
-- 29 · «Come si vede,la differenza tra Regioni di diritto comune e Regioni a Statuto speciale …» → p. 245 «La Regione che ottiene più competenze non diventa una Regione …»
+- 33 · «Come si vede,la differenza tra Regioni di diritto comune e Regioni a Statuto speciale …» → p. 245 «La Regione che ottiene più competenze non diventa una Regione …»
 - 39 · «Gli elementi di differenziazione fra le Regioni a Statuto speciale e le Regioni di …» → p. 245 «alcuni aspetti del sistema finanziario.»
 
 ### p. 252 · 1 su 13
 
 - 31 · «SEZIONE III- I RACCORDI FRA LO STATO E LE REGIONI» → p. 252 «Le Regioni esercitano ormai, nelle loro materie, gran parte delle …»
 
-### p. 253 · 1 su 16
-
-- 36 · «nell’ampia sfera di discrezionalità che gli è propria.» → p. 253 «La discrezionalità del legislatore»
-
 ### p. 255 · 3 su 16
 
-- 34 · «autonomia,bene può la decisione ultima essere rimessa unicamente allo Stato,sia pure dopo che le …» → p. 255 «Fuori dai casi in cui serve davvero il consenso regionale, …»
+- 38 · «autonomia,bene può la decisione ultima essere rimessa unicamente allo Stato,sia pure dopo che le …» → p. 255 «Fuori dai casi in cui serve davvero il consenso regionale, …»
 - 32 · «LO STATUTO:POSIZIONE NEL SISTEMA DELLE FONTI E CONTENUTO» → p. 255 «Lo statuto al vertice delle fonti regionali»
-- 30 · «Ne consegue che la revisione dello Statuto può avvenire soltanto con l’adozione dello stesso …» → p. 255 «la forma di governo: non è una riserva piena, perché …»
+- 33 · «Ne consegue che la revisione dello Statuto può avvenire soltanto con l’adozione dello stesso …» → p. 255 «la forma di governo: non è una riserva piena, perché …»
 
 ### p. 256 · 1 su 14
 
 - 34 · «LE LEGGI REGIONALI ORDINARIE A)IL PROCEDIMENTO DI FORMAZIONE» → p. 256 «Come quello delle leggi statali, il procedimento della legge regionale …»
+
+### p. 258 · 1 su 18
+
+- 39 · «Tuttavia le Regioni non sono escluse dai processi formativi e attuativi delle norme internazionali …» → p. 258 «Gli statuti sono attuati da norme di attuazione, decreti legislativi …»
 
 ### p. 260 · 1 su 13
 

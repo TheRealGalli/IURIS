@@ -1,17 +1,17 @@
 # Allineamento filosofia-ssg-incampo-v1 → filosofia-ssg-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs filosofia-ssg-incampo-v1 filosofia-ssg-iuris-v1 --scostamento 192` (2026-11-12).
-Documento vecchio: storia git, commit d261ddf. Modo: pagina per pagina (p-1…p+1), pagine vecchie spostate di 192: le pagine qui sotto sono quelle del testo nuovo. Soglia: 40.
+Generato da `node scripts/allinea-originali.mjs filosofia-ssg-incampo-v1 filosofia-ssg-iuris-v1 --scostamento 192` (2026-11-17).
+Documento vecchio: storia git, commit 8b74d70. Modo: pagina per pagina (p-1…p+1), pagine vecchie spostate di 192: le pagine qui sotto sono quelle del testo nuovo. Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 250 / 895 |
-| Blocchi / frasi nuove | 2329 / 5107 |
+| Blocchi / frasi nuove | 2327 / 5097 |
 | Frasi vecchie con almeno 3 parole piene | 829 |
 | … con corrispondenza sicura (≥ 40) | 818 (98,7%) |
 | … pesate per parole piene | 98,8% |
 | Senza alcuna corrispondenza | 3 |
-| Recuperate fuori ordine | 76 |
+| Recuperate fuori ordine | 75 |
 | Punteggio mediano | 79 |
 
 ## Frasi vecchie con punteggio basso, pagina per pagina

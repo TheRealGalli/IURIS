@@ -287,6 +287,36 @@
   ],
   "relazioni": [
     {
+      "da": "donazione-modale",
+      "a": "donazione",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "revocazione-donazione",
+      "a": "donazione",
+      "tipo": "contrasta",
+      "etichetta": "scioglie nei soli casi di legge la"
+    },
+    {
+      "da": "trascrizione",
+      "a": "efficacia-dichiarativa-trascrizione",
+      "tipo": "collegato",
+      "etichetta": "ha di regola"
+    },
+    {
+      "da": "continuita-trascrizioni",
+      "a": "trascrizione",
+      "tipo": "parte-di",
+      "etichetta": "è un principio della"
+    },
+    {
+      "da": "titolo-per-trascrizione",
+      "a": "trascrizione",
+      "tipo": "collegato",
+      "etichetta": "è il documento necessario per la"
+    },
+    {
       "da": "donazione-indiretta",
       "a": "simulazione",
       "tipo": "contrasta",
@@ -299,7 +329,57 @@
       "etichetta": "fa prevalere la trascrizione sul"
     }
   ],
-  "eventi": [],
+  "eventi": [
+    {
+      "id": "ev-legge-semplificazioni-2025",
+      "anno": 2025,
+      "data": "18 dicembre 2025",
+      "titolo": "Legge 182/2025: assenza, morte presunta e donazioni",
+      "descrizione": "In vigore da questa data: l'assenza si dichiara dopo un anno e la morte presunta dopo cinque anni dall'ultima notizia; la riduzione delle donazioni non colpisce più i terzi acquirenti dal donatario e la domanda si trascrive.",
+      "tipo": "legge",
+      "concetti": [
+        "assenza",
+        "morte-presunta",
+        "azione-di-riduzione"
+      ],
+      "pagine": [
+        238,
+        238
+      ]
+    },
+    {
+      "id": "ev-trascrizione-preliminare-1997",
+      "anno": 1997,
+      "data": "28 febbraio 1997",
+      "titolo": "Trascrizione del contratto preliminare",
+      "descrizione": "La legge 30/1997, convertendo il d.l. 669/1996, introduce l'art. 2645-bis c.c.: il preliminare fatto per atto pubblico o scrittura autenticata si trascrive e prenota gli effetti del definitivo.",
+      "tipo": "legge",
+      "concetti": [
+        "trascrizione-del-preliminare",
+        "contratto-preliminare"
+      ],
+      "pagine": [
+        238,
+        238
+      ]
+    },
+    {
+      "id": "ev-cass-su-5068-2016",
+      "anno": 2016,
+      "data": "15 marzo 2016",
+      "titolo": "Sezioni Unite n. 5068/2016 sulla donazione di cosa altrui",
+      "descrizione": "La donazione di un bene altrui è nulla per difetto di causa, salvo che il donante, consapevole dell'altruità, si obblighi a procurarlo al donatario.",
+      "tipo": "giurisprudenza",
+      "concetti": [
+        "donazione",
+        "nullita"
+      ],
+      "pagine": [
+        235,
+        235
+      ]
+    }
+  ],
   "domande": [
     {
       "id": "u27-q001",

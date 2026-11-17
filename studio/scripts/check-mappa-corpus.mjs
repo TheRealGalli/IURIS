@@ -12,7 +12,11 @@ const campione = JSON.parse(await readFile(new URL('./fixtures/segni-campione.js
 // Filosofia A-L: il testo IURIS (filosofia-al-iuris-v1) ha sostituito gli appunti di Incampo, Moro e Cotta; campione
 // rigenerato sul testo nuovo con le regole di genera-segni-campione.mjs e stress = i 184 segni del backup di prova di Incampo
 // (154) e Moro (30) portati sul testo nuovo dalla migrazione (12 novembre 2026; 6 restano «da ricollocare», in coda).
-const MINIMO_STRESS = { 'romano-iuris-v1': 287, 'filosofia-al-iuris-v1': 178 };
+// Rilettura dei testi IURIS (17 novembre 2026): campione rigenerato sul testo corretto; lo stress resta quello di prima
+// (segni salvati sul testo del 12 novembre). Romano 287 → 285: due frasi segnate sono state corrette nel contenuto
+// (p. 43 in iure cessio anche per le res mancipi secondo Gaio; p. 184 Anonimo De rebus bellicis): restano salvate e
+// vanno in coda «da ricollocare» con la citazione. Vedi piani/fase-revisione/originali-rigenerati.md.
+const MINIMO_STRESS = { 'romano-iuris-v1': 285, 'filosofia-al-iuris-v1': 178 };
 // Documenti che devono avere segni di prova: un documento nuovo senza campione non deve passare in silenzio.
 for (const id of Object.keys(MINIMO_STRESS)) assert(campione.documenti[id]?.length && campione.stress?.[id]?.length, `${id}: segni di prova mancanti in fixtures/segni-campione.json`);
 // Privato: il testo IURIS (privato-iuris-v1) ha sostituito la dispensa, che non aveva segni di prova; campione generato

@@ -1,5 +1,38 @@
 # Stato e qualità dei contenuti
 
+## Aggiornamento al 17 novembre 2026 (revisione generale)
+
+Rilettura integrale dei sei Originali e approfondimento delle unità di Filosofia SSG e Filosofia M-Z, che erano le
+materie più povere. Lavoro fatto da un coordinatore con subagenti, in quattro passaggi: rilettura pagina per pagina
+contro le fonti (22 blocchi, 1.254 pagine), riscrittura delle unità (8 gruppi), riporto degli errori di fatto nei
+due sensi con verifica in rete dei dubbi (7 subagenti), verifica indipendente delle unità riscritte (4 revisori).
+Istruzioni e resoconti in [`fase-revisione/`](fase-revisione/).
+
+Misure sul corso generato (stesso metodo della tabella del 12 novembre):
+
+| Materia | Voci | Definizione mediana (parole) | Sotto 40 parole | Relazioni per voce | Collegamenti ogni 100 parole di sintesi | Approfondimenti | Domande (min per lezione) | Eventi | Sintesi: parole per pagina di fonte | Sintesi: mediana per lezione |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Diritto romano | 553 | 64 | 2% | 2,52 | 2,37 | 57% | 1.560 (14) | 164 | 368 | 878 |
+| Filosofia A-L | 483 | 60 | 11% | 2,04 | 2,00 | 50% | 1.030 (14) | 44 | 382 | 982 |
+| Filosofia M-Z | 374 (erano 332) | 96 | 0% | 2,17 | 1,87 | 67% | 1.090 (16; erano 947) | 83 (erano 53) | **418 (erano 285)** | **953 (era 630)** |
+| Filosofia SSG | 412 (erano 379) | 84 (era 64) | 0% (era 12%) | 1,98 | 2,09 | 55% | 1.369 (13 solo in u17; erano 1.204) | 50 | **321 (erano circa 200)** | **889 (era 568)** |
+| Diritto costituzionale | 706 | 97 | 0% | 2,33 | 2,51 | 53% | 2.567 (14) | 245 | 360 | 791 |
+| Diritto privato | 506 | 113 | 0% | 2,03 | 2,03 | 52% | 1.467 (14) | 70 | 380 | 896 |
+
+- Filosofia M-Z: 1,87 collegamenti ogni 100 parole (obiettivo 2): le sintesi sono cresciute del 47% e ogni voce è
+  collegata una volta per lezione; non restano voci non collegate da aggiungere con lo strumento
+  `piani/strumenti/collega-voci.py`.
+- Filosofia SSG: 1,98 relazioni per voce (obiettivo 2,0) dopo le 33 voci nuove; u17 (fuori programma) resta con 13
+  domande per lezione e una lezione corta su otto pagine quasi vuote della sbobinatura.
+- Originali: stessi 6 documenti, 1.254 pagine, 507 sezioni con stessi id e stesso inizio. Circa 900 correzioni nei
+  testi (esattezza, fedeltà, chiarezza, lingua, forma); tolta da costituzionale l'etichetta «Nel percorso A-L.» (318
+  capoversi). Segni degli studenti: edizione invariata, su circa 37.000 segni di prova se ne ritrova il 98,9–99,9%, i
+  restanti finiscono «da verificare» ([`fase-revisione/originali-rigenerati.md`](fase-revisione/originali-rigenerati.md)).
+- Punti lasciati con formulazione prudente perché non verificabili: elencati in fondo a
+  [`consegne-prossimi-passi.md`](consegne-prossimi-passi.md).
+
+---
+
 ## Aggiornamento al 12 novembre 2026 (piano finale, fasi 0–5)
 
 Misure sul corso generato (`studio/public/content/*/corso.json`, parole contate con `\w+`; «relazioni per voce» =

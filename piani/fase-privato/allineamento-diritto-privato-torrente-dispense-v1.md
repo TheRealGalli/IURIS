@@ -1,17 +1,17 @@
 # Allineamento diritto-privato-torrente-dispense-v1 → privato-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs diritto-privato-torrente-dispense-v1 privato-iuris-v1` (2026-11-12).
-Documento vecchio: storia git, commit d261ddf. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
+Generato da `node scripts/allinea-originali.mjs diritto-privato-torrente-dispense-v1 privato-iuris-v1` (2026-11-17).
+Documento vecchio: storia git, commit ea4f5df. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 1238 / 5784 |
-| Blocchi / frasi nuove | 4170 / 8435 |
+| Blocchi / frasi nuove | 4167 / 8420 |
 | Frasi vecchie con almeno 3 parole piene | 5253 |
-| … con corrispondenza sicura (≥ 40) | 5102 (97,1%) |
+| … con corrispondenza sicura (≥ 40) | 5101 (97,1%) |
 | … pesate per parole piene | 97,7% |
 | Senza alcuna corrispondenza | 0 |
-| Recuperate fuori ordine | 498 |
+| Recuperate fuori ordine | 500 |
 | Punteggio mediano | 72 |
 
 ## Frasi vecchie con punteggio basso, pagina per pagina
@@ -30,11 +30,11 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 11 · 1 su 26
 
-- 35 · «L’attività di interpretazione non può mai esaurirsi nel solo esame dei dati testuali.» → p. 11 «Per questo l’interpretazione non si ferma mai alle sole parole …»
+- 35 · «L’attività di interpretazione non può mai esaurirsi nel solo esame dei dati testuali.» → p. 11 «Per questo l'interpretazione non si ferma mai alle sole parole …»
 
 ### p. 15 · 1 su 21
 
-- 37 · «Nell’ipotesi in cui quell’ordinamento a sua volta, nella stessa situazione rinvii ad un altro …» → p. 15 «13, comma 1, della legge n. 218 stabilisce che di …»
+- 37 · «Nell’ipotesi in cui quell’ordinamento a sua volta, nella stessa situazione rinvii ad un altro …» → p. 15 «L'art. 13, comma 1, della legge n. 218 stabilisce che …»
 
 ### p. 17 · 1 su 18
 
@@ -197,9 +197,13 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 26 · «SCHEMI RIASSUNTIVI SULLE OBBLIGAZIONI:» → p. 125 «Schema riassuntivo: garanzie e conservazione del patrimonio»
 
+### p. 127 · 1 su 21
+
+- 34 · «I CONTRATTI IN GENERALE» → p. 127 «La disciplina generale dei contratti»
+
 ### p. 128 · 3 su 27
 
-- 38 · «Centralità sistematica della disciplina legale del contratto.» → p. 128 «Il codice civile non contiene una disciplina generale del negozio …»
+- 37 · «Centralità sistematica della disciplina legale del contratto.» → p. 128 «Il codice civile non contiene una disciplina generale del negozio …»
 - 31 · «In questa prospettiva è significativa, la norma dell’art.» → p. 128 «Il codice civile non contiene una disciplina generale del negozio …»
 - 34 · «Una premessa necessaria.» → p. 128 «Per tipo contrattuale si intende un modello di contratto con …»
 
@@ -211,7 +215,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 ### p. 130 · 2 su 25
 
 - 36 · «Il legislatore si affida, in varie situazioni, ora all’uno ora all’altro di questi criteri.» → p. 130 «La legge adotta ora l'uno ora l'altro criterio.»
-- 33 · «Per ovviare al problema di eventuali ripensamenti del proponente, la legge ha introdotto un’ulteriore …» → p. 130 «Per evitare che il proponente possa negare di aver saputo, …»
+- 32 · «Per ovviare al problema di eventuali ripensamenti del proponente, la legge ha introdotto un’ulteriore …» → p. 130 «Per evitare che il proponente possa negare di aver saputo, …»
 
 ### p. 133 · 1 su 14
 
@@ -276,7 +280,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 164 · 1 su 21
 
-- 36 · «- abbia conoscenza effettiva dei motivi determinanti l'invalidità.» → p. 164 «conoscere davvero il motivo di annullabilità.»
+- 37 · «- abbia conoscenza effettiva dei motivi determinanti l'invalidità.» → p. 164 «conoscere davvero il motivo di annullabilità.»
 
 ### p. 165 · 1 su 32
 
@@ -286,9 +290,8 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 38 · «Si discute se l'approfittamento consista nella mera conoscenza dello stato di bisogno della controparte …» → p. 166 «Si discute se basti sapere del bisogno e della sproporzione, …»
 
-### p. 167 · 3 su 23
+### p. 167 · 2 su 23
 
-- 32 · «In questi casi la risoluzione opera in modo autonomo, solo che si sia verificata …» → p. 167 «Oltre che per sentenza (ope iudicis), il contratto può risolversi …»
 - 33 · «Ciò non impedisce che, in concreto, possa comunque sorgere una controversia tra le parti.» → p. 168 «In ogni caso il pericolo deve essere concreto e attuale, …»
 - 30 · «L'eventuale pronunzia giudiziale che intervenisse in caso di contestazione circa l'intervenuta verificazione della risoluzione …» → p. 167 «La risoluzione avviene per legge, e la sentenza eventuale è …»
 
@@ -310,11 +313,13 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 34 · «La genesi e le ragioni del diritto dei consumatori.» → p. 172 «Capitolo 39 · La tutela dei consumatori: dai contratti a …»
 
-### p. 174 · 4 su 25
+### p. 174 · 6 su 25
 
 - 39 · «L’onere in caso di provare che quelle clausole non erano imposte unilateralmente dovrà eventualmente …» → p. 174 «Per i contratti di servizi finanziari, e per quelli su …»
 - 36 · «L’esigenza di tutela nasce dalla modalità con la quale viene instaurato il rapporto tra …» → p. 174 «La ragione della tutela sta nel modo in cui nasce …»
-- 36 · «Una volta comunicato, le parti sono sciolte dalle rispettive obbligazioni, e se queste erano …» → p. 174 «Esercitato il recesso, le parti sono liberate dalle obbligazioni e …»
+- 37 · «Contratti a distanza: sono quelli mediante i quali il consumatore si procura beni o …» → p. 174 «La disciplina non si applica, tra l'altro, ai contratti per …»
+- 36 · «Il regime giuridico: la tutela del consumatore si sostanzia, per un verso, nel diritto …» → p. 174 «Fino al 2014 il termine era di dieci giorni (vecchio …»
+- 37 · «Una volta comunicato, le parti sono sciolte dalle rispettive obbligazioni, e se queste erano …» → p. 174 «Esercitato il recesso, le parti sono liberate dalle obbligazioni e …»
 - 39 · «E’ importante segnalare che la legge impone espressamente al professionista di informare il consumatore …» → p. 174 «Esercitato il recesso, le parti sono liberate dalle obbligazioni e …»
 
 ### p. 175 · 1 su 31
@@ -327,7 +332,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### **p. 184** · 1 su 3
 
-- 36 · «il contratto può essere (e di solito è) a tempo indeterminato.» → p. 183 «Il contratto è uno solo, ma le prestazioni sono molte …»
+- 32 · «il contratto può essere (e di solito è) a tempo indeterminato.» → p. 183 «Il contratto è uno solo, ma le prestazioni sono molte …»
 
 ### p. 186 · 1 su 30
 
@@ -382,9 +387,8 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 - 38 · «b) di tutti i carichi dell’amministrazione;» → p. 216 «delle spese di amministrazione;»
 - 39 · «d) di ogni obbligazione contratta congiuntamente dai coniugi.» → p. 216 «delle spese per il mantenimento della famiglia, per l'istruzione e …»
 
-### p. 218 · 3 su 36
+### p. 218 · 2 su 36
 
-- 39 · «Il figlio che nasce dopo le nozze, ma prima che siano trascorsi 180 gg. …» → p. 218 «Si presume concepito durante il matrimonio il figlio nato non …»
 - 30 · «c) dal figlio nel termine di un anno dal compimento della maggiore età o …» → p. 218 «per il figlio l'azione è imprescrittibile.»
 - 30 · «se l’interessato non l’ha promossa ed è morto in età minore o prima che …» → p. 218 «L'obbligo di mantenimento non si estingue automaticamente con la maggiore …»
 
@@ -405,7 +409,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 ### p. 223 · 2 su 34
 
 - 38 · «Il sistema successorio è oggi così disciplinato: lo Stato interviene in tutte le successioni …» → p. 223 «L'intervento pubblico, nella normalità dei casi, è soltanto fiscale: lo …»
-- 37 · «Per quanto riguarda le situazioni giuridiche non patrimoniali, essendo in genere intrasmissibili, non si …» → p. 223 «Le situazioni non patrimoniali»
+- 37 · «Per quanto riguarda le situazioni giuridiche non patrimoniali, essendo in genere intrasmissibili, non si …» → p. 223 «In alcuni casi la legge consente però all'erede di proseguire …»
 
 ### p. 226 · 3 su 36
 

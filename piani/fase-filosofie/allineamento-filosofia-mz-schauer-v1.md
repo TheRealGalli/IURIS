@@ -1,12 +1,12 @@
 # Allineamento filosofia-mz-schauer-v1 → filosofia-mz-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs filosofia-mz-schauer-v1 filosofia-mz-iuris-v1 --scostamento 56` (2026-11-12).
-Documento vecchio: storia git, commit d261ddf. Modo: pagina per pagina (p-1…p+1), pagine vecchie spostate di 56: le pagine qui sotto sono quelle del testo nuovo. Soglia: 40.
+Generato da `node scripts/allinea-originali.mjs filosofia-mz-schauer-v1 filosofia-mz-iuris-v1 --scostamento 56` (2026-11-17).
+Documento vecchio: storia git, commit 8b74d70. Modo: pagina per pagina (p-1…p+1), pagine vecchie spostate di 56: le pagine qui sotto sono quelle del testo nuovo. Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 462 / 1004 |
-| Blocchi / frasi nuove | 1213 / 2547 |
+| Blocchi / frasi nuove | 1213 / 2538 |
 | Frasi vecchie con almeno 3 parole piene | 979 |
 | … con corrispondenza sicura (≥ 40) | 950 (97,0%) |
 | … pesate per parole piene | 97,8% |
@@ -23,9 +23,8 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 28 · «L’idea che il ragionamento giuridico sia diverso da quello ordinario, persino dal ragionamento ordinario …» → p. 59 «Persino la tanto lodata capacità di ragionare per analogia non …»
 
-### p. 60 · 2 su 11
+### p. 60 · 1 su 11
 
-- 38 · «Il diritto ha la tendenza a trattare le situazioni particolari con cui si confronta …» → p. 60 «Il diritto tende a trattare i singoli casi che incontra …»
 - 13 · «Di conseguenza, suole perseguire tale interesse al prezzo di attribuire minore» → p. 62 «Lo stesso divieto, dunque, si estende o si restringe a …»
 
 ### p. 61 · 3 su 14
@@ -55,6 +54,10 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 - 36 · «Trattare alcune questioni semplicemente come già decise rende la vita assai più facile ai …» → p. 69 «Se certe questioni si considerano chiuse, il lavoro della corte …»
 - 37 · «Di solito le differenze sono più marcate.» → p. 69 «Più spesso, però, le differenze sono significative, e allora si …»
 
+### p. 70 · 1 su 16
+
+- 34 · «Stabilire quale sia la disciplina giuridica che si deriva da un tale caso.» → p. 70 «Somiglianza naturale e somiglianza giuridica»
+
 ### p. 72 · 1 su 10
 
 - 38 · «È difficile comprendere in che modo la rilevanza possa discendere dalla mera enunciazione dei …» → p. 71 «ma affidarsi a una norma giuridica per stabilire quali casi …»
@@ -78,7 +81,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 97 · 1 su 14
 
-- 39 · «Egli credeva che un gran numero di altri fattori extra-giuridici, determinassero, in generale, le …» → p. 97 «A loro avviso il giudizio di partenza non poggiava tanto …»
+- 38 · «Egli credeva che un gran numero di altri fattori extra-giuridici, determinassero, in generale, le …» → p. 97 «A loro avviso il giudizio di partenza non poggiava tanto …»
 
 ### p. 98 · 2 su 13
 
@@ -108,8 +111,8 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 116 · 1 su 11
 
-- 33 · «La pratica giudiziale di fornire ragioni è tale che i benefici di una sua …» → p. 115 «una ragione ampia ne chiude molte, comprese alcune che oggi …»
+- 32 · «La pratica giudiziale di fornire ragioni è tale che i benefici di una sua …» → p. 115 «Dare una ragione per una decisione somiglia dunque a una …»
 
 ### p. 127 · 1 su 16
 
-- 31 · «Blackstone ci ha offerto la giustificazione canonica per la prospettiva adottata in ambito giuridico.» → p. 127 «La giustificazione classica dell'approccio giuridico si deve a W.»
+- 37 · «Blackstone ci ha offerto la giustificazione canonica per la prospettiva adottata in ambito giuridico.» → p. 127 «La giustificazione classica dell'approccio giuridico si deve a William Blackstone, …»

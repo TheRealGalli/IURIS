@@ -1,18 +1,18 @@
 # Allineamento filosofia-mz-barberis-v1 → filosofia-mz-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs filosofia-mz-barberis-v1 filosofia-mz-iuris-v1` (2026-11-12).
-Documento vecchio: storia git, commit d261ddf. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
+Generato da `node scripts/allinea-originali.mjs filosofia-mz-barberis-v1 filosofia-mz-iuris-v1` (2026-11-17).
+Documento vecchio: storia git, commit 8b74d70. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 334 / 856 |
-| Blocchi / frasi nuove | 1213 / 2547 |
+| Blocchi / frasi nuove | 1213 / 2538 |
 | Frasi vecchie con almeno 3 parole piene | 805 |
 | … con corrispondenza sicura (≥ 40) | 798 (99,1%) |
 | … pesate per parole piene | 99,2% |
 | Senza alcuna corrispondenza | 0 |
-| Recuperate fuori ordine | 19 |
-| Punteggio mediano | 80 |
+| Recuperate fuori ordine | 17 |
+| Punteggio mediano | 81 |
 
 ## Frasi vecchie con punteggio basso, pagina per pagina
 

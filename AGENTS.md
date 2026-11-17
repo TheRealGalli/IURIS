@@ -214,9 +214,11 @@ IURIS/
 
 ## Ambiente: le piccole trappole già incontrate
 
-- **Node**: `node_modules` è installato per x64. Con il node arm64 di Homebrew la build fallisce
-  («Cannot find module @rollup/rollup-darwin-arm64»). Prima di build e controlli:
-  `export PATH=/usr/local/bin:$PATH` (node x64 in `/usr/local/bin`).
+- **Node**: dal 17 novembre 2026 `node_modules` è installato per **arm64**: si usa il node predefinito di Homebrew
+  (`/opt/homebrew/bin/node`). Con il node x64 di `/usr/local/bin` la build fallisce («Cannot find module
+  @rollup/rollup-darwin-x64»). Se l'errore nomina l'altra architettura, `node_modules` è stato reinstallato con
+  l'altro node: usa quello. In un worktree `studio/node_modules` non c'è: basta un collegamento a quello del
+  checkout principale (`ln -s /Users/carlogalli/Desktop/IURIS/studio/node_modules studio/node_modules`, da non committare).
 - **Python**: usa `python3` (pypdf è installato nei pacchetti utente; con `python3 -I` non si vede).
 - Mancano `pdftotext`, `pdftoppm`, `tesseract`. Per leggere un PDF: pypdf. Per un PDF senza testo leggibile
   c'è un piccolo OCR con il framework Vision di macOS: vedi `piani/strumenti/ocr.m` (compila con `clang`).
