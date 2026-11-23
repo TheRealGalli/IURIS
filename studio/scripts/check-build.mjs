@@ -43,6 +43,10 @@ for (const m of materie) {
   assert(c.unita.length > 0 && c.concetti.length > 0 && c.domande.length > 0, `Corso incompleto: ${m.slug}`);
   assert.equal(c.unita.length, m.stats.unita);
   assert.equal(c.domande.length, m.stats.domande);
+  // indice della ricerca generale (scripts/indice-cerca.mjs): stessa versione dei contenuti
+  const ic = json(`content/cerca/${m.slug}.json`);
+  assert.equal(ic.materia, m.slug, `Indice della ricerca di un'altra materia: ${m.slug}`);
+  assert.equal(ic.generato, c.generatedAt, `Indice della ricerca non aggiornato: ${m.slug}`);
 }
 for (const entry of fs.readdirSync(root, { recursive: true, withFileTypes: true })) {
   assert(!entry.isSymbolicLink(), `Link simbolico nel sito: ${entry.name}`);

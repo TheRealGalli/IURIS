@@ -296,7 +296,12 @@ IURIS/
 5. Facoltativi: `letture-src/glossario-<slug>.json` (termini da collegare nel testo), `letture-src/fonti.json`.
    Gli articoli citati nel testo («art. 1153 c.c.», «art. 70 Cost.») diventano da soli collegamenti alla sezione
    Codice civile o Costituzione della materia (`collegaArticoli` in `src/lib/letture-client.ts`): non serve marcarli.
-6. Aggiorna i conteggi in `scripts/check-estrazione-letture.mjs` (numero di PDF e di pagine, elenco delle materie),
+6. Ordine: `letture-src/catalogo.json` resta nell'ordine delle pagine (lo usano `sezioni-letture` e `sposta-blocchi`);
+   `sync-letture` pubblica `src/lib/letture-catalogo.json` nell'ordine delle lezioni del Percorso. Pagine aggiunte in
+   fondo a un testo (Romano, età regia alle pp. 236–250) si leggono così al loro posto senza rinumerare pagine e blocchi
+   (`src/lib/ordine-sezioni.ts`). Nel codice, «sezione precedente/successiva» = ordine di lettura; confini e pagine
+   condivise = ordine delle pagine (`sezioniPerPagine`).
+7. Aggiorna i conteggi in `scripts/check-estrazione-letture.mjs` (numero di PDF e di pagine, elenco delle materie),
    `scripts/check-originali.mjs` e l'elenco delle materie in `scripts/check-review-plan.mjs`.
 
 ## Git

@@ -762,3 +762,21 @@ programma di studio, ripasso a 50 domande al giorno. Resoconti in [`fase-revisio
 Aperti: preferenze nella l. 180/2026 (testo ufficiale non letto: formula prudente in u08); divisione in lezioni di
 u15 e u11 di privato non allineata ai titoli (non si cambia per non spostare i progressi); u17 di SSG fuori programma.
 
+
+## Cerca generale e ordine degli Originali di Romano (23 novembre 2026)
+
+- **Cerca** ([`fase-revisione/cerca.md`](fase-revisione/cerca.md)): voce nel piede fisso della barra laterale del
+  desktop, sopra la linea di Backup; lente su telefono e iPad; ⌘K / Ctrl+K e `/`. Cerca in tutte le materie del corso
+  (lezioni, glossario e approfondimenti, ogni blocco degli Originali, domande, tracce, cronologia, Costituzione e
+  Codice civile), senza distinguere gli accenti; risultati per materia e per tipo, con frammento e parola evidenziata;
+  il clic porta al punto esatto anche in un'altra materia. Indice per materia generato al build (non in git),
+  scaricato alla prima apertura (circa 4,3 MB compressi per corso). Nuovo controllo `check:cerca` in `check:build`.
+  La vecchia `Palette.tsx` è stata tolta. Barra laterale compatta sotto i 920 px di altezza.
+- **Originali di Romano nell'ordine del Percorso** (ultima sezione di
+  [`fase-revisione/originali-rigenerati.md`](fase-revisione/originali-rigenerati.md)): le sezioni dell'età regia (u16,
+  pp. 236–250) vengono subito dopo u01; anche u14–u15 seguono l'ordine del Percorso. Nessuna pagina rinumerata, nessun
+  id di blocco cambiato; l'intestazione di quelle sezioni dice «(pagine aggiunte in fondo al testo)». Pannello dei
+  segni e mappa personale seguono lo stesso ordine (`src/lib/ordine-sezioni.ts`).
+- `check-domande` ora ignora le cartelle di `public/content` senza `corso.json` (l'indice di ricerca).
+- Collaudo con il Chrome di sistema (WebKit non provato).
+

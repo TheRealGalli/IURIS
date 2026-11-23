@@ -99,8 +99,12 @@ export default function Allena({ query }: { query: URLSearchParams }) {
     setInSospeso(salvata);
     setRipresa(null);
     const l = query.get('l'), u = query.get('u'), c = query.get('c'), modo = query.get('modo') as Modo | null;
-    const traccia = query.get('traccia');
-    if (traccia) {
+    const traccia = query.get('traccia'), domanda = query.get('domanda');
+    if (domanda) {
+      // una domanda trovata con «Cerca»: si risponde subito; entra nel ripasso solo se è nel programma di studio
+      const q = idx.domandaById.get(domanda);
+      setSessione(q ? { titolo: 'Domanda dalla ricerca', domande: [q], registra: nelProgramma(p, [q]).length > 0 } : null);
+    } else if (traccia) {
       // una traccia d'esame, aperta dalla lezione, dalla voce o dal Percorso
       const t = idx.corso.esame?.tracce.find((x) => x.id === traccia);
       const qs = nelProgramma(p, (t?.domande ?? []).map((id) => idx.domandaById.get(id)).filter((q): q is Domanda => !!q));

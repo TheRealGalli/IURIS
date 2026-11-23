@@ -144,6 +144,25 @@ function collega(markdown, entry, label) {
   return fatto ? out : null;
 }
 
+/**
+ * Ordine di lettura delle sezioni nel catalogo pubblicato: quello delle lezioni nel Percorso (unità per `ordine`).
+ * `letture-src/catalogo.json` resta nell'ordine delle pagine (struttura del testo: sezioni-letture, sposta-blocchi,
+ * «primo» qui sopra). Le pagine aggiunte in fondo a un testo (Romano: età regia, pp. 236–250, seconda unità del
+ * Percorso) si leggono così al loro posto senza cambiare numero né id dei blocchi, a cui sono ancorati i segni.
+ * Una sezione senza lezione resta dopo quella che la precede nelle pagine.
+ */
+function ordineDiLettura(sezioni, corso) {
+  const posizione = new Map([...corso.unita].sort((a, b) => a.ordine - b.ordine).flatMap((u) => u.lezioni).map((l, i) => [l.id, i]));
+  let ultima = -1;
+  const chiave = new Map(sezioni.map((s) => {
+    const k = Math.min(...(s.lezioni ?? [s.lezione]).map((id) => posizione.get(id) ?? Infinity));
+    if (Number.isFinite(k)) ultima = k;
+    return [s, ultima];
+  }));
+  return [...sezioni].sort((x, y) => chiave.get(x) - chiave.get(y));
+}
+
+const pubblicati = [];
 let totale = 0;
 for (const doc of catalogo) {
   const outdir = path.join(root, 'public/letture', doc.id);
@@ -235,6 +254,7 @@ for (const doc of catalogo) {
     await writeFile(path.join(root, 'public', sec.file), `${JSON.stringify(file, null, 2)}\n`);
     totale += blocchi.length;
   }
+  pubblicati.push({ ...doc, sezioni: ordineDiLettura(doc.sezioni, corso) });
 }
-await writeFile(path.join(root, 'src/lib/letture-catalogo.json'), `${JSON.stringify(catalogo, null, 2)}\n`);
+await writeFile(path.join(root, 'src/lib/letture-catalogo.json'), `${JSON.stringify(pubblicati, null, 2)}\n`);
 console.log(`Letture pubblicate: ${catalogo.length} documenti, ${catalogo.reduce((n, d) => n + d.pagine, 0)} pagine, ${totale} blocchi.`);

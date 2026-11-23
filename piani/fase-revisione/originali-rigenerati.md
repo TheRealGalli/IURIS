@@ -325,3 +325,97 @@ Controlli, tutti verdi:
 - `check-corsi` (8);
 - `npm run check:review` (ripasso 39, statistiche 7, domande 13.490), lanciato con il preload del Chrome di sistema;
 - `npx tsc --noEmit -p .`.
+
+## Quinto giro (23 novembre 2026, `originali-ordine`): Romano negli Originali nell'ordine del Percorso
+
+Richiesta di Carlo: l'età regia (`u16`, seconda unità del Percorso) negli Originali stava in fondo, alle pp. 236–250.
+Ora si legge dopo l'unità 1 e prima dell'unità 2, come nel Percorso.
+
+### Soluzione
+
+Due ordini distinti, nessun dato rinumerato:
+- **ordine delle pagine** (struttura della fonte): resta in `letture-src/catalogo.json`, usato da `sezioni-letture`,
+  `sposta-blocchi`, dal calcolo di `primo` in `sync-letture`, dalle tabelle di allineamento;
+- **ordine di lettura** (= Percorso): `sync-letture` pubblica `src/lib/letture-catalogo.json` con le sezioni nell'ordine
+  delle lezioni del Percorso (unità per `ordine`, poi lezioni; una sezione senza lezione resta dopo la precedente nelle
+  pagine). L'app legge solo questo: indice delle sezioni, precedente/successiva, «Prosegui», contatore «n / N» su
+  telefono, ordine della mappa personale (`letture-hooks.ts` scorre già `doc.sezioni`).
+
+Scelta perché è la più piccola e robusta: cambia un solo file pubblicato (l'ordine dell'array `sezioni` di Romano nel
+catalogo); i file delle sezioni in `public/letture/`, le pagine 1–250, gli id `pNNN-bNNN`, `da`/`a`, `primo`, i campi
+`pagine` dei contenuti, le tabelle di allineamento e il formato dei dati degli studenti restano identici (verificato:
+stesso insieme di sezioni, campo per campo; tabella Pennacchio rigenerata identica byte per byte). Gli altri cinque
+testi hanno già ordine di lettura = ordine delle pagine: il loro catalogo non cambia.
+
+**Anche u14 e u15** (pp. 224–235, integrazioni del manuale) si spostano: nel Percorso sono dopo l'unità 10 (`ordine` 12 e
+13), prima di u11–u13, e la regola «come nel Percorso» vale per tutto il testo. Ordine di Romano negli Originali:
+u01, u16, u02 … u10, u14, u15, u11, u12, u13.
+
+Punti del codice che assumevano «ordine delle sezioni = ordine delle pagine», corretti:
+- `src/lib/ordine-sezioni.ts` (nuovo, senza dipendenze): `sezioniPerPagine`, `rangoPagine` (posizione di lettura di una
+  pagina), `sezioniFuoriPagina` (sezioni fuori dalla sequenza più lunga di pagine crescenti: u14, u15, u16);
+- `ordine-segni.ts`: il primo criterio è il rango di lettura della pagina (parametro facoltativo; senza, il numero di
+  pagina come prima): nel pannello Segni del lettore un segno a p. 236 viene dopo p. 9 e prima di p. 10;
+- `letture-client.ts` `sezionePerPagina`: i candidati di una pagina condivisa si ordinano per pagina e `primo`, non per
+  posizione nel catalogo (vecchi rimandi `pagina=N` e `bloccoInAltraSezione`);
+- `scripts/lib/originale-versione.mjs`: blocchi nell'ordine delle pagine, così `allinea-originali` dà le stesse tabelle.
+
+Invariati perché già giusti: Lezione → Originale (cerca la sezione per lezione), Originale → Lezione, mappa personale
+(ordine del catalogo), `migrazione-segni` (tabelle per file, non per indice), visita guidata (prima sezione = u01-l1).
+
+### Come si vedono le pagine
+
+Il numero resta quello della fonte e del Percorso (la lezione u16-l1 dice pp. 236–238 anche nel Percorso): nessuna
+numerazione inventata. Nell'intestazione delle sezioni lette fuori dall'ordine delle pagine (u14, u15, u16) il lettore
+aggiunge «(pagine aggiunte in fondo al testo)», con un suggerimento al passaggio del mouse: «qui le leggi al loro posto,
+nell'ordine delle lezioni del Percorso». I segnalini «p. 236» nel testo, «Pagina 236» nel pannello Segni e «pp. 236–238»
+nella mappa restano come sono: coincidono con il campo `pagine` dei contenuti.
+
+### Controlli aggiunti o adattati (senza allentarli)
+
+- `check-estrazione-letture`: contiguità delle pagine verificata nell'ordine delle pagine; **nuovo**: per ogni testo
+  le sezioni del catalogo seguono l'ordine delle lezioni del Percorso; Romano ha esattamente la sequenza di unità
+  u01, u16, u02…u10, u14, u15, u11…u13, `u01-l5 → u16-l1…l5 → u02-l1`, l'età regia con pp. 236–250, «pagine aggiunte»
+  solo su u14–u16 e su nessuna sezione degli altri testi;
+- `check-confini-letture`: confini e voci di `confini-sezioni.json` nell'ordine delle pagine; il controllo «finisce
+  annunciando un elenco» ora vale anche per le sezioni seguite da un'altra nell'ordine di lettura (u16-l5 → u02-l1);
+- `check-ordine-segni`: **nuovo** scenario sul catalogo reale di Romano (segni a pp. 1, 9, 236, 240 dal PDF, 250, 10,
+  224, 176, 223 → u01, u16, u02, u14, u11, u13) e ordine delle lezioni nella mappa (u01 → u16 → u02);
+- `check-originali`: **nuovo** scenario con i moduli reali del lettore: precedente/successiva intorno all'età regia e
+  a u14–u15, `sezionePerPagina` per pp. 9, 10, 235, 236, 244, 250, pagina condivisa con il catalogo rovesciato,
+  collegamento dalla lezione u16-l1, rango di lettura delle pagine;
+- `check-mappa-personale` (browser): in Romano le lezioni della mappa cominciano con u01, u16, u02.
+
+### Esito
+
+Da `studio/`, tutti verdi: `npx tsc --noEmit -p .`, `npm run build`, `npm run check:letture` (tutti e sette gli script;
+campioni dei segni invariati, Romano 2.538/2.540 + 2 ritrovati), `node scripts/check-originali.mjs` (18 scenari),
+`node scripts/check-segni-migrati.mjs` (12 controlli, 96 casi), `npm run check:mappa` (956 controlli, 4 configurazioni),
+`npm run check:backup`; i controlli che aprono un browser sono stati lanciati con il preload del Chrome di sistema.
+`allinea-originali romano-pennacchio-2021-22-v1 romano-iuris-v1` dà la stessa tabella di prima, nessuna differenza in git.
+
+Prova nel browser (build, Chrome, PC 1366×860, Romano A-L):
+- l'indice comincia con u01-l1…l5, u16-l1…l5, u02-l1;
+- «successiva» porta da u01-l5 a u16-l1 (intestazione «pp. 236–238 (pagine aggiunte in fondo al testo)») e da u16-l5
+  a u02-l1; «precedente» riporta da u02-l1 a u16-l5;
+- sottolineature fatte col mouse in u02-l1, u16-l1 e u01-l5: nel pannello Segni compaiono come «Pagina 9 | Pagina 236 |
+  Pagina 10»; nella mappa personale le lezioni sono in ordine u01-l5, u16-l1, u02-l1;
+- dalla lezione u16-l1 il collegamento apre `sezione=u16-l1`;
+- nessun errore nella pagina.
+
+File toccati: `studio/scripts/sync-letture.mjs`, `studio/src/lib/letture-catalogo.json` (rigenerato: cambia solo
+l'ordine delle sezioni di Romano), `studio/src/lib/ordine-sezioni.ts` (nuovo), `ordine-segni.ts`, `letture-client.ts`
+(`sezionePerPagina`), `studio/src/views/LettoreTesto.tsx` (rango dei segni, indicazione delle pagine);
+`studio/scripts/lib/ordine-sezioni.mjs` (nuovo), `scripts/lib/originale-versione.mjs`; i controlli `check-estrazione-letture`,
+`check-confini-letture`, `check-ordine-segni`, `check-originali`, `check-mappa-personale`; `AGENTS.md` (Originali, passo 6),
+`INDICE.md`.
+
+### Limiti
+
+- Lo spostamento di u14–u15 dopo l'unità 10 non era stato chiesto esplicitamente: segue la regola «come nel Percorso».
+  Se Carlo li vuole in fondo, va cambiato il loro `ordine` nei contenuti, non il codice.
+- Il numero di pagina non segue la lettura (p. 9, poi p. 236, poi p. 10): è voluto, perché è la chiave dei segni e del
+  campo `pagine`. L'intestazione lo spiega.
+- Nella mappa personale e nel pannello Segni non c'è un'indicazione propria per le pagine aggiunte: si vede solo «p. 236».
+- La ricerca generale del subagente `cerca` non è stata guardata: se ordina le sezioni per pagina, va allineata.
+- Provato nel browser solo su PC con Chrome; telefono e iPad sono coperti da `check-mappa-personale`, non a mano.

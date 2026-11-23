@@ -4,7 +4,7 @@ import type { MateriaInfo } from '../lib/types';
 import { docenteDi, type CorsoDiStudio } from '../data/corsi';
 import { Icon } from './ui';
 
-function iconaMateria(nome: string) {
+export function iconaMateria(nome: string) {
   const n = nome.toLocaleLowerCase('it');
   if (n.includes('filosofia')) return 'materia-filosofia';
   if (n.includes('istituzioni di diritto romano')) return 'materia-istituzioni';

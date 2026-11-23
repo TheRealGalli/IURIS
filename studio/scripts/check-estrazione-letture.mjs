@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
 import { documento } from './lib/mini-dom.mjs';
+import { sezioniPerPagine, sezioniFuoriPagina } from './lib/ordine-sezioni.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = async (file) => JSON.parse(await readFile(path.join(root, file), 'utf8'));
@@ -21,6 +22,7 @@ let soloTesto = 0;
 const iuris = new Map();
 const titoliFonte = new Map();
 const lezioniCorso = new Map();
+const ordineLettura = new Map();
 for (const doc of docs) {
   const pdf = originali.find((d) => d.id === doc.id);
   const audit = report.documenti.find((d) => d.id === doc.id);
@@ -41,7 +43,8 @@ for (const doc of docs) {
   const lezioni = new Set(corso.unita.flatMap((u) => u.lezioni.map((l) => l.id)));
   const seen = new Set(), wordCount = new Map(), blockCount = new Map();
   let next = 1;
-  for (const sec of doc.sezioni) {
+  // Pagine contigue nell'ordine delle pagine della fonte; il catalogo è nell'ordine di lettura (Percorso), vedi sotto.
+  for (const sec of sezioniPerPagine(doc.sezioni)) {
     // Una pagina può essere condivisa con la precedente solo se la sezione dice da quale blocco comincia.
     assert.equal(sec.da, sec.primo ? Math.min(next, sec.da) : next, 'sezioni contigue, senza pagine perse o duplicate');
     if (sec.primo) assert(sec.da === next - 1 && Number(sec.primo.slice(1, 4)) === sec.da, `pagina condivisa senza buchi: ${doc.id}/${sec.id}`);
@@ -102,6 +105,11 @@ for (const doc of docs) {
     if (sec.revisionata) pilot++;
   }
   assert.equal(next, doc.pagine + 1);
+  // Ordine di lettura: le sezioni seguono le lezioni del Percorso (unità per `ordine`, poi lezioni), non i numeri di pagina.
+  const posizione = new Map([...corso.unita].sort((x, y) => x.ordine - y.ordine).flatMap((u) => u.lezioni).map((l, i) => [l.id, i]));
+  const chiavi = doc.sezioni.flatMap((s) => (s.lezioni ?? (s.lezione ? [s.lezione] : [])).map((l) => posizione.get(l)).slice(0, 1));
+  assert.deepEqual(chiavi, [...chiavi].sort((x, y) => x - y), `${doc.id}: le sezioni seguono l'ordine delle lezioni del Percorso`);
+  ordineLettura.set(doc.id, doc.sezioni);
   for (const p of audit.pagineDettaglio) {
     assert.equal(p.coperturaToken, true);
     assert.equal(blockCount.get(p.pagina) ?? 0, p.blocchi, 'stesso numero di blocchi dopo la revisione');
@@ -138,6 +146,18 @@ for (const [id, m] of iuris) {
   assert(m.tabelle >= s.tabelle, `${id}: le tabelle restano tabelle`);
   assert(m.capoversi + m.voci >= s.capoversiEVoci && mediana <= s.mediana, `${id}: capoversi separati (${m.capoversi + m.voci}, mediana ${mediana} parole)`);
   misureIuris.push(`${id}: ${m.titoli} titoli, ${m.tabelle} tabelle, ${m.capoversi} capoversi e ${m.voci} voci d'elenco (mediana dei capoversi ${mediana} parole)`);
+}
+// Romano: l'età regia (u16, pp. 236–250, aggiunta in fondo al testo) si legge dopo l'unità 1, come nel Percorso;
+// le integrazioni u14–u15 (pp. 224–235) dopo l'unità 10. Pagine e id dei blocchi restano quelli della fonte.
+{
+  const romano = ordineLettura.get('romano-iuris-v1');
+  const unita = [...new Set(romano.map((s) => s.lezione.split('-')[0]))];
+  assert.deepEqual(unita, ['u01', 'u16', 'u02', 'u03', 'u04', 'u05', 'u06', 'u07', 'u08', 'u09', 'u10', 'u14', 'u15', 'u11', 'u12', 'u13'], 'Romano: sezioni nell\'ordine delle unità del Percorso');
+  const ids = romano.map((s) => s.id), i = ids.indexOf('u16-l1');
+  assert.deepEqual(ids.slice(i - 1, i + 6), ['u01-l5', 'u16-l1', 'u16-l2', 'u16-l3', 'u16-l4', 'u16-l5', 'u02-l1'], 'Romano: età regia tra la fine dell\'unità 1 e l\'unità 2');
+  assert.deepEqual(romano.filter((s) => s.lezione.startsWith('u16-')).map((s) => [s.da, s.a]), [[236, 238], [239, 241], [242, 244], [245, 247], [248, 250]], 'Romano: età regia con i suoi numeri di pagina (236–250)');
+  assert.deepEqual([...sezioniFuoriPagina(romano)].sort(), romano.filter((s) => /^u1[456]-/.test(s.id)).map((s) => s.id).sort(), 'Romano: il lettore indica come «pagine aggiunte» solo u14, u15 e u16');
+  for (const [id, sezioni] of ordineLettura) if (id !== 'romano-iuris-v1') assert.equal(sezioniFuoriPagina(sezioni).size, 0, `${id}: ordine di lettura uguale a quello delle pagine`);
 }
 for (const materia of ['diritto-romano', 'filosofia-del-diritto', 'filosofia-del-diritto-ssg', 'diritto-costituzionale', 'diritto-privato', 'filosofia-del-diritto-mz']) {
   const corso = await read(`public/content/${materia}/corso.json`);

@@ -29,7 +29,7 @@ try {
   const { rispostaCompletaGiusta } = await server.ssrLoadModule('/src/lib/completa.ts');
   const esameLib = await server.ssrLoadModule('/src/lib/esame.ts');
   const { CORSI } = await server.ssrLoadModule('/src/data/corsi.ts');
-  for (const slug of fs.readdirSync(new URL('../public/content/', import.meta.url)).filter((f) => !f.includes('.'))) {
+  for (const slug of fs.readdirSync(new URL('../public/content/', import.meta.url)).filter((f) => !f.includes('.') && fs.existsSync(new URL(`../public/content/${f}/corso.json`, import.meta.url)))) {
     const corso = JSON.parse(fs.readFileSync(new URL(`../public/content/${slug}/corso.json`, import.meta.url), 'utf8'));
     const idx = indicizza(corso);
     const ids = new Set();

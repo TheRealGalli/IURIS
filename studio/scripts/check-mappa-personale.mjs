@@ -146,6 +146,12 @@ try {
         // Layout a fasce: schede della stessa sezione sulla stessa riga, a capo dopo 3–4.
         const m = await p.evaluate(misuraLayout);
         verifica(m.schede > 0, `${dove}: nessuna scheda`);
+        // Lezioni della mappa nell'ordine di lettura (= Percorso): in Romano l'età regia (u16, pp. 236–250) tra u01 e u02.
+        if (doc === 'romano-iuris-v1') {
+          const lezioni = await p.evaluate(() => [...document.querySelectorAll('select[aria-label="Scegli la lezione"] option')].map((o) => o.value.split('/').pop()));
+          const pos = (id) => lezioni.indexOf(id), unita = [...new Set(lezioni.map((l) => l.split('-')[0]))];
+          verifica(['u01', 'u16', 'u02'].every((u, i) => unita[i] === u) && pos('u16-l5') >= 0 && pos('u16-l5') < pos('u02-l1'), `${dove}: età regia fuori posto nella mappa (${unita.join(' ')})`);
+        }
         const minimo = cfg.telefono ? 2 : cfg.pc ? 3 : 3;
         for (const g of m.righe) {
           if (g.n < 2) continue;

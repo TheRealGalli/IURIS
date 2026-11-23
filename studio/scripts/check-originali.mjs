@@ -47,10 +47,43 @@ try {
   let checks = 0;
   const check = (name, fn) => { try { fn(); checks++; } catch (e) { e.message = `${name}: ${e.message}`; throw e; } };
 
+  // Ordine di lettura di Romano negli Originali (indice, precedente/successiva, «Prosegui»): come nel Percorso,
+  // con l'età regia (u16, pp. 236–250) tra l'unità 1 e l'unità 2. Numeri di pagina e id dei blocchi restano quelli.
+  const client = await server.ssrLoadModule('/src/lib/letture-client.ts');
+  const ordine = await server.ssrLoadModule('/src/lib/ordine-sezioni.ts');
+  check('Ordine di lettura di Romano come nel Percorso', () => {
+    const testo = client.DOCUMENTI_LETTURA.find((d) => d.id === 'romano-iuris-v1');
+    const ids = testo.sezioni.map((s) => s.id);
+    const dopo = (id) => ids[ids.indexOf(id) + 1], prima = (id) => ids[ids.indexOf(id) - 1];
+    assert.equal(dopo('u01-l5'), 'u16-l1', 'successiva di u01-l5'); assert.equal(prima('u16-l1'), 'u01-l5', 'precedente di u16-l1');
+    assert.equal(dopo('u16-l5'), 'u02-l1', 'successiva di u16-l5'); assert.equal(prima('u02-l1'), 'u16-l5', 'precedente di u02-l1');
+    assert.equal(dopo('u10-l3'), 'u14-l1', 'integrazioni u14–u15 dopo l\'unità 10, come nel Percorso'); assert.equal(dopo('u15-l6'), 'u11-l1');
+    // Pagine e blocchi della fonte: un vecchio rimando a una pagina (o a un blocco) apre ancora la sezione giusta.
+    for (const [pagina, sezione] of [[9, 'u01-l5'], [10, 'u02-l1'], [235, 'u15-l6'], [236, 'u16-l1'], [244, 'u16-l3'], [250, 'u16-l5']]) assert.equal(client.sezionePerPagina(testo, pagina)?.id, sezione, `p. ${pagina}`);
+    assert.equal(client.bloccoInAltraSezione(testo, 'u16-l1')('p236-b001'), false);
+    assert.equal(client.bloccoInAltraSezione(testo, 'u16-l1')('p010-b001'), true);
+    // Pagina condivisa da due sezioni (costituzionale): il blocco decide, anche se l'ordine del catalogo cambiasse.
+    const cost = client.DOCUMENTI_LETTURA.find((d) => d.id === 'costituzionale-iuris-v1');
+    const condivisa = cost.sezioni.find((s) => s.primo);
+    if (condivisa) {
+      const rovescio = { ...cost, sezioni: [...cost.sezioni].reverse() };
+      assert.equal(client.sezionePerPagina(rovescio, condivisa.da, condivisa.primo)?.id, condivisa.id, 'pagina condivisa: sezione del blocco');
+    }
+    // Lezione → Originale: il collegamento della lezione apre la sua sezione (Lezione.tsx cerca per lezione, non per pagina).
+    assert.equal(testo.sezioni.find((s) => s.lezione === 'u16-l1' || s.lezioni?.includes('u16-l1'))?.id, 'u16-l1');
+    assert.match(client.linkTesto(testo.id, 'u16-l1'), /sezione=u16-l1/);
+    // Indicazione «pagine aggiunte in fondo al testo» solo sulle sezioni lette fuori dall'ordine delle pagine.
+    const fuori = ordine.sezioniFuoriPagina(testo.sezioni);
+    assert(fuori.has('u16-l1') && fuori.has('u16-l5') && fuori.has('u14-l1') && !fuori.has('u01-l5') && !fuori.has('u02-l1') && !fuori.has('u11-l1'));
+    // Segni nel pannello: rango di lettura delle pagine (p. 236 dopo p. 9 e prima di p. 10).
+    const rango = ordine.rangoPagine(testo.sezioni);
+    assert(rango(9) < rango(236) && rango(236) < rango(250) && rango(250) < rango(10), 'rango di lettura delle pagine');
+  });
+
   check('Catalogo per materia e limiti delle pagine', () => {
     // Romano: un solo testo, scritto da IURIS (stessa numerazione degli appunti che ha sostituito, pp. 1–223; le unità
-    // 14 e 15, che gli appunti non svolgono, alle pp. 224–235; l'unità 16, età regia, alle pp. 236–250, in coda anche se
-    // nel Percorso è la seconda); nessun PDF di terzi.
+    // 14 e 15, che gli appunti non svolgono, alle pp. 224–235; l'unità 16, età regia, alle pp. 236–250); nessun PDF di terzi.
+    // Le pagine aggiunte in coda si leggono al loro posto nel Percorso: vedi «Ordine di lettura» qui sotto.
     assert.equal(lib.originaliMateria('diritto-romano').length, 1);
     assert(lib.originaliMateria('diritto-romano').every((d) => !d.file), 'Romano: nessun PDF pubblicato');
     assert.equal(doc.id, 'romano-iuris-v1', 'Romano: il primo originale è il testo IURIS');

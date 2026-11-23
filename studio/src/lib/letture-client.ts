@@ -341,7 +341,9 @@ export function linkTesto(documento: string, sezione?: string, blocco?: string, 
 }
 /** Sezione di una pagina o, se noto, del blocco: una pagina può essere divisa fra due sezioni (vedi «primo»). */
 export function sezionePerPagina(doc: DocumentoLettura, pagina: number, blocco?: string) {
-  const candidate = sezioniPerPagina(doc, pagina);
+  // nell'ordine delle pagine (pagina d'inizio, poi primo blocco): l'ordine di lettura del catalogo può non coincidere
+  // (Romano, pp. 236–250; vedi ordine-sezioni.ts, sezioniPerPagine)
+  const candidate = sezioniPerPagina(doc, pagina).sort((x, y) => x.da - y.da || (x.primo ?? '').localeCompare(y.primo ?? ''));
   if (candidate.length < 2) return candidate[0];
   const chiave = blocco && /^p\d{3}-b\d{3}$/.test(blocco) ? blocco : `p${String(pagina).padStart(3, '0')}-b999`;
   return candidate.filter((s, i) => i === 0 || (s.primo ?? '') <= chiave).pop();

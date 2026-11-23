@@ -11,7 +11,6 @@ import { Icon } from './components/ui';
 import GrigliaMaterie from './components/GrigliaMaterie';
 import { CORSI, corsoDi, corsoDisponibile, descriviCorso, linkMateriale, materieDelCorso, type CorsoDiStudio } from './data/corsi';
 import IurisMascot from './components/IurisMascot';
-import Palette from './components/Palette';
 import { MobileHeader, MobileMenu, MobileTabs } from './components/MobileChrome';
 import { MobileNavigation, useCompact } from './components/MobileSheet';
 import Oggi from './views/Oggi';
@@ -39,6 +38,8 @@ if (typeof window !== 'undefined') {
   window.addEventListener('load', () => ('requestIdleCallback' in window ? requestIdleCallback(prefetch, { timeout: 4000 }) : setTimeout(prefetch, 1500)), { once: true });
 }
 const Tour = lazy(() => import('./components/Tour'));
+const Cerca = lazy(() => import('./components/Cerca'));
+const SCORCIATOIA = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent) ? '⌘K' : 'Ctrl K';
 
 const NAV = [
   { to: '/', key: '', label: 'Oggi', icon: 'oggi' },
@@ -94,13 +95,13 @@ function Guscio({ manifest, materie, corso, materia }: { manifest: Manifest; mat
   // Una materia appena scelta non deve renderizzare neppure per un fotogramma i dati della precedente.
   const idx = indiceCaricato?.corso.materia.slug === materia.slug ? indiceCaricato : null;
   const [err, setErr] = useState<string | null>(null);
-  const [palette, setPalette] = useState(false);
+  const [cerca, setCerca] = useState(false);
   const [faseDemo, setFaseDemo] = useState<'idle' | 'starting' | 'running' | 'closing'>('idle');
   const [uscitaDemo, setUscitaDemo] = useState('/');
   const demo = faseDemo !== 'idle';
   useEffect(() => {
     if (rotta.parti[0] === 'demo' && faseDemo === 'idle' && idx) {
-      setPalette(false); setFaseDemo('starting');
+      setCerca(false); setFaseDemo('starting');
     }
   }, [rotta.hash, faseDemo, idx]);
   useEffect(() => {
@@ -124,8 +125,8 @@ function Guscio({ manifest, materie, corso, materia }: { manifest: Manifest; mat
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (demo) return;
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); setPalette((v) => !v); }
-      if (e.key === '/' && !(e.target as HTMLElement).closest('input, textarea')) { e.preventDefault(); setPalette(true); }
+      if ((e.metaKey || e.ctrlKey) && !e.altKey && e.key.toLowerCase() === 'k') { e.preventDefault(); setCerca((v) => !v); }
+      else if (e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey && !(e.target as HTMLElement).closest?.('input, textarea, select, [contenteditable="true"]')) { e.preventDefault(); setCerca(true); }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -196,6 +197,12 @@ function Guscio({ manifest, materie, corso, materia }: { manifest: Manifest; mat
         </div>
         <div className="side-studio"><NavLaterale nav={navDi(idx)} pronto={!!idx} /></div>
         <div className="side-foot">
+          <div className="side-cerca">
+            <button type="button" className={`search-btn${cerca ? ' on' : ''}`} onClick={() => setCerca(true)} aria-haspopup="dialog" aria-keyshortcuts="Meta+K Control+K /"
+              title="Cerca in tutte le materie del corso">
+              <Icon n="cerca" /> Cerca <kbd>{SCORCIATOIA}</kbd>
+            </button>
+          </div>
           <nav className="nav nav-archivio" aria-label="Backup di tutte le materie">
             <div className="nav-label">Backup</div>
             <a href={href('/backup')} className={rotta.parti[0] === 'backup' ? 'on' : ''} aria-current={rotta.parti[0] === 'backup' ? 'page' : undefined}>
@@ -207,11 +214,11 @@ function Guscio({ manifest, materie, corso, materia }: { manifest: Manifest; mat
       </aside>
 
       <div className={lettore ? 'shell-reader-content' : compact && mappa ? 'shell-map-content' : undefined} style={{ flex: 1, minWidth: 0 }}>
-        {compact && !lettore && <MobileHeader onSearch={() => setPalette(true)} />}
+        {compact && !lettore && <MobileHeader onSearch={() => setCerca(true)} />}
         <header className={`topbar${compact ? ' legacy-topbar' : ''}`}>
           <span className="brand-mark" style={{ width: 28, height: 28, fontSize: 15 }}>I</span>
           <span className="brand-name">IURIS</span>
-          {idx && <button className="btn btn-sm btn-ghost" onClick={() => setPalette(true)} aria-label="Cerca"><Icon n="cerca" /></button>}
+          <button className="btn btn-sm btn-ghost" onClick={() => setCerca(true)} aria-label="Cerca"><Icon n="cerca" /></button>
           <select className="select" value={materia.slug} onChange={(e) => scegliMateria(e.target.value)}>
             {materie.map((m) => <option key={m.slug} value={m.slug}>{m.breve ?? m.nome}</option>)}
             {(corso.inArrivo ?? []).map((m) => <option key={m.nome} disabled>{m.nome} · in arrivo</option>)}
@@ -222,7 +229,7 @@ function Guscio({ manifest, materie, corso, materia }: { manifest: Manifest; mat
       {compact ? <MobileTabs items={navDi(idx)} section={sezioneAttiva(rotta.parti)} path={rotta.hash} onMenu={() => setMobilePanel('menu')} /> : <TabBar />}
       {compact && <MobileMenu panel={mobilePanel} onClose={() => setMobilePanel(null)} onStudy={() => setMobilePanel('study')} corso={corso} materie={materie} materia={materia} items={navDi(idx)} section={sezioneAttiva(rotta.parti)} onMateria={scegliMateria} />}
       {faseDemo === 'running' && idx && <Suspense fallback={null}><Tour idx={idx} onClose={chiudiDemo} /></Suspense>}
-      {palette && idx && <Palette onClose={() => setPalette(false)} />}
+      {cerca && !demo && <Suspense fallback={null}><Cerca materie={materie.filter((m) => m.disponibile)} corrente={materia.slug} onClose={() => setCerca(false)} /></Suspense>}
     </div>
   );
   // Il Provider c'è sempre (anche con idx nullo): se comparisse e sparisse, il cambio di materia dopo un ripristino

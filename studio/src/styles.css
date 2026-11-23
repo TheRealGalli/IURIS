@@ -147,26 +147,41 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
 .nav a:hover { background: var(--bg-2); color: var(--ink); }
 .nav a.on { background: var(--ink); color: var(--bg); }
 .nav a .count { margin-left: auto; font-size: 11px; background: var(--accent); color: var(--accent-ink); border-radius: 99px; padding: 0 7px; font-weight: 600; }
-.side-foot { margin-top: auto; display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--line); padding-top: 12px; }
+.side-foot { margin-top: auto; display: flex; flex-direction: column; gap: 6px; }
 .side-foot .nav-archivio { padding-top: 0; }
 .demo-link { text-decoration: none; color: var(--ink-2); }
 .demo-link:hover, .demo-link.on { background: var(--bg-2); color: var(--ink); }
 .grid.altro-studio { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .altro-studio .card { padding: 16px; }
-@media (min-width: 861px) and (max-height: 800px) {
-  .side { gap: 6px; padding-top: 14px; padding-bottom: 14px; }
+/* Finestre fino a 920 px d'altezza: barra compatta, tutte le sezioni di Studio visibili (da 720 px) con Cerca nel piede. */
+@media (min-width: 861px) and (max-height: 920px) {
+  .side { gap: 6px; padding-top: 10px; padding-bottom: 10px; }
   .side .materia-switch { margin-bottom: 0; }
   .side .materia-lista { --materia-h: 48px; }
   .side .nav { gap: 1px; }
   .side .nav-label { padding-bottom: 4px; }
-  .side .nav a { padding-top: 5px; padding-bottom: 5px; }
+  .side .nav a { padding-top: 4px; padding-bottom: 4px; }
   .side .materia-btn { min-height: 0; padding-top: 6px; padding-bottom: 6px; }
+  /* spazio per «Cerca» nel piede: tutte le sezioni di Studio restano visibili da 720 px */
+  .side .brand-sub { display: none; }
+  .side-foot .side-cerca { padding-bottom: 6px; margin-bottom: 0; }
 }
+@media (min-width: 861px) and (min-height: 921px) and (max-height: 960px) { .side { gap: 14px; } }
 .search-btn {
   display: flex; align-items: center; gap: 9px; padding: 8px 10px; border-radius: var(--radius-s);
   border: 1px solid var(--line); background: var(--surface); color: var(--ink-3); cursor: pointer; font-size: 13px;
 }
 .search-btn kbd { margin-left: auto; font-size: 11px; border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; }
+/* Voce «Cerca» della barra laterale: nel piede fisso, subito sopra la linea che separa Studio da Backup. */
+.side-foot .side-cerca { padding-bottom: 10px; margin-bottom: 4px; border-bottom: 1px solid var(--line); }
+.side-cerca .search-btn { width: 100%; padding: 6px 10px; font: inherit; font-size: 13.5px; color: var(--ink-2); text-align: left; }
+.side-cerca .search-btn:hover { color: var(--ink); border-color: var(--ink-3); }
+.side-cerca .search-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.side-cerca .search-btn.on { border-color: var(--ink-3); color: var(--ink); }
+
+/* La parola cercata, nella pagina d'arrivo (CSS Custom Highlight API) */
+::highlight(iuris-cerca) { background-color: var(--gold-soft); color: var(--ink); text-decoration: underline 2px color-mix(in srgb, var(--gold) 70%, transparent); }
+
 
 .main { flex: 1; min-width: 0; padding: 34px clamp(16px, 4vw, 48px) 80px; }
 .page { max-width: 1120px; margin: 0 auto; }

@@ -168,7 +168,7 @@ try {
     assert(app.includes('<GrigliaMaterie corso={corso}'), 'tutte le materie devono essere nella griglia');
     assert(app.includes("disabled={!corsoDisponibile(c)}") && app.includes("' · in arrivo'"), 'corsi in arrivo visibili ma non selezionabili');
     const piede = app.slice(app.indexOf('<div className="side-foot">'), app.indexOf('</aside>'));
-    assert(!/Cerca|⌘K|setPalette/.test(piede), 'nella barra laterale non c\'è più il pulsante Cerca');
+    assert(/Cerca/.test(piede) && !/setPalette/.test(piede), 'nel piede della barra laterale c\'è il Cerca generale (richiesta del 23 novembre 2026), non la vecchia palette');
     assert(!piede.includes('<InviaMateriale'), 'invito WhatsApp tolto dalla barra laterale (tornerà come link al gruppo)');
     assert(/target="_blank" rel="noopener noreferrer"/.test(app), 'il link WhatsApp si apre in una nuova scheda');
     assert(!/\{c\.universita\}<\/option>/.test(app), 'nell\'elenco dei corsi niente università');

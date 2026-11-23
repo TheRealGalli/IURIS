@@ -31,7 +31,7 @@ const pronto = (p) => p.waitForFunction(() => document.querySelector('main h1') 
 const misure = (p) => p.evaluate(() => {
   const box = (s) => { const r = document.querySelector(s).getBoundingClientRect(); return { top: r.top, bottom: r.bottom }; };
   const studio = document.querySelector('.side-studio');
-  return { demo: box('.side .demo-link'), backup: box('.side .nav-archivio'), altezza: innerHeight,
+  return { demo: box('.side .demo-link'), backup: box('.side .nav-archivio'), cerca: box('.side .side-cerca button'), altezza: innerHeight,
     studioVisibile: studio.scrollHeight <= studio.clientHeight + 1 };
 });
 
@@ -82,7 +82,7 @@ for (const [nome, motore] of [['Chromium', chromium], ['WebKit', webkit]]) {
     // Geometria del piede: identica con otto o nove sezioni e nelle pagine a tutta altezza.
     for (const altezza of [600, 720, 900]) {
       await p.setViewportSize({ width: 1280, height: altezza });
-      let y;
+      let y, yc;
       for (const nomeMateria of ['Storia del diritto romano', 'Diritto costituzionale', 'Istituzioni di diritto privato']) {
         await materia(p, nomeMateria).click(); await pronto(p);
         for (const sezione of ['percorso', 'originali', 'mappa', 'progressi', 'backup']) {
@@ -90,15 +90,26 @@ for (const [nome, motore] of [['Chromium', chromium], ['WebKit', webkit]]) {
           const m = await misure(p);
           verifica(m.demo.bottom <= altezza && m.demo.top > 0, `${nome}/${altezza}/${nomeMateria}/${sezione}: Demo fuori schermo`);
           verifica(m.demo.top - m.backup.bottom >= 0 && m.demo.top - m.backup.bottom <= 12, `${nome}/${altezza}: Demo distante da Backup`);
+          // «Cerca» sta nel piede, subito sopra la linea di Backup: sempre visibile e fermo
+          verifica(m.cerca.top > 0 && m.cerca.bottom < m.backup.top && m.backup.top - m.cerca.bottom <= 24, `${nome}/${altezza}/${nomeMateria}/${sezione}: Cerca fuori posto`);
           y ??= m.demo.bottom;
-          verifica(Math.abs(m.demo.bottom - y) <= 1, `${nome}/${altezza}: il piede si sposta cambiando pagina o materia`);
+          yc ??= m.cerca.top;
+          verifica(Math.abs(m.demo.bottom - y) <= 1 && Math.abs(m.cerca.top - yc) <= 1, `${nome}/${altezza}: il piede si sposta cambiando pagina o materia`);
           if (altezza >= 720) verifica(m.studioVisibile, `${nome}/${altezza}/${nomeMateria}: le sezioni richiedono scorrimento in una finestra normale`);
         }
       }
     }
 
+    // «Cerca» dalla barra laterale si apre con il cursore nel campo e si chiude con Esc
+    await p.setViewportSize({ width: 1280, height: 720 });
+    await p.locator('.side .side-cerca button').click();
+    await p.waitForSelector('[role="dialog"] input[role="combobox"]');
+    verifica(await p.evaluate(() => document.activeElement?.getAttribute('role') === 'combobox'), `${nome}: Cerca si apre senza il cursore nel campo`);
+    await p.keyboard.press('Escape');
+    verifica(await p.locator('[role="dialog"][aria-label="Cerca nel corso"]').count() === 0, `${nome}: Esc non chiude Cerca`);
+
     verifica(pagina.length === 0, `${nome}: errori nel browser: ${pagina.join('; ')}`);
-    console.log(`${nome}: ${errori.length === primaErrori ? 'navigazione rapida, risposte fuori ordine e piede desktop verificati' : `${errori.length - primaErrori} problemi rilevati`}.`);
+    console.log(`${nome}: ${errori.length === primaErrori ? 'navigazione rapida, risposte fuori ordine, piede desktop e Cerca verificati' : `${errori.length - primaErrori} problemi rilevati`}.`);
   } finally { libera(); liberaMappa(); await ctx.close(); await browser.close(); }
 }
 await new Promise((r) => server ? server.close(r) : r());

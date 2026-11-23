@@ -4,6 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { documento as dom } from './mini-dom.mjs';
+import { sezioniPerPagine } from './ordine-sezioni.mjs';
 
 const studio = fileURLToPath(new URL('../../', import.meta.url));
 const repo = fileURLToPath(new URL('../../../', import.meta.url));
@@ -29,6 +30,9 @@ export function apriVersione(id, { md, frasiDi, commit } = {}) {
     origine = `storia git, commit ${rev}`;
   }
   const testoDi = (markdown) => { const d = dom.createElement('div'); d.innerHTML = md.renderMd(markdown); return d.textContent; };
+  // Blocchi nell'ordine delle pagine della fonte (come sono stati allineati finora), non in quello di lettura
+  // del catalogo pubblicato: `sezione` è l'indice in `doc.sezioni` di questo stesso oggetto.
+  doc = { ...doc, sezioni: sezioniPerPagine(doc.sezioni) };
   const visti = new Set(), blocchi = [];
   doc.sezioni.forEach((sec, si) => {
     const s = JSON.parse(leggi(sec.file));

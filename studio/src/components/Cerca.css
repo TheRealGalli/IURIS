@@ -1,0 +1,108 @@
+/* ============ Cerca: ricerca generale nel corso ============ */
+.cerca-bg {
+  position: fixed; inset: 0; z-index: 80; display: flex; justify-content: center; align-items: flex-start;
+  padding: 8vh 16px 16px; background: rgba(20, 15, 8, .38); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+}
+.cerca {
+  width: min(780px, 100%); max-height: min(84vh, 900px); display: flex; flex-direction: column; min-height: 0;
+  background: var(--surface); border: 1px solid var(--line-2); border-radius: 16px; overflow: hidden;
+  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, .5);
+}
+.cerca-testa { display: flex; align-items: center; gap: 10px; padding: 6px 8px 6px 18px; border-bottom: 1px solid var(--line); color: var(--ink-3); }
+.cerca-campo {
+  flex: 1; min-width: 0; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: 17px;
+  padding: 12px 0; outline: none; -webkit-appearance: none; appearance: none;
+}
+.cerca-campo::-webkit-search-cancel-button { display: none; }
+.cerca-campo::placeholder { color: var(--ink-3); }
+.cerca-testa:focus-within { box-shadow: inset 0 -2px 0 var(--accent); }
+.cerca-chiudi {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 8px; border: 0; border-radius: 8px;
+  background: transparent; color: var(--ink-3); cursor: pointer;
+}
+.cerca-chiudi:hover { background: var(--bg-2); color: var(--ink); }
+.cerca-chiudi:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.cerca-chiudi svg { display: none; }
+.cerca-esc { font-size: 11px; border: 1px solid var(--line-2); border-radius: 5px; padding: 0 6px; line-height: 18px; }
+
+.cerca-stato { display: flex; align-items: center; gap: 8px; min-height: 30px; padding: 6px 18px; font-size: 12.5px; color: var(--ink-3); border-bottom: 1px solid var(--line); background: var(--surface-2); }
+.cerca-rotella { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--line-2); border-top-color: var(--accent); animation: cerca-gira .8s linear infinite; flex: none; }
+@keyframes cerca-gira { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .cerca-rotella { animation-duration: 2.4s; } }
+
+.cerca-elenco { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 6px 8px 10px; transition: opacity .12s; }
+.cerca-elenco.cerca-vecchi { opacity: .6; }
+
+.cerca-materia { padding: 4px 0 8px; }
+.cerca-materia + .cerca-materia { border-top: 1px solid var(--line); margin-top: 4px; padding-top: 10px; }
+.cerca-materia-testa {
+  position: sticky; top: -6px; z-index: 1; display: flex; align-items: center; gap: 8px; padding: 6px 10px;
+  background: var(--surface); font-size: 13.5px; color: var(--ink);
+}
+.cerca-materia-icona {
+  display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; flex: none;
+  color: var(--materia); background: color-mix(in srgb, var(--materia) 14%, transparent);
+}
+.cerca-materia-testa b { font-family: var(--serif); font-weight: 600; font-size: 15px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cerca-aperta-qui { font-size: 10.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); border: 1px solid var(--line); border-radius: 99px; padding: 0 7px; flex: none; }
+.cerca-conta { margin-left: auto; font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; flex: none; }
+
+.cerca-gruppo { padding: 2px 0 4px; }
+.cerca-tipo {
+  display: flex; align-items: center; gap: 6px; padding: 8px 10px 3px 44px; font-size: 10.5px; text-transform: uppercase;
+  letter-spacing: .1em; color: var(--ink-3);
+}
+.cerca-tipo span { font-variant-numeric: tabular-nums; letter-spacing: 0; text-transform: none; font-size: 11px; }
+
+.cerca-voce {
+  display: flex; gap: 12px; align-items: flex-start; margin-left: 34px; padding: 8px 10px; border-radius: 9px;
+  text-decoration: none; color: inherit; cursor: pointer; border-left: 3px solid transparent; min-width: 0;
+}
+.cerca-voce.on { background: var(--bg-2); border-left-color: var(--materia); }
+.cerca-etichetta {
+  flex: none; width: 92px; padding-top: 2px; font-size: 10.5px; line-height: 1.35; text-transform: uppercase; letter-spacing: .06em;
+  color: var(--ink-3); overflow-wrap: anywhere;
+}
+.cerca-corpo { display: flex; flex-direction: column; gap: 1px; min-width: 0; flex: 1; }
+.cerca-titolo { font-weight: 600; font-size: 14.5px; line-height: 1.35; color: var(--ink); overflow-wrap: anywhere; }
+.cerca-frammento {
+  font-size: 13px; line-height: 1.45; color: var(--ink-2); overflow-wrap: anywhere;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.cerca-sotto { font-size: 11.5px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cerca mark { background: var(--gold-soft); color: var(--ink); border-radius: 3px; padding: 0 1px; box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--gold) 55%, transparent); }
+
+.cerca-altri {
+  margin: 2px 0 2px 34px; padding: 7px 10px 7px 117px; border-radius: 9px; font-size: 12.5px; font-weight: 600; color: var(--accent);
+  cursor: pointer; border-left: 3px solid transparent;
+}
+.cerca-altri.on { background: var(--bg-2); border-left-color: var(--materia); }
+
+.cerca-aiuto { padding: 10px 12px 6px; font-size: 13.5px; color: var(--ink-2); line-height: 1.55; }
+.cerca-aiuto p { margin: 0 0 8px; }
+.cerca-aiuto ul { margin: 0; padding-left: 18px; }
+.cerca-aiuto li { margin: 3px 0; }
+.cerca-aiuto i { font-style: normal; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; background: var(--bg-2); border-radius: 4px; padding: 0 4px; }
+
+.cerca-piede { display: flex; gap: 16px; align-items: center; padding: 8px 18px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--ink-3); background: var(--surface-2); }
+.cerca-piede-dx { margin-left: auto; }
+.cerca-piede kbd { font: inherit; font-size: 10.5px; border: 1px solid var(--line-2); border-radius: 4px; padding: 0 5px; margin-right: 3px; background: var(--surface); }
+
+/* Telefono e iPad in verticale: la ricerca occupa lo schermo, campo a 16 px (niente zoom di iOS) */
+@media (max-width: 860px) {
+  .cerca-bg { padding: 0; align-items: stretch; background: var(--surface); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .cerca { width: 100%; max-height: none; height: 100dvh; border: 0; border-radius: 0; box-shadow: none; }
+  .cerca-testa { padding: max(6px, env(safe-area-inset-top)) max(6px, env(safe-area-inset-right)) 6px max(14px, env(safe-area-inset-left)); }
+  .cerca-campo { font-size: 16px; padding: 12px 0; }
+  .cerca-chiudi { min-width: 44px; min-height: 44px; justify-content: center; }
+  .cerca-chiudi svg { display: block; }
+  .cerca-esc { display: none; }
+  .cerca-stato { padding-left: max(14px, env(safe-area-inset-left)); }
+  .cerca-elenco { padding: 4px max(6px, env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) max(6px, env(safe-area-inset-left)); }
+  .cerca-voce { margin-left: 0; flex-direction: column; gap: 2px; padding: 10px; }
+  .cerca-etichetta { width: auto; padding-top: 0; }
+  .cerca-tipo { padding-left: 10px; }
+  .cerca-altri { margin-left: 0; padding: 12px 10px; }
+  .cerca-piede { display: none; }
+}
+@media (hover: none) { .cerca-piede, .cerca-esc { display: none; } .cerca-chiudi svg { display: block; } }

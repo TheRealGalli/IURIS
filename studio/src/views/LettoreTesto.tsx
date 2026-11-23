@@ -12,6 +12,7 @@ import { bloccoInAltraSezione, caricaSezioneLettura, catturaAncoreTesto, creaAnt
 import { useMappaGeometrica } from '../lib/letture-hooks';
 import MappaGeometrica from '../components/MappaGeometrica';
 import { ordinaSegniNelTesto } from '../lib/ordine-segni';
+import { rangoPagine, sezioniFuoriPagina } from '../lib/ordine-sezioni';
 import './LettoreTesto.css';
 
 type Strumento = SegnoOriginale['tipo'] | 'gomma';
@@ -105,7 +106,11 @@ function SezioneTesto({ doc, documento, documenti, scegli, meta, segni, bloccoFo
   // Un solo stato: il comando segna (o toglie) «Studiata» su tutte le lezioni della sezione, come nel Percorso.
   const segnaSezione = () => { for (const l of lezioniQui) segnaStudiata(slug, l.id, !studio.studiata, (idx.domandePerLezione.get(l.id) ?? []).map((q) => q.id)); };
   const indiceBlocchi = useMemo(() => new Map(blocchi.map((b, i) => [b.id, i])), [blocchi]);
-  const ordinati = useMemo(() => ordinaSegniNelTesto(segni, (id) => indiceBlocchi.get(id)), [segni, indiceBlocchi]);
+  // Segni nell'ordine di lettura delle sezioni (= Percorso), anche dove non coincide con il numero di pagina.
+  const rango = useMemo(() => rangoPagine(documento.sezioni), [documento]);
+  const ordinati = useMemo(() => ordinaSegniNelTesto(segni, (id) => indiceBlocchi.get(id), rango), [segni, indiceBlocchi, rango]);
+  // Pagine aggiunte in fondo al testo e lette qui al loro posto: il numero resta quello della fonte (e del Percorso).
+  const fuoriPagina = useMemo(() => sezioniFuoriPagina(documento.sezioni).has(meta.id), [documento, meta.id]);
   const esito = useCallback((salvato: boolean) => setErroreSalvataggio(!salvato), []);
   const disegnaBozza = useCallback((nuova: Bozza | null) => {
     const el = articolo.current, overlay = anteprima.current;
@@ -378,7 +383,7 @@ function SezioneTesto({ doc, documento, documenti, scegli, meta, segni, bloccoFo
           setMessaggio(''); if (!automatico) viewport.current?.focus({ preventScroll: true });
         }}>
           <div className="lettura-intestazione" contentEditable={false}>
-            <div className="eyebrow">{meta.soloTitolo ? 'Indice della fonte' : doc.id.includes('-iuris-') ? 'Testo IURIS · scritto per il corso' : meta.revisionata ? 'Testo originale · impaginato con IA' : 'Testo estratto · revisione progressiva'} · {`pp. ${meta.da}–${meta.a}`}</div>
+            <div className="eyebrow">{meta.soloTitolo ? 'Indice della fonte' : doc.id.includes('-iuris-') ? 'Testo IURIS · scritto per il corso' : meta.revisionata ? 'Testo originale · impaginato con IA' : 'Testo estratto · revisione progressiva'} · {`pp. ${meta.da}–${meta.a}`}{fuoriPagina && <span title="Pagine aggiunte in fondo al testo: qui le leggi al loro posto, nell'ordine delle lezioni del Percorso."> (pagine aggiunte in fondo al testo)</span>}</div>
             <h2 className="title-l">{meta.titolo}</h2>
             {lezione && !meta.soloTitolo && <div className="row lettura-rimandi"><a className="btn btn-sm" href={href(`/lezione/${lezione.id}`)}>Nel Percorso<Icon n="freccia" size={14} /></a><a className="btn btn-sm btn-ghost" href={href(`/allena?l=${lezione.id}`)}>Quiz della lezione</a><button className={`btn btn-sm ${studio.studiata ? 'btn-ok' : 'btn-ghost'}`} title={lezioniQui.length > 1 ? `Vale per le ${lezioniQui.length} lezioni di questa sezione, anche nel Percorso` : 'Vale anche nel Percorso'} onClick={segnaSezione}><Icon n="check" size={14} />{studio.studiata ? 'Studiata' : studio.parziale ? `Studiate ${studio.studiate.length} di ${lezioniQui.length}` : 'Segna come studiata'}</button></div>}
             {pdfQui > 0 && <p className="tiny faint lettura-recupero">{pdfQui} {pdfQui === 1 ? 'segno fatto sul vecchio lettore PDF recuperato' : 'segni fatti sul vecchio lettore PDF recuperati'} nel testo.</p>}
