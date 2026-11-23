@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useCorso } from '../lib/data';
 import { rispostaCompletaGiusta } from '../lib/completa';
+import { vociOrdina } from '../lib/ordina';
 import { renderMd } from '../lib/md';
 import { href } from '../lib/router';
 import type { Voto } from '../lib/srs';
@@ -237,6 +238,9 @@ function Ordina({ q, onVoto }: { q: Q<'ordina'>; onVoto: (v: Voto) => void }) {
     const n = [...l]; [n[i], n[j]] = [n[j], n[i]]; return n;
   });
   const giuste = lista.filter((x, i) => x === i).length;
+  // solo il nome finché non si è risposto: la data tra parentesi darebbe già l'ordine
+  const voci = useMemo(() => vociOrdina(q.elementi), [q.elementi]);
+  const conData = (i: number) => voci[i].data ? `${voci[i].nome} *(${voci[i].data})*` : voci[i].nome;
   return (
     <>
       <div className="qtext">{q.consegna}</div>
@@ -244,7 +248,7 @@ function Ordina({ q, onVoto }: { q: Q<'ordina'>; onVoto: (v: Voto) => void }) {
         {lista.map((x, i) => (
           <div key={x} className={`order-item ${fatto ? (x === i ? 'giusta' : 'sbagliata') : ''}`}>
             <span className="n">{i + 1}</span>
-            <span>{q.elementi[x]}</span>
+            <span className="order-voce">{voci[x].nome}{fatto && voci[x].data && <span className="order-data">{voci[x].data}</span>}</span>
             {!fatto ? (
               <span className="mv">
                 <button className="btn btn-sm btn-ghost" onClick={() => muovi(i, -1)} disabled={i === 0} aria-label="Su"><Icon n="su" size={15} /></button>
@@ -257,7 +261,7 @@ function Ordina({ q, onVoto }: { q: Q<'ordina'>; onVoto: (v: Voto) => void }) {
       {!fatto ? <button className="btn btn-primary" onClick={() => setFatto(true)}>Verifica l'ordine</button> : (
         <Dopo q={q} ok={giuste === lista.length}
           etichetta={giuste === lista.length ? 'Ordine perfetto.' : `${giuste} su ${lista.length} al posto giusto. Ordine corretto:`}
-          testo={(giuste === lista.length ? '' : q.elementi.map((e, i) => `${i + 1}. ${e}`).join('\n') + '\n\n') + (q.spiegazione ?? '')}
+          testo={(giuste === lista.length ? '' : q.elementi.map((_, i) => `${i + 1}. ${conData(i)}`).join('\n') + '\n\n') + (q.spiegazione ?? '')}
           voto={giuste === lista.length ? 3 : giuste >= lista.length / 2 ? 2 : 1} onVoto={onVoto} />
       )}
     </>

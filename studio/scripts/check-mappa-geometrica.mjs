@@ -186,6 +186,12 @@ let checks = 0;
   assert(/const piena = pagina && !compatta && !compact/.test(comp) && /className="map-tools mg-strumenti"/.test(comp), 'sul computer i comandi stanno dentro la mappa, come nelle altre');
   assert(/<Lezione key=\{s\.chiave\}[^>]*piena compatta=\{false\} comandi=\{comandi\}/.test(comp) && /<Vista piena=\{piena\} comandi=\{comandi\}/.test(comp) && !/if \(piena\)[^]*mg-lezione-titolo[^]*return <section className=\{`mappa-geo\$\{compatta/.test(comp), 'sul computer nessun secondo titolo sopra la mappa personale');
   assert(/\{compact && <p className="small muted"/.test(personale) && /<MappaGeometrica pagina /.test(personale), 'sul computer niente paragrafo sopra la mappa personale');
+  // Titoli interi a ogni zoom: niente puntini, testo tagliato o ingrandimento con trasformazione (che non sposta le schede).
+  const regoleTitolo = [...geoCss.matchAll(/([^{}]*\.mg-titolo-testo[^{}]*)\{([^}]*)\}/g)].map((m) => m[2]);
+  assert(regoleTitolo.length >= 2, 'regole dei titoli della mappa personale');
+  for (const r of regoleTitolo) assert(!/ellipsis|nowrap|overflow:\s*hidden|transform:\s*scale/.test(r), `titoli della mappa personale senza puntini né tagli: «${r.trim()}»`);
+  assert(/\.mg-titolo-testo \{ font-size: calc\(var\(--mg-s, 1\) \* 1em\)/.test(geoCss), 'da lontano il titolo si ingrandisce nel layout');
+  assert(!/accorcia\(u\.testo, (?:p\.tipo === 'elenco' \? 140 : )?160\)|u\.tipo === 'titolo' \? 90/.test(comp), 'il testo dei titoli non si accorcia');
   checks++;
 }
 {

@@ -79,6 +79,27 @@ const misuraLayout = () => {
     etichette: etichette.length, coperte, etichetteSovrapposte, collegamenti: Number(document.querySelector('.mg-lezione')?.dataset.archi ?? 0) };
 };
 
+/** Titoli di fasce e gruppi: interi (niente puntini né testo tagliato), dentro la mappa, mai sopra schede o altri titoli. */
+const misuraTitoli = () => {
+  const r = (e) => e.getBoundingClientRect();
+  const sopra = (a, b) => !(a.right <= b.left + 1 || a.left >= b.right - 1 || a.bottom <= b.top + 1 || a.top >= b.bottom - 1);
+  const titoli = [...document.querySelectorAll('.mg-intestazione .mg-titolo-testo')].filter((e) => r(e).width > 0);
+  const schede = [...document.querySelectorAll('.mg-scheda')].map(r);
+  const tela = document.querySelector('.mg-fasce') ?? document.querySelector('.mg-tela');
+  const bordo = tela ? r(tela) : null;
+  const problemi = [];
+  const rect = titoli.map(r);
+  titoli.forEach((e, i) => {
+    const st = getComputedStyle(e), q = rect[i], testo = e.textContent.trim().slice(0, 50);
+    if (st.textOverflow === 'ellipsis' || st.whiteSpace === 'nowrap' || e.scrollWidth > e.clientWidth + 1 || e.scrollHeight > e.clientHeight + 2) problemi.push(`tagliato: «${testo}»`);
+    if (/…$/.test(e.textContent.trim()) && !e.querySelector('mark, .mg-segno, [data-segno]')) problemi.push(`puntini: «${testo}»`);
+    if (bordo && q.right > bordo.right + 1) problemi.push(`oltre il bordo della mappa: «${testo}»`);
+    if (schede.some((s) => sopra(q, s))) problemi.push(`sopra una scheda: «${testo}»`);
+    if (rect.some((o, j) => j < i && sopra(q, o))) problemi.push(`sopra un altro titolo: «${testo}»`);
+  });
+  return { titoli: titoli.length, lontano: document.querySelector('.mg-finestra')?.hasAttribute('data-lontano') ?? false, problemi: problemi.slice(0, 8), quanti: problemi.length };
+};
+
 /** Prima scheda con collegamenti interamente visibile nella finestra della mappa (la finestra non scorre: si trascina). */
 const schedaVisibile = async (p) => {
   // Si porta in vista con la rotella (dentro la mappa scorre il disegno) la prima scheda con collegamenti.
@@ -220,10 +241,27 @@ try {
           }
         }
 
+        // Titoli interi, senza puntini né sovrapposizioni: alla vista iniziale e da lontano («Adatta» o doppio tocco).
+        {
+          const t = await p.evaluate(misuraTitoli);
+          verifica(t.titoli > 0 && t.quanti === 0, `${dove}: titoli (vista iniziale) ${t.titoli}, ${t.quanti} problemi: ${t.problemi.join(' | ')}`);
+        }
+        if (!cfg.pc && !SOLO_FOTO) {
+          const f = await p.locator('.mg-finestra').first().boundingBox();
+          if (f) { await p.mouse.dblclick(f.x + f.width - 6, f.y + f.height - 6); await p.waitForTimeout(600); }
+          const t = await p.evaluate(misuraTitoli);
+          verifica(t.quanti === 0, `${dove}: titoli da lontano (${t.lontano ? 'ingranditi' : 'scala 1'}) ${t.quanti} problemi: ${t.problemi.join(' | ')}`);
+          if (FOTO) await p.screenshot({ path: path.join(FOTO, `${PREFISSO}-${cfg.id}-${materia}-lontano.png`) });
+        }
         // «Adatta»: i titoli delle fasce restano leggibili (almeno 11 px sullo schermo).
         if (cfg.pc) {
           await p.click('button[aria-label="Adatta"]');
           await p.waitForTimeout(500);
+          {
+            const t = await p.evaluate(misuraTitoli);
+            verifica(t.lontano && t.quanti === 0, `${dove}: titoli con «Adatta» (${t.lontano ? 'ingranditi' : 'non ingranditi'}) ${t.quanti} problemi: ${t.problemi.join(' | ')}`);
+            if (FOTO) await p.screenshot({ path: path.join(FOTO, `${PREFISSO}-${cfg.id}-${materia}-adatta.png`) });
+          }
           const titoli = await p.evaluate(() => [...document.querySelectorAll('.mg-fascia-titolo .mg-titolo-testo, .mg-gruppo-titolo .mg-titolo-testo')].slice(0, 6).map((e) => {
             const r = document.createRange(); r.selectNodeContents(e); const q = r.getClientRects()[0];
             return q ? q.height / 1.3 : 0;

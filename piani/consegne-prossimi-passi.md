@@ -780,3 +780,18 @@ u15 e u11 di privato non allineata ai titoli (non si cambia per non spostare i p
 - `check-domande` ora ignora le cartelle di `public/content` senza `corso.json` (l'indice di ricerca).
 - Collaudo con il Chrome di sistema (WebKit non provato).
 
+
+## Rifiniture del 23 novembre 2026: schede «Ordina», titoli della mappa, domande meno legate alla lezione
+
+- **Schede «Ordina»** ([`fase-revisione/app-rifiniture.md`](fase-revisione/app-rifiniture.md)): sulle schede da
+  ordinare compare solo il nome; la data scritta tra parentesi in fondo alla voce («XII Tavole (451–450 a.C.)») si
+  vede soltanto dopo la verifica (`src/lib/ordina.ts`, anche per le sequenze generate dalla cronologia). Regola per i
+  contenuti: nelle voci di un `ordina` la data va **in fondo, tra parentesi**; `check-domande` rifiuta una voce
+  mostrata che contiene ancora un anno o un secolo (336 domande da ordinare, 757 voci con la data nascosta).
+- **Mappa personale**: titoli delle sezioni interi, senza puntini; vanno a capo se serve.
+- **Domande** ([`fase-revisione/brief-domande.md`](fase-revisione/brief-domande.md), `domande-*.md`): rilette tutte
+  le domande di Filosofia SSG (1.367, riscritte 182), M-Z (1.090, 87), A-L (1.026, 68) e Romano (1.644, 66). Riscritte
+  con lo stesso id quelle che chiedevano un dettaglio d'aula, un esempio, «chi l'ha detto», un numero di contorno o
+  erano doppioni: ora chiedono il concetto, e l'esempio del docente resta nella risposta. Tolte le formule «secondo
+  gli appunti / il corso». Costituzionale e privato: sistemate solo le schede «Ordina».
+

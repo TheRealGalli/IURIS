@@ -750,11 +750,13 @@
       "tipo": "verofalso",
       "lezione": "u03-l1",
       "livello": "base",
-      "affermazione": "Per il corso, all'esame è indispensabile ricordare i termini «sintasseonomiche» e «sintasseologiche».",
+      "affermazione": "La norma fondamentale è una condizione di validità a posteriori (sintasseonomica), perché è posta da una norma nei confronti delle altre.",
       "vero": false,
-      "spiegazione": "Si possono lasciar perdere: interessa il concetto, cioè la distinzione tra condizioni a priori e a posteriori.",
+      "spiegazione": "La norma fondamentale non è posta ma **presupposta** con un atto di pensiero: è una condizione **a priori** (sintasseologica, dal *logos*). Sono a posteriori, sintasseonomiche, le condizioni che una norma pone a un'altra norma.",
       "concetti": [
-        "validita-sintattica"
+        "grundnorm",
+        "sintasseologica",
+        "sintasseonomica"
       ],
       "pagine": [
         25,
@@ -766,7 +768,7 @@
       "tipo": "verofalso",
       "lezione": "u03-l1",
       "livello": "medio",
-      "affermazione": "Secondo il corso, tutti i passaggi sulla validità kelseniana derivano dalla fallacia naturalistica.",
+      "affermazione": "Validità come esistenza specifica, sistema dinamico e validità sintattica discendono tutti dalla fallacia naturalistica: escluso il contenuto, conta solo la forma.",
       "vero": true,
       "spiegazione": "Forma e irrilevanza del contenuto, statico/dinamico, validità sintattica: tutto discende dalla fallacia naturalistica.",
       "concetti": [
@@ -888,8 +890,8 @@
       "tipo": "flashcard",
       "lezione": "u03-l2",
       "livello": "medio",
-      "domanda": "Quali esempi fa il corso di fatti socialmente rilevanti rimasti senza tutela giuridica? Perché?",
-      "risposta": "Le **famiglie di fatto**, la **finanza virtuale**, le **blockchain**: finché nessuna legge li qualifica restano nel mondo dell'essere, e chi pone in essere quegli atti non ha tutele, diritti né doveri verso i terzi. Si può ricorrere all'analogia attraverso l'interpretazione.",
+      "domanda": "In che posizione si trova, per il diritto, chi agisce in una situazione socialmente rilevante che nessuna norma qualifica? Quale strumento resta al giudice?",
+      "risposta": "Quella situazione resta nel mondo dell'**essere**: finché una norma non la porta nel dover essere, chi vi agisce non ha tutele, né diritti né doveri, neppure verso i terzi. Al giudice resta l'**interpretazione**: cercare norme che regolino fatti simili e applicarle per **analogia**. Il corso porta le famiglie di fatto (oggi disciplinate dalla legge 76 del 2016), la finanza virtuale, le blockchain.",
       "concetti": [
         "schema-di-qualificazione",
         "analogia"
@@ -904,7 +906,7 @@
       "tipo": "flashcard",
       "lezione": "u03-l2",
       "livello": "avanzato",
-      "domanda": "Quale perplessità esprime il corso verso la teoria kelseniana della norma?",
+      "domanda": "Qual è il limite principale di una teoria della norma, come quella di Kelsen, che non si chiede se il diritto sia giusto?",
       "risposta": "Che sia controintuitivo un diritto che non si chiede se è giusto: anche il giudice diventerebbe un contabile del discorso valido, senza questioni di giustizia sostanziale. La prospettiva è geniale ma storicamente datata, specie oggi con giustizia sociale, riconoscimento e nuovi diritti.",
       "concetti": [
         "giustizia",
@@ -980,15 +982,16 @@
       "tipo": "verofalso",
       "lezione": "u03-l2",
       "livello": "medio",
-      "affermazione": "Secondo la risposta data in aula, nella struttura della norma c'è sempre un rimando esplicito alla norma immediatamente superiore.",
+      "affermazione": "Un fatto sempre permesso può fare da «A» nello schema «se A, deve essere B».",
       "vero": false,
-      "spiegazione": "No: la domanda viene «messa nel cassetto» perché anticipa la critica a Kelsen; ora si ragiona sulla parte prescrittiva-sanzionatoria.",
+      "spiegazione": "A è il fatto **qualificato come illecito**: il grado di illiceità dipende dalla qualificazione deontica, e un fatto sempre permesso non è illecito, quindi non gli si collega alcuna sanzione.",
       "concetti": [
-        "norma-giuridica"
+        "illecito",
+        "modalita-deontica"
       ],
       "pagine": [
-        27,
-        27
+        28,
+        28
       ]
     },
     {
@@ -1098,8 +1101,8 @@
       "tipo": "flashcard",
       "lezione": "u03-l3",
       "livello": "avanzato",
-      "domanda": "Che cosa insegna l'esempio di Minority Report sul diritto?",
-      "risposta": "Che se il «deve» della norma fosse un *müssen*, come nelle leggi naturali, saremmo puniti prima di agire e non potremmo fare diversamente: verrebbe meno il libero arbitrio e **non esisterebbe il diritto**, che vive nel *Sollen*, dover essere solo possibile.",
+      "domanda": "Perché, se il «deve» della norma fosse un müssen come nelle leggi naturali, non esisterebbe il diritto?",
+      "risposta": "Perché la sanzione seguirebbe l'illecito con necessità, anzi arriverebbe prima dell'atto: verrebbe meno il **libero arbitrio** e nessuno potrebbe agire diversamente da quanto prescritto. Il diritto vive invece nel *Sollen*, un dover essere solo **possibile**: la sanzione è prevista, non garantita. Il corso lo illustra con il film *Minority Report*, dove si è arrestati prima di commettere l'illecito.",
       "concetti": [
         "libero-arbitrio",
         "sollen"
@@ -1152,18 +1155,18 @@
       "tipo": "multipla",
       "lezione": "u03-l3",
       "livello": "medio",
-      "domanda": "L'esempio delle chiavi che cadono a terra illustra:",
+      "domanda": "Nel nesso di imputazione, come è legata la sanzione all'illecito?",
       "opzioni": [
-        "il nesso di imputazione",
-        "il nesso di causalità",
-        "la norma fondamentale",
-        "la validità sintattica"
+        "Con la necessità di una legge naturale: segue sempre",
+        "Da una norma che la prescrive: deve essere applicata, ma solo possibilmente",
+        "Dalla libera scelta del giudice, senza norma",
+        "Da una regolarità statistica dei comportamenti"
       ],
       "corretta": 1,
-      "spiegazione": "Per la forza di gravità le chiavi devono necessariamente cadere: è il müssen delle leggi naturali.",
+      "spiegazione": "L'imputazione è propria del diritto: la norma imputa la sanzione all'illecito, ma l'applicazione non è automatica (si può non essere scoperti). Nella causalità naturale, invece, data la causa l'effetto segue necessariamente, come le chiavi che cadono a terra.",
       "concetti": [
-        "nesso-di-causalita",
-        "muessen"
+        "nesso-di-imputazione",
+        "nesso-di-causalita"
       ],
       "pagine": [
         29,
@@ -1191,7 +1194,7 @@
       "tipo": "verofalso",
       "lezione": "u03-l3",
       "livello": "medio",
-      "affermazione": "Per i sociologi citati a lezione comportamento deviante e trasgressione sono la stessa cosa.",
+      "affermazione": "Comportamento deviante e trasgressione coincidono: chi devia viola la regola.",
       "vero": false,
       "spiegazione": "Il deviante lambisce il limite della regola senza violarla; la trasgressione è la violazione.",
       "concetti": [
@@ -1222,7 +1225,7 @@
       "tipo": "aperta",
       "lezione": "u03-l3",
       "livello": "medio",
-      "domanda": "Causalità e imputazione: spiega la distinzione kelseniana (domanda tipica d'esame).",
+      "domanda": "Causalità e imputazione: spiega la distinzione kelseniana.",
       "traccia": "Nella norma **se A, deve essere B** il «deve» che lega l'illecito (A) alla sanzione (B) non è necessario: chi fuma in aula è sanzionato solo se scoperto. Il tedesco distingue *brauchen* e *dürfen* (potere), *sollen* (dover essere normativo) e *müssen* (necessità naturale: le chiavi cadono per gravità).\n\nSe il diritto funzionasse con il *müssen*, come in **Minority Report** (punizione prima del crimine), verrebbe meno il **libero arbitrio** e il diritto non esisterebbe. Kelsen distingue quindi il **nesso di causalità** (mondo dell'essere, leggi naturali: data la causa l'effetto segue necessariamente) dal **nesso di imputazione** (mondo del dover essere, leggi giuridiche: la norma imputa all'illecito una sanzione che deve essere applicata solo possibilmente). Sono due mondi che non si toccano: è ancora la distinzione tra **essere e dover essere**.",
       "punti": [
         {
@@ -1417,7 +1420,7 @@
       "tipo": "flashcard",
       "lezione": "u03-l4",
       "livello": "medio",
-      "domanda": "Che cosa si deve aggiungere all'esame quando si descrive l'ordinamento giuridico kelseniano?",
+      "domanda": "Quali caratteri ha, nel complesso, l'ordinamento giuridico kelseniano, e di quali tipi di norme si compone?",
       "risposta": "Che oltre a essere a gradi, gerarchico, piramidale e dinamico, è composto da **norme primarie** (munite di sanzione) e **norme secondarie** (costituzionali e organizzative, frammenti di norme).",
       "concetti": [
         "ordinamento-giuridico",
@@ -1487,7 +1490,7 @@
       "tipo": "abbina",
       "lezione": "u03-l3",
       "livello": "medio",
-      "consegna": "Abbina ogni termine al suo significato nel corso.",
+      "consegna": "Abbina ogni termine al suo significato.",
       "coppie": [
         [
           "Müssen",
@@ -1527,7 +1530,7 @@
       "tipo": "ordina",
       "lezione": "u03-l2",
       "livello": "base",
-      "consegna": "Ordina gli elementi della norma «È vietato fumare» come li presenta il corso.",
+      "consegna": "Ordina gli elementi della norma «È vietato fumare», dalla descrizione del fatto al legame con la sanzione.",
       "elementi": [
         "Descrizione del fatto: fumare",
         "Qualificazione deontica: vietato",
@@ -1605,7 +1608,7 @@
         22,
         26
       ],
-      "testo": "La Grundnorm sta all'ordinamento come, nell'analogia kantiana della lezione, {{spazio}} e tempo stanno all'esperienza sensibile.",
+      "testo": "Come per Kant {{spazio}} e tempo sono forme a priori dell'esperienza sensibile, la Grundnorm è il presupposto {{a priori}} dell'esperienza giuridica.",
       "spiegazione": "Si tratta di condizioni di possibilità, non di ulteriori oggetti dell'esperienza."
     },
     {
@@ -1794,9 +1797,9 @@
       "tipo": "verofalso",
       "lezione": "u03-l3",
       "livello": "medio",
-      "affermazione": "L'esempio di Minority Report serve a mostrare che il «deve» della norma giuridica è un müssen, cioè una necessità causale come quella delle leggi di natura.",
+      "affermazione": "Se il «deve» della norma giuridica fosse un müssen, come una legge di natura, il diritto ne uscirebbe rafforzato, perché ogni illecito sarebbe certamente sanzionato.",
       "vero": false,
-      "spiegazione": "Mostra il contrario. Se «A deve essere B» fosse un müssen, data la causa seguirebbe necessariamente l'effetto e non avrebbe senso parlare di norma. Il dover essere giuridico è un sollen: collega l'illecito alla sanzione per imputazione.",
+      "spiegazione": "Al contrario: con un müssen verrebbe meno il libero arbitrio e saremmo puniti prima di agire, come nel mondo distopico di *Minority Report*. In un mondo così non esisterebbe il diritto, che vive nel *Sollen*, un dover essere solo possibile.",
       "concetti": [
         "sollen"
       ],
@@ -1864,14 +1867,14 @@
       "tipo": "flashcard",
       "lezione": "u03-l2",
       "livello": "avanzato",
-      "domanda": "Quale paradosso il corso vede nella teoria kelseniana della norma, e che cosa ne segue per il giudice?",
-      "risposta": "Sostenere che diritto e giustizia sono categorie del tutto estranee è un paradosso più grande di quello della norma fondamentale. Ne segue la domanda se i giudici siano semplici **contabili o notai** che verificano la validità, o debbano porsi anche problemi di **giustizia sostanziale**. Davanti a riconoscimento e nuovi diritti la risposta «obbedisco perché è valida» appare riduttiva: il giurista usa la logica ma non può ridurre il diritto a oggetto logico.",
+      "domanda": "In che senso la norma «se A, deve essere B» è uno schema trascendentale di ogni atto giuridico?",
+      "risposta": "Nel senso che un atto è **pensabile e possibile** come atto giuridico solo se una norma lo qualifica così: altrimenti resta nel mondo dell'essere, che con il dover essere non comunica. Il gesto fisico può essere identico (stare a tavola, colpire qualcuno): a separare il fatto irrilevante dall'illecito non è la natura del gesto, ma la presenza di una norma che lo prende in considerazione e vi collega una sanzione.",
       "concetti": [
-        "giustizia",
-        "norma-giuridica"
+        "schema-di-qualificazione",
+        "trascendentale"
       ],
       "pagine": [
-        27,
+        28,
         28
       ]
     },

@@ -92,7 +92,7 @@ function Intestazione({ p, sezione, apri, chiuso, alterna, senso }: { p: Extract
   return <div className={`mg-intestazione ${classe}${n.segnato ? ' mg-segnato' : ''}`}>
     <button className="mg-piega" aria-expanded={!chiuso} aria-label={chiuso ? `Mostra ${p.schede} parti segnate` : 'Nascondi le parti segnate'} onClick={() => alterna(n.id)}>{chiuso ? '+' : '−'}</button>
     <a data-nodo={n.id} data-legami={legami} className="mg-titolo-link" href={href} onClick={(e) => apri(e, href, n.id)} aria-label={`${accorcia(u.testo, 120)}: ${p.schede} ${p.schede === 1 ? 'parte segnata' : 'parti segnate'}. Apri nel testo`}>
-      <span className="mg-titolo-testo">{n.segnato ? <Pezzi n={n} /> : accorcia(u.testo, p.tipo === 'elenco' ? 140 : 160)}</span>
+      <span className="mg-titolo-testo">{n.segnato ? <Pezzi n={n} /> : u.testo}</span>
     </a>
     <span className="mg-titolo-info" aria-hidden="true">{p.schede}{legami > 0 && <span className="mg-titolo-legami"> · {legami} <Icon n="legami" size={11} /></span>}</span>
   </div>;
@@ -139,7 +139,7 @@ const NodoSchema = memo(function NodoSchema({ n, sezione, chiusi, alterna, apri,
       href={href} onClick={(e) => apri(e, href, n.id)}
       aria-label={`${n.segnato ? 'Parte segnata' : 'Contiene parti segnate'}: ${accorcia(etichetta, 160)}. Apri nel testo`}>
       {u.numero && <span className="mg-numero">{u.numero}</span>}
-      <span className="mg-testo">{n.segnato ? <Pezzi n={n} /> : accorcia(u.testo, u.tipo === 'titolo' ? 90 : 110)}</span>
+      <span className="mg-testo">{n.segnato ? <Pezzi n={n} /> : (u.tipo === 'titolo' ? u.testo : accorcia(u.testo, 110))}</span>
       <Chips n={n} senso={senso} />
     </a>
     {haFigli && <button className="mg-piega" aria-expanded={!chiuso} aria-label={chiuso ? `Mostra ${n.figli.length} sotto-parti` : 'Nascondi le sotto-parti'} onClick={() => alterna(n.id)}>{chiuso ? n.figli.length : '−'}</button>}
@@ -237,7 +237,7 @@ interface Controllo { mostra: (da: string, a: string) => void }
 /**
  * Finestra con zoom e trascinamento (lo stesso d3-zoom delle altre mappe) al posto dello scorrimento orizzontale.
  * Si riadatta in larghezza quando cambia la lezione, la forma o lo strato dei concetti; ripiegare un ramo non sposta la vista.
- * Da lontano i titoli si ingrandiscono (solo una trasformazione, a gradini): la struttura resta leggibile.
+ * Da lontano i titoli si ingrandiscono (a gradini, interi e a capo se serve): la struttura resta leggibile.
  */
 function Vista({ chiave, compatta, children, piena = false, comandi, controllo }: { chiave: string; compatta: boolean; children: ReactNode; piena?: boolean; comandi?: (adatta: () => void) => ReactNode; controllo?: MutableRefObject<Controllo | null> }) {
   const fin = useRef<HTMLDivElement>(null), tela = useRef<HTMLDivElement>(null);

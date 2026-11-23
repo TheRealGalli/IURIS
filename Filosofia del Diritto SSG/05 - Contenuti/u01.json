@@ -923,10 +923,11 @@
       "tipo": "flashcard",
       "lezione": "u01-l1",
       "livello": "base",
-      "domanda": "Con quale senso percepiamo, a prima vista, che intorno a noi c'è un ordine fatto di regole?",
-      "risposta": "Con la **vista**: uscendo di casa incontriamo segnali stradali, strisce pedonali, semafori. Sono segni visivi che non danno informazioni puramente descrittive, ma ci obbligano a comportarci in un certo modo.",
+      "domanda": "Perché un segnale stradale (strisce, semaforo) non è una semplice informazione? Che cosa lo distingue da una descrizione?",
+      "risposta": "Perché non si limita a descrivere com'è la strada: **prescrive** un comportamento, ci obbliga a tenerne uno anziché un altro. Ha una **forza deontica**, riguarda il dover essere e non ciò che c'è. È da qui, dai segni che orientano i comportamenti, che avvertiamo un ordine fatto di regole e non il caos.",
       "concetti": [
-        "regola"
+        "regola",
+        "forza-deontica"
       ],
       "pagine": [
         2,
@@ -1029,15 +1030,16 @@
       "tipo": "verofalso",
       "lezione": "u01-l1",
       "livello": "base",
-      "affermazione": "Secondo il metodo dei filosofi inglesi del linguaggio citato a lezione, la buona filosofia deve saper rispondere all'uomo comune (plain man).",
-      "vero": true,
-      "spiegazione": "Il corso parte proprio dalla conversazione con l'uomo comune: «come ti accorgi che esiste il diritto?».",
+      "affermazione": "Le regolarità di comportamento sono la causa delle regole: una regola nasce quando constatiamo che tutti si comportano allo stesso modo.",
+      "vero": false,
+      "spiegazione": "È il contrario: la regolarità è un **effetto** della regola. Le strisce e i semafori esprimono regole, e il fatto che le persone attraversino tutte lì ne è la conseguenza.",
       "concetti": [
-        "diritto"
+        "regolarita",
+        "regola"
       ],
       "pagine": [
-        1,
-        1
+        3,
+        3
       ]
     },
     {
@@ -1194,7 +1196,7 @@
       "tipo": "multipla",
       "lezione": "u01-l2",
       "livello": "base",
-      "domanda": "Quale di queste è una proposizione descrittiva falsa, nell'esempio fatto in aula?",
+      "domanda": "Quale di queste è una proposizione descrittiva falsa?",
       "opzioni": [
         "«È vietato fumare»",
         "«Oggi piove tantissimo», detto quando non piove",
@@ -1390,7 +1392,7 @@
       "tipo": "flashcard",
       "lezione": "u01-l3",
       "livello": "medio",
-      "domanda": "Perché il corso definisce «devastante» il modo di ragionare giusnaturalista?",
+      "domanda": "Quali conseguenze ha avuto far dipendere l'obbligatorietà delle regole da un sistema di valori extragiuridico?",
       "risposta": "Perché per circa duemila anni la risposta a «perché devo seguire le regole?» è dipesa da sistemi di valori extragiuridici, spesso la teologia: il diritto non ha mai giustificato in modo autonomo la propria forza e la legittimità del potere è stata subordinata a credenze religiose o metafisiche.",
       "concetti": [
         "giusnaturalismo"
@@ -1608,11 +1610,12 @@
       "tipo": "flashcard",
       "lezione": "u01-l4",
       "livello": "medio",
-      "domanda": "Spiega l'esempio del vigile urbano.",
-      "risposta": "Se sono io a chiedere al vigile la strada e non seguo l'indicazione, non succede nulla. Se è il vigile a fermarmi perché la strada è a senso vietato e io proseguo, scatta la sanzione. Entrambe sono prescrizioni, ma solo la seconda è norma giuridica: munita di sanzione, il suo «tu devi» non ammette il mio «non volere».",
+      "domanda": "Che cosa distingue, per Kelsen, una prescrizione giuridica da una semplice indicazione di comportamento?",
+      "risposta": "La **sanzione**. Entrambe sono prescrizioni, ma solo quella giuridica, se trasgredita, comporta conseguenze che una regola non giuridica non avrebbe: il suo «tu devi» non lascia spazio al «non voglio». Il corso lo illustra con il vigile: se ignoro l'indicazione stradale che gli ho chiesto non succede nulla; se ignoro il suo ordine di non imboccare una strada contromano, scatta la sanzione.",
       "concetti": [
         "sanzione",
-        "norma-giuridica"
+        "norma-giuridica",
+        "kelsen"
       ],
       "pagine": [
         10,
@@ -1640,9 +1643,10 @@
       "tipo": "flashcard",
       "lezione": "u01-l4",
       "livello": "medio",
-      "domanda": "Che cosa illustra l'esempio di Cappuccetto Rosso?",
-      "risposta": "Nessuno si chiede peso e altezza di Cappuccetto Rosso, perché esiste solo nella favola e dipende interamente da essa. Così la norma esiste solo nell'ordinamento giuridico: è il concetto di validità come esistenza dipendente da un sistema di riferimento.",
+      "domanda": "Che rapporto c'è, per il positivismo, tra ordinamento giuridico e norme? Perché «non c'è diritto fuori dal sistema giuridico»?",
+      "risposta": "L'ordinamento è un **sistema di norme** ed è **condizione necessaria** dell'esistenza di qualunque regola giuridica: le norme esistono solo **in e per** l'ordinamento. Una prescrizione esterna non sarebbe una norma giuridica non valida, ma il precetto di un altro sistema di riferimento. Il corso lo illustra con Cappuccetto Rosso: nessuno ne chiede peso e altezza, perché esiste solo nella favola.",
       "concetti": [
+        "ordinamento-giuridico",
         "validita"
       ],
       "pagine": [
@@ -1827,10 +1831,10 @@
       "tipo": "ordina",
       "lezione": "u01-l3",
       "livello": "base",
-      "consegna": "Ordina i passaggi della critica al ragionamento giusnaturalista, nell'ordine in cui li presenta il corso.",
+      "consegna": "Ricostruisci il percorso della critica al ragionamento giusnaturalista, dalla prima osservazione alla sua conseguenza.",
       "elementi": [
         "Hume nota il passaggio dall'«è» al «deve» nei trattati di morale",
-        "I logici di fine Ottocento ricavano la legge di Hume",
+        "I logici ricavano dal passo la «legge di Hume» (fine XIX secolo d.C.)",
         "Moore formalizza la fallacia naturalistica (1903)",
         "Il positivismo giuridico costruisce il diritto come scienza autonoma"
       ],
@@ -1850,33 +1854,33 @@
       "tipo": "abbina",
       "lezione": "u01-l4",
       "livello": "base",
-      "consegna": "Abbina ogni esempio del corso al concetto che illustra.",
+      "consegna": "Abbina ogni nozione alla sua caratteristica.",
       "coppie": [
         [
-          "Strisce pedonali e semaforo",
-          "Percezione visiva dell'ordine fatto di regole"
+          "Proposizione descrittiva",
+          "Rappresenta uno stato di fatto ed è vera o falsa"
         ],
         [
-          "«Oggi è una bella giornata»",
-          "Proposizione descrittiva vera"
+          "Proposizione prescrittiva",
+          "Esprime obblighi, divieti o permessi; non è né vera né falsa"
         ],
         [
-          "La porta che «deve essere» aperta o chiusa",
-          "Sillogismo fallace"
+          "Forza deontica",
+          "Riguarda il dover essere, non ciò che c'è"
         ],
         [
-          "Il vigile che ci ferma",
-          "Prescrizione munita di sanzione"
+          "Sanzione",
+          "Rende giuridica una prescrizione (Kelsen)"
         ],
         [
-          "Cappuccetto Rosso",
-          "Validità come esistenza dipendente da un sistema"
+          "Validità",
+          "Esistenza specifica della norma nell'ordinamento"
         ]
       ],
       "concetti": [
-        "regola",
         "proposizione-descrittiva",
-        "fallacia-naturalistica",
+        "proposizione-prescrittiva",
+        "forza-deontica",
         "sanzione",
         "validita"
       ],
@@ -1890,7 +1894,7 @@
       "tipo": "abbina",
       "lezione": "u01-l3",
       "livello": "medio",
-      "consegna": "Abbina ogni autore al ruolo che ha nel corso.",
+      "consegna": "Abbina ogni autore alla tesi che gli si attribuisce.",
       "coppie": [
         [
           "Hume",
@@ -1982,11 +1986,15 @@
       "lezione": "u01-l1",
       "livello": "base",
       "pagine": [
-        1,
+        3,
         4
       ],
-      "testo": "Il confine romano evocato come esempio di ordine artificiale è il {{limes}}.",
-      "spiegazione": "Il confine mostra come una regola contribuisca a organizzare lo spazio."
+      "testo": "Le regole sono oggetti {{astratti}}, ma non neutri come i numeri: esercitano su di noi una {{forza}} che orienta i comportamenti.",
+      "spiegazione": "Anche i numeri sono astratti, ma le regole producono effetti su chi vi è sottoposto: hanno una forza deontica, o normativa.",
+      "concetti": [
+        "regola",
+        "forza-deontica"
+      ]
     },
     {
       "id": "u01-q051",
@@ -2098,20 +2106,25 @@
         10,
         11
       ],
-      "affermazione": "Nell'analogia con Cappuccetto Rosso, cercare peso e altezza del personaggio trascura il sistema da cui dipende la sua esistenza.",
-      "vero": true,
-      "spiegazione": "L'esempio serve a distinguere l'esistenza interna a un sistema dalle proprietà di un oggetto materiale."
+      "affermazione": "Una prescrizione che descrive correttamente un comportamento molto diffuso è, per ciò stesso, valida.",
+      "vero": false,
+      "spiegazione": "Dalla verità non si ricava mai la validità: sono predicati diversi. È valida solo la prescrizione che esiste dentro l'ordinamento giuridico, con la forma tipica della norma.",
+      "concetti": [
+        "validita",
+        "verita"
+      ]
     },
     {
       "id": "u01-q058",
       "tipo": "flashcard",
       "lezione": "u01-l3",
       "livello": "base",
-      "domanda": "Quale esempio di ragionamento giusnaturalista è attribuito a sant'Anselmo?",
-      "risposta": "«Dio è l'ente più perfetto e il sommo bene; le regole derivano da Dio; dunque sono obbligato a seguirle, perché sommamente giuste». È una deduzione: l'obbligatorietà delle regole viene ricavata da una premessa su ciò che è.",
+      "domanda": "Che cosa significa che un ragionamento è «fallace»? Perché lo è il sillogismo «Dio è il sommo bene; da lui provengono le regole; dunque devo seguirle»?",
+      "risposta": "È fallace un ragionamento in cui le premesse possono anche essere vere, ma la conclusione **non ne discende**. Qui le premesse sono descrittive (dicono come stanno le cose) e la conclusione è prescrittiva: si pretende di ricavare il dover essere dall'essere. È lo schema attribuito a sant'Anselmo; vale lo stesso per «x è una porta, ogni porta è aperta o chiusa, dunque x deve essere aperta o chiusa».",
       "concetti": [
-        "anselmo-d-aosta",
-        "giusnaturalismo"
+        "sillogismo",
+        "fallacia-naturalistica",
+        "anselmo-d-aosta"
       ],
       "pagine": [
         9,
@@ -2182,15 +2195,16 @@
       "tipo": "flashcard",
       "lezione": "u01-l2",
       "livello": "medio",
-      "domanda": "Perché il fatto che si possa attraversare con il rosso dimostra che le prescrittive non sono né vere né false?",
-      "risposta": "Se valesse lo schema vero/falso, «è vietato attraversare con il rosso» sarebbe vera finché la rispettiamo e falsa appena qualcuno attraversa: la sua verità dipenderebbe dal nostro comportamento, il che non ha senso. Davanti a una prescrittiva la domanda giusta è un'altra: **che cosa succede se non la rispetto?** e **perché devo rispettarla?**",
+      "domanda": "L'ipernormazione rende il mondo meno libero? Quali letture se ne danno e quale domanda ripropone?",
+      "risposta": "Per alcuni un mondo in cui ogni ambito (sessualità, spazio virtuale, intelligenza artificiale, fine vita) ha la sua norma è sempre più regolato e **meno libero**; per altri le regole aprono spazi di **libertà condivisa**. Habermas parla di **colonizzazione del mondo della vita** da parte del diritto. In ogni caso la domanda di fondo si fa più provocatoria: perché obbedire, chi pone le regole, che cosa giustifica l'imposizione?",
       "concetti": [
-        "proposizione-prescrittiva",
-        "verita"
+        "ipernormazione",
+        "jurgen-habermas",
+        "perche-seguire-le-regole"
       ],
       "pagine": [
-        5,
-        6
+        6,
+        7
       ]
     },
     {

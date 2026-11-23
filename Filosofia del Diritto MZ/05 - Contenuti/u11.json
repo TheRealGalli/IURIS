@@ -905,21 +905,22 @@
       "lezione": "u11-l1",
       "livello": "medio",
       "concetti": [
-        "louis-brandeis"
+        "louis-brandeis",
+        "stare-decisis"
       ],
       "pagine": [
         69,
         69
       ],
-      "domanda": "Chi ha scritto che nella maggior parte dei casi è più importante che il caso sia risolto di quanto non lo sia che venga risolto correttamente?",
+      "domanda": "Quale ragione a favore dello stare decisis esprime la frase di Brandeis «è più importante che il caso sia risolto di quanto non lo sia che venga risolto correttamente»?",
       "opzioni": [
-        "Holmes",
-        "Cardozo",
-        "Brandeis",
-        "Bentham"
+        "Che i precedenti sono sempre corretti",
+        "Che stabilità e definitività contano spesso più della correttezza del singolo esito",
+        "Che le corti superiori non sbagliano mai",
+        "Che il legislatore deve correggere i precedenti"
       ],
-      "corretta": 2,
-      "spiegazione": "È l'argomento del giudice Brandeis, formulato in una famosa opinione dissenziente, a favore dello stare decisis."
+      "corretta": 1,
+      "spiegazione": "Lo stare decisis serve stabilità, coerenza, definitività e rispetto del passato, oltre all'efficienza (Cardozo): avere una soluzione su cui contare può valere più che averla perfetta."
     },
     {
       "id": "u11-q009",
@@ -959,16 +960,17 @@
       "lezione": "u11-l1",
       "livello": "medio",
       "concetti": [
-        "oliver-wendell-holmes",
+        "precedente-orizzontale",
+        "precedente-verticale",
         "stare-decisis"
       ],
       "pagine": [
-        68,
-        69
+        67,
+        68
       ],
-      "affermazione": "Holmes negò sempre che esistessero ragioni a favore dello stare decisis.",
+      "affermazione": "Il precedente orizzontale è l'obbligo dei giudici inferiori di seguire le decisioni delle corti superiori.",
       "vero": false,
-      "spiegazione": "Holmes lo criticò, ma, come nota Schauer, talvolta riconobbe che vi sono ragioni a favore dello stare decisis."
+      "spiegazione": "Falso: quello è il precedente verticale, versione giuridica dell'autorità gerarchica. Il precedente orizzontale (stare decisis) lega una corte alle proprie decisioni passate ed è più difficile da giustificare."
     },
     {
       "id": "u11-q012",
@@ -991,13 +993,14 @@
       "lezione": "u11-l1",
       "livello": "medio",
       "concetti": [
+        "stare-decisis",
         "benjamin-cardozo"
       ],
       "pagine": [
         69,
         69
       ],
-      "testo": "Il giudice {{Cardozo}} osservò che il compito dei giudici arriverebbe al punto di {{rottura}} se ogni decisione passata potesse essere rimessa in discussione in ogni caso."
+      "testo": "Lo stare decisis garantisce {{efficienza}}: se ogni decisione passata potesse essere rimessa in discussione, il compito dei giudici arriverebbe al punto di {{rottura}} (Cardozo)."
     },
     {
       "id": "u11-q014",
@@ -1147,21 +1150,22 @@
       "lezione": "u11-l2",
       "livello": "base",
       "concetti": [
-        "international-shoe"
+        "international-shoe",
+        "ratio-decidendi"
       ],
       "pagine": [
         72,
         73
       ],
-      "domanda": "Quale regola stabilì la corte nel caso International Shoe?",
+      "domanda": "Che cosa mostra l'esempio di International Shoe sul principio decisionale?",
       "opzioni": [
-        "Il produttore risponde dei difetti verso l'acquirente finale",
-        "Per la competenza territoriale servono contatti minimi con lo Stato del tribunale",
-        "Una draga è una nave per il diritto marittimo",
-        "L'erede omicida non può ereditare"
+        "Che coincide con i soli fatti del caso",
+        "Che vi si possono includere, oltre alla regola, le sue ragioni e la sua applicazione al caso",
+        "Che è sempre un obiter dictum",
+        "Che va ricavato da una norma esterna al precedente"
       ],
       "corretta": 1,
-      "spiegazione": "International Shoe riguarda la competenza territoriale: occorrono contatti minimi con lo Stato; un agente della società aveva fatto affari nello Stato di Washington."
+      "spiegazione": "In International Shoe il principio decisionale comprende la regola (contatti minimi con lo Stato del tribunale), la ragione (sarebbe ingiusto costringere a difendersi in uno Stato estraneo) e l'applicazione (l'agente aveva fatto affari nello Stato di Washington)."
     },
     {
       "id": "u11-q021",
@@ -1277,13 +1281,13 @@
       "lezione": "u11-l2",
       "livello": "base",
       "concetti": [
-        "international-shoe"
+        "ratio-decidendi"
       ],
       "pagine": [
-        72,
-        72
+        73,
+        73
       ],
-      "testo": "Nel caso International Shoe la corte richiese l'esistenza di «{{contatti minimi|contatti}}» con lo Stato in cui opera il tribunale per fondare la {{competenza}} territoriale."
+      "testo": "Solo un principio decisionale {{espresso}} permette alle corti future di servirsene: altrimenti i fatti possono essere letti a diversi livelli di {{astrazione}}."
     },
     {
       "id": "u11-q028",
@@ -1430,21 +1434,23 @@
       "lezione": "u11-l3",
       "livello": "base",
       "concetti": [
-        "overruling"
+        "obiter-dictum",
+        "precedente-verticale",
+        "distinguishing"
       ],
       "pagine": [
-        75,
-        75
+        74,
+        74
       ],
-      "domanda": "Quale criterio usa la Corte Suprema degli Stati Uniti per annullare un proprio precedente?",
+      "domanda": "Quando una corte inferiore ha un margine anche davanti a una sentenza della corte superiore?",
       "opzioni": [
-        "La decisione deve essere «manifestamente erronea»",
-        "Occorre una «speciale giustificazione»",
-        "Basta la maggioranza semplice dei giudici",
-        "Occorre il consenso del Congresso"
+        "Quando ritiene sbagliato il precedente",
+        "Quando la sentenza superiore contiene solo dicta e nessun principio decisionale",
+        "Sempre, perché il precedente verticale non vincola",
+        "Mai: deve applicare anche i dicta"
       ],
       "corretta": 1,
-      "spiegazione": "La Corte Suprema parla di «speciale giustificazione»; «manifestamente erronea» è il criterio inglese."
+      "spiegazione": "Davanti a un principio decisionale vincolante la corte inferiore può solo seguirlo o distinguerlo; se i casi non sono distinguibili deve decidere allo stesso modo. Un margine esiste quando la pronuncia superiore è fatta solo di dicta."
     },
     {
       "id": "u11-q035",

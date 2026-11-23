@@ -819,7 +819,7 @@
       "tipo": "flashcard",
       "lezione": "u02-l1",
       "livello": "avanzato",
-      "domanda": "Qual è la conseguenza «di una gravità assurda» della fallacia naturalistica per il rapporto tra diritto e giustizia?",
+      "domanda": "Quale conseguenza ha la fallacia naturalistica per il rapporto tra diritto e giustizia?",
       "risposta": "Che la giustizia non serve a fondare l'obbligatorietà della regola: il giudizio di giustizia è un giudizio di conformità del contenuto a valori extragiuridici, logicamente illegittimo. Si emancipa il diritto, ma ci si sbarazza della giustizia: diritto e giustizia corrono su piani paralleli.",
       "concetti": [
         "giustizia",
@@ -896,7 +896,7 @@
       "tipo": "verofalso",
       "lezione": "u02-l1",
       "livello": "medio",
-      "affermazione": "Secondo il corso esistono strategie logico-formali capaci di giustificare il passaggio dall'essere al dover essere.",
+      "affermazione": "Con strategie logico-formali adeguate si può giustificare il passaggio dall'essere al dover essere.",
       "vero": false,
       "spiegazione": "È inutile elaborarle: dal punto di vista strettamente logico dall'essere al dover essere non si passa.",
       "concetti": [
@@ -912,15 +912,15 @@
       "tipo": "completa",
       "lezione": "u02-l1",
       "livello": "base",
-      "testo": "Tra il «Deus sive natura» di {{Spinoza}} e la razionalità di {{Kant}} c'è un abisso, eppure entrambi partono dalla natura.",
+      "testo": "Nel sillogismo giusnaturalista, tra premessa maggiore e minore opera un giudizio di {{conformità|conformita}} sul {{contenuto}} delle regole.",
       "concetti": [
-        "kant",
-        "norberto-bobbio"
+        "giudizio-di-conformita"
       ],
       "pagine": [
-        13,
-        13
-      ]
+        12,
+        12
+      ],
+      "spiegazione": "Si fissa un valore di riferimento (Dio, la natura, la ragione) e vi si misura il significato di ogni regola: se è conforme, la regola è giusta e quindi obbligatoria."
     },
     {
       "id": "u02-q010",
@@ -1001,8 +1001,8 @@
       "tipo": "flashcard",
       "lezione": "u02-l2",
       "livello": "medio",
-      "domanda": "Spiega l'esempio del divieto di fumare in aula.",
-      "risposta": "Se il docente vieta di fumare senza che il divieto sia codificato, gli studenti possono trattare (mettersi vicino alla finestra): la sua voce non ha forza di legge. Se c'è il cartello con la sanzione, il contenuto è lo stesso ma si è obbligati: solo nel secondo caso la prescrizione ha la forma tipica della norma, cioè esiste nell'ordinamento.",
+      "domanda": "Due divieti hanno lo stesso contenuto, «è vietato fumare durante l'ora di lezione»: uno lo pronuncia il docente a voce, l'altro è posto da una norma con sanzione. Perché solo il secondo obbliga giuridicamente?",
+      "risposta": "Perché solo il secondo ha la **forma tipica della norma giuridica**, cioè esiste nell'ordinamento (è valido). Il contenuto è identico e quindi non può fare la differenza: conta l'**appartenenza** all'ordinamento. Il primo è una semplice richiesta, senza potere coattivo: gli studenti possono perfino trattare (sedersi vicino alla finestra).",
       "concetti": [
         "norma-giuridica",
         "validita"
@@ -1496,17 +1496,16 @@
       "tipo": "multipla",
       "lezione": "u02-l4",
       "livello": "base",
-      "domanda": "Nell'esempio di chi neutralizza un aggressore armato, che cosa cambia rispetto a un'aggressione immotivata?",
+      "domanda": "Quando un comportamento passa, per Kelsen, dal mondo dell'essere a quello del dover essere?",
       "opzioni": [
-        "Il gesto fisico",
-        "La qualifica giuridica data dalla norma",
-        "La gravità del danno",
-        "Nulla: sono entrambi illeciti"
+        "Quando produce un danno fisico rilevante",
+        "Quando una norma lo qualifica, rendendolo giuridicamente rilevante",
+        "Quando la maggioranza lo giudica riprovevole",
+        "Quando è contrario alla natura umana"
       ],
       "corretta": 1,
-      "spiegazione": "Il comportamento fisico è identico; la norma lo qualifica come legittima difesa invece che come illecito.",
+      "spiegazione": "In natura si può fare ciò che si vuole finché una norma non qualifica il comportamento (per esempio come illecito) e vi collega una sanzione: è l'atto di qualificazione a renderlo giuridico.",
       "concetti": [
-        "legittima-difesa",
         "schema-di-qualificazione"
       ],
       "pagine": [
@@ -1851,15 +1850,19 @@
         20,
         21
       ],
-      "domanda": "Dal solo divieto giuridico di omicidio si vuole ricavare automaticamente la disciplina di ogni altra condotta che incide sulla vita. Quale obiezione pone il modello dinamico?",
+      "domanda": "Per sapere se una prescrizione particolare vincola, che cosa si controlla in un sistema statico e che cosa in un sistema dinamico?",
       "opzioni": [
-        "Ogni contenuto particolare è già dedotto per logica",
-        "La somiglianza morale basta a creare una legge",
-        "La validità dipende dalla sola natura biologica",
-        "Occorre una norma giuridicamente posta che qualifichi la specifica condotta"
+        "In entrambi, la conformità del contenuto ai valori del sistema",
+        "Nello statico, la procedura di produzione; nel dinamico, il contenuto",
+        "Nello statico, che il contenuto si deduca dalla norma generale; nel dinamico, che la norma sia valida, cioè posta secondo altre norme",
+        "Nello statico, la sanzione; nel dinamico, il consenso dei destinatari"
       ],
-      "corretta": 3,
-      "spiegazione": "Il sistema dinamico fonda la produzione normativa su competenze e procedure, non sulla sola deduzione del contenuto."
+      "corretta": 2,
+      "spiegazione": "Nel sistema statico (morale, religione) le norme particolari si deducono per contenuto da una proposizione generale; nel sistema dinamico (diritto) una norma vincola solo se è valida, cioè posta conformemente ad altre norme dell'ordinamento.",
+      "concetti": [
+        "sistema-statico",
+        "sistema-dinamico"
+      ]
     },
     {
       "id": "u02-q054",
@@ -1910,12 +1913,12 @@
       "tipo": "verofalso",
       "lezione": "u02-l1",
       "livello": "medio",
-      "affermazione": "Il fatto che la natura di san Tommaso sia «lontana anni luce» dal giusnaturalismo di Kant mostra che i giusnaturalisti non condividono un unico concetto oggettivo di natura.",
-      "vero": true,
-      "spiegazione": "Ognuno ha dipinto la natura e i suoi fini secondo la propria visione: anche tra il Deus sive natura di Spinoza e la razionalità di Kant c'è un abisso, eppure tutti partono da un concetto di natura.",
+      "affermazione": "La critica logica al giusnaturalismo dipende dal concetto di natura scelto: con una nozione di natura davvero condivisa il sillogismo giusnaturalista reggerebbe.",
+      "vero": false,
+      "spiegazione": "Oltre Bobbio, la natura è trattata come una **x** in cui si può mettere qualsiasi valore: l'errore sta nello schema, che ricava da premesse descrittive una conclusione prescrittiva, qualunque cosa si intenda per natura.",
       "concetti": [
-        "tommaso-d-aquino",
-        "giusnaturalismo"
+        "giusnaturalismo",
+        "fallacia-naturalistica"
       ],
       "pagine": [
         13,

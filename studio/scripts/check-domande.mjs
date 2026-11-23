@@ -23,11 +23,13 @@ const INIZIO_VAGO = /^(Le sue|Il suo|La sua|I suoi|Nelle dispense|Negli appunti|
 const SECOLO = /\b(?:[IVX]+(?:\s*[–-]\s*[IVX]+)?\s*(?:secol[oi]|sec\.)|secol[oi]\s+[IVX]+(?:[–-][IVX]+)?\b)/g;
 const ERA = /^\W*(?:[ad]\.\s*C\.|(?:avanti|dopo) Cristo)/i;
 const CAMPI_TESTO = ['domanda', 'risposta', 'affermazione', 'spiegazione', 'testo', 'consegna', 'traccia', 'opzioni', 'elementi', 'coppie'];
+let ordini = 0, conDataSeparata = 0;
 let domande = 0, glossario = 0, cronologia = 0, completa = 0, tracce = 0, conEsame = 0;
 try {
   const { indicizza } = await server.ssrLoadModule('/src/lib/data.ts');
   const { rispostaCompletaGiusta } = await server.ssrLoadModule('/src/lib/completa.ts');
   const esameLib = await server.ssrLoadModule('/src/lib/esame.ts');
+  const ordina = await server.ssrLoadModule('/src/lib/ordina.ts');
   const { CORSI } = await server.ssrLoadModule('/src/data/corsi.ts');
   for (const slug of fs.readdirSync(new URL('../public/content/', import.meta.url)).filter((f) => !f.includes('.') && fs.existsSync(new URL(`../public/content/${f}/corso.json`, import.meta.url)))) {
     const corso = JSON.parse(fs.readFileSync(new URL(`../public/content/${slug}/corso.json`, import.meta.url), 'utf8'));
@@ -71,6 +73,14 @@ try {
           for (const m of visibile.matchAll(SECOLO)) {
             if (!ERA.test(visibile.slice(m.index + m[0].length))) E(w, `${campo}: manca a.C. o d.C. dopo «${m[0]}»`);
           }
+        }
+      }
+      // «Ordina»: sulla scheda si vede solo il nome; un anno o un secolo rimasto nel nome darebbe la risposta
+      if (q.tipo === 'ordina') {
+        ordini++;
+        for (const v of ordina.vociOrdina(q.elementi)) {
+          if (v.data) conDataSeparata++;
+          if (ordina.contieneData(v.nome)) E(w, `ordina: la voce mostrata contiene una data: «${v.nome}» (scrivere «Nome (data)»)`);
         }
       }
       if (q.esame) {
@@ -130,6 +140,24 @@ try {
     assert.deepEqual([tre.mie.length, tre.altre.map((x) => x.id)], [0, ['a', 'b', 'c']], 'senza docente del corso sono tutte di altre classi');
     assert.deepEqual(esameLib.fontiOrdinate(finto, ['x', 'y', 'x'], 'due').map((f) => f.id), ['y', 'x']);
   }
+  // separazione della data finale nelle voci da ordinare
+  {
+    const sep = (v) => { const x = ordina.separaData(v); return [x.nome, x.data]; };
+    assert.deepEqual(sep('XII Tavole (451–450 a.C.)'), ['XII Tavole', '451–450 a.C.']);
+    assert.deepEqual(sep('Lex Aebutia (fine II sec. a.C.)'), ['Lex Aebutia', 'fine II sec. a.C.']);
+    assert.deepEqual(sep('Scuola storica di Savigny (XIX secolo d.C.)'), ['Scuola storica di Savigny', 'XIX secolo d.C.']);
+    assert.deepEqual(sep('Costituzione (22 dicembre 1947)'), ['Costituzione', '22 dicembre 1947']);
+    assert.deepEqual(sep('Hart, The Concept of Law (1961)'), ['Hart, The Concept of Law', '1961']);
+    for (const v of ['Codice civile (libro IV)', 'Contratto (art. 1321)', 'Prôta (libri 1–4)', 'Kelsen, Dottrina pura (1ª ed.)', 'Legge (n. 400)'])
+      assert.deepEqual(sep(v), [v, null], `«${v}» non è una data`);
+    assert.deepEqual(ordina.vociOrdina(['Lex Valeria (509 a.C.)', 'Lex Valeria (300 a.C.)', 'Lex Hortensia (287 a.C.)']).map((v) => v.nome),
+      ['Lex Valeria (509 a.C.)', 'Lex Valeria (300 a.C.)', 'Lex Hortensia'], 'due nomi uguali restano interi');
+    assert.equal(ordina.contieneData('Legge n. 1261 sull’indennità'), false);
+    assert.equal(ordina.contieneData('Promulgazione come legge n. 112/2004'), true);
+    assert.equal(ordina.titoloSenzaAnno('Legge n. 47/1948 sulla stampa', 1948), 'Legge n. 47 sulla stampa');
+    assert.equal(ordina.titoloSenzaAnno('Direttiva 1999/44/CE sulla vendita dei beni di consumo', 1999), 'Direttiva sulla vendita dei beni di consumo');
+    assert.equal(ordina.titoloSenzaAnno('Sentenza n. 2 del 2004 sullo statuto calabrese', 2004), 'Sentenza n. 2 sullo statuto calabrese');
+  }
   // il confronto dei completamenti accetta forme equivalenti, non risposte diverse
   assert.equal(rispostaCompletaGiusta(['18', 'diciotto'], 'Diciotto'), true);
   assert.equal(rispostaCompletaGiusta(['438'], '438 d.C.'), true);
@@ -144,4 +172,4 @@ if (errori.length) {
   console.error(`✗ Domande: ${errori.length} problemi\n  ${errori.slice(0, 40).join('\n  ')}`);
   process.exit(1);
 }
-console.log(`Domande verificate: ${domande} (glossario ${glossario}, date ${cronologia}, completamenti ${completa}, d'esame ${conEsame} per ${tracce} tracce dei docenti); secoli con era esplicita, nessun errore di forma o di fatto noto.`);
+console.log(`Domande verificate: ${domande} (glossario ${glossario}, date ${cronologia}, completamenti ${completa}, d'esame ${conEsame} per ${tracce} tracce dei docenti; ${ordini} da ordinare, ${conDataSeparata} voci con la data mostrata solo dopo la verifica); secoli con era esplicita, nessun errore di forma o di fatto noto.`);

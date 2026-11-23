@@ -45,15 +45,18 @@
 .mg-titolo-link { flex: 0 1 auto; min-width: 0; color: inherit; text-decoration: none; border-radius: 6px; }
 .mg-titolo-link:hover .mg-titolo-testo { text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 4px; }
 .mg-titolo-link:focus-visible { outline: 2px solid var(--ink-2); outline-offset: 2px; }
-.mg-titolo-testo { display: inline-block; max-width: 100%; vertical-align: bottom; transform-origin: 0 100%; transition: transform .15s; }
+.mg-titolo-testo { display: inline-block; max-width: 100%; vertical-align: bottom; overflow-wrap: break-word; }
 .mg-fascia-titolo { font-family: var(--serif); font-size: 19px; font-weight: 650; line-height: 1.3; }
 .mg-gruppo-titolo { font-family: var(--serif); font-size: 15.5px; font-weight: 650; line-height: 1.3; color: var(--ink); }
 .mg-sotto-titolo { font-size: 13px; font-style: italic; line-height: 1.4; color: var(--ink-2); }
 .mg-titolo-info { flex: none; display: inline-flex; align-items: center; gap: 2px; padding: 1px 8px; border-radius: 999px; background: var(--bg-2); color: var(--ink-3); font-family: var(--sans, inherit); font-size: 11px; font-weight: 600; font-style: normal; font-variant-numeric: tabular-nums; }
 .mg-titolo-legami { display: inline-flex; align-items: center; gap: 3px; }
 /* Da lontano (zoom basso) i titoli si ingrandiscono su una riga: la struttura resta leggibile anche con «Adatta». */
-.mg-finestra[data-lontano] .mg-fasce .mg-titolo-testo { max-width: calc(100% / var(--mg-s, 1)); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; transform: scale(var(--mg-s, 1)); }
-.mg-finestra[data-lontano] .mg-fasce .mg-intestazione { min-height: calc(1.35em * var(--mg-s, 1)); align-items: flex-end; }
+/* Da lontano i titoli si ingrandiscono nel layout (non con una trasformazione): restano interi, vanno a capo solo
+   oltre la larghezza della mappa e spingono in basso le schede, senza puntini né sovrapposizioni. */
+.mg-finestra[data-lontano] .mg-fasce .mg-titolo-link { flex: 1 1 auto; }
+.mg-finestra[data-lontano] .mg-fasce .mg-titolo-testo { font-size: calc(var(--mg-s, 1) * 1em); }
+.mg-finestra[data-lontano] .mg-fasce .mg-intestazione { align-items: flex-end; }
 .mg-finestra[data-lontano] .mg-fasce .mg-titolo-info, .mg-finestra[data-lontano] .mg-fasce .mg-intestazione .mg-piega { visibility: hidden; }
 
 /* la scheda: altezza fissa (righe regolari); al passaggio o al primo tocco si apre sopra le vicine senza spostarle */
@@ -167,7 +170,7 @@
 .mg-finestra { position: relative; overflow: hidden; min-height: 160px; margin: 0 12px 12px; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
   background: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--ink) 7%, transparent) 1px, transparent 0) 0 0 / 22px 22px; }
 .mg-finestra[data-moving="true"] { cursor: grabbing; }
-.mg-finestra[data-moving="true"] .mg-nodo, .mg-finestra[data-moving="true"] .mg-scheda-dentro, .mg-finestra[data-moving="true"] .mg-arco path, .mg-finestra[data-moving="true"] .mg-titolo-testo { transition: none; }
+.mg-finestra[data-moving="true"] .mg-nodo, .mg-finestra[data-moving="true"] .mg-scheda-dentro, .mg-finestra[data-moving="true"] .mg-arco path { transition: none; }
 .mg-tela { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
 .mg-tela .mg-nodo, .mg-tela .mg-scheda { cursor: pointer; }
 /* Touch: chip e pulsanti più facili da prendere con il dito. */

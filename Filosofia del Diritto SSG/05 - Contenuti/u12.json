@@ -1226,10 +1226,11 @@
       "tipo": "flashcard",
       "lezione": "u12-l3",
       "livello": "medio",
-      "domanda": "Perché l'approccio law in film è interessante?",
-      "risposta": "Per tre ragioni: didattica (approccio empatico-cognitivo, lo spettatore si immedesima nei personaggi); critica (il cinema decostruisce concetti giuridici, da Kubrick a Welles); epistemologica (per alcuni luoghi del diritto, come il carcere, conosciamo soprattutto attraverso il cinema).",
+      "domanda": "Che cosa significa che il cinema produce un approccio «empatico-cognitivo», e perché è la ragione didattica del law in film?",
+      "risposta": "Vedere concetti e ragionamenti giuridici in forma narrativa produce effetti diversi dal leggerli in un testo: lo spettatore **si immedesima nei personaggi**, cosa che l'aridità di un testo legislativo o filosofico non consente. Per questo il cinema è un buon strumento per discutere certi temi del diritto e renderli vivi.",
       "concetti": [
-        "law-and-film"
+        "law-in-film",
+        "spettatore"
       ],
       "pagine": [
         129,
@@ -1375,17 +1376,19 @@
       "tipo": "multipla",
       "lezione": "u12-l4",
       "livello": "base",
-      "domanda": "Quale serie, secondo il corso, ha rotto l'immaginario collettivo sul carcere?",
+      "domanda": "Che cosa mostra lo studio dell'immaginario giuridico del carcere (locandine dei prison movies, serie TV)?",
       "opzioni": [
-        "Law & Order",
-        "CSI",
-        "Orange Is the New Black",
-        "Avvocato di difesa"
+        "Che il cinema riproduce fedelmente la realtà carceraria",
+        "Che chi sta fuori dal cerchio magico conosce il carcere quasi solo attraverso immagini, e che la rappresentazione non è mai neutra",
+        "Che il carcere si conosce soprattutto per esperienza diretta",
+        "Che le immagini non incidono sulla cultura giuridica comune"
       ],
-      "corretta": 2,
-      "spiegazione": "Riguarda un carcere femminile, con temi di genere e femminismo giuridico.",
+      "corretta": 1,
+      "spiegazione": "L'immagine del carcere diffusa in Italia tra gli anni Sessanta e Ottanta era drammatica e lontana dalla realtà; una serie come Orange Is the New Black ha poi cambiato l'idea comune del carcere. Conta perciò attraverso quali mezzi il diritto ci viene mostrato.",
       "concetti": [
-        "law-and-film"
+        "epistemologia-filmica",
+        "cerchio-magico-del-diritto",
+        "law-in-film"
       ],
       "pagine": [
         130,
@@ -1419,11 +1422,12 @@
       "tipo": "verofalso",
       "lezione": "u12-l4",
       "livello": "base",
-      "affermazione": "Secondo il corso in Italia esiste, come negli Stati Uniti, un genere cinematografico carcerario e uno dedicato specificamente al diritto.",
+      "affermazione": "Per l'approccio law in film la rappresentazione cinematografica del diritto è neutra: conta che cosa viene mostrato, non il mezzo attraverso cui lo si mostra.",
       "vero": false,
-      "spiegazione": "Colpisce proprio che in Italia manchino entrambi, a differenza degli Stati Uniti: i film del cineforum appartengono tutti alla tradizione hollywoodiana.",
+      "spiegazione": "La rappresentazione non è mai neutra: chi non opera nel diritto conosce certi luoghi e procedure, come il carcere, solo attraverso racconti e immagini, ed è decisivo capire attraverso quali mezzi il diritto ci è stato mostrato.",
       "concetti": [
-        "law-in-film"
+        "law-in-film",
+        "epistemologia-filmica"
       ],
       "pagine": [
         132,
@@ -1905,15 +1909,15 @@
       "lezione": "u12-l2",
       "livello": "medio",
       "pagine": [
-        124,
+        125,
         126
       ],
-      "affermazione": "Per Searle chi tiene il corso esercita i poteri di docente non con la forza fisica, ma perché tutti siamo d'accordo nel riconoscergli quelle facoltà.",
-      "vero": true,
-      "spiegazione": "È una funzione agentiva di status: la X non cambia, cambia lo status, fondato sull'intenzionalità collettiva.",
+      "affermazione": "Per Searle la formula «X conta come Y in C» è semplice e proprio per questo non apre problemi filosofici.",
+      "vero": false,
+      "spiegazione": "È tanto semplice quanto problematica: il meccanismo è lineare, ma le sue implicazioni aprono problemi metafisici, che emergono smontando la formula pezzo per pezzo (come faranno le critiche alla materia del fatto bruto e agli indicatori di status).",
       "concetti": [
-        "funzioni-agentive-di-status",
-        "intenzionalita-collettiva"
+        "x-conta-come-y-in-c",
+        "john-searle"
       ]
     },
     {
@@ -2047,9 +2051,9 @@
         130,
         133
       ],
-      "affermazione": "Per il corso anche la prova del DNA può essere letta in modi diversi dagli scienziati, come mostra il processo per l'omicidio di Yara Gambirasio.",
-      "vero": true,
-      "spiegazione": "La prova scientifica non è vera al cento per cento: eppure le giurie abituate a serie come CSI tendono a considerarla schiacciante.",
+      "affermazione": "La prova scientifica, come quella del DNA, è vera al cento per cento: per questo è corretto che le giurie popolari la considerino schiacciante.",
+      "vero": false,
+      "spiegazione": "Anche la prova del DNA può essere interpretata in modi diversi dagli scienziati (il corso ricorda il processo per l'omicidio di Yara Gambirasio). Il peso schiacciante che le giurie le attribuiscono nasce in buona parte dall'abitudine a serie come CSI, che creano un convincimento a priori.",
       "concetti": [
         "law-as-film"
       ]
@@ -2148,16 +2152,16 @@
       "tipo": "flashcard",
       "lezione": "u12-l3",
       "livello": "base",
-      "domanda": "Da quale libro nasce il termine «postmoderno» e che cosa segna il postmoderno?",
-      "risposta": "Da La condizione postmoderna del filosofo francese Jean-François Lyotard. Il pensiero postmoderno, che si afferma negli anni Ottanta del Novecento, mette fine alle grandi narrazioni della modernità: in ambito giuridico i concetti di Stato, sovranità e ordinamento.",
+      "domanda": "Perché, con il postmoderno, anche i saperi che studiano il diritto devono diventare «contaminati»?",
+      "risposta": "Perché i fenomeni non si lasciano più conoscere come blocchi unici e puri: sono frammentati e contaminati tra loro. Il diritto è un fatto sociale e in parte specchio della società: se la società si frammenta, anche le nozioni della teoria giuridica si ibridano. Scompare la dottrina pura autosufficiente e il diritto si studia attraverso altre griglie culturali (economia, genere, letteratura, cinema).",
       "concetti": [
-        "la-condizione-postmoderna",
-        "jean-francois-lyotard",
-        "postmoderno"
+        "postmoderno",
+        "critical-legal-studies",
+        "law-and-literature"
       ],
       "pagine": [
         127,
-        127
+        128
       ]
     },
     {
@@ -2214,8 +2218,8 @@
       "tipo": "flashcard",
       "lezione": "u12-l3",
       "livello": "medio",
-      "domanda": "Di quale uso del cinema sono esempio, a lezione, Stanley Kubrick e Orson Welles?",
-      "risposta": "Dell'uso critico: appartengono a una tradizione di film che, invece di rafforzare la conoscenza del diritto, criticano e decostruiscono il sistema giuridico e i suoi apparati concettuali.",
+      "domanda": "In che cosa consiste la ragione «critica» dell'approccio law in film?",
+      "risposta": "Nell'uso del cinema per **criticare e decostruire** concetti giuridici e apparati del sistema giuridico, invece di rafforzarne la conoscenza. È una tradizione che va da Stanley Kubrick a Orson Welles; nei film del cineforum la critica colpiva le dinamiche concettuali del processo.",
       "concetti": [
         "stanley-kubrick",
         "law-in-film"
@@ -2306,16 +2310,17 @@
       "tipo": "flashcard",
       "lezione": "u12-l4",
       "livello": "base",
-      "domanda": "Chi appartiene al «cerchio magico del diritto» e perché l'espressione è importante?",
-      "risposta": "Giudici, avvocati, imputati: tutti quelli che usano le norme in modo specifico. Letteratura e cinema permettono di costruire una conoscenza del diritto a chi ne resta fuori, come i membri delle giurie popolari, scelti proprio tra persone che non sanno nulla di diritto.",
+      "domanda": "Quali concetti la teoria generale del diritto condivide con il linguaggio cinematografico, secondo un filone del law as film?",
+      "risposta": "Il **dispositivo** (oggi si discute dell'efficacia dei dispositivi che disattivano le norme), lo **spettatore** (una forma di soggettività che non nasce nel diritto ma vi arriva dall'arte e dalla messa in scena) e il **montaggio**, che sta al cuore delle strutture di governance.",
       "concetti": [
-        "cerchio-magico-del-diritto",
-        "lawrence-friedman",
-        "cultura-giuridica-esterna"
+        "law-as-film",
+        "dispositivo",
+        "spettatore",
+        "montaggio"
       ],
       "pagine": [
-        130,
-        131
+        132,
+        132
       ]
     },
     {
@@ -2323,14 +2328,15 @@
       "tipo": "flashcard",
       "lezione": "u12-l4",
       "livello": "medio",
-      "domanda": "In che senso il diritto funziona come una rappresentazione?",
-      "risposta": "Come per White il diritto è un insieme di narrazioni, così il processo è un insieme di storie: ogni sentenza racconta, più o meno romanzata, la storia di qualcuno. Chi parla nel processo deve persuadere una giuria, cioè un pubblico.",
+      "domanda": "Perché nel processo americano conta la cultura giuridica che i giurati si sono formati fuori dal diritto, e da dove viene?",
+      "risposta": "Perché il processo penale si regge sul convincimento della **giuria popolare**, scelta proprio tra persone che stanno fuori dal cerchio magico e non conoscono il diritto. La loro cultura giuridica si è formata attraverso il cinema e soprattutto le **serie televisive**: ragionano secondo quegli schemi, e per questo gli studi legali ricorrono a consulenti cinematografici.",
       "concetti": [
-        "messa-in-scena",
-        "james-boyd-white"
+        "law-as-film",
+        "cerchio-magico-del-diritto",
+        "cultura-giuridica-esterna"
       ],
       "pagine": [
-        130,
+        131,
         131
       ]
     },
@@ -2354,12 +2360,12 @@
       "tipo": "flashcard",
       "lezione": "u12-l4",
       "livello": "medio",
-      "domanda": "Che cosa sostiene il «visual legal realism»?",
-      "risposta": "Riprendendo Alf Ross, Richard Sherwin parla di un realismo giuridico visivo: la pressione psicosociale è data non tanto dalla norma quanto dalla percezione della norma che ci formiamo attraverso le immagini.",
+      "domanda": "Perché, per il law as film, il giurista deve saper leggere il montaggio delle immagini?",
+      "risposta": "Perché nel processo penale pesano sempre più le **prove scientifiche e visive**, e le immagini non parlano da sole: hanno un **fuoricampo** che non si vede, dipendono dalla cornice dell'inquadratura e sono quasi sempre montate, smontate e rimontate fino a far dire loro il contrario. Decidere la colpevolezza su una sequenza di immagini richiede di saperle interpretare.",
       "concetti": [
-        "richard-sherwin",
-        "visual-legal-realism",
-        "alf-ross"
+        "law-as-film",
+        "montaggio",
+        "fuoricampo"
       ],
       "pagine": [
         132,
@@ -2388,14 +2394,14 @@
       "tipo": "flashcard",
       "lezione": "u12-l4",
       "livello": "base",
-      "domanda": "Perché il film Attrazione fatale è un esempio di film as law?",
-      "risposta": "Racconta la persecuzione morbosa di un uomo sposato da parte dell'amante. L'opinione pubblica si immedesima nella situazione del film e il legislatore risponde introducendo il reato di stalking, anche se i comportamenti rappresentati non corrispondono a quelli dello stalker reale: il cinema ha stimolato il legislatore.",
+      "domanda": "Quali sono i due versi del rapporto tra cinema e diritto che il film as law mette in luce?",
+      "risposta": "Da un lato il cinema **spinge il legislatore**, facendo pressione sull'opinione pubblica; dall'altro il diritto finisce per **modellarsi su una rappresentazione** e non sulla realtà. Nel caso della prima legge californiana sullo stalking, scritta sul modello estremo di Attrazione fatale, la norma tutelava poco le vittime reali.",
       "concetti": [
-        "attrazione-fatale",
-        "film-as-law"
+        "film-as-law",
+        "attrazione-fatale"
       ],
       "pagine": [
-        132,
+        133,
         133
       ]
     },
@@ -2436,21 +2442,22 @@
       "tipo": "multipla",
       "lezione": "u12-l2",
       "livello": "base",
-      "domanda": "Nella formula «questo pezzo di metallo vale un euro nell'Unione europea», che cosa è C?",
+      "domanda": "Perché, nella formula di Searle, il passaggio da X a Y deve avvenire attraverso il linguaggio performativo?",
       "opzioni": [
-        "Il pezzo di metallo",
-        "Il valore di un euro",
-        "L'Unione europea, il contesto in cui vale l'assegnazione",
-        "L'accordo collettivo"
+        "Perché il linguaggio descrive le proprietà fisiche di X",
+        "Perché si tratta di atti sociali che creano qualcosa di nuovo: dire «conta come» fa sorgere in X un valore che prima non aveva",
+        "Perché solo il legislatore può assegnare funzioni con le parole",
+        "Perché la funzione Y modifica la materia di X"
       ],
-      "corretta": 2,
-      "spiegazione": "X è il metallo, Y la funzione (valore di scambio), C il contesto geopolitico dell'Unione europea; l'accordo è l'intenzionalità collettiva.",
+      "corretta": 1,
+      "spiegazione": "La realtà sociale si costruisce con le parole: poiché l'attribuzione di Y crea qualcosa di nuovo, il linguaggio che la compie è performativo. La materia di X, nelle funzioni di status, non cambia.",
       "concetti": [
-        "x-conta-come-y-in-c"
+        "x-conta-come-y-in-c",
+        "enunciato-performativo"
       ],
       "pagine": [
-        125,
-        125
+        124,
+        124
       ]
     },
     {
@@ -2579,20 +2586,21 @@
       "tipo": "multipla",
       "lezione": "u12-l4",
       "livello": "medio",
-      "domanda": "Perché alcuni avvocati americani studiano i manuali di sceneggiatura?",
+      "domanda": "Chi sta fuori dal «cerchio magico» del diritto di cui parla Friedman, e come conosce il diritto?",
       "opzioni": [
-        "Per scrivere gli atti come sceneggiature e attirare l'attenzione di chi legge",
-        "Perché la legge impone di girare i processi",
-        "Per diventare consulenti di Hollywood",
-        "Per contestare le prove scientifiche"
+        "Giudici e avvocati, che conoscono il diritto solo dai manuali",
+        "Chi non usa le norme in modo specifico, come i giurati: conosce molti luoghi del diritto solo attraverso racconti e immagini",
+        "Gli imputati, che lo conoscono solo attraverso il processo",
+        "I legislatori, che lo conoscono solo attraverso la legge"
       ],
-      "corretta": 0,
-      "spiegazione": "Lo sceneggiatore sa attirare l'attenzione dello spettatore: chi vuole convincere chi legge prende spunto da chi lo fa per mestiere (Bordwell, Thompson). È un filone di law as film.",
+      "corretta": 1,
+      "spiegazione": "Nel cerchio magico stanno giudici, avvocati, imputati: chi usa le norme in modo specifico. Chi ne è fuori costruisce il proprio immaginario giuridico con letteratura, cinema e serie.",
       "concetti": [
-        "law-as-film"
+        "cerchio-magico-del-diritto",
+        "lawrence-friedman"
       ],
       "pagine": [
-        131,
+        130,
         131
       ]
     },

@@ -926,7 +926,7 @@
       "tipo": "flashcard",
       "lezione": "u05-l1",
       "livello": "base",
-      "domanda": "Che cosa sostiene Bobbio in L'età dei diritti, secondo il corso?",
+      "domanda": "Che cosa sostiene Bobbio in «L'età dei diritti» sui diritti fondamentali?",
       "risposta": "Che i diritti, anche quelli fondamentali, cambiano ed evolvono nel contenuto, nel significato e nella definizione: il concetto di diritti umani è variabile.",
       "concetti": [
         "norberto-bobbio"
@@ -985,15 +985,17 @@
       "tipo": "verofalso",
       "lezione": "u05-l1",
       "livello": "base",
-      "affermazione": "Per il corso l'accostamento tra Antigone e Porzia viene dal giurista Tullio Ascarelli.",
+      "affermazione": "Nella lettura di Ascarelli, Antigone e Porzia incarnano due concetti di giustizia: sostanziale la prima, formale-procedurale la seconda.",
       "vero": true,
-      "spiegazione": "Ascarelli rilegge Sofocle e Shakespeare per indicare due modi di intendere la giustizia.",
+      "spiegazione": "Antigone reclama giustizia in nome di una propria pretesa opposta all'editto, senza mediazione; Porzia resta dentro il diritto positivo e ottiene giustizia interpretando il patto.",
       "concetti": [
-        "tullio-ascarelli"
+        "antigone",
+        "porzia",
+        "giustizia-procedurale"
       ],
       "pagine": [
         46,
-        46
+        49
       ]
     },
     {
@@ -1120,17 +1122,19 @@
       "tipo": "multipla",
       "lezione": "u05-l2",
       "livello": "medio",
-      "domanda": "Quale lettura di Antigone è attribuita a Judith Butler?",
+      "domanda": "Che cosa accomuna le letture di Hegel e di Lacan su Antigone, nonostante Lacan critichi Hegel?",
       "opzioni": [
-        "Antigone come eroina del diritto positivo",
-        "Antigone come figura che confonde i ruoli nei vincoli parentali",
-        "Antigone come giurista",
-        "Antigone come simbolo dello Stato"
+        "Entrambe ne fanno un'eroina del diritto positivo della polis",
+        "Entrambe concludono che per Antigone non resta che la morte, perché si pone fuori dall'ordine della comunità (lo Stato, l'ordine simbolico)",
+        "Entrambe riducono il suo diritto naturale alla natura delle cose",
+        "Entrambe ritengono che Antigone ricomponga il conflitto con Creonte"
       ],
       "corretta": 1,
-      "spiegazione": "Butler vede in Antigone la figura che, dentro la parentela, confonde i ruoli.",
+      "spiegazione": "Per Hegel Antigone rivendica consuetudini familiari contro il diritto dello Stato; per Lacan rifiuta l'ordine simbolico e le leggi dei vivi. Lacan critica Hegel ma arriva alle stesse conclusioni: Antigone non può che morire.",
       "concetti": [
-        "judith-butler"
+        "hegel",
+        "jacques-lacan",
+        "antigone"
       ],
       "pagine": [
         47,
@@ -1176,14 +1180,15 @@
       "tipo": "completa",
       "lezione": "u05-l2",
       "livello": "base",
-      "testo": "Antigone vuole seppellire il fratello contro l'editto di {{Creonte}}.",
+      "testo": "Per Hegel il diritto a cui si appella Antigone è non scritto e {{consuetudinario}}: nasce dai legami familiari e non dal diritto {{pubblico|statale|dello Stato}}.",
       "concetti": [
         "antigone"
       ],
       "pagine": [
         46,
         46
-      ]
+      ],
+      "spiegazione": "Per questo Hegel ne parla con disprezzo: non è codificato, e Antigone rivendica la trasgressione contro la legge statale."
     },
     {
       "id": "u05-q019",
@@ -1248,10 +1253,12 @@
       "tipo": "flashcard",
       "lezione": "u05-l3",
       "livello": "base",
-      "domanda": "Con quale argomento Porzia salva Antonio nel Mercante di Venezia?",
-      "risposta": "Il patto prevede che Shylock possa prelevare una libbra di carne, ma **non parla di sangue**: se ne versasse anche una goccia, si applicherebbe la legge veneziana contro lo straniero che versa il sangue di un veneziano.",
+      "domanda": "Che cosa significa che la giustizia moderna nasce da un «atto di interpretazione»? Spiegalo con il caso di Porzia.",
+      "risposta": "Che la giustizia non si ottiene opponendo un valore al diritto, ma **leggendo e rileggendo** il diritto positivo finché non si trova il modo di comporre gli interessi. Fermandosi alla lettera del patto Porzia avrebbe dovuto dare ragione a Shylock; interpretando la clausola (la libbra di carne, ma nessuna goccia di sangue) ne trova un significato ulteriore e salva Antonio restando dentro l'ordine positivo.",
       "concetti": [
-        "porzia"
+        "porzia",
+        "interpretazione-giuridica",
+        "giustizia-procedurale"
       ],
       "pagine": [
         47,
@@ -1356,7 +1363,7 @@
       "tipo": "verofalso",
       "lezione": "u05-l3",
       "livello": "medio",
-      "affermazione": "Per il corso «L'Italia è una Repubblica democratica fondata sul lavoro» costituisce l'ordinamento italiano come tale.",
+      "affermazione": "«L'Italia è una Repubblica democratica fondata sul lavoro» non si limita a descrivere o prescrivere: costituisce l'ordinamento italiano come tale.",
       "vero": true,
       "spiegazione": "Contiene il verbo essere ma non descrive: costituisce lo Stato come Repubblica democratica fondata sul lavoro.",
       "concetti": [
@@ -1372,14 +1379,15 @@
       "tipo": "completa",
       "lezione": "u05-l3",
       "livello": "base",
-      "testo": "Nel Mercante di Venezia Shylock pretende una libbra di {{carne}} di Antonio, ma il patto non parla di {{sangue}}.",
+      "testo": "Porzia non oppone un valore al patto: lo {{interpreta}}, restando dentro il diritto {{positivo}}.",
       "concetti": [
         "porzia"
       ],
       "pagine": [
         47,
         47
-      ]
+      ],
+      "spiegazione": "È la giustizia formale-procedurale: non ci sono due ordini in conflitto, tutto si svolge dentro l'ordine positivo."
     },
     {
       "id": "u05-q028",
@@ -1473,7 +1481,7 @@
       "tipo": "flashcard",
       "lezione": "u05-l4",
       "livello": "medio",
-      "domanda": "Spiega l'esempio di Jhering della sala d'aspetto.",
+      "domanda": "Quali tecniche di interpretazione illustra l'esempio di Jhering della sala d'aspetto vietata ai cani, e quando si usa ciascuna?",
       "risposta": "Cartello: vietato l'accesso ai cani. Il **pastore maremmano** rientra nella lettera (interpretazione letterale). Il **cucciolo d'orso** no, ma la ratio (paura, sicurezza) vale a maggior ragione: si applica per analogia (teleologica). Il **cane guida** rientra nella lettera ma non nella ratio: si interpreta per differenza e lo si ammette.",
       "concetti": [
         "rudolf-von-jhering",
@@ -1570,7 +1578,7 @@
       "tipo": "verofalso",
       "lezione": "u05-l4",
       "livello": "base",
-      "affermazione": "Per il corso è corretto dire che i giudici devono «limitarsi ad applicare la legge», senza interpretarla.",
+      "affermazione": "È corretto dire che i giudici devono «limitarsi ad applicare la legge», senza interpretarla.",
       "vero": false,
       "spiegazione": "È una sciocchezza: applicare la legge significa sempre interpretarla.",
       "concetti": [
@@ -1746,7 +1754,7 @@
       "tipo": "ordina",
       "lezione": "u05-l4",
       "livello": "medio",
-      "consegna": "Ordina i passaggi con cui il giudice affronta un caso dubbio secondo il corso.",
+      "consegna": "Ordina i passaggi con cui il giudice affronta un caso dubbio.",
       "elementi": [
         "Verifica se il caso rientra nella lettera della norma (art. 12)",
         "Se non basta, ricostruisce la ratio della norma (interpretazione teleologica)",
@@ -1864,7 +1872,7 @@
         44,
         46
       ],
-      "domanda": "Il corso affianca Antigone e Porzia per discutere la giustizia. Che ruolo hanno queste figure?",
+      "domanda": "Che funzione hanno, nel discorso sulla giustizia, le figure di Antigone e Porzia?",
       "opzioni": [
         "Due esempi equivalenti di obbedienza alla legge positiva",
         "Modelli letterari di due differenti modi di cercare giustizia",
@@ -1893,11 +1901,14 @@
       "lezione": "u05-l1",
       "livello": "base",
       "pagine": [
-        44,
-        46
+        46,
+        49
       ],
-      "testo": "Il giurista che propone l'accostamento tra Antigone e Porzia è Tullio {{Ascarelli}}.",
-      "spiegazione": "Il confronto è richiamato per introdurre due modelli di giustizia."
+      "testo": "Antigone reclama una giustizia {{sostanziale}}, fondata su una propria pretesa opposta all'editto e priva di ogni {{mediazione}} con la legge del legislatore.",
+      "spiegazione": "Per questo il conflitto non si ricompone e la tragedia finisce con la morte di Antigone.",
+      "concetti": [
+        "antigone"
+      ]
     },
     {
       "id": "u05-q049",
@@ -2070,18 +2081,18 @@
       "tipo": "multipla",
       "lezione": "u05-l2",
       "livello": "base",
-      "domanda": "Chi è l'autore dell'Antigone, la tragedia che Ascarelli rilegge accanto al Mercante di Venezia?",
+      "domanda": "Perché il ragionamento di Antigone rispecchia quello di un giusnaturalista?",
       "opzioni": [
-        "Eschilo",
-        "Euripide",
-        "Sofocle",
-        "Seneca"
+        "Perché obbedisce all'editto in quanto valido",
+        "Perché rifiuta obbedienza a una norma che non corrisponde a un valore extragiuridico (la coscienza, la legge degli dèi)",
+        "Perché interpreta l'editto fino a trovarne un significato diverso",
+        "Perché ritiene la giustizia relativa e soggettiva"
       ],
-      "corretta": 2,
-      "spiegazione": "Ascarelli rilegge la tragedia di Sofocle e la commedia di Shakespeare per indicare due modi diversi di intendere la giustizia.",
+      "corretta": 1,
+      "spiegazione": "Per il giusnaturalismo una norma che non corrisponde al valore extragiuridico non merita obbedienza: Antigone giudica così l'editto di Creonte, e l'inconciliabilità tra i due ordini porta alla sua morte.",
       "concetti": [
-        "sofocle",
-        "antigone"
+        "antigone",
+        "giusnaturalismo"
       ],
       "pagine": [
         46,
@@ -2093,12 +2104,12 @@
       "tipo": "flashcard",
       "lezione": "u05-l2",
       "livello": "base",
-      "domanda": "Nella lettura di Ascarelli, chi rappresenta il diritto positivo nell'Antigone e con che cosa entra in conflitto?",
-      "risposta": "Creonte, il legislatore, con il suo editto. Il diritto positivo si scontra con l'ordine naturale a cui si appella Antigone per seppellire il fratello: la giustizia secondo coscienza non trova mediazione con quella imposta dal legislatore.",
+      "domanda": "Perché, nella tragedia, nemmeno Creonte rappresenta un diritto positivo «puro»? Che cosa ha che ad Antigone manca?",
+      "risposta": "Anche Creonte, a ben vedere, si richiama all'**ordine naturale**. Ma nel suo editto c'è la **formalizzazione della prescrizione**, che in Antigone manca: lei non invoca una norma scritta, bensì la coscienza, la legge degli dèi, i doveri di parentela.",
       "concetti": [
-        "diritto-positivo",
         "creonte",
-        "antigone"
+        "antigone",
+        "diritto-positivo"
       ],
       "pagine": [
         46,
@@ -2127,14 +2138,14 @@
       "tipo": "flashcard",
       "lezione": "u05-l2",
       "livello": "medio",
-      "domanda": "In che cosa la giustizia del Mercante di Venezia di Shakespeare si distingue da quella dell'Antigone di Sofocle?",
-      "risposta": "Nell'Antigone il conflitto tra i due ordini è insanabile e finisce in tragedia. In Shakespeare la situazione è meno drammatica e il concetto di giustizia subisce una torsione diversa: tutto si gioca dentro un solo ordine, quello positivo, attraverso l'interpretazione del patto.",
+      "domanda": "In che senso Antigone dà una «risposta estrema» alla domanda «perché seguire la regola?»",
+      "risposta": "Perché rifiuta la regola in nome di un ordine diverso dal diritto positivo, fino ad accettare la morte. Che cosa sia quell'ordine cambia secondo gli interpreti (diritto parentale per Hegel, legge dei morti e rifiuto dell'ordine simbolico per Lacan): il «diritto naturale» non è un ordine immutabile. Il discorso normativo nasce proprio da questo dilemma, che il giusnaturalismo semplifica.",
       "concetti": [
-        "william-shakespeare",
-        "il-mercante-di-venezia"
+        "antigone",
+        "diritto-naturale"
       ],
       "pagine": [
-        46,
+        47,
         47
       ]
     },
@@ -2143,15 +2154,15 @@
       "tipo": "flashcard",
       "lezione": "u05-l3",
       "livello": "base",
-      "domanda": "Qual è la vicenda del Mercante di Venezia e come viene messa in scacco la pretesa di Shylock?",
-      "risposta": "È la storia di un prestito usuraio andato male: Shylock presta il denaro ad Antonio a condizione di poter tagliare, in caso di mancata restituzione, la libbra di carne più vicina al cuore. Davanti al giudice Porzia non contesta il contratto, lo rilegge: il patto prevede la carne, ma non parla di una goccia di sangue. Con l'interpretazione individua un significato diverso da quello letterale.",
+      "domanda": "Quali tre problemi lascia aperti la teoria di Kelsen, e su quale ha fatto luce il confronto tra Antigone e Porzia?",
+      "risposta": "1) la **giustizia**: è su questa che il confronto tra Antigone e Porzia fa luce (giustizia sostanziale contro giustizia formale-procedurale); 2) la **funzione delle norme**: il diritto è soltanto una tecnica di regolazione sociale?; 3) la **soggettività**: il soggetto è davvero solo un centro di imputazione di interessi?",
       "concetti": [
-        "il-mercante-di-venezia",
-        "porzia"
+        "giustizia",
+        "funzione-del-diritto"
       ],
       "pagine": [
-        47,
-        49
+        48,
+        48
       ]
     },
     {
@@ -2175,7 +2186,7 @@
       "tipo": "verofalso",
       "lezione": "u05-l1",
       "livello": "medio",
-      "affermazione": "Secondo il corso Radbruch fonda la soglia minima di giustizia sui diritti umani riconosciuti in un dato momento storico, cioè su un contenuto.",
+      "affermazione": "Radbruch fonda la soglia minima di giustizia sui diritti umani riconosciuti in un dato momento storico, cioè su un contenuto.",
       "vero": true,
       "spiegazione": "È la differenza con Kant: Radbruch guarda a un contenuto storicamente variabile (i diritti cambiano, come mostra Bobbio), Kant verifica a priori la pubblicizzabilità della norma senza guardare al contenuto.",
       "concetti": [
@@ -2192,7 +2203,7 @@
       "tipo": "multipla",
       "lezione": "u05-l3",
       "livello": "medio",
-      "domanda": "Perché, secondo il corso, la risposta kelseniana sulla funzione del diritto poteva bastare solo fino agli anni Settanta?",
+      "domanda": "Perché oggi appare riduttivo dire, con Kelsen, che il diritto serve soltanto a prescrivere?",
       "opzioni": [
         "Perché dopo è stata abrogata la Costituzione",
         "Perché oggi il diritto appare come il linguaggio che costruisce la realtà, non solo come prescrizione",
@@ -2286,7 +2297,7 @@
       "tipo": "flashcard",
       "lezione": "u05-l4",
       "livello": "avanzato",
-      "domanda": "Perché il corso giudica «più astuta che profonda» la soluzione di Kelsen sulle norme senza sanzione?",
+      "domanda": "Che cosa si critica nella soluzione di Kelsen sulle norme prive di sanzione?",
       "risposta": "Perché, per salvare l'idea che l'essenza del diritto sia la **forza obbligatoria**, Kelsen chiama primarie solo le norme sanzionatorie e degrada le costituzionali a **frammenti di norma**, capovolgendo il rapporto della teoria generale, dove primarie sono proprio le norme della Costituzione. Il prezzo è ridurre il diritto a **tecnica di regolazione sociale** fondata sul timore della sanzione.",
       "concetti": [
         "norme-primarie-kelsen",
@@ -2303,20 +2314,20 @@
       "tipo": "multipla",
       "lezione": "u05-l4",
       "livello": "base",
-      "domanda": "Quale caso mostra che anche restando alla lettera della norma resta un margine di scelta al giudice?",
+      "domanda": "In che senso la norma, oltre a essere uno schema di qualificazione, è anche «prodotto dell'interpretazione»?",
       "opzioni": [
-        "Il pastore maremmano",
-        "Il cucciolo d'orso",
-        "Il cagnolino portato in borsa",
-        "Il contratto macabro"
+        "Nel senso che il giudice può creare norme valide a proprio piacimento",
+        "Nel senso che lo schema viene interpretato e reinterpretato da chi deve applicarlo al caso concreto, anche quando resta fedele alla lettera",
+        "Nel senso che, interpretata, la norma perde il carattere prescrittivo",
+        "Nel senso che l'interpretazione serve solo quando manca del tutto la norma"
       ],
-      "corretta": 2,
-      "spiegazione": "Il cagnolino è un cane, quindi rientra alla lettera nel divieto, ma nella sala non sarebbe pericoloso: la scelta spetta al giudice. Lo stesso vale per la sigaretta elettronica rispetto a «è vietato fumare».",
+      "corretta": 1,
+      "spiegazione": "Perfino la lettera lascia margini di scelta: «è vietato fumare» davanti a una sigaretta elettronica, il divieto per i cani davanti a un cagnolino da borsetta. Quelle scelte spettano a chi decide, cioè al giudice.",
       "concetti": [
-        "interpretazione-letterale"
+        "interpretazione-giuridica"
       ],
       "pagine": [
-        53,
+        52,
         53
       ]
     }
