@@ -2,8 +2,8 @@ import { archivio, inDemo } from '../lib/archivio';
 import { useEffect, useMemo, useState } from 'react';
 import { useCorso, type Indice } from '../lib/data';
 import { href, vai } from '../lib/router';
-import { ordinaRipasso, padronanzaDomanda, registraRisposta, ripassoDiOggi, type Voto } from '../lib/srs';
-import { DOMANDE_VERIFICA_INIZIALE, useProgresso, type Progresso } from '../lib/store';
+import { nelProgramma, ordinaRipasso, padronanzaDomanda, registraRisposta, ripassoDiOggi, type Voto } from '../lib/srs';
+import { DOMANDE_VERIFICA_INIZIALE, domandeTolte, fuoriProgramma, rimettiNelProgramma, togliDalProgramma, useProgresso, type Progresso } from '../lib/store';
 import { TIPI_DOMANDA, type Domanda, type TipoDomanda } from '../lib/types';
 import { articoliCollegati } from '../lib/norme';
 import { plurale, shuffle } from '../lib/util';
@@ -43,12 +43,19 @@ export function integraRipasso(salvata: Salvata, disponibili: Domanda[], verific
   const giaRisposte = new Set(risposte.map((q) => q.id));
   const ammesse = new Set(disponibili.map((q) => q.id));
   // Il mix può cambiare dopo risposte manuali o un nuovo giorno: le vecchie nuove non prenotano posti aggiuntivi.
-  const codaValida = salvata.coda.slice(salvata.i).filter((q) => !progresso || progresso.carte[q.id] || ammesse.has(q.id));
+  const codaValida = salvata.coda.slice(salvata.i).filter((q) => !progresso || (!fuoriProgramma(progresso, q.id) && (progresso.carte[q.id] || ammesse.has(q.id))));
   const rimanenti = ordinaRipasso([...codaValida, ...aggiunte], verifiche.filter((q) => !giaRisposte.has(q.id)));
   if (!aggiunte.length && rimanenti.length === salvata.coda.length - salvata.i && rimanenti.every((q, i) => q === salvata.coda[salvata.i + i])) return salvata;
   return { ...salvata,
     s: aggiunte.length ? { ...salvata.s, domande: [...salvata.s.domande, ...aggiunte] } : salvata.s,
     coda: [...risposte, ...rimanenti] };
+}
+
+/** Una sessione ripresa non ripropone le domande tolte dal programma nel frattempo (anche da un altro dispositivo). */
+export function senzaTolte(salvata: Salvata, p: Progresso): Salvata {
+  const rimanenti = salvata.coda.slice(salvata.i);
+  const tenute = rimanenti.filter((q) => !fuoriProgramma(p, q.id));
+  return tenute.length === rimanenti.length ? salvata : { ...salvata, coda: [...salvata.coda.slice(0, salvata.i), ...tenute] };
 }
 
 const MODI: { k: Modo; t: string; d: string; icon: string }[] = [
@@ -76,7 +83,7 @@ export default function Allena({ query }: { query: URLSearchParams }) {
   const origine = query.toString();
   const avvia = (s: Sessione | null, da: Salvata | null = null) => { setRipresa(da); setSessione(s); };
   const riprendi = (salvata: Salvata) => {
-    if (salvata.s.titolo !== 'Ripasso del giorno') return avvia(salvata.s, salvata);
+    if (salvata.s.titolo !== 'Ripasso del giorno') { const pulita = senzaTolte(salvata, p); return avvia(pulita.s, pulita); }
     const r = ripassoDiOggi(idx, p);
     const aggiornata = integraRipasso(salvata, [...r.scadute, ...r.nuove], r.verifiche, p);
     avvia(aggiornata.s, aggiornata);
@@ -96,26 +103,26 @@ export default function Allena({ query }: { query: URLSearchParams }) {
     if (traccia) {
       // una traccia d'esame, aperta dalla lezione, dalla voce o dal Percorso
       const t = idx.corso.esame?.tracce.find((x) => x.id === traccia);
-      const qs = (t?.domande ?? []).map((id) => idx.domandaById.get(id)).filter((q): q is Domanda => !!q);
+      const qs = nelProgramma(p, (t?.domande ?? []).map((id) => idx.domandaById.get(id)).filter((q): q is Domanda => !!q));
       setSessione(qs.length ? { titolo: 'Domande d\'esame', domande: qs, registra: true } : null);
     } else if (modo === 'inverse' && c) {
-      const q = idx.schedeInverse.find((q) => q.inversa === c);
+      const q = idx.schedeInverse.find((q) => q.inversa === c && !fuoriProgramma(p, q.id));
       setSessione(q ? { titolo: 'Schede inverse', domande: [q], registra: true } : null);
     } else if (query.get('art') && idx.corso.norme) {
       // domande che citano un articolo, aperte dalla sezione Norme
       const n = query.get('art');
       const a = articoliCollegati(idx.corso.norme).find((x) => x.n === n);
-      const qs = (a?.domande ?? []).map((id) => idx.domandaById.get(id)).filter((q): q is Domanda => !!q);
+      const qs = nelProgramma(p, (a?.domande ?? []).map((id) => idx.domandaById.get(id)).filter((q): q is Domanda => !!q));
       setSessione(qs.length ? { titolo: `Art. ${n} ${idx.corso.norme.sigla}`, domande: shuffle(qs), registra: true } : null);
     } else if (l) {
       const les = idx.lezioneById.get(l);
-      if (les) setSessione({ titolo: les.titolo, domande: shuffle(idx.domandePerLezione.get(l) ?? []), registra: true });
+      if (les) setSessione({ titolo: les.titolo, domande: shuffle(nelProgramma(p, idx.domandePerLezione.get(l) ?? [])), registra: true });
     } else if (u) {
       const un = idx.unitaById.get(u);
-      if (un) setSessione({ titolo: `Unità ${un.ordine} · ${un.titolo}`, domande: shuffle(un.lezioni.flatMap((x) => idx.domandePerLezione.get(x.id) ?? [])).slice(0, 25), registra: true });
+      if (un) setSessione({ titolo: `Unità ${un.ordine} · ${un.titolo}`, domande: shuffle(nelProgramma(p, un.lezioni.flatMap((x) => idx.domandePerLezione.get(x.id) ?? []))).slice(0, 25), registra: true });
     } else if (c) {
       const cc = idx.concettoById.get(c);
-      if (cc) setSessione({ titolo: cc.nome, domande: shuffle((idx.domandePerConcetto.get(c) ?? []).filter((q) => !q.inversa)), registra: true });
+      if (cc) setSessione({ titolo: cc.nome, domande: shuffle(nelProgramma(p, idx.domandePerConcetto.get(c) ?? []).filter((q) => !q.inversa)), registra: true });
     } else if (modo === 'ripasso') {
       const s = sessioneRipasso(idx, p);
       setSessione(s.domande.length ? s : null);
@@ -163,11 +170,13 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
   const [n, setN] = useState(20);
   const rip = ripassoDiOggi(idx, p);
   const nRip = rip.scadute.length + rip.nuove.length;
+  const nTolte = useMemo(() => domandeTolte(p).filter((id) => idx.domandaById.has(id)).length, [idx, p]);
 
   const pool = useMemo(() => {
     let qs = modo === 'inverse' ? idx.schedeInverse : modo === 'cronologia' ? idx.domandeCronologia
       : modo === 'procedimenti' || modo === 'principi' ? idx.corso.domande.filter((q) => q.serie === SERIE[modo])
       : modo === 'docenti' ? [...esame.mie, ...esame.altre] : [...idx.domandaById.values()];
+    qs = nelProgramma(p, qs);
     if (unita.length) qs = qs.filter((q) => q.inversa
       ? idx.concettoById.get(q.inversa)?.unita.some((u) => unita.includes(u))
       : unita.includes(q.unita));
@@ -282,6 +291,7 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
           {(modo === 'procedimenti' || modo === 'principi') && `${pool.length} esercizi disponibili`}
           {modo === 'esame' && 'Tre domande a voce, scelte a caso'}
           {modo === 'docenti' && <RiepilogoEsame pool={pool} />}
+          {nTolte > 0 && <> · <a href={href('/progressi?tolte=1')} data-tolte-link>{plurale(nTolte, 'tolta', 'tolte')} dal programma</a></>}
         </span>
         <button className="btn btn-accent btn-lg" disabled={!pronto} onClick={avvia}>Inizia <Icon n="freccia" size={17} /></button>
       </div>
@@ -318,6 +328,35 @@ function Runner({ s, origine, ripresa, onFine }: { s: Sessione; origine: string;
   }, [i, coda]);
 
   const q = coda[i];
+  // Domanda appena tolta dal programma: l'avviso con «Annulla» resta qualche secondo.
+  const [tolta, setTolta] = useState<{ q: Domanda; n: number } | null>(null);
+  const [tolteQui, setTolteQui] = useState(0);
+  useEffect(() => {
+    if (!tolta) return;
+    const t = setTimeout(() => setTolta(null), 7000);
+    return () => clearTimeout(t);
+  }, [tolta]);
+  /** Si passa alla domanda successiva senza contare una risposta; le eventuali ripetizioni in coda escono anche loro. */
+  const togli = () => {
+    togliDalProgramma(slug, q.id);
+    setCoda((c) => [...c.slice(0, i), ...c.slice(i).filter((x) => x.id !== q.id)]);
+    setTolta((t) => ({ q, n: (t?.n ?? 0) + 1 }));
+    setTolteQui((n) => n + 1);
+  };
+  /** La domanda torna nel programma e subito sullo schermo, al punto in cui si è arrivati. */
+  const annulla = () => {
+    if (!tolta) return;
+    rimettiNelProgramma(slug, [tolta.q.id]);
+    setCoda((c) => [...c.slice(0, i), tolta.q, ...c.slice(i)]);
+    setTolta(null);
+    setTolteQui((n) => Math.max(0, n - 1));
+  };
+  const avviso = tolta && (
+    <div className="toast toast-azione fade-in" role="status" key={tolta.n}>
+      <span>Domanda tolta dal programma</span>
+      <button type="button" onClick={annulla}>Annulla</button>
+    </div>
+  );
   const onVoto = (v: Voto) => {
     if (s.registra && idx.domandaById.has(q.id)) registraRisposta(slug, q.id, v);
     setVoti((x) => [...x, v]);
@@ -328,7 +367,7 @@ function Runner({ s, origine, ripresa, onFine }: { s: Sessione; origine: string;
     setI((n) => n + 1);
   };
 
-  if (!coda.length) return <div className="empty"><h3>Nessuna domanda</h3><button className="btn" onClick={onFine}>Indietro</button></div>;
+  if (!coda.length && !tolteQui) return <div className="empty"><h3>Nessuna domanda</h3><button className="btn" onClick={onFine}>Indietro</button>{avviso}</div>;
 
   if (i >= coda.length) {
     const giuste = voti.filter((v) => v >= 3).length;
@@ -337,14 +376,16 @@ function Runner({ s, origine, ripresa, onFine }: { s: Sessione; origine: string;
       <div className="quiz-wrap fade-in">
         <div className="card qcard" style={{ textAlign: 'center' }}>
           <div className="eyebrow">{s.titolo}</div>
-          <h2 className="title-xl" style={{ margin: '10px 0 4px' }}>{Math.round((giuste / voti.length) * 100)}%</h2>
-          <p className="muted">{giuste} sapute su {voti.length} risposte{voti.filter((v) => v === 2).length ? ` · ${voti.filter((v) => v === 2).length} a fatica` : ''}</p>
+          <h2 className="title-xl" style={{ margin: '10px 0 4px' }}>{voti.length ? `${Math.round((giuste / voti.length) * 100)}%` : 'Fatto'}</h2>
+          <p className="muted">{voti.length ? `${giuste} sapute su ${voti.length} risposte` : 'Nessuna risposta in questa sessione'}{voti.filter((v) => v === 2).length ? ` · ${voti.filter((v) => v === 2).length} a fatica` : ''}</p>
+          {tolteQui > 0 && <p className="small muted">{tolteQui === 1 ? 'Una domanda tolta' : `${tolteQui} domande tolte`} dal programma: puoi rimetterle da <a href={href('/progressi?tolte=1')}>Progressi</a>.</p>}
           {s.registra && <p className="small faint">Le risposte sono salvate: l'algoritmo ti riproporrà ogni domanda al momento giusto.</p>}
           <div className="row" style={{ justifyContent: 'center', marginTop: 16 }}>
             {sbagliate.length > 0 && <button className="btn btn-primary" onClick={() => { setCoda(shuffle([...new Map(sbagliate.map((x) => [x.id, x])).values()])); setI(0); setVoti([]); }}>Rifai le sbagliate ({new Set(sbagliate.map((x) => x.id)).size})</button>}
             <button className="btn" onClick={onFine}>Fine</button>
           </div>
         </div>
+        {avviso}
       </div>
     );
   }
@@ -358,7 +399,8 @@ function Runner({ s, origine, ripresa, onFine }: { s: Sessione; origine: string;
         <span className="small faint" style={{ whiteSpace: 'nowrap' }}>{i + 1} / {coda.length}</span>
       </div>
       <div className="faint small" style={{ marginBottom: 8 }}>{q.inversa ? 'Schede inverse · Glossario' : q.glossario ? 'Glossario · Dal termine alla definizione' : q.cronologia ? q.eventiCronologia ? 'Cronologia · Ordina gli eventi' : 'Cronologia · Date e periodi' : <>{s.titolo}{lez && lez.titolo !== s.titolo ? ` · ${lez.titolo}` : ''}</>}</div>
-      <DomandaView key={`${q.id}-${i}`} q={q} onVoto={onVoto} orale={s.orale} />
+      <DomandaView key={`${q.id}-${i}`} q={q} onVoto={onVoto} orale={s.orale} onTogli={idx.domandaById.has(q.id) ? togli : undefined} />
+      {avviso}
     </div>
   );
 }

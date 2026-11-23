@@ -1,17 +1,17 @@
 # Allineamento diritto-privato-torrente-dispense-v1 → privato-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs diritto-privato-torrente-dispense-v1 privato-iuris-v1` (2026-11-17).
+Generato da `node scripts/allinea-originali.mjs diritto-privato-torrente-dispense-v1 privato-iuris-v1` (2026-11-23).
 Documento vecchio: storia git, commit ea4f5df. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 1238 / 5784 |
-| Blocchi / frasi nuove | 4167 / 8420 |
+| Blocchi / frasi nuove | 4205 / 8565 |
 | Frasi vecchie con almeno 3 parole piene | 5253 |
-| … con corrispondenza sicura (≥ 40) | 5101 (97,1%) |
+| … con corrispondenza sicura (≥ 40) | 5099 (97,1%) |
 | … pesate per parole piene | 97,7% |
 | Senza alcuna corrispondenza | 0 |
-| Recuperate fuori ordine | 500 |
+| Recuperate fuori ordine | 504 |
 | Punteggio mediano | 72 |
 
 ## Frasi vecchie con punteggio basso, pagina per pagina
@@ -159,7 +159,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 ### p. 98 · 2 su 19
 
 - 38 · «E’ possibile che l’obbligazione faccia capo ad una pluralità di soggetti (debitori e/o creditori).» → p. 98 «Un'obbligazione può avere più debitori, più creditori o entrambi.»
-- 34 · «- obbligazione parziaria attiva: ciascuno dei più creditori ha diritto ad una parte soltanto …» → p. 98 «È passiva quando ogni debitore deve soltanto una quota della …»
+- 28 · «- obbligazione parziaria attiva: ciascuno dei più creditori ha diritto ad una parte soltanto …» → p. 98 «È passiva quando ogni debitore deve soltanto una quota della …»
 
 ### p. 101 · 1 su 19
 
@@ -203,7 +203,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 128 · 3 su 27
 
-- 37 · «Centralità sistematica della disciplina legale del contratto.» → p. 128 «Il codice civile non contiene una disciplina generale del negozio …»
+- 38 · «Centralità sistematica della disciplina legale del contratto.» → p. 128 «Il codice civile non contiene una disciplina generale del negozio …»
 - 31 · «In questa prospettiva è significativa, la norma dell’art.» → p. 128 «Il codice civile non contiene una disciplina generale del negozio …»
 - 34 · «Una premessa necessaria.» → p. 128 «Per tipo contrattuale si intende un modello di contratto con …»
 
@@ -313,10 +313,9 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 34 · «La genesi e le ragioni del diritto dei consumatori.» → p. 172 «Capitolo 39 · La tutela dei consumatori: dai contratti a …»
 
-### p. 174 · 6 su 25
+### p. 174 · 5 su 25
 
 - 39 · «L’onere in caso di provare che quelle clausole non erano imposte unilateralmente dovrà eventualmente …» → p. 174 «Per i contratti di servizi finanziari, e per quelli su …»
-- 36 · «L’esigenza di tutela nasce dalla modalità con la quale viene instaurato il rapporto tra …» → p. 174 «La ragione della tutela sta nel modo in cui nasce …»
 - 37 · «Contratti a distanza: sono quelli mediante i quali il consumatore si procura beni o …» → p. 174 «La disciplina non si applica, tra l'altro, ai contratti per …»
 - 36 · «Il regime giuridico: la tutela del consumatore si sostanzia, per un verso, nel diritto …» → p. 174 «Fino al 2014 il termine era di dieci giorni (vecchio …»
 - 37 · «Una volta comunicato, le parti sono sciolte dalle rispettive obbligazioni, e se queste erano …» → p. 174 «Esercitato il recesso, le parti sono liberate dalle obbligazioni e …»
@@ -355,6 +354,10 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 - 30 · «egli può cioè valersi contro il debitore o gli eventuali condebitori che erano a …» → p. 195 «Salvo patto diverso, il fideiussore è obbligato in solido con …»
 - 29 · «L’anticresi richiede ad substantiam la forma scritta (art.1350.7 c.c.).» → p. 195 «L'anticresi»
 
+### p. 199 · 1 su 17
+
+- 39 · «Inoltre è prevista la conversione di tutti i contratti non convertiti entro un breve …» → p. 199 «Con la l. 203/1982 il legislatore è intervenuto per modernizzare …»
+
 ### p. 201 · 2 su 36
 
 - 33 · «Può poi attuarsi anche in via facoltativa.» → p. 201 «58/1998), e può essere adottata anche facoltativamente per altri titoli.»
@@ -368,10 +371,12 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 22 · «OBBLIGAZIONI NASCENTI DA FATTO ILLECITO» → p. 208 «L'illecito civile e il danno ingiusto»
 
-### p. 209 · 3 su 39
+### p. 209 · 5 su 39
 
-- 35 · «Per poter ottenere il risarcimento in caso di contestazione, il danneggiato deve provare non …» → p. 209 «Circolazione dei veicoli senza guida di rotaie (art. 2054 c.c.): …»
-- 39 · «Ambedue danno luogo al risarcimento del danno.» → p. 209 «Danno patrimoniale e non patrimoniale»
+- 31 · «Per poter ottenere il risarcimento in caso di contestazione, il danneggiato deve provare non …» → p. 209 «Circolazione dei veicoli senza guida di rotaie (art. 2054 c.c.): …»
+- 39 · «Vengono in considerazione due ipotesi:» → p. 209 «In una serie di ipotesi il Codice alleggerisce invece la …»
+- 18 · «I due tipi di responsabilità presentano differenze anche in ordine agli effetti giuridici che …» → p. 209 «Il danno non patrimoniale consiste in conseguenze che non toccano …»
+- 32 · «Ambedue danno luogo al risarcimento del danno.» → p. 209 «Si ha allora concorso delle due responsabilità: il danneggiato può …»
 - 29 · «Il legislatore, ad evitare il rischio di richieste alluvionali e speculative di risarcimenti per …» → p. 209 «L'art. 2059 c.c. lo ammette solo «nei casi determinati dalla …»
 
 ### p. 211 · 1 su 21
@@ -384,8 +389,8 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 216 · 2 su 30
 
-- 38 · «b) di tutti i carichi dell’amministrazione;» → p. 216 «delle spese di amministrazione;»
-- 39 · «d) di ogni obbligazione contratta congiuntamente dai coniugi.» → p. 216 «delle spese per il mantenimento della famiglia, per l'istruzione e …»
+- 34 · «b) di tutti i carichi dell’amministrazione;» → p. 216 «delle spese di amministrazione;»
+- 38 · «d) di ogni obbligazione contratta congiuntamente dai coniugi.» → p. 215 «I coniugi d'accordo possono però presentare una domanda congiunta, o …»
 
 ### p. 218 · 2 su 36
 

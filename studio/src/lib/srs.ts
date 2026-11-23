@@ -2,7 +2,7 @@
 import { createEmptyCard, fsrs, Rating, type Card, type Grade } from 'ts-fsrs';
 import type { Indice, RequisitiDomanda } from './data';
 import type { Domanda, Lezione } from './types';
-import { aggiorna, DOMANDE_VERIFICA_INIZIALE, giornoDi, haAttivita, type CartaSalvata, type Progresso } from './store';
+import { aggiorna, DOMANDE_VERIFICA_INIZIALE, fuoriProgramma, giornoDi, haAttivita, type CartaSalvata, type Progresso } from './store';
 import { giorniTra, isoDi, oggiISO } from './util';
 
 export { Rating };
@@ -49,11 +49,20 @@ export function padronanzaDomanda(p: Progresso, id: string, now = new Date()): n
   return Math.max(0, Math.min(1, r * (FATTORE[voto] ?? 0.9) * (0.8 + 0.2 * stab)));
 }
 
+/** Le domande ancora nel programma di studio: quelle tolte dallo studente non contano più da nessuna parte. */
+export function nelProgramma<T extends { id: string }>(p: Progresso, domande: T[]): T[];
+export function nelProgramma<T extends { id: string }>(p: Progresso, domande: T[] | undefined): T[] | undefined;
+export function nelProgramma<T extends { id: string }>(p: Progresso, domande: T[] | undefined): T[] | undefined {
+  return domande && p.fuoriProgramma ? domande.filter((q) => !fuoriProgramma(p, q.id)) : domande;
+}
+
 /**
  * `valore`: media su tutte le domande (le non viste contano 0), cioè avanzamento complessivo.
  * `media`: media sulle sole domande viste, cioè quanto sai ciò che hai già provato: decide il livello (li sai, così così…).
+ * Le domande tolte dal programma non entrano nei conteggi.
  */
-export function padronanza(p: Progresso, domande: Domanda[] | undefined, now = new Date()) {
+export function padronanza(p: Progresso, tutte: Domanda[] | undefined, now = new Date()) {
+  const domande = nelProgramma(p, tutte);
   if (!domande?.length) return { valore: null as number | null, media: null as number | null, viste: 0, totali: 0 };
   let s = 0, viste = 0;
   for (const q of domande) {
@@ -114,6 +123,7 @@ export function domandeSbloccate(idx: Indice, p: Progresso): Domanda[] {
   const soddisfatto = (r: RequisitiDomanda): boolean => r.tutti ? r.tutti.every(soddisfatto)
     : r.lezioni.length ? r.lezioni.some((id) => studiate.has(id)) : corsoCompleto || r.unita.some((id) => unitaComplete.has(id));
   return [...idx.domandaById.values()].filter((q) => {
+    if (fuoriProgramma(p, q.id)) return false; // tolta dallo studente: niente ripasso, anche se ha già una carta
     if (p.carte[q.id]) return true; // Le carte provate volontariamente continuano il proprio ciclo FSRS.
     const r = idx.requisitiDomanda.get(q.id);
     if (!r) return corsoCompleto;
@@ -190,7 +200,8 @@ export function ripassoDiOggi(idx: Indice, p: Progresso, now = new Date()) {
 
 export function prossimaScadenza(p: Progresso): Date | null {
   let min: number | null = null;
-  for (const c of Object.values(p.carte)) {
+  for (const [id, c] of Object.entries(p.carte)) {
+    if (fuoriProgramma(p, id)) continue;
     const t = +new Date(c.due);
     if (min == null || t < min) min = t;
   }

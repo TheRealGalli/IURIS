@@ -1,14 +1,14 @@
 # Allineamento romano-pennacchio-2021-22-v1 → romano-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs romano-pennacchio-2021-22-v1 romano-iuris-v1` (2026-11-17).
+Generato da `node scripts/allinea-originali.mjs romano-pennacchio-2021-22-v1 romano-iuris-v1` (2026-11-23).
 Documento vecchio: storia git, commit bfa7814. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 652 / 3893 |
-| Blocchi / frasi nuove | 3180 / 5956 |
+| Blocchi / frasi nuove | 3375 / 6424 |
 | Frasi vecchie con almeno 3 parole piene | 3413 |
-| … con corrispondenza sicura (≥ 40) | 3315 (97,1%) |
+| … con corrispondenza sicura (≥ 40) | 3313 (97,1%) |
 | … pesate per parole piene | 97,3% |
 | Senza alcuna corrispondenza | 4 |
 | Recuperate fuori ordine | 272 |
@@ -42,7 +42,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 14 · 1 su 11
 
-- 27 · «Comitia Centuriata→ Anche detti maximus comitiatus, questi erano i comizi preponderanti, quelli che meglio …» → p. 14 «Alla prima classe appartenevano i titolari di un patrimonio di …»
+- 26 · «Comitia Centuriata→ Anche detti maximus comitiatus, questi erano i comizi preponderanti, quelli che meglio …» → p. 14 «Alla prima classe appartenevano i titolari di un patrimonio di …»
 
 ### p. 16 · 1 su 8
 
@@ -60,11 +60,12 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 - 39 · «Non conosciamo l'ampiezza del commento di Labeone, ma possiamo desumere che non sia di …» → p. 21 «Antistio Labeone»
 
-### p. 25 · 3 su 15
+### p. 25 · 4 su 15
 
-- 14 · «La tradizione giuridica romana ruota intorno alla legge delle 12 tavole, abbiamo già avuto …» → p. 26 «Dal punto di vista della ricerca storico-sociologica è un dato …»
+- 28 · «La tradizione giuridica romana ruota intorno alla legge delle 12 tavole, abbiamo già avuto …» → p. 25 «Le XII Tavole vedono la luce nel V secolo a.C., …»
 - 38 · «I patrizi, nobili di sangue, eredi dell’antica cavalleria dei re etruschi, concentravano nelle proprie …» → p. 25 «Solo molto più tardi, con la lex Hortensia del 287 …»
 - 33 · «Non bisogna confondersi e identificare la plebe con la clientela: hanno infatti una storia …» → p. 25 «La plebe non va confusa con la clientela: sono realtà …»
+- 37 · «In effetti, se andassimo ad analizzare i contenuti delle 12 tavole, potremmo cogliere la …» → p. 25 «Il contenuto delle XII Tavole riflette questo scontro: accanto a …»
 
 ### p. 27 · 1 su 18
 
@@ -76,7 +77,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 35 · 1 su 19
 
-- 37 · «→ Prima di trattare nel dettaglio ognuno di questi tipi di processo, occorre porre …» → p. 35 «Prima di esaminare uno per uno questi procedimenti, servono alcune …»
+- 36 · «→ Prima di trattare nel dettaglio ognuno di questi tipi di processo, occorre porre …» → p. 35 «Prima di esaminare uno per uno questi procedimenti, servono alcune …»
 
 ### p. 41 · 1 su 21
 
@@ -84,7 +85,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 42 · 1 su 21
 
-- 38 · «→ Nella mancipatio occorreva che fossero presenti determinati soggetti:» → p. 42 «Anche qui il formalismo è rigoroso, come nelle legis actiones: …»
+- 39 · «→ Nella mancipatio occorreva che fossero presenti determinati soggetti:» → p. 42 «Anche qui il formalismo è rigoroso, come nelle legis actiones: …»
 
 ### p. 48 · 2 su 22
 
@@ -141,14 +142,15 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 - 0 · «(Testo pag.147-148)» → —
 - 32 · «Se tutto ciò non ci sarà allora tu sarai assolto”.» → p. 81 «se non se ne convince, lo assolve.»
 
-### p. 86 · 1 su 15
+### p. 86 · 2 su 15
 
+- 39 · «Distribuì fra tutte le tribù gli uomini di più bassi natali.» → p. 86 «Allo stesso clima appartiene la ripartizione tra tutte le tribù …»
 - 34 · «E già questo è significativo per comprendere come i plebei avevano iniziato ad inserirsi …» → p. 86 «Già questo mostra come la plebe si stesse inserendo, in …»
 
 ### p. 87 · 2 su 17
 
 - 38 · «→ Possiamo individuare vari termini per delineare la figura del giurista, ciascuno dei quali, …» → p. 87 «Per indicare il giurista si usano diversi termini, ognuno dei …»
-- 31 · «Un’altra espressione è: iuris prudens = “giurisprudente”: che si riallaccia al concetto più ampio …» → p. 87 «Iuris prudens, il giurisprudente: si ricollega al concetto più ampio …»
+- 32 · «Un’altra espressione è: iuris prudens = “giurisprudente”: che si riallaccia al concetto più ampio …» → p. 87 «Iuris prudens, il giurisprudente: si ricollega al concetto più ampio …»
 
 ### p. 91 · 1 su 15
 
@@ -160,7 +162,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 94 · 2 su 22
 
-- 34 · «Quindi nella sua mente doveva evocare dal suo patrimonio mnemonico, le conoscenze che gli …» → p. 94 «Doveva perciò richiamare dal proprio bagaglio di ricordi le conoscenze …»
+- 33 · «Quindi nella sua mente doveva evocare dal suo patrimonio mnemonico, le conoscenze che gli …» → p. 94 «Doveva perciò richiamare dal proprio bagaglio di ricordi le conoscenze …»
 - 39 · «→ Nulla impediva dunque di attingere, nella propria memoria, da casi analoghi: quindi il …» → p. 94 «e il lavoro di memorizzazione poteva anche costituire la base …»
 
 ### p. 97 · 1 su 18
@@ -200,7 +202,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 
 ### p. 119 · 2 su 20
 
-- 33 · «Ad un certo punto, improvvisamente, un tale passando gliela rubò e scappò.» → p. 119 «un tale, passando, la tolse via;»
+- 32 · «Ad un certo punto, improvvisamente, un tale passando gliela rubò e scappò.» → p. 119 «un tale, passando, la tolse via;»
 - 34 · «Il tabernacolo, preoccupato, andò a consultare il giurista domandandogli se avrebbe potuto incorrere in …» → p. 119 ««Risposi che il danno non gli era imputabile, posto che …»
 
 ### p. 127 · 1 su 10
@@ -222,7 +224,7 @@ il punteggio e l'inizio della frase nuova più vicina (o «—»). Le pagine con
 ### p. 138 · 2 su 15
 
 - 19 · «→ Altri organi capaci di produrre nuove norme:» → p. 140 «Augusto rispose con nuove regole:»
-- 29 · «L’interpretazione giurisprudenziale pur continuando a rivestire un ruolo fondamentale, va sbiadendosi.» → p. 138 «Giurisprudenza: l'interpretazione dei giuristi resta decisiva, ma la sua forza …»
+- 30 · «L’interpretazione giurisprudenziale pur continuando a rivestire un ruolo fondamentale, va sbiadendosi.» → p. 138 «Giurisprudenza: l'interpretazione dei giuristi resta decisiva, ma la sua forza …»
 
 ### p. 139 · 1 su 22
 

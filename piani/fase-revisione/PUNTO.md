@@ -1,5 +1,9 @@
 # Punto della situazione — 17 novembre 2026 (per riprendere)
 
+> **Aggiornamento del 23 novembre 2026:** i punti 1–6 di «Da fare alla ripresa» sono stati completati e il lavoro è
+> stato pubblicato su `main`. Vedi l'ultima sezione di `../consegne-prossimi-passi.md`. Resta da ripetere il collaudo
+> con i browser di Playwright (WebKit) quando verranno reinstallati.
+
 Ramo di lavoro: `claude/project-review-improvement-dcca8c` (worktree in `.claude/worktrees/project-review-improvement-dcca8c`).
 Tutto il lavoro è in un commit locale su questo ramo; **non è stato fatto il push su `main`**.
 Resoconto completo: [`../consegne-prossimi-passi.md`](../consegne-prossimi-passi.md) (ultime due sezioni);

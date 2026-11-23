@@ -1,9 +1,9 @@
-import { useMemo, useState } from 'react';
-import { useCorso } from '../lib/data';
-import { href } from '../lib/router';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCorso, type Indice } from '../lib/data';
+import { href, useRotta } from '../lib/router';
 import { livello, padronanza, pagineStudiate, prossimaScadenza, serieGiorni } from '../lib/srs';
-import { azzera, DOMANDE_VERIFICA_INIZIALE, haAttivita, impostaEsame, impostaNuove, scriviPref, usePref, useProgresso } from '../lib/store';
-import { TIPI_DOMANDA, type TipoDomanda } from '../lib/types';
+import { azzera, DOMANDE_VERIFICA_INIZIALE, domandeTolte, fuoriProgramma, haAttivita, impostaEsame, impostaNuove, NUOVE_PER_GIORNO_DEFAULT, rimettiNelProgramma, scriviPref, usePref, useProgresso, type Progresso } from '../lib/store';
+import { TIPI_DOMANDA, type Domanda, type TipoDomanda } from '../lib/types';
 import { fmtData, fmtMinuti, isoDi, oggiISO } from '../lib/util';
 import { Bar, Calendario, Icon, LivelloDot, SceltaData, useToast } from '../components/ui';
 
@@ -34,7 +34,7 @@ export default function Progressi() {
     const m = new Map<TipoDomanda, { n: number; giuste: number }>();
     for (const q of idx.domandaById.values()) {
       const e = p.esiti[q.id];
-      if (!e) continue;
+      if (!e || fuoriProgramma(p, q.id)) continue;
       const x = m.get(q.tipo) ?? { n: 0, giuste: 0 };
       x.n += e.n; x.giuste += e.giuste; m.set(q.tipo, x);
     }
@@ -149,7 +149,7 @@ export default function Progressi() {
           </div>
           <label className="row-between small">Domande nuove al giorno
             <select className="select" value={p.nuovePerGiorno} onChange={(e) => impostaNuove(slug, Number(e.target.value))}>
-              {[10, 15, 25, 35, 40, 60, 100].map((n) => <option key={n} value={n}>{n}</option>)}
+              {[...new Set([10, 15, 25, 35, 40, NUOVE_PER_GIORNO_DEFAULT, 60, 100, p.nuovePerGiorno])].sort((a, b) => a - b).map((n) => <option key={n} value={n}>{n}</option>)}
             </select>
           </label>
           <p className="faint tiny" style={{ margin: 0 }}>Il limite delle nuove vale per questa materia e si rinnova ogni giorno. I ripassi in scadenza sono sempre inclusi; ogni lezione appena studiata può aggiungere fino a {DOMANDE_VERIFICA_INIZIALE} domande di verifica.</p>
@@ -163,6 +163,8 @@ export default function Progressi() {
             Azzera i progressi
           </button>
       </div>
+
+      <DomandeTolte idx={idx} p={p} slug={slug} />
 
       <div className="grid g3" style={{ marginTop: 16 }}>
         <a className="card cta-card" href={href('/cronologia')}><Icon n="cronologia" size={22} /><b className="title-s">Cronologia</b><span className="muted small">{idx.corso.eventi.length} eventi su una linea del tempo</span></a>
@@ -178,5 +180,58 @@ export default function Progressi() {
       </section>
       {toast.el}
     </div>
+  );
+}
+
+/** Il testo con cui la domanda compare nel quiz, in una riga. */
+function testoDomanda(q: Domanda): string {
+  const t = q.tipo === 'verofalso' ? q.affermazione : q.tipo === 'completa' ? q.testo.replace(/\{\{[^}]*\}\}/g, '…')
+    : q.tipo === 'ordina' || q.tipo === 'abbina' ? q.consegna : q.domanda;
+  return t.replace(/\s+/g, ' ').trim();
+}
+
+/** Domande tolte dal programma di studio: si rimettono una per una o tutte insieme. */
+function DomandeTolte({ idx, p, slug }: { idx: Indice; p: Progresso; slug: string }) {
+  const rotta = useRotta();
+  const ref = useRef<HTMLElement>(null);
+  const [aperta, setAperta] = useState(rotta.query.get('tolte') === '1');
+  const ids = domandeTolte(p);
+  // Domande tolte che i contenuti non hanno più: non si mostrano, ma «Rimetti tutte» le ripulisce.
+  const tolte = ids.map((id) => idx.domandaById.get(id)).filter((q): q is Domanda => !!q);
+  useEffect(() => {
+    if (rotta.query.get('tolte') === '1') { setAperta(true); ref.current?.scrollIntoView({ block: 'start' }); }
+  }, [rotta.hash]);
+  const etichetta = (q: Domanda) => q.inversa ? 'Scheda inversa' : q.glossario ? 'Glossario' : q.cronologia ? 'Cronologia' : TIPI_DOMANDA[q.tipo];
+  const dove = (q: Domanda) => { const l = q.lezione ? idx.lezioneById.get(q.lezione) : undefined; return l ? l.titolo : null; };
+  return (
+    <section ref={ref} className="card" style={{ marginTop: 16, scrollMarginTop: 80 }} aria-labelledby="tolte-titolo" data-tolte>
+      <div className="row-between" style={{ gap: 10 }}>
+        <h3 id="tolte-titolo" className="title-s">Tolte dal programma <span className="faint">({tolte.length})</span></h3>
+        {tolte.length > 0 && (
+          <span className="row" style={{ gap: 6 }}>
+            <button className="btn btn-sm btn-ghost" aria-expanded={aperta} onClick={() => setAperta(!aperta)}>{aperta ? 'Nascondi' : 'Mostra'}</button>
+            <button className="btn btn-sm" onClick={() => rimettiNelProgramma(slug, ids)} data-rimetti-tutte>Rimetti tutte</button>
+          </span>
+        )}
+      </div>
+      <p className="faint tiny" style={{ margin: '6px 0 0' }}>
+        {tolte.length
+          ? 'Non entrano nel ripasso, negli allenamenti e nelle percentuali. Rimesse, riprendono da dove erano.'
+          : 'Durante il ripasso o un allenamento puoi togliere una domanda che non ti serve con «Togli dal programma», in alto a destra: comparirà qui.'}
+      </p>
+      {aperta && tolte.length > 0 && (
+        <ul className="tolte-lista" style={{ marginTop: 10 }}>
+          {tolte.map((q) => (
+            <li key={q.id} className="tolte-voce">
+              <div className="tolte-testo">
+                <div className="small">{testoDomanda(q)}</div>
+                <div className="faint tiny">{etichetta(q)}{dove(q) ? ` · ${dove(q)}` : ''}</div>
+              </div>
+              <button className="btn btn-sm" onClick={() => rimettiNelProgramma(slug, [q.id])} aria-label={`Rimetti nel programma: ${testoDomanda(q).slice(0, 80)}`}>Rimetti</button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
   );
 }

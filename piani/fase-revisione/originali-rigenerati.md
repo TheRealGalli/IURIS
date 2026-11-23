@@ -151,3 +151,177 @@ pagine. Tutti i controlli sono di nuovo verdi: `check:letture`, `check-originali
 - La fixture dei segni di prova copre solo romano, privato e A-L (come prima); costituzionale, M-Z e SSG sono misurati
   solo in questa prova.
 - Non provato nel browser.
+
+## Terzo giro (23 novembre 2026, subagente `originali-2`): età regia di Romano, Alexy, campione dei collegamenti
+
+### 1. Romano: pp. 236–250 (unità 16, età regia)
+
+Testo: `piani/fase-revisione/romano-pagine-236-250.txt` aggiunto in coda a `letture-src/testi/romano-iuris.txt`
+(235 → 250 pagine). Nelle pagine vecchie corrette solo le frasi di `romano-integrazione.md`, dentro i capoversi
+(stesso numero di blocchi): p. 7 `p007-b008` (pretore urbano all'inizio riservato ai patrizi, primo plebeo nel 337 a.C.;
+comizi centuriati «secondo una ricostruzione discussa»), p. 14 `p014-b009` (cavalieri patrizi e plebei, non il ceto
+equestre), p. 15 `p015-b002` (tribù con nomi gentilizi, 21 nel 495 a.C.), p. 84 `p084-b007` (pretore urbano come a p. 7
+e, per coerenza, anche qui «secondo una ricostruzione discussa» sui comizi centuriati: è la stessa frase di p. 7 nel
+riepilogo delle *Leges Liciniae Sextiae*). Su richiesta del revisore (`audit-romano.md`) anche p. 28 `p028-b009`: «**legge Petilia**» → «***lex Poetelia Papiria***» (326 a.C.; unica occorrenza), con l'etichetta del glossario dei testi aggiornata da «legge Petilia» a «lex Poetelia Papiria» / «lex Poetelia». Nelle pagine nuove cinque ritocchi di forma, riportati anche nel file di
+`piani/` (che resta identico al testo unico; la copia in `in-attesa/romano-eta-regia.txt` non è aggiornata): «Servio» da
+solo → «Servio Tullio» (4 volte, pp. 237, 243, 245: altrimenti il glossario lo collegava a Servio Sulpicio Rufo) e «re
+sabino Tito Tazio», «Sabino di Cures», «il sabino Tito Tazio» → «Tito Tazio, re dei Sabini», «Originario di Cures, in
+Sabina» (altrimenti «Sabino» collegava Masurio Sabino).
+
+Comandi (da `studio/`): sha nel catalogo (`pagine` 250, sha `2e5044d9…`); `rm -rf letture-src/romano-iuris-v1`;
+`/usr/bin/python3 scripts/extract-letture.py --solo romano-iuris-v1`; ordine dei documenti in `letture-src/catalogo.json`
+ed `estrazione-verifica.json` riportato a quello di prima; `node scripts/sezioni-letture.mjs --scrivi --solo romano-iuris-v1`;
+`node scripts/sposta-blocchi.mjs --scrivi`; `node scripts/sync-letture.mjs`; le due tabelle di allineamento
+(`allinea-originali.mjs romano-pennacchio-2021-22-v1 romano-iuris-v1` e `romano-manuale-integrazioni-v1 romano-iuris-v1
+--stesse-lezioni --soglia 40`, con `--report` sui resoconti di `piani/fase-romano/`).
+
+Esito: i blocchi delle pp. 1–235 hanno gli stessi id (3.180, nessuno slittato) e cambia il testo solo dei 5 blocchi
+corretti; le **98 sezioni** di prima hanno stesso id, lezione, `da`–`a` e gli stessi blocchi, uno per uno.
+`confini-sezioni.json` e `revisioni.json` invariati. Cinque sezioni nuove in coda, una per lezione, ciascuna dall'inizio
+della sua prima pagina: `u16-l1` pp. 236–238 (35 blocchi), `u16-l2` 239–241 (39), `u16-l3` 242–244 (45), `u16-l4` 245–247
+(42), `u16-l5` 248–250 (34). Nel Percorso l'unità è la seconda, negli Originali viene in fondo (l'ordine segue le pagine).
+
+| Romano | Prima | Dopo |
+|---|---|---|
+| Pagine | 235 | 250 |
+| Sezioni | 98 | 103 |
+| Blocchi | 3.180 | 3.375 |
+| Titoli / capoversi / voci d'elenco | 730 / 1.679 / 1.445 | 791 / 1.767 / 1.582 |
+| Parole (estrazione) | 101.163 | 108.297 |
+| Collegamenti al glossario (ogni 100 parole) | 3.996 (4,16) | 4.424 (4,30) |
+| Allineamento Pennacchio / integrazioni (frasi sicure) | 3.315 / 410 | 3.313 / 410 |
+
+Totali: 1.254 → **1.269** pagine, 507 → **512** sezioni, 17.348 → 17.543 blocchi; copertura delle lezioni 515
+(`check-estrazione-letture` le conta dal catalogo).
+
+Conteggi cambiati nei controlli:
+- `scripts/check-estrazione-letture.mjs`: pagine totali 1254 → 1269 (con commento).
+- `scripts/check-originali.mjs`: Romano 235 → 250 pagine, commento sulle pp. 236–250.
+- `check-build`, `check-review-plan`, `check-corsi`, `check-mappa-corpus`: nessun numero di Romano (unità, lezioni o
+  pagine) scritto nel codice, quindi nessun cambio; la soglia stress di `check-mappa-corpus` (285) resta valida (275 + 10).
+- `INDICE.md`: «15 unità … 235 pagine» → «16 unità … 250 pagine … età regia alle pp. 236–250». `README.md` non cita i numeri.
+- Fixture dei segni non rigenerata: gli id non sono cambiati (campione Romano 2.538/2.540 al loro posto, 2 ritrovati
+  nella sezione: i blocchi corretti a p. 7 e p. 84).
+
+Glossario dei testi `letture-src/glossario-diritto-romano.json`: 522 → 560 voci (38 nuove per u16, tutte con almeno
+un'occorrenza): i sette re (Romolo, Numa Pompilio e «Numa», Tullo Ostilio, Anco Marcio, Tarquinio Prisco, Tarquinio il
+Superbo), Lucio Giunio Bruto, Menenio Agrippa, Dionigi di Alicarnasso, Varrone, Fabio Pittore, annalisti, *Lapis niger*;
+tribù gentilizie / romulee, curie, *rex*, *rex sacrorum* (tolta da `ordini-sacerdotali`, ora ha la voce sua), *auspicia* /
+auspici, *interregnum* / *interrex*, *inauguratio*, *patres* / *patres conscripti*, ordinamento centuriato / riforma serviana,
+*census* / censo, classi di censo / *classis*, centuria / centurie, *iuniores* / *seniores*, *capite censi* / *proletarii*,
+esercito oplitico / falange oplitica, centuria *praerogativa*, tribù territoriali / urbane / rustiche, cacciata dei re,
+conflitto degli ordini, secessione, *lex sacrata*, *ius auxilii* / *auxilium*, edili della plebe, tribuni militari con
+potestà consolare, *ager publicus*. Escluse di proposito: «re» (79 occorrenze, anche *de re*, re barbari, re egizio),
+«curia» (la *Curia Hostilia*, l'edificio), «classi», «Tarquinio» da solo, «Publilio Volerone» (è la persona, non la legge).
+
+### 2. Filosofia M-Z: Alexy
+
+`filosofia-mz-iuris.txt` p. 54 (`p054-b013`): *Teoria dei diritti fondamentali* (1986) → (**1985**). Unica occorrenza.
+Rigenerato `filosofia-mz-iuris-v1` con la stessa procedura (sha `6be71169…`): 1.213 blocchi e 58 sezioni identici,
+cambia solo quel blocco; tabelle Barberis (798, 99,1%) e Schauer (950, 97,0%) rigenerate.
+**Da correggere nei contenuti** (non toccati): in `Filosofia del Diritto MZ/05 - Contenuti/u06.json` la voce di
+bibliografia «Alexy, 1986» (riga 280, *Teoria dei diritti fondamentali*) dice ancora 1986.
+
+### 3. Campione dei collegamenti: costituzionale e privato
+
+Letti per ciascuna materia 85 capoversi, il più denso di 85 sezioni diverse (534 collegamenti in costituzionale, 480 in
+privato), più l'elenco completo delle coppie etichetta → voce (1.137 e 565) con il contesto di quelle dubbie.
+Quasi tutto corretto. Tolte o spostate le etichette che sbagliavano:
+
+Costituzionale (`glossario-diritto-costituzionale.json`):
+- «Concordato» → Patti lateranensi: 4 volte su 7 era il participio («indirizzo concordato»): tolta;
+- «primus inter pares» → Presidente della Corte costituzionale: l'unica occorrenza è il Presidente del Consiglio: tolta;
+- «suffragio ristretto» → Suffragio universale e «enti non territoriali» → Ente territoriale (il contrario): tolte;
+- «funzioni organizzative» → Organizzazione del gruppo sociale: era il Presidente della Camera (p. 81): tolta
+  (resta «funzione organizzativa», giusta a p. 3);
+- «provvedimenti provvisori» → Fermo di polizia: a p. 129 sono i decreti-legge (art. 77): sostituita da «fermo di polizia»;
+- «rapporti tra Stato e Chiesa»: da Questione romana a Principio concordatario;
+- aggiunta «sanzioni disciplinari a carico dei parlamentari» (prima finiva sulla voce generica Sanzione).
+
+Privato (`glossario-diritto-privato.json`):
+- «Buona fede» → Buona fede possessoria: in circa 20 capoversi era la buona fede oggettiva (artt. 1337, 1366, 1375,
+  1460, art. 33 cod. cons.): tolta; restano «buona fede del possessore», «possesso di buona fede» e aggiunte «possessore
+  di buona fede», «possesso in buona fede»;
+- «ordine pubblico» → Ordine pubblico internazionale: in 10 casi su 12 era l'ordine pubblico interno (artt. 5, 1343,
+  1354 c.c.): sostituita da «ordine pubblico internazionale»;
+- «agenzia» (6 volte l'Agenzia delle entrate), «Mediazione» (la mediazione civile del d.lgs. 28/2010 e la «mediazione
+  politica»), «Invenzioni» (le invenzioni industriali, non il ritrovamento dell'art. 927), «Prescrizioni» (prescrizioni
+  urbanistiche): tolte.
+
+Errori rimasti, segnalati e non corretti (etichetta giusta quasi sempre; toglierla perderebbe molti collegamenti giusti,
+o il collegamento viene dagli alias delle voci, che sono contenuti delle materie):
+- costituzionale: «capo dello Stato» generico nelle forme di governo (pp. 50–52, 4 su 70); «Corte dei conti europea»,
+  «Comitato delle regioni» e il Parlamento europeo di p. 25 finiscono sulle voci italiane; alias automatico «entrata in
+  vigore» → *vacatio legis*;
+- privato: «pubblicità» commerciale a p. 172 (2 su 20), «alimenti e bevande» a p. 174, «decadenza dal beneficio del
+  termine» (p. 117) → Decadenza, «autonomia privata» → Negozio giuridico (non c'è una voce propria);
+- romano: «Gaio» collega anche i prenomi (Gaio Cornelio p. 75, Gaio Papirio p. 85, Gaio Calvisio p. 141, Gaio Elio
+  Gallo p. 229, Gaio Licinio p. 249): 7 su 110.
+
+Misure dopo (collegamenti ogni 100 parole, capoversi senza collegamenti): costituzionale 3,78 → 3,77, 25,5% → 25,6%;
+privato 3,20 → 3,13, 28,3% → 28,7%.
+
+### Controlli
+
+Da `studio/`, tutti verdi: `node scripts/sync-letture.mjs` (6 documenti, 1.269 pagine, 17.543 blocchi),
+`npm run check:letture`, `node scripts/check-originali.mjs` (17 scenari), `node scripts/check-segni-migrati.mjs`
+(12 controlli, 96 casi), `node scripts/check-corsi.mjs` (8 controlli), `node scripts/check-review-plan.mjs` (39 scenari),
+`npx tsc --noEmit -p .`. Non lanciati: `npm run build`, `check:build`. Non provato nel browser.
+
+File toccati: `studio/letture-src/testi/romano-iuris.txt`, `filosofia-mz-iuris.txt`; `studio/src/lib/originali-catalogo.json`
+(2 sha, pagine di Romano), `letture-catalogo.json` (rigenerato); `studio/letture-src/catalogo.json`,
+`estrazione-verifica.json`, `romano-iuris-v1/*.md`, `filosofia-mz-iuris-v1/*.md`; i tre glossari dei testi;
+`studio/public/letture/` (tutti i documenti per i collegamenti, 5 sezioni nuove, 4 tabelle di allineamento);
+i 4 resoconti di allineamento in `piani/fase-romano/` e `piani/fase-filosofie/`; `check-estrazione-letture.mjs`,
+`check-originali.mjs`; `INDICE.md`; `piani/fase-revisione/romano-pagine-236-250.txt` (i cinque ritocchi).
+
+## Quarto giro (23 novembre 2026, `originali-2`): Diritto privato, correzioni di fatto e pp. 208–210
+
+Correzioni dei revisori delle unità (`privato-a`…`privato-e.md`), verificate sul Codice dell'app
+(`norme/`: artt. 1147, 2034, 2645-bis) o in rete (l. 203/1982, artt. 34 e 45, su Brocardi), fatte dentro i capoversi:
+- p. 50: le sentenze 149/1995 (giuramento del testimone, art. 251 c.p.c.) e 334/1996 (ammonizione e giuramento della
+  parte, art. 238 c.p.c.);
+- pp. 79 e 81–82: mala fede e possesso vale titolo con la **colpa grave** (art. 1147, comma 2);
+- p. 89: «schema 20» diventa «tavola 21»;
+- p. 97: la proporzionalità è un requisito aggiunto da dottrina e giurisprudenza, non scritto nell'art. 2034;
+- p. 105: espromissione, «si accolla» diventa «si obbliga a pagare»;
+- p. 132: la Cass. 14188/2016 riguarda le trattative con una pubblica amministrazione;
+- p. 142: il preliminare «va trascritto» (la legge dice «devono essere trascritti»: è un onere);
+- p. 197 e p. 199: la contraddizione è risolta con l'art. 34. I contratti non convertiti durano sei anni (dieci in alcuni
+  casi) dalla fine dell'annata agraria successiva. Il divieto dell'art. 45 (non per la soccida) è confermato;
+- p. 198: tolto «se la qualifica viene meno … si scioglie come per grave inadempimento», che non ha trovato riscontro.
+  Ora la frase è prudente.
+
+Le pp. 208–210 sono state ampliate dal subagente `privato-illecito`: 20/17/10 blocchi sono diventati 33/22/30.
+Procedura:
+- sha `2c075eab…`, poi estrazione `--solo`, `sezioni-letture --scrivi --solo privato-iuris-v1`;
+- in `confini-sezioni.json` è cambiata una sola voce: `avanti` di u24-l2, prima `p209-b011…b017`, ora
+  `p209-b014…b022`;
+- poi `sposta-blocchi`, `sync-content`, `sync-letture` e la tabella Torrente (5.101 → 5.099 frasi sicure, 97,1%).
+
+Lo sha è stato ricontrollato dopo l'avviso del coordinatore: coincide con il file attuale.
+
+Esito delle sezioni:
+- le 98 sezioni hanno stesso id, lezione e `da`–`a`, e ognuna comincia con lo stesso blocco (stesso testo) di prima;
+- cambiano solo i blocchi di u24-l1 (20 → 33), u24-l2 (10 → 13) e u24-l3 (17 → 39). u24-l3 apre ancora con
+  «### Responsabilità contrattuale ed extracontrattuale», ora `p209-b014`;
+- u25-l1 apre ancora con «### Capitolo 56», `p211-b001`.
+
+Misure del documento:
+- blocchi 4.167 → 4.205;
+- titoli 934 → 945, tabelle 2 → 4, capoversi 2.299 → 2.323, voci d'elenco 1.461 → 1.464;
+- parole 157.501;
+- nessun capoverso sopra le 200 parole. Le soglie di `check-estrazione-letture` non cambiano.
+- In tutto 17.581 blocchi.
+
+Il campione dei segni di privato è stato rigenerato in `scripts/fixtures/segni-campione.json` (3.341 → 3.371). Il
+motivo: 4 segni del campione vecchio cadevano su frasi corrette apposta, alle pp. 50, 89 e 97. Romano, A-L e i segni di
+stress non sono stati toccati. C'è un commento in `check-mappa-corpus.mjs`.
+
+Controlli, tutti verdi:
+- `npm run check:letture`;
+- `check-originali` (17);
+- `check-segni-migrati` (12 controlli, 96 casi);
+- `check-corsi` (8);
+- `npm run check:review` (ripasso 39, statistiche 7, domande 13.490), lanciato con il preload del Chrome di sistema;
+- `npx tsc --noEmit -p .`.

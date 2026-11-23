@@ -12,7 +12,9 @@ export type { RiepilogoBackup } from './backup-dati';
 export type CartaSalvata = Omit<Card, 'due' | 'last_review'> & { due: string; last_review?: string; introdotta?: string };
 
 export const DOMANDE_VERIFICA_INIZIALE = 6;
-export const NUOVE_PER_GIORNO_DEFAULT = 35;
+export const NUOVE_PER_GIORNO_DEFAULT = 50;
+/** Default precedenti: chi non ha mai scelto un limite a mano passa al default corrente. */
+const DEFAULT_PRECEDENTI = [25, 35];
 
 export interface Giorno { lette: number; risposte: number; corrette: number; secondi: number }
 
@@ -31,12 +33,26 @@ export interface Progresso {
   originali?: Record<string, LetturaOriginale>;
   /** Versione dei contenuti della materia su cui valgono gli id (vedi lib/migrazione.ts); assente = 1. */
   versioneContenuto?: number;
+  /**
+   * Domande che lo studente ha tolto dal proprio programma di studio, per id. Una voce rimessa resta con
+   * `fuori: false` e la sua data: fra due dispositivi vince la scelta più recente (vedi `fondi` in migrazione.ts).
+   * Carte ed esiti della domanda non si toccano: rimessa, riprende da dove era.
+   */
+  fuoriProgramma?: Record<string, SceltaProgramma>;
 }
 
+export interface SceltaProgramma { fuori: boolean; quando: string }
+
+/** Vero se la domanda è stata tolta dal programma di studio (ripasso, allenamenti, conteggi). */
+export const fuoriProgramma = (p: Progresso, id: string): boolean => p.fuoriProgramma?.[id]?.fuori === true;
+/** Id delle domande tolte dal programma, dalla più recente. */
+export const domandeTolte = (p: Progresso): string[] => Object.entries(p.fuoriProgramma ?? {})
+  .filter(([, s]) => s.fuori).sort(([, a], [, b]) => b.quando.localeCompare(a.quando)).map(([id]) => id);
+
 const vuoto = (): Progresso => ({ versione: 1, lezioni: {}, carte: {}, esiti: {}, giorni: {}, nuovePerGiorno: NUOVE_PER_GIORNO_DEFAULT });
-/** Il vecchio default25 migra una volta; un25 scelto esplicitamente dopo l'update resta25. */
+/** I vecchi default (25, poi 35) passano al default corrente; un limite scelto a mano (anche 25 o 35) resta. */
 function migraLimiteNuove(p: Progresso): Progresso {
-  return p.nuovePerGiorno === 25 && p.nuovePerGiornoPersonalizzato !== true
+  return DEFAULT_PRECEDENTI.includes(p.nuovePerGiorno) && p.nuovePerGiornoPersonalizzato !== true
     ? { ...p, nuovePerGiorno: NUOVE_PER_GIORNO_DEFAULT } : p;
 }
 const key = (slug: string) => `iuris:v1:prog:${slug}`;
@@ -253,7 +269,7 @@ export function segnaStudiata(slug: string, lezione: string, studiata: boolean, 
         // Togliere e rimettere «Studiata» non genera altre domande extra.
         if (!l.verificaIniziale) l.verificaIniziale = {
           giorno: isoDi(now),
-          domande: [...new Set(domande)].filter((id) => !p.carte[id]).slice(0, DOMANDE_VERIFICA_INIZIALE),
+          domande: [...new Set(domande)].filter((id) => !p.carte[id] && !fuoriProgramma(p, id)).slice(0, DOMANDE_VERIFICA_INIZIALE),
         };
       }
       l.studiata = now.toISOString();
@@ -293,6 +309,17 @@ export function impostaEsame(slug: string, data: string | undefined) {
 export function impostaNuove(slug: string, n: number) {
   aggiorna(slug, (p) => { p.nuovePerGiorno = Math.max(0, Math.round(Number.isFinite(n) ? n : NUOVE_PER_GIORNO_DEFAULT)); p.nuovePerGiornoPersonalizzato = true; });
 }
+
+/** Toglie (o rimette) domande dal programma di studio; i dati di ripasso già accumulati restano. */
+function scegliProgramma(slug: string, ids: string[], fuori: boolean, now: Date) {
+  const quando = now.toISOString();
+  aggiorna(slug, (p) => {
+    const cambiate = [...new Set(ids)].filter((id) => id && fuoriProgramma(p, id) !== fuori);
+    if (cambiate.length) p.fuoriProgramma = { ...p.fuoriProgramma, ...Object.fromEntries(cambiate.map((id) => [id, { fuori, quando }])) };
+  });
+}
+export const togliDalProgramma = (slug: string, id: string, now = new Date()) => scegliProgramma(slug, [id], true, now);
+export const rimettiNelProgramma = (slug: string, ids: string[], now = new Date()) => scegliProgramma(slug, ids, false, now);
 
 export function esporta(slug: string): string {
   return JSON.stringify({ materia: slug, esportato: new Date().toISOString(), progresso: leggi(slug) }, null, 1);

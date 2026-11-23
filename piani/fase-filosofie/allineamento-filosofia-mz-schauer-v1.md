@@ -1,6 +1,6 @@
 # Allineamento filosofia-mz-schauer-v1 → filosofia-mz-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs filosofia-mz-schauer-v1 filosofia-mz-iuris-v1 --scostamento 56` (2026-11-17).
+Generato da `node scripts/allinea-originali.mjs filosofia-mz-schauer-v1 filosofia-mz-iuris-v1 --scostamento 56` (2026-11-23).
 Documento vecchio: storia git, commit 8b74d70. Modo: pagina per pagina (p-1…p+1), pagine vecchie spostate di 56: le pagine qui sotto sono quelle del testo nuovo. Soglia: 40.
 
 | Misura | Valore |

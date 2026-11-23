@@ -57,6 +57,7 @@ const PATHS: Record<string, ReactNode> = {
   scarica: <path d="M12 4v11M7 10l5 5 5-5M5 20h14" />,
   carica: <path d="M12 20V9M7 14l5-5 5 5M5 4h14" />,
   esame: <><path d="M12 4 2 9l10 5 10-5-10-5Z" /><path d="M6 11.2V16c2.2 2 9.8 2 12 0v-4.8M22 9v5.5" /></>,
+  togli: <><circle cx="12" cy="12" r="9" /><path d="M8 12h8" /></>,
   avviso: <><path d="M10.3 4.2 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0Z" /><path d="M12 9.5v4M12 17.2h.01" /></>,
 };
 

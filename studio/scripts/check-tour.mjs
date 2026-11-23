@@ -24,12 +24,15 @@ try {
   assert.deepEqual(JSON.parse(store.esporta('diritto-romano')).progresso.lezioni, {});
   store.segnaStudiata('diritto-romano', 'dimostrativa', true, ['demo-q']);
   srs.registraRisposta('diritto-romano', 'demo-q', 3);
+  store.togliDalProgramma('diritto-romano', 'vera'); store.togliDalProgramma('diritto-romano', 'demo-q');
+  assert.deepEqual(store.domandeTolte(JSON.parse(store.esporta('diritto-romano')).progresso).sort(), ['demo-q', 'vera']);
   store.aggiungiSegnoOriginale(doc.materia, doc, { pagina: 2, testo: 'solo nella visita', rettangoli: [{ x: .1, y: .1, w: .2, h: .1 }], tipo: 'evidenziato', colore: 'rosa' });
   archivio().setItem('iuris:v1:sessione:diritto-romano', 'quiz di prova');
   assert.equal(archivio().getItem('altra-app'), null);
   assert.deepEqual(bytes(), prima);
   store.finisciDemo();
   assert(!inDemo()); assert.equal(archivio(), disk); assert.deepEqual(snap(), reale); assert.deepEqual(bytes(), prima);
+  assert.equal(JSON.parse(store.esporta('diritto-romano')).progresso.fuoriProgramma, undefined, 'togliere una domanda nella visita non tocca il programma personale');
   // Cache in memoria non persistita: entrare nel tour non deve perderla.
   const setter = disk.setItem; disk.setItem = () => { throw new Error('quota'); };
   store.segnaStudiata('diritto-romano', 'solo-memoria', true, []); disk.setItem = setter;

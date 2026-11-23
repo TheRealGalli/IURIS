@@ -16,7 +16,7 @@ export const haTabelle = (m: Migrazione) => m.da.every((d) => !senzaTabella(d));
 
 /** Progressi che contengono id di lezioni o domande (cioè che una tabella cambierebbe). */
 const haId = (p: Progresso) => Object.keys(p.lezioni ?? {}).length > 0 || Object.keys(p.carte ?? {}).length > 0
-  || Object.keys(p.esiti ?? {}).length > 0 || !!p.ultimaLezione;
+  || Object.keys(p.esiti ?? {}).length > 0 || Object.keys(p.fuoriProgramma ?? {}).length > 0 || !!p.ultimaLezione;
 
 /** id → nuovo id; `null` = scartato. Gli id di unità (`uNN-…`) assenti dalla tabella si scartano; gli altri
  *  (schede del glossario, della cronologia: derivano da voci ed eventi, che non cambiano id) restano. */
@@ -32,6 +32,7 @@ type Lez = Progresso['lezioni'][string];
 type Carta = Progresso['carte'][string];
 type Esito = Progresso['esiti'][string];
 type Giorno = Progresso['giorni'][string];
+type Scelta = NonNullable<Progresso['fuoriProgramma']>[string];
 
 function fondiLezione(a: Lez, b: Lez): Lez {
   const r: Lez = { ...b, ...a };
@@ -52,6 +53,9 @@ const esitoPiuAvanzato = (a: Esito, b: Esito): Esito => (b.n > a.n || (b.n === a
 const giornoMassimo = (a: Giorno, b: Giorno): Giorno => ({ ...b, ...a,
   lette: Math.max(a.lette, b.lette), risposte: Math.max(a.risposte, b.risposte),
   corrette: Math.max(a.corrette, b.corrette), secondi: Math.max(a.secondi, b.secondi) });
+
+/** Togli/rimetti dal programma: vince la scelta più recente (a parità, quella di `a`). */
+const sceltaPiuRecente = (a: Scelta, b: Scelta): Scelta => (quando(b.quando) > quando(a.quando) ? b : a);
 
 function unisci<T>(a: Record<string, T> = {}, b: Record<string, T> = {}, fondi: (x: T, y: T) => T): Record<string, T> {
   const r: Record<string, T> = { ...a };
@@ -86,6 +90,7 @@ export function rinomina(p: Progresso, d: Pick<FonteMigrazione, 'lezioni' | 'dom
   r.lezioni = lezioni;
   r.carte = rinominaMappa(r.carte, cartaPiuAvanzata);
   r.esiti = rinominaMappa(r.esiti, esitoPiuAvanzato);
+  if (r.fuoriProgramma) r.fuoriProgramma = rinominaMappa(r.fuoriProgramma, sceltaPiuRecente);
   if (r.ultimaLezione) {
     const nuova = lez(r.ultimaLezione);
     if (nuova) r.ultimaLezione = nuova; else delete r.ultimaLezione;
@@ -110,6 +115,8 @@ export function fondi(a: Progresso, b: Progresso): Progresso {
   }
   if (a.originali || b.originali) r.originali = unisci(structuredClone(a.originali), structuredClone(b.originali),
     (x, y) => (y.segni.length > x.segni.length ? y : x));
+  if (a.fuoriProgramma || b.fuoriProgramma) r.fuoriProgramma = unisci(a.fuoriProgramma, b.fuoriProgramma, sceltaPiuRecente);
+  else delete r.fuoriProgramma;
   return r;
 }
 

@@ -385,6 +385,33 @@ try {
     if (!/10 domande/.test(await p.textContent('.mobile-training-filters'))) errori.push(`${etichetta}: quantità del quiz non aggiornata`);
     controlli++;
 
+    // «Togli dal programma»: in alto a destra della domanda, toccabile, senza coprire il testo; «Annulla» la rimette.
+    await vaiA(p, '/allena?l=u01-l1');
+    await p.waitForSelector('.qcard [data-togli]');
+    const quiz = await p.evaluate(misura, vw);
+    if (quiz.sbordi.length || quiz.piccoli.length || quiz.tagliati.length) errori.push(`${etichetta} quiz: ${JSON.stringify({ sbordi: quiz.sbordi, piccoli: quiz.piccoli, tagliati: quiz.tagliati })}`);
+    const posto = await p.evaluate(() => {
+      const b = document.querySelector('.qcard [data-togli]').getBoundingClientRect(), c = document.querySelector('.qcard').getBoundingClientRect();
+      const t = document.querySelector('.qcard .qtext, .qcard .eyebrow')?.getBoundingClientRect();
+      const copre = !!t && !(b.bottom <= t.top || b.top >= t.bottom || b.right <= t.left || b.left >= t.right);
+      return { dentro: b.left >= c.left - 1 && b.right <= c.right + 1, destra: c.right - b.right < 48, copre, h: Math.round(b.height), w: Math.round(b.width) };
+    });
+    if (!posto.dentro || !posto.destra || posto.copre || posto.h < 44 || posto.w < 44) errori.push(`${etichetta}: pulsante «Togli dal programma» fuori posto o troppo piccolo ${JSON.stringify(posto)}`);
+    const idTolta = await p.evaluate(() => JSON.parse(localStorage.getItem('iuris:v1:sessione:diritto-romano') ?? 'null')?.coda?.[0]?.id);
+    await p.tap('.qcard [data-togli]');
+    const annulla = p.locator('.toast-azione').getByRole('button', { name: 'Annulla', exact: true });
+    await annulla.waitFor();
+    const avvisoTogli = await p.evaluate(() => { const r = document.querySelector('.toast-azione').getBoundingClientRect(), a = document.querySelector('.toast-azione button').getBoundingClientRect(); return { dentro: r.left >= 0 && r.right <= innerWidth && r.bottom <= innerHeight, h: Math.round(a.height) }; });
+    const fuori = () => p.evaluate((id) => JSON.parse(localStorage.getItem('iuris:v1:prog:diritto-romano') ?? '{}').fuoriProgramma?.[id]?.fuori, idTolta);
+    if (!avvisoTogli.dentro || avvisoTogli.h < 44) errori.push(`${etichetta}: avviso con «Annulla» fuori dallo schermo o troppo piccolo ${JSON.stringify(avvisoTogli)}`);
+    if (await fuori() !== true) errori.push(`${etichetta}: la domanda non è stata tolta dal programma`);
+    await annulla.tap();
+    await p.waitForSelector('.qcard [data-togli]');
+    if (await fuori() !== false) errori.push(`${etichetta}: «Annulla» non rimette la domanda nel programma`);
+    if (await p.evaluate(() => JSON.parse(localStorage.getItem('iuris:v1:sessione:diritto-romano') ?? 'null')?.coda?.[0]?.id) !== idTolta) errori.push(`${etichetta}: dopo «Annulla» la domanda non torna sullo schermo`);
+    await p.tap('.quiz-top button[aria-label="Esci"]');
+    controlli += 5;
+
     // Glossario: ricerca e filtri funzionano senza coprire l'elenco di termini.
     await vaiA(p, '/glossario');
     await p.fill('input[aria-label="Cerca nel glossario"]', 'imperium');

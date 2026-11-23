@@ -34,9 +34,9 @@ try {
     optimizeDeps: { noDiscovery: true },
   });
   const store = await server.ssrLoadModule('/src/lib/store.ts');
-  const { domandeSbloccate, famigliaDomanda, ordinaRipasso, registraRisposta, ripassoDiOggi, Rating } = await server.ssrLoadModule('/src/lib/srs.ts');
+  const { domandeSbloccate, famigliaDomanda, ordinaRipasso, padronanza, prossimaScadenza, registraRisposta, ripassoDiOggi, Rating } = await server.ssrLoadModule('/src/lib/srs.ts');
   const { indicizza } = await server.ssrLoadModule('/src/lib/data.ts');
-  const { integraRipasso, sessioneRipasso } = await server.ssrLoadModule('/src/views/Allena.tsx');
+  const { integraRipasso, senzaTolte, sessioneRipasso } = await server.ssrLoadModule('/src/views/Allena.tsx');
   const { statoStudioSezione } = await server.ssrLoadModule('/src/lib/letture.ts');
   const now = new Date('2026-11-06T12:00:00+01:00');
   const yesterday = new Date('2026-11-05T12:00:00+01:00');
@@ -65,7 +65,7 @@ try {
         id: `ev-${i + 1}`, anno: i * 100 - 300, data: `Data ${i + 1}`, titolo: `Evento ${i + 1}`,
         descrizione: `Descrizione evento ${i + 1}`, tipo: i === 0 ? 'periodo' : 'evento', unita: 'u1',
       })), domande: questions, mancanti: [] });
-    // I casi storici verificano ancora un limite personalizzato25; il nuovo default35 ha casi dedicati.
+    // I casi storici verificano ancora un limite personalizzato25; il default50 ha casi dedicati.
     store.impostaNuove(slug, 25);
     return {
       slug, idx,
@@ -363,22 +363,70 @@ try {
     }
   });
 
-  check('Default35, migrazione25 legacy e limiti personalizzati sopravvivono al riavvio/import', () => {
-    const fresh = read('default35'); assert.equal(fresh.nuovePerGiorno, 35);
-    storage.setItem('iuris:v1:prog:legacy25', JSON.stringify({ ...fresh, nuovePerGiorno: 25 }));
-    assert.equal(read('legacy25').nuovePerGiorno, 35);
+  check('Default50, vecchi default25 e35 migrati, limiti personalizzati sopravvivono al riavvio/import', () => {
+    assert.equal(store.NUOVE_PER_GIORNO_DEFAULT, 50);
+    const fresh = read('default50'); assert.equal(fresh.nuovePerGiorno, 50);
+    for (const vecchio of [25, 35]) {
+      storage.setItem(`iuris:v1:prog:legacy${vecchio}`, JSON.stringify({ ...fresh, nuovePerGiorno: vecchio }));
+      assert.equal(read(`legacy${vecchio}`).nuovePerGiorno, 50, `il vecchio default ${vecchio} passa a 50`);
+      store.importa(`import-legacy${vecchio}`, JSON.stringify({ ...fresh, nuovePerGiorno: vecchio }));
+      assert.equal(read(`import-legacy${vecchio}`).nuovePerGiorno, 50);
+      store.importaTutto(JSON.stringify({ ...fresh, nuovePerGiorno: vecchio }), `full-legacy${vecchio}`);
+      assert.equal(read(`full-legacy${vecchio}`).nuovePerGiorno, 50);
+    }
     storage.setItem('iuris:v1:prog:legacy40', JSON.stringify({ ...fresh, nuovePerGiorno: 40 }));
     assert.equal(read('legacy40').nuovePerGiorno, 40);
-    store.importa('import-legacy25', JSON.stringify({ ...fresh, nuovePerGiorno: 25 }));
-    assert.equal(read('import-legacy25').nuovePerGiorno, 35);
-    store.impostaNuove('default35', 25);
-    assert.equal(read('default35').nuovePerGiornoPersonalizzato, true);
-    store.importa('explicit25', store.esporta('default35'));
-    assert.equal(read('explicit25').nuovePerGiorno, 25);
-    storage.setItem('iuris:v1:prog:explicit-reload25', JSON.stringify(read('explicit25')));
-    assert.equal(read('explicit-reload25').nuovePerGiorno, 25);
-    store.importaTutto(JSON.stringify({ ...fresh, nuovePerGiorno: 25 }), 'full-legacy25');
-    assert.equal(read('full-legacy25').nuovePerGiorno, 35);
+    for (const scelto of [25, 35]) {
+      store.impostaNuove('default50', scelto);
+      assert.equal(read('default50').nuovePerGiornoPersonalizzato, true);
+      store.importa(`explicit${scelto}`, store.esporta('default50'));
+      assert.equal(read(`explicit${scelto}`).nuovePerGiorno, scelto, `${scelto} scelto a mano resta`);
+      storage.setItem(`iuris:v1:prog:explicit-reload${scelto}`, JSON.stringify(read(`explicit${scelto}`)));
+      assert.equal(read(`explicit-reload${scelto}`).nuovePerGiorno, scelto);
+    }
+  });
+
+  check('Una domanda tolta dal programma esce da piano, verifiche, conteggi e scadenze; rimessa, rientra con i suoi dati', () => {
+    const f = fixture([10], 2, 0); f.mark(0, yesterday);
+    const [a, b, c] = f.questions(0), inversa = f.idx.schedeInverse[0];
+    assert(ids(f.plan().nuove).includes(a.id) && ids(f.plan().nuove).includes(inversa.id));
+    f.answer(b, yesterday);
+    store.aggiorna(f.slug, (p) => { p.carte[b.id].due = yesterday.toISOString(); });
+    const cartaB = f.read().carte[b.id], esitoB = f.read().esiti[b.id];
+    assert(ids(f.plan().scadute).includes(b.id));
+    for (const q of [a, b, inversa]) store.togliDalProgramma(f.slug, q.id, now);
+    const p = f.read(), plan = f.plan();
+    for (const q of [a, b, inversa]) {
+      assert.equal(p.fuoriProgramma[q.id].fuori, true);
+      assert(![...plan.nuove, ...plan.scadute].some((x) => x.id === q.id), `${q.id} resta nel piano`);
+      assert(!ids(domandeSbloccate(f.idx, p)).includes(q.id));
+    }
+    assert.equal(plan.nuoveTotali, 10 + 2 - 1 - 2, 'le tolte non contano fra le nuove disponibili (b ha già una carta)');
+    assert.deepEqual(p.carte[b.id], cartaB, 'la carta della domanda tolta non si cancella'); assert.deepEqual(p.esiti[b.id], esitoB);
+    assert.equal(prossimaScadenza(p), null, 'una domanda tolta non è «in scadenza»');
+    const m = padronanza(p, f.questions(0));
+    assert.equal(m.totali, 8); assert.equal(m.viste, 0, 'le risposte alle tolte non contano nella padronanza');
+    // La verifica iniziale di una lezione studiata dopo non sceglie le domande tolte.
+    const g = fixture([8]); store.togliDalProgramma(g.slug, g.questions(0)[0].id, now); g.mark(0);
+    assert(!g.read().lezioni.l1.verificaIniziale.domande.includes(g.questions(0)[0].id));
+    assert.equal(g.plan().verifiche.length, 6);
+    // Una sessione ripresa salta le tolte (anche quelle già in coda), senza toccare le risposte date.
+    const saved = { origine: 'modo=ripasso', s: { titolo: 'Ripasso del giorno', domande: [c, a, b], registra: true },
+      coda: [c, a, b, a], i: 1, voti: [Rating.Good], quando: now.toISOString() };
+    const ripresa = integraRipasso(saved, [...plan.scadute, ...plan.nuove], plan.verifiche, p);
+    assert(!ripresa.coda.slice(1).some((x) => x.id === a.id || x.id === b.id)); assert.equal(ripresa.coda[0].id, c.id);
+    const libera = senzaTolte({ ...saved, s: { ...saved.s, titolo: 'Quiz libero' } }, p);
+    assert.deepEqual(ids(libera.coda), [c.id]); assert.strictEqual(libera.voti, saved.voti);
+    // Rimessa: rientra con la stessa carta, e torna in scadenza.
+    store.rimettiNelProgramma(f.slug, [a.id, b.id, inversa.id], tomorrow);
+    const dopo = f.read(), di = f.plan();
+    assert.equal(dopo.fuoriProgramma[b.id].fuori, false); assert.equal(dopo.fuoriProgramma[b.id].quando, tomorrow.toISOString());
+    assert.deepEqual(dopo.carte[b.id], cartaB);
+    assert(ids(di.scadute).includes(b.id)); assert(ids(di.nuove).includes(a.id) && ids(di.nuove).includes(inversa.id));
+    assert.equal(padronanza(dopo, f.questions(0)).totali, 10);
+    // Togliere due volte o rimettere una domanda mai tolta non cambia niente.
+    const prima = JSON.stringify(f.read());
+    store.rimettiNelProgramma(f.slug, [c.id], tomorrow); assert.equal(JSON.stringify(f.read()), prima);
   });
 
   check('Glossario e date richiedono lezioni pertinenti, poi unità/corso completi come fallback', () => {
@@ -549,13 +597,13 @@ try {
       assert.deepEqual(new Set(idx.domandeGlossario.map((q) => q.glossario)), new Set(corso.concetti.map((c) => c.id)));
       assert.deepEqual(new Set(idx.domandeCronologia.filter((q) => q.tipo === 'flashcard').map((q) => q.cronologia)), new Set(corso.eventi.map((e) => e.id)));
       const plan = ripassoDiOggi(idx, p, now);
-      assert.equal(plan.nuove.length, 35); assert.equal(plan.nuoveTotali, all.length);
+      assert.equal(plan.nuove.length, Math.min(50, all.length)); assert.equal(plan.nuoveTotali, all.length);
       for (const family of ['lezioni', 'glossario', 'cronologia']) assert(plan.nuovePerFamiglia[family] > 0);
       const seen = new Set();
       // Simula solo le prime introduzioni: FSRS e persistenza sono verificati separatamente sopra.
-      for (let day = 0; day <= Math.ceil(all.length / 35); day++) {
+      for (let day = 0; day <= Math.ceil(all.length / 50); day++) {
         const date = new Date(now); date.setDate(date.getDate() + day);
-        const daily = ripassoDiOggi(idx, p, date); assert(daily.nuove.length <= 35);
+        const daily = ripassoDiOggi(idx, p, date); assert(daily.nuove.length <= 50);
         for (const q of daily.nuove) {
           assert(!seen.has(q.id)); seen.add(q.id);
           p.carte[q.id] = { due: '2099-01-01T00:00:00Z', introdotta: date.toISOString(), reps: 1 };

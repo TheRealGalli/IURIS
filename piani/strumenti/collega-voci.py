@@ -64,6 +64,8 @@ def main():
             # zone protette: collegamenti, titoli, codice, righe separatrici delle tabelle
             def zone(t):
                 z = [m.span() for m in re.finditer(r'\[\[.*?\]\]|^#{1,6} .*$|`[^`]*`|^\|[\s:|-]+\|\s*$', t, re.M)]
+                # gli esempi non si collegano: dalla parola «esempio» (o «caso») fino alla fine della riga
+                z += [m.span() for m in re.finditer(r'(?i)(\*{0,2}\b(per esempio|ad esempio|esempio|esempi|es\.|caso pratico|caso tipico|si pensi|poniamo)\b)[^\n]*', t)]
                 return z
             for nome, vid in forme:
                 if vid in gia:

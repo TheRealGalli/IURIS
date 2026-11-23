@@ -727,3 +727,38 @@ Su richiesta di Carlo, dopo la revisione generale (resoconti in [`fase-revisione
   (e +1 alle altre), aggiungere le pagine al testo IURIS e rigenerare l'Originale, aggiornare i conteggi dei controlli
   (235 → 250 pagine, 15 → 16 unità), collegare la traccia `esame-starace-03`.
 
+
+## Terzo giro, 23 novembre 2026: privato riscritto, età regia pubblicata, glossari ripuliti, «Togli dal programma»
+
+Richieste di Carlo: completare tutto, lavorare soprattutto su Diritto privato («non mi convinceva»), togliere dal
+glossario esempi e cose non di materia («Cappuccetto Rosso»), un pulsante per togliere una domanda dal proprio
+programma di studio, ripasso a 50 domande al giorno. Resoconti in [`fase-revisione/`](fase-revisione/).
+
+- **Diritto privato** (`privato-a…e.md`, `privato-illecito.md`): tutte le 27 unità rilette contro il testo e il
+  Codice civile e in gran parte riscritte. Il difetto di fondo: in molte lezioni la sintesi conteneva **due versioni
+  sovrapposte dello stesso testo**. Sintesi da circa 90.500 a 108.300 parole (454 per pagina), domande da 1.467 a
+  1.733 (almeno 16 per lezione, 2 aperte), oltre trenta errori di fatto corretti, tracce d'esame riscritte come risposte
+  modello. **Fatto illecito**: le pp. 208–210 del testo ampliate da circa 2.100 a 4.050 parole (danno non
+  patrimoniale, danno da morte, perdita di chance, responsabilità medica, responsabilità speciali, confronto con la
+  responsabilità contrattuale; d.lgs. 211/2026 sui prodotti difettosi) e u24 rifatta. 12 correzioni riportate nel
+  testo (pp. 50, 79, 81–82, 89, 97, 105, 132, 142, 197–199). Corretto un refuso del Codice dell'app (art. 2652 n. 6).
+- **Romano, età regia**: l'unità `u16` è pubblicata e mostrata per seconda (5 lezioni, 84 domande); negli Originali
+  il testo arriva a 250 pagine (pp. 236–250 nuove, 5 sezioni); corrette 6 frasi del testo vecchio e tre errori in
+  u01, u02, u06. Controllo di glossario e approfondimenti rifatto per intero (`audit-romano.md`).
+- **Costituzionale**: rilettura voce per voce completata in modo snello (`audit-costituzionale-5.md`, `-6.md`): 18
+  errori corretti, 36 approfondimenti nuovi (`oltre-51`, `oltre-52`).
+- **Pulizia dei glossari** (`brief-pulizia.md`, `pulizia-*.md`): tolte le voci che sono esempi, cultura generale o
+  fuori materia — SSG 10 (Cappuccetto Rosso, fotocellula, Orwell, Velázquez…), Filosofia A-L 9 (Socrate come esempio
+  del sillogismo, compravendita, teoria dei giochi…), romano 2, M-Z 1; nessuna in costituzionale e privato — e una
+  quarantina di etichette che collegavano male nei testi. Cronologie arricchite: Filosofia A-L 65, SSG 74, M-Z 93.
+- **App** (`app-domande.md`): pulsante «Togli dal programma di studio» in alto a destra della domanda, con «Annulla»
+  e, in Progressi, l'elenco «Tolte dal programma» con «Rimetti»; le domande tolte escono da ripasso, allenamenti e
+  percentuali ed entrano nel backup (vince la scelta più recente). Ripasso giornaliero predefinito a **50**.
+  Residuo: `Percorso.tsx` (non toccato) conta ancora le domande tolte.
+- **Collaudo**: `check:build` completo verde con il **Chrome di sistema** al posto dei browser di Playwright, che su
+  questo Mac non sono più installati (scelta di Carlo: non riscaricarli). Non è stato quindi provato WebKit
+  (Safari, iPhone, iPad veri): da ripetere dopo `npx playwright install chromium webkit`.
+
+Aperti: preferenze nella l. 180/2026 (testo ufficiale non letto: formula prudente in u08); divisione in lezioni di
+u15 e u11 di privato non allineata ai titoli (non si cambia per non spostare i progressi); u17 di SSG fuori programma.
+

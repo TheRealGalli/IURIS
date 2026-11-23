@@ -40,6 +40,18 @@ try {
     const livelli = concetti.map((qs) => lv('s4', qs, new Date(ora.getTime() + 3600_000)));
     assert.equal(livelli.filter((l) => l === 'forte').length, 8); assert.equal(livelli.filter((l) => l === 'debole').length, 2);
   });
+  await check('Le domande tolte dal programma escono da padronanza e livelli; rimesse, tornano con le risposte date', () => {
+    srs.registraRisposta('t1', 'q0', 1, ora); srs.registraRisposta('t1', 'q1', 4, ora);
+    const prima = lv('t1'); assert.notEqual(prima, 'forte');
+    store.togliDalProgramma('t1', 'q0', ora);
+    const m = srs.padronanza(leggi('t1'), domande, ora);
+    assert.equal(m.totali, 9); assert.equal(m.viste, 1);
+    assert.equal(lv('t1', domande, new Date(ora.getTime() + 60_000)), 'forte', 'la domanda tolta non pesa sul livello');
+    store.togliDalProgramma('t1', 'q1', ora);
+    assert.equal(lv('t1'), 'ignoto'); assert.equal(srs.padronanza(leggi('t1'), [q('q0'), q('q1')], ora).totali, 0);
+    store.rimettiNelProgramma('t1', ['q0', 'q1'], ora);
+    assert.equal(lv('t1'), prima); assert.equal(srs.padronanza(leggi('t1'), domande, ora).totali, 10);
+  });
   await check('Mappa per unità: i nodi si accendono con le risposte sui concetti e i nodi di raccordo riflettono i figli', async () => {
     const { readFile } = await import('node:fs/promises');
     const { indicizza } = await server.ssrLoadModule('/src/lib/data.ts');
@@ -66,7 +78,7 @@ try {
     const tutti = []; const w = (n) => { tutti.push(n); (n.figli ?? []).forEach(w); }; w(radice);
     for (const n of tutti) for (const f of n.figli ?? []) for (const q of domandeNodi.get(f)) assert(domandeNodi.get(n).some((x) => x.id === q.id), 'il padre include le domande dei figli');
   });
-  console.log(`Statistiche verificate: ${checks} scenari su livelli dei concetti, mappa per unità, risposte recenti e oblio.`);
+  console.log(`Statistiche verificate: ${checks} scenari su livelli dei concetti, domande tolte dal programma, mappa per unità, risposte recenti e oblio.`);
 } finally {
   await server.close();
   if (originale) Object.defineProperty(globalThis, 'localStorage', originale); else delete globalThis.localStorage;

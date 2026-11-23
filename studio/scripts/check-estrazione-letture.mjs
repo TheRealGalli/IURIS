@@ -110,7 +110,8 @@ for (const doc of docs) {
   assert.equal(seen.size, audit.blocchi);
   pages += doc.pagine;
 }
-assert.equal(docs.length, 6); assert.equal(pages, 1254); assert.equal(soloTesto, 6); assert(pilot >= 2);
+// Pagine: 1.269 = 1.254 + le pp. 236–250 di Romano (unità 16, età regia, aggiunta il 23 novembre 2026).
+assert.equal(docs.length, 6); assert.equal(pages, 1269); assert.equal(soloTesto, 6); assert(pilot >= 2);
 assert(!docs.some((d) => d.id === 'romano-manuale-integrazioni-v1'), 'Romano: un solo testo, le unità 14 e 15 sono nel testo IURIS');
 assert.deepEqual(docs.filter((d) => d.materia === 'filosofia-del-diritto').map((d) => d.id), ['filosofia-al-iuris-v1'], 'Filosofia A-L: un solo testo (Incampo pp. 1–100, Moro pp. 101–131, Cotta pp. 132–161)');
 assert.deepEqual(docs.filter((d) => d.materia === 'filosofia-del-diritto-mz').map((d) => d.id), ['filosofia-mz-iuris-v1'], 'Filosofia M-Z: un solo testo (Barberis pp. 1–56, Schauer pp. 57–132)');

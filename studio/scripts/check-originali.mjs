@@ -49,11 +49,12 @@ try {
 
   check('Catalogo per materia e limiti delle pagine', () => {
     // Romano: un solo testo, scritto da IURIS (stessa numerazione degli appunti che ha sostituito, pp. 1–223; le unità
-    // 14 e 15, che gli appunti non svolgono, alle pp. 224–235); nessun PDF di terzi.
+    // 14 e 15, che gli appunti non svolgono, alle pp. 224–235; l'unità 16, età regia, alle pp. 236–250, in coda anche se
+    // nel Percorso è la seconda); nessun PDF di terzi.
     assert.equal(lib.originaliMateria('diritto-romano').length, 1);
     assert(lib.originaliMateria('diritto-romano').every((d) => !d.file), 'Romano: nessun PDF pubblicato');
     assert.equal(doc.id, 'romano-iuris-v1', 'Romano: il primo originale è il testo IURIS');
-    assert(doc.testoFonte && doc.testoMarkdown && doc.pagine === 235, 'Romano: testo IURIS di 235 pagine, solo testo');
+    assert(doc.testoFonte && doc.testoMarkdown && doc.pagine === 250, 'Romano: testo IURIS di 250 pagine, solo testo');
     // Filosofia A-L: un solo testo scritto da IURIS (Incampo alle pp. 1–100, Moro alle pp. 101–131, Cotta alle pp. 132–161),
     // al posto dei tre PDF degli appunti.
     assert.equal(lib.originaliMateria('filosofia-del-diritto').length, 1, 'Filosofia A-L: testo IURIS');

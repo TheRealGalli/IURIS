@@ -83,6 +83,20 @@ export async function giroDispositivi() {
     await tocca(p, (await p.locator('.quiz-top').count()) ? p.getByRole('button', { name: 'Esci', exact: true }) : p.getByRole('button', { name: 'Fine', exact: true }));
     await p.waitForFunction(() => !document.querySelector('.qcard'), null, { timeout: 5000 });
   };
+  /** «Togli dal programma» su una scheda inversa (con una prova di «Annulla», se richiesta), poi si chiude la sessione. */
+  const togli = async (p, materia, concetto, provaAnnulla = false) => {
+    await vaiA(p, `/allena?modo=inverse&c=${concetto}`);
+    const pulsante = p.locator('[data-togli]'), avviso = p.locator('.toast-azione');
+    await tocca(p, pulsante); await avviso.waitFor();
+    if (provaAnnulla) {
+      await tocca(p, avviso.getByRole('button', { name: 'Annulla', exact: true }));
+      await pulsante.waitFor();
+      assert.equal((await stato(p)).materie[materia].fuoriProgramma[`glossario-inversa-${concetto}`].fuori, false, '«Annulla» non ha rimesso la domanda');
+      await tocca(p, pulsante); await avviso.waitFor();
+    }
+    await tocca(p, p.getByRole('button', { name: 'Fine', exact: true }));
+    await p.waitForFunction(() => !document.querySelector('.qcard'), null, { timeout: 5000 });
+  };
   const scegliData = async (p, mesi, giorno) => {
     await vaiA(p, '/');
     await tocca(p, p.locator('.hero-main [data-scelta-data]'));
@@ -148,7 +162,7 @@ export async function giroDispositivi() {
   try {
     // ───── PC (Chromium) ─────
     const pc = await pagina(await avvia(chromium, 'Chromium'), { viewport: { width: 1366, height: 860 } }, 'PC');
-    let corso, materie, prima, seconda, dati = {}, datePc = {}, segnoPc, schede;
+    let corso, materie, prima, seconda, dati = {}, datePc = {}, segnoPc, schede, tolte = [];
     await passo('PC: corso scelto e materie del corso', async () => {
       // un corso diverso dal predefinito, se ce n'è uno selezionabile: deve arrivare sul telefono
       const scelta = pc.locator('.side select.corso-select');
@@ -175,12 +189,16 @@ export async function giroDispositivi() {
       seconda = materie.find((m) => m !== prima) ?? prima;
       schede = dati[prima].inverse.slice(0, 3);
       await rispondi(pc, schede[0], 3); await rispondi(pc, schede[1], 1);
+      // una domanda tolta dal programma (dopo un «Annulla» di prova) e una seconda, se la materia ne ha abbastanza
+      tolte = dati[prima].inverse.slice(3, 5);
+      for (const c of tolte) await togli(pc, prima, c, c === tolte[0]);
       datePc[prima] = await scegliData(pc, 2, 15);
       segnoPc = await segna(pc, 0);
       await mappaPersonale(pc, [segnoPc]);
       const s = (await stato(pc)).materie[prima];
       assert.equal(s.esame, datePc[prima]); assert.equal(segni(s).length, 1);
       assert(s.carte[`glossario-inversa-${schede[0]}`] && s.carte[`glossario-inversa-${schede[1]}`], 'le risposte non hanno creato le carte');
+      for (const c of tolte) assert.equal(s.fuoriProgramma?.[`glossario-inversa-${c}`]?.fuori, true, `domanda ${c} non tolta dal programma`);
     });
     let backupPc, statoPc;
     await passo('PC: backup completo scaricato', async () => {
@@ -217,6 +235,14 @@ export async function giroDispositivi() {
       await rispondi(tel, schede[2], 4);           // una carta nuova
       await rispondi(tel, schede[1], 3);           // e una già vista sul PC, ora saputa
       segnoTel = await segna(tel, 1);
+      if (tolte.length) {
+        // le tolte sul PC sono arrivate: in Progressi se ne rimette una
+        await vaiA(tel, '/progressi?tolte=1');
+        const sezione = tel.locator('[data-tolte]');
+        assert.match(await sezione.locator('h3').innerText(), new RegExp(`\\(${tolte.length}\\)`), 'Progressi non mostra le domande tolte sul PC');
+        await tocca(tel, sezione.locator('.tolte-voce').filter({ hasText: /./ }).last().getByRole('button', { name: /Rimetti/ }));
+        await tel.waitForFunction((n) => document.querySelectorAll('[data-tolte] .tolte-voce').length === n, tolte.length - 1, { timeout: 5000 });
+      }
       if (seconda !== prima) {
         await apriMateria(tel, seconda);
         if (dati[seconda].lezioni[1]) await studia(tel, dati[seconda].lezioni[1]);
@@ -241,6 +267,12 @@ export async function giroDispositivi() {
       assert.deepEqual(m1.carte[`glossario-inversa-${schede[0]}`], v1.carte[`glossario-inversa-${schede[0]}`], 'una carta non toccata sul telefono è cambiata');
       assert.equal(segni(m1).length, 2, 'i segni dei due dispositivi devono esserci entrambi');
       assert.equal(m1.esame, datePc[prima], 'data d\'esame del PC cambiata');
+      if (tolte.length) {
+        const scelte = Object.entries(m1.fuoriProgramma ?? {});
+        assert.equal(scelte.length, tolte.length, 'le scelte sul programma non sono arrivate');
+        assert.equal(scelte.filter(([, x]) => x.fuori).length, tolte.length - 1, 'la domanda rimessa sul telefono deve tornare nel programma');
+        assert.notDeepEqual(m1.fuoriProgramma, v1.fuoriProgramma, 'il «Rimetti» del telefono non ha aggiornato le scelte');
+      }
       if (seconda !== prima) {
         assert.equal(s.materie[seconda].esame, dateTel[seconda], 'data d\'esame scelta sul telefono non arrivata');
         for (const id of studiate(statoPc.materie[seconda])) assert(studiate(s.materie[seconda]).includes(id), `lezione di ${seconda} persa: ${id}`);

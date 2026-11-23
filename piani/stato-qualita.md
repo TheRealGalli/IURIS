@@ -1,5 +1,22 @@
 # Stato e qualità dei contenuti
 
+## Aggiornamento al 23 novembre 2026 (terzo giro: privato, età regia, pulizia dei glossari)
+
+| Materia | Unità / lezioni | Voci | Definizione mediana (parole) | Relazioni per voce | Collegamenti ogni 100 parole di sintesi | Approfondimenti | Domande (min per lezione) | Eventi | Sintesi: parole per pagina | Mediana per lezione |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Diritto romano | 16 / 103 | 590 | 69 | 2,49 | 2,37 | 58% | 1.644 (14) | 182 | 364 | 889 |
+| Filosofia A-L | 14 / 63 | 474 | 64 | 2,08 | 1,98 | 56% | 1.026 (14) | 65 | 382 | 982 |
+| Filosofia M-Z | 16 / 58 | 373 | 96 | 2,16 | 1,84 | 68% | 1.090 (16) | 93 | 420 | 960 |
+| Filosofia SSG | 20 / 77 | 402 | 85 | 2,06 | 2,07 | 56% | 1.367 (13 solo in u17) | 74 | 324 | 892 |
+| Diritto costituzionale | 28 / 116 | 706 | 98 | 2,33 | 2,51 | 60% | 2.567 (14) | 245 | 360 | 790 |
+| Diritto privato | 27 / 98 | 523 | 114 | 2,00 | 1,75 | 52% | 1.733 (16) | 202 | **459 (erano 380)** | **1.040 (era 896)** |
+
+Nessuna definizione sotto le 40 parole in nessuna materia. Originali: 6 testi, 1.269 pagine, 512 sezioni. Domande
+verificate dai controlli automatici: 13.490. Dettagli nell'ultima sezione di
+[`consegne-prossimi-passi.md`](consegne-prossimi-passi.md). Collaudo fatto con il Chrome di sistema (WebKit non provato).
+
+---
+
 ## Aggiornamento al 17 novembre 2026 (revisione generale)
 
 Rilettura integrale dei sei Originali e approfondimento delle unità di Filosofia SSG e Filosofia M-Z, che erano le

@@ -144,6 +144,10 @@ export function validaProgresso(v: unknown, dove: string): Progresso {
   opzionale(p, 'esame', giorno, dove); opzionale(p, 'ultimaLezione', testo, dove);
   opzionale(p, 'versioneContenuto', positivo, dove);
   if (p.originali !== undefined) mappa(p.originali, `${dove}.originali`, lettura);
+  // Domande tolte dal programma (campo nato a novembre 2026: i backup precedenti non lo hanno).
+  if (p.fuoriProgramma !== undefined) mappa(p.fuoriProgramma, `${dove}.fuoriProgramma`, (v, d) => {
+    const s = oggetto(v, d); booleano(s.fuori, `${d}.fuori`); data(s.quando, `${d}.quando`);
+  });
   return p as unknown as Progresso;
 }
 

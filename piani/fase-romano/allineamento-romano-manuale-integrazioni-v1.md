@@ -1,12 +1,12 @@
 # Allineamento romano-manuale-integrazioni-v1 → romano-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs romano-manuale-integrazioni-v1 romano-iuris-v1 --stesse-lezioni` (2026-11-17).
+Generato da `node scripts/allinea-originali.mjs romano-manuale-integrazioni-v1 romano-iuris-v1 --stesse-lezioni` (2026-11-23).
 Documento vecchio: storia git, commit 8b74d70. Modo: per lezione (stessi id di lezione). Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 108 / 561 |
-| Blocchi / frasi nuove | 3180 / 5956 |
+| Blocchi / frasi nuove | 3375 / 6424 |
 | Frasi vecchie con almeno 3 parole piene | 431 |
 | … con corrispondenza sicura (≥ 40) | 410 (95,1%) |
 | … pesate per parole piene | 95,1% |

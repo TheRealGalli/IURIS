@@ -21,6 +21,8 @@ const MINIMO_STRESS = { 'romano-iuris-v1': 285, 'filosofia-al-iuris-v1': 178 };
 for (const id of Object.keys(MINIMO_STRESS)) assert(campione.documenti[id]?.length && campione.stress?.[id]?.length, `${id}: segni di prova mancanti in fixtures/segni-campione.json`);
 // Privato: il testo IURIS (privato-iuris-v1) ha sostituito la dispensa, che non aveva segni di prova; campione generato
 // sul testo nuovo con le regole di genera-segni-campione.mjs (12 novembre 2026, 3.345 segni), senza backup di stress.
+// 23 novembre 2026: campione di privato rigenerato (3.371 segni) dopo le correzioni di fatto e l'ampliamento delle
+// pp. 208–210; sul campione precedente 4 segni su 3.341 cadevano su frasi corrette apposta (pp. 50, 89, 97).
 const SOLO_CAMPIONE = ['privato-iuris-v1'];
 for (const id of SOLO_CAMPIONE) assert(campione.documenti[id]?.length >= 3000, `${id}: segni di prova mancanti in fixtures/segni-campione.json`);
 const pag = (s) => s.ancoreTesto?.length ? s.ancoreTesto.map((a) => Number(/^p(\d+)-/.exec(a.blocco)?.[1] ?? s.pagina)) : [s.pagina];

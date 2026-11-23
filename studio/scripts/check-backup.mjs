@@ -20,7 +20,7 @@ class MemoryStorage {
 const original = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
 const storage = new MemoryStorage();
 Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: storage });
-let server, store, srs, originali;
+let server, store, srs, originali, migrazione;
 const start = async () => {
   await server?.close();
   server = await createServer({ root: fileURLToPath(new URL('../', import.meta.url)), configFile: false, logLevel: 'error',
@@ -28,10 +28,11 @@ const start = async () => {
   store = await server.ssrLoadModule('/src/lib/store.ts');
   srs = await server.ssrLoadModule('/src/lib/srs.ts');
   originali = await server.ssrLoadModule('/src/lib/originali.ts');
+  migrazione = await server.ssrLoadModule('/src/lib/migrazione.ts');
 };
 const fresh = async () => { storage.values.clear(); storage.writes = 0; storage.failAt = Infinity; storage.failAlways = false; storage.quota = Infinity; await start(); };
 const progress = (slug) => JSON.parse(store.esporta(slug)).progresso;
-const empty = () => ({ versione: 1, lezioni: {}, carte: {}, esiti: {}, giorni: {}, nuovePerGiorno: 35 });
+const empty = () => ({ versione: 1, lezioni: {}, carte: {}, esiti: {}, giorni: {}, nuovePerGiorno: 50 });
 const full = (materie = { romano: empty() }) => ({ formato: 'iuris-backup', versione: 1, esportato: '2026-11-07T10:00:00Z', materie,
   preferenze: { tema: 'scuro', materia: Object.keys(materie)[0] ?? 'romano', voce: true }, sessioni: {}, altriDati: {} });
 const disk = () => [...storage.values].sort(([a], [b]) => a.localeCompare(b));
@@ -232,6 +233,47 @@ try {
     assert.throws(() => store.importaTutto(JSON.stringify(b)), /duplicati/);
     azione.altri.pop(); azione.tipo = 'aggiungi';
     assert.throws(() => store.importaTutto(JSON.stringify(b)));
+  });
+  await check('Domande tolte dal programma: viaggiano nel backup totale e di una materia, e i backup vecchi restano validi', async () => {
+    await fresh();
+    srs.registraRisposta('diritto-romano', 'q-tolta', srs.Rating.Good, new Date('2026-11-07T10:00:00Z'));
+    store.togliDalProgramma('diritto-romano', 'q-tolta', new Date('2026-11-08T10:00:00Z'));
+    store.togliDalProgramma('diritto-romano', 'glossario-inversa-x', new Date('2026-11-08T11:00:00Z'));
+    store.rimettiNelProgramma('diritto-romano', ['glossario-inversa-x'], new Date('2026-11-09T10:00:00Z'));
+    const scelte = progress('diritto-romano').fuoriProgramma;
+    assert.deepEqual(scelte, { 'q-tolta': { fuori: true, quando: '2026-11-08T10:00:00.000Z' }, 'glossario-inversa-x': { fuori: false, quando: '2026-11-09T10:00:00.000Z' } });
+    assert.deepEqual(store.domandeTolte(progress('diritto-romano')), ['q-tolta']);
+    assert(progress('diritto-romano').carte['q-tolta'], 'togliere non cancella la carta');
+    const totale = store.esportaTutto(), una = store.esporta('diritto-romano');
+    await fresh(); store.importaTutto(totale);
+    assert.deepEqual(progress('diritto-romano').fuoriProgramma, scelte);
+    await fresh(); store.importaTutto(una);
+    assert.deepEqual(progress('diritto-romano').fuoriProgramma, scelte);
+    // un backup di prima (senza il campo) si carica e non crea scelte
+    await fresh(); store.importaTutto(JSON.stringify(full()));
+    assert.equal(progress('romano').fuoriProgramma, undefined);
+    assert.equal(JSON.parse(store.esportaTutto()).materie.romano.fuoriProgramma, undefined);
+    // forme sbagliate rifiutate, senza scritture
+    const valid = JSON.parse(totale);
+    for (const guasta of [{ fuori: 'sì', quando: '2026-11-08T10:00:00Z' }, { fuori: true }, { fuori: true, quando: 'ieri' }, true]) {
+      const b = structuredClone(valid); b.materie['diritto-romano'].fuoriProgramma['q-tolta'] = guasta;
+      const writes = storage.writes;
+      assert.throws(() => store.ispezionaBackup(JSON.stringify(b)), /fuoriProgramma/); assert.equal(storage.writes, writes);
+    }
+  });
+  await check('Tra due dispositivi le scelte si sommano e vince la più recente', async () => {
+    const pc = { ...empty(), fuoriProgramma: {
+      a: { fuori: true, quando: '2026-11-08T10:00:00Z' }, b: { fuori: true, quando: '2026-11-08T10:00:00Z' }, c: { fuori: false, quando: '2026-11-10T10:00:00Z' } } };
+    const tel = { ...empty(), fuoriProgramma: {
+      b: { fuori: false, quando: '2026-11-09T10:00:00Z' }, c: { fuori: true, quando: '2026-11-09T10:00:00Z' }, d: { fuori: true, quando: '2026-11-09T10:00:00Z' } } };
+    const atteso = { a: pc.fuoriProgramma.a, b: tel.fuoriProgramma.b, c: pc.fuoriProgramma.c, d: tel.fuoriProgramma.d };
+    assert.deepEqual(migrazione.fondi(pc, tel).fuoriProgramma, atteso);
+    assert.deepEqual(migrazione.fondi(tel, pc).fuoriProgramma, atteso, 'l\'ordine dei dispositivi non conta');
+    assert.deepEqual(migrazione.fondi(migrazione.fondi(pc, tel), tel).fuoriProgramma, atteso, 'fondere due volte non cambia');
+    assert.equal(migrazione.fondi(empty(), empty()).fuoriProgramma, undefined);
+    // una tabella di migrazione rinomina anche le scelte
+    const rinominato = migrazione.rinomina(pc, { lezioni: 'uguali', domande: { a: 'a2', b: null } });
+    assert.deepEqual(Object.keys(rinominato.fuoriProgramma).sort(), ['a2', 'c']);
   });
   console.log(`Backup verificato: ${checks} scenari su tutte le materie, sessioni, Originali, preferenze, validazione e rollback.`);
   // Giro completo nel browser, sull'app costruita: PC → backup → telefono → si continua a studiare → backup → PC.

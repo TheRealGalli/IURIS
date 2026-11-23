@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useCorso } from '../lib/data';
 import { renderMd } from '../lib/md';
 import { href } from '../lib/router';
-import { ETICHETTA_STATO, padronanza, statoLezione } from '../lib/srs';
+import { ETICHETTA_STATO, nelProgramma, padronanza, statoLezione } from '../lib/srs';
 import { aggiungiTempo, apriLezione, DOMANDE_VERIFICA_INIZIALE, segnaStudiata, useProgresso } from '../lib/store';
 import { useConceptPop } from '../components/ConceptPop';
 import { collegaArticoliHtml, DOCUMENTI_LETTURA, linkTesto } from '../lib/letture-client';
@@ -54,7 +54,8 @@ export default function LezioneView({ id }: { id: string }) {
   const next = idx.lezioni[i + 1];
   const studiata = !!p.lezioni[l.id]?.studiata;
   const st = statoLezione(idx, p, l);
-  const qs = idx.domandePerLezione.get(l.id) ?? [];
+  // Le domande tolte dal programma di studio non si contano e non entrano nella verifica iniziale.
+  const qs = nelProgramma(p, idx.domandePerLezione.get(l.id) ?? []);
   const m = padronanza(p, qs);
   const concetti = l.concetti.map((c) => idx.concettoById.get(c)).filter(Boolean);
   // Rimando dalla sintesi al testo esteso revisionato della stessa lezione, quando esiste.
