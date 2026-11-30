@@ -1,6 +1,11 @@
 // Pubblica gli estratti Markdown e le revisioni puntuali; nessun PDF viene modificato.
 // Le sezioni revisionate ricevono, in quest'ordine: correzioni di revisioni.json, regole
 // editoriali conservative (formattazione, mai parole nuove), collegamenti al glossario.
+import { setFlagsFromString } from 'node:v8';
+// Con sette materie le etichette del glossario sono migliaia di espressioni regolari: compilate in codice nativo
+// esauriscono lo spazio che V8 riserva a quel codice («Allocation failed», anche con memoria libera). Interpretate
+// bastano e il tempo resta lo stesso.
+setFlagsFromString('--no-regexp-tier-up');
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
