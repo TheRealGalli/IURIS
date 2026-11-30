@@ -31,7 +31,6 @@ export interface MateriaInArrivo { nome: string; colore: string; docente?: strin
 // Docenti, CFU e semestri: catalogo UniBa 2026/27 consultato l'8 novembre 2026 (vedi piani/potenziamento.md).
 // Colori distinti tra loro e da quelli delle materie vere (blu, rosso, verde).
 const IST_ROMANO = { nome: 'Istituzioni di diritto romano', colore: '#a8456f', cfu: 9, semestre: 'II' } as const;
-const STORIA_ITALIANO = { nome: 'Storia del diritto italiano', colore: '#6b5b95', docente: 'Francesco Mastroberti', semestre: 'II' } as const;
 
 /** Docente della materia nel corso, se noto. */
 export const docenteDi = (c: CorsoDiStudio, slug: string) => c.docenti?.[slug];
@@ -46,15 +45,15 @@ export const CORSI: CorsoDiStudio[] = [
     laurea: 'Giurisprudenza (magistrale a ciclo unico, LMG/01)',
     anno: 1,
     classe: 'cognomi A-L',
-    materie: ['filosofia-del-diritto', 'diritto-romano', 'diritto-costituzionale', 'diritto-privato'],
-    docenti: { 'filosofia-del-diritto': 'Antonio Incampo', 'diritto-romano': 'S.R. Alessandrì', 'diritto-costituzionale': 'A. Torre', 'diritto-privato': 'Michele Lobuono' },
+    materie: ['filosofia-del-diritto', 'diritto-romano', 'diritto-costituzionale', 'diritto-privato', 'storia-del-diritto-italiano'],
+    docenti: { 'filosofia-del-diritto': 'Antonio Incampo', 'diritto-romano': 'S.R. Alessandrì', 'diritto-costituzionale': 'A. Torre', 'diritto-privato': 'Michele Lobuono', 'storia-del-diritto-italiano': 'Francesco Mastroberti' },
     inArrivo: [
       { ...IST_ROMANO, docente: 'Andrea Lovato' },
-      { ...STORIA_ITALIANO, cfu: 10 },
     ],
   },
   // M-Z: filosofia propria (Barberis + Schauer); Diritto costituzionale (impianto Martines, una sola materia per le tre
-  // classi), Diritto romano e Diritto privato sono comuni alle tre classi.
+  // classi), Diritto romano, Diritto privato e Storia del diritto italiano (Mastroberti; 10 CFU a LMG, 9 a SSG) sono comuni
+  // alle tre classi.
   {
     id: 'uniba-lmg-1-mz',
     breve: 'LMG · I anno · M-Z',
@@ -64,12 +63,11 @@ export const CORSI: CorsoDiStudio[] = [
     laurea: 'Giurisprudenza (magistrale a ciclo unico, LMG/01)',
     anno: 1,
     classe: 'cognomi M-Z',
-    materie: ['filosofia-del-diritto-mz', 'diritto-romano', 'diritto-costituzionale', 'diritto-privato'],
-    docenti: { 'filosofia-del-diritto-mz': 'M. Mangini', 'diritto-romano': 'Pia Starace', 'diritto-costituzionale': 'R.G. Rodio', 'diritto-privato': 'Mauro Pennasilico' },
+    materie: ['filosofia-del-diritto-mz', 'diritto-romano', 'diritto-costituzionale', 'diritto-privato', 'storia-del-diritto-italiano'],
+    docenti: { 'filosofia-del-diritto-mz': 'M. Mangini', 'diritto-romano': 'Pia Starace', 'diritto-costituzionale': 'R.G. Rodio', 'diritto-privato': 'Mauro Pennasilico', 'storia-del-diritto-italiano': 'Francesco Mastroberti' },
     inArrivo: [
       // Catalogo: Piacente; elenco docenti UniBa: Gonzalez Roldan. Da verificare.
       { ...IST_ROMANO, docente: 'Daniele Vittorio Piacente' },
-      { ...STORIA_ITALIANO, cfu: 10 },
     ],
   },
   {
@@ -82,11 +80,10 @@ export const CORSI: CorsoDiStudio[] = [
     // Filosofia del diritto ha un programma proprio (lezioni di Siniscalchi e Incampo); Diritto romano usa gli stessi appunti di LMG,
     // quindi la stessa materia e gli stessi progressi.
     // Diritto costituzionale: una sola materia per le tre classi (impianto Martines, stessi progressi).
-    materie: ['filosofia-del-diritto-ssg', 'diritto-romano', 'diritto-costituzionale', 'diritto-privato'],
+    materie: ['filosofia-del-diritto-ssg', 'diritto-romano', 'diritto-costituzionale', 'diritto-privato', 'storia-del-diritto-italiano'],
     // Romano: a SSG insegna Starace (Bretone ed. 2024, senza i capp. I e XII); gli appunti sono quelli di A-L.
-    docenti: { 'filosofia-del-diritto-ssg': 'Guglielmo Siniscalchi', 'diritto-romano': 'Pia Starace', 'diritto-costituzionale': 'Andrea Bonomi', 'diritto-privato': 'Michele Lobuono' },
+    docenti: { 'filosofia-del-diritto-ssg': 'Guglielmo Siniscalchi', 'diritto-romano': 'Pia Starace', 'diritto-costituzionale': 'Andrea Bonomi', 'diritto-privato': 'Michele Lobuono', 'storia-del-diritto-italiano': 'Francesco Mastroberti' },
     inArrivo: [
-      { ...STORIA_ITALIANO, cfu: 9 },
       // Catalogo: Lopez; elenco docenti UniBa: Buonamassa. Da verificare.
       { nome: 'Abilità informatiche per giuristi', colore: '#2f7f86', docente: 'Ugo Lopez', cfu: 3, semestre: 'I' },
       { nome: 'Lingua inglese', colore: '#5c6b7a', docente: 'Paola Francesca Rizzi', cfu: 6, semestre: 'II' },

@@ -29,6 +29,7 @@ fase, finché la «Definizione di fatto» in fondo è vera per ogni materia. Sta
 | Diritto privato | ✔ (Lobuono) | ✔ (Pennasilico) | ✔ (Lobuono) | `Diritto Privato` (**comune**) |
 | Diritto costituzionale | Torre (manuale a scelta) | Martines (Rodio) | Martines (Bonomi) | `Diritto Costituzionale` (**una sola materia, comune** dal 12 novembre 2026: vedi `piani/costituzionale-unica.md`) |
 | Filosofia del diritto | Incampo/Moro/Cotta | **Barberis + Schauer** (Mangini) | Siniscalchi + Incampo | `Filosofia del Diritto` · **`Filosofia del Diritto MZ`** (nuova) · `Filosofia del Diritto SSG` |
+| Storia del diritto italiano | ✔ (Mastroberti) | ✔ (Mastroberti) | ✔ (Mastroberti, 9 CFU) | `Storia del Diritto Italiano` (**una sola materia, comune** dal 30 novembre 2026: vedi `piani/storia-diritto-italiano.md`) |
 
 Docenti come in `studio/src/data/corsi.ts`; Carlo ha indicato che Martines vale per M-Z **e** SSG: una sola materia
 (slug `diritto-costituzionale-martines`, nome mostrato «Diritto costituzionale») usata da entrambe le classi, come Romano.
@@ -219,7 +220,10 @@ IURIS/
   @rollup/rollup-darwin-x64»). Se l'errore nomina l'altra architettura, `node_modules` è stato reinstallato con
   l'altro node: usa quello. In un worktree `studio/node_modules` non c'è: basta un collegamento a quello del
   checkout principale (`ln -s /Users/carlogalli/Desktop/IURIS/studio/node_modules studio/node_modules`, da non committare).
-- **Python**: usa `python3` (pypdf è installato nei pacchetti utente; con `python3 -I` non si vede).
+  I controlli con il browser (`check-backup`, `check:responsive`, `check:mappa`, `check:navigazione`) richiedono i
+  browser di Playwright: se mancano, `npx playwright install chromium webkit`.
+- **Python**: usa `/usr/bin/python3` (pypdf è installato nei suoi pacchetti utente; con `python3 -I` e con i python di
+  Homebrew o di `/usr/local/bin` non si vede).
 - Mancano `pdftotext`, `pdftoppm`, `tesseract`. Per leggere un PDF: pypdf. Per un PDF senza testo leggibile
   c'è un piccolo OCR con il framework Vision di macOS: vedi `piani/strumenti/ocr.m` (compila con `clang`).
 - `swiftc` è rotto (module map duplicata degli strumenti da riga di comando): usa Objective-C con `clang`.

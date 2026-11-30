@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Mappa personale nel browser (dist/): ~300 segni di prova per ognuno dei sei testi IURIS, Chromium e WebKit,
+ * Mappa personale nel browser (dist/): ~300 segni di prova per ognuno dei sette testi IURIS, Chromium e WebKit,
  * PC 1366×860, iPad Pro 11 e iPhone 16, tema chiaro e scuro.
  *
  * Controlla il layout a fasce: le schede della stessa sezione stanno sulla stessa riga (a capo dopo 3–4), titoli
@@ -39,7 +39,7 @@ const server = http.createServer((req, res) => {
 await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const BASE = `http://127.0.0.1:${server.address().port}/`;
 
-const CORSO = { 'diritto-romano': 'uniba-lmg-1-al', 'diritto-privato': 'uniba-lmg-1-al', 'diritto-costituzionale': 'uniba-lmg-1-al', 'filosofia-del-diritto': 'uniba-lmg-1-al', 'filosofia-del-diritto-mz': 'uniba-lmg-1-mz', 'filosofia-del-diritto-ssg': 'uniba-ssg-1' };
+const CORSO = { 'diritto-romano': 'uniba-lmg-1-al', 'diritto-privato': 'uniba-lmg-1-al', 'diritto-costituzionale': 'uniba-lmg-1-al', 'filosofia-del-diritto': 'uniba-lmg-1-al', 'filosofia-del-diritto-mz': 'uniba-lmg-1-mz', 'filosofia-del-diritto-ssg': 'uniba-ssg-1', 'storia-del-diritto-italiano': 'uniba-lmg-1-al' };
 const CONFIG = [
   { id: 'pc-chromium', motore: chromium, opz: { viewport: { width: 1366, height: 860 } }, pc: true },
   { id: 'pc-webkit', motore: webkit, opz: { viewport: { width: 1366, height: 860 } }, pc: true },
@@ -49,7 +49,7 @@ const CONFIG = [
 
 const tutti = await segniMappa();
 const documenti = Object.entries(tutti).filter(([, d]) => !process.env.MATERIE || process.env.MATERIE.split(',').includes(d.materia));
-assert.equal(Object.keys(tutti).length, 6, 'sei testi IURIS con segni di prova');
+assert.equal(Object.keys(tutti).length, 7, 'sette testi IURIS con segni di prova');
 for (const [id, d] of Object.entries(tutti)) assert(d.segni.length >= 280, `${id}: segni di prova ${d.segni.length}`);
 
 // Caso denso: 300 segni, ogni frase delle tre lezioni più lunghe di Romano (circa 100 parti segnate per lezione).

@@ -107,6 +107,9 @@ try {
     // riassunti; nessun PDF (quelli di partenza portano i dati di chi li ha scaricati).
     assert.equal(lib.originaliMateria('filosofia-del-diritto-mz').length, 1, 'Filosofia M-Z: testo IURIS');
     assert(lib.originaliMateria('filosofia-del-diritto-mz').every((d) => d.id === 'filosofia-mz-iuris-v1' && !d.file && d.testoFonte && d.testoMarkdown && d.pagine === 132), 'Filosofia M-Z: testo IURIS di 132 pagine, solo testo, nessun PDF');
+    // Storia del diritto italiano (comune alle tre classi): un solo testo scritto da IURIS, parte generale alle pp. 1–126 e parte speciale sul Regno di Napoli alle pp. 127–171.
+    assert.equal(lib.originaliMateria('storia-del-diritto-italiano').length, 1, 'Storia del diritto italiano: testo IURIS');
+    assert(lib.originaliMateria('storia-del-diritto-italiano').every((d) => d.id === 'storia-italiano-iuris-v1' && !d.file && d.testoFonte && d.testoMarkdown && d.pagine === 171), 'Storia del diritto italiano: testo IURIS di 171 pagine, solo testo, nessun PDF');
     assert.equal(lib.paginaValida(-3, doc.pagine), 1);
     assert.equal(lib.paginaValida(99999, doc.pagine), doc.pagine);
     assert.equal(lib.paginaValida(NaN, doc.pagine), 1);

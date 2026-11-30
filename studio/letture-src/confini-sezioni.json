@@ -1,5 +1,5 @@
 {
-  "_nota": "Blocchi iniziali di una sezione che continuano l'argomento della precedente (riportati in coda a quella) e, in «avanti», blocchi finali che aprono l'argomento della successiva. node scripts/sposta-blocchi.mjs --scrivi, dopo sezioni-letture.mjs. «verificati»: inizi giusti che il controllo segnalerebbe (paragrafi numerati del manuale). Testo IURIS di costituzionale (testoFonte e testoMarkdown nel catalogo): un blocco per capoverso, titolo o tabella; ogni sezione comincia dal titolo «###» con cui si apre la sua lezione. Testo IURIS di Filosofia M-Z (filosofia-mz-iuris-v1: Barberis alle pp. 1–56, Schauer alle pp. 57–132): ogni sezione comincia dal titolo «##» o «###» con cui si apre la sua lezione; la p. 57 («Parte seconda») apre la sezione u10-l1. Testo IURIS di Romano (romano-iuris-v1, stessa impostazione di costituzionale): ogni sezione comincia dal titolo «###» con cui si apre la sua lezione; le unità 14 e 15 (capitoli XI e XII, che gli appunti non svolgono) stanno alle pp. 224–235; la p. 170 rimanda a quelle pagine e resta, con le pp. 171–175 vuote, in coda alla sezione u10-l3. Testo IURIS di Filosofia SSG (filosofia-ssg-iuris-v1: lezioni del corso alle pp. 1–192, Incampo alle pp. 193–221): ogni sezione comincia dal titolo «##» o «###» con cui si apre la sua lezione; la p. 193 («Parte seconda») apre la sezione u18-l1. Testo IURIS di Filosofia A-L (filosofia-al-iuris-v1: Incampo alle pp. 1–100, Moro alle pp. 101–131, Cotta alle pp. 132–161): ogni sezione comincia dal titolo «##» o «###» con cui si apre la sua lezione; la p. 101 («Parte seconda») apre la sezione u09-l1 e la p. 132 («Parte terza») la u12-l1.",
+  "_nota": "Blocchi iniziali di una sezione che continuano l'argomento della precedente (riportati in coda a quella) e, in «avanti», blocchi finali che aprono l'argomento della successiva. node scripts/sposta-blocchi.mjs --scrivi, dopo sezioni-letture.mjs. «verificati»: inizi giusti che il controllo segnalerebbe (paragrafi numerati del manuale). Testo IURIS di costituzionale (testoFonte e testoMarkdown nel catalogo): un blocco per capoverso, titolo o tabella; ogni sezione comincia dal titolo «###» con cui si apre la sua lezione. Testo IURIS di Filosofia M-Z (filosofia-mz-iuris-v1: Barberis alle pp. 1–56, Schauer alle pp. 57–132): ogni sezione comincia dal titolo «##» o «###» con cui si apre la sua lezione; la p. 57 («Parte seconda») apre la sezione u10-l1. Testo IURIS di Romano (romano-iuris-v1, stessa impostazione di costituzionale): ogni sezione comincia dal titolo «###» con cui si apre la sua lezione; le unità 14 e 15 (capitoli XI e XII, che gli appunti non svolgono) stanno alle pp. 224–235; la p. 170 rimanda a quelle pagine e resta, con le pp. 171–175 vuote, in coda alla sezione u10-l3. Testo IURIS di Filosofia SSG (filosofia-ssg-iuris-v1: lezioni del corso alle pp. 1–192, Incampo alle pp. 193–221): ogni sezione comincia dal titolo «##» o «###» con cui si apre la sua lezione; la p. 193 («Parte seconda») apre la sezione u18-l1. Testo IURIS di Filosofia A-L (filosofia-al-iuris-v1: Incampo alle pp. 1–100, Moro alle pp. 101–131, Cotta alle pp. 132–161): ogni sezione comincia dal titolo «##» o «###» con cui si apre la sua lezione; la p. 101 («Parte seconda») apre la sezione u09-l1 e la p. 132 («Parte terza») la u12-l1. Testo IURIS di Storia del diritto italiano (storia-italiano-iuris-v1: parte generale alle pp. 1–126, parte speciale sul Regno di Napoli alle pp. 127–171): ogni sezione comincia dal titolo «##» o «###» con cui si apre la sua lezione.",
   "romano-iuris-v1": {
     "u01-l3": [
       "p005-b001"
@@ -2339,6 +2339,45 @@
     ],
     "u14-l4": [
       "p158-b001"
+    ]
+  },
+  "storia-italiano-iuris-v1": {
+    "u11-l3": [
+      "p067-b001",
+      "p067-b002",
+      "p067-b003"
+    ],
+    "u19-l4": [
+      "p117-b001"
+    ],
+    "u23-l4": [
+      "p134-b001"
+    ],
+    "u24-l2": [
+      "p140-b001"
+    ],
+    "u25-l2": [
+      "p147-b001",
+      "p147-b002"
+    ],
+    "u09-l1": [
+      "p049-b001"
+    ],
+    "u13-l4": [
+      "p082-b001"
+    ],
+    "u23-l3": [
+      "p132-b001"
+    ],
+    "u25-l1": [
+      "p144-b001",
+      "p144-b002",
+      "p144-b003",
+      "p144-b004"
+    ],
+    "u27-l1": [
+      "p149-b001",
+      "p149-b002"
     ]
   }
 }
