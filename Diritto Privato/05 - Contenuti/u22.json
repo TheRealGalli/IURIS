@@ -817,7 +817,7 @@
       "anno": 1965,
       "data": "26 maggio 1965",
       "titolo": "Prelazione agraria",
-      "descrizione": "La legge 590/1965 (art. 8) dà al coltivatore diretto che coltiva il fondo da almeno due anni la prelazione se il fondo viene venduto.",
+      "descrizione": "La legge 590/1965 (art. 8) dà al coltivatore diretto che coltiva il fondo da almeno due anni la prelazione se il fondo viene venduto. La legge 817/1971 la estende al coltivatore diretto proprietario di terreni confinanti, se sul fondo non vi sono affittuari.",
       "tipo": "legge",
       "concetti": [
         "prelazione-agraria",
@@ -830,6 +830,7 @@
     },
     {
       "id": "ev-prelazione-confinante-1971",
+      "doppioneDi": "ev-prelazione-agraria-1965",
       "anno": 1971,
       "data": "14 agosto 1971",
       "titolo": "Prelazione del proprietario confinante",
@@ -861,6 +862,7 @@
     },
     {
       "id": "ev-ruolo-mediatori-1989",
+      "minore": true,
       "anno": 1989,
       "data": "3 febbraio 1989",
       "titolo": "Ruolo dei mediatori",
@@ -937,6 +939,7 @@
     },
     {
       "id": "ev-soppressione-ruolo-mediatori",
+      "minore": true,
       "anno": 2010,
       "data": "26 marzo 2010",
       "titolo": "Soppressione del ruolo dei mediatori",
@@ -982,6 +985,7 @@
     },
     {
       "id": "ev-libretti-al-portatore",
+      "minore": true,
       "anno": 2018,
       "data": "31 dicembre 2018",
       "titolo": "Fine dei libretti al portatore",

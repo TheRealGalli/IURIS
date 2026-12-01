@@ -171,6 +171,8 @@ export function validateUnit(u, fileName, canon = canonicalIds()) {
     if (!TIPI_EVENTO.has(ev.tipo)) E(`${w}: tipo "${ev.tipo}" non valido`);
     for (const id of ev.concetti || []) ref(id, w);
     if (ev.pagine) inUnit(ev.pagine, w);
+    if (ev.minore != null && ev.minore !== true) E(`${w}: "minore" può essere solo true`);
+    if (ev.doppioneDi != null && (typeof ev.doppioneDi !== 'string' || !ev.doppioneDi.startsWith('ev-') || ev.doppioneDi === ev.id)) E(`${w}: "doppioneDi" deve essere l'id di un altro evento`);
   }
 
   // Mappa

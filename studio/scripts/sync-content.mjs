@@ -100,6 +100,8 @@ function buildCorso(materiaDir, materiaSlug, nomeCartella) {
   const concetti = new Map();
   const relazioni = new Map();
   const eventi = new Map();
+  // eventi fuori dalla linea del tempo: `minore: true` (data di contorno) e `doppioneDi` (stesso fatto di un altro evento)
+  const fuoriCronologia = new Set(), doppioni = [];
   const domande = [];
   const referenced = new Map(); // id → luoghi
 
@@ -151,6 +153,8 @@ function buildCorso(materiaDir, materiaSlug, nomeCartella) {
       if (!relazioni.has(k)) relazioni.set(k, { ...r, unita: u.id });
     }
     for (const ev of u.eventi) {
+      if (ev.minore) fuoriCronologia.add(ev.id);
+      if (ev.doppioneDi) { fuoriCronologia.add(ev.id); doppioni.push(ev); }
       const prev = eventi.get(ev.id);
       if (!prev) eventi.set(ev.id, { ...ev, unita: u.id, fonteNome });
       else prev.concetti = [...new Set([...(prev.concetti ?? []), ...(ev.concetti ?? [])])];
@@ -239,6 +243,13 @@ function buildCorso(materiaDir, materiaSlug, nomeCartella) {
     walk(u.mappa);
   }
   for (const r of relazioni.values()) { addRef(r.da); addRef(r.a); }
+  // i doppioni portano le loro voci all'evento che resta; poi doppioni e date minori escono dalla cronologia
+  for (const d of doppioni) {
+    const resta = eventi.get(d.doppioneDi);
+    if (!resta || fuoriCronologia.has(d.doppioneDi)) { console.warn(`[sync] ${nomeCartella}: ${d.id} è doppione di ${d.doppioneDi}, che non è in cronologia`); fuoriCronologia.delete(d.id); continue; }
+    resta.concetti = [...new Set([...(resta.concetti ?? []), ...(d.concetti ?? [])])];
+  }
+  for (const id of fuoriCronologia) eventi.delete(id);
   for (const e of eventi.values()) (e.concetti || []).forEach(addRef);
   for (const q of domande) (q.concetti || []).forEach(addRef);
   const mancanti = [...tutti].filter((id) => !concetti.has(id)).sort();

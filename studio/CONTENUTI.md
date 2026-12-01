@@ -200,6 +200,10 @@ Gli id possono riferirsi a concetti di altre unità (presi dagli ID CANONICI).
 
 Per i secoli usa l'anno centrale o d'inizio e `approssimato: true` (es. "IV–III sec. a.C." → `anno: -400, annoFine: -201`).
 Le grandi età (Repubblica alta, Principato…) sono eventi di tipo `periodo` con `anno` e `annoFine`: diventano le fasce della cronologia.
+Eventi fuori dalla linea del tempo (restano nel file, non si cancellano): `"minore": true` per una data di contorno che
+non serve all'esame; `"doppioneDi": "ev-…"` per lo stesso fatto già raccontato da un altro evento (le sue voci passano
+a quello). Il sync non li pubblica: niente pallino e niente scheda «Quando…?». Se lo stesso id è in più unità, il campo
+va su tutte le copie.
 Id degli eventi: `ev-` + id del concetto principale quando c'è (`ev-lex-aebutia`, `ev-xii-tavole`), così le unità non creano doppioni.
 
 ### NodoMappa — mappa mentale dell'unità (albero)

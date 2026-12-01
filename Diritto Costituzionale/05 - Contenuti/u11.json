@@ -3225,54 +3225,54 @@
    "tipo": "aperta",
    "livello": "avanzato",
    "domanda": "Descriva il procedimento di formazione della legge ordinaria.",
-   "traccia": "La funzione legislativa è esercitata collettivamente dalle due Camere: serve lo stesso testo, approvato da entrambe.\n\n**Iniziativa** (Governo, ogni parlamentare, 50.000 elettori, Consigli regionali, CNEL). Il progetto, redatto in articoli, è presentato a una delle due Camere (art. 71).\n\n**Esame in commissione** (Commissione permanente competente). In sede referente la commissione prepara il testo per l'aula. In sede redigente l'aula vota solo gli articoli e il testo finale senza emendarli. In sede deliberante la commissione approva essa stessa la legge. Leggi costituzionali ed elettorali, di delega, di ratifica dei trattati, di bilancio: è obbligatoria la procedura normale in aula (riserva di assemblea). Lo chiedono il Governo, un decimo della Camera o un quinto della commissione: il progetto torna in aula.\n\n**Approvazione della prima Camera** (Assemblea). Discussione generale, voto articolo per articolo, votazione finale (art. 72).\n\n**Approvazione dell'altra Camera** (Assemblea). L'altra Camera ripete il procedimento. Approva lo stesso testo: la legge è perfetta. Modifica il testo: si torna alla prima Camera, solo sulle parti modificate (navetta).\n\n**Promulgazione** (Presidente della Repubblica). Entro un mese dall'approvazione (art. 73). Il Presidente ha dubbi: può rinviare la legge alle Camere con messaggio motivato, una sola volta; se è riapprovata deve promulgarla (art. 74).\n\n**Pubblicazione** (Ministro della giustizia). La legge è pubblicata nella Gazzetta Ufficiale subito dopo la promulgazione.\n\n**Entrata in vigore**. Il quindicesimo giorno dopo la pubblicazione, salvo che la legge stabilisca un termine diverso.",
+   "traccia": "La funzione legislativa è esercitata collettivamente dalle due Camere: serve lo stesso testo, approvato da entrambe.\n\n**Iniziativa** (Governo, ogni parlamentare, 50.000 elettori, Consigli regionali, CNEL). Il progetto, redatto in articoli, è presentato a una delle due Camere (art. 71).\n\n**Esame in commissione** (Commissione permanente competente). In sede referente la commissione prepara il testo per l'aula; in sede redigente formula gli articoli, che l'aula vota senza emendarli insieme al testo finale; in sede deliberante approva essa stessa la legge. Per le leggi costituzionali ed elettorali, di delega, di ratifica dei trattati e di bilancio è obbligatoria la procedura normale in aula (riserva di assemblea). Dalla sede deliberante il progetto torna in aula se lo chiedono il Governo, un decimo della Camera o un quinto della commissione.\n\n**Approvazione della prima Camera** (Assemblea). Discussione generale, voto articolo per articolo, votazione finale (art. 72).\n\n**Approvazione dell'altra Camera** (Assemblea). L'altra Camera ripete il procedimento. Se approva lo stesso testo, la legge è perfetta; se lo modifica, si torna alla prima Camera, solo sulle parti modificate (navetta).\n\n**Promulgazione** (Presidente della Repubblica). Entro un mese dall'approvazione (art. 73). Se ha dubbi, il Presidente può rinviare la legge alle Camere con messaggio motivato, una sola volta; se è riapprovata deve promulgarla (art. 74).\n\n**Pubblicazione** (Ministro della giustizia). La legge è pubblicata nella Gazzetta Ufficiale subito dopo la promulgazione.\n\n**Entrata in vigore**. Il quindicesimo giorno dopo la pubblicazione, salvo che la legge stabilisca un termine diverso.",
    "punti": [
     {
-     "testo": "Iniziativa: Il progetto, redatto in articoli, è presentato a una delle due Camere (art",
+     "testo": "Iniziativa: il progetto, redatto in articoli, è presentato a una Camera da Governo, parlamentari, 50.000 elettori, Consigli regionali o CNEL (art. 71).",
      "chiavi": [
       "iniziat",
       "progett",
-      "redatto"
+      "71"
      ]
     },
     {
-     "testo": "Esame in commissione: In sede referente la commissione prepara il testo per l'aula",
+     "testo": "Esame in commissione: sede referente, redigente o deliberante; per le leggi più importanti vale la riserva di assemblea.",
      "chiavi": [
       "commiss",
       "referen",
-      "prepara"
+      "riserva di assemblea"
      ]
     },
     {
-     "testo": "Approvazione della prima Camera: Discussione generale, voto articolo per articolo, votazione finale (art",
+     "testo": "Approvazione della prima Camera: discussione generale, voto articolo per articolo e votazione finale (art. 72).",
      "chiavi": [
-      "approva",
-      "camera",
-      "discuss"
+      "discuss",
+      "articolo per articolo",
+      "votazione finale"
      ]
     },
     {
-     "testo": "Approvazione dell'altra Camera: L'altra Camera ripete il procedimento",
+     "testo": "Approvazione dell'altra Camera: serve lo stesso testo; se è modificato torna alla prima Camera (navetta).",
      "chiavi": [
-      "approva",
-      "camera",
-      "ripete"
+      "stesso testo",
+      "navetta",
+      "altra camera"
      ]
     },
     {
-     "testo": "Promulgazione: Entro un mese dall'approvazione (art",
+     "testo": "Promulgazione: il Presidente della Repubblica promulga entro un mese (art. 73) e può rinviare la legge una sola volta con messaggio motivato (art. 74).",
      "chiavi": [
       "promulg",
-      "approva",
-      "73"
+      "rinvi",
+      "un mese"
      ]
     },
     {
-     "testo": "Pubblicazione: La legge è pubblicata nella Gazzetta Ufficiale subito dopo la promulgazione",
+     "testo": "Pubblicazione ed entrata in vigore: Gazzetta Ufficiale e, di regola, quindicesimo giorno dopo la pubblicazione.",
      "chiavi": [
       "pubblic",
       "gazzett",
-      "ufficia"
+      "quindic"
      ]
     }
    ],
@@ -3371,38 +3371,38 @@
    "tipo": "aperta",
    "livello": "avanzato",
    "domanda": "Come si svolge la delegazione legislativa, dalla legge delega al controllo della Corte costituzionale?",
-   "traccia": "Il Parlamento fissa la cornice prima, il Governo scrive le norme dopo.\n\n**Legge delega** (Parlamento). Approvata in aula con procedura normale. Deve indicare oggetti definiti, principi e criteri direttivi e un tempo limitato.\n\n**Schema di decreto** (Governo). Il Consiglio dei ministri delibera lo schema. Spesso la delega chiede il parere delle commissioni parlamentari.\n\n**Emanazione** (Presidente della Repubblica). Il decreto legislativo è emanato entro il termine della delega e pubblicato.\n\n**Controllo** (Corte costituzionale). Se il decreto esce dall'oggetto, dai principi o dal termine, viola l'art. 76 attraverso la legge delega.",
+   "traccia": "Il Parlamento fissa la cornice prima, il Governo scrive le norme dopo.\n\n**Legge delega** (Parlamento). È approvata in aula con procedura normale e deve indicare oggetti definiti, principi e criteri direttivi e un tempo limitato (art. 76).\n\n**Schema di decreto** (Governo). Il Consiglio dei ministri delibera lo schema. Spesso la delega chiede il parere delle commissioni parlamentari.\n\n**Emanazione** (Presidente della Repubblica). Il decreto legislativo è emanato entro il termine della delega e pubblicato.\n\n**Controllo** (Corte costituzionale). Se il decreto esce dall'oggetto, dai principi o dal termine si ha eccesso di delega: il decreto viola l'art. 76 attraverso la legge delega, che fa da parametro interposto.",
    "punti": [
     {
-     "testo": "Legge delega: Approvata in aula con procedura normale",
+     "testo": "Legge delega: approvata in aula, indica oggetti definiti, principi e criteri direttivi e tempo limitato (art. 76).",
      "chiavi": [
       "delega",
-      "approva",
-      "procedu"
+      "principi",
+      "criteri"
      ]
     },
     {
-     "testo": "Schema di decreto: Il Consiglio dei ministri delibera lo schema",
+     "testo": "Schema di decreto: lo delibera il Consiglio dei ministri, dopo gli eventuali pareri delle commissioni parlamentari.",
      "chiavi": [
       "schema",
-      "decreto",
-      "consigl"
+      "consiglio dei ministri",
+      "parer"
      ]
     },
     {
-     "testo": "Emanazione: Il decreto legislativo è emanato entro il termine della delega e pubblicato",
+     "testo": "Emanazione: il Presidente della Repubblica emana il decreto legislativo entro il termine della delega.",
      "chiavi": [
-      "emanazi",
-      "decreto",
-      "legisla"
+      "emana",
+      "termine",
+      "president"
      ]
     },
     {
-     "testo": "Controllo: Se il decreto esce dall'oggetto, dai principi o dal termine, viola l'art",
+     "testo": "Controllo: il decreto che esce da oggetto, principi o termine è illegittimo per eccesso di delega; la legge delega è parametro interposto (art. 76).",
      "chiavi": [
-      "control",
-      "decreto",
-      "oggetto"
+      "eccesso di delega",
+      "interpost",
+      "76"
      ]
     }
    ],

@@ -653,7 +653,7 @@
       "anno": 1992,
       "data": "15 gennaio 1992",
       "titolo": "Recesso nei contratti fuori dei locali commerciali",
-      "descrizione": "Il d.lgs. 50/1992 attua la direttiva 85/577/CEE e introduce in Italia il diritto di ripensamento per chi contratta a casa propria o per strada; la disciplina è oggi negli artt. 45 ss. del Codice del consumo.",
+      "descrizione": "Il d.lgs. 50/1992 attua la direttiva 85/577/CEE, primo intervento europeo contro le vendite «a domicilio», e introduce in Italia il diritto di ripensamento per chi contratta a casa propria o per strada; la disciplina è oggi negli artt. 45 ss. del Codice del consumo.",
       "tipo": "legge",
       "pagine": [
         174,
@@ -714,8 +714,8 @@
       "id": "ev-diritti-consumatori-2014",
       "anno": 2014,
       "data": "21 febbraio 2014",
-      "titolo": "Decreto sui diritti dei consumatori",
-      "descrizione": "Il d.lgs. 21/2014 attua la direttiva 2011/83/UE e riscrive gli artt. 45–67 del Codice del consumo: il recesso nei contratti a distanza e fuori dei locali commerciali passa da dieci a quattordici giorni.",
+      "titolo": "Informazioni e recesso nei contratti a distanza",
+      "descrizione": "Il d.lgs. 21/2014 attua la direttiva 2011/83/UE, che unifica le regole sui contratti a distanza e fuori dei locali commerciali, e riscrive gli artt. 45–67 del Codice del consumo: stesse informazioni precontrattuali e recesso che passa da dieci a quattordici giorni.",
       "tipo": "legge",
       "pagine": [
         174,
@@ -746,7 +746,7 @@
       "anno": 2021,
       "data": "4 novembre 2021",
       "titolo": "Riforma della garanzia di conformità",
-      "descrizione": "Il d.lgs. 170/2021 attua la direttiva (UE) 2019/771 e riscrive la garanzia legale nel Codice del consumo per i contratti dal 1° gennaio 2022: responsabilità per due anni, presunzione di un anno, rimedi per gradi.",
+      "descrizione": "Il d.lgs. 170/2021 attua la direttiva (UE) 2019/771, che sostituisce la direttiva 1999/44/CE e copre anche i beni con elementi digitali, e riscrive la garanzia legale nel Codice del consumo per i contratti dal 1° gennaio 2022: responsabilità per due anni, presunzione di un anno, rimedi per gradi.",
       "tipo": "legge",
       "pagine": [
         182,
@@ -901,6 +901,7 @@
     },
     {
       "id": "ev-direttiva-fuori-locali",
+      "doppioneDi": "ev-contratti-fuori-locali",
       "anno": 1985,
       "data": "20 dicembre 1985",
       "titolo": "Direttiva 85/577/CEE sui contratti fuori dei locali commerciali",
@@ -917,6 +918,7 @@
     },
     {
       "id": "ev-direttiva-vendita-beni-consumo",
+      "doppioneDi": "ev-vendita-beni-consumo-2002",
       "anno": 1999,
       "data": "25 maggio 1999",
       "titolo": "Direttiva 1999/44/CE sulla vendita dei beni di consumo",
@@ -932,6 +934,7 @@
     },
     {
       "id": "ev-commercio-elettronico-2003",
+      "minore": true,
       "anno": 2003,
       "data": "9 aprile 2003",
       "titolo": "Decreto sul commercio elettronico",
@@ -963,6 +966,7 @@
     },
     {
       "id": "ev-direttiva-diritti-consumatori",
+      "doppioneDi": "ev-diritti-consumatori-2014",
       "anno": 2011,
       "data": "25 ottobre 2011",
       "titolo": "Direttiva 2011/83/UE sui diritti dei consumatori",
@@ -994,6 +998,7 @@
     },
     {
       "id": "ev-direttiva-2019-771",
+      "doppioneDi": "ev-vendita-beni-2021",
       "anno": 2019,
       "data": "20 maggio 2019",
       "titolo": "Direttiva (UE) 2019/771 sulla vendita di beni",
@@ -1025,6 +1030,7 @@
     },
     {
       "id": "ev-azioni-rappresentative-2023",
+      "minore": true,
       "anno": 2023,
       "data": "10 marzo 2023",
       "titolo": "Azioni rappresentative dei consumatori",

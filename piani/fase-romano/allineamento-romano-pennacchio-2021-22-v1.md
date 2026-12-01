@@ -1,12 +1,12 @@
 # Allineamento romano-pennacchio-2021-22-v1 → romano-iuris-v1
 
-Generato da `node scripts/allinea-originali.mjs romano-pennacchio-2021-22-v1 romano-iuris-v1` (2026-11-23).
+Generato da `node scripts/allinea-originali.mjs romano-pennacchio-2021-22-v1 romano-iuris-v1` (2026-12-01).
 Documento vecchio: storia git, commit bfa7814. Modo: pagina per pagina (p-1…p+1). Soglia: 40.
 
 | Misura | Valore |
 |---|---|
 | Blocchi / frasi vecchie | 652 / 3893 |
-| Blocchi / frasi nuove | 3375 / 6424 |
+| Blocchi / frasi nuove | 3375 / 6421 |
 | Frasi vecchie con almeno 3 parole piene | 3413 |
 | … con corrispondenza sicura (≥ 40) | 3313 (97,1%) |
 | … pesate per parole piene | 97,3% |

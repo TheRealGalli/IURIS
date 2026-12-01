@@ -97,3 +97,34 @@ u18 → unità 19 e 20. Nessun id di file nei testi. Correzioni: 0.
 `validate-content` su tutti i 28 file: **0 errori, 0 avvisi**. Tutti gli id di `id-prima.json` (116 lezioni, 2.567
 domande, 706 voci, 245 eventi) esistono ancora; tipo e lezione di ogni domanda invariati; formato dei file conservato.
 Nessun sync, build o git.
+
+## Secondo passaggio (1 dicembre 2026): doppioni ed eventi marginali
+
+Nascosti 22 eventi su 275 id distinti (8%); nessun gruppo delle schede «Ordina» scende sotto 3 eventi pubblicati.
+
+**`doppioneDi` (3)**
+- `ev-sfiducia-individuale-mancuso` (u12) → `ev-sentenza-7-1996` (u15): stessa sentenza; nella descrizione di quello che
+  resta è entrata la data della sfiducia del Senato (19 ottobre 1995).
+- `ev-abrogazione-art-279-cp` (u17) → `ev-legge-n-85-2006` (u23): stessa legge, che già cita l'art. 279 c.p.
+- `ev-statuto-trentino-1972` (u26) → `ev-secondo-statuto-trentino-alto-adige`: la descrizione del 1971 ora ricorda il
+  testo unico del 1972 (d.P.R. n. 670).
+
+**`minore` proposti dal resoconto (11)**: `ev-tar-in-funzione`, `ev-regolamento-procedimenti-accusa`,
+`ev-statuto-friuli-2026`, `ev-statuto-trentino-2026`, `ev-legge-cnel-1986`, `ev-legge-n-62-2001`, `ev-legge-n-67-1987`,
+`ev-legge-81-2001-viceministri`, `ev-estradizione-convenzione-europea`, `ev-calamandrei-ostruzionismo-di-maggioranza`,
+`ev-cessazione-della-ceca`.
+
+**`minore` aggiunti a giudizio (8)**, dettagli normativi o di contorno: `ev-legge-indennita-1965`, `ev-legge-n-74-1987`
+(riforma del divorzio), `ev-decreto-legislativo-n-30-2007`, `ev-legge-n-94-2009`,
+`ev-consiglio-di-presidenza-giustizia-amministrativa`, `ev-legittimo-sospetto`, `ev-citta-metropolitane-operative`
+(resta la legge Delrio), `ev-primo-allargamento-comunita`.
+
+**Lasciati**: `ev-referendum-costituzionale-2001` e `ev-titolo-v-2001`, `ev-costituente` e primo voto delle donne,
+`ev-sfiducia-al-ministro-mancuso` (fatti distinti); le date della Costituente, `ev-semestre-bianco-1991`,
+`ev-regione-molise`, censura cinematografica (1962 e 2017), `ev-dlgs-165-2001`, `ev-messaggio-di-ciampi-sul-pluralismo`
+(tracce d'esame sui messaggi); `ev-codice-delle-pari-opportunita` è in un gruppo da 3.
+
+Nello stesso passaggio: serie «procedimenti» corrette sul posto (`u11-q523`, `u11-q528`, `u13-q513`, `u05-q588–590`,
+`u15-q522`, `u15-q523`, `u15-q541`, `u15-q542`, più una coppia di `u13-q516`); `esame.json`: `esame-torre-13` → `u17-l2`,
+`esame-torre-19` → aggiunta `u28-l1` (dove sta l'aperta `u28-q534`) e campo `esame` a `u26-q509`.
+Validazione dei 28 file: 0 errori, 0 avvisi.

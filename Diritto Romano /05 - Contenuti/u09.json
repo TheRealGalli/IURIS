@@ -9,7 +9,7 @@
   ],
   "abstract": "Negli appunti il capitolo tratta soprattutto l'insegnamento del diritto nel Principato: il giurista-insegnante, la nascita delle due scuole (sabiniani e proculiani) con i loro capiscuola, la vita e il «sistema» di Masurio Sabino, le Institutiones di Gaio, differenze, convergenze e chiavi di lettura del contrasto, fino a Ulpiano e al giurista «filosofo». Le scuole, il rapporto fra maestri e allievi e la linea evolutiva del giurista dalla Repubblica al Principato sono domande d'esame tipiche.",
   "note": "Questa unità comincia da maestri, allievi e scuole: l'amministrazione pubblica e le carriere dei giuristi vanno studiate sul manuale.",
-  "noteRedazione": "Le pp. 153–154 contengono solo i titoli dei §§ 1 (Immensum corpus imperii) e 2 (Carriere): negli appunti manca il testo, quindi l'amministrazione pubblica e le carriere non sono trattate e le lezioni partono da p. 155 (§ 3 Maestri e allievi; § 4 Il giurista «filosofo» da p. 163). Refusi corretti: «analisti» → analogisti, «usuraio» → usuario, «documentario» → commentario, «Memoralia» → Memorialia, «Atilicinio» → Atilicino; nella sintesi del passo di Gaio il diritto di successione è detto per errore «corporeo» (il testo dice incorporeo). Corretti: «Celsio» a p. 159 è Celso figlio; «dal regno di Callistrato» a p. 163 è il regno di Caracalla. Punto incerto: il passo su permuta e analogia a p. 161 è poco chiaro. Revisione di qualità (1 dicembre 2026): evento ev-institutiones-di-ulpiano, fine del periodo portata dal 235 al 228 d.C. (Ulpiano muore nel 223 o nel 228); u09-q029 riscritta come affermazione vera (le tre vero/falso della lezione erano tutte false); u09-q014 e q015 rese univoche; distrattori riequilibrati in q010, q042, q055; ordina q067 con le date tra parentesi; aggiunte q072–q075 (libri di Cassio, Tacito e Pomponio, chiave politica, analogisti e anomalisti).\n\nRevisione di materia (1 dicembre 2026): ev-institutiones-fiorentino: stesso fatto di ev-florentino (u15); allineati nome (Fiorentino), anni (161–180, approssimato) e voce collegata (florentino). Titoli e date di alcuni eventi uniformati allo stile della cronologia della materia (nomi latini delle leggi, «Opera di Autore»).",
+  "noteRedazione": "Le pp. 153–154 contengono solo i titoli dei §§ 1 (Immensum corpus imperii) e 2 (Carriere): negli appunti manca il testo, quindi l'amministrazione pubblica e le carriere non sono trattate e le lezioni partono da p. 155 (§ 3 Maestri e allievi; § 4 Il giurista «filosofo» da p. 163). Refusi corretti: «analisti» → analogisti, «usuraio» → usuario, «documentario» → commentario, «Memoralia» → Memorialia, «Atilicinio» → Atilicino; nella sintesi del passo di Gaio il diritto di successione è detto per errore «corporeo» (il testo dice incorporeo). Corretti: «Celsio» a p. 159 è Celso figlio; «dal regno di Callistrato» a p. 163 è il regno di Caracalla. Punto incerto: il passo su permuta e analogia a p. 161 è poco chiaro. Revisione di qualità (1 dicembre 2026): evento ev-institutiones-di-ulpiano, fine del periodo portata dal 235 al 228 d.C. (Ulpiano muore nel 223 o nel 228); u09-q029 riscritta come affermazione vera (le tre vero/falso della lezione erano tutte false); u09-q014 e q015 rese univoche; distrattori riequilibrati in q010, q042, q055; ordina q067 con le date tra parentesi; aggiunte q072–q075 (libri di Cassio, Tacito e Pomponio, chiave politica, analogisti e anomalisti).\n\nRevisione di materia (1 dicembre 2026): ev-institutiones-fiorentino: stesso fatto di ev-florentino (u15); allineati nome (Fiorentino), anni (161–180, approssimato) e voce collegata (florentino). Titoli e date di alcuni eventi uniformati allo stile della cronologia della materia (nomi latini delle leggi, «Opera di Autore»). Secondo passaggio sulla cronologia (1 dicembre 2026): un solo evento per Sabino: ev-ius-respondendi-sabino (titolo «Masurio Sabino e lo ius respondendi», con le date della vita); minore per ev-masurio-sabino ed ev-senatoconsulto-neroniano. ev-scuole-giuridiche ed ev-institutiones-fiorentino raccolgono ciò che dicevano i doppioni ev-scuola-sabiniana (u06) ed ev-florentino (u15).",
   "lezioni": [
     {
       "id": "u09-l1",
@@ -1209,6 +1209,7 @@
   "eventi": [
     {
       "id": "ev-masurio-sabino",
+      "minore": true,
       "anno": -15,
       "annoFine": 65,
       "approssimato": true,
@@ -1231,7 +1232,7 @@
       "approssimato": true,
       "data": "I sec. d.C.",
       "titolo": "Nascita delle scuole sabiniana e proculiana",
-      "descrizione": "L'insegnamento del diritto si divide in due scuole stabili (sectae): i sabiniani, con Sabino e Cassio, e i proculiani, con Proculo e Nerva. È il quadro in cui lavorano i giuristi del Principato fino a Salvio Giuliano.",
+      "descrizione": "L'insegnamento del diritto si divide in due scuole stabili (sectae): i sabiniani, con Sabino e Cassio, e i proculiani, con Proculo e Nerva. È il quadro in cui lavorano i giuristi del Principato fino a Salvio Giuliano. I Libri tres iuris civilis di Sabino, che si rifanno a Quinto Mucio, saranno commentati da molti giuristi («ad Sabinum»).",
       "tipo": "giurisprudenza",
       "concetti": [
         "scuole-giuridiche",
@@ -1249,8 +1250,8 @@
       "annoFine": 37,
       "approssimato": true,
       "data": "sotto Tiberio (14–37 d.C.)",
-      "titolo": "Ius respondendi a Sabino",
-      "descrizione": "Tiberio concede a Masurio Sabino, giurista di origini modeste e senza cariche pubbliche, lo ius respondendi: il diritto di dare responsi con l'autorità del principe.",
+      "titolo": "Masurio Sabino e lo ius respondendi",
+      "descrizione": "Tiberio concede a Masurio Sabino, giurista di origini modeste e senza cariche pubbliche, lo ius respondendi: il diritto di dare responsi con l'autorità del principe. Sabino, caposcuola dei sabiniani e autore dei Libri tres iuris civilis, nasce verso il 15 a.C. e vive circa 80 anni: si occupa ancora del senatoconsulto Neroniano (55–65 d.C.).",
       "tipo": "giurisprudenza",
       "concetti": [
         "masurio-sabino",
@@ -1263,6 +1264,7 @@
     },
     {
       "id": "ev-senatoconsulto-neroniano",
+      "minore": true,
       "anno": 55,
       "annoFine": 65,
       "approssimato": true,
@@ -1304,7 +1306,7 @@
       "approssimato": true,
       "data": "non prima di Marco Aurelio (161–180 d.C.)",
       "titolo": "Institutiones di Fiorentino (12 libri)",
-      "descrizione": "Manuale istituzionale di Fiorentino (Florentinus) in 12 libri, un numero enorme per un testo elementare. È difficile da datare: non si sa se segua o preceda Gaio, ma non fu pubblicato prima di Marco Aurelio.",
+      "descrizione": "Manuale istituzionale di Fiorentino (Florentinus) in 12 libri, un numero enorme per un testo elementare. È difficile da datare: non si sa se segua o preceda Gaio, ma non fu pubblicato prima di Marco Aurelio. Vi si legge la definizione della schiavitù come istituto dello ius gentium contra naturam, ripresa nel Digesto.",
       "tipo": "opera",
       "concetti": [
         "florentino",

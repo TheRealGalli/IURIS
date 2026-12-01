@@ -26,10 +26,14 @@ una, eventi, chiarezza) e 7 revisori di materia (cronologia intera, rimandi e co
   nel `prebuild`; `--controlla` in `check:build`): le 193 schede di prima hanno lo stesso id.
 - Le schede «Quando si colloca…?» non mostrano più l'anno contenuto nel titolo dell'evento.
 - Originali di Romano e approfondimenti: «Gai. 4.12» scritto per esteso («Gaio, *Istituzioni* 4.12»).
-- Aperto: doppioni ed eventi marginali della cronologia segnalati nei resoconti di materia (non cancellati); in Romano
-  `ev-lex-valeria-de-provocatione` e `ev-appio-claudio-cieco` indicano fatti diversi in unità diverse; in `esame.json`
-  di costituzionale due tracce (torre-13, torre-19) puntano alla lezione sbagliata; alcune domande generate della
-  serie «procedimenti» di costituzionale sono da rigenerare.
+- **Secondo passaggio (stesso giorno)**: doppioni ed eventi marginali della cronologia tolti dalla linea del tempo
+  senza cancellarli, con i campi nuovi `doppioneDi` e `minore` (il sync non li pubblica; vedi `CONTENUTI.md` e
+  `fase-qualita/brief-cronologia.md`). Nascosti: costituzionale 22, privato 31, romano 22, filosofia A-L 11, M-Z 2,
+  SSG 4, storia del diritto italiano 15. In Romano le copie di u05/u06 di `ev-lex-valeria-de-provocatione` e di u06 di
+  `ev-appio-claudio-cieco` (mai pubblicate: vinceva u03) hanno ora id propri. Costituzionale: tracce torre-13 e
+  torre-19 collegate alla lezione giusta, undici domande «procedimenti» riscritte sul posto.
+- Aperto: alcuni eventi marginali restano visibili perché la loro scheda «Ordina» scenderebbe sotto tre eventi
+  (elenchi nei resoconti degli agenti); d.lgs. 211/2026 e 176/2026 di privato da confermare su Normattiva.
 
 ---
 
