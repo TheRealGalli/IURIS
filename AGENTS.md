@@ -308,6 +308,15 @@ IURIS/
 7. Aggiorna i conteggi in `scripts/check-estrazione-letture.mjs` (numero di PDF e di pagine, elenco delle materie),
    `scripts/check-originali.mjs` e l'elenco delle materie in `scripts/check-review-plan.mjs`.
 
+## Progressi di chi studia: che cosa non si tocca
+
+L'app è usata dalla classe: i progressi sono legati agli id. Mai cambiare o togliere id di lezioni, domande, voci,
+eventi (una domanda sbagliata si corregge sul posto; se un id deve proprio cambiare serve `migrazione.json`). I rimandi
+nei testi usano il numero d'unità che vede lo studente (`ordine`) e il titolo, mai l'id del file né il capitolo.
+Le schede «Ordina» della cronologia hanno i gruppi fissati in `studio/src/lib/cronologia-gruppi.json`: lo aggiorna
+`scripts/gruppi-cronologia.mjs` (nel `prebuild`), va committato insieme ai contenuti. Metodo dell'ultima revisione
+generale: `piani/fase-qualita/brief.md`.
+
 ## Git
 
 Commit e push solo quando Carlo lo chiede (di solito vuole il push su `main`). Messaggi di commit in italiano.

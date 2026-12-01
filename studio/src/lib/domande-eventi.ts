@@ -1,9 +1,15 @@
 import type { Corso, Domanda, Evento } from './types';
-import { titoloSenzaAnno } from './ordina';
+import { titoloSenzaAnno, separaData } from './ordina';
+import gruppiFissi from './cronologia-gruppi.json';
+
+/** Gruppi «Ordina» già pubblicati, per materia e unità: i loro id non devono cambiare quando si aggiungono eventi
+ *  (i progressi delle schede dipendono dall'id). Li aggiorna `scripts/gruppi-cronologia.mjs` dopo ogni sync. */
+const FISSI = gruppiFissi as Record<string, Record<string, string[][]>>;
 
 /** «Quando…?» con il titolo tra virgolette: i titoli sono nomi di eventi, opere o leggi, non frasi. */
 export function domandaData(e: Evento): string {
-  const t = e.titolo.trim().replace(/[?.]+$/, (m) => (m.includes('?') ? '?' : ''));
+  // senza l'anno, che sarebbe già la risposta («Sentenza n. 131/2022» → «Sentenza n. 131»)
+  const t = (titoloSenzaAnno(e.titolo, e.anno) ?? separaData(e.titolo).nome).trim().replace(/[?.]+$/, (m) => (m.includes('?') ? '?' : ''));
   const titolo = t.includes('«') ? t : `«${t}»`;
   return e.tipo === 'periodo' || e.annoFine != null
     ? `In quale periodo si colloca ${titolo}?`
@@ -21,20 +27,37 @@ export function creaDomandeCronologia(corso: Corso): Domanda[] {
   }));
   const ordini: Domanda[] = [];
   for (const unita of corso.unita) {
-    const anni = new Set<number>(), titoli = new Set<string>();
-    const eventi = corso.eventi.filter((e) => e.unita === unita.id && e.tipo !== 'periodo' && !e.approssimato && e.annoFine == null && Number.isFinite(e.anno))
+    const ammessi = corso.eventi.filter((e) => e.unita === unita.id && e.tipo !== 'periodo' && !e.approssimato && e.annoFine == null && Number.isFinite(e.anno))
       // sulle schede da ordinare solo il nome: un titolo che contiene il suo anno anche dopo il taglio resta fuori
       .filter((e) => titoloSenzaAnno(e.titolo, e.anno) != null)
-      .sort((a, b) => a.anno - b.anno || a.id.localeCompare(b.id)).filter((e) => {
-        const titolo = titoloSenzaAnno(e.titolo, e.anno)!.toLocaleLowerCase('it');
-        if (anni.has(e.anno) || titoli.has(titolo)) return false;
-        anni.add(e.anno); titoli.add(titolo); return true;
-      });
-    for (let i = 0; i < eventi.length; i += 5) {
-      const gruppo: Evento[] = eventi.slice(i, i + 5);
-      if (gruppo.length < 3) continue;
+      .sort((a, b) => a.anno - b.anno || a.id.localeCompare(b.id));
+    const nome = (e: Evento) => titoloSenzaAnno(e.titolo, e.anno)!.toLocaleLowerCase('it');
+    // prima i gruppi già pubblicati (stesso id di prima), se i loro eventi ci sono ancora e restano ordinabili
+    const perId = new Map(ammessi.map((e) => [e.id, e]));
+    const gruppi: { chiave: string; eventi: Evento[] }[] = [];
+    const presi = new Set<string>();
+    for (const ids of FISSI[corso.materia.slug]?.[unita.id] ?? []) {
+      // un evento che non è più ordinabile (ora è un periodo, ha la data di un altro…) esce dal gruppo: l'id resta
+      const anniG = new Set<number>(), nomiG = new Set<string>();
+      const g = ids.map((id) => perId.get(id)).filter((e): e is Evento => !!e && !presi.has(e.id))
+        .filter((e) => { if (anniG.has(e.anno) || nomiG.has(nome(e))) return false; anniG.add(e.anno); nomiG.add(nome(e)); return true; });
+      if (g.length < 3) continue;
+      gruppi.push({ chiave: ids.join('--'), eventi: g.sort((x, y) => x.anno - y.anno || x.id.localeCompare(y.id)) });
+      g.forEach((e) => presi.add(e.id));
+    }
+    // poi gli altri eventi, a gruppi di cinque
+    const anni = new Set<number>(), titoli = new Set<string>();
+    const liberi = ammessi.filter((e) => {
+      if (presi.has(e.id) || anni.has(e.anno) || titoli.has(nome(e))) return false;
+      anni.add(e.anno); titoli.add(nome(e)); return true;
+    });
+    for (let i = 0; i < liberi.length; i += 5) {
+      const g = liberi.slice(i, i + 5);
+      if (g.length >= 3) gruppi.push({ chiave: g.map((e) => e.id).join('--'), eventi: g });
+    }
+    for (const { chiave, eventi: gruppo } of gruppi) {
       const ids = gruppo.map((e) => e.id);
-      const id = `cronologia-ordine-${unita.id}-${ids.join('--')}`;
+      const id = `cronologia-ordine-${unita.id}-${chiave}`;
       ordini.push({ id, cronologia: id, eventiCronologia: ids, tipo: 'ordina', livello: 'medio',
         lezione: '', unita: unita.id, concetti: [...new Set(gruppo.flatMap((e) => e.concetti ?? []))],
         consegna: 'Metti gli eventi in ordine cronologico, dal più antico al più recente.',

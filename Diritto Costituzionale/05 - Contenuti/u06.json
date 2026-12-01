@@ -21,7 +21,8 @@
     "Nessuna data in queste pagine: l'unità non ha eventi.",
     "Id nuovi: interferenze-funzionali, volontaria-giurisdizione, rapporto-organico, funzionario-di-fatto, usurpatore-di-pubbliche-funzioni, funzionario-pubblico, organo-complesso, organo-di-rilevanza-costituzionale, atto-giuridico, atto-complesso, atto-collettivo, procedimento, perfezione-atto, validita-atto, efficacia-atto, vizi-di-legittimita, incompetenza, eccesso-di-potere, violazione-di-legge, vizi-di-merito. Riusati e ridefiniti da queste pagine: organo, organo-costituzionale.",
     "Integrazione A-L (g01): u06-l1 accoglie A-L u03-l2 (separazione dei poteri, criterio soggettivo/oggettivo, conflitto di attribuzione); u06-l2 la parte di A-L u01-l4 su uffici, organi e pareri; u06-l3 maggioranza, quorum e tutela delle minoranze (A-L u03-l2). Voce nuova ufficio; organo e organo-costituzionale integrate con le definizioni A-L.",
-    "Audit glossario 17 novembre 2026: «maggioranza semplice (o relativa) = metà più uno dei presenti» corretto: la maggioranza relativa è un'altra cosa; tolti i riferimenti visibili a «Martines» e al «riassunto»."
+    "Audit glossario 17 novembre 2026: «maggioranza semplice (o relativa) = metà più uno dei presenti» corretto: la maggioranza relativa è un'altra cosa; tolti i riferimenti visibili a «Martines» e al «riassunto».",
+    "Revisione di qualità (1 dicembre 2026): u06-q502 e u06-q024 erano doppioni di u06-q701 e u06-q702 (pareri; tre controlli) e sono state riscritte su altri punti della lezione 2 (rappresentanza eccezionale; organi esterni/interni, primari/secondari). Distrattori rifatti in u06-q504, q505, q515; u06-q035 (abbina) aveva doppie soluzioni con gli esempi ed è ora tipo ↔ carattere. Nuove: u06-q704, q705, q706."
   ],
   "lezioni": [
     {
@@ -1508,8 +1509,8 @@
       "concetti": [
         "organo"
       ],
-      "domanda": "Quali tipi di controllo possono svolgere gli organi di controllo?",
-      "risposta": "Il controllo di legittimità accerta la conformità degli atti degli organi attivi alle norme di legge; il controllo di merito ne valuta anche l'opportunità e la convenienza amministrativa; il controllo di gestione verifica il raggiungimento degli obiettivi di legge valutando costi, modi e tempi dell'azione amministrativa."
+      "domanda": "Tra gli organi esterni, che cosa distingue i primari dai secondari? E che cosa distingue gli organi esterni da quelli interni?",
+      "risposta": "Gli organi esterni manifestano la volontà dell'ente o lo pongono in rapporto con altri soggetti; quelli interni svolgono un'attività che si esaurisce dentro l'ente. Fra gli esterni, sono primari quelli che hanno per legge una competenza propria (il prefetto), secondari quelli che sostituiscono il titolare assente o impedito (il vice-prefetto)."
     },
     {
       "id": "u06-q025",
@@ -1763,31 +1764,31 @@
         "organo-complesso",
         "organo-costituzionale"
       ],
-      "consegna": "Abbina ogni tipo di organo all'esempio indicato.",
+      "consegna": "Abbina ogni tipo di organo a ciò che lo caratterizza.",
       "coppie": [
         [
           "Organo individuale",
-          "Presidente della Repubblica"
+          "È formato da una sola persona"
         ],
         [
           "Organo collegiale",
-          "Giunta comunale"
+          "Più persone agiscono come un'unità"
         ],
         [
           "Organo complesso",
-          "Governo"
+          "È un «organo di organi»"
         ],
         [
           "Organo consultivo",
-          "Consiglio di Stato"
+          "Esprime pareri tecnici"
         ],
         [
           "Organo secondario",
-          "Vice-prefetto"
+          "Sostituisce il titolare assente o impedito"
         ],
         [
           "Organo dipendente",
-          "Direttore generale di un ministero"
+          "Ha superiori gerarchici"
         ]
       ]
     },
@@ -2259,14 +2260,15 @@
       "lezione": "u06-l2",
       "livello": "medio",
       "pagine": [
-        54,
-        55
+        53,
+        54
       ],
       "concetti": [
-        "organo"
+        "rapporto-organico",
+        "ente-pubblico"
       ],
-      "domanda": "Come si distinguono parere facoltativo, obbligatorio e vincolante?",
-      "risposta": "Facoltativo e obbligatorio riguardano la possibilità o la necessità di acquisire il parere. Vincolante riguarda invece l’obbligo di conformare la decisione al suo contenuto: un parere obbligatorio non è per ciò solo vincolante."
+      "domanda": "Lo Stato e gli enti pubblici possono agire anche per mezzo di rappresentanti, anziché di organi?",
+      "risposta": "Sì, ma solo in via eccezionale: Regioni, Province e Comuni, per esempio, sono rappresentati in giudizio da liberi professionisti. In questi casi i soggetti sono due e gli effetti dell'atto ricadono sul rappresentato. Di regola, invece, l'ente agisce con i propri organi, e l'atto è direttamente suo."
     },
     {
       "id": "u06-q503",
@@ -2280,8 +2282,8 @@
       "concetti": [
         "organo-costituzionale"
       ],
-      "domanda": "Perché un organo costituzionale non si distingue soltanto per la funzione che esercita?",
-      "risposta": "Conta la sua posizione essenziale nell’assetto dello Stato e la disciplina costituzionale della sua struttura e delle sue attribuzioni. La parità costituzionale con gli altri organi non implica che esercitino poteri identici."
+      "domanda": "Che cosa fa di un organo un organo costituzionale: la funzione che esercita o la posizione che occupa?",
+      "risposta": "La posizione. È costituzionale l'organo posto al vertice dello Stato, indipendente e in condizione di parità con gli altri, la cui presenza caratterizza la forma di Stato o di governo e la cui struttura è fissata dalla Costituzione. Parità di posizione non significa identità di funzioni: ogni organo costituzionale ha le proprie."
     },
     {
       "id": "u06-q504",
@@ -2297,13 +2299,13 @@
       ],
       "domanda": "Un parere deve essere acquisito, ma l’autorità può discostarsene secondo la disciplina applicabile. Come va qualificato?",
       "opzioni": [
-        "Vincolante e facoltativo",
-        "Obbligatorio e non necessariamente vincolante",
-        "Inesistente perché ogni parere obbligatorio vincola",
-        "Atto legislativo che sostituisce la decisione"
+        "Facoltativo e vincolante",
+        "Obbligatorio ma non vincolante",
+        "Obbligatorio e vincolante",
+        "Facoltativo e non vincolante"
       ],
       "corretta": 1,
-      "spiegazione": "L’obbligo di acquisizione non coincide con quello di conformazione."
+      "spiegazione": "Obbligatorio significa che il parere va chiesto; vincolante che va anche seguito. L'obbligo di chiederlo non comporta quello di conformarvisi."
     },
     {
       "id": "u06-q505",
@@ -2318,15 +2320,15 @@
         "ufficio",
         "organo"
       ],
-      "domanda": "Quale affermazione descrive correttamente l’organizzazione pubblica?",
+      "domanda": "Quando l'atto di chi lavora per un ente pubblico è imputato direttamente all'ente?",
       "opzioni": [
-        "Ogni dipendente è un organo costituzionale dell’ente",
-        "Ogni segreteria può sempre impegnare l’ente verso terzi",
-        "Le competenze individuano chi può agire con effetti imputati all’ente",
-        "La potestà pubblica dipende dal consenso di ciascun destinatario"
+        "Ogni volta che è compiuto da un dipendente dell'ente in orario di servizio",
+        "Solo quando l'ente lo ratifica con una deliberazione successiva",
+        "Quando chi agisce è titolare di un organo, abilitato a esprimere la volontà dell'ente",
+        "Quando il destinatario dell'atto presta il proprio consenso"
       ],
       "corretta": 2,
-      "spiegazione": "L’imputazione dell’attività all’ente dipende dalle competenze giuridiche, non dalla mera presenza di un lavoratore nell’apparato."
+      "spiegazione": "È organo solo l'ufficio abilitato a esprimere la volontà dell'ente: lavorare per l'ente non basta, e non occorrono ratifiche né il consenso dei destinatari."
     },
     {
       "id": "u06-q506",
@@ -2466,7 +2468,7 @@
         "separazione-dei-poteri"
       ],
       "domanda": "Qual è la differenza tra potere in senso soggettivo e funzione in senso oggettivo?",
-      "risposta": "Il primo considera gli organi o complessi di organi; la seconda il tipo di attività esercitata. Forma e contenuto dell’atto possono non corrispondere allo schema più semplice della separazione."
+      "risposta": "Il potere in senso soggettivo è un complesso di organi; la funzione in senso oggettivo è un tipo di attività. Le due cose possono non coincidere: un organo può svolgere un'attività che per contenuto appartiene a un'altra funzione, come il Governo quando emana un regolamento."
     },
     {
       "id": "u06-q512",
@@ -2534,15 +2536,15 @@
       "concetti": [
         "separazione-dei-poteri"
       ],
-      "domanda": "Un regolamento governativo pone regole generali. Quale distinzione aiuta a descriverlo?",
+      "domanda": "Un regolamento del Governo pone regole generali e astratte. Come si qualifica questa attività?",
       "opzioni": [
-        "È una legge parlamentare perché contiene norme generali",
-        "Non svolge mai alcuna attività normativa perché viene dal Governo",
-        "Forma dell’atto e contenuto materiale della funzione vanno distinti",
-        "È una sentenza perché applica un indirizzo politico"
+        "È legislativa anche in senso formale, perché pone norme generali",
+        "È materialmente giurisdizionale, perché applica la legge ai casi",
+        "È materialmente legislativa, ma l'atto non è una legge formale",
+        "È soltanto amministrativa, perché il Governo non pone mai norme"
       ],
       "corretta": 2,
-      "spiegazione": "Il contenuto normativo non rende il regolamento una legge in senso formale e non ne modifica automaticamente la forza."
+      "spiegazione": "Il criterio materiale guarda al contenuto dell'atto, quello formale alla veste e alla provenienza: il regolamento ha contenuto normativo ma non è legge, e resta subordinato a essa."
     },
     {
       "id": "u06-q516",
@@ -2630,7 +2632,7 @@
         {
           "testo": "Garanzie delle minoranze",
           "chiavi": [
-            "rigidita",
+            "rigidit",
             "qualificate"
           ]
         },
@@ -2752,6 +2754,59 @@
       "domanda": "Che cos'è il controllo di merito e perché è più incisivo di quello di legittimità?",
       "risposta": "È il controllo che valuta non solo se l'atto è conforme alla legge, ma anche se è opportuno e conveniente. È più incisivo perché sindaca la scelta stessa dell'organo attivo e ne restringe l'autonomia. Alla Corte costituzionale il sindacato di merito sulle leggi è precluso.",
       "id": "u06-q703"
+    },
+    {
+      "id": "u06-q704",
+      "tipo": "flashcard",
+      "lezione": "u06-l1",
+      "livello": "base",
+      "pagine": [
+        52,
+        53
+      ],
+      "concetti": [
+        "separazione-dei-poteri",
+        "conflitto-di-attribuzione"
+      ],
+      "domanda": "Chi ha teorizzato la separazione dei poteri e con quale strumento sono difese oggi le competenze costituzionali degli organi?",
+      "risposta": "Il principio è stato teorizzato da Locke e da Montesquieu, che ne pose le basi nello Spirito delle leggi (1748). Oggi le competenze che la Costituzione assegna ai diversi organi sono difese anche dal conflitto di attribuzione, deciso dalla Corte costituzionale."
+    },
+    {
+      "id": "u06-q705",
+      "tipo": "flashcard",
+      "lezione": "u06-l3",
+      "livello": "medio",
+      "pagine": [
+        57,
+        57
+      ],
+      "concetti": [
+        "incompetenza"
+      ],
+      "domanda": "Quando l'incompetenza è assoluta e quando è relativa?",
+      "risposta": "È assoluta quando l'autore dell'atto appartiene a un ramo dell'amministrazione diverso da quello competente: l'autorità scolastica che espropria un terreno per costruire una scuola. È relativa quando appartiene allo stesso ramo: un ufficio finanziario periferico che adotta un atto del ministro. C'è incompetenza anche quando agisce un ente diverso da quello legittimato, come la Regione che legifera su una materia riservata allo Stato."
+    },
+    {
+      "id": "u06-q706",
+      "tipo": "multipla",
+      "lezione": "u06-l3",
+      "livello": "medio",
+      "pagine": [
+        55,
+        55
+      ],
+      "concetti": [
+        "atto-giuridico"
+      ],
+      "domanda": "Quale di questi atti è un provvedimento amministrativo, e non un atto strumentale?",
+      "opzioni": [
+        "Il parere di un organo consultivo",
+        "Una certificazione",
+        "Un'espropriazione",
+        "Una proposta interna all'ufficio"
+      ],
+      "corretta": 2,
+      "spiegazione": "Con il provvedimento l'autorità dispone dell'interesse pubblico incidendo sulle situazioni del privato (espropriazioni, concessioni, autorizzazioni); certificazioni e pareri sono atti strumentali, al servizio del provvedimento."
     }
   ]
 }

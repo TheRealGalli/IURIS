@@ -1,5 +1,38 @@
 # Stato e qualità dei contenuti
 
+## Aggiornamento al 1 dicembre 2026 (revisione di qualità: rimandi, quiz, cronologia)
+
+Revisione di tutte e sette le materie con 85 subagenti: 78 revisori di unità (rimandi interni, ogni domanda una per
+una, eventi, chiarezza) e 7 revisori di materia (cronologia intera, rimandi e coerenza tra unità). Istruzioni in
+[`fase-qualita/brief.md`](fase-qualita/brief.md), resoconti in `fase-qualita/<materia>-gNN.md` e `<materia>-materia.md`
+(con doppioni di eventi, eventi marginali e dubbi aperti).
+
+| Materia | Domande (prima → dopo) | Eventi nuovi |
+|---|---|---|
+| Diritto costituzionale | 2.567 → 2.675 | 30 |
+| Diritto privato | 1.733 → 1.995 | 7 |
+| Diritto romano | 1.644 → 1.706 | 17 |
+| Filosofia A-L | 1.026 → 1.061 | 9 |
+| Filosofia M-Z | 1.090 → 1.126 | 5 |
+| Filosofia SSG | 1.367 → 1.420 | 6 |
+| Storia del diritto italiano | 1.197 → 1.321 | 29 |
+
+- **Progressi degli studenti**: nessun id di lezione, domanda, voce o evento tolto o cambiato, nessuna domanda ha
+  cambiato tipo o lezione (elenco di prima in `fase-qualita/id-prima.json`). Le domande sbagliate sono corrette sul posto.
+- **Rimandi**: i testi rimandano alle unità con il numero che vede lo studente (`ordine`) e il titolo; in Romano
+  l'età regia non dice più «capitolo II» per l'unità 3.
+- **Schede «Ordina» della cronologia**: il loro id contiene gli id degli eventi, quindi un evento nuovo le spostava.
+  Ora i gruppi pubblicati sono fissati in `studio/src/lib/cronologia-gruppi.json` (`scripts/gruppi-cronologia.mjs`,
+  nel `prebuild`; `--controlla` in `check:build`): le 193 schede di prima hanno lo stesso id.
+- Le schede «Quando si colloca…?» non mostrano più l'anno contenuto nel titolo dell'evento.
+- Originali di Romano e approfondimenti: «Gai. 4.12» scritto per esteso («Gaio, *Istituzioni* 4.12»).
+- Aperto: doppioni ed eventi marginali della cronologia segnalati nei resoconti di materia (non cancellati); in Romano
+  `ev-lex-valeria-de-provocatione` e `ev-appio-claudio-cieco` indicano fatti diversi in unità diverse; in `esame.json`
+  di costituzionale due tracce (torre-13, torre-19) puntano alla lezione sbagliata; alcune domande generate della
+  serie «procedimenti» di costituzionale sono da rigenerare.
+
+---
+
 ## Aggiornamento al 23 novembre 2026 (terzo giro: privato, età regia, pulizia dei glossari)
 
 | Materia | Unità / lezioni | Voci | Definizione mediana (parole) | Relazioni per voce | Collegamenti ogni 100 parole di sintesi | Approfondimenti | Domande (min per lezione) | Eventi | Sintesi: parole per pagina | Mediana per lezione |
