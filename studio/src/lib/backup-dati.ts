@@ -24,6 +24,8 @@ const intero = (v: unknown, dove: string) => numero(v, dove, true);
 const positivo = (v: unknown, dove: string) => intero(v, dove) > 0 ? v : errore(dove);
 const booleano = (v: unknown, dove: string) => typeof v === 'boolean' ? v : errore(dove);
 const scelta = (v: unknown, valori: readonly unknown[], dove: string) => valori.includes(v) ? v : errore(dove);
+/** Domande di verifica riservate a una lezione appena studiata: è anche il massimo accettato in un backup. */
+export const DOMANDE_VERIFICA_INIZIALE = 18;
 export const slugBackupValido = (v: unknown): v is string => typeof v === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(v) && v.length <= 160;
 const slug = (v: unknown, dove: string) => slugBackupValido(v) ? v : errore(dove);
 const data = (v: unknown, dove: string) => {
@@ -119,7 +121,7 @@ export function validaProgresso(v: unknown, dove: string): Progresso {
     if (l.verificaIniziale !== undefined) {
       const verifica = oggetto(l.verificaIniziale, d); giorno(verifica.giorno, d);
       const ids = array(verifica.domande, d); ids.forEach((id) => testo(id, d));
-      if (ids.length > 6 || new Set(ids).size !== ids.length) errore(`${d}.verificaIniziale`);
+      if (ids.length > DOMANDE_VERIFICA_INIZIALE || new Set(ids).size !== ids.length) errore(`${d}.verificaIniziale`);
     }
   });
   mappa(p.carte, `${dove}.carte`, (v, d) => {

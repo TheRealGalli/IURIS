@@ -149,7 +149,7 @@ export default function Progressi() {
           </div>
           <label className="row-between small">Domande nuove al giorno
             <select className="select" value={p.nuovePerGiorno} onChange={(e) => impostaNuove(slug, Number(e.target.value))}>
-              {[...new Set([10, 15, 25, 35, 40, NUOVE_PER_GIORNO_DEFAULT, 60, 100, p.nuovePerGiorno])].sort((a, b) => a - b).map((n) => <option key={n} value={n}>{n}</option>)}
+              {[...new Set([10, 15, 25, 35, 40, 50, 75, 100, NUOVE_PER_GIORNO_DEFAULT, 200, 300, p.nuovePerGiorno])].sort((a, b) => a - b).map((n) => <option key={n} value={n}>{n}</option>)}
             </select>
           </label>
           <p className="faint tiny" style={{ margin: 0 }}>Il limite delle nuove vale per questa materia e si rinnova ogni giorno. I ripassi in scadenza sono sempre inclusi; ogni lezione appena studiata può aggiungere fino a {DOMANDE_VERIFICA_INIZIALE} domande di verifica.</p>

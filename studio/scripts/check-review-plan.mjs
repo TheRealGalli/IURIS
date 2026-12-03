@@ -65,7 +65,7 @@ try {
         id: `ev-${i + 1}`, anno: i * 100 - 300, data: `Data ${i + 1}`, titolo: `Evento ${i + 1}`,
         descrizione: `Descrizione evento ${i + 1}`, tipo: i === 0 ? 'periodo' : 'evento', unita: 'u1',
       })), domande: questions, mancanti: [] });
-    // I casi storici verificano ancora un limite personalizzato25; il default50 ha casi dedicati.
+    // I casi storici verificano ancora un limite personalizzato25; il default150 ha casi dedicati.
     store.impostaNuove(slug, 25);
     return {
       slug, idx,
@@ -82,41 +82,41 @@ try {
   };
 
   check('Limite ordinario e verifica della terza lezione', () => {
-    const f = fixture([15, 15, 15]);
-    f.mark(0); f.mark(1);
+    const f = fixture([30, 30, 30]);
+    f.mark(0, yesterday); f.mark(1, yesterday);
     let p = f.plan();
     assert.equal(p.nuove.length, 25);
     assert.equal(p.extraNuove, 0);
-    assert.equal(p.inAttesa, 5);
+    assert.equal(p.inAttesa, 35);
     noDuplicates(p);
     f.mark(2);
     p = f.plan();
-    assert.equal(p.nuove.length, 31);
-    assert.equal(p.extraNuove, 6);
-    assert.equal(p.verifiche.length, 18, 'le verifiche hanno priorità anche quando sono già incluse nelle 25 ordinarie');
-    assert.equal(p.inAttesa, 14);
-    assert.deepEqual(ids(p.nuove.filter((q) => q.lezione === 'l3')), ids(f.questions(2).slice(0, 6)));
-    assert.deepEqual(f.read().lezioni.l3.verificaIniziale.domande, ids(f.questions(2).slice(0, 6)));
+    assert.equal(p.nuove.length, 43);
+    assert.equal(p.extraNuove, 18);
+    assert.equal(p.verifiche.length, 18);
+    assert.equal(p.inAttesa, 47);
+    assert.deepEqual(ids(p.nuove.filter((q) => q.lezione === 'l3')), ids(f.questions(2).slice(0, 18)));
+    assert.deepEqual(f.read().lezioni.l3.verificaIniziale.domande, ids(f.questions(2).slice(0, 18)));
     noDuplicates(p);
   });
 
-  check('Sei domande fisse dopo aver esaurito il limite', () => {
-    const f = fixture([25, 15]);
+  check('Diciotto domande fisse dopo aver esaurito il limite', () => {
+    const f = fixture([25, 45]);
     f.mark(0, yesterday);
     f.questions(0).forEach((q) => f.answer(q));
     f.mark(1);
     const initial = f.plan();
     assert.equal(initial.nuoveFatteOggi, 25);
-    assert.equal(initial.nuove.length, 6);
-    assert.equal(initial.extraNuove, 6);
-    assert.equal(initial.inAttesa, 9);
+    assert.equal(initial.nuove.length, 18);
+    assert.equal(initial.extraNuove, 18);
+    assert.equal(initial.inAttesa, 27);
     initial.nuove.forEach((q) => f.answer(q));
     const after = f.plan();
-    assert.equal(after.nuoveFatteOggi, 31);
-    assert.equal(after.nuove.length, 0, 'la riserva non deve scorrere alle successive sei');
+    assert.equal(after.nuoveFatteOggi, 43);
+    assert.equal(after.nuove.length, 0, 'la riserva non deve scorrere alle successive diciotto');
     assert.equal(after.extraNuove, 0);
     assert.equal(after.verifiche.length, 0);
-    assert.equal(after.inAttesa, 9);
+    assert.equal(after.inAttesa, 27);
     noDuplicates(after);
   });
 
@@ -140,7 +140,7 @@ try {
   });
 
   check('Compatibilità con i backup precedenti', () => {
-    const f = fixture([25, 15]);
+    const f = fixture([25, 45]);
     f.mark(0, yesterday); f.mark(1);
     f.questions(0).forEach((q) => f.answer(q));
     const backup = f.read();
@@ -149,26 +149,26 @@ try {
     store.importa(f.slug, JSON.stringify({ progresso: backup }));
     let p = f.plan();
     assert.equal(p.nuoveFatteOggi, 25, 'le vecchie carte con una sola risposta hanno ancora la data ricostruibile');
-    assert.equal(p.nuove.length, 6, 'una lezione già marcata oggi riceve comunque la verifica iniziale');
-    assert.deepEqual(ids(p.nuove), ids(f.questions(1).slice(0, 6)));
+    assert.equal(p.nuove.length, 18, 'una lezione già marcata oggi riceve comunque la verifica iniziale');
+    assert.deepEqual(ids(p.nuove), ids(f.questions(1).slice(0, 18)));
     f.answer(f.questions(0)[0], new Date('2026-11-06T13:00:00+01:00'));
     p = f.plan(new Date('2026-11-06T14:00:00+01:00'));
     assert.equal(p.nuoveFatteOggi, 25, 'la prima ripetizione dopo la migrazione deve conservare la data nota');
     p.nuove.forEach((q) => f.answer(q, new Date('2026-11-06T14:00:00+01:00')));
-    assert.equal(f.plan(new Date('2026-11-06T15:00:00+01:00')).nuove.length, 0, 'anche la riserva ricostruita resta sulle stesse sei domande');
+    assert.equal(f.plan(new Date('2026-11-06T15:00:00+01:00')).nuove.length, 0, 'anche la riserva ricostruita resta sulle stesse diciotto domande');
     noDuplicates(p);
   });
 
   check('Il giorno dopo non eredita gli extra', () => {
-    const f = fixture([15, 15, 15]);
+    const f = fixture([30, 30, 30]);
     f.mark(0); f.mark(1); f.mark(2);
-    assert.equal(f.plan().nuove.length, 31);
+    assert.equal(f.plan().nuove.length, 61);
     const p = f.plan(tomorrow);
     assert.equal(p.nuoveFatteOggi, 0);
     assert.equal(p.nuove.length, 25);
     assert.equal(p.extraNuove, 0);
     assert.equal(p.verifiche.length, 0, 'la priorità della verifica scade con il giorno locale');
-    assert.equal(p.inAttesa, 20);
+    assert.equal(p.inAttesa, 65);
     noDuplicates(p);
   });
 
@@ -264,13 +264,19 @@ try {
     store.aggiorna(f.slug, (p) => { for (const c of Object.values(p.carte)) c.due = yesterday.toISOString(); });
     f.mark(1); f.mark(2);
     const plan = f.plan();
-    assert.equal(plan.verifiche.length, 12);
-    assert.equal(plan.extraNuove, 12, 'le verifiche restano extra quando le ordinarie sono delle lezioni precedenti');
+    assert.equal(plan.verifiche.length, 23);
+    assert.equal(plan.extraNuove, 23, 'le verifiche restano extra quando le ordinarie sono delle lezioni precedenti');
     const session = sessioneRipasso(f.idx, f.read(), now);
     const verificationIds = new Set(ids(plan.verifiche));
-    assert.deepEqual(new Set(ids(session.domande.slice(0, 12))), verificationIds);
-    assert(session.domande.slice(12).every((q) => !verificationIds.has(q.id)));
-    assert.deepEqual(ids(session.domande.slice(12, 12 + plan.scadute.length)), ids(plan.scadute), 'nessun rimescolamento dei ripassi FSRS');
+    assert.deepEqual(new Set(ids(session.domande.slice(0, 23))), verificationIds);
+    const resto = session.domande.slice(23);
+    assert(resto.every((q) => !verificationIds.has(q.id)));
+    const scaduteIds = new Set(ids(plan.scadute));
+    assert.deepEqual(ids(resto.filter((q) => scaduteIds.has(q.id))), ids(plan.scadute), 'nessun rimescolamento dei ripassi FSRS');
+    const ordinarie = plan.nuove.filter((q) => !verificationIds.has(q.id));
+    assert.deepEqual(ids(resto.filter((q) => !scaduteIds.has(q.id))), ids(ordinarie), 'le nuove ordinarie conservano il loro ordine');
+    assert(resto.findIndex((q) => !scaduteIds.has(q.id)) < plan.scadute.length, 'le nuove non aspettano la fine dei ripassi');
+    assert(resto.slice(0, 6).some((q) => scaduteIds.has(q.id)) && resto.slice(0, 6).some((q) => !scaduteIds.has(q.id)), 'ripassi e nuove si alternano in proporzione');
     assert.equal(session.domande.length, plan.scadute.length + plan.nuove.length);
     assert.equal(new Set(ids(session.domande)).size, session.domande.length);
     assert(session.domande.some((q) => q.inversa), 'le inverse già introdotte rimangono fra le scadute');
@@ -281,7 +287,7 @@ try {
     f.mark(0, yesterday); f.mark(1);
     const plan = f.plan(), verificationIds = new Set(ids(plan.verifiche));
     assert.equal(plan.extraNuove, 0);
-    assert.equal(plan.verifiche.length, 6);
+    assert.equal(plan.verifiche.length, 8);
     const [a, b] = f.questions(0), [c, d] = plan.verifiche;
     const input = [a, c, b, d, a];
     const ordered = ordinaRipasso(input, plan.verifiche);
@@ -290,7 +296,7 @@ try {
     assert.strictEqual(ordinaRipasso(ordered, plan.verifiche), ordered);
     assert.strictEqual(ordinaRipasso(input, []), input);
     const session = sessioneRipasso(f.idx, f.read(), now);
-    assert(session.domande.slice(0, 6).every((q) => verificationIds.has(q.id)));
+    assert(session.domande.slice(0, 8).every((q) => verificationIds.has(q.id)));
   });
 
   check('Ripresa dopo una nuova lezione: verifiche davanti alla coda, prefisso e ripetizioni conservati', () => {
@@ -306,8 +312,8 @@ try {
     const resumed = integraRipasso(saved, [...plan.scadute, ...plan.nuove, plan.verifiche[0]], plan.verifiche);
     assert.equal(resumed.i, saved.i); assert.strictEqual(resumed.voti, saved.voti);
     assert.strictEqual(resumed.coda[0], saved.coda[0]);
-    assert.deepEqual(ids(resumed.coda.slice(resumed.i, resumed.i + 6)), ids(plan.verifiche));
-    assert.deepEqual(ids(resumed.coda.slice(resumed.i + 6, resumed.i + 9)), [b.id, c.id, a.id]);
+    assert.deepEqual(ids(resumed.coda.slice(resumed.i, resumed.i + 8)), ids(plan.verifiche));
+    assert.deepEqual(ids(resumed.coda.slice(resumed.i + 8, resumed.i + 11)), [b.id, c.id, a.id]);
     assert.equal(resumed.coda.filter((q) => q.id === a.id).length, 2, 'la ripetizione già prevista rimane');
     assert(resumed.s.domande.every((q, i) => i >= saved.s.domande.length || q === saved.s.domande[i]));
     assert.equal(new Set(ids(resumed.s.domande)).size, resumed.s.domande.length);
@@ -334,11 +340,11 @@ try {
     f.answer(first);
     store.aggiorna(f.slug, (p) => { p.carte[first.id].due = yesterday.toISOString(); });
     const plan = f.plan();
-    assert.equal(plan.verifiche.length, 5, 'la riserva non scorre a una settima domanda');
+    assert.equal(plan.verifiche.length, 7, 'la riserva non scorre a un\'altra domanda');
     assert(!ids(plan.verifiche).includes(first.id));
     assert(ids(plan.scadute).includes(first.id));
     const session = sessioneRipasso(f.idx, f.read(), now);
-    assert.equal(session.domande[5].id, first.id, 'la carta introdotta torna fra i ripassi, dopo le verifiche ancora nuove');
+    assert.equal(session.domande[7].id, first.id, 'la carta introdotta torna fra i ripassi, dopo le verifiche ancora nuove');
     const saved = { origine: 'modo=ripasso', s: { titolo: 'Ripasso del giorno', domande: [first, ...plan.verifiche], registra: true },
       coda: [first, ...plan.verifiche, first], i: 1, voti: [Rating.Again], quando: now.toISOString() };
     const resumed = integraRipasso(saved, plan.verifiche, [first, ...plan.verifiche]);
@@ -349,7 +355,7 @@ try {
     const f = fixture([8]);
     const midnight = new Date('2026-11-05T23:30:00Z');
     f.mark(0, midnight);
-    assert.equal(f.plan().verifiche.length, 6);
+    assert.equal(f.plan().verifiche.length, 8);
     assert.equal(f.plan(tomorrow).verifiche.length, 0);
   });
 
@@ -363,20 +369,20 @@ try {
     }
   });
 
-  check('Default50, vecchi default25 e35 migrati, limiti personalizzati sopravvivono al riavvio/import', () => {
-    assert.equal(store.NUOVE_PER_GIORNO_DEFAULT, 50);
-    const fresh = read('default50'); assert.equal(fresh.nuovePerGiorno, 50);
-    for (const vecchio of [25, 35]) {
+  check('Default150, vecchi default25, 35 e50 migrati, limiti personalizzati sopravvivono al riavvio/import', () => {
+    assert.equal(store.NUOVE_PER_GIORNO_DEFAULT, 150);
+    const fresh = read('default50'); assert.equal(fresh.nuovePerGiorno, 150);
+    for (const vecchio of [25, 35, 50]) {
       storage.setItem(`iuris:v1:prog:legacy${vecchio}`, JSON.stringify({ ...fresh, nuovePerGiorno: vecchio }));
-      assert.equal(read(`legacy${vecchio}`).nuovePerGiorno, 50, `il vecchio default ${vecchio} passa a 50`);
+      assert.equal(read(`legacy${vecchio}`).nuovePerGiorno, 150, `il vecchio default ${vecchio} passa a 150`);
       store.importa(`import-legacy${vecchio}`, JSON.stringify({ ...fresh, nuovePerGiorno: vecchio }));
-      assert.equal(read(`import-legacy${vecchio}`).nuovePerGiorno, 50);
+      assert.equal(read(`import-legacy${vecchio}`).nuovePerGiorno, 150);
       store.importaTutto(JSON.stringify({ ...fresh, nuovePerGiorno: vecchio }), `full-legacy${vecchio}`);
-      assert.equal(read(`full-legacy${vecchio}`).nuovePerGiorno, 50);
+      assert.equal(read(`full-legacy${vecchio}`).nuovePerGiorno, 150);
     }
     storage.setItem('iuris:v1:prog:legacy40', JSON.stringify({ ...fresh, nuovePerGiorno: 40 }));
     assert.equal(read('legacy40').nuovePerGiorno, 40);
-    for (const scelto of [25, 35]) {
+    for (const scelto of [25, 35, 50]) {
       store.impostaNuove('default50', scelto);
       assert.equal(read('default50').nuovePerGiornoPersonalizzato, true);
       store.importa(`explicit${scelto}`, store.esporta('default50'));
@@ -409,7 +415,7 @@ try {
     // La verifica iniziale di una lezione studiata dopo non sceglie le domande tolte.
     const g = fixture([8]); store.togliDalProgramma(g.slug, g.questions(0)[0].id, now); g.mark(0);
     assert(!g.read().lezioni.l1.verificaIniziale.domande.includes(g.questions(0)[0].id));
-    assert.equal(g.plan().verifiche.length, 6);
+    assert.equal(g.plan().verifiche.length, 7);
     // Una sessione ripresa salta le tolte (anche quelle già in coda), senza toccare le risposte date.
     const saved = { origine: 'modo=ripasso', s: { titolo: 'Ripasso del giorno', domande: [c, a, b], registra: true },
       coda: [c, a, b, a], i: 1, voti: [Rating.Good], quando: now.toISOString() };
@@ -597,13 +603,13 @@ try {
       assert.deepEqual(new Set(idx.domandeGlossario.map((q) => q.glossario)), new Set(corso.concetti.map((c) => c.id)));
       assert.deepEqual(new Set(idx.domandeCronologia.filter((q) => q.tipo === 'flashcard').map((q) => q.cronologia)), new Set(corso.eventi.map((e) => e.id)));
       const plan = ripassoDiOggi(idx, p, now);
-      assert.equal(plan.nuove.length, Math.min(50, all.length)); assert.equal(plan.nuoveTotali, all.length);
+      assert.equal(plan.nuove.length, Math.min(150, all.length)); assert.equal(plan.nuoveTotali, all.length);
       for (const family of ['lezioni', 'glossario', 'cronologia']) assert(plan.nuovePerFamiglia[family] > 0);
       const seen = new Set();
       // Simula solo le prime introduzioni: FSRS e persistenza sono verificati separatamente sopra.
-      for (let day = 0; day <= Math.ceil(all.length / 50); day++) {
+      for (let day = 0; day <= Math.ceil(all.length / 150); day++) {
         const date = new Date(now); date.setDate(date.getDate() + day);
-        const daily = ripassoDiOggi(idx, p, date); assert(daily.nuove.length <= 50);
+        const daily = ripassoDiOggi(idx, p, date); assert(daily.nuove.length <= 150);
         for (const q of daily.nuove) {
           assert(!seen.has(q.id)); seen.add(q.id);
           p.carte[q.id] = { due: '2099-01-01T00:00:00Z', introdotta: date.toISOString(), reps: 1 };

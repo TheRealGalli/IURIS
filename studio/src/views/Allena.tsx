@@ -2,7 +2,7 @@ import { archivio, inDemo } from '../lib/archivio';
 import { useEffect, useMemo, useState } from 'react';
 import { useCorso, type Indice } from '../lib/data';
 import { href, vai } from '../lib/router';
-import { nelProgramma, ordinaRipasso, padronanzaDomanda, registraRisposta, ripassoDiOggi, type Voto } from '../lib/srs';
+import { alternaRipasso, nelProgramma, ordinaRipasso, padronanzaDomanda, registraRisposta, ripassoDiOggi, type Voto } from '../lib/srs';
 import { DOMANDE_VERIFICA_INIZIALE, domandeTolte, fuoriProgramma, rimettiNelProgramma, togliDalProgramma, useProgresso, type Progresso } from '../lib/store';
 import { TIPI_DOMANDA, type Domanda, type TipoDomanda } from '../lib/types';
 import { articoliCollegati } from '../lib/norme';
@@ -59,7 +59,7 @@ export function senzaTolte(salvata: Salvata, p: Progresso): Salvata {
 }
 
 const MODI: { k: Modo; t: string; d: string; icon: string }[] = [
-  { k: 'ripasso', t: 'Ripasso del giorno', d: 'Prima le verifiche delle lezioni appena studiate, poi le domande in scadenza e le altre nuove.', icon: 'allena' },
+  { k: 'ripasso', t: 'Ripasso del giorno', d: 'Prima le verifiche delle lezioni appena studiate, poi le domande in scadenza alternate alle altre nuove.', icon: 'allena' },
   { k: 'libero', t: 'Quiz libero', d: 'Scegli unità, tipi di domanda e quantità.', icon: 'percorso' },
   { k: 'inverse', t: 'Schede inverse', d: 'Dalla definizione al termine del glossario. Nel ripasso si attivano studiando le lezioni pertinenti; qui puoi anticiparle.', icon: 'glossario' },
   { k: 'deboli', t: 'Punti deboli', d: 'Solo le domande che hai sbagliato o che stai dimenticando.', icon: 'fiamma' },
@@ -158,7 +158,7 @@ export default function Allena({ query }: { query: URLSearchParams }) {
 
 export function sessioneRipasso(idx: Indice, p: Progresso, now = new Date()): Sessione {
   const r = ripassoDiOggi(idx, p, now);
-  return { titolo: 'Ripasso del giorno', domande: ordinaRipasso([...r.scadute, ...r.nuove], r.verifiche), registra: true };
+  return { titolo: 'Ripasso del giorno', domande: ordinaRipasso(alternaRipasso(r.scadute, r.nuove), r.verifiche), registra: true };
 }
 
 function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale: Modo }) {

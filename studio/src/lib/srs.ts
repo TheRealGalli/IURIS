@@ -111,6 +111,22 @@ export function ordinaRipasso(domande: Domanda[], verifiche: Domanda[]): Domanda
   return ordinate.every((q, i) => q === domande[i]) ? domande : ordinate;
 }
 
+/**
+ * Distribuisce le nuove in mezzo ai ripassi, in proporzione: una coda lunga di ripassi (o di domande sbagliate
+ * che tornano) non le rimanda più a fine sessione. L'ordine interno delle due liste non cambia.
+ */
+export function alternaRipasso(scadute: Domanda[], nuove: Domanda[]): Domanda[] {
+  const n = scadute.length + nuove.length, m = nuove.length;
+  if (!m || !scadute.length) return [...scadute, ...nuove];
+  const out: Domanda[] = [];
+  let s = 0, k = 0;
+  for (let i = 0; i < n; i++) {
+    const nuova = Math.floor((i + 1) * m / n + 0.5) > Math.floor(i * m / n + 0.5);
+    out.push(nuova ? nuove[k++] : scadute[s++]);
+  }
+  return out;
+}
+
 export type FamigliaRipasso = 'lezioni' | 'glossario' | 'cronologia';
 export const famigliaDomanda = (q: Domanda): FamigliaRipasso => q.glossario || q.inversa ? 'glossario' : q.cronologia ? 'cronologia' : 'lezioni';
 const conteggiVuoti = (): Record<FamigliaRipasso, number> => ({ lezioni: 0, glossario: 0, cronologia: 0 });
@@ -151,7 +167,7 @@ function mescolaFamiglie(nuove: Domanda[], idx: Indice, p: Progresso, limite: nu
   return out;
 }
 
-/** Tutte le famiglie condividono il budget; le sei verifiche fisse restano l'unica eccezione. */
+/** Tutte le famiglie condividono il budget; le verifiche fisse delle lezioni appena studiate restano l'unica eccezione. */
 export function ripassoDiOggi(idx: Indice, p: Progresso, now = new Date()) {
   const scadute: Domanda[] = [];
   const sbloccate = domandeSbloccate(idx, p);

@@ -4,17 +4,17 @@ import { archivio, apriArchivioDemo, chiudiArchivioDemo, inDemo } from './archiv
 import type { Card } from 'ts-fsrs';
 import { isoDi, oggiISO } from './util';
 import { applicaAzioneSegno, idSezioneTestoValido, normalizzaSegno, paginaValida, segnoNellaSelezione, spostaCronologiaSegni, type DocumentoOriginale, type LetturaOriginale, type RettangoloSegno, type SegnoOriginale } from './originali';
-import { chiaveExtraValida, leggiBackup, preparaBackup, slugBackupValido, type BackupDati, type RiepilogoBackup } from './backup-dati';
+import { chiaveExtraValida, DOMANDE_VERIFICA_INIZIALE, leggiBackup, preparaBackup, slugBackupValido, type BackupDati, type RiepilogoBackup } from './backup-dati';
 import { haTabelle, migraProgressi, migrazioneValida, type Migrazione } from './migrazione';
 
 export type { RiepilogoBackup } from './backup-dati';
 
 export type CartaSalvata = Omit<Card, 'due' | 'last_review'> & { due: string; last_review?: string; introdotta?: string };
 
-export const DOMANDE_VERIFICA_INIZIALE = 6;
-export const NUOVE_PER_GIORNO_DEFAULT = 50;
+export { DOMANDE_VERIFICA_INIZIALE };
+export const NUOVE_PER_GIORNO_DEFAULT = 150;
 /** Default precedenti: chi non ha mai scelto un limite a mano passa al default corrente. */
-const DEFAULT_PRECEDENTI = [25, 35];
+const DEFAULT_PRECEDENTI = [25, 35, 50];
 
 export interface Giorno { lette: number; risposte: number; corrette: number; secondi: number }
 
@@ -50,7 +50,7 @@ export const domandeTolte = (p: Progresso): string[] => Object.entries(p.fuoriPr
   .filter(([, s]) => s.fuori).sort(([, a], [, b]) => b.quando.localeCompare(a.quando)).map(([id]) => id);
 
 const vuoto = (): Progresso => ({ versione: 1, lezioni: {}, carte: {}, esiti: {}, giorni: {}, nuovePerGiorno: NUOVE_PER_GIORNO_DEFAULT });
-/** I vecchi default (25, poi 35) passano al default corrente; un limite scelto a mano (anche 25 o 35) resta. */
+/** I vecchi default (25, 35, poi 50) passano al default corrente; un limite scelto a mano (anche 25 o 35) resta. */
 function migraLimiteNuove(p: Progresso): Progresso {
   return DEFAULT_PRECEDENTI.includes(p.nuovePerGiorno) && p.nuovePerGiornoPersonalizzato !== true
     ? { ...p, nuovePerGiorno: NUOVE_PER_GIORNO_DEFAULT } : p;
@@ -265,7 +265,7 @@ export function segnaStudiata(slug: string, lezione: string, studiata: boolean, 
     if (studiata) {
       if (!l.studiata) {
         giornoDi(p, isoDi(now)).lette += 1;
-        // Una piccola verifica fissa: rispondere non fa scorrere la riserva sulle domande successive.
+        // Una verifica fissa (in pratica le domande della lezione): rispondere non fa scorrere la riserva sulle domande successive.
         // Togliere e rimettere «Studiata» non genera altre domande extra.
         if (!l.verificaIniziale) l.verificaIniziale = {
           giorno: isoDi(now),

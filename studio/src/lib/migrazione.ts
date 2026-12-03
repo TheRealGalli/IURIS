@@ -3,6 +3,7 @@
 // Qui solo funzioni pure, senza archivio: le usa store.ts e le prova scripts/check-migrazione.mjs.
 import type { Migrazione, FonteMigrazione, TabellaMigrazione } from './types';
 import type { Progresso } from './store';
+import { DOMANDE_VERIFICA_INIZIALE } from './backup-dati';
 
 export type { Migrazione, FonteMigrazione, TabellaMigrazione } from './types';
 
@@ -75,7 +76,7 @@ export function rinomina(p: Progresso, d: Pick<FonteMigrazione, 'lezioni' | 'dom
     const copia = { ...l };
     if (copia.verificaIniziale) {
       const domande = [...new Set(copia.verificaIniziale.domande.map(dom).filter((x): x is string => !!x))];
-      copia.verificaIniziale = { ...copia.verificaIniziale, domande: domande.slice(0, 6) };
+      copia.verificaIniziale = { ...copia.verificaIniziale, domande: domande.slice(0, DOMANDE_VERIFICA_INIZIALE) };
     }
     lezioni[nuovo] = lezioni[nuovo] ? fondiLezione(lezioni[nuovo], copia) : copia;
   }
