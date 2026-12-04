@@ -424,6 +424,22 @@ function buildCorso(materiaDir, materiaSlug, nomeCartella) {
       ...(d.finoAVersione !== undefined ? { finoAVersione: d.finoAVersione } : {}), lezioni: d.lezioni, domande: d.domande })) };
   }
 
+  // programma.json: domande, voci e date messe da parte nella rassegna (restano nei file, non entrano da sole nel ripasso).
+  // Non cancella niente e non tocca gli id: chi le ha già studiate conserva scheda e voti (vedi CONTENUTI.md).
+  const programma = facoltativo('programma.json');
+  if (programma) {
+    const segna = (ids, elenco, cosa, campo) => {
+      const perId = new Map(elenco.map((x) => [x.id, x])), ignoti = [];
+      for (const id of new Set(ids ?? [])) { const x = perId.get(id); if (x) x[campo] = true; else ignoti.push(id); }
+      if (ignoti.length) avvisi.push(`programma.json: ${ignoti.length} ${cosa} inesistenti: ${ignoti.slice(0, 8).join(', ')}${ignoti.length > 8 ? '…' : ''}`);
+    };
+    segna(programma.facoltative, domande, 'domande', 'facoltativa');
+    segna(programma.vociSecondarie, corso.concetti, 'voci', 'secondaria');
+    segna(programma.dateSecondarie, corso.eventi, 'date', 'secondaria');
+    const esame = domande.filter((q) => q.facoltativa && q.esame);
+    if (esame.length) throw new Error(`programma.json mette da parte ${esame.length} domande d'esame dei docenti: ${esame.slice(0, 6).map((q) => q.id).join(', ')}`);
+  }
+
   const quadro = facoltativo('quadro.json');
   if (quadro) {
     const pulisci = (x, dove) => { if (x && typeof x === 'object') { if ('concetto' in x) x.concetto = voce(x.concetto, dove); for (const v of Object.values(x)) (Array.isArray(v) ? v : [v]).forEach((y) => pulisci(y, dove)); } };

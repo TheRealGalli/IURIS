@@ -395,6 +395,28 @@ try {
     assert.deepEqual(letto.carte[d.id], f.read().carte[d.id], 'le schede già nel ciclo a giorni non cambiano');
   });
 
+  check('Gli approfondimenti messi da parte restano fuori da ripasso e conteggi, ma chi li ha già studiati non perde niente', () => {
+    const f = fixture([10], 2, 3); f.mark(0, yesterday);
+    const [a, b, c] = f.questions(0);
+    f.answer(a, yesterday); // già studiata prima della rassegna
+    store.aggiorna(f.slug, (p) => { p.carte[a.id].due = yesterday.toISOString(); });
+    const prima = structuredClone(f.read());
+    for (const q of [a, b]) q.facoltativa = true;
+    const voce = f.idx.domandeGlossario[0], data = f.idx.domandeCronologia.find((q) => q.tipo === 'flashcard');
+    voce.facoltativa = true; data.facoltativa = true;
+    const plan = f.plan(), sbloccate = ids(domandeSbloccate(f.idx, f.read()));
+    assert(ids(plan.scadute).includes(a.id), 'la scheda già avviata continua il suo ciclo');
+    assert(sbloccate.includes(a.id) && !sbloccate.includes(b.id) && sbloccate.includes(c.id));
+    for (const q of [b, voce, data]) assert(![...plan.nuove, ...plan.scadute].some((x) => x.id === q.id) && !sbloccate.includes(q.id), `${q.id} non deve entrare da sola nel ripasso`);
+    assert.deepEqual(f.read(), prima, 'mettere da parte non tocca i progressi salvati');
+    const m = padronanza(f.read(), f.questions(0));
+    assert.equal(m.totali, 9, 'conta la messa da parte già studiata, non quella mai vista'); assert.equal(m.viste, 1);
+    // provata di propria scelta (quiz libero, ricerca): da quel momento è nel ripasso come le altre
+    f.answer(b, yesterday); store.aggiorna(f.slug, (p) => { p.carte[b.id].due = yesterday.toISOString(); });
+    assert(ids(f.plan().scadute).includes(b.id)); assert.equal(padronanza(f.read(), f.questions(0)).totali, 10);
+    for (const q of [a, b, voce, data]) delete q.facoltativa;
+  });
+
   check('Default150, vecchi default25, 35 e50 migrati, limiti personalizzati sopravvivono al riavvio/import', () => {
     assert.equal(store.NUOVE_PER_GIORNO_DEFAULT, 150);
     const fresh = read('default50'); assert.equal(fresh.nuovePerGiorno, 150);
@@ -613,7 +635,7 @@ try {
       for (const s of sezioni.filter((s) => s.soloTitolo)) assert.equal(statoStudioSezione(s, p.lezioni).ids.length, 0);
       const residue = idx.lezioni.filter((l) => !p.lezioni[l.id]?.studiata);
       assert.equal(residue.length, 0, 'anche le dodici ricostruzioni hanno il testo completo negli Originali');
-      assert.equal(domandeSbloccate(idx, p).length, idx.domandaById.size);
+      assert.equal(domandeSbloccate(idx, p).length, [...idx.domandaById.values()].filter((q) => !q.facoltativa).length);
     });
     check(`Corso reale ${slug}: intero studio raggiunge ogni quiz, ogni voce glossario e ogni data`, () => {
       const idx = indicizza(corso), p = read(`real-${slug}`);
@@ -622,7 +644,10 @@ try {
       const all = domandeSbloccate(idx, p);
       const ordini = idx.domandeCronologia.filter((q) => q.tipo === 'ordina');
       assert(ordini.length > 0, 'il formato Ordina rimane presente anche nel corso reale');
-      assert.equal(all.length, corso.domande.length + corso.concetti.length + corso.eventi.length + ordini.length);
+      // a lezioni tutte studiate entra nel ripasso tutto il programma, tranne gli approfondimenti messi da parte
+      const daParte = [...idx.domandaById.values()].filter((q) => q.facoltativa).length;
+      assert.equal(all.length, corso.domande.length + corso.concetti.length + corso.eventi.length + ordini.length - daParte);
+      assert(all.every((q) => !q.facoltativa));
       assert.equal(idx.domandeGlossario.length, corso.concetti.length);
       assert.equal(idx.domandeCronologia.length, corso.eventi.length + ordini.length);
       assert.equal(new Set(ids(all)).size, all.length);

@@ -103,7 +103,7 @@ export default function Allena({ query }: { query: URLSearchParams }) {
     if (domanda) {
       // una domanda trovata con «Cerca»: si risponde subito; entra nel ripasso solo se è nel programma di studio
       const q = idx.domandaById.get(domanda);
-      setSessione(q ? { titolo: 'Domanda dalla ricerca', domande: [q], registra: nelProgramma(p, [q]).length > 0 } : null);
+      setSessione(q ? { titolo: 'Domanda dalla ricerca', domande: [q], registra: !fuoriProgramma(p, q.id) } : null);
     } else if (traccia) {
       // una traccia d'esame, aperta dalla lezione, dalla voce o dal Percorso
       const t = idx.corso.esame?.tracce.find((x) => x.id === traccia);
@@ -176,6 +176,8 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
   const [unita, setUnita] = useState<string[]>([]);
   const [tipi, setTipi] = useState<TipoDomanda[]>([]);
   const [n, setN] = useState(20);
+  const [approfondimenti, setApprofondimenti] = useState(false);
+  const nApprofondimenti = useMemo(() => [...idx.domandaById.values()].filter((q) => q.facoltativa && !fuoriProgramma(p, q.id) && !p.carte[q.id]).length, [idx, p]);
   const rip = ripassoDiOggi(idx, p);
   const nRip = rip.scadute.length + rip.nuove.length;
   const nTolte = useMemo(() => domandeTolte(p).filter((id) => idx.domandaById.has(id)).length, [idx, p]);
@@ -184,7 +186,8 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
     let qs = modo === 'inverse' ? idx.schedeInverse : modo === 'cronologia' ? idx.domandeCronologia
       : modo === 'procedimenti' || modo === 'principi' ? idx.corso.domande.filter((q) => q.serie === SERIE[modo])
       : modo === 'docenti' ? [...esame.mie, ...esame.altre] : [...idx.domandaById.values()];
-    qs = nelProgramma(p, qs);
+    // nel quiz libero si possono chiedere anche gli approfondimenti messi da parte: una risposta li fa entrare nel ripasso
+    qs = modo === 'libero' && approfondimenti ? qs.filter((q) => !fuoriProgramma(p, q.id)) : nelProgramma(p, qs);
     if (unita.length) qs = qs.filter((q) => q.inversa
       ? idx.concettoById.get(q.inversa)?.unita.some((u) => unita.includes(u))
       : unita.includes(q.unita));
@@ -196,7 +199,7 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
         .sort((a, b) => (padronanzaDomanda(p, a.id, now) ?? 0) - (padronanzaDomanda(p, b.id, now) ?? 0));
     }
     return qs;
-  }, [idx, p, modo, unita, tipi, esame]);
+  }, [idx, p, modo, unita, tipi, esame, approfondimenti]);
 
   const avvia = () => {
     if (modo === 'ripasso') return onStart(sessioneRipasso(idx, p));
@@ -252,6 +255,15 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
               </div>
             </div>
           )}
+          {modo === 'libero' && nApprofondimenti > 0 && (
+            <div>
+              <div className="eyebrow" style={{ marginBottom: 8 }}>Approfondimenti</div>
+              <button className={`chip ${approfondimenti ? 'on' : ''}`} aria-pressed={approfondimenti} onClick={() => setApprofondimenti(!approfondimenti)}>
+                Anche le {nApprofondimenti} domande di approfondimento
+              </button>
+              <p className="faint tiny" style={{ margin: '6px 0 0' }}>Dettagli, citazioni e voci di contorno: non entrano nel ripasso del giorno. Se rispondi a una, da quel momento la ritrovi nel ripasso.</p>
+            </div>
+          )}
           <div>
             <div className="eyebrow" style={{ marginBottom: 8 }}>Quante</div>
             <div className="row" style={{ gap: 6 }}>
@@ -271,7 +283,7 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
 
   return (
     <div className="page-narrow fade-in">
-      <div className="eyebrow">{plurale(idx.corso.domande.length, 'domanda', 'domande')} di lezione · {idx.domandeGlossario.length} schede glossario · {idx.domandeCronologia.length} esercizi di cronologia</div>
+      <div className="eyebrow">{plurale(nelProgramma(p, idx.corso.domande).length, 'domanda', 'domande')} di lezione · {nelProgramma(p, idx.domandeGlossario).length} schede glossario · {nelProgramma(p, idx.domandeCronologia).length} esercizi di cronologia</div>
       <h1 className="title-xl" style={{ margin: '6px 0 20px' }}>Allenamento</h1>
 
       {compact ? <>

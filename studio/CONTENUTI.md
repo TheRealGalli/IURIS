@@ -200,6 +200,25 @@ Gli id possono riferirsi a concetti di altre unità (presi dagli ID CANONICI).
 
 Per i secoli usa l'anno centrale o d'inizio e `approssimato: true` (es. "IV–III sec. a.C." → `anno: -400, annoFine: -201`).
 Le grandi età (Repubblica alta, Principato…) sono eventi di tipo `periodo` con `anno` e `annoFine`: diventano le fasce della cronologia.
+### Programma di ripasso: `programma.json`
+
+Nel ripasso del giorno entrano circa 10–12 domande per lezione: i concetti che si chiedono all'esame. Il resto
+(citazioni testuali, numeri di articolo a memoria, dati bibliografici su libri e autori, dettagli, doppioni) si
+**mette da parte** senza cancellarlo, in `05 - Contenuti/programma.json`:
+
+```jsonc
+{ "facoltative": ["u01-q044"],        // domande: restano nei file e nel quiz libero («Approfondimenti»)
+  "vociSecondarie": ["plauto"],       // voci: restano nel glossario, le loro schede non entrano da sole nel ripasso
+  "dateSecondarie": ["ev-123"] }      // date: restano nella cronologia, la loro scheda non entra da sola nel ripasso
+```
+
+Chi ha già risposto a una domanda messa da parte conserva scheda e voti (continua nel suo ripasso); gli id non
+cambiano e non serve `migrazione.json`. L'etichetta `livello` non decide: una domanda «base» sui libri è di contorno,
+una «avanzato» sulla ratio di un istituto resta. Le domande con `esame` non si mettono mai da parte (il sync si ferma).
+Ogni voce elencata in una lezione deve restare coperta da una domanda, salvo le voci secondarie. Strumenti:
+`piani/strumenti/rassegna-domande.mjs` (`mostra`, `verifica`, `unisci`); scelte per unità in `piani/fase-sfoltimento/`.
+Una domanda nuova nasce nel programma; se è di contorno va aggiunta a `facoltative`.
+
 Eventi fuori dalla linea del tempo (restano nel file, non si cancellano): `"minore": true` per una data di contorno che
 non serve all'esame; `"doppioneDi": "ev-…"` per lo stesso fatto già raccontato da un altro evento (le sue voci passano
 a quello). Il sync non li pubblica: niente pallino e niente scheda «Quando…?». Se lo stesso id è in più unità, il campo

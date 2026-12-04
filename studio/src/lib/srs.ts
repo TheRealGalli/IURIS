@@ -53,10 +53,14 @@ export function padronanzaDomanda(p: Progresso, id: string, now = new Date()): n
 }
 
 /** Le domande ancora nel programma di studio: quelle tolte dallo studente non contano più da nessuna parte. */
-export function nelProgramma<T extends { id: string }>(p: Progresso, domande: T[]): T[];
-export function nelProgramma<T extends { id: string }>(p: Progresso, domande: T[] | undefined): T[] | undefined;
-export function nelProgramma<T extends { id: string }>(p: Progresso, domande: T[] | undefined): T[] | undefined {
-  return domande && p.fuoriProgramma ? domande.filter((q) => !fuoriProgramma(p, q.id)) : domande;
+type ConId = { id: string; facoltativa?: boolean };
+/** Approfondimento mai provato: resta fuori da ripasso e conteggi. Con una scheda già avviata continua il suo ciclo. */
+export const daParte = (p: Progresso, q: ConId): boolean => q.facoltativa === true && !p.carte[q.id];
+export function nelProgramma<T extends ConId>(p: Progresso, domande: T[]): T[];
+export function nelProgramma<T extends ConId>(p: Progresso, domande: T[] | undefined): T[] | undefined;
+export function nelProgramma<T extends ConId>(p: Progresso, domande: T[] | undefined): T[] | undefined {
+  if (!domande || (!p.fuoriProgramma && !domande.some((q) => q.facoltativa))) return domande;
+  return domande.filter((q) => !fuoriProgramma(p, q.id) && !daParte(p, q));
 }
 
 /**
@@ -161,6 +165,7 @@ export function domandeSbloccate(idx: Indice, p: Progresso): Domanda[] {
   return [...idx.domandaById.values()].filter((q) => {
     if (fuoriProgramma(p, q.id)) return false; // tolta dallo studente: niente ripasso, anche se ha già una carta
     if (p.carte[q.id]) return true; // Le carte provate volontariamente continuano il proprio ciclo FSRS.
+    if (q.facoltativa) return false; // approfondimento messo da parte: non entra da solo nel ripasso
     const r = idx.requisitiDomanda.get(q.id);
     if (!r) return corsoCompleto;
     return soddisfatto(r);

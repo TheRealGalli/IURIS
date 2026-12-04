@@ -77,6 +77,8 @@ export type TipoConcetto =
 
 export interface Concetto {
   id: string;
+  /** Voce di contorno (programma.json): resta nel glossario, ma le sue schede non entrano da sole nel ripasso. */
+  secondaria?: boolean;
   nome: string;
   tipo: TipoConcetto;
   latino?: string;
@@ -111,6 +113,8 @@ export interface Relazione {
 
 export interface Evento {
   id: string;
+  /** Data di contorno (programma.json): resta nella cronologia, ma la sua scheda non entra da sola nel ripasso. */
+  secondaria?: boolean;
   anno: number;
   annoFine?: number | null;
   approssimato?: boolean;
@@ -142,6 +146,9 @@ interface DomandaBase {
   eventiCronologia?: string[];
   /** Tracce d'esame dei docenti a cui la domanda risponde: id delle fonti di esame.json. */
   esame?: string[];
+  /** Approfondimento messo da parte nella rassegna (programma.json): non entra da sola nel ripasso né nei conteggi;
+   *  chi le ha già risposto conserva scheda e voti, e si può sempre provare dal quiz libero. */
+  facoltativa?: boolean;
   /** Serie di esercizi a cui la domanda appartiene (es. «procedimenti»): ha una modalità propria in Allenamento. */
   serie?: string;
 }

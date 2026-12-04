@@ -19,7 +19,7 @@ export function domandaData(e: Evento): string {
 /** Una carta per ogni data/periodo del corso, senza combinazioni casuali con ID effimeri. */
 export function creaDomandeCronologia(corso: Corso): Domanda[] {
   const date: Domanda[] = corso.eventi.map((e) => ({
-    id: `cronologia-data-${e.id}`, tipo: 'flashcard', cronologia: e.id,
+    id: `cronologia-data-${e.id}`, ...(e.secondaria ? { facoltativa: true } : {}), tipo: 'flashcard', cronologia: e.id,
     lezione: '', unita: e.unita, livello: 'base', concetti: e.concetti,
     pagine: e.pagine, fonteNome: e.fonteNome,
     domanda: domandaData(e),
@@ -58,7 +58,9 @@ export function creaDomandeCronologia(corso: Corso): Domanda[] {
     for (const { chiave, eventi: gruppo } of gruppi) {
       const ids = gruppo.map((e) => e.id);
       const id = `cronologia-ordine-${unita.id}-${chiave}`;
-      ordini.push({ id, cronologia: id, eventiCronologia: ids, tipo: 'ordina', livello: 'medio',
+      // una sequenza fatta soprattutto di date di contorno è di contorno anch'essa
+      const diContorno = gruppo.filter((e) => e.secondaria).length * 2 > gruppo.length;
+      ordini.push({ id, ...(diContorno ? { facoltativa: true } : {}), cronologia: id, eventiCronologia: ids, tipo: 'ordina', livello: 'medio',
         lezione: '', unita: unita.id, concetti: [...new Set(gruppo.flatMap((e) => e.concetti ?? []))],
         consegna: 'Metti gli eventi in ordine cronologico, dal più antico al più recente.',
         // «Nome (data)»: la data si separa nella scheda e compare solo dopo la verifica (vociOrdina)
