@@ -8,9 +8,12 @@ import { giorniTra, isoDi, oggiISO } from './util';
 export { Rating };
 export type Voto = Grade; // 1 di nuovo · 2 difficile · 3 bene · 4 facile
 
-// FSRS standard, come in Anki: obiettivo 90% di ricordo; le domande nuove passano dai passi brevi (1 e 10 minuti)
-// prima di entrare nel ciclo a giorni
-const scheduler = fsrs({ enable_fuzz: true, request_retention: 0.9 });
+// FSRS con obiettivo 90% di ricordo. Solo «Non la sapevo» riporta la domanda in giornata (10 minuti): una risposta
+// data «A fatica», «La sapevo» o «Facile» entra subito nel ciclo a giorni. Con i passi brevi predefiniti (1 e 10 minuti)
+// anche le domande sapute tornavano dopo pochi minuti e la coda del giorno cresceva invece di calare.
+const scheduler = fsrs({ enable_fuzz: true, request_retention: 0.9, learning_steps: ['10m'], relearning_steps: ['10m'] });
+// «A fatica» su una domanda mai vista: niente passo breve (sarebbero 15 minuti), parte dal ciclo a giorni.
+const senzaPassi = fsrs({ enable_fuzz: true, request_retention: 0.9, enable_short_term: false });
 
 const daSalvata = (c: CartaSalvata): Card => ({
   ...c, due: new Date(c.due), last_review: c.last_review ? new Date(c.last_review) : undefined,
@@ -26,7 +29,7 @@ export function registraRisposta(slug: string, domanda: string, voto: Voto, now 
     // La prima introduzione rimane stabile anche dopo più ripetizioni nello stesso giorno.
     // Per le vecchie carte con una sola risposta conosciamo ancora quella data.
     const introdotta = salvata?.introdotta ?? (!salvata ? now.toISOString() : salvata.reps === 1 ? p.esiti[domanda]?.quando : undefined);
-    const { card } = scheduler.next(prima, now, voto);
+    const { card } = (!salvata && voto === 2 ? senzaPassi : scheduler).next(prima, now, voto);
     p.carte[domanda] = { ...daSalvare(card), ...(introdotta ? { introdotta } : {}) };
     const e = p.esiti[domanda] ?? { ultimo: voto, n: 0, giuste: 0, quando: '' };
     e.ultimo = voto; e.n += 1; if (voto >= 3) e.giuste += 1; e.quando = now.toISOString();

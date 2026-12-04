@@ -51,9 +51,26 @@ export const domandeTolte = (p: Progresso): string[] => Object.entries(p.fuoriPr
 
 const vuoto = (): Progresso => ({ versione: 1, lezioni: {}, carte: {}, esiti: {}, giorni: {}, nuovePerGiorno: NUOVE_PER_GIORNO_DEFAULT });
 /** I vecchi default (25, 35, poi 50) passano al default corrente; un limite scelto a mano (anche 25 o 35) resta. */
-function migraLimiteNuove(p: Progresso): Progresso {
+function migraLimiteNuove(letto: Progresso): Progresso {
+  const p = migraPassiBrevi(letto);
   return DEFAULT_PRECEDENTI.includes(p.nuovePerGiorno) && p.nuovePerGiornoPersonalizzato !== true
     ? { ...p, nuovePerGiorno: NUOVE_PER_GIORNO_DEFAULT } : p;
+}
+/**
+ * Con i vecchi passi brevi una domanda saputa («A fatica» o meglio) restava «in apprendimento» e tornava dopo 6–10 minuti.
+ * Quelle schede passano al ciclo a giorni come con la regola attuale: 1 giorno dopo «A fatica», 2 dopo «La sapevo».
+ */
+function migraPassiBrevi(p: Progresso): Progresso {
+  const GIORNO = 86400e3;
+  let carte: Progresso['carte'] | null = null;
+  for (const [id, c] of Object.entries(p.carte ?? {})) {
+    const ultimo = p.esiti?.[id]?.ultimo ?? 0;
+    if (c.state !== 1 || c.scheduled_days !== 0 || ultimo < 2 || !c.last_review) continue;
+    const giorni = ultimo >= 3 ? 2 : 1, da = Date.parse(c.last_review);
+    if (!Number.isFinite(da)) continue;
+    (carte ??= { ...p.carte })[id] = { ...c, state: 2, scheduled_days: giorni, due: new Date(da + giorni * GIORNO).toISOString() };
+  }
+  return carte ? { ...p, carte } : p;
 }
 const key = (slug: string) => `iuris:v1:prog:${slug}`;
 

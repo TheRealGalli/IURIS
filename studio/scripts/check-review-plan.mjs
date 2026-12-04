@@ -372,6 +372,29 @@ try {
     }
   });
 
+  check('Solo «Non la sapevo» torna in giornata; le vecchie schede ferme ai passi brevi passano al ciclo a giorni', () => {
+    const f = fixture([8]); f.mark(0, yesterday);
+    const [a, b, c, d, e] = f.questions(0), ore = (id) => (Date.parse(f.read().carte[id].due) - now) / 3600e3;
+    registraRisposta(f.slug, a.id, Rating.Again, now); registraRisposta(f.slug, b.id, Rating.Hard, now);
+    registraRisposta(f.slug, c.id, Rating.Good, now); registraRisposta(f.slug, d.id, Rating.Easy, now);
+    assert(ore(a.id) > 0 && ore(a.id) < 1, 'una domanda non saputa torna in giornata');
+    for (const q of [b, c, d]) assert(ore(q.id) >= 20, `${q.id}: una domanda saputa non torna prima di un giorno`);
+    assert(ore(b.id) <= ore(c.id) && ore(c.id) < ore(d.id), 'più la sapevi, più tardi torna');
+    const dopo = new Date(Date.parse(f.read().carte[a.id].due));
+    registraRisposta(f.slug, a.id, Rating.Good, dopo);
+    assert((Date.parse(f.read().carte[a.id].due) - dopo) / 3600e3 >= 20, 'saputa al secondo tentativo: torna domani, non tra dieci minuti');
+    // una scheda salvata con i vecchi passi brevi: «La sapevo» e scadenza a dieci minuti
+    const vecchia = { ...f.read().carte[c.id], state: 1, scheduled_days: 0, due: new Date(+now + 600e3).toISOString(), last_review: now.toISOString() };
+    const rossa = { ...vecchia };
+    const salvato = { ...f.read(), carte: { ...f.read().carte, [c.id]: vecchia, [e.id]: rossa }, esiti: { ...f.read().esiti, [e.id]: { ultimo: 1, n: 1, giuste: 0, quando: now.toISOString() } } };
+    storage.setItem('iuris:v1:prog:passi-brevi', JSON.stringify(salvato));
+    const letto = read('passi-brevi');
+    assert.equal(letto.carte[c.id].state, 2); assert.equal(letto.carte[c.id].scheduled_days, 2);
+    assert.equal(Date.parse(letto.carte[c.id].due) - now, 2 * 86400e3);
+    assert.deepEqual(letto.carte[e.id], rossa, 'una scheda non saputa resta nei passi brevi');
+    assert.deepEqual(letto.carte[d.id], f.read().carte[d.id], 'le schede già nel ciclo a giorni non cambiano');
+  });
+
   check('Default150, vecchi default25, 35 e50 migrati, limiti personalizzati sopravvivono al riavvio/import', () => {
     assert.equal(store.NUOVE_PER_GIORNO_DEFAULT, 150);
     const fresh = read('default50'); assert.equal(fresh.nuovePerGiorno, 150);

@@ -103,8 +103,8 @@ function Dopo({ q, ok, testo, voto, onVoto, etichetta }: {
 export function Voti({ onVoto, suggerito }: { onVoto: (v: Voto) => void; suggerito?: Voto }) {
   useTasti({ '1': () => onVoto(1), '2': () => onVoto(2), '3': () => onVoto(3), '4': () => onVoto(4) }, [onVoto]);
   const V: { v: Voto; t: string; s: string; c: string }[] = [
-    { v: 1, t: 'Non la sapevo', s: 'rivedila a breve', c: 'btn-bad' },
-    { v: 2, t: 'A fatica', s: 'presto', c: 'btn-mid' },
+    { v: 1, t: 'Non la sapevo', s: 'tra 10 minuti', c: 'btn-bad' },
+    { v: 2, t: 'A fatica', s: 'tra 1–2 giorni', c: 'btn-mid' },
     { v: 3, t: 'La sapevo', s: 'tra qualche giorno', c: 'btn-ok' },
     { v: 4, t: 'Facile', s: 'più avanti', c: '' },
   ];
