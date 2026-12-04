@@ -38,6 +38,24 @@ export function fmtMinuti(sec: number): string {
   return `${Math.floor(m / 60)} h ${pad(m % 60)}`;
 }
 
+/**
+ * Indici 0…n-1 mescolati in modo che nessuno resti al proprio posto (da 6 in su se ne tollera uno):
+ * l'ordine di partenza di «Ordina» non regala posizioni già giuste e non è mai la soluzione, né il suo rovescio fisso.
+ */
+export function mescolaSenzaPuntiFissi(n: number, rnd: () => number = Math.random): number[] {
+  const base = Array.from({ length: n }, (_, i) => i);
+  if (n < 2) return base;
+  const fissi = (a: number[]) => a.filter((x, i) => x === i).length;
+  const ammessi = n >= 6 ? 1 : 0;
+  for (let t = 0; t < 50; t++) {
+    const a = [...base];
+    for (let i = n - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    if (fissi(a) <= ammessi) return a;
+  }
+  const passo = 1 + Math.floor(rnd() * (n - 1)); // ripiego: una rotazione non lascia nessuno al suo posto
+  return base.map((_, i) => (i + passo) % n);
+}
+
 export function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {

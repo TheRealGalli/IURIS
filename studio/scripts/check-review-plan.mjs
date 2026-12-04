@@ -272,7 +272,10 @@ try {
     const resto = session.domande.slice(23);
     assert(resto.every((q) => !verificationIds.has(q.id)));
     const scaduteIds = new Set(ids(plan.scadute));
-    assert.deepEqual(ids(resto.filter((q) => scaduteIds.has(q.id))), ids(plan.scadute), 'nessun rimescolamento dei ripassi FSRS');
+    const ripassi = resto.filter((q) => scaduteIds.has(q.id));
+    assert.deepEqual(ids(ripassi).sort(), ids(plan.scadute).sort(), 'tutti i ripassi FSRS, una volta sola');
+    const votoDi = (q) => f.read().esiti[q.id]?.ultimo ?? 3;
+    assert(ripassi.every((q, i) => i === 0 || votoDi(ripassi[i - 1]) <= votoDi(q)), 'prima le carte con il voto più basso: a pari merito l\'ordine può cambiare');
     const ordinarie = plan.nuove.filter((q) => !verificationIds.has(q.id));
     assert.deepEqual(ids(resto.filter((q) => !scaduteIds.has(q.id))), ids(ordinarie), 'le nuove ordinarie conservano il loro ordine');
     assert(resto.findIndex((q) => !scaduteIds.has(q.id)) < plan.scadute.length, 'le nuove non aspettano la fine dei ripassi');

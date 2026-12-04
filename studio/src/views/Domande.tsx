@@ -9,7 +9,8 @@ import type { Voto } from '../lib/srs';
 import { ascolta, leggiAdAltaVoce, puntiDetti, puoAscoltare, puoParlare, zitto, type Ascolto } from '../lib/speech';
 import type { Domanda } from '../lib/types';
 import { TIPI_DOMANDA } from '../lib/types';
-import { rifPagine, shuffle } from '../lib/util';
+import { mescolaSenzaPuntiFissi, rifPagine, shuffle } from '../lib/util';
+import { lessicoDelCorso, opzioniVariate } from '../lib/varianti';
 import { Icon } from '../components/ui';
 import { BadgeEsame } from '../components/Esame';
 import { tracceDellaDomanda } from '../lib/esame';
@@ -142,7 +143,12 @@ function Flashcard({ q, onVoto }: { q: Q<'flashcard'>; onVoto: (v: Voto) => void
 }
 
 function Multipla({ q, onVoto }: { q: Q<'multipla'>; onVoto: (v: Voto) => void }) {
+  const idx = useCorso();
   const ordine = useMemo(() => shuffle(q.opzioni.map((_, i) => i)), [q.id]);
+  // Nelle opzioni-elenco («Gaio, Paolo e Ulpiano») anche l'ordine interno cambia a ogni presentazione,
+  // solo quando è sicuro (src/lib/varianti.ts). Si fissa quando la scheda compare e resta uguale nella
+  // correzione: «Risposta corretta» mostra la stessa variante vista nelle opzioni.
+  const testi = useMemo(() => opzioniVariate(q, Math.random, lessicoDelCorso(idx.corso)), [q.id]);
   const [scelta, setScelta] = useState<number | null>(null);
   const tasti: Record<string, () => void> = {};
   ordine.forEach((o, i) => { tasti[String(i + 1)] = () => scelta == null && setScelta(o); });
@@ -157,12 +163,12 @@ function Multipla({ q, onVoto }: { q: Q<'multipla'>; onVoto: (v: Voto) => void }
           return (
             <button key={o} className={`opt ${cls}`} disabled={scelta != null} onClick={() => setScelta(o)}>
               <span className="k">{scelta != null && o === q.corretta ? <Icon n="check" size={14} stroke={3} /> : i + 1}</span>
-              <span>{q.opzioni[o]}</span>
+              <span>{testi[o]}</span>
             </button>
           );
         })}
       </div>
-      {scelta != null && <Dopo q={q} ok={ok} etichetta={ok ? 'Esatto.' : `Risposta corretta: ${q.opzioni[q.corretta]}`} testo={q.spiegazione} voto={ok ? 3 : 1} onVoto={onVoto} />}
+      {scelta != null && <Dopo q={q} ok={ok} etichetta={ok ? 'Esatto.' : `Risposta corretta: ${testi[q.corretta]}`} testo={q.spiegazione} voto={ok ? 3 : 1} onVoto={onVoto} />}
     </>
   );
 }
@@ -195,6 +201,8 @@ function Completa({ q, onVoto }: { q: Q<'completa'>; onVoto: (v: Voto) => void }
   const esiti = buchi.map((alt, i) => rispostaCompletaGiusta(alt, val[i] ?? ''));
   const giuste = esiti.filter(Boolean).length;
   let b = -1;
+  // Tutte le caselle della domanda hanno la stessa larghezza: la lunghezza della risposta non deve trasparire.
+  const w = Math.min(28, Math.max(12, ...buchi.flat().map((a) => a.length + 2)));
   return (
     <>
       <div className="qtext" style={{ lineHeight: 2 }}>
@@ -202,9 +210,8 @@ function Completa({ q, onVoto }: { q: Q<'completa'>; onVoto: (v: Voto) => void }
           if (!s.startsWith('{{')) return <span key={i}>{s}</span>;
           b++;
           const j = b;
-          const w = Math.max(5, ...buchi[j].map((a) => a.length)) + 2;
           return (
-            <input key={i} className={`cloze-input ${fatto ? (esiti[j] ? 'ok' : 'ko') : ''}`} style={{ width: `${w}ch` }}
+            <input key={i} className={`cloze-input ${fatto ? (esiti[j] ? 'ok' : 'ko') : ''}`} style={{ width: `${w}ch`, maxWidth: '100%' }}
               value={val[j]} disabled={fatto} autoFocus={j === 0}
               onChange={(e) => setVal((v) => v.map((x, k) => (k === j ? e.target.value : x)))}
               onKeyDown={(e) => { if (e.key === 'Enter' && !fatto) setFatto(true); }} />
@@ -226,11 +233,7 @@ function Completa({ q, onVoto }: { q: Q<'completa'>; onVoto: (v: Voto) => void }
 }
 
 function Ordina({ q, onVoto }: { q: Q<'ordina'>; onVoto: (v: Voto) => void }) {
-  const [lista, setLista] = useState<number[]>(() => {
-    let s = shuffle(q.elementi.map((_, i) => i));
-    if (s.every((x, i) => x === i)) s = s.reverse();
-    return s;
-  });
+  const [lista, setLista] = useState<number[]>(() => mescolaSenzaPuntiFissi(q.elementi.length));
   const [fatto, setFatto] = useState(false);
   const muovi = (i: number, d: number) => setLista((l) => {
     const j = i + d;
@@ -269,6 +272,8 @@ function Ordina({ q, onVoto }: { q: Q<'ordina'>; onVoto: (v: Voto) => void }) {
 }
 
 function Abbina({ q, onVoto }: { q: Q<'abbina'>; onVoto: (v: Voto) => void }) {
+  // Si mescolano entrambe le colonne: nemmeno la sequenza di sinistra deve diventare un appiglio.
+  const sinistra = useMemo(() => shuffle(q.coppie.map((_, i) => i)), [q.id]);
   const destra = useMemo(() => shuffle(q.coppie.map((_, i) => i)), [q.id]);
   const [sel, setSel] = useState<number | null>(null);
   const [coppie, setCoppie] = useState<Record<number, number>>({}); // sinistra → destra
@@ -282,10 +287,10 @@ function Abbina({ q, onVoto }: { q: Q<'abbina'>; onVoto: (v: Voto) => void }) {
       <p className="faint small" style={{ marginTop: -8 }}>Tocca un elemento a sinistra e poi quello che gli corrisponde a destra.</p>
       <div className="match">
         <div className="match-col">
-          {q.coppie.map((c, i) => (
+          {sinistra.map((i) => (
             <button key={i} className={`opt ${sel === i ? 'sel' : ''} ${coppie[i] != null && !fatto ? 'paired' : ''} ${fatto ? (coppie[i] === i ? 'giusta' : 'sbagliata') : ''}`}
               disabled={fatto} onClick={() => { setSel(i); setCoppie((p) => { const n = { ...p }; delete n[i]; return n; }); }}>
-              {c[0]}{coppie[i] != null && <span className="faint tiny" style={{ marginLeft: 'auto' }}>→ {q.coppie[coppie[i]][1].slice(0, 28)}</span>}
+              {q.coppie[i][0]}{coppie[i] != null && <span className="faint tiny" style={{ marginLeft: 'auto' }}>→ {q.coppie[coppie[i]][1].slice(0, 28)}</span>}
             </button>
           ))}
         </div>
@@ -303,7 +308,7 @@ function Abbina({ q, onVoto }: { q: Q<'abbina'>; onVoto: (v: Voto) => void }) {
       ) : (
         <Dopo q={q} ok={errori === 0} etichetta={errori === 0 ? 'Tutte giuste.' : `${errori} abbinamenti sbagliati. Quelli corretti:`}
           testo={errori === 0 ? undefined : q.coppie.map((c) => `- **${c[0]}** → ${c[1]}`).join('\n')}
-          voto={errori === 0 ? 3 : errori === 1 ? 2 : 1} onVoto={onVoto} />
+          voto={errori === 0 ? 3 : errori <= 2 && q.coppie.length >= 4 ? 2 : 1} onVoto={onVoto} />
       )}
     </>
   );

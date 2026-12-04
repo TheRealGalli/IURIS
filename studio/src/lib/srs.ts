@@ -127,6 +127,23 @@ export function alternaRipasso(scadute: Domanda[], nuove: Domanda[]): Domanda[] 
   return out;
 }
 
+/**
+ * Mescola le domande evitando, dove si può, che due domande sulla stessa voce stiano una dopo l'altra:
+ * la prima non deve suggerire la risposta alla seconda.
+ */
+export function distanzia(domande: Domanda[], rnd: () => number = Math.random): Domanda[] {
+  const resto = [...domande];
+  for (let i = resto.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [resto[i], resto[j]] = [resto[j], resto[i]]; }
+  const vicine = (a: Domanda, b: Domanda) => !!a.concetti?.some((c) => b.concetti?.includes(c));
+  const out: Domanda[] = [];
+  while (resto.length) {
+    const prima = out[out.length - 1];
+    const k = prima ? resto.slice(0, 8).findIndex((q) => !vicine(prima, q)) : 0;
+    out.push(...resto.splice(Math.max(0, k), 1));
+  }
+  return out;
+}
+
 export type FamigliaRipasso = 'lezioni' | 'glossario' | 'cronologia';
 export const famigliaDomanda = (q: Domanda): FamigliaRipasso => q.glossario || q.inversa ? 'glossario' : q.cronologia ? 'cronologia' : 'lezioni';
 const conteggiVuoti = (): Record<FamigliaRipasso, number> => ({ lezioni: 0, glossario: 0, cronologia: 0 });
@@ -198,8 +215,10 @@ export function ripassoDiOggi(idx: Indice, p: Progresso, now = new Date()) {
     }
   }
   // prima le domande che sai peggio: ultimo voto più basso, poi quelle che stai dimenticando di più
-  const peso = (q: Domanda) => ({ voto: p.esiti[q.id]?.ultimo ?? 3, r: scheduler.retrievability(daSalvata(p.carte[q.id]), now) as number });
-  scadute.sort((a, b) => { const x = peso(a), y = peso(b); return x.voto - y.voto || x.r - y.r; });
+  // A parità di voto e di ricordo (per decimi) l'ordine cambia a ogni sessione: non si impara la sequenza delle carte.
+  const pesi = new Map(scadute.map((q) => [q.id, { voto: p.esiti[q.id]?.ultimo ?? 3,
+    r: Math.round((scheduler.retrievability(daSalvata(p.carte[q.id]), now) as number) * 10), caso: Math.random() }]));
+  scadute.sort((a, b) => { const x = pesi.get(a.id)!, y = pesi.get(b.id)!; return x.voto - y.voto || x.r - y.r || x.caso - y.caso; });
   const limite = Math.max(0, p.nuovePerGiorno - nuoveFatteOggi);
   const ordinarie = mescolaFamiglie(nuove, idx, p, limite);
   const incluse = new Set(ordinarie.map((q) => q.id));

@@ -2,7 +2,7 @@ import { archivio, inDemo } from '../lib/archivio';
 import { useEffect, useMemo, useState } from 'react';
 import { useCorso, type Indice } from '../lib/data';
 import { href, vai } from '../lib/router';
-import { alternaRipasso, nelProgramma, ordinaRipasso, padronanzaDomanda, registraRisposta, ripassoDiOggi, type Voto } from '../lib/srs';
+import { alternaRipasso, distanzia, nelProgramma, ordinaRipasso, padronanzaDomanda, registraRisposta, ripassoDiOggi, type Voto } from '../lib/srs';
 import { DOMANDE_VERIFICA_INIZIALE, domandeTolte, fuoriProgramma, rimettiNelProgramma, togliDalProgramma, useProgresso, type Progresso } from '../lib/store';
 import { TIPI_DOMANDA, type Domanda, type TipoDomanda } from '../lib/types';
 import { articoliCollegati } from '../lib/norme';
@@ -158,7 +158,11 @@ export default function Allena({ query }: { query: URLSearchParams }) {
 
 export function sessioneRipasso(idx: Indice, p: Progresso, now = new Date()): Sessione {
   const r = ripassoDiOggi(idx, p, now);
-  return { titolo: 'Ripasso del giorno', domande: ordinaRipasso(alternaRipasso(r.scadute, r.nuove), r.verifiche), registra: true };
+  // Le verifiche di una lezione non escono nell'ordine in cui sono scritte: due domande sulla stessa voce non stanno vicine.
+  const verifiche = distanzia(r.verifiche);
+  const prioritarie = new Set(verifiche.map((q) => q.id));
+  const resto = alternaRipasso(r.scadute, r.nuove.filter((q) => !prioritarie.has(q.id)));
+  return { titolo: 'Ripasso del giorno', domande: [...verifiche, ...resto], registra: true };
 }
 
 function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale: Modo }) {
@@ -319,6 +323,9 @@ function RiepilogoEsame({ pool }: { pool: Domanda[] }) {
   })}</span>;
 }
 
+/** Domande che devono separare una risposta sbagliata dalla sua ripetizione nella stessa sessione. */
+const DISTANZA_RIPETIZIONE = 4;
+
 function Runner({ s, origine, ripresa, onFine }: { s: Sessione; origine: string; ripresa: Salvata | null; onFine: () => void }) {
   const idx = useCorso();
   const slug = idx.corso.materia.slug;
@@ -364,8 +371,10 @@ function Runner({ s, origine, ripresa, onFine }: { s: Sessione; origine: string;
   const onVoto = (v: Voto) => {
     if (s.registra && idx.domandaById.has(q.id)) registraRisposta(slug, q.id, v);
     setVoti((x) => [...x, v]);
-    // chi sbaglia in sessione di ripasso rivede la domanda a fine giro (una volta)
-    if (v === 1 && s.registra && coda.filter((x) => x.id === q.id).length === 1 && coda.length < s.domande.length * 1.5) {
+    // chi sbaglia in sessione di ripasso rivede la domanda a fine giro (una volta), ma mai subito dopo aver letto
+    // la soluzione: servono almeno DISTANZA_RIPETIZIONE altre domande in mezzo, altrimenti la riprende il ripasso spaziato
+    if (v === 1 && s.registra && coda.filter((x) => x.id === q.id).length === 1 && coda.length < s.domande.length * 1.5
+      && coda.length - (i + 1) >= DISTANZA_RIPETIZIONE) {
       setCoda((c) => [...c, q]);
     }
     setI((n) => n + 1);
