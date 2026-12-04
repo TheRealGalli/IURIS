@@ -233,7 +233,7 @@ domanda risponde a una traccia d'esame di quel docente; vedi «Domande d'esame d
 | `flashcard` | `domanda`, `risposta` (2–5 frasi) |
 | `multipla` | `domanda`, `opzioni` (4 stringhe), `corretta` (indice 0–3), `spiegazione` |
 | `verofalso` | `affermazione`, `vero` (true/false), `spiegazione` |
-| `completa` | `testo` con i buchi `{{risposta}}`; più risposte accettate: `{{451\|451 a.C.}}`; `spiegazione` facoltativa |
+| `completa` | `testo` con i buchi `{{risposta}}`; più risposte accettate: `{{451\|451 a.C.}}`; i sinonimi veri vanno scritti così (`{{compravendita\|vendita\|emptio venditio}}`), mentre maiuscole, accenti, articoli, singolare/plurale, genere, ordine delle parole e piccoli refusi li riconosce l'app (`src/lib/completa.ts`); `spiegazione` facoltativa |
 | `aperta` | `domanda` (stile orale d'esame), `traccia` (markdown: risposta ideale, 120–250 parole), `punti`: 3–6 `{ "testo": "punto che deve comparire", "chiavi": ["parole", "radici"] }` |
 | `ordina` | `consegna`, `elementi` (4–7, **già nell'ordine giusto**), `spiegazione` facoltativa |
 | `abbina` | `consegna`, `coppie` (4–6 `[sinistra, destra]`) |

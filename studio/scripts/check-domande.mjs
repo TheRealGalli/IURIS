@@ -165,6 +165,38 @@ try {
   assert.equal(rispostaCompletaGiusta(['438'], '439'), false);
   assert.equal(rispostaCompletaGiusta(['95 a.C.', '95'], '95 d.C.'), false);
   assert.equal(rispostaCompletaGiusta(['Gaio'], ''), false);
+  // forme equivalenti e refusi: si accettano, ma mai un'altra parola del corso né un termine di segno opposto
+  const { valutaLacuna, contestoCompleta } = await server.ssrLoadModule('/src/lib/completa.ts');
+  const ctx = { parole: new Set(['attore', 'autore', 'legittimo', 'illegittimo', 'pretore', 'console']) };
+  assert.equal(valutaLacuna(['Pretore'], 'pretore', ctx), 'esatta');
+  assert.equal(valutaLacuna(['pretore'], 'PRETORE', ctx), 'esatta');
+  assert.equal(valutaLacuna(['console'], 'consoli', ctx), 'equivalente');
+  assert.equal(valutaLacuna(['tribuno della plebe'], 'tribuni plebe', ctx), 'equivalente');
+  assert.equal(valutaLacuna(['norma fondamentale'], 'fondamentale norma', ctx), 'equivalente');
+  assert.equal(valutaLacuna(['compravendita', 'emptio venditio'], 'Emptio-venditio', ctx), 'esatta');
+  assert.equal(valutaLacuna(['compravendita'], 'emptio venditio', ctx), null, 'i sinonimi stanno nei contenuti');
+  assert.equal(valutaLacuna(['pretore'], 'pretroe', ctx), 'refuso');
+  assert.equal(valutaLacuna(['giurisprudenza'], 'giurisprudensa', ctx), 'refuso');
+  assert.equal(valutaLacuna(['attore'], 'autore', ctx), null, 'un\'altra parola del corso non è un refuso');
+  assert.equal(valutaLacuna(['illegittimo'], 'legittimo', ctx), null);
+  assert.equal(valutaLacuna(['legittimità'], 'illegittimità', ctx), null, 'il prefisso che nega non è un refuso');
+  assert.equal(valutaLacuna(['dolo'], 'dono', ctx), null, 'niente refusi sulle parole corte');
+  assert.equal(valutaLacuna(['1948'], '1949', ctx), null); assert.equal(valutaLacuna(['art. 2043'], 'art. 2034', ctx), null);
+  assert.equal(valutaLacuna(['Gaio'], '   ', ctx), null);
+  // sui corsi veri: la soluzione di una lacuna non deve valere per un'altra lacuna con una soluzione diversa
+  for (const slug of fs.readdirSync(new URL('../public/content/', import.meta.url)).filter((f) => !f.includes('.') && fs.existsSync(new URL(`../public/content/${f}/corso.json`, import.meta.url)))) {
+    const corso = JSON.parse(fs.readFileSync(new URL(`../public/content/${slug}/corso.json`, import.meta.url), 'utf8'));
+    const c = contestoCompleta(corso), soluzioni = new Map();
+    for (const q of corso.domande) if (q.tipo === 'completa') for (const m of q.testo.matchAll(/\{\{([^}]+)\}\}/g)) {
+      const alt = m[1].split('|'); if (!soluzioni.has(alt[0])) soluzioni.set(alt[0], alt);
+    }
+    for (const [a, altA] of soluzioni) for (const [b] of soluzioni) {
+      if (a === b || valutaLacuna(altA, a) == null) continue;
+      const esito = valutaLacuna(altA, b, c);
+      if (esito === 'refuso') errori.push(`${slug}: «${b}» sarebbe accettata come refuso di «${a}»`);
+      if (process.env.CONFLITTI && esito === 'equivalente') console.log(`${slug}: «${b}» ≈ «${a}»`);
+    }
+  }
 } finally {
   await server.close();
 }

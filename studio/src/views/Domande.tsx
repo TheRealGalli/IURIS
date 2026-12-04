@@ -1,7 +1,7 @@
 // Una domanda, qualunque sia il tipo: mostra, verifica e restituisce un voto FSRS (1–4).
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useCorso } from '../lib/data';
-import { rispostaCompletaGiusta } from '../lib/completa';
+import { contestoCompleta, valutaLacuna } from '../lib/completa';
 import { vociOrdina } from '../lib/ordina';
 import { renderMd } from '../lib/md';
 import { href } from '../lib/router';
@@ -198,8 +198,15 @@ function Completa({ q, onVoto }: { q: Q<'completa'>; onVoto: (v: Voto) => void }
   const buchi = parti.filter((s) => s.startsWith('{{')).map((s) => s.slice(2, -2).split('|'));
   const [val, setVal] = useState<string[]>(() => buchi.map(() => ''));
   const [fatto, setFatto] = useState(false);
-  const esiti = buchi.map((alt, i) => rispostaCompletaGiusta(alt, val[i] ?? ''));
+  const idx = useCorso();
+  const ctx = useMemo(() => contestoCompleta(idx.corso), [idx.corso]);
+  // «Era giusta lo stesso»: un sinonimo che il programma non conosce lo giudica chi studia, come nelle flashcard.
+  const [forzata, setForzata] = useState(false);
+  const esiti = buchi.map((alt, i) => (forzata && (val[i] ?? '').trim() ? 'equivalente' : valutaLacuna(alt, val[i] ?? '', ctx)));
   const giuste = esiti.filter(Boolean).length;
+  // forma diversa dalla soluzione (refuso, plurale, altro nome): si accetta, ma si mostra come si scrive
+  const daMostrare = buchi.filter((_, i) => esiti[i] && esiti[i] !== 'esatta').map((a) => a[0]);
+  const tutteScritte = buchi.every((_, i) => (val[i] ?? '').trim());
   let b = -1;
   // Tutte le caselle della domanda hanno la stessa larghezza: la lunghezza della risposta non deve trasparire.
   const w = Math.min(28, Math.max(12, ...buchi.flat().map((a) => a.length + 2)));
@@ -224,9 +231,16 @@ function Completa({ q, onVoto }: { q: Q<'completa'>; onVoto: (v: Voto) => void }
           <button className="btn btn-ghost" onClick={() => { setVal(buchi.map(() => '')); setFatto(true); }}>Non lo so</button>
         </div>
       ) : (
-        <Dopo q={q} ok={giuste === buchi.length}
-          etichetta={giuste === buchi.length ? 'Tutto giusto.' : `Soluzione: ${buchi.map((a) => a[0]).join(' · ')}`}
-          testo={q.spiegazione} voto={giuste === buchi.length ? 3 : giuste > 0 ? 2 : 1} onVoto={onVoto} />
+        <>
+          {giuste < buchi.length && tutteScritte && (
+            <button className="btn btn-sm btn-ghost" style={{ marginBottom: 8 }} onClick={() => setForzata(true)}
+              title="La tua risposta diceva la stessa cosa con altre parole">Era giusta lo stesso</button>
+          )}
+          <Dopo q={q} ok={giuste === buchi.length}
+            etichetta={giuste < buchi.length ? `Soluzione: ${buchi.map((a) => a[0]).join(' · ')}`
+              : daMostrare.length ? `Giusto. Forma attesa: ${daMostrare.join(' · ')}` : 'Tutto giusto.'}
+            testo={q.spiegazione} voto={giuste === buchi.length ? 3 : giuste > 0 ? 2 : 1} onVoto={onVoto} />
+        </>
       )}
     </>
   );
