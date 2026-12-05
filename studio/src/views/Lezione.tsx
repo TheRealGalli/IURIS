@@ -3,7 +3,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useCorso } from '../lib/data';
 import { renderMd } from '../lib/md';
 import { href } from '../lib/router';
-import { ETICHETTA_STATO, nelProgramma, padronanza, statoLezione } from '../lib/srs';
+import { ETICHETTA_STATO, nelProgramma, ordinaNuove, padronanza, statoLezione } from '../lib/srs';
+import { domandaEssenziale } from '../lib/grado';
 import { aggiungiTempo, apriLezione, DOMANDE_VERIFICA_INIZIALE, segnaStudiata, useProgresso } from '../lib/store';
 import { useConceptPop } from '../components/ConceptPop';
 import { collegaArticoliHtml, DOCUMENTI_LETTURA, linkTesto } from '../lib/letture-client';
@@ -57,6 +58,7 @@ export default function LezioneView({ id }: { id: string }) {
   // Le domande tolte dal programma di studio non si contano e non entrano nella verifica iniziale.
   const qs = nelProgramma(p, idx.domandePerLezione.get(l.id) ?? []);
   const m = padronanza(p, qs);
+  const nEssenziali = qs.filter(domandaEssenziale).length;
   const concetti = l.concetti.map((c) => idx.concettoById.get(c)).filter(Boolean);
   // Rimando dalla sintesi al testo esteso revisionato della stessa lezione, quando esiste.
   const testoEsteso = DOCUMENTI_LETTURA.filter((d) => d.materia === slug)
@@ -77,7 +79,7 @@ export default function LezioneView({ id }: { id: string }) {
           <div className="row" style={{ gap: 6, marginBottom: 24 }}>
             <Pagine x={l} />
             <span className="chip">{l.minuti} min</span>
-            <span className="chip">{qs.length} domande</span>
+            <span className="chip" title={nEssenziali ? `${nEssenziali} essenziali o chieste all'esame: entrano per prime nel ripasso` : undefined}>{qs.length} domande{nEssenziali ? ` · ${nEssenziali} essenziali` : ''}</span>
             <span className={`chip ${st === 'padroneggiata' ? 'chip-ok' : st === 'in-ripasso' ? 'chip-mid' : st === 'studiata' ? 'chip-gold' : ''}`}>{ETICHETTA_STATO[st]}</span>
             <BadgeEsame fonti={tracce.map((t) => t.fonte)} />
           </div>
@@ -128,7 +130,7 @@ export default function LezioneView({ id }: { id: string }) {
 
         <aside className="lesson-aside">
           <div className="card stack" style={{ gap: 10 }}>
-            <button data-tour="studiata" aria-pressed={studiata} className={`btn btn-lg ${studiata ? 'btn-ok' : 'btn-primary'}`} onClick={() => segnaStudiata(slug, l.id, !studiata, qs.map((q) => q.id))}>
+            <button data-tour="studiata" aria-pressed={studiata} className={`btn btn-lg ${studiata ? 'btn-ok' : 'btn-primary'}`} onClick={() => segnaStudiata(slug, l.id, !studiata, ordinaNuove(idx, qs).map((q) => q.id))}>
               <Icon n="check" size={18} stroke={2.4} /> {studiata ? 'Studiata' : 'Segna come studiata'}
             </button>
             {testoEsteso && <a className="btn" href={testoEsteso}><Icon n="libro" size={16} /> Leggi il testo esteso</a>}
@@ -139,7 +141,7 @@ export default function LezioneView({ id }: { id: string }) {
                 <LivelloDot valore={m.media} viste={m.viste} /> Padronanza {Math.round((m.valore ?? 0) * 100)}% · {m.viste}/{m.totali} domande viste
               </div>
             )}
-            {!studiata && <div className="faint tiny">Quando la segni come studiata, le sue {qs.length} domande entrano nel programma di ripasso: fino a {DOMANDE_VERIFICA_INIZIALE} subito, anche oltre il limite giornaliero. Le altre verranno introdotte nei giorni successivi.</div>}
+            {!studiata && <div className="faint tiny">Quando la segni come studiata, le sue {qs.length} domande entrano nel programma di ripasso: fino a {DOMANDE_VERIFICA_INIZIALE} subito, anche oltre il limite giornaliero{nEssenziali ? `, a cominciare dalle ${nEssenziali} essenziali` : ''}. Le altre verranno introdotte nei giorni successivi.</div>}
           </div>
           <RiquadroEsame tracce={tracce} />
           {concetti.length > 0 && (

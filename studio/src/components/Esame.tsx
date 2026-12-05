@@ -1,10 +1,11 @@
-// Tracce d'esame dei docenti: badge «Chiesta all'esame (prof. X)» ed elenco delle tracce collegate.
+// Tracce d'esame dei docenti: badge «Chiesta all'esame · prof. X» ed elenco delle tracce collegate; chip di ruolo delle schede.
 import { corsoDi } from '../data/corsi';
 import { useCorso } from '../lib/data';
 import { classiDi, delCorso, fontiOrdinate, prof, tracceOrdinate } from '../lib/esame';
 import { href } from '../lib/router';
 import { usePref } from '../lib/store';
-import type { FonteEsame, TracciaEsame } from '../lib/types';
+import { RUOLI, ruoloDomanda } from '../lib/grado';
+import type { Domanda, FonteEsame, TracciaEsame } from '../lib/types';
 import { Icon } from './ui';
 
 /** Id del corso (classe) scelto: decide quali tracce sono «del tuo docente». */
@@ -28,7 +29,7 @@ export function BadgeEsame({ fonti, breve = false }: { fonti: Iterable<string>; 
     return (
       <span key={f.id} className={`chip chip-esame${mia ? '' : ' chip-esame-altra'}`} title={titoloFonte(f, mia)} data-esame={f.id}>
         <Icon n="esame" size={13} />
-        {breve ? prof(f.docente) : `Chiesta all'esame (${prof(f.docente)})`}
+        {breve ? prof(f.docente) : `Chiesta all'esame · ${prof(f.docente)}`}
         {!mia && <span className="chip-esame-nota">altra classe</span>}
       </span>
     );
@@ -70,4 +71,18 @@ export function RiquadroEsame({ tracce, lezioni = false }: { tracce: TracciaEsam
       <TracceEsame tracce={tracce} lezioni={lezioni} compatto />
     </div>
   );
+}
+
+const CLASSE_RUOLO = { essenziale: 'chip-accent', programma: 'faint chip-programma', approfondimento: 'chip-approfondimento', glossario: '', cronologia: '' } as const;
+
+/**
+ * Che cosa è una scheda, in un solo chip: «Chiesta all'esame · prof. X», «Essenziale», «Programma», «Approfondimento»;
+ * «Glossario» o «Cronologia» per le schede generate. Il `title` spiega a che cosa serve (sul touch lo spiega la legenda
+ * in «Come funziona il ripasso»).
+ */
+export function ChipRuolo({ q }: { q: Domanda }) {
+  const ruolo = ruoloDomanda(q);
+  if (ruolo === 'esame') return <BadgeEsame fonti={q.esame!} />;
+  const r = RUOLI[ruolo];
+  return <span className={`chip chip-ruolo ${CLASSE_RUOLO[ruolo]}`} title={r.titolo} data-ruolo={ruolo}>{r.etichetta}</span>;
 }

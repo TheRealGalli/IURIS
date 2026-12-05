@@ -782,9 +782,9 @@
         "titolo-di-credito"
       ],
       "tipo": "verofalso",
-      "affermazione": "Chi è legittimato a esercitare il diritto incorporato in un titolo di credito ne è sempre anche il titolare.",
-      "vero": false,
-      "spiegazione": "Legittimazione e titolarità possono non coincidere: chi possiede il titolo nelle forme di legge può chiedere la prestazione anche se non è il titolare (per esempio il ladro di un titolo al portatore). Il debitore che gli paga senza dolo o colpa grave è liberato (art. 1992 c.c.)."
+      "affermazione": "Chi è legittimato a esercitare il diritto incorporato in un titolo di credito può non esserne il titolare, e il debitore che gli paga senza dolo o colpa grave è liberato.",
+      "vero": true,
+      "spiegazione": "Legittimazione e titolarità possono non coincidere: chi possiede il titolo nelle forme di legge può chiedere la prestazione anche se non è il titolare (per esempio chi ha rubato un titolo al portatore). Il debitore che gli paga senza dolo o colpa grave si libera (art. 1992 c.c.)."
     },
     {
       "id": "u23-q008",
@@ -829,11 +829,11 @@
         "titolo-di-credito"
       ],
       "tipo": "aperta",
-      "domanda": "Illustra i titoli di credito: funzione, caratteri, modi di circolazione ed eccezioni opponibili.",
+      "domanda": "Mi parli dei titoli di credito: che cosa significa che il diritto è incorporato nel documento, quali caratteri hanno, come circolano e quali eccezioni può opporre il debitore.",
       "traccia": "Il **titolo di credito** è un documento **necessario** per esercitare il diritto che menziona: il diritto è **incorporato** nel documento e circola con esso. Chi possiede il titolo nelle forme di legge è **legittimato** a chiedere la prestazione, anche se non è il titolare; il debitore che gli paga senza dolo o colpa grave è liberato (art. 1992 c.c.). Non sono titoli di credito i documenti di legittimazione e i titoli impropri (art. 2002).\n\nI caratteri sono due. **Letteralità**: contenuto e misura del diritto sono quelli scritti nel titolo. **Autonomia**: chi acquista in buona fede secondo le regole di circolazione non subisce i vizi dei passaggi precedenti né la rivendica (art. 1994).\n\nCircolano in tre modi: **al portatore**, con la consegna; **all'ordine**, con la consegna e la girata (è legittimato chi ha una serie continua di girate); **nominativi**, con l'annotazione sul titolo e nel registro dell'emittente.\n\nIl debitore può opporre a **qualunque** possessore le eccezioni **reali** (forma, contesto letterale, falsità della firma, difetto di capacità o di rappresentanza) e solo al proprio contraente quelle **personali**; a un possessore successivo le oppone solo se questi ha acquistato intenzionalmente a suo danno (art. 1993). Il titolo all'ordine o nominativo smarrito si sostituisce con l'**ammortamento**.",
       "punti": [
         {
-          "testo": "Incorporazione: il documento è necessario per esercitare il diritto",
+          "testo": "Incorporazione: il documento è necessario per esercitare il diritto e circola con esso",
           "chiavi": [
             "incorpora",
             "necessari",
@@ -841,7 +841,7 @@
           ]
         },
         {
-          "testo": "Legittimazione distinta dalla titolarità (art. 1992)",
+          "testo": "La legittimazione è distinta dalla titolarità: il debitore che paga al possessore legittimato si libera (art. 1992)",
           "chiavi": [
             "legittima",
             "titolar",
@@ -849,14 +849,14 @@
           ]
         },
         {
-          "testo": "Letteralità e autonomia",
+          "testo": "Letteralità (vale ciò che è scritto) e autonomia (chi acquista in buona fede non subisce i vizi precedenti)",
           "chiavi": [
             "letteral",
             "autonom"
           ]
         },
         {
-          "testo": "Circolazione: al portatore, all'ordine, nominativi",
+          "testo": "Circolazione al portatore con la consegna, all'ordine con la girata, nominativa con l'annotazione nel registro",
           "chiavi": [
             "portatore",
             "ordine",
@@ -865,7 +865,7 @@
           ]
         },
         {
-          "testo": "Eccezioni reali e personali (art. 1993)",
+          "testo": "Eccezioni reali opponibili a chiunque, personali solo al proprio contraente (art. 1993)",
           "chiavi": [
             "reali",
             "personali",
@@ -972,7 +972,7 @@
       "domanda": "Tizio firma una cambiale come rappresentante di Caio senza averne i poteri. Chi è obbligato?",
       "opzioni": [
         "Caio, salva la rivalsa contro Tizio",
-        "Tizio, che è obbligato personalmente",
+        "Tizio, obbligato personalmente",
         "Nessuno, perché la cambiale è nulla",
         "Nessuno, finché Caio non ratifica"
       ],
@@ -1007,9 +1007,9 @@
         "avallo"
       ],
       "tipo": "verofalso",
-      "affermazione": "L'avallo cade ogni volta che l'obbligazione dell'avallato è invalida, come avviene per la fideiussione.",
-      "vero": false,
-      "spiegazione": "L'obbligazione dell'avallante è autonoma: resta valida anche se quella garantita è nulla, salvo che lo sia per un vizio di forma. La fideiussione invece è accessoria."
+      "affermazione": "L'obbligazione dell'avallante resta valida anche se quella dell'avallato è nulla, salvo che la nullità dipenda da un vizio di forma.",
+      "vero": true,
+      "spiegazione": "L'avallo (artt. 35–37 legge cambiaria) è autonomo: l'avallante risponde nello stesso modo dell'avallato, ma la sua obbligazione non cade se quella garantita è nulla per una causa diversa dal vizio di forma. Per questo l'avallo non è una fideiussione, che è accessoria e cade con l'obbligazione principale."
     },
     {
       "id": "u23-q019",
@@ -1038,11 +1038,11 @@
         "cambiale"
       ],
       "tipo": "aperta",
-      "domanda": "Il pagamento della cambiale: obbligati principali e di regresso, azioni cambiarie, protesto e prescrizione.",
+      "domanda": "Come si ottiene il pagamento di una cambiale? Mi parli di obbligati principali e di regresso, azioni cambiarie, protesto e prescrizione.",
       "traccia": "Gli obbligati cambiari rispondono tutti **in solido**, ma in due posizioni diverse. Sono obbligati **principali** l'emittente del pagherò, l'accettante della tratta e i loro avallanti: il loro pagamento estingue la cambiale. Sono obbligati **di regresso** il traente, i giranti e i loro avallanti: chi paga subentra nei diritti del portatore e si rivale su chi lo precede.\n\nIl portatore ha l'azione **diretta** contro gli obbligati principali e l'azione di **regresso** contro gli altri, dopo il mancato pagamento alla scadenza o, prima, se l'accettazione è rifiutata. Poiché la cambiale è **titolo esecutivo** (art. 63, se in regola con il bollo), può agire subito in esecuzione forzata, oppure in giudizio ordinario o con decreto ingiuntivo. Deve accettare anche un pagamento parziale (art. 45).\n\nIl regresso si conserva con il **protesto**: atto pubblico di notaio o ufficiale giudiziario che accerta il rifiuto di accettare o di pagare. Non serve se c'è la clausola «senza spese».\n\n**Prescrizione** (art. 94): tre anni dalla scadenza per l'azione diretta; un anno dal protesto per il regresso del portatore; sei mesi per il regresso fra giranti.",
       "punti": [
         {
-          "testo": "Obbligati principali (emittente, accettante, avallanti) e di regresso (traente, giranti)",
+          "testo": "Obbligati principali sono emittente del pagherò, accettante della tratta e loro avallanti; di regresso traente e giranti",
           "chiavi": [
             "principal",
             "regresso",
@@ -1051,13 +1051,13 @@
           ]
         },
         {
-          "testo": "Solidarietà fra tutti gli obbligati",
+          "testo": "Tutti gli obbligati cambiari rispondono in solido verso il portatore",
           "chiavi": [
             "solid"
           ]
         },
         {
-          "testo": "Azione diretta e di regresso; titolo esecutivo",
+          "testo": "Il portatore ha l'azione diretta e quella di regresso e, essendo la cambiale titolo esecutivo, può procedere subito a esecuzione",
           "chiavi": [
             "diretta",
             "esecutiv",
@@ -1065,7 +1065,7 @@
           ]
         },
         {
-          "testo": "Protesto: accerta il rifiuto e conserva il regresso",
+          "testo": "Il protesto accerta il rifiuto di pagare o accettare e conserva il regresso, salvo clausola «senza spese»",
           "chiavi": [
             "protesto",
             "rifiuto",
@@ -1073,7 +1073,7 @@
           ]
         },
         {
-          "testo": "Prescrizione: tre anni, un anno, sei mesi (art. 94)",
+          "testo": "Prescrizione: tre anni per l'azione diretta, un anno per il regresso del portatore, sei mesi fra giranti (art. 94)",
           "chiavi": [
             "tre anni",
             "3 anni",
@@ -1126,7 +1126,7 @@
         "assegno-circolare"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è l'assegno circolare?",
+      "domanda": "Che cos'è l'assegno circolare e perché è più sicuro dell'assegno bancario?",
       "risposta": "È un titolo all'ordine, pagabile a vista, emesso da una banca autorizzata per una somma che il cliente ha già versato. Ha la struttura del pagherò: è la banca che promette di pagare, e per questo è più sicuro dell'assegno bancario. Non può essere al portatore."
     },
     {
@@ -1385,12 +1385,12 @@
       "tipo": "multipla",
       "domanda": "Tizio lascia prescrivere la sua azione contrattuale verso Caio e poi gli chiede la stessa somma con l'azione di arricchimento. Può farlo?",
       "opzioni": [
-        "Sì: l'altra azione non è più esercitabile",
-        "No: aveva un'altra azione e l'ha lasciata prescrivere",
-        "Sì, ma entro un anno dalla prescrizione",
+        "Sì: l'azione contrattuale non è più esercitabile",
+        "Sì, ma solo entro un anno dal compimento della prescrizione",
+        "No: non può usarla per aggirare la prescrizione",
         "No: l'arricchimento richiede un fatto illecito"
       ],
-      "corretta": 1,
+      "corretta": 2,
       "spiegazione": "L'azione di arricchimento è sussidiaria (art. 2042 c.c.) e non serve ad aggirare la prescrizione o la decadenza di un'altra azione (Sezioni Unite, sent. 33954/2023)."
     },
     {
@@ -1452,11 +1452,11 @@
         "gestione-di-affari-altrui"
       ],
       "tipo": "aperta",
-      "domanda": "Illustra la gestione di affari altrui: presupposti, obblighi del gestore e dell'interessato, ratifica.",
+      "domanda": "Mi parli della gestione di affari altrui: presupposti, obblighi del gestore e dell'interessato, effetti del divieto e della ratifica.",
       "traccia": "La **gestione di affari altrui** (art. 2028 c.c.) è una fonte legale di obbligazioni. Si ha quando una persona, **senza esservi obbligata**, assume **consapevolmente** la gestione di un affare di un altro che **non può provvedervi**: il vicino che, durante l'assenza del proprietario, fa riparare un tubo che allaga la casa.\n\nIl **gestore** deve **continuare** la gestione finché l'interessato possa provvedere da sé. Ha gli stessi obblighi del mandatario; il giudice però può ridurre il risarcimento dovuto per sua colpa, tenendo conto delle circostanze che lo hanno spinto a intervenire (art. 2030).\n\nSe la gestione è stata **utilmente iniziata**, l'**interessato** deve adempiere le obbligazioni che il gestore ha assunto in suo nome, tenerlo indenne da quelle assunte in nome proprio e **rimborsargli le spese** necessarie o utili, con gli interessi dal giorno in cui sono state fatte (art. 2031). Non deve un compenso. L'utilità si valuta all'inizio, non dal risultato finale.\n\nQueste regole non valgono se il gestore ha agito contro il **divieto** dell'interessato, salvo che il divieto sia contrario alla legge, all'ordine pubblico o al buon costume. La **ratifica** dell'interessato produce gli effetti di un mandato (art. 2032).",
       "punti": [
         {
-          "testo": "Presupposti: intervento spontaneo e consapevole, interessato che non può provvedere (art. 2028)",
+          "testo": "Presupposti: intervento spontaneo e consapevole in un affare di chi non può provvedervi (art. 2028)",
           "chiavi": [
             "spontane",
             "senza obbligo",
@@ -1465,14 +1465,14 @@
           ]
         },
         {
-          "testo": "Il gestore deve continuare la gestione, con gli obblighi del mandatario",
+          "testo": "Il gestore deve continuare la gestione finché l'interessato possa provvedere, con gli obblighi del mandatario",
           "chiavi": [
             "continu",
             "mandatari"
           ]
         },
         {
-          "testo": "Gestione utilmente iniziata: rimborso delle spese con interessi, nessun compenso (art. 2031)",
+          "testo": "Se la gestione è utilmente iniziata l'interessato rimborsa le spese con interessi, ma non deve un compenso (art. 2031)",
           "chiavi": [
             "utilmente",
             "rimbors",
@@ -1481,13 +1481,13 @@
           ]
         },
         {
-          "testo": "Divieto dell'interessato",
+          "testo": "Le regole non valgono per gli atti compiuti contro il divieto dell'interessato, salvo divieto illecito",
           "chiavi": [
             "divieto"
           ]
         },
         {
-          "testo": "Ratifica: effetti del mandato (art. 2032)",
+          "testo": "La ratifica dell'interessato produce gli effetti del mandato (art. 2032)",
           "chiavi": [
             "ratific",
             "2032"
@@ -1530,7 +1530,7 @@
         "promessa-unilaterale"
       ],
       "tipo": "abbina",
-      "consegna": "Associa ogni figura alla regola che la caratterizza.",
+      "consegna": "Associa ogni promessa unilaterale o tipo di titolo di credito alla regola che ne fonda l'efficacia o la circolazione.",
       "coppie": [
         [
           "Promessa al pubblico",
@@ -1566,15 +1566,15 @@
         "titolo-di-credito"
       ],
       "tipo": "multipla",
-      "domanda": "Lo scontrino del guardaroba è un titolo di credito?",
+      "domanda": "Lo scontrino che si riceve al guardaroba, consegnando il cappotto, è un titolo di credito?",
       "opzioni": [
-        "No: è un documento di legittimazione, che serve solo a individuare l'avente diritto",
         "Sì: è un titolo al portatore, perché si trasferisce con la semplice consegna",
         "Sì: è un titolo rappresentativo di merci, perché dà diritto a riavere il cappotto",
+        "No: è un documento di legittimazione, individua solo l'avente diritto",
         "No: è una promessa al pubblico, perché è rivolto a chiunque lo presenti"
       ],
-      "corretta": 0,
-      "spiegazione": "Art. 2002 c.c.: nei documenti di legittimazione e nei titoli impropri il diritto non è incorporato. Se si perdono, il titolare prova il suo diritto in altro modo, senza ammortamento."
+      "corretta": 2,
+      "spiegazione": "Art. 2002 c.c.: nei documenti di legittimazione (come lo scontrino del guardaroba) e nei titoli impropri il diritto non è incorporato; il documento serve solo a individuare chi ha diritto alla prestazione. Se si perde, il titolare prova il suo diritto in altro modo, senza ammortamento."
     },
     {
       "id": "u23-q044",
@@ -1665,7 +1665,7 @@
       "tipo": "multipla",
       "domanda": "A che cosa serve il protesto della cambiale?",
       "opzioni": [
-        "A trasferire la cambiale a un nuovo portatore",
+        "A trasferire la cambiale a un nuovo portatore senza girata",
         "A dare alla cambiale l'efficacia di titolo esecutivo",
         "A far decorrere la prescrizione dell'azione diretta",
         "A conservare il regresso accertando il rifiuto di pagare"
@@ -1718,12 +1718,12 @@
       "tipo": "multipla",
       "domanda": "La banca trattaria può accettare un assegno bancario, obbligandosi verso il portatore come il trattario di una cambiale?",
       "opzioni": [
-        "No: la legge lo vieta, e la banca non si obbliga verso il portatore",
         "Sì, scrivendo «accettato» sul titolo prima della presentazione",
         "Sì, ma soltanto se la provvista è inferiore all'importo",
+        "No: la legge vieta di accettare l'assegno bancario",
         "No, salvo che il traente la autorizzi nella convenzione"
       ],
-      "corretta": 0,
+      "corretta": 2,
       "spiegazione": "Art. 4 legge assegni: l'assegno bancario non può essere accettato. Ha la struttura della tratta, ma l'unico obbligato cartolare è il traente; la banca paga solo se c'è la provvista."
     },
     {
@@ -1740,12 +1740,12 @@
       "tipo": "multipla",
       "domanda": "Perché l'assegno circolare è considerato più sicuro dell'assegno bancario?",
       "opzioni": [
-        "Perché può essere emesso anche al portatore",
-        "Perché la provvista esiste già quando la banca lo emette",
-        "Perché è garantito da un avallo del cliente",
-        "Perché non ha termini di presentazione"
+        "Perché può essere emesso anche al portatore, senza beneficiario",
+        "Perché il cliente vi aggiunge l'avallo a garanzia del pagamento",
+        "Perché non ha termini di presentazione e non si prescrive",
+        "Perché la provvista esiste già quando la banca lo emette"
       ],
-      "corretta": 1,
+      "corretta": 3,
       "spiegazione": "La banca lo emette solo dopo che il cliente ha versato la somma o se l'è fatta addebitare, e promette essa stessa di pagare: non può risultare scoperto."
     },
     {
@@ -1906,11 +1906,11 @@
         200,
         202
       ],
-      "domanda": "Le promesse unilaterali: principio di tipicità, promessa di pagamento e promessa al pubblico.",
+      "domanda": "Mi parli delle promesse unilaterali: perché vincolano solo nei casi previsti dalla legge, che effetto hanno la promessa di pagamento e la ricognizione di debito, come funziona la promessa al pubblico.",
       "traccia": "Nel nostro ordinamento la promessa unilaterale produce obbligazioni **solo nei casi previsti dalla legge** (art. 1987 c.c.): di regola una promessa vincola solo se è inserita in un contratto con causa valida; fuori dai casi tipici può al più valere come obbligazione naturale.\n\nLa **promessa di pagamento** e la **ricognizione di debito** (art. 1988) non creano un debito nuovo, ma **dispensano** il destinatario dal provare il rapporto fondamentale, che si presume fino a prova contraria: è **astrazione processuale**, cioè inversione dell'onere della prova. Il debitore può dimostrare che il rapporto non esiste o si è estinto; gli è più facile se la dichiarazione è **titolata** (indica la causa) che se è **astratta**.\n\nLa **promessa al pubblico** (art. 1989) è la promessa di una prestazione a favore di chi si trovi in una situazione o compia un'azione (la ricompensa a chi ritrova un cane). Vincola appena è resa pubblica, senza accettazione; senza termine il vincolo cessa se entro un anno non è comunicato l'avveramento. Si revoca solo per giusta causa e con la stessa pubblicità, e la revoca non vale se l'azione è già compiuta (art. 1990). Si distingue dall'offerta al pubblico, che è una proposta contrattuale.",
       "punti": [
         {
-          "testo": "Tipicità delle promesse unilaterali (art. 1987)",
+          "testo": "La promessa unilaterale obbliga solo nei casi previsti dalla legge (tipicità, art. 1987)",
           "chiavi": [
             "1987",
             "tipic",
@@ -1918,7 +1918,7 @@
           ]
         },
         {
-          "testo": "Promessa di pagamento e ricognizione: inversione dell'onere della prova",
+          "testo": "Promessa di pagamento e ricognizione di debito invertono l'onere della prova del rapporto fondamentale (art. 1988)",
           "chiavi": [
             "1988",
             "onere",
@@ -1926,7 +1926,7 @@
           ]
         },
         {
-          "testo": "Astrazione processuale; dichiarazione titolata o astratta",
+          "testo": "È astrazione processuale: il debitore si difende meglio se la dichiarazione è titolata che se è astratta",
           "chiavi": [
             "astrazione processuale",
             "titolat",
@@ -1934,7 +1934,7 @@
           ]
         },
         {
-          "testo": "Promessa al pubblico vincolante dalla pubblicità (art. 1989)",
+          "testo": "La promessa al pubblico vincola appena è resa pubblica, senza accettazione (art. 1989)",
           "chiavi": [
             "1989",
             "pubblic",
@@ -1942,7 +1942,7 @@
           ]
         },
         {
-          "testo": "Revoca per giusta causa (art. 1990)",
+          "testo": "Si revoca solo per giusta causa e con la stessa pubblicità (art. 1990)",
           "chiavi": [
             "revoca",
             "giusta causa",
@@ -1965,12 +1965,12 @@
       ],
       "domanda": "Tizio emette un pagherò a Caio per pagare una merce difettosa; Caio lo gira a Sempronio, che lo acquista in buona fede. Tizio può rifiutare il pagamento a Sempronio per i difetti della merce?",
       "opzioni": [
-        "No: l'astrattezza opera verso il terzo; Tizio potrà far valere i difetti verso Caio",
-        "Sì: le eccezioni del rapporto sottostante si oppongono a chiunque",
-        "Sì, purché lo dica entro otto giorni",
-        "No, e non ha alcun rimedio nemmeno verso Caio"
+        "Sì: le eccezioni del rapporto sottostante si oppongono a qualunque portatore",
+        "Sì, purché contesti i difetti entro otto giorni dalla scoperta",
+        "No: verso il terzo vale l'astrattezza; Tizio agirà poi contro Caio",
+        "No, e non ha alcun rimedio nemmeno nei confronti di Caio"
       ],
-      "corretta": 0,
+      "corretta": 2,
       "spiegazione": "Le eccezioni nate dal rapporto fondamentale valgono solo verso la controparte diretta; verso il terzo portatore di buona fede la cambiale è astratta. Tizio potrà agire contro Caio per la ripetizione."
     },
     {
@@ -2003,11 +2003,11 @@
         203,
         205
       ],
-      "domanda": "Illustra la cambiale: tipi, caratteri, accettazione, girata e avallo.",
+      "domanda": "Mi parli della cambiale: tratta e pagherò, caratteri (astrattezza ed efficacia esecutiva), accettazione, girata e avallo.",
       "traccia": "La **cambiale** (r.d. 1669/1933) è un titolo di credito **all'ordine**, formale e astratto. Nella **tratta** il traente ordina al trattario di pagare al prenditore; nel **pagherò** l'emittente promette di pagare egli stesso.\n\nHa i caratteri dei titoli di credito (**letteralità** e **autonomia**) e in più l'**astrattezza**: verso il terzo portatore il debitore non può opporre le eccezioni del rapporto sottostante, che valgono solo verso la controparte diretta; ed è **titolo esecutivo** se in regola con il bollo (art. 63). Requisiti: denominazione, ordine o promessa incondizionati di pagare una somma determinata, nomi di trattario e prenditore, data e firma; senza scadenza è pagabile a vista.\n\nIl trattario diventa obbligato solo con l'**accettazione** («accettato», «visto», firma sul fronte), che non tollera condizioni ma può essere parziale; se la rifiuta, il portatore agisce subito in regresso.\n\nLa **girata** trasferisce il titolo e rende il girante obbligato di regresso; può essere piena o in bianco, per procura o in garanzia; la clausola «non all'ordine» la esclude.\n\nL'**avallo** garantisce un obbligato: l'avallante risponde come l'avallato, ma la sua obbligazione è **autonoma** e resta valida anche se quella garantita è nulla, salvo vizio di forma; per questo si distingue dalla fideiussione.",
       "punti": [
         {
-          "testo": "Tratta e pagherò",
+          "testo": "Nella tratta il traente ordina al trattario di pagare; nel pagherò l'emittente promette di pagare egli stesso",
           "chiavi": [
             "tratta",
             "pagherò",
@@ -2015,7 +2015,7 @@
           ]
         },
         {
-          "testo": "Astrattezza ed efficacia esecutiva",
+          "testo": "Astrattezza: le eccezioni del rapporto sottostante valgono solo verso la controparte diretta; è titolo esecutivo se in regola con il bollo",
           "chiavi": [
             "astratt",
             "esecutiv",
@@ -2023,14 +2023,14 @@
           ]
         },
         {
-          "testo": "Accettazione del trattario",
+          "testo": "Il trattario si obbliga solo con l'accettazione, che non ammette condizioni",
           "chiavi": [
             "accettazion",
             "trattario"
           ]
         },
         {
-          "testo": "Girata e sue forme",
+          "testo": "La girata trasferisce il titolo e obbliga il girante in regresso; può essere piena, in bianco, per procura",
           "chiavi": [
             "girata",
             "bianco",
@@ -2038,7 +2038,7 @@
           ]
         },
         {
-          "testo": "Avallo autonomo, diverso dalla fideiussione",
+          "testo": "L'avallo è una garanzia autonoma, che resta valida salvo vizio di forma: non è una fideiussione",
           "chiavi": [
             "avallo",
             "autonom",
@@ -2242,12 +2242,12 @@
       "tipo": "multipla",
       "domanda": "Un titolo al portatore viene rubato a Tizio e poi venduto a Caio, che lo acquista in buona fede e ne riceve la consegna. Tizio può rivendicarlo da Caio?",
       "opzioni": [
-        "Sì, ma soltanto entro un anno dal furto",
-        "Sì: il furto impedisce sempre l'acquisto della proprietà del titolo",
-        "No: chi acquista in buona fede secondo le regole di circolazione è protetto",
+        "No: l'acquisto in buona fede con la consegna lo protegge",
+        "Sì: chi ha rubato non può trasferire la proprietà del titolo",
+        "Sì, ma soltanto entro un anno dal giorno del furto",
         "No, salvo che Tizio ottenga l'ammortamento del titolo"
       ],
-      "corretta": 2,
+      "corretta": 0,
       "spiegazione": "Art. 1994 c.c.: chi ha acquistato in buona fede il possesso di un titolo di credito, in conformità delle norme sulla sua circolazione, non è soggetto a rivendicazione. È l'autonomia del titolo. Per i titoli al portatore, poi, l'ammortamento non è ammesso."
     },
     {
@@ -2431,12 +2431,12 @@
       "tipo": "multipla",
       "domanda": "Tizio esegue una prestazione in base a un contratto che viene poi dichiarato nullo; la sua domanda contrattuale è respinta. Può agire con l'azione di arricchimento?",
       "opzioni": [
+        "Sì: il titolo mancava fin dall'origine, l'altra azione non c'era",
         "Sì, ma soltanto se la nullità dipende da un vizio di forma del contratto",
         "No: aver proposto un'altra domanda preclude sempre l'azione di arricchimento",
-        "No: la sussidiarietà esclude l'azione ogni volta che esisteva un contratto",
-        "Sì: il titolo mancava fin dall'origine, quindi l'altra azione non c'è mai stata"
+        "No: la sussidiarietà esclude l'azione ogni volta che esisteva un contratto"
       ],
-      "corretta": 3,
+      "corretta": 0,
       "spiegazione": "Per le Sezioni Unite (sent. 33954/2023) l'azione di arricchimento resta proponibile quando l'altra domanda è respinta per mancanza originaria del titolo, come nel contratto nullo. Non lo è se l'altra azione è andata perduta per prescrizione o decadenza, o è stata respinta per mancanza di prova."
     }
   ],

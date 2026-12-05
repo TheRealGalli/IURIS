@@ -271,6 +271,9 @@ button.chip { cursor: pointer; }
 .chip-esame { background: var(--accent); color: var(--accent-ink, #fff); border-color: transparent; font-weight: 600; }
 .chip-esame-altra { background: transparent; color: var(--ink-2); border: 1px dashed var(--line-2); font-weight: 500; }
 .chip-esame-nota { font-weight: 400; opacity: .8; padding-left: 6px; border-left: 1px solid currentColor; }
+/* Ruolo della scheda: «Programma» senza sfondo, «Approfondimento» tratteggiato e tenue (vedi ChipRuolo) */
+.chip-programma { background: transparent; }
+.chip-approfondimento { background: transparent; color: var(--ink-3); border: 1px dashed var(--line-2); }
 .riquadro-esame { border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); }
 .riquadro-esame .eyebrow { color: var(--accent); }
 .tracce-esame { list-style: none; margin: 0; padding: 0; }
@@ -453,6 +456,8 @@ a.cx:hover { background: var(--accent-soft); border-radius: 3px; }
 .quiz-top .bar { flex: 1; }
 .qcard { padding: 28px; }
 .qcard-testa { align-items: center; }
+/* contesto sopra la scheda («Unità N · unità — lezione»): va a capo invece di sbordare */
+.quiz-contesto { overflow-wrap: anywhere; }
 /* «Togli dal programma di studio»: discreto, in alto a destra della domanda; su telefono resta un bersaglio da 44 px */
 .q-togli { margin-left: auto; color: var(--ink-3); font-weight: 500; gap: 6px; }
 .q-togli:hover, .q-togli:focus-visible { color: var(--ink-2); background: var(--bg-2); }

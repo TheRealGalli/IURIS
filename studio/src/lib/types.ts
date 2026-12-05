@@ -149,6 +149,9 @@ interface DomandaBase {
   /** Approfondimento messo da parte nella rassegna (programma.json): non entra da sola nel ripasso né nei conteggi;
    *  chi le ha già risposto conserva scheda e voti, e si può sempre provare dal quiz libero. */
   facoltativa?: boolean;
+  /** Domanda essenziale (programma.json, `essenziali`): un concetto che il docente chiede all'orale. Entra per prima nel
+   *  ripasso fra le nuove; non cambia mai le scadenze FSRS. */
+  essenziale?: boolean;
   /** Serie di esercizi a cui la domanda appartiene (es. «procedimenti»): ha una modalità propria in Allenamento. */
   serie?: string;
 }
@@ -238,7 +241,7 @@ export const TIPI_CONCETTO: Record<TipoConcetto, string> = {
 
 export const TIPI_DOMANDA: Record<TipoDomanda, string> = {
   flashcard: 'Flashcard', multipla: 'Risposta multipla', verofalso: 'Vero o falso', completa: 'Completa',
-  aperta: 'Domanda d\'esame', ordina: 'Ordina', abbina: 'Abbina',
+  aperta: 'Domanda orale', ordina: 'Ordina', abbina: 'Abbina',
 };
 
 export const TIPO_SINGOLARE: Record<TipoConcetto, string> = {

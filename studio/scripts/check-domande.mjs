@@ -89,6 +89,10 @@ try {
         else for (const f of q.esame) if (!idx.fontiEsame.has(f)) E(w, `"esame" cita la fonte «${f}», che non è in esame.json`);
         if (q.tipo === 'aperta' && (!q.traccia || !(q.punti?.length >= 2))) E(w, 'una domanda d’esame aperta vuole traccia e punti');
       }
+      // programma.json: una domanda essenziale non è anche messa da parte (il sync toglie «essenziale»), e le schede
+      // generate (glossario, cronologia) non sono mai essenziali: il loro grado si calcola nell'app (lib/grado.ts).
+      if (q.essenziale && q.facoltativa) E(w, 'domanda sia essenziale sia facoltativa');
+      if (q.essenziale && (q.glossario || q.cronologia)) E(w, 'una scheda di glossario o cronologia non porta «essenziale»');
       const tutto = JSON.stringify(q);
       for (const [re, perche] of ERRATI) if (re.test(tutto)) E(w, `errore già corretto ricomparso (${perche})`);
       if (q.glossario && !q.inversa) {

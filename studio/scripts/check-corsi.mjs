@@ -92,7 +92,7 @@ try {
     const allena = fs.readFileSync(new URL('../src/views/Allena.tsx', import.meta.url), 'utf8');
     assert(allena.includes("k: 'docenti', t: 'Domande d\\'esame'") && allena.includes('esame.mie') && allena.includes('esame.altre'), 'Allenamento: filtro «Domande d\'esame», prima il docente del corso scelto');
     const comp = fs.readFileSync(new URL('../src/components/Esame.tsx', import.meta.url), 'utf8');
-    assert(comp.includes("Chiesta all'esame (") && comp.includes("di un'altra classe"), 'badge «Chiesta all\'esame (prof. X)» e tracce «di un\'altra classe»');
+    assert(comp.includes("Chiesta all'esame · ") && comp.includes("di un'altra classe"), 'badge «Chiesta all\'esame · prof. X» e tracce «di un\'altra classe»');
   });
 
   await check('corso attuale', () => {

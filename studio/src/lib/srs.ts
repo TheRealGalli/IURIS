@@ -4,6 +4,7 @@ import type { Indice, RequisitiDomanda } from './data';
 import type { Domanda, Lezione } from './types';
 import { aggiorna, DOMANDE_VERIFICA_INIZIALE, fuoriProgramma, giornoDi, haAttivita, type CartaSalvata, type Progresso } from './store';
 import { giorniTra, isoDi, oggiISO } from './util';
+import { GRADI, gradoDomanda, type Grado } from './grado';
 
 export { Rating };
 export type Voto = Grade; // 1 di nuovo · 2 difficile · 3 bene · 4 facile
@@ -172,31 +173,53 @@ export function domandeSbloccate(idx: Indice, p: Progresso): Domanda[] {
   });
 }
 
-/** Mix 3:1:1 stabile; la rotazione continua fra giorni senza debiti accumulati dai vecchi registri. */
-function mescolaFamiglie(nuove: Domanda[], idx: Indice, p: Progresso, limite: number): Domanda[] {
+/**
+ * Mix 3:1:1 stabile, grado per grado: prima tutte le nuove d'esame ed essenziali (delle tre famiglie), poi quelle del
+ * programma, per ultime le schede di contorno. La rotazione continua fra un grado e l'altro e fra i giorni, senza debiti
+ * accumulati dai vecchi registri. Senza essenziali né tracce tutto è nello stesso grado: è il mix di sempre.
+ */
+function mescolaFamiglie(nuove: Domanda[], idx: Indice, p: Progresso, limite: number, grado: (q: Domanda) => Grado): Domanda[] {
   const giro: FamigliaRipasso[] = ['lezioni', 'glossario', 'lezioni', 'cronologia', 'lezioni'];
-  const posizioni = conteggiVuoti();
-  const pool = { lezioni: [] as Domanda[], glossario: [] as Domanda[], cronologia: [] as Domanda[] };
   let turno = Object.keys(p.carte).filter((id) => idx.domandaById.has(id)).length % giro.length;
-  for (const q of nuove) pool[famigliaDomanda(q)].push(q);
   const out: Domanda[] = [];
-  while (out.length < limite) {
-    let aggiunta = false;
-    for (let tentativo = 0; tentativo < giro.length; tentativo++) {
-      const f = giro[turno]; turno = (turno + 1) % giro.length;
-      if (posizioni[f] >= pool[f].length) continue;
-      out.push(pool[f][posizioni[f]++]); aggiunta = true; break;
+  for (const g of GRADI) {
+    const posizioni = conteggiVuoti();
+    const pool = { lezioni: [] as Domanda[], glossario: [] as Domanda[], cronologia: [] as Domanda[] };
+    for (const q of nuove) if (grado(q) === g) pool[famigliaDomanda(q)].push(q);
+    while (out.length < limite) {
+      let aggiunta = false;
+      for (let tentativo = 0; tentativo < giro.length; tentativo++) {
+        const f = giro[turno]; turno = (turno + 1) % giro.length;
+        if (posizioni[f] >= pool[f].length) continue;
+        out.push(pool[f][posizioni[f]++]); aggiunta = true; break;
+      }
+      if (!aggiunta) break;
     }
-    if (!aggiunta) break;
   }
   return out;
+}
+
+/**
+ * Le nuove nell'ordine in cui lo studente vede il corso: per grado (lib/grado.ts), poi per posizione della lezione nel
+ * Percorso (`ordine` dell'unità, non l'id del file: in Romano l'unità 2 «età regia» è u16). Glossario e cronologia
+ * seguono l'unità a cui appartengono. Ordinamento stabile: a parità resta l'ordine dei contenuti.
+ */
+export function ordinaNuove(idx: Indice, nuove: Domanda[], grado: (q: Domanda) => Grado = (q) => gradoDomanda(idx, q)): Domanda[] {
+  const posLezione = new Map(idx.lezioni.map((l, i) => [l.id, i]));
+  const posUnita = new Map<string, number>();
+  idx.lezioni.forEach((l, i) => { if (!posUnita.has(l.unita)) posUnita.set(l.unita, i); });
+  const pos = (q: Domanda) => posLezione.get(q.lezione) ?? posUnita.get(q.unita) ?? Number.MAX_SAFE_INTEGER;
+  return nuove.map((q, i) => ({ q, g: grado(q), p: pos(q), i }))
+    .sort((a, b) => a.g - b.g || a.p - b.p || a.i - b.i).map((x) => x.q);
 }
 
 /** Tutte le famiglie condividono il budget; le verifiche fisse delle lezioni appena studiate restano l'unica eccezione. */
 export function ripassoDiOggi(idx: Indice, p: Progresso, now = new Date()) {
   const scadute: Domanda[] = [];
   const sbloccate = domandeSbloccate(idx, p);
-  const nuove = sbloccate.filter((q) => !p.carte[q.id]);
+  const gradi = new Map<string, Grado>();
+  const grado = (q: Domanda): Grado => { let g = gradi.get(q.id); if (g === undefined) gradi.set(q.id, g = gradoDomanda(idx, q)); return g; };
+  const nuove = ordinaNuove(idx, sbloccate.filter((q) => !p.carte[q.id]), grado);
   const sbloccatePerFamiglia = conteggiVuoti();
   for (const q of sbloccate) {
     sbloccatePerFamiglia[famigliaDomanda(q)]++;
@@ -218,17 +241,18 @@ export function ripassoDiOggi(idx: Indice, p: Progresso, now = new Date()) {
       const verifica = lezione.verificaIniziale;
       // Compatibilità con le lezioni segnate oggi prima dell'introduzione della riserva.
       const ids = verifica ? verifica.giorno === oggi ? verifica.domande : []
-        : giorno(lezione.studiata) === oggi ? qs.slice(0, DOMANDE_VERIFICA_INIZIALE).map((q) => q.id) : [];
+        : giorno(lezione.studiata) === oggi ? ordinaNuove(idx, qs, grado).slice(0, DOMANDE_VERIFICA_INIZIALE).map((q) => q.id) : [];
       for (const id of ids) verificaOggi.add(id);
     }
   }
   // prima le domande che sai peggio: ultimo voto più basso, poi quelle che stai dimenticando di più
-  // A parità di voto e di ricordo (per decimi) l'ordine cambia a ogni sessione: non si impara la sequenza delle carte.
+  // A parità di voto e di ricordo (per decimi) prima le essenziali; poi l'ordine cambia a ogni sessione: non si impara
+  // la sequenza delle carte. Il grado non decide mai quali carte sono scadute.
   const pesi = new Map(scadute.map((q) => [q.id, { voto: p.esiti[q.id]?.ultimo ?? 3,
-    r: Math.round((scheduler.retrievability(daSalvata(p.carte[q.id]), now) as number) * 10), caso: Math.random() }]));
-  scadute.sort((a, b) => { const x = pesi.get(a.id)!, y = pesi.get(b.id)!; return x.voto - y.voto || x.r - y.r || x.caso - y.caso; });
+    r: Math.round((scheduler.retrievability(daSalvata(p.carte[q.id]), now) as number) * 10), g: grado(q), caso: Math.random() }]));
+  scadute.sort((a, b) => { const x = pesi.get(a.id)!, y = pesi.get(b.id)!; return x.voto - y.voto || x.r - y.r || x.g - y.g || x.caso - y.caso; });
   const limite = Math.max(0, p.nuovePerGiorno - nuoveFatteOggi);
-  const ordinarie = mescolaFamiglie(nuove, idx, p, limite);
+  const ordinarie = mescolaFamiglie(nuove, idx, p, limite, grado);
   const incluse = new Set(ordinarie.map((q) => q.id));
   const extra = nuove.filter((q) => verificaOggi.has(q.id) && !incluse.has(q.id));
   const selezionate = [...ordinarie, ...extra];

@@ -6,6 +6,7 @@ import { azzera, DOMANDE_VERIFICA_INIZIALE, domandeTolte, fuoriProgramma, haAtti
 import { TIPI_DOMANDA, type Domanda, type TipoDomanda } from '../lib/types';
 import { fmtData, fmtMinuti, isoDi, oggiISO } from '../lib/util';
 import { Bar, Calendario, Icon, LivelloDot, SceltaData, useToast } from '../components/ui';
+import { domandaEssenziale, RUOLI, ruoloDomanda, tipoScheda } from '../lib/grado';
 
 export default function Progressi() {
   const idx = useCorso();
@@ -50,6 +51,8 @@ export default function Progressi() {
     }
     return d;
   }, [idx, p]);
+  // domande essenziali e d'esame nel programma: quante ne hai già viste (dice a chi punta al 18 dove è arrivato)
+  const essenziali = useMemo(() => padronanza(p, idx.corso.domande.filter(domandaEssenziale)), [idx, p]);
   const totConc = distribuzione.forte + distribuzione.medio + distribuzione.debole + distribuzione.ignoto;
   const prossima = prossimaScadenza(p);
 
@@ -123,7 +126,13 @@ export default function Progressi() {
       </div>
 
       <div className="card" style={{ marginTop: 16 }}>
-        <h3 className="title-s" style={{ marginBottom: 12 }}>Per unità</h3>
+        <div className="row-between" style={{ marginBottom: 12, gap: 8 }}>
+          <h3 className="title-s">Per unità</h3>
+          {essenziali.totali > 0 && <span className="small muted row" style={{ gap: 6 }} data-essenziali-viste
+            title="Domande essenziali e chieste all'esame dai docenti: i concetti da sapere per passare. Entrano per prime nel ripasso.">
+            <LivelloDot valore={essenziali.media} viste={essenziali.viste} /> Essenziali viste {essenziali.viste} su {essenziali.totali}
+          </span>}
+        </div>
         <div className="stack" style={{ gap: 10 }}>
           {idx.corso.unita.map((u) => {
             const qs = u.lezioni.flatMap((l) => idx.domandePerLezione.get(l.id) ?? []);
@@ -201,7 +210,7 @@ function DomandeTolte({ idx, p, slug }: { idx: Indice; p: Progresso; slug: strin
   useEffect(() => {
     if (rotta.query.get('tolte') === '1') { setAperta(true); ref.current?.scrollIntoView({ block: 'start' }); }
   }, [rotta.hash]);
-  const etichetta = (q: Domanda) => q.inversa ? 'Scheda inversa' : q.glossario ? 'Glossario' : q.cronologia ? 'Cronologia' : TIPI_DOMANDA[q.tipo];
+  const etichetta = (q: Domanda) => { const r = ruoloDomanda(q); return r === 'glossario' || r === 'cronologia' ? `${RUOLI[r].etichetta} · ${tipoScheda(q)}` : `${tipoScheda(q)} · ${RUOLI[r].etichetta}`; };
   const dove = (q: Domanda) => { const l = q.lezione ? idx.lezioneById.get(q.lezione) : undefined; return l ? l.titolo : null; };
   return (
     <section ref={ref} className="card" style={{ marginTop: 16, scrollMarginTop: 80 }} aria-labelledby="tolte-titolo" data-tolte>

@@ -62,7 +62,7 @@ function rispostaDomanda(q) {
     default: return [];
   }
 }
-const ETICHETTA_DOMANDA = { flashcard: 'Flashcard', multipla: 'Multipla', verofalso: 'Vero o falso', completa: 'Completa', aperta: "Domanda d'esame", ordina: 'Ordina', abbina: 'Abbina' };
+const ETICHETTA_DOMANDA = { flashcard: 'Flashcard', multipla: 'Multipla', verofalso: 'Vero o falso', completa: 'Completa', aperta: 'Domanda orale', ordina: 'Ordina', abbina: 'Abbina' };
 const TIPO = { persona: 'Persona', magistratura: 'Magistratura', organo: 'Organo', gruppo: 'Gruppo', norma: 'Norma', fonte: 'Fonte', opera: 'Opera', istituto: 'Istituto', procedura: 'Procedura', periodo: 'Periodo', evento: 'Evento', concetto: 'Concetto', luogo: 'Luogo' };
 const prof = (docente) => {
   const parole = docente.trim().split(/\s+/);
@@ -104,7 +104,9 @@ async function indiceMateria(info, catalogoLetture, originali) {
   }
   for (const q of corso.domande) {
     const l = lezioneById.get(q.lezione);
-    g.domande.push([ETICHETTA_DOMANDA[q.tipo] ?? 'Domanda', piano(testoDomanda(q)), unisci(rispostaDomanda(q)), l ? l.titolo : '', `/allena?domanda=${encodeURIComponent(q.id)}`]);
+    // stessa etichetta di ruolo della scheda (lib/grado.ts): «Domanda orale · Essenziale», «Multipla · Approfondimento»
+    const ruolo = q.esame?.length ? "Chiesta all'esame" : q.facoltativa ? 'Approfondimento' : q.essenziale ? 'Essenziale' : '';
+    g.domande.push([[ETICHETTA_DOMANDA[q.tipo] ?? 'Domanda', ruolo].filter(Boolean).join(' · '), piano(testoDomanda(q)), unisci(rispostaDomanda(q)), l ? l.titolo : '', `/allena?domanda=${encodeURIComponent(q.id)}`]);
   }
 
   if (corso.norme) {

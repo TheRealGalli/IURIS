@@ -1153,8 +1153,8 @@
         "consumatore"
       ],
       "tipo": "flashcard",
-      "domanda": "Chi è consumatore secondo il Codice del consumo?",
-      "risposta": "Persona fisica che agisce per scopi estranei all’attività imprenditoriale, commerciale, artigianale o professionale eventualmente svolta. La qualità si valuta rispetto alla singola operazione."
+      "domanda": "Chi è consumatore secondo l'art. 3 del Codice del consumo, e conta il mestiere della persona o lo scopo del singolo atto?",
+      "risposta": "È consumatore solo la persona fisica che agisce per scopi estranei all'attività imprenditoriale, commerciale, artigianale o professionale eventualmente svolta. Conta lo scopo dell'atto, non il mestiere: l'avvocato che compra un frigorifero per casa è consumatore; una società o un'associazione non lo è mai."
     },
     {
       "id": "u21-q002",
@@ -1168,8 +1168,8 @@
         "professionista-del-consumo"
       ],
       "tipo": "flashcard",
-      "domanda": "Chi è professionista nel diritto dei consumatori?",
-      "risposta": "Soggetto che agisce nell’esercizio dell’attività imprenditoriale, commerciale, artigianale o professionale, anche tramite intermediario. Può essere persona fisica o giuridica."
+      "domanda": "Chi è il professionista, controparte del consumatore nel Codice del consumo (art. 3)?",
+      "risposta": "È la persona fisica o giuridica, pubblica o privata, che agisce nell'esercizio della propria attività imprenditoriale, commerciale, artigianale o professionale, anche tramite un intermediario. La disciplina dei consumatori presuppone parti di categorie diverse: non vale tra due privati né tra due imprese."
     },
     {
       "id": "u21-q003",
@@ -1183,7 +1183,7 @@
         "pratiche-commerciali-scorrette"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cosa sono le pratiche commerciali scorrette?",
+      "domanda": "Che cosa sono le pratiche commerciali scorrette vietate dal Codice del consumo (art. 20) e di quali tipi sono?",
       "risposta": "Condotte del professionista contrarie alla diligenza professionale e idonee a falsare in misura apprezzabile il comportamento economico del consumatore (art. 20 cod. cons.). Sono ingannevoli o aggressive; le reprime l'AGCM e restano fermi i rimedi civili del consumatore."
     },
     {
@@ -1198,7 +1198,7 @@
         "clausole-vessatorie-consumo"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cosa sono le clausole vessatorie nei contratti con il consumatore?",
+      "domanda": "Quando una clausola di un contratto tra professionista e consumatore è vessatoria (art. 33 cod. cons.) e quale sorte ha?",
       "risposta": "Clausole che, malgrado la buona fede, determinano a carico del consumatore un significativo squilibrio dei diritti e degli obblighi derivanti dal contratto (art. 33 cod. cons.). Sono nulle, ma il contratto resta valido per il resto: è una nullità di protezione, che opera solo a vantaggio del consumatore."
     },
     {
@@ -1216,15 +1216,15 @@
         "clausole-vessatorie-consumo"
       ],
       "tipo": "multipla",
-      "domanda": "Un avvocato compra un frigorifero per uso domestico. Può essere consumatore?",
+      "domanda": "Un avvocato compra un frigorifero per la sua casa. Ai sensi del Codice del consumo, in quell'acquisto è consumatore?",
       "opzioni": [
-        "Solo se paga senza chiedere la fattura",
-        "No, perché esercita una professione intellettuale",
         "Sì, perché l'acquisto è estraneo alla sua attività",
-        "Solo se il venditore è una grande impresa"
+        "No, perché esercita abitualmente una professione intellettuale",
+        "Solo se paga senza chiedere la fattura professionale",
+        "Solo se il venditore è un'impresa di grandi dimensioni"
       ],
-      "corretta": 2,
-      "spiegazione": "Conta lo scopo del singolo atto, non il mestiere: chi compra per esigenze personali o familiari è consumatore anche se nella vita è un professionista."
+      "corretta": 0,
+      "spiegazione": "Conta lo scopo del singolo atto, non il mestiere (art. 3 cod. cons.): chi compra per esigenze personali o familiari è consumatore anche se nella vita è un professionista. Fattura e dimensioni del venditore non contano."
     },
     {
       "id": "u21-q006",
@@ -1243,12 +1243,12 @@
       "tipo": "multipla",
       "domanda": "In un contratto tra professionista e consumatore una clausola vessatoria è stata approvata con una seconda firma (art. 1341 c.c.). Che cosa ne consegue?",
       "opzioni": [
-        "Resta nulla: la doppia firma non sostituisce il controllo sostanziale",
-        "È valida: l'approvazione specifica per iscritto la rende efficace",
+        "È valida: l'approvazione specifica per iscritto la rende efficace verso il consumatore",
         "È annullabile su domanda del consumatore entro cinque anni",
+        "Resta nulla: la doppia firma non sostituisce il controllo sostanziale",
         "Fa cadere l'intero contratto, se era essenziale per il professionista"
       ],
-      "corretta": 0,
+      "corretta": 2,
       "spiegazione": "L'art. 1341 c.c. pone un requisito solo formale; il Codice del consumo controlla il contenuto: la clausola che crea un significativo squilibrio è nulla (nullità di protezione) e il contratto resta valido per il resto."
     },
     {
@@ -1322,11 +1322,11 @@
         "clausole-vessatorie-consumo"
       ],
       "tipo": "aperta",
-      "domanda": "Chi sono il consumatore e il professionista? Distingui poi il controllo sulle pratiche commerciali scorrette da quello sulle clausole vessatorie.",
+      "domanda": "Nel Codice del consumo, chi sono il consumatore e il professionista? Distingua poi il controllo sulle pratiche commerciali scorrette da quello sulle clausole vessatorie.",
       "traccia": "Il consumatore è una persona fisica che agisce per uno scopo estraneo alla propria attività economica o professionale; il professionista agisce nell'esercizio di tale attività. Perciò un avvocato che acquista un frigorifero per casa può essere consumatore, mentre una società inesperta non acquista per questo tale qualità. La tutela attraversa diversi tipi contrattuali. Le pratiche scorrette riguardano il comportamento commerciale: possono ingannare, omettere informazioni decisive oppure condizionare aggressivamente la scelta. L'AGCM può inibirle e sanzionarle; i rimedi civili richiedono i loro presupposti e non si ha sempre nullità del contratto. Le clausole abusive riguardano invece il contenuto dell'accordo e il significativo squilibrio a carico del consumatore. La nullità di protezione colpisce normalmente la clausola e conserva il resto del contratto. Trattativa individuale e doppia firma non sono equivalenti: l'approvazione specifica dell'art. 1341 c.c. non sana una clausola sostanzialmente abusiva, e alcune clausole sono nulle anche se trattate.",
       "punti": [
         {
-          "testo": "Consumatore: persona fisica, scopo estraneo all'attività",
+          "testo": "Il consumatore è una persona fisica che agisce per uno scopo estraneo alla propria attività; il professionista agisce nell'esercizio di essa",
           "chiavi": [
             "fisica",
             "scopo",
@@ -1334,7 +1334,7 @@
           ]
         },
         {
-          "testo": "Pratiche ingannevoli e aggressive, represse dall'AGCM",
+          "testo": "Le pratiche scorrette riguardano il comportamento commerciale, ingannevole o aggressivo, e le reprime l'AGCM",
           "chiavi": [
             "ingannevol",
             "aggressiv",
@@ -1342,14 +1342,14 @@
           ]
         },
         {
-          "testo": "Clausole vessatorie: significativo squilibrio, nullità di protezione",
+          "testo": "Le clausole vessatorie riguardano il contenuto: creano un significativo squilibrio e sono colpite da nullità di protezione",
           "chiavi": [
             "squilibrio",
             "protezione"
           ]
         },
         {
-          "testo": "La doppia firma non basta: il controllo è sostanziale",
+          "testo": "La doppia firma dell'art. 1341 c.c. non basta: il controllo del Codice del consumo è sostanziale",
           "chiavi": [
             "firma",
             "1341",
@@ -1370,8 +1370,8 @@
         "contratto-a-distanza"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è un contratto a distanza?",
-      "risposta": "Contratto concluso nel sistema organizzato dal professionista senza presenza fisica simultanea, con uso esclusivo di mezzi a distanza fino alla stipulazione. Ha disciplina informativa e di recesso specifica."
+      "domanda": "Che cos'è un contratto a distanza secondo il Codice del consumo, e perché il consumatore vi è tutelato in modo speciale?",
+      "risposta": "È il contratto concluso in un sistema organizzato di vendita a distanza del professionista, senza presenza fisica simultanea delle parti, usando solo mezzi di comunicazione a distanza fino alla conclusione (internet, telefono, corrispondenza). Il consumatore non può esaminare il bene né riflettere come in negozio: perciò ha diritto a informazioni precontrattuali e al recesso."
     },
     {
       "id": "u21-q012",
@@ -1385,7 +1385,7 @@
         "recesso-del-consumatore"
       ],
       "tipo": "flashcard",
-      "domanda": "In che cosa consiste il diritto di recesso del consumatore?",
+      "domanda": "In quali contratti il consumatore ha il diritto di recesso «di ripensamento», entro quale termine e da quando decorre?",
       "risposta": "Diritto di sciogliersi senza motivo da un contratto a distanza o concluso fuori dei locali commerciali, entro 14 giorni (30 per visite a domicilio non richieste ed escursioni). Il termine decorre dal possesso fisico del bene o, per i servizi, dalla conclusione del contratto. È irrinunciabile."
     },
     {
@@ -1400,7 +1400,7 @@
         "credito-ai-consumatori"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è il credito ai consumatori?",
+      "domanda": "Che cos'è il credito ai consumatori, dove è regolato e come se ne misura il costo?",
       "risposta": "Finanziamento concesso a una persona fisica per scopi estranei alla sua attività professionale, come dilazione di pagamento o come prestito. È regolato dal Testo unico bancario (artt. 121 ss.); il TAEG ne misura il costo complessivo."
     },
     {
@@ -1435,12 +1435,12 @@
       "tipo": "multipla",
       "domanda": "Un consumatore compra un bene in un normale negozio e, senza che vi siano difetti, cambia idea. Ha per legge un diritto di recesso?",
       "opzioni": [
-        "Sì, se paga con carta e conserva lo scontrino",
-        "Sì, entro quattordici giorni dalla consegna del bene",
-        "Sì, ma solo se il bene è ancora nella sua confezione",
-        "No: il recesso vale solo a distanza e fuori dei locali"
+        "Sì, se ha pagato con carta e conserva lo scontrino",
+        "No: il recesso vale solo a distanza e fuori dei locali",
+        "Sì, entro quattordici giorni dalla consegna del bene acquistato",
+        "Sì, ma solo se il bene è ancora nella confezione integra"
       ],
-      "corretta": 3,
+      "corretta": 1,
       "spiegazione": "Il recesso di ripensamento riguarda i contratti a distanza e fuori dei locali commerciali. In negozio non esiste un diritto generale di «reso»: il cambio è una cortesia commerciale."
     },
     {
@@ -1483,9 +1483,9 @@
         "tutela-collettiva-consumatori"
       ],
       "tipo": "verofalso",
-      "affermazione": "Il TAEG coincide con il tasso d'interesse nominale del finanziamento.",
-      "vero": false,
-      "spiegazione": "Il TAEG (tasso annuo effettivo globale) comprende, oltre agli interessi, gli altri oneri: misura il costo complessivo del credito ed è perciò diverso dal tasso nominale."
+      "affermazione": "Il TAEG misura il costo complessivo del credito ai consumatori, comprensivo di interessi e altri oneri, ed è perciò diverso dal tasso d'interesse nominale.",
+      "vero": true,
+      "spiegazione": "Il TAEG (tasso annuo effettivo globale) comprende, oltre agli interessi, gli altri oneri del finanziamento: per questo è il dato che permette di confrontare davvero il costo di due offerte di credito, mentre il tasso nominale indica solo gli interessi."
     },
     {
       "id": "u21-q018",
@@ -1499,7 +1499,7 @@
         "tutela-collettiva-consumatori"
       ],
       "tipo": "verofalso",
-      "affermazione": "L'azione inibitoria serve a far risarcire i consumatori già danneggiati dal professionista.",
+      "affermazione": "Nella tutela collettiva dei consumatori, l'azione inibitoria serve a far risarcire i consumatori già danneggiati dal professionista.",
       "vero": false,
       "spiegazione": "L'inibitoria vieta al professionista di continuare la condotta (per esempio l'uso di clausole vessatorie). Il danno già prodotto si ripara con l'azione di classe o con le azioni rappresentative compensative."
     },
@@ -1536,11 +1536,11 @@
         "tutela-collettiva-consumatori"
       ],
       "tipo": "aperta",
-      "domanda": "Illustra le tutele del consumatore nei contratti a distanza e nel credito, e gli strumenti di tutela collettiva.",
+      "domanda": "Illustri le tutele del consumatore nei contratti a distanza (informazione e recesso), nel credito ai consumatori e gli strumenti di tutela collettiva.",
       "traccia": "Un contratto a distanza si conclude entro un sistema organizzato dal professionista senza presenza fisica simultanea, usando esclusivamente mezzi a distanza fino alla conclusione. Informazioni preventive e requisiti del contratto si coordinano con le esclusioni legali. Il consumatore dispone normalmente di quattordici giorni per recedere senza motivazione; il termine sale a trenta nelle visite domiciliari non richieste e nelle escursioni promozionali previste. La decorrenza dipende da beni o servizi. L'omessa informazione può prolungare il periodo di ripensamento, mentre l'art. 59 prevede eccezioni, per esempio per determinati beni personalizzati. Restituzione e rimborso hanno termini propri; non esiste un diritto generale al ripensamento per ogni acquisto in negozio. Il credito ai consumatori aggiunge informazioni sul costo complessivo espresso dal TAEG e tutele del TUB. Sul piano collettivo, l'inibitoria mira a fermare una condotta, mentre i rimedi riparatori perseguono restituzioni o risarcimenti. Azione di classe del codice di procedura civile e azioni rappresentative degli enti legittimati hanno discipline diverse: la prima è negli artt. 840-bis ss. c.p.c., le seconde negli artt. 140-ter ss. cod. cons.; il vecchio art. 140-bis è abrogato.",
       "punti": [
         {
-          "testo": "Contratto a distanza: sistema organizzato, senza presenza simultanea",
+          "testo": "Il contratto a distanza si conclude in un sistema organizzato, senza presenza fisica simultanea delle parti",
           "chiavi": [
             "sistema",
             "distanza",
@@ -1548,7 +1548,7 @@
           ]
         },
         {
-          "testo": "Recesso: 14 giorni, 30 nei casi speciali, eccezioni",
+          "testo": "Il recesso senza motivo dura 14 giorni (30 per visite a domicilio non richieste ed escursioni), con eccezioni",
           "chiavi": [
             "14",
             "quattordici",
@@ -1557,14 +1557,14 @@
           ]
         },
         {
-          "testo": "Credito ai consumatori: TAEG e informazione",
+          "testo": "Nel credito ai consumatori contano l'informazione e il TAEG, che misura il costo complessivo",
           "chiavi": [
             "taeg",
             "informazion"
           ]
         },
         {
-          "testo": "Tutela collettiva: inibitoria e azione di classe",
+          "testo": "L'inibitoria ferma la condotta; l'azione di classe e le azioni rappresentative riparano il danno",
           "chiavi": [
             "inibitori",
             "classe",
@@ -1585,8 +1585,8 @@
         "compravendita"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è la compravendita?",
-      "risposta": "Contratto che trasferisce la proprietà di una cosa o un altro diritto contro un prezzo in denaro. È normalmente consensuale e può avere effetti reali immediati o obbligare a procurare l’acquisto."
+      "domanda": "Che cos'è la compravendita (art. 1470 c.c.) e quali sono i suoi caratteri principali?",
+      "risposta": "È il contratto che ha per oggetto il trasferimento della proprietà di una cosa o di un altro diritto verso il corrispettivo di un prezzo in denaro; il prezzo la distingue dalla permuta. È consensuale (si perfeziona con l'accordo), a prestazioni corrispettive e, se la cosa è determinata e del venditore, a effetti reali; altrimenti obbliga a procurare l'acquisto."
     },
     {
       "id": "u21-q022",
@@ -1600,8 +1600,8 @@
         "vendita-obbligatoria"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è la vendita obbligatoria?",
-      "risposta": "Vendita in cui il diritto non si trasferisce immediatamente e il venditore deve procurarne l’acquisto. Comprende ipotesi come cosa generica, futura, alternativa o altrui."
+      "domanda": "Che cos'è la vendita obbligatoria e in quali casi la proprietà non passa al compratore con il solo consenso?",
+      "risposta": "È la vendita in cui il diritto non si trasferisce subito e il venditore è obbligato a farlo acquistare al compratore. Per le cose generiche la proprietà passa con l'individuazione, nella vendita alternativa con la scelta, per la cosa futura quando viene a esistenza, per la cosa altrui quando il venditore la acquista dal titolare."
     },
     {
       "id": "u21-q023",
@@ -1615,7 +1615,7 @@
         "vendita-di-cosa-altrui"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cosa prevede la legge per la vendita di cosa altrui?",
+      "domanda": "La vendita di cosa altrui è valida? Che cosa deve fare il venditore e quale tutela ha il compratore?",
       "risposta": "È valida, ma ha effetti obbligatori: il venditore deve procurare l'acquisto al compratore, che diventa proprietario quando il venditore acquista dal titolare (art. 1478 c.c.). Il compratore che ignorava l'altruità può chiedere la risoluzione, con restituzione del prezzo, rimborso delle spese e danni (art. 1479)."
     },
     {
@@ -1630,7 +1630,7 @@
         "obbligazioni-del-venditore"
       ],
       "tipo": "flashcard",
-      "domanda": "Quali sono le obbligazioni del venditore?",
+      "domanda": "Quali sono le obbligazioni principali del venditore nella compravendita (art. 1476 c.c.)?",
       "risposta": "Sono tre (art. 1476 c.c.): consegnare la cosa; farne acquistare la proprietà o il diritto, quando l'acquisto non è effetto immediato del contratto; garantire il compratore dall'evizione e dai vizi."
     },
     {
@@ -1648,7 +1648,7 @@
         "obbligazioni-del-venditore"
       ],
       "tipo": "multipla",
-      "domanda": "Tizio vende a Sempronio un bene che appartiene ancora a Caio. Qual è la sorte del contratto?",
+      "domanda": "Tizio vende a Sempronio un quadro che appartiene ancora a Caio. Secondo il codice civile, qual è la sorte del contratto di vendita?",
       "opzioni": [
         "È annullabile su domanda del compratore",
         "È nullo, perché Tizio non è titolare del diritto",
@@ -1692,7 +1692,7 @@
         "compravendita"
       ],
       "tipo": "verofalso",
-      "affermazione": "La vendita si perfeziona con la consegna della cosa al compratore.",
+      "affermazione": "La compravendita si perfeziona solo con la consegna della cosa al compratore.",
       "vero": false,
       "spiegazione": "La vendita è un contratto consensuale: si perfeziona con l'accordo. La consegna è un'obbligazione del venditore (art. 1476 c.c.), non un requisito del contratto."
     },
@@ -1745,18 +1745,18 @@
         "obbligazioni-del-venditore"
       ],
       "tipo": "aperta",
-      "domanda": "Spiega la struttura della vendita e i casi in cui l'acquisto del diritto è differito (vendita obbligatoria).",
+      "domanda": "Mi parli della compravendita: nozione, caratteri, obbligazioni del venditore e casi in cui l'acquisto del diritto è differito (vendita obbligatoria).",
       "traccia": "La vendita ha per oggetto il trasferimento della proprietà o di un altro diritto contro un prezzo in denaro. È normalmente consensuale: consegnare la cosa è un obbligo successivo e non un requisito generale di perfezionamento. Per una cosa determinata il consenso può produrre immediatamente l'effetto reale; in altre ipotesi la vendita obbliga a procurare l'acquisto. Le cose generiche richiedono individuazione, quelle future la venuta a esistenza nei termini legali e quelle alternative la scelta. La vendita di cosa altrui non è per questo nulla: il venditore deve procurare il diritto e il suo successivo acquisto può trasferirlo al compratore. Quest'ultimo, se inizialmente ignorava l'altruità, può domandare risoluzione finché l'acquisto non gli sia stato procurato. Il prezzo dev'essere determinato o determinabile, anche attraverso criteri ammessi dalla legge. Il venditore deve consegnare con accessori e documenti dovuti, procurare l'acquisto quando necessario e garantire per evizione e vizi. La forma scritta della vendita immobiliare e la pubblicità per l'opponibilità rispondono a funzioni diverse.",
       "punti": [
         {
-          "testo": "Nozione: trasferimento di un diritto verso un prezzo; contratto consensuale",
+          "testo": "La vendita trasferisce un diritto verso un prezzo in denaro ed è un contratto consensuale",
           "chiavi": [
             "prezzo",
             "consens"
           ]
         },
         {
-          "testo": "Vendita obbligatoria: cose generiche, future, altrui",
+          "testo": "Nella vendita obbligatoria l'acquisto è differito: cose generiche (individuazione), future (venuta a esistenza), altrui (acquisto del venditore)",
           "chiavi": [
             "generic",
             "futur",
@@ -1764,14 +1764,14 @@
           ]
         },
         {
-          "testo": "Obbligazioni del venditore: consegna e garanzie",
+          "testo": "Il venditore deve consegnare la cosa e garantire il compratore da evizione e vizi",
           "chiavi": [
             "consegn",
             "garan"
           ]
         },
         {
-          "testo": "Immobili: forma scritta e trascrizione",
+          "testo": "La vendita di immobili richiede la forma scritta e va trascritta per l'opponibilità",
           "chiavi": [
             "scritt",
             "trascri",
@@ -1792,7 +1792,7 @@
         "evizione"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è l'evizione?",
+      "domanda": "Che cos'è l'evizione nella compravendita e di che cosa risponde il venditore quando il compratore perde l'intero diritto?",
       "risposta": "Perdita totale o parziale del diritto acquistato perché un terzo fa valere sul bene un diritto prevalente, per esempio rivendicandone la proprietà. Il venditore ne risponde: restituisce il prezzo, rimborsa le spese e risarcisce il danno (art. 1483 c.c.)."
     },
     {
@@ -1807,8 +1807,8 @@
         "garanzia-per-vizi-vendita"
       ],
       "tipo": "flashcard",
-      "domanda": "In che cosa consiste la garanzia per vizi nella vendita?",
-      "risposta": "Il venditore garantisce che la cosa sia immune da vizi che la rendano inidonea all'uso o ne diminuiscano in modo apprezzabile il valore (art. 1490 c.c.). Il compratore può chiedere la risoluzione o la riduzione del prezzo, denunciando il vizio entro otto giorni dalla scoperta e agendo entro un anno dalla consegna."
+      "domanda": "In che cosa consiste la garanzia per vizi nella compravendita (art. 1490 c.c.) e che cosa può chiedere il compratore?",
+      "risposta": "Il venditore garantisce che la cosa sia immune da vizi che la rendano inidonea all'uso o ne diminuiscano in modo apprezzabile il valore (art. 1490 c.c.). Il compratore sceglie tra risoluzione (azione redibitoria) e riduzione del prezzo (azione estimatoria), oltre al danno; deve denunciare il vizio entro otto giorni dalla scoperta e agire entro un anno dalla consegna."
     },
     {
       "id": "u21-q033",
@@ -1822,7 +1822,7 @@
         "aliud-pro-alio"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cosa significa aliud pro alio?",
+      "domanda": "Nella compravendita, che cosa significa aliud pro alio e perché conta distinguerlo dai vizi della cosa?",
       "risposta": "Consegna di una cosa diversa da quella pattuita, o priva delle qualità necessarie alla sua funzione essenziale. Non valgono i termini brevi della garanzia per vizi: il compratore chiede la risoluzione per inadempimento, con prescrizione decennale."
     },
     {
@@ -1837,7 +1837,7 @@
         "patto-di-riscatto"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è il patto di riscatto?",
+      "domanda": "Nella compravendita, che cos'è il patto di riscatto e quali limiti di tempo ha?",
       "risposta": "Patto con cui il venditore si riserva di riavere la proprietà della cosa restituendo il prezzo e i rimborsi di legge (art. 1500 c.c.), entro due anni per i mobili e cinque per gli immobili. Se trascritto, vale anche contro i successivi acquirenti."
     },
     {
@@ -1874,14 +1874,14 @@
         "aliud-pro-alio"
       ],
       "tipo": "multipla",
-      "domanda": "Un terreno è venduto come edificabile, ma si trova in una zona in cui è vietato costruire. Come si qualifica il difetto?",
+      "domanda": "Un terreno è venduto come edificabile, ma si trova in una zona in cui è vietato costruire. Come si qualifica il difetto secondo la Cassazione?",
       "opzioni": [
         "Vizio occulto, da denunciare entro otto giorni",
-        "Aliud pro alio: manca la funzione essenziale del bene",
         "Mancanza di qualità promesse, con i termini dei vizi",
+        "Aliud pro alio: manca la funzione essenziale",
         "Evizione limitativa per oneri non apparenti"
       ],
-      "corretta": 1,
+      "corretta": 2,
       "spiegazione": "Per la Cassazione c'è aliud pro alio anche quando il bene manca delle qualità necessarie alla sua funzione economico-sociale: si applica la risoluzione per inadempimento, con prescrizione decennale."
     },
     {
@@ -1931,7 +1931,7 @@
         "patto-di-riscatto"
       ],
       "tipo": "completa",
-      "testo": "L'azione con cui il compratore chiede la riduzione del prezzo per i vizi della cosa è detta azione {{estimatoria|quanti minoris}}.",
+      "testo": "Nella garanzia per i vizi della cosa venduta (art. 1492 c.c.), l'azione con cui il compratore chiede la riduzione del prezzo, in alternativa alla redibitoria, è detta azione {{estimatoria|quanti minoris}}.",
       "spiegazione": "Art. 1492 c.c.: azione redibitoria (risoluzione) o estimatoria (quanti minoris, riduzione del prezzo), alternative tra loro."
     },
     {
@@ -1949,11 +1949,11 @@
         "patto-di-riscatto"
       ],
       "tipo": "aperta",
-      "domanda": "Confronta evizione, vizi, mancanza di qualità e aliud pro alio; distingui infine il riscatto dalla retrovendita.",
+      "domanda": "Nella compravendita, confronti evizione, vizi, mancanza di qualità e aliud pro alio (presupposti, rimedi, termini); distingua infine il patto di riscatto dalla retrovendita.",
       "traccia": "L'evizione riguarda il diritto acquistato: il compratore ne viene privato per un diritto altrui fatto valere sul bene. I vizi riguardano invece la cosa, quando sia inidonea all'uso o presenti una diminuzione apprezzabile di valore. Nella vendita ordinaria il compratore può chiedere risoluzione oppure riduzione del prezzo, oltre al risarcimento nei presupposti legali. La denuncia è normalmente entro otto giorni dalla scoperta e la prescrizione dell'azione in un anno dalla consegna, salve eccezioni. La mancanza delle qualità promesse o essenziali segue l'art. 1497 c.c. e i termini richiamati. L'aliud pro alio identifica una prestazione radicalmente diversa o priva della funzione essenziale pattuita e ricade nei rimedi generali d'inadempimento, con prescrizione decennale: non ogni vizio grave basta a sottrarsi ai termini speciali. La garanzia di buon funzionamento ha propri termini di denuncia e azione. Il riscatto consente al venditore di riacquistare secondo la riserva convenuta, entro i limiti legali; la retrovendita obbliga invece a concludere un nuovo contratto.",
       "punti": [
         {
-          "testo": "Evizione: perdita del diritto per un diritto altrui",
+          "testo": "L'evizione è la perdita del diritto acquistato perché un terzo fa valere un diritto altrui sul bene",
           "chiavi": [
             "evizion",
             "terzo",
@@ -1961,7 +1961,7 @@
           ]
         },
         {
-          "testo": "Vizi: risoluzione o riduzione, denuncia in otto giorni",
+          "testo": "Per i vizi il compratore chiede risoluzione o riduzione del prezzo, denunciando entro otto giorni dalla scoperta",
           "chiavi": [
             "risoluzion",
             "riduzion",
@@ -1969,7 +1969,7 @@
           ]
         },
         {
-          "testo": "Aliud pro alio: cosa diversa o priva della funzione essenziale",
+          "testo": "L'aliud pro alio è una cosa diversa o priva della funzione essenziale: risoluzione per inadempimento con prescrizione decennale",
           "chiavi": [
             "aliud",
             "funzion",
@@ -1977,7 +1977,7 @@
           ]
         },
         {
-          "testo": "Riscatto e retrovendita",
+          "testo": "Il riscatto fa riavere il bene al venditore; la retrovendita obbliga a concludere un nuovo contratto",
           "chiavi": [
             "riscatto",
             "retrovendita"
@@ -1997,8 +1997,8 @@
         "garanzia-legale-di-conformita"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è la garanzia legale di conformità?",
-      "risposta": "Tutela del consumatore contro il venditore per difetti di conformità dei beni, con requisiti, termini e rimedi speciali. È distinta dalla garanzia ordinaria per vizi e dalle garanzie commerciali aggiuntive."
+      "domanda": "Che cos'è la garanzia legale di conformità nella vendita di beni di consumo (artt. 128 ss. cod. cons.)?",
+      "risposta": "È la responsabilità del venditore professionista verso il consumatore per ogni difetto di conformità esistente alla consegna che si manifesti entro due anni; il difetto emerso entro un anno si presume preesistente e l'azione si prescrive in ventisei mesi. È inderogabile a danno del consumatore e distinta dalla garanzia per vizi del codice civile e dalle garanzie commerciali volontarie."
     },
     {
       "id": "u21-q042",
@@ -2012,7 +2012,7 @@
         "rimedi-per-difetto-di-conformita"
       ],
       "tipo": "flashcard",
-      "domanda": "Quali sono i rimedi per il difetto di conformità?",
+      "domanda": "Nella garanzia legale di conformità del Codice del consumo, quali rimedi ha il consumatore e in quale ordine?",
       "risposta": "Sono ordinati per gradi (art. 135-bis cod. cons.): prima la riparazione o la sostituzione gratuite, a scelta del consumatore; poi la riduzione del prezzo o la risoluzione, se il ripristino manca o fallisce o il difetto è grave. La risoluzione è esclusa per i difetti lievi."
     },
     {
@@ -2042,7 +2042,7 @@
         "vendita-con-riserva-di-proprieta"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è la vendita con riserva di proprietà?",
+      "domanda": "Che cos'è la vendita con riserva di proprietà e chi sopporta il rischio del perimento prima del pagamento dell'ultima rata?",
       "risposta": "Vendita in cui il compratore acquista la proprietà solo con il pagamento dell'ultima rata, ma sopporta i rischi dalla consegna (art. 1523 c.c.). Una sola rata non pagata, se non supera l'ottava parte del prezzo, non consente la risoluzione."
     },
     {
@@ -2057,14 +2057,14 @@
         "garanzia-legale-di-conformita"
       ],
       "tipo": "multipla",
-      "domanda": "Un negoziante dice al consumatore di rivolgersi al produttore per un difetto di conformità. Chi risponde della garanzia legale?",
+      "domanda": "Un negoziante dice al consumatore di rivolgersi al produttore per un difetto di conformità del bene venduto. Chi risponde della garanzia legale del Codice del consumo?",
       "opzioni": [
-        "Il produttore, se ha offerto una garanzia commerciale",
+        "Il venditore, che poi può rivalersi a monte",
         "Il centro di assistenza autorizzato dal produttore",
-        "Il venditore, che ha poi regresso verso i responsabili",
+        "Il produttore, se ha offerto una garanzia commerciale",
         "Il produttore, una volta trascorso il primo anno"
       ],
-      "corretta": 2,
+      "corretta": 0,
       "spiegazione": "La garanzia legale grava sul venditore, che non può rinviare il consumatore al produttore; potrà poi rivalersi sui responsabili della catena distributiva."
     },
     {
@@ -2152,25 +2152,25 @@
         "vendita-con-riserva-di-proprieta"
       ],
       "tipo": "aperta",
-      "domanda": "Confronta garanzia ordinaria, conformità consumeristica e riserva di proprietà.",
+      "domanda": "Confronti la garanzia per vizi del codice civile con la garanzia legale di conformità del Codice del consumo (parti, termini, rimedi) e spieghi quando passano proprietà e rischio nella vendita con riserva di proprietà.",
       "traccia": "La garanzia ordinaria per vizi non coincide con quella di conformità nella vendita fra professionista e consumatore. Quest'ultima riguarda requisiti soggettivi e oggettivi del bene, compresi gli aggiornamenti dovuti per gli elementi digitali. Il venditore risponde normalmente dei difetti esistenti alla consegna manifestati entro due anni; la presunzione ordinaria di preesistenza dura un anno. Non opera la vecchia denuncia entro due mesi. L'azione ordinaria per difetti non dolosamente occultati si prescrive in ventisei mesi dalla consegna, distinta dalla durata di responsabilità. Riparazione e sostituzione sono rimedi di ripristino; riduzione e risoluzione intervengono nelle condizioni previste, e un difetto lieve esclude la risoluzione. La garanzia commerciale aggiunge protezione senza ridurre quella legale. Per i contratti dal 31 luglio 2026, la riparazione per ripristinare conformità estende una volta il periodo di responsabilità di dodici mesi. Nella vendita con riserva di proprietà, invece, il problema è il momento dell'acquisto: la proprietà passa all'ultima rata, ma il rischio decorre dalla consegna. Le conseguenze dell'inadempimento rateale seguono gli artt. 1525–1526 c.c.",
       "punti": [
         {
-          "testo": "Garanzia di conformità: il venditore risponde verso il consumatore",
+          "testo": "Nella garanzia di conformità risponde il venditore professionista verso il consumatore per il difetto esistente alla consegna",
           "chiavi": [
             "venditore",
             "difetto"
           ]
         },
         {
-          "testo": "Termini: due anni, presunzione di un anno",
+          "testo": "Il difetto deve manifestarsi entro due anni; entro un anno si presume preesistente",
           "chiavi": [
             "due anni",
             "un anno"
           ]
         },
         {
-          "testo": "Rimedi per gradi",
+          "testo": "I rimedi sono per gradi: prima riparazione o sostituzione, poi riduzione del prezzo o risoluzione",
           "chiavi": [
             "riparazione",
             "sostituzione",
@@ -2178,14 +2178,14 @@
           ]
         },
         {
-          "testo": "Riparazione: estensione di dodici mesi (contratti dal 31 luglio 2026)",
+          "testo": "Per i contratti dal 31 luglio 2026 la riparazione estende una volta la responsabilità di dodici mesi",
           "chiavi": [
             "dodici",
             "2026"
           ]
         },
         {
-          "testo": "Riserva di proprietà: proprietà all'ultima rata, rischio dalla consegna",
+          "testo": "Nella riserva di proprietà la proprietà passa con l'ultima rata, ma il rischio è del compratore dalla consegna",
           "chiavi": [
             "ultima rata",
             "consegna"
@@ -2283,7 +2283,7 @@
         "pratiche-commerciali-scorrette"
       ],
       "tipo": "multipla",
-      "domanda": "Un professionista tempesta un consumatore di telefonate e minaccia azioni legali infondate per fargli firmare un contratto. Di che cosa si tratta?",
+      "domanda": "Un professionista tempesta un consumatore di telefonate e minaccia azioni legali infondate per fargli firmare un contratto. Come qualifica la condotta il Codice del consumo?",
       "opzioni": [
         "Clausola vessatoria",
         "Pratica commerciale aggressiva",
@@ -2418,7 +2418,7 @@
         "obbligazioni-del-venditore"
       ],
       "tipo": "multipla",
-      "domanda": "Tizio cede a Caio una bicicletta e riceve in cambio un'altra bicicletta, senza denaro. Che contratto è?",
+      "domanda": "Tizio cede a Caio una bicicletta e riceve in cambio un'altra bicicletta, senza alcun pagamento in denaro. Quale contratto tipico hanno concluso?",
       "opzioni": [
         "Permuta",
         "Compravendita",
@@ -2440,14 +2440,14 @@
         "vendita-obbligatoria"
       ],
       "tipo": "multipla",
-      "domanda": "A marzo un agricoltore vende i frutti che il suo fondo produrrà in estate. Quando il compratore ne diventa proprietario?",
+      "domanda": "A marzo un agricoltore vende i frutti che il suo fondo produrrà in estate (vendita di cosa futura). Quando il compratore ne diventa proprietario?",
       "opzioni": [
-        "Al momento dell'accordo",
-        "Quando i frutti sono separati dal fondo",
-        "Quando paga il prezzo",
-        "Quando i frutti giungono a maturazione"
+        "Al momento stesso dell'accordo tra le parti",
+        "Quando i frutti giungono a piena maturazione",
+        "Quando il compratore paga l'intero prezzo",
+        "Con la separazione dei frutti dal fondo"
       ],
-      "corretta": 1,
+      "corretta": 3,
       "spiegazione": "È una vendita di cosa futura (art. 1472 c.c.): la proprietà si acquista quando la cosa viene a esistenza; per alberi e frutti, con il taglio o la separazione."
     },
     {
@@ -2590,12 +2590,12 @@
         "vendita-con-riserva-di-proprieta"
       ],
       "tipo": "multipla",
-      "domanda": "Nella vendita a rate con riserva di proprietà il bene è consegnato ma il prezzo non è interamente pagato. Chi sopporta ordinariamente il rischio dal momento della consegna?",
+      "domanda": "Nella vendita a rate con riserva di proprietà il bene è consegnato ma il prezzo non è interamente pagato. Chi sopporta il rischio del perimento dal momento della consegna?",
       "opzioni": [
-        "Il venditore fino all'ultima rata",
-        "Il compratore",
-        "Il finanziatore",
-        "Venditore e compratore a metà"
+        "Il venditore, fino all'ultima rata",
+        "Il compratore, già dalla consegna",
+        "La società che finanzia l'acquisto",
+        "Venditore e compratore in parti uguali"
       ],
       "corretta": 1,
       "spiegazione": "Art. 1523 c.c.: la proprietà passa con l'ultima rata, ma il rischio del perimento è del compratore dalla consegna; se la cosa viene rubata, deve continuare a pagare."
@@ -2701,15 +2701,15 @@
         "clausole-vessatorie-consumo"
       ],
       "tipo": "multipla",
-      "domanda": "Il consumatore lamenta che il prezzo di un abbonamento, indicato in modo chiaro, è troppo alto rispetto al servizio. Può chiederne la nullità come clausola vessatoria?",
+      "domanda": "Il consumatore lamenta che il prezzo di un abbonamento, indicato in modo chiaro, è troppo alto rispetto al servizio. Può chiederne la nullità come clausola vessatoria (Codice del consumo)?",
       "opzioni": [
-        "Sì: un prezzo eccessivo crea sempre uno squilibrio",
+        "Sì: un prezzo eccessivo crea sempre un significativo squilibrio",
+        "Sì, se il professionista non prova che c'è stata trattativa",
         "No: la vessatorietà non riguarda l'adeguatezza del prezzo",
-        "Sì, se il professionista non prova la trattativa",
-        "No: il giudice non può mai esaminare il prezzo"
+        "No: il giudice non può mai esaminare le clausole del contratto"
       ],
-      "corretta": 1,
-      "spiegazione": "Art. 34, comma 2, cod. cons.: lo squilibrio rilevante è normativo; non si valuta la convenienza economica se oggetto e corrispettivo sono individuati in modo chiaro e comprensibile."
+      "corretta": 2,
+      "spiegazione": "Art. 34, comma 2, cod. cons.: lo squilibrio rilevante è normativo (diritti e obblighi), non economico; non si valuta la convenienza del prezzo se oggetto e corrispettivo sono indicati in modo chiaro e comprensibile. Il giudice però controlla le altre clausole."
     },
     {
       "id": "u21-q075",
@@ -2779,9 +2779,9 @@
         "recesso-del-consumatore"
       ],
       "tipo": "verofalso",
-      "affermazione": "Il consumatore che riceve a casa un prodotto mai ordinato deve pagarlo se non lo rifiuta espressamente.",
-      "vero": false,
-      "spiegazione": "Per le forniture non richieste il consumatore non deve alcun corrispettivo e il suo silenzio non vale consenso (art. 66-quinquies cod. cons.)."
+      "affermazione": "Il consumatore che riceve a casa un prodotto mai ordinato, con la richiesta di pagarlo, non deve alcun corrispettivo e il suo silenzio non vale accettazione.",
+      "vero": true,
+      "spiegazione": "È la regola sulle forniture non richieste (art. 66-quinquies cod. cons.): il professionista non può trasformare in contratto il silenzio del consumatore, che non deve né pagare né rifiutare espressamente."
     },
     {
       "id": "u21-q077",
@@ -2850,15 +2850,15 @@
         "compravendita"
       ],
       "tipo": "multipla",
-      "domanda": "Le parti vendono merce che il venditore vende abitualmente, senza fissare il prezzo né il modo di determinarlo. Il contratto è nullo?",
+      "domanda": "Le parti vendono merce che il venditore vende abitualmente, senza fissare il prezzo né il modo di determinarlo. Il contratto di vendita è nullo?",
       "opzioni": [
-        "Sì, per indeterminatezza del prezzo",
-        "No, si presume il prezzo normalmente praticato dal venditore",
-        "No, decide sempre il compratore",
-        "Sì, salvo che la merce sia già consegnata"
+        "Sì: il prezzo non è né determinato né determinabile",
+        "No: in mancanza di accordo lo fissa il compratore",
+        "No: vale il prezzo abituale praticato dal venditore",
+        "Sì, salvo che la merce sia già stata consegnata al compratore"
       ],
-      "corretta": 1,
-      "spiegazione": "Art. 1474 c.c.: per le cose che il venditore vende abitualmente si presume che le parti abbiano voluto riferirsi al prezzo da lui normalmente praticato."
+      "corretta": 2,
+      "spiegazione": "Art. 1474 c.c.: per le cose che il venditore vende abitualmente si presume che le parti abbiano voluto riferirsi al prezzo da lui normalmente praticato. Il prezzo è quindi determinabile e il contratto è valido; la consegna non c'entra e il compratore non può fissarlo da solo."
     },
     {
       "id": "u21-q079",
@@ -2929,15 +2929,15 @@
         "evizione"
       ],
       "tipo": "multipla",
-      "domanda": "Il compratore di un terreno scopre che è gravato da una servitù non apparente, non dichiarata nel contratto e da lui ignorata. Quale rimedio ha?",
+      "domanda": "Il compratore di un terreno scopre che è gravato da una servitù non apparente, non dichiarata nel contratto di vendita e da lui ignorata. Quale rimedio ha?",
       "opzioni": [
-        "Nessuno: il terreno resta di sua proprietà",
-        "Risoluzione o riduzione del prezzo (art. 1489)",
-        "Solo la denuncia dei vizi entro otto giorni",
-        "Annullamento del contratto per dolo"
+        "Nessuno: il terreno resta comunque di sua proprietà",
+        "Solo la garanzia per vizi, con denuncia in otto giorni",
+        "Annullamento del contratto per dolo del venditore",
+        "Risoluzione o riduzione del prezzo (art. 1489)"
       ],
-      "corretta": 1,
-      "spiegazione": "Art. 1489 c.c.: se la cosa è gravata da oneri o diritti reali o personali non apparenti, non dichiarati e ignorati, il compratore può chiedere la risoluzione o la riduzione del prezzo."
+      "corretta": 3,
+      "spiegazione": "È l'evizione limitativa (art. 1489 c.c.): il diritto resta al compratore, ma è gravato da oneri o diritti non apparenti, non dichiarati e da lui ignorati; può chiedere la risoluzione o la riduzione del prezzo. Non è un vizio materiale della cosa."
     },
     {
       "id": "u21-q081",
@@ -3007,14 +3007,14 @@
         "vendita-con-riserva-di-proprieta"
       ],
       "tipo": "multipla",
-      "domanda": "Nella vendita a rate con riserva di proprietà il compratore non paga una sola rata pari a un decimo del prezzo. Il venditore può chiedere la risoluzione invocando una clausola che la prevede?",
+      "domanda": "Nella vendita a rate con riserva di proprietà il compratore non paga una sola rata pari a un decimo del prezzo. Il venditore può chiedere la risoluzione invocando una clausola del contratto che la prevede?",
       "opzioni": [
-        "Sì: la clausola risolutiva espressa prevale",
-        "No: una sola rata entro l'ottavo del prezzo non basta",
-        "Sì, ma solo se la rata non pagata è l'ultima",
-        "No: la riserva di proprietà esclude la risoluzione"
+        "Sì: la clausola risolutiva espressa prevale sulla regola legale",
+        "Sì, ma solo se la rata non pagata è proprio l'ultima",
+        "No: la riserva di proprietà esclude ogni risoluzione",
+        "No: una sola rata entro l'ottavo del prezzo non basta"
       ],
-      "corretta": 1,
+      "corretta": 3,
       "spiegazione": "Art. 1525 c.c.: la regola dell'ottavo è inderogabile; il compratore conserva anche il beneficio del termine per le rate successive."
     },
     {
@@ -3178,14 +3178,14 @@
         "garanzia-per-vizi-vendita"
       ],
       "tipo": "multipla",
-      "domanda": "Chi compra un'auto usata nota, al momento dell'acquisto, un'ammaccatura evidente sulla portiera. Può poi far valere la garanzia per vizi per quel difetto?",
+      "domanda": "Chi compra un'auto usata nota, già al momento dell'acquisto, un'ammaccatura evidente sulla portiera. Può poi far valere la garanzia per vizi del codice civile per quel difetto?",
       "opzioni": [
-        "Sì, se lo denuncia entro otto giorni",
+        "Sì, purché lo denunci entro otto giorni dalla scoperta",
+        "Sì, ma soltanto per ottenere la riduzione del prezzo",
         "No: il vizio era facilmente riconoscibile",
-        "Sì, ma solo per ridurre il prezzo",
         "No: per le cose usate non c'è garanzia"
       ],
-      "corretta": 1,
+      "corretta": 2,
       "spiegazione": "Art. 1491 c.c.: la garanzia non è dovuta se il compratore conosceva il vizio o se questo era facilmente riconoscibile, salvo che il venditore abbia dichiarato la cosa esente da vizi."
     },
     {
@@ -3201,7 +3201,7 @@
         "vendita-con-riserva-di-proprieta"
       ],
       "tipo": "abbina",
-      "consegna": "Abbina ogni figura di vendita alla sua regola.",
+      "consegna": "Nella vendita (soprattutto di cose mobili, artt. 1510 ss. c.c.), abbina ogni figura particolare di vendita alla regola che la caratterizza.",
       "coppie": [
         [
           "Vendita a prova",

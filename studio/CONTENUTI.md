@@ -207,7 +207,8 @@ Nel ripasso del giorno entrano circa 10–12 domande per lezione: i concetti che
 **mette da parte** senza cancellarlo, in `05 - Contenuti/programma.json`:
 
 ```jsonc
-{ "facoltative": ["u01-q044"],        // domande: restano nei file e nel quiz libero («Approfondimenti»)
+{ "essenziali": ["u02-q034"],         // domande: i concetti che il docente chiede all'orale (≈ 3–5 per lezione)
+  "facoltative": ["u01-q044"],        // domande: restano nei file e nel quiz libero («Approfondimenti»)
   "vociSecondarie": ["plauto"],       // voci: restano nel glossario, le loro schede non entrano da sole nel ripasso
   "dateSecondarie": ["ev-123"] }      // date: restano nella cronologia, la loro scheda non entra da sola nel ripasso
 ```
@@ -218,6 +219,19 @@ una «avanzato» sulla ratio di un istituto resta. Le domande con `esame` non si
 Ogni voce elencata in una lezione deve restare coperta da una domanda, salvo le voci secondarie. Strumenti:
 `piani/strumenti/rassegna-domande.mjs` (`mostra`, `verifica`, `unisci`); scelte per unità in `piani/fase-sfoltimento/`.
 Una domanda nuova nasce nel programma; se è di contorno va aggiunta a `facoltative`.
+
+**Essenziali** (chiave facoltativa: senza, nessuna domanda è essenziale e il ripasso funziona come prima). Il sync
+pubblica `essenziale: true` sulle domande elencate (avviso per gli id inesistenti; una domanda sia in `facoltative` sia
+in `essenziali` → avviso, vale facoltativa). Criteri: definizioni e struttura degli istituti, evoluzioni, distinzioni
+classiche, le domande delle tracce; non date esatte, attribuzioni («secondo X…»), titoli di opere, biografie (salvo le
+figure chiave). Le domande con `esame` contano già come essenziali, anche se non sono elencate.
+Il **grado** della scheda (`src/lib/grado.ts`) decide l'etichetta e l'ordine con cui le nuove entrano nel ripasso, mai
+le scadenze FSRS né i progressi: 0 «Chiesta all'esame» (`esame`), 1 «Essenziale», 2 «Programma», 3 «Approfondimento»
+(`facoltativa`). Le schede di glossario e cronologia hanno un grado calcolato: 1 se toccano una voce di una traccia
+d'esame o di una domanda essenziale; 3 se sono di contorno (voce o data secondaria, persona/opera/luogo nel glossario);
+altrimenti 2. Nel ripasso le nuove entrano per grado (con il mix 3:1:1 lezioni/glossario/cronologia dentro ogni grado),
+poi nell'ordine delle lezioni nel Percorso; le verifiche di una lezione appena studiata cominciano dalle essenziali.
+Il campo `livello` (base/medio/avanzato) resta nei dati ma non si mostra più sulla scheda.
 
 Eventi fuori dalla linea del tempo (restano nel file, non si cancellano): `"minore": true` per una data di contorno che
 non serve all'esame; `"doppioneDi": "ev-…"` per lo stesso fatto già raccontato da un altro evento (le sue voci passano

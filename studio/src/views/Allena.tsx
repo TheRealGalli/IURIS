@@ -12,6 +12,7 @@ import MobileSheet, { useCompact } from '../components/MobileSheet';
 import DomandaView from './Domande';
 import { useCorsoScelto } from '../components/Esame';
 import { classiDi, delCorso, domandeEsame, fontiOrdinate, prof } from '../lib/esame';
+import { domandaEssenziale, GRADI, gradoDomanda } from '../lib/grado';
 
 type Modo = 'ripasso' | 'libero' | 'deboli' | 'orale' | 'docenti' | 'cronologia' | 'inverse' | 'procedimenti' | 'principi' | 'esame';
 interface Sessione { titolo: string; domande: Domanda[]; orale?: boolean; registra: boolean }
@@ -59,11 +60,11 @@ export function senzaTolte(salvata: Salvata, p: Progresso): Salvata {
 }
 
 const MODI: { k: Modo; t: string; d: string; icon: string }[] = [
-  { k: 'ripasso', t: 'Ripasso del giorno', d: 'Prima le verifiche delle lezioni appena studiate, poi le domande in scadenza alternate alle altre nuove.', icon: 'allena' },
+  { k: 'ripasso', t: 'Ripasso del giorno', d: 'Prima le verifiche delle lezioni appena studiate, poi le domande in scadenza alternate alle altre nuove. Fra le nuove vengono per prime quelle essenziali.', icon: 'allena' },
   { k: 'libero', t: 'Quiz libero', d: 'Scegli unità, tipi di domanda e quantità.', icon: 'percorso' },
   { k: 'inverse', t: 'Schede inverse', d: 'Dalla definizione al termine del glossario. Nel ripasso si attivano studiando le lezioni pertinenti; qui puoi anticiparle.', icon: 'glossario' },
   { k: 'deboli', t: 'Punti deboli', d: 'Solo le domande che hai sbagliato o che stai dimenticando.', icon: 'fiamma' },
-  { k: 'orale', t: 'Simulazione d\'orale', d: 'Domande d\'esame lette ad alta voce: rispondi a voce e confronta con la traccia.', icon: 'mic' },
+  { k: 'orale', t: 'Simulazione d\'orale', d: 'Domande orali lette ad alta voce: rispondi a voce e confronta con la traccia.', icon: 'mic' },
   { k: 'docenti', t: 'Domande d\'esame', d: 'Le tracce che i docenti hanno dato all\'esame: prima quelle del docente del tuo corso, poi quelle delle altre classi.', icon: 'esame' },
   { k: 'cronologia', t: 'Sfida cronologica', d: 'Date, periodi e sequenze: ricorda quando avvengono gli eventi e mettili in ordine. Le risposte entrano nel ripasso spaziato.', icon: 'cronologia' },
   { k: 'procedimenti', t: 'Procedimenti e confronti', d: 'Rimetti in ordine le fasi di un procedimento, racconta l\'iter come all\'orale e abbina a ogni istituto le sue caratteristiche.', icon: 'rami' },
@@ -158,8 +159,9 @@ export default function Allena({ query }: { query: URLSearchParams }) {
 
 export function sessioneRipasso(idx: Indice, p: Progresso, now = new Date()): Sessione {
   const r = ripassoDiOggi(idx, p, now);
-  // Le verifiche di una lezione non escono nell'ordine in cui sono scritte: due domande sulla stessa voce non stanno vicine.
-  const verifiche = distanzia(r.verifiche);
+  // Le verifiche di una lezione appena studiata: prima le essenziali (e quelle d'esame), poi le altre; dentro ogni grado
+  // non escono nell'ordine in cui sono scritte e due domande sulla stessa voce non stanno vicine.
+  const verifiche = GRADI.flatMap((g) => distanzia(r.verifiche.filter((q) => gradoDomanda(idx, q) === g)));
   const prioritarie = new Set(verifiche.map((q) => q.id));
   const resto = alternaRipasso(r.scadute, r.nuove.filter((q) => !prioritarie.has(q.id)));
   return { titolo: 'Ripasso del giorno', domande: [...verifiche, ...resto], registra: true };
@@ -177,6 +179,9 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
   const [tipi, setTipi] = useState<TipoDomanda[]>([]);
   const [n, setN] = useState(20);
   const [approfondimenti, setApprofondimenti] = useState(false);
+  const [soloEssenziali, setSoloEssenziali] = useState(false);
+  // il filtro compare solo dove ci sono domande d'esame o essenziali (le schede di glossario e cronologia non contano)
+  const conEssenziali = useMemo(() => idx.corso.domande.some(domandaEssenziale), [idx]);
   const nApprofondimenti = useMemo(() => [...idx.domandaById.values()].filter((q) => q.facoltativa && !fuoriProgramma(p, q.id) && !p.carte[q.id]).length, [idx, p]);
   const rip = ripassoDiOggi(idx, p);
   const nRip = rip.scadute.length + rip.nuove.length;
@@ -191,6 +196,7 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
     if (unita.length) qs = qs.filter((q) => q.inversa
       ? idx.concettoById.get(q.inversa)?.unita.some((u) => unita.includes(u))
       : unita.includes(q.unita));
+    if (modo === 'libero' && soloEssenziali) qs = qs.filter(domandaEssenziale);
     if (modo === 'orale' || modo === 'esame') qs = qs.filter((q) => q.tipo === 'aperta');
     else if ((modo === 'libero' || modo === 'deboli') && tipi.length) qs = qs.filter((q) => tipi.includes(q.tipo));
     if (modo === 'deboli') {
@@ -199,7 +205,7 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
         .sort((a, b) => (padronanzaDomanda(p, a.id, now) ?? 0) - (padronanzaDomanda(p, b.id, now) ?? 0));
     }
     return qs;
-  }, [idx, p, modo, unita, tipi, esame, approfondimenti]);
+  }, [idx, p, modo, unita, tipi, esame, approfondimenti, soloEssenziali]);
 
   const avvia = () => {
     if (modo === 'ripasso') return onStart(sessioneRipasso(idx, p));
@@ -255,7 +261,17 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
               </div>
             </div>
           )}
-          {modo === 'libero' && nApprofondimenti > 0 && (
+          {modo === 'libero' && conEssenziali && (
+            <div>
+              <div className="eyebrow" style={{ marginBottom: 8 }}>Importanza</div>
+              <button className={`chip ${soloEssenziali ? 'on' : ''}`} aria-pressed={soloEssenziali} onClick={() => setSoloEssenziali(!soloEssenziali)} data-solo-essenziali
+                title="Solo le domande essenziali e quelle chieste all'esame dai docenti">
+                Solo essenziali
+              </button>
+              <p className="faint tiny" style={{ margin: '6px 0 0' }}>Le domande essenziali e quelle chieste all'esame: i concetti da sapere per passare.</p>
+            </div>
+          )}
+          {modo === 'libero' && nApprofondimenti > 0 && !soloEssenziali && (
             <div>
               <div className="eyebrow" style={{ marginBottom: 8 }}>Approfondimenti</div>
               <button className={`chip ${approfondimenti ? 'on' : ''}`} aria-pressed={approfondimenti} onClick={() => setApprofondimenti(!approfondimenti)}>
@@ -273,11 +289,12 @@ function Setup({ onStart, iniziale }: { onStart: (s: Sessione) => void; iniziale
         </div>);
   const spiegazioneRipasso = (<>
           <b>{p.nuovePerGiorno} nuove al giorno per questa materia.</b> I ripassi in scadenza si aggiungono senza questo limite.
-          <div className="muted" style={{ marginTop: 5 }}>Il limite è condiviso fra domande delle lezioni, glossario e cronologia: si attivano con gli argomenti studiati.</div>
+          <div className="muted" style={{ marginTop: 5 }}>Il limite è condiviso fra domande delle lezioni, glossario e cronologia: si attivano con gli argomenti studiati. Le nuove entrano per importanza: prima quelle chieste all'esame e le essenziali, poi il resto del programma; persone, opere e date di contorno per ultime.</div>
           <div className="muted" style={{ marginTop: 5 }}>Ogni lezione appena studiata può aggiungere fino a {DOMANDE_VERIFICA_INIZIALE} domande di verifica, proposte per prime anche a limite raggiunto.
             {rip.extraNuove > 0 && ` Oggi ce ne sono ${rip.extraNuove} in più.`}
           </div>
           {rip.inAttesa > 0 && <div className="muted" style={{ marginTop: 5 }}>{rip.inAttesa} nuove restano da introdurre nei prossimi giorni. Puoi anticiparle con «Quiz libero» o «Quiz su questa lezione».</div>}
+          <div className="muted" style={{ marginTop: 5 }}>L'etichetta in alto su ogni scheda dice che cos'è: <b>Chiesta all'esame</b> (traccia di un docente), <b>Essenziale</b> (da sapere per passare), <b>Programma</b> (per un'esposizione completa), <b>Approfondimento</b> (dettaglio che hai scelto di provare); <b>Glossario</b> e <b>Cronologia</b> per le schede su voci e date.</div>
         </>);
   const ripassoInfo = (<div className="card-flat small" style={{ marginBottom: 16 }}>{spiegazioneRipasso}</div>);
 
@@ -333,6 +350,22 @@ function RiepilogoEsame({ pool }: { pool: Domanda[] }) {
     const n = pool.filter((q) => q.esame?.some((id) => sue.has(id))).length;
     return <span key={f.id}>{i > 0 && ', '}{n} di {prof(f.docente)}{!delCorso(f, corso) && <i> (di un'altra classe{classiDi(f) ? `: ${classiDi(f)}` : ''})</i>}</span>;
   })}</span>;
+}
+
+const accorcia = (t: string, n: number) => (t.length > n ? `${t.slice(0, n - 1).trimEnd()}…` : t);
+
+/**
+ * Dove si colloca la scheda: «Unità N · titolo dell'unità — titolo della lezione» (N = numero che lo studente vede nel
+ * Percorso). Niente contesto per le schede inverse e per la cronologia: il titolo suggerirebbe la risposta (termine,
+ * periodo). Le schede di glossario dirette («Chi era…?») dicono solo l'unità.
+ */
+export function contestoScheda(idx: Indice, q: Domanda): string | null {
+  if (q.inversa || q.cronologia) return null;
+  const lez = q.lezione ? idx.lezioneById.get(q.lezione) : undefined;
+  const u = idx.unitaById.get(lez?.unita ?? q.unita);
+  if (!u) return null;
+  const unita = `Unità ${u.ordine} · ${accorcia(u.titolo, 48)}`;
+  return lez && lez.titolo !== u.titolo ? `${unita} — ${accorcia(lez.titolo, 72)}` : unita;
 }
 
 /** Domande che devono separare una risposta sbagliata dalla sua ripetizione nella stessa sessione. */
@@ -415,7 +448,6 @@ function Runner({ s, origine, ripresa, onFine }: { s: Sessione; origine: string;
     );
   }
 
-  const lez = q.lezione ? idx.lezioneById.get(q.lezione) : undefined;
   return (
     <div className="quiz-wrap">
       <div className="quiz-top">
@@ -423,7 +455,7 @@ function Runner({ s, origine, ripresa, onFine }: { s: Sessione; origine: string;
         <Bar value={i / coda.length} tone="accent" />
         <span className="small faint" style={{ whiteSpace: 'nowrap' }}>{i + 1} / {coda.length}</span>
       </div>
-      <div className="faint small" style={{ marginBottom: 8 }}>{q.inversa ? 'Schede inverse · Glossario' : q.glossario ? 'Glossario · Dal termine alla definizione' : q.cronologia ? q.eventiCronologia ? 'Cronologia · Ordina gli eventi' : 'Cronologia · Date e periodi' : <>{s.titolo}{lez && lez.titolo !== s.titolo ? ` · ${lez.titolo}` : ''}</>}</div>
+      <div className="faint small quiz-contesto" style={{ marginBottom: 8 }}>{contestoScheda(idx, q) ?? s.titolo}</div>
       <DomandaView key={`${q.id}-${i}`} q={q} onVoto={onVoto} orale={s.orale} onTogli={idx.domandaById.has(q.id) ? togli : undefined} />
       {avviso}
     </div>

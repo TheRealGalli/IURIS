@@ -1112,7 +1112,7 @@
         "somministrazione"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è la somministrazione?",
+      "domanda": "Che cos'è il contratto di somministrazione e perché si dice che è un contratto di durata?",
       "risposta": "È il contratto con cui una parte si obbliga, verso un prezzo, a eseguire a favore dell'altra prestazioni periodiche o continuative di cose (art. 1559 c.c.), come la fornitura mensile di gasolio a un'impresa. È un contratto di durata: uno solo, con molte prestazioni nel tempo."
     },
     {
@@ -1364,8 +1364,8 @@
         "commissione"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è la commissione?",
-      "risposta": "È un mandato senza rappresentanza che ha per oggetto l'acquisto o la vendita di beni per conto del committente e in nome del commissionario (art. 1731 c.c.). Il compenso del commissionario è la provvigione."
+      "domanda": "Che cos'è il contratto di commissione e che cosa cambia se il commissionario assume lo «star del credere»?",
+      "risposta": "È un mandato senza rappresentanza che ha per oggetto l'acquisto o la vendita di beni per conto del committente e in nome del commissionario (art. 1731 c.c.); il compenso è la provvigione. Con lo star del credere il commissionario garantisce anche il buon fine dell'affare e ha diritto a una provvigione maggiore (art. 1736 c.c.)."
     },
     {
       "id": "u22-q015",
@@ -1384,14 +1384,14 @@
         "mediazione"
       ],
       "tipo": "multipla",
-      "domanda": "Caio, mandatario senza rappresentanza, compra in nome proprio un quadro per conto di Tizio e non glielo consegna. Che cosa può fare Tizio?",
+      "domanda": "Nel mandato senza rappresentanza Caio compra in nome proprio un quadro per conto di Tizio e poi non glielo consegna. Che cosa può fare Tizio?",
       "opzioni": [
-        "Rivendicare il quadro direttamente, salvi i diritti dei terzi in buona fede che lo hanno ricevuto",
-        "Chiedere una sentenza costitutiva ex art. 2932 c.c., perché serve un ritrasferimento",
-        "Nulla, perché il proprietario è Caio e Tizio ha solo diritto al risarcimento",
-        "Chiedere l'annullamento dell'acquisto fatto da Caio"
+        "Chiedere una sentenza costitutiva ex art. 2932 c.c. che gli trasferisca il quadro",
+        "Nulla: il proprietario è Caio, a Tizio spetta solo il risarcimento del danno",
+        "Rivendicare il quadro, salvi i diritti dei terzi che l'hanno avuto in buona fede",
+        "Chiedere al giudice l'annullamento dell'acquisto fatto da Caio in nome proprio"
       ],
-      "corretta": 0,
+      "corretta": 2,
       "spiegazione": "Per i mobili non registrati l'art. 1706, primo comma, c.c. consente al mandante di rivendicare le cose acquistate per suo conto, salvi i diritti acquistati dai terzi con il possesso in buona fede (art. 1153 c.c.). Il ritrasferimento e l'art. 2932 c.c. riguardano immobili e mobili registrati."
     },
     {
@@ -1408,9 +1408,9 @@
       "tipo": "multipla",
       "domanda": "Entro quale termine il committente deve denunciare all'appaltatore i vizi e le difformità dell'opera (art. 1667 c.c.)?",
       "opzioni": [
-        "Due anni dalla consegna",
+        "Due anni dalla consegna dell'opera",
         "Sessanta giorni dalla scoperta",
-        "Un anno dalla scoperta",
+        "Un anno dalla scoperta del vizio",
         "Otto giorni dalla scoperta"
       ],
       "corretta": 1,
@@ -1633,12 +1633,12 @@
       "tipo": "multipla",
       "domanda": "La banca concede a Tizio un'apertura di credito di 50.000 euro, ma Tizio ne preleva solo 10.000. Quale affermazione è corretta?",
       "opzioni": [
-        "La banca tiene la somma a disposizione: Tizio può usarne anche solo una parte",
         "Tizio ha ricevuto un mutuo di 50.000 euro e deve restituirli tutti",
         "È uno sconto, perché la banca anticipa a Tizio l'importo di un credito",
-        "Il contratto si scioglie se Tizio non utilizza per intero la somma"
+        "Il contratto si scioglie se Tizio non utilizza per intero la somma",
+        "Tizio può usare la somma messa a disposizione anche solo in parte"
       ],
-      "corretta": 0,
+      "corretta": 3,
       "spiegazione": "Nell'apertura di credito (artt. 1842–1843 c.c.) la banca si obbliga a tenere una somma a disposizione del cliente, che può usarla o no, in tutto o in parte, e se previsto ripristinarla: disponibilità e utilizzo sono distinti."
     },
     {
@@ -2022,7 +2022,7 @@
       ],
       "tipo": "flashcard",
       "domanda": "A chi spetta la prelazione agraria e come si esercita?",
-      "risposta": "Diritto dell'affittuario coltivatore diretto, che coltiva il fondo da almeno due anni, di essere preferito nell'acquisto quando il fondo è venduto (art. 8 l. 590/1965); spetta anche al coltivatore diretto proprietario del fondo confinante se sul fondo non ci sono affittuari (l. 817/1971). Si esercita entro 30 giorni dalla notifica; in caso di violazione c'è il riscatto entro un anno dalla trascrizione."
+      "risposta": "È il diritto dell'affittuario coltivatore diretto, che coltiva il fondo da almeno due anni, di essere preferito nell'acquisto quando il fondo è venduto (art. 8 l. 590/1965); dal 1971 spetta anche al coltivatore diretto proprietario del fondo confinante, se sul fondo in vendita non ci sono affittuari (l. 817/1971). Si esercita entro 30 giorni dalla notifica della proposta; se la notifica manca o il prezzo indicato è più alto del reale, c'è il riscatto entro un anno dalla trascrizione della vendita."
     },
     {
       "id": "u22-q045",
@@ -2531,9 +2531,9 @@
         "garanzia-autonoma"
       ],
       "tipo": "verofalso",
-      "affermazione": "La clausola «a prima richiesta» basta sempre, da sola, a fare di una garanzia una garanzia autonoma.",
-      "vero": false,
-      "spiegazione": "Conta il contenuto del contratto: è autonoma la garanzia in cui il garante rinuncia alle eccezioni del rapporto garantito. La sola clausola «a prima richiesta» non sempre basta a escludere l'accessorietà tipica della fideiussione."
+      "affermazione": "Una garanzia con la clausola «a prima richiesta» può essere ancora una fideiussione: per qualificarla come autonoma bisogna verificare che il garante abbia rinunciato alle eccezioni del rapporto garantito.",
+      "vero": true,
+      "spiegazione": "Conta il contenuto del contratto, non l'etichetta: è autonoma la garanzia in cui il garante si impegna a pagare a semplice richiesta rinunciando alle eccezioni del rapporto garantito, cioè senza accessorietà. La sola clausola «a prima richiesta» non sempre basta a escludere l'accessorietà tipica della fideiussione."
     },
     {
       "id": "u22-q068",
@@ -2833,12 +2833,12 @@
       ],
       "domanda": "In un contratto di mutuo sono pattuiti interessi oltre la soglia dell'usura. Che cosa deve il mutuatario?",
       "opzioni": [
-        "Solo la restituzione del capitale: la clausola è nulla e non sono dovuti interessi",
-        "Il capitale con gli interessi al tasso legale",
-        "Il capitale con gli interessi ridotti alla soglia",
-        "Nulla, perché l'intero contratto è nullo"
+        "Il capitale con gli interessi ridotti al tasso legale",
+        "Il capitale con gli interessi ridotti alla soglia d'usura",
+        "Solo il capitale: la clausola sugli interessi è nulla",
+        "Nulla: l'intero contratto di mutuo è nullo per usura"
       ],
-      "corretta": 0,
+      "corretta": 2,
       "spiegazione": "Art. 1815, secondo comma, c.c.: se sono convenuti interessi usurari la clausola è nulla e non sono dovuti interessi; il contratto resta valido per il capitale."
     },
     {
@@ -2871,18 +2871,18 @@
         190,
         192
       ],
-      "domanda": "Confronta deposito, comodato e mutuo: che cosa passa a chi riceve e che cosa deve restituire?",
+      "domanda": "Confronta deposito, comodato e mutuo: quando si perfezionano, che cosa passa a chi riceve la cosa e che cosa deve restituire?",
       "traccia": "Sono tre contratti **reali**: si perfezionano con la consegna della cosa.\n\nNel **deposito** (art. 1766 c.c.) il depositario riceve una cosa mobile per **custodirla** nell'interesse del depositante e restituirla in natura appena richiesta; non può usarla (art. 1770) e il contratto si presume gratuito (art. 1767). Se l'oggetto è denaro o cose fungibili che il depositario può usare si ha **deposito irregolare** (art. 1782): il depositario ne diventa proprietario e restituisce altrettante cose della stessa specie.\n\nNel **comodato** (art. 1803) il comodatario riceve una cosa, mobile o immobile, per **usarla** per un tempo o uno scopo e restituisce **la stessa cosa**: perciò riguarda cose inconsumabili. È **essenzialmente gratuito**: con un corrispettivo diventa locazione.\n\nNel **mutuo** (art. 1813) il mutuatario riceve denaro o cose fungibili, ne diventa **proprietario** e restituisce **per equivalente** altrettante cose della stessa specie e qualità. Si presume **oneroso**: gli interessi sono dovuti salvo diversa volontà (art. 1815), e gli interessi usurari sono nulli.\n\nEsempio: lasciare la valigia in custodia è deposito, prestare un trapano è comodato, prestare 1.000 euro è mutuo.",
       "punti": [
         {
-          "testo": "Sono contratti reali",
+          "testo": "Sono contratti reali: si perfezionano con la consegna della cosa",
           "chiavi": [
             "reali",
             "consegna"
           ]
         },
         {
-          "testo": "Deposito: custodia e restituzione della stessa cosa, presunto gratuito",
+          "testo": "Nel deposito il depositario custodisce la cosa senza usarla e restituisce la stessa cosa; si presume gratuito",
           "chiavi": [
             "custod",
             "1766",
@@ -2890,7 +2890,7 @@
           ]
         },
         {
-          "testo": "Comodato: uso gratuito e restituzione della stessa cosa inconsumabile",
+          "testo": "Nel comodato il comodatario usa gratis una cosa inconsumabile e restituisce la stessa cosa",
           "chiavi": [
             "comodat",
             "1803",
@@ -2898,7 +2898,7 @@
           ]
         },
         {
-          "testo": "Mutuo: proprietà delle cose fungibili e restituzione per equivalente",
+          "testo": "Nel mutuo il mutuatario diventa proprietario delle cose fungibili e restituisce per equivalente",
           "chiavi": [
             "mutuo",
             "fungibil",
@@ -2906,7 +2906,7 @@
           ]
         },
         {
-          "testo": "Mutuo presunto oneroso; usura (art. 1815)",
+          "testo": "Il mutuo si presume oneroso e gli interessi usurari non sono dovuti (art. 1815)",
           "chiavi": [
             "interess",
             "1815",
@@ -2927,15 +2927,15 @@
         193,
         195
       ],
-      "domanda": "Tizio assicura la casa contro l'incendio senza dire, per colpa lieve, che vi tiene materiale infiammabile. Prima che l'assicuratore lo scopra, scoppia un incendio. Che cosa succede?",
+      "domanda": "Tizio assicura la casa contro l'incendio senza dire, per colpa lieve, che vi tiene materiale infiammabile. Prima che l'assicuratore lo scopra, scoppia un incendio. Che cosa ottiene Tizio?",
       "opzioni": [
-        "L'indennità è ridotta in proporzione alla differenza fra premio pattuito e premio che sarebbe stato dovuto (art. 1893 c.c.)",
-        "Il contratto è nullo e non si paga nulla",
-        "L'assicuratore paga l'intero danno perché non c'è dolo",
-        "L'assicuratore può chiedere l'annullamento entro tre mesi"
+        "Nulla: la reticenza rende nullo il contratto fin dalla sua conclusione",
+        "Un'indennità ridotta in proporzione fra premio pattuito e premio che sarebbe stato dovuto",
+        "L'intero danno, perché nella reticenza di Tizio non c'è dolo né colpa grave",
+        "Nulla, se l'assicuratore chiede l'annullamento entro tre mesi dalla scoperta"
       ],
-      "corretta": 0,
-      "spiegazione": "Senza dolo o colpa grave l'assicuratore può solo recedere; se il sinistro avviene prima, l'indennità si riduce in proporzione (art. 1893 c.c.). L'annullamento (art. 1892) richiede dolo o colpa grave."
+      "corretta": 1,
+      "spiegazione": "Senza dolo o colpa grave l'assicuratore può solo recedere; se il sinistro avviene prima, l'indennità si riduce in proporzione alla differenza fra il premio pattuito e quello che sarebbe stato dovuto conoscendo il vero stato delle cose (art. 1893 c.c.). L'annullamento (art. 1892) richiede dolo o colpa grave."
     },
     {
       "id": "u22-q083",
@@ -3026,12 +3026,12 @@
       ],
       "domanda": "Dopo una transazione, Tizio scopre di aver frainteso una norma di legge che gli avrebbe dato ragione nella lite. Può annullare la transazione?",
       "opzioni": [
-        "No: la transazione non si annulla per errore di diritto sulle questioni che erano oggetto della lite (art. 1969 c.c.)",
-        "Sì, l'errore di diritto è sempre causa di annullamento",
-        "Sì, per lesione, se ha ricevuto meno della metà",
-        "Sì, ma solo entro trenta giorni"
+        "Sì: l'errore di diritto è sempre causa di annullamento di un contratto",
+        "Sì, per lesione, se ha ricevuto meno della metà di quanto gli spettava",
+        "Sì, ma solo se agisce entro trenta giorni dalla conclusione dell'accordo",
+        "No: non si annulla per errore di diritto sulle questioni controverse"
       ],
-      "corretta": 0,
+      "corretta": 3,
       "spiegazione": "La transazione serve proprio a eliminare l'incertezza sulla lite: non si impugna per errore di diritto sulle questioni controverse (art. 1969 c.c.) né per lesione (art. 1970 c.c.)."
     },
     {
@@ -3118,8 +3118,8 @@
         185
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è il riporto?",
-      "risposta": "È il contratto con cui il riportato trasferisce al riportatore titoli di credito di una data specie contro un prezzo, e il riportatore si obbliga a ritrasferirgli alla scadenza altrettanti titoli della stessa specie contro il rimborso di un prezzo (art. 1548 c.c.). Di solito il prezzo di ritorno è più alto; se è più basso si parla di deporto."
+      "domanda": "Che cos'è il riporto sui titoli di credito e che cosa sono il deporto e il riporto alla pari?",
+      "risposta": "È il contratto con cui il riportato trasferisce al riportatore titoli di credito di una data specie contro un prezzo, e il riportatore si obbliga a ritrasferirgli alla scadenza altrettanti titoli della stessa specie contro il rimborso di un prezzo (art. 1548 c.c.). Di solito il prezzo di ritorno è più alto e la differenza remunera il riportatore; se è più basso si parla di deporto, se è uguale di riporto alla pari."
     },
     {
       "id": "u22-q089",
@@ -3174,11 +3174,11 @@
       "domanda": "Un leasing finanziario si risolve per grave inadempimento dell'utilizzatore. Che cosa prevede la l. 124/2017?",
       "opzioni": [
         "Il concedente trattiene il bene e i canoni riscossi, senza altri conteggi",
+        "Il concedente vende il bene e restituisce il ricavato, tolto il suo credito",
         "Il concedente restituisce i canoni riscossi, salvo un equo compenso per l'uso",
-        "Il concedente vende il bene e versa all'utilizzatore il ricavato, tolto il suo credito",
         "L'utilizzatore conserva il bene fino alla scadenza originaria del contratto"
       ],
-      "corretta": 2,
+      "corretta": 1,
       "spiegazione": "Il concedente riprende il bene, lo vende o lo ricolloca e versa all'utilizzatore il ricavato, al netto dei canoni scaduti e non pagati, di quelli a scadere attualizzati e del prezzo di opzione; se il ricavato non basta, l'utilizzatore deve la differenza. La restituzione dei canoni salvo equo compenso è la regola dell'art. 1526 c.c., che la giurisprudenza applicava al leasing traslativo."
     },
     {
@@ -3218,12 +3218,12 @@
       "domanda": "Che cosa distingue il leasing finanziario dal leasing operativo?",
       "opzioni": [
         "Nel finanziario il canone comprende assistenza e manutenzione",
-        "Nel finanziario manca sempre l'opzione finale di acquisto del bene",
-        "Nel finanziario il bene resta di proprietà del fornitore",
-        "Nel finanziario i soggetti sono tre: fornitore, società di leasing e utilizzatore"
+        "Nel finanziario le parti coinvolte sono tre e non due",
+        "Nel finanziario non è prevista l'opzione finale di acquisto",
+        "Nel finanziario il bene resta di proprietà del fornitore"
       ],
-      "corretta": 3,
-      "spiegazione": "Il leasing finanziario è trilaterale: la società di leasing compra dal fornitore il bene scelto dall'utilizzatore e glielo concede in godimento. Quello operativo è bilaterale: il produttore stesso concede il bene, di solito per breve tempo e con assistenza."
+      "corretta": 1,
+      "spiegazione": "Il leasing finanziario è trilaterale: la società di leasing compra dal fornitore il bene scelto dall'utilizzatore, ne resta proprietaria e glielo concede in godimento, con opzione finale di riscatto. Quello operativo è bilaterale: il produttore stesso concede il bene, di solito per breve tempo e con assistenza e manutenzione comprese nel canone."
     },
     {
       "id": "u22-q094",

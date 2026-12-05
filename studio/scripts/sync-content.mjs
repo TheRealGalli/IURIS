@@ -438,6 +438,15 @@ function buildCorso(materiaDir, materiaSlug, nomeCartella) {
     segna(programma.dateSecondarie, corso.eventi, 'date', 'secondaria');
     const esame = domande.filter((q) => q.facoltativa && q.esame);
     if (esame.length) throw new Error(`programma.json mette da parte ${esame.length} domande d'esame dei docenti: ${esame.slice(0, 6).map((q) => q.id).join(', ')}`);
+    // essenziali: le domande che un docente chiede all'orale; entrano per prime nel ripasso (solo l'ordine, mai le scadenze).
+    if (programma.essenziali !== undefined && !Array.isArray(programma.essenziali)) avvisi.push('programma.json: "essenziali" deve essere un elenco di id di domande');
+    else {
+      segna(programma.essenziali, domande, 'domande essenziali', 'essenziale');
+      // una domanda sia messa da parte sia essenziale: vince «facoltativa» (la scelta più prudente per il ripasso)
+      const doppie = domande.filter((q) => q.essenziale && q.facoltativa);
+      for (const q of doppie) delete q.essenziale;
+      if (doppie.length) avvisi.push(`programma.json: ${doppie.length} domande sono sia in "facoltative" sia in "essenziali" (vale facoltativa): ${doppie.slice(0, 8).map((q) => q.id).join(', ')}${doppie.length > 8 ? '…' : ''}`);
+    }
   }
 
   const quadro = facoltativo('quadro.json');

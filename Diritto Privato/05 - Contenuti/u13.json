@@ -712,8 +712,8 @@
         "cessione-del-credito"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è la cessione del credito e quando diventa efficace verso il debitore ceduto?",
-      "risposta": "Contratto che trasferisce il credito dal cedente al cessionario senza necessità del consenso del debitore. Notifica o accettazione rendono il trasferimento efficace verso il debitore (artt. 1260 e 1264 c.c.)."
+      "domanda": "Che cos'è la cessione del credito, serve il consenso del debitore ceduto e da quando la cessione produce effetto nei suoi confronti?",
+      "risposta": "È il contratto con cui il creditore (cedente) trasferisce a un terzo (cessionario) il proprio credito verso il debitore ceduto (art. 1260 c.c.). Si perfeziona con l'accordo tra cedente e cessionario: il consenso del debitore non serve, perché di regola gli è indifferente a chi pagare. Verso di lui la cessione ha effetto dalla notificazione o dalla sua accettazione (art. 1264 c.c.)."
     },
     {
       "id": "u13-q002",
@@ -742,8 +742,8 @@
         "factoring"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è il factoring?",
-      "risposta": "Contratto atipico con cui un imprenditore cede i crediti della sua impresa a un factor, che li gestisce e li riscuote e può anticiparne il valore (finanziamento) o garantire contro l'insolvenza dei debitori. La cessione dei crediti è il mezzo, non lo scopo dell'operazione."
+      "domanda": "Che cos'è il contratto di factoring e quale ruolo vi ha la cessione dei crediti?",
+      "risposta": "È un contratto atipico con cui un imprenditore si impegna a cedere a un operatore professionale (il factor) i crediti presenti e futuri della sua impresa; il factor li gestisce e li riscuote, può garantire contro l'insolvenza dei debitori e soprattutto anticipa il loro valore. La cessione è il mezzo, non lo scopo: dietro l'operazione c'è quasi sempre un finanziamento."
     },
     {
       "id": "u13-q004",
@@ -757,8 +757,8 @@
         "cartolarizzazione"
       ],
       "tipo": "flashcard",
-      "domanda": "Come funziona la cartolarizzazione dei crediti?",
-      "risposta": "L'originator cede a titolo oneroso un insieme di crediti a una società veicolo, che paga il prezzo emettendo titoli collocati presso gli investitori; gli incassi dei crediti servono a rimborsarli. I crediti di ogni operazione formano un patrimonio separato (l. 130/1999)."
+      "domanda": "Come funziona la cartolarizzazione dei crediti (l. 130/1999) e chi sono i soggetti dell'operazione?",
+      "risposta": "Un soggetto (originator) cede a titolo oneroso un insieme di crediti a una società veicolo, che paga il prezzo emettendo titoli collocati presso gli investitori; le somme pagate dai debitori ceduti servono a remunerare e rimborsare i sottoscrittori. I crediti di ogni operazione formano un patrimonio separato, destinato ai portatori dei titoli: così il finanziamento viene dal mercato."
     },
     {
       "id": "u13-q005",
@@ -772,14 +772,14 @@
         "cessione-del-credito"
       ],
       "tipo": "multipla",
-      "domanda": "Il creditore cede il credito a un terzo senza chiedere nulla al debitore. La cessione è valida?",
+      "domanda": "Il creditore cede a un terzo il suo credito senza chiedere nulla al debitore ceduto. La cessione del credito è valida?",
       "opzioni": [
         "No: manca il consenso del debitore ceduto",
-        "Sì: il consenso del debitore ceduto non occorre",
+        "Sì, ma il debitore può scioglierla opponendosi",
         "No: serve l'autorizzazione del giudice",
-        "Sì, ma il debitore può scioglierla opponendosi"
+        "Sì: il consenso del debitore non occorre"
       ],
-      "corretta": 1,
+      "corretta": 3,
       "spiegazione": "La cessione si perfeziona con l'accordo tra cedente e cessionario: il debitore resta estraneo (art. 1260 c.c.). La notifica serve solo a renderla efficace verso di lui (art. 1264 c.c.)."
     },
     {
@@ -794,7 +794,7 @@
         "cessione-del-credito"
       ],
       "tipo": "multipla",
-      "domanda": "Un credito è ceduto prima ad A e poi a B; B notifica per primo. Chi prevale?",
+      "domanda": "Tizio cede lo stesso credito prima ad A e poi a B; B notifica la cessione al debitore per primo. Quale dei due cessionari prevale?",
       "opzioni": [
         "A, perché il suo contratto è anteriore",
         "Il cedente, perché la doppia cessione è nulla",
@@ -832,9 +832,9 @@
         "cartolarizzazione"
       ],
       "tipo": "verofalso",
-      "affermazione": "Nella cartolarizzazione i crediti di ciascuna operazione formano un patrimonio separato da quello della società veicolo.",
+      "affermazione": "Nella cartolarizzazione dei crediti (l. 130/1999) i crediti di ciascuna operazione formano un patrimonio separato da quello della società veicolo.",
       "vero": true,
-      "spiegazione": "La separazione patrimoniale (l. 130/1999) destina i crediti ceduti ai portatori dei titoli e ai costi dell'operazione: è ciò che tutela gli investitori."
+      "spiegazione": "È vero: la separazione patrimoniale destina i crediti ceduti ai portatori dei titoli e ai costi dell'operazione, e li tiene distinti dal patrimonio della società veicolo e dalle altre operazioni. È ciò che tutela gli investitori."
     },
     {
       "id": "u13-q009",
@@ -866,11 +866,11 @@
         "cartolarizzazione"
       ],
       "tipo": "aperta",
-      "domanda": "Mi parli della cessione del credito e del factoring.",
+      "domanda": "Mi parli della cessione del credito (nozione, effetti verso debitore e terzi, garanzie del cedente) e del factoring.",
       "traccia": "La **cessione del credito** (artt. 1260–1267 c.c.) è il contratto con cui il creditore (**cedente**) trasferisce a un terzo (**cessionario**) il proprio credito. Si perfeziona con l'accordo tra loro, **senza il consenso del debitore ceduto**. Ogni credito è cedibile, salvo quelli strettamente personali (alimenti), quelli vietati dalla legge e quelli incedibili per patto, opponibile al cessionario solo se lo conosceva. È a **causa variabile**: vendita, donazione, garanzia, pagamento.\n\nTra le parti il credito passa con l'accordo; verso il **debitore** la cessione è efficace dalla **notificazione** o **accettazione** (art. 1264 c.c.): prima, il pagamento al cedente in buona fede libera. Tra più cessionari prevale chi notifica per primo o ha l'accettazione con data certa anteriore (art. 1265 c.c.). Passano garanzie e accessori (art. 1263 c.c.); il debitore conserva le eccezioni.\n\nNella cessione onerosa il cedente garantisce l'**esistenza** del credito (art. 1266 c.c.): è **pro soluto**. Con un patto può garantire anche la **solvenza** (**pro solvendo**), nei limiti di quanto ricevuto, più interessi, spese e danni (art. 1267 c.c.).\n\nIl **factoring** è un contratto **atipico** con cui un imprenditore cede i crediti d'impresa a un **factor** che li gestisce, li riscuote, può garantirne il pagamento e soprattutto **anticipa** il loro valore (finanziamento): la cessione è il mezzo. La **l. 52/1991** ammette la cessione in massa di crediti futuri (contratti entro 24 mesi), l'opponibilità ai terzi con il pagamento del corrispettivo con data certa e, salvo patto, la garanzia di solvenza (**pro solvendo**). Forme: full, maturity, international factoring.",
       "punti": [
         {
-          "testo": "Accordo cedente-cessionario senza consenso del debitore",
+          "testo": "La cessione si perfeziona con l'accordo tra cedente e cessionario, senza il consenso del debitore ceduto",
           "chiavi": [
             "cedent",
             "cessionari",
@@ -878,7 +878,7 @@
           ]
         },
         {
-          "testo": "Crediti non cedibili",
+          "testo": "Non sono cedibili i crediti strettamente personali, quelli vietati dalla legge e quelli incedibili per patto",
           "chiavi": [
             "personal",
             "incedibil",
@@ -886,7 +886,7 @@
           ]
         },
         {
-          "testo": "Notifica o accettazione e conflitto tra cessionari",
+          "testo": "Verso il debitore la cessione ha effetto con notifica o accettazione; tra più cessionari prevale chi notifica per primo (art. 1265 c.c.)",
           "chiavi": [
             "notific",
             "accettazion",
@@ -894,7 +894,7 @@
           ]
         },
         {
-          "testo": "Garanzia di esistenza e di solvenza: pro soluto e pro solvendo",
+          "testo": "Il cedente garantisce l'esistenza del credito (pro soluto); la solvenza del debitore solo se pattuita (pro solvendo)",
           "chiavi": [
             "esistenz",
             "solven",
@@ -902,7 +902,7 @@
           ]
         },
         {
-          "testo": "Factoring: gestione, garanzia e finanziamento",
+          "testo": "Nel factoring il factor gestisce e riscuote i crediti d'impresa e soprattutto ne anticipa il valore: la cessione è il mezzo di un finanziamento",
           "chiavi": [
             "factor",
             "finanzi",
@@ -910,7 +910,7 @@
           ]
         },
         {
-          "testo": "Legge 52/1991",
+          "testo": "La legge 52/1991 consente la cessione in massa di crediti futuri e l'opponibilità con il pagamento del corrispettivo con data certa",
           "chiavi": [
             "52",
             "massa",
@@ -934,8 +934,8 @@
         "delegazione-passiva"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è la delegazione passiva e quando libera il debitore originario?",
-      "risposta": "Operazione nella quale il debitore incarica un terzo di obbligarsi o pagare al creditore. La delegazione a promettere è di regola cumulativa; la liberazione richiede dichiarazione espressa del creditore."
+      "domanda": "Che cos'è la delegazione passiva e a quale condizione il debitore originario (delegante) resta liberato?",
+      "risposta": "È l'operazione con cui il debitore (delegante) incarica un terzo (delegato) di obbligarsi o di pagare verso il proprio creditore (delegatario) (artt. 1268–1271 c.c.). La delegazione a promettere è di regola cumulativa: il delegante resta obbligato accanto al delegato, e il creditore deve chiedere prima al delegato. Il delegante è liberato solo se il creditore lo dichiara espressamente, perché al creditore non è indifferente chi sia il debitore."
     },
     {
       "id": "u13-q012",
@@ -949,8 +949,8 @@
         "espromissione"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è l'espromissione?",
-      "risposta": "Contratto fra terzo e creditore con cui il terzo assume il debito altrui senza delegazione del debitore. Il debitore originario resta obbligato in solido salvo liberazione espressa (art. 1272 c.c.)."
+      "domanda": "Che cos'è l'espromissione e che cosa la distingue dalla delegazione passiva?",
+      "risposta": "È il contratto con cui un terzo (espromittente) si obbliga verso il creditore a pagare il debito altrui di propria iniziativa, senza incarico né consenso del debitore (art. 1272 c.c.). Proprio la spontaneità la distingue dalla delegazione, dove l'iniziativa parte dal debitore. È di regola cumulativa: il terzo risponde in solido con il debitore originario, salvo che il creditore lo liberi espressamente."
     },
     {
       "id": "u13-q013",
@@ -979,8 +979,8 @@
         "provvista-e-valuta"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cosa sono i rapporti di provvista e di valuta nella delegazione?",
-      "risposta": "Rapporti sottostanti alla delegazione: la provvista intercorre fra delegante e delegato, la valuta fra delegante e delegatario. Il loro richiamo incide sulle eccezioni opponibili."
+      "domanda": "Nella delegazione passiva, che cosa sono il rapporto di provvista e il rapporto di valuta e perché contano?",
+      "risposta": "Sono i due rapporti sottostanti alla delegazione: la provvista lega delegante e delegato (spiega perché il delegato accetta, spesso perché è debitore del delegante); la valuta lega delegante e delegatario (di solito il delegante è debitore del delegatario). Dal loro richiamo nell'accordo dipendono le eccezioni che il delegato può opporre al creditore (art. 1271 c.c.)."
     },
     {
       "id": "u13-q015",
@@ -1016,7 +1016,7 @@
         "accollo"
       ],
       "tipo": "multipla",
-      "domanda": "L’acquirente si accolla il mutuo e la banca aderisce senza liberare il venditore; la liberazione non era condizione espressa. Il venditore è libero?",
+      "domanda": "Chi compra una casa si accolla il mutuo del venditore; la banca aderisce all'accollo senza liberare il venditore, e la liberazione non era condizione espressa. Il venditore è liberato?",
       "opzioni": [
         "Sì, l'adesione della banca libera sempre il venditore",
         "No, resta obbligato in solido con l'acquirente",
@@ -1054,9 +1054,9 @@
         "delegazione-passiva"
       ],
       "tipo": "verofalso",
-      "affermazione": "Nella delegazione cumulativa il creditore che ha accettato l'obbligazione del delegato deve chiedere l'adempimento prima a lui e solo dopo al delegante.",
+      "affermazione": "Nella delegazione passiva cumulativa il creditore che ha accettato l'obbligazione del delegato deve chiedere l'adempimento prima a lui e solo dopo può rivolgersi al delegante.",
       "vero": true,
-      "spiegazione": "Lo prevede l'art. 1268, comma 2, c.c.: basta la richiesta al delegato, non occorre aver tentato l'esecuzione forzata."
+      "spiegazione": "È vero: lo prevede l'art. 1268, comma 2, c.c. Basta però la semplice richiesta al delegato: non occorre aver tentato l'esecuzione forzata contro di lui."
     },
     {
       "id": "u13-q019",
@@ -1088,11 +1088,11 @@
         "provvista-e-valuta"
       ],
       "tipo": "aperta",
-      "domanda": "Confronta delegazione, espromissione e accollo: struttura, eccezioni opponibili e liberazione del debitore originario.",
+      "domanda": "Confronti delegazione, espromissione e accollo come modi di cambiare il debitore: struttura, eccezioni opponibili e liberazione del debitore originario.",
       "traccia": "Sono le tre figure con cui cambia (o si aggiunge) il **debitore**. Regola comune: il creditore deve consentire espressamente alla sostituzione, altrimenti il nuovo debitore **si aggiunge** al vecchio (effetto cumulativo). Con la liberazione si estinguono le garanzie, salvo consenso di chi le ha date (art. 1275 c.c.).\n\n**Delegazione passiva** (artt. 1268–1271 c.c.): il debitore-**delegante** incarica un terzo-**delegato** di obbligarsi (o pagare) verso il creditore-**delegatario**. È cumulativa: il creditore deve prima chiedere al delegato (art. 1268 c.c.); liberatoria se il creditore libera espressamente il delegante. Le eccezioni dipendono dal richiamo a **provvista** (delegante-delegato) e **valuta** (delegante-delegatario); nella delegazione pura il delegato non le oppone, salvo nullità della valuta (art. 1271 c.c.).\n\n**Espromissione** (art. 1272 c.c.): il terzo si accorda **spontaneamente** con il creditore, senza incarico del debitore. È obbligato in solido salvo liberazione espressa; non oppone le eccezioni dei suoi rapporti con il debitore; oppone quelle del debitore verso il creditore, se non personali né successive, esclusa la compensazione.\n\n**Accollo** (art. 1273 c.c.): accordo tra **terzo e debitore**. Interno: nessun diritto al creditore. Esterno: contratto a favore del creditore, che aderendo lo rende irrevocabile; l'accollante oppone le eccezioni fondate sul contratto di accollo. Liberatorio solo se la liberazione è condizione espressa o dichiarata dal creditore; altrimenti obbligati in solido.",
       "punti": [
         {
-          "testo": "Effetto cumulativo salvo liberazione espressa",
+          "testo": "Senza liberazione espressa del creditore il nuovo debitore si aggiunge al vecchio (effetto cumulativo)",
           "chiavi": [
             "cumulativ",
             "liberazion",
@@ -1100,7 +1100,7 @@
           ]
         },
         {
-          "testo": "Delegazione: incarico del debitore al terzo",
+          "testo": "Nella delegazione l'iniziativa è del debitore (delegante), che incarica il terzo (delegato) di obbligarsi verso il creditore",
           "chiavi": [
             "delegant",
             "delegat",
@@ -1108,7 +1108,7 @@
           ]
         },
         {
-          "testo": "Provvista, valuta, delegazione pura",
+          "testo": "Le eccezioni del delegato dipendono dal richiamo a provvista e valuta; nella delegazione pura non le oppone",
           "chiavi": [
             "provvista",
             "valuta",
@@ -1116,14 +1116,14 @@
           ]
         },
         {
-          "testo": "Espromissione: iniziativa spontanea del terzo con il creditore",
+          "testo": "Nell'espromissione il terzo si accorda spontaneamente con il creditore, senza incarico del debitore",
           "chiavi": [
             "espromission",
             "spontane"
           ]
         },
         {
-          "testo": "Accollo interno ed esterno, adesione",
+          "testo": "L'accollo è un accordo tra terzo e debitore: interno o esterno, e con l'adesione del creditore diventa irrevocabile",
           "chiavi": [
             "accollo",
             "adesion",
@@ -1131,7 +1131,7 @@
           ]
         },
         {
-          "testo": "Garanzie estinte con la liberazione",
+          "testo": "Con la liberazione del debitore originario si estinguono le garanzie, salvo consenso di chi le ha date (art. 1275 c.c.)",
           "chiavi": [
             "garanzi",
             "1275"
@@ -1151,8 +1151,8 @@
         "adempimento"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cosa significa adempiere esattamente l'obbligazione?",
-      "risposta": "Esatta esecuzione della prestazione dovuta, che normalmente estingue l’obbligazione soddisfacendo il creditore. Richiede rispetto di contenuto, destinatario, luogo, tempo e diligenza dovuti."
+      "domanda": "Che cosa significa adempiere esattamente un'obbligazione e quali regole deve rispettare il debitore?",
+      "risposta": "L'adempimento (o pagamento) è l'esecuzione esatta della prestazione dovuta, il modo normale di estinzione dell'obbligazione. Il debitore deve usare la diligenza del buon padre di famiglia (art. 1176 c.c.) e rispettare contenuto, destinatario, luogo e tempo dovuti; il creditore può rifiutare un adempimento parziale (art. 1181 c.c.) o una prestazione diversa."
     },
     {
       "id": "u13-q022",
@@ -1166,8 +1166,8 @@
         "adempimento-del-terzo"
       ],
       "tipo": "flashcard",
-      "domanda": "Un terzo può adempiere l'obbligazione altrui? Quando il creditore può rifiutare?",
-      "risposta": "Sì, anche contro la volontà del creditore (art. 1180 c.c.). Il creditore può rifiutare se ha interesse a che il debitore esegua personalmente la prestazione, o se il debitore gli ha manifestato la propria opposizione."
+      "domanda": "Un terzo può adempiere l'obbligazione altrui anche se il creditore non vuole? In quali casi il creditore può rifiutare il pagamento del terzo?",
+      "risposta": "Sì, anche contro la volontà del creditore (art. 1180 c.c.). Il creditore può rifiutare solo se ha interesse a che il debitore esegua personalmente la prestazione (prestazione infungibile, come l'attore scritturato per un ruolo) o se il debitore gli ha comunicato la propria opposizione. Rifiutare senza ragione una prestazione fungibile può metterlo in mora."
     },
     {
       "id": "u13-q023",
@@ -1181,8 +1181,8 @@
         "prestazione-in-luogo-dell-adempimento"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è la prestazione in luogo dell'adempimento (datio in solutum)?",
-      "risposta": "Con il consenso del creditore il debitore si libera eseguendo una prestazione diversa da quella dovuta. L'obbligazione si estingue solo quando la prestazione diversa è eseguita (art. 1197 c.c.): fino ad allora resta dovuta quella originaria."
+      "domanda": "Che cos'è la prestazione in luogo dell'adempimento (datio in solutum) e in che cosa si distingue dalla novazione?",
+      "risposta": "Con il consenso del creditore il debitore si libera eseguendo una prestazione diversa da quella dovuta (art. 1197 c.c.): per esempio offre un computer invece di 1.000 euro. L'obbligazione si estingue solo quando la prestazione diversa è eseguita; fino ad allora resta dovuta quella originaria. Nella novazione, invece, la nuova obbligazione sostituisce subito la vecchia."
     },
     {
       "id": "u13-q024",
@@ -1196,8 +1196,8 @@
         "pagamento-con-surrogazione"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è il pagamento con surrogazione e da che cosa può dipendere?",
-      "risposta": "Pagamento che soddisfa il creditore facendo subentrare un altro soggetto nei diritti del creditore stesso. Può dipendere da volontà del creditore, volontà del debitore o legge."
+      "domanda": "Che cos'è il pagamento con surrogazione e da quali fonti può nascere la surrogazione?",
+      "risposta": "Il terzo che paga subentra nel credito del creditore soddisfatto, con le sue garanzie (privilegi, ipoteche), e può agire contro il debitore. A differenza della cessione presuppone che il pagamento sia avvenuto. La surrogazione nasce per volontà del creditore (art. 1201), del debitore (art. 1202) o per legge (art. 1203 c.c.)."
     },
     {
       "id": "u13-q025",
@@ -1271,9 +1271,9 @@
         "adempimento"
       ],
       "tipo": "verofalso",
-      "affermazione": "Il creditore può rifiutare un adempimento parziale anche se la prestazione è divisibile.",
-      "vero": true,
-      "spiegazione": "Lo dice l'art. 1181 c.c., salvo che la legge o gli usi dispongano diversamente: la divisibilità non obbliga ad accettare pagamenti a pezzi."
+      "affermazione": "Se la prestazione è divisibile, il creditore è tenuto ad accettare un adempimento parziale offerto dal debitore.",
+      "vero": false,
+      "spiegazione": "È falso: per l'art. 1181 c.c. il creditore può rifiutare l'adempimento parziale anche se la prestazione è divisibile, salvo che la legge o gli usi dispongano diversamente. Ha diritto alla prestazione esatta e intera."
     },
     {
       "id": "u13-q029",
@@ -1306,11 +1306,11 @@
         "imputazione-del-pagamento"
       ],
       "tipo": "aperta",
-      "domanda": "Mi parli dell'adempimento delle obbligazioni in generale.",
+      "domanda": "Mi parli dell'adempimento delle obbligazioni in generale: nozione, diligenza, destinatario, luogo e tempo, adempimento del terzo.",
       "traccia": "L'**adempimento** (o pagamento) è l'**esatta esecuzione** della prestazione dovuta e il modo principale di estinzione dell'obbligazione (artt. 1176–1217 c.c.).\n\n**Diligenza**: quella del buon padre di famiglia, misurata sulla natura dell'attività se professionale (art. 1176 c.c.); nullo il patto che esclude in anticipo la responsabilità per dolo o colpa grave (art. 1229 c.c.). Il creditore può rifiutare l'adempimento **parziale** (art. 1181 c.c.) e una prestazione **diversa**, salvo che consenta alla *datio in solutum*, che libera quando è eseguita (art. 1197 c.c.). Il debitore risponde degli ausiliari (art. 1228 c.c.) e può chiedere la **quietanza** (art. 1199 c.c.).\n\n**Destinatario**: il creditore, il suo rappresentante o chi è indicato o autorizzato (art. 1188 c.c.); il pagamento al non legittimato libera solo con ratifica o se il creditore ne profitta; quello al **creditore apparente** libera se il debitore era in buona fede (art. 1189 c.c.); quello all'incapace solo se gli è andato a vantaggio (art. 1190 c.c.).\n\n**Luogo** (art. 1182 c.c.): cosa determinata dove si trovava; denaro al domicilio del creditore; negli altri casi domicilio del debitore. **Tempo**: senza termine si esige subito (art. 1183 c.c.); il termine si presume a favore del debitore (art. 1184 c.c.), che decade dal beneficio se insolvente o se diminuisce le garanzie (art. 1186 c.c.).\n\nPuò adempiere anche un **terzo**, salvo interesse del creditore all'esecuzione personale o opposizione del debitore (art. 1180 c.c.). Se più debiti, valgono le regole di **imputazione** (art. 1193 c.c.); chi paga per altri può essere **surrogato** nei diritti del creditore (artt. 1201–1203 c.c.).",
       "punti": [
         {
-          "testo": "Esatta esecuzione e diligenza",
+          "testo": "L'adempimento è l'esatta esecuzione della prestazione, con la diligenza del buon padre di famiglia (art. 1176 c.c.)",
           "chiavi": [
             "esatt",
             "diligenz",
@@ -1318,7 +1318,7 @@
           ]
         },
         {
-          "testo": "Adempimento parziale e prestazione diversa",
+          "testo": "Il creditore può rifiutare l'adempimento parziale e la prestazione diversa, salvo che accetti la datio in solutum (art. 1197 c.c.)",
           "chiavi": [
             "parzial",
             "diversa",
@@ -1326,7 +1326,7 @@
           ]
         },
         {
-          "testo": "Destinatario legittimato, creditore apparente, incapace",
+          "testo": "Si paga al creditore o a chi è legittimato; il pagamento al creditore apparente libera il debitore in buona fede, quello all'incapace no",
           "chiavi": [
             "apparent",
             "legittimat",
@@ -1334,7 +1334,7 @@
           ]
         },
         {
-          "testo": "Luogo dell'adempimento",
+          "testo": "Il luogo è fissato dall'art. 1182 c.c.: il denaro si paga al domicilio del creditore",
           "chiavi": [
             "1182",
             "domicilio",
@@ -1342,7 +1342,7 @@
           ]
         },
         {
-          "testo": "Tempo e termine a favore del debitore",
+          "testo": "Il termine si presume a favore del debitore (art. 1184 c.c.)",
           "chiavi": [
             "termine",
             "1184",
@@ -1350,7 +1350,7 @@
           ]
         },
         {
-          "testo": "Adempimento del terzo, imputazione, surrogazione",
+          "testo": "Può adempiere anche un terzo; con più debiti valgono le regole di imputazione; chi paga può essere surrogato",
           "chiavi": [
             "terzo",
             "imputazion",
@@ -1374,8 +1374,8 @@
         "mora-del-creditore"
       ],
       "tipo": "flashcard",
-      "domanda": "Quando il creditore è in mora e con quali effetti?",
-      "risposta": "Situazione del creditore che senza motivo legittimo rifiuta la prestazione offerta secondo legge o omette la cooperazione necessaria. Il rischio dell'impossibilità sopravvenuta non imputabile passa al creditore, cessano interessi e frutti non percepiti, il creditore deve risarcire i danni e le spese di custodia. La mora però non libera il debitore: per liberarsi deve depositare la cosa dovuta."
+      "domanda": "Quando il creditore è in mora (mora credendi) e quali effetti produce la mora? Basta a liberare il debitore?",
+      "risposta": "Il creditore è in mora se senza motivo legittimo non riceve il pagamento offerto nei modi di legge o non coopera all'adempimento (art. 1206 c.c.). Effetti (art. 1207 c.c.): passa a lui il rischio dell'impossibilità non imputabile, cessano interessi e frutti non percepiti, deve risarcire i danni e pagare la custodia. La mora però non libera il debitore: per liberarsi deve depositare la cosa dovuta (art. 1210 c.c.)."
     },
     {
       "id": "u13-q032",
@@ -1404,8 +1404,8 @@
         "novazione"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è la novazione?",
-      "risposta": "Accordo che estingue un’obbligazione sostituendola con una nuova avente oggetto o titolo diverso. La volontà estintiva deve risultare in modo non equivoco (art. 1230 c.c.)."
+      "domanda": "Che cos'è la novazione oggettiva e quali due elementi richiede?",
+      "risposta": "È il contratto con cui le parti sostituiscono all'obbligazione originaria una nuova obbligazione con oggetto o titolo diverso, e la prima si estingue (art. 1230 c.c.). Servono un mutamento reale di oggetto o titolo (non bastano modifiche accessorie, come il cambio del termine: art. 1231 c.c.) e l'animus novandi, la volontà comune di estinguere la vecchia obbligazione, che deve risultare in modo non equivoco."
     },
     {
       "id": "u13-q034",
@@ -1419,8 +1419,8 @@
         "remissione-del-debito"
       ],
       "tipo": "flashcard",
-      "domanda": "Che cos'è la remissione del debito e quando produce effetto?",
-      "risposta": "Dichiarazione del creditore che estingue il debito quando è comunicata al debitore, salvo che questi rifiuti di profittarne in un termine congruo (art. 1236 c.c.)."
+      "domanda": "Che cos'è la remissione del debito, come si qualifica come atto e quando produce effetto?",
+      "risposta": "È l'atto con cui il creditore rinuncia gratuitamente al credito: un modo di estinzione non satisfattivo. È un negozio unilaterale e recettizio: produce effetto quando è comunicato al debitore, che può rifiutarlo dichiarandolo entro un congruo termine (art. 1236 c.c.). Può risultare anche dalla restituzione volontaria del titolo originale del credito (art. 1237 c.c.)."
     },
     {
       "id": "u13-q035",
@@ -1434,7 +1434,7 @@
         "novazione"
       ],
       "tipo": "multipla",
-      "domanda": "Le parti spostano soltanto la scadenza di un debito. C’è necessariamente novazione?",
+      "domanda": "Le parti di un'obbligazione si accordano soltanto per spostare la scadenza del debito. C'è necessariamente novazione?",
       "opzioni": [
         "Sì: ogni modifica del rapporto è una novazione",
         "No: una modifica accessoria non basta",
@@ -1456,7 +1456,7 @@
         "mora-del-creditore"
       ],
       "tipo": "multipla",
-      "domanda": "Il creditore è stato costituito in mora. Il debitore è per ciò solo liberato?",
+      "domanda": "Il creditore che rifiuta senza motivo il pagamento è stato costituito in mora. Il debitore è per ciò solo liberato dall'obbligazione?",
       "opzioni": [
         "Sì, dal giorno dell'offerta formale",
         "No: per liberarsi deve eseguire il deposito",
@@ -1530,7 +1530,7 @@
       "traccia": "La **mora del creditore** (*mora credendi*, art. 1206 c.c.) ricorre quando il creditore, **senza motivo legittimo**, non riceve il pagamento offerto nei modi di legge o non compie quanto necessario perché il debitore adempia (per esempio tiene chiuso il magazzino). Il rifiuto è legittimo se l'offerta è invalida, perché parziale o inesatta. Il creditore può avere interesse a ostacolare l'adempimento per sciogliere il contratto o far correre gli interessi.\n\nIl debitore costituisce in mora il creditore con l'**offerta** dell'**intera** prestazione (capitale, interessi, spese), fatta al creditore capace da un **pubblico ufficiale** (art. 1208 c.c.): **reale** per denaro, titoli e mobili da consegnare al domicilio del creditore; **per intimazione** per mobili da consegnare altrove, immobili e obbligazioni di fare (artt. 1209, 1216, 1217 c.c.). L'offerta **secondo gli usi** produce effetti solo dal deposito accettato o convalidato (art. 1214 c.c.). Una semplice lettera non basta, ma un'offerta tempestiva anche informale evita la mora del debitore (art. 1220 c.c.).\n\n**Effetti** (art. 1207 c.c.), dal giorno dell'offerta accettata o dichiarata valida: il **rischio** dell'impossibilità non imputabile passa al creditore; cessano **interessi** e frutti non percepiti; il creditore **risarcisce i danni** e paga le **spese di custodia**.\n\nLa mora **non libera** il debitore: occorre il **deposito** delle cose mobili, accettato o dichiarato valido con sentenza definitiva (art. 1210 c.c.), o, per gli immobili, la consegna al **sequestratario** nominato dal giudice (art. 1216 c.c.).",
       "punti": [
         {
-          "testo": "Rifiuto senza motivo legittimo o mancata cooperazione",
+          "testo": "La mora del creditore è il rifiuto senza motivo legittimo del pagamento offerto o la mancata cooperazione (art. 1206 c.c.)",
           "chiavi": [
             "motivo legittim",
             "cooperazion",
@@ -1538,7 +1538,7 @@
           ]
         },
         {
-          "testo": "Offerta dell'intera prestazione tramite pubblico ufficiale",
+          "testo": "Il debitore deve offrire l'intera prestazione, di regola tramite pubblico ufficiale",
           "chiavi": [
             "offert",
             "pubblico ufficial",
@@ -1546,7 +1546,7 @@
           ]
         },
         {
-          "testo": "Offerta reale, per intimazione, secondo gli usi",
+          "testo": "L'offerta è reale, per intimazione o secondo gli usi, secondo l'oggetto della prestazione",
           "chiavi": [
             "reale",
             "intimazion",
@@ -1554,7 +1554,7 @@
           ]
         },
         {
-          "testo": "Effetti: rischio, interessi, danni e custodia",
+          "testo": "Effetti: passa il rischio, cessano gli interessi, il creditore risarcisce i danni e paga la custodia",
           "chiavi": [
             "rischio",
             "interess",
@@ -1562,7 +1562,7 @@
           ]
         },
         {
-          "testo": "Liberazione solo con deposito o sequestratario",
+          "testo": "Il debitore si libera solo con il deposito o con la consegna dell'immobile al sequestratario",
           "chiavi": [
             "deposit",
             "sequestratari",
@@ -1642,14 +1642,14 @@
         "cessione-pro-soluto-e-pro-solvendo"
       ],
       "tipo": "multipla",
-      "domanda": "Tizio ha ceduto a titolo oneroso un credito senza garantire la solvenza del debitore. Il debitore ceduto, insolvente, non paga. Il cessionario può rivalersi su Tizio?",
+      "domanda": "Tizio ha ceduto a titolo oneroso un credito senza garantire la solvenza del debitore ceduto, che poi diventa insolvente e non paga. Il cessionario può rivalersi su Tizio?",
       "opzioni": [
-        "No: il cedente garantisce solo l'esistenza del credito",
         "Sì: il cedente garantisce sempre il pagamento",
+        "No: il cedente risponde solo dell'esistenza",
         "Sì: il cedente diventa fideiussore per legge",
-        "No: l'insolvenza scioglie di diritto la cessione"
+        "No: l'insolvenza scioglie la cessione"
       ],
-      "corretta": 0,
+      "corretta": 1,
       "spiegazione": "Senza patto la cessione è pro soluto: il cedente garantisce solo che il credito esiste (art. 1266 c.c.) e il rischio dell'insolvenza resta al cessionario. La garanzia di solvenza va pattuita (art. 1267 c.c.)."
     },
     {
@@ -1667,11 +1667,11 @@
       "domanda": "Tizio cede a Sempronio il suo credito verso Caio; Caio, prima che gli sia notificata la cessione e senza saperne nulla, paga a Tizio. Caio è liberato?",
       "opzioni": [
         "No: il credito era già passato a Sempronio con l'accordo",
-        "Sì: prima della notifica il pagamento al cedente in buona fede libera",
-        "No: deve pagare di nuovo a Sempronio e poi chiedere indietro a Tizio",
-        "Sì, ma solo se Sempronio acconsente"
+        "No: deve pagare di nuovo a Sempronio e poi rivalersi su Tizio",
+        "Sì, ma solo se Sempronio ratifica il pagamento ricevuto da Tizio",
+        "Sì: prima della notifica il pagamento al cedente lo libera"
       ],
-      "corretta": 1,
+      "corretta": 3,
       "spiegazione": "Verso il debitore la cessione ha effetto con la notifica o l'accettazione; il pagamento al cedente prima della notifica libera, salvo che il cessionario provi che il debitore sapeva della cessione (art. 1264 c.c.). Sempronio si rivolgerà a Tizio."
     },
     {
@@ -1739,7 +1739,7 @@
         "espromissione"
       ],
       "tipo": "multipla",
-      "domanda": "Il padre si è obbligato verso la banca, come espromittente, a pagare il debito del figlio. Può opporre alla banca in compensazione un credito che egli ha verso il figlio?",
+      "domanda": "Il padre si è obbligato verso la banca, come espromittente, a pagare il debito del figlio. Può opporre alla banca in compensazione un credito che egli stesso vanta verso il figlio?",
       "opzioni": [
         "Sì: l'espromittente oppone tutte le eccezioni che avrebbe verso il debitore",
         "Sì, ma solo se il credito verso il figlio è anteriore all'espromissione",
@@ -1816,11 +1816,11 @@
         "pagamento-con-surrogazione"
       ],
       "tipo": "multipla",
-      "domanda": "Un terzo paga il debito di Tizio, garantito da ipoteca, ed è surrogato nei diritti del creditore. Che ne è dell'ipoteca?",
+      "domanda": "Un terzo paga il debito di Tizio, garantito da ipoteca, ed è surrogato nei diritti del creditore. Che ne è dell'ipoteca che garantiva il credito?",
       "opzioni": [
         "Si estingue, perché il creditore è stato pagato",
-        "Passa al terzo, che subentra nel credito con le sue garanzie",
-        "Resta al creditore originario, che può ancora farla valere",
+        "Passa al terzo insieme al credito soddisfatto",
+        "Resta al creditore originario, che può farla valere",
         "Si trasforma in un privilegio generale sui mobili"
       ],
       "corretta": 1,
@@ -1869,7 +1869,7 @@
         "impossibilita-sopravvenuta"
       ],
       "tipo": "multipla",
-      "domanda": "La prestazione diventa definitivamente impossibile per una causa non imputabile al debitore. Che cosa accade all'obbligazione?",
+      "domanda": "La prestazione diventa definitivamente impossibile per una causa non imputabile al debitore (per esempio un incendio fortuito). Che cosa accade all'obbligazione?",
       "opzioni": [
         "Il debitore deve risarcire il danno",
         "Si converte in un debito di denaro",
@@ -1888,7 +1888,7 @@
         110
       ],
       "tipo": "multipla",
-      "domanda": "Tizio deve a Caio 1.000 euro, liquidi ed esigibili. Caio deve a Tizio un risarcimento non ancora quantificato, ma di facile e pronta liquidazione. Quale compensazione può operare?",
+      "domanda": "Tizio deve a Caio 1.000 euro, liquidi ed esigibili; Caio deve a Tizio un risarcimento non ancora quantificato, ma di facile e pronta liquidazione. Quale forma di compensazione può operare?",
       "opzioni": [
         "Quella legale, dal giorno in cui i due debiti coesistono",
         "Nessuna, finché il secondo debito non è liquido",
@@ -1944,7 +1944,7 @@
         "termine-di-adempimento"
       ],
       "tipo": "flashcard",
-      "domanda": "Quando il debitore decade dal beneficio del termine?",
+      "domanda": "In quali casi il debitore decade dal beneficio del termine di adempimento e che cosa può fare allora il creditore?",
       "risposta": "Quando è divenuto insolvente, quando ha diminuito per fatto proprio le garanzie che aveva dato o non ha dato quelle promesse (art. 1186 c.c.): il creditore può allora esigere immediatamente la prestazione, anche se il termine non è scaduto."
     },
     {
@@ -1967,7 +1967,7 @@
       "traccia": "Il **termine di adempimento** indica quando la prestazione deve essere eseguita. Lo fissano il titolo, gli usi o la natura della prestazione; se manca, il creditore può esigere subito, e se un termine è necessario lo stabilisce il giudice (art. 1183 c.c.).\n\nIl termine si **presume a favore del debitore** (art. 1184 c.c.): il creditore non può pretendere l'adempimento prima della scadenza, mentre il debitore può adempiere anticipatamente. Se il termine è stabilito a favore di entrambi, nessuno dei due può anticipare o pretendere la prestazione prima del tempo convenuto. Nelle transazioni commerciali la legge sanziona con la nullità i termini di pagamento gravemente iniqui per il creditore (d.lgs. 231/2002).\n\nIl debitore **decade dal beneficio del termine** (art. 1186 c.c.) se è divenuto **insolvente**, se ha **diminuito** per fatto proprio le garanzie date o se non ha dato le garanzie promesse: la fiducia su cui si fondava la dilazione è venuta meno e il creditore può esigere subito. La decadenza dal termine va distinta dalla decadenza come estinzione di un diritto per mancato esercizio entro un termine perentorio (art. 2964 c.c.).",
       "punti": [
         {
-          "testo": "Il termine è fissato dal titolo o, se manca, dal giudice",
+          "testo": "Il termine è fissato dal titolo; se manca il creditore può esigere subito, e se occorre un termine lo fissa il giudice (art. 1183 c.c.)",
           "chiavi": [
             "1183",
             "titolo",
@@ -1975,7 +1975,7 @@
           ]
         },
         {
-          "testo": "Si presume a favore del debitore (art. 1184 c.c.)",
+          "testo": "Il termine si presume a favore del debitore (art. 1184 c.c.)",
           "chiavi": [
             "1184",
             "favore",
@@ -1983,7 +1983,7 @@
           ]
         },
         {
-          "testo": "Il debitore può adempiere prima, il creditore non può esigere prima",
+          "testo": "Il debitore può adempiere prima della scadenza, il creditore non può esigere prima",
           "chiavi": [
             "prima",
             "anticip",
@@ -1991,7 +1991,7 @@
           ]
         },
         {
-          "testo": "Decadenza dal beneficio per insolvenza o diminuzione delle garanzie (art. 1186 c.c.)",
+          "testo": "Il debitore decade dal beneficio per insolvenza o per garanzie diminuite o non date (art. 1186 c.c.)",
           "chiavi": [
             "1186",
             "insolven",
@@ -2070,39 +2070,39 @@
         "delegazione-passiva",
         "provvista-e-valuta"
       ],
-      "domanda": "Che cosa sono i rapporti di provvista e di valuta nella delegazione? Quali eccezioni può opporre il delegato al delegatario?",
+      "domanda": "Nella delegazione passiva, che cosa sono i rapporti di provvista e di valuta e quali eccezioni può opporre il delegato al creditore delegatario?",
       "traccia": "Nella **delegazione** il debitore (**delegante**) incarica un terzo (**delegato**) di obbligarsi o pagare verso il creditore (**delegatario**). Sotto l'operazione stanno due rapporti: la **provvista**, tra delegante e delegato (spiega perché il delegato accetta: spesso è debitore del delegante), e la **valuta**, tra delegante e delegatario (spiega perché il delegante vuole che il delegatario sia pagato: di solito ne è debitore).\n\nLa delegazione è **titolata** se l'accordo richiama uno o entrambi i rapporti, **pura** se non li richiama. Da ciò dipendono le eccezioni (art. 1271 c.c.):\n- se il delegato ha promesso con richiamo alla **provvista**, oppone le eccezioni che aveva verso il delegante;\n- con richiamo alla **valuta**, oppone quelle che il delegante avrebbe avuto verso il delegatario;\n- con richiamo a **entrambi**, le une e le altre;\n- nella delegazione **pura**, né le une né le altre: salvo patto, non oppone le eccezioni verso il delegante neppure se il delegatario le conosceva, **salvo che sia nullo il rapporto di valuta**; e non oppone quelle della valuta senza espresso riferimento.\n\nIn ogni caso può opporre le eccezioni del **proprio rapporto diretto** con il delegatario (per esempio la nullità dell'accordo di delegazione). La regola tutela l'affidamento del creditore, che ha accettato l'obbligazione del delegato.",
       "punti": [
         {
-          "testo": "Provvista: delegante-delegato",
+          "testo": "La provvista è il rapporto tra delegante e delegato",
           "chiavi": [
             "provvista",
             "delegat"
           ]
         },
         {
-          "testo": "Valuta: delegante-delegatario",
+          "testo": "La valuta è il rapporto tra delegante e delegatario",
           "chiavi": [
             "valuta",
             "delegatari"
           ]
         },
         {
-          "testo": "Delegazione titolata e pura",
+          "testo": "La delegazione è titolata se richiama uno o entrambi i rapporti, pura se non li richiama",
           "chiavi": [
             "titolat",
             "pura"
           ]
         },
         {
-          "testo": "Regola dell'art. 1271 e nullità della valuta",
+          "testo": "Per l'art. 1271 c.c. nella delegazione pura il delegato non oppone le eccezioni sottostanti, salvo la nullità della valuta",
           "chiavi": [
             "1271",
             "null"
           ]
         },
         {
-          "testo": "Eccezioni del rapporto diretto",
+          "testo": "Il delegato può sempre opporre le eccezioni del suo rapporto diretto con il delegatario",
           "chiavi": [
             "dirett",
             "rapporto"
@@ -2122,12 +2122,12 @@
       "concetti": [
         "delegazione-passiva"
       ],
-      "domanda": "Nella delegazione di pagamento, il delegato paga al delegatario. Quali rapporti si estinguono?",
+      "domanda": "Nella delegazione di pagamento il delegato paga direttamente al delegatario. Quali rapporti sottostanti si estinguono con quel pagamento?",
       "opzioni": [
         "Solo il rapporto di valuta",
         "Solo il rapporto di provvista",
-        "Sia la valuta sia la provvista, con un solo atto",
-        "Nessuno, finché il delegante non ratifica"
+        "Valuta e provvista insieme",
+        "Nessuno, salvo ratifica"
       ],
       "corretta": 2,
       "spiegazione": "Il pagamento vale come fatto dal delegante al delegatario (estingue la valuta) e dal delegato al delegante (estingue la provvista): con un solo atto si estinguono due rapporti."
@@ -2148,11 +2148,11 @@
       "esame": [
         "lobuono"
       ],
-      "domanda": "Mi parli della decadenza dal beneficio del termine.",
+      "domanda": "Mi parli della decadenza del debitore dal beneficio del termine: fondamento, casi dell'art. 1186 c.c. e conseguenze.",
       "traccia": "Il **termine di adempimento** indica quando la prestazione va eseguita. Se il titolo non lo fissa, il creditore può esigere **subito**; se per usi, natura della prestazione o modo e luogo dell'esecuzione occorre un tempo, in mancanza di accordo lo fissa il **giudice** (art. 1183 c.c.).\n\nIl termine si **presume a favore del debitore** (art. 1184 c.c.): il creditore non può pretendere prima della scadenza, mentre il debitore può pagare in anticipo. È una dilazione concessa sulla **fiducia** nella sua solvibilità.\n\nProprio perché si fonda sulla fiducia, il debitore **decade dal beneficio del termine** (art. 1186 c.c.) e il creditore può **esigere immediatamente** la prestazione, anche se il termine non è scaduto, in tre casi:\n1. il debitore è divenuto **insolvente**;\n2. ha **diminuito**, per fatto proprio, le **garanzie** che aveva dato (per esempio ha danneggiato il bene ipotecato);\n3. **non ha dato** le garanzie che aveva **promesso**.\n\nLa decadenza non è automatica nei suoi effetti pratici: è il creditore che può scegliere di pretendere subito. Va distinta dalla **decadenza** in senso tecnico (art. 2964 c.c.), che è la perdita di un diritto non esercitato entro un termine perentorio. Esempio: Caio deve restituire un prestito tra due anni e aveva promesso un'ipoteca che non concede: la banca può chiedere subito la restituzione.",
       "punti": [
         {
-          "testo": "Termine fissato dal titolo o dal giudice",
+          "testo": "Il termine è fissato dal titolo o, se occorre e le parti non si accordano, dal giudice; altrimenti si esige subito",
           "chiavi": [
             "1183",
             "giudice",
@@ -2160,7 +2160,7 @@
           ]
         },
         {
-          "testo": "Presunzione a favore del debitore",
+          "testo": "Il termine si presume a favore del debitore, che può pagare in anticipo",
           "chiavi": [
             "1184",
             "favore",
@@ -2168,14 +2168,14 @@
           ]
         },
         {
-          "testo": "Fondamento fiduciario",
+          "testo": "Il termine è una dilazione fondata sulla fiducia nella solvibilità del debitore",
           "chiavi": [
             "fiducia",
             "solvib"
           ]
         },
         {
-          "testo": "Casi dell'art. 1186: insolvenza, garanzie diminuite o non date",
+          "testo": "Si decade per insolvenza, per garanzie diminuite per fatto proprio o per garanzie promesse e non date (art. 1186 c.c.)",
           "chiavi": [
             "1186",
             "insolven",
@@ -2183,14 +2183,14 @@
           ]
         },
         {
-          "testo": "Il creditore può esigere subito",
+          "testo": "Il creditore può allora esigere subito la prestazione",
           "chiavi": [
             "esiger",
             "immediat"
           ]
         },
         {
-          "testo": "Distinzione dalla decadenza in senso tecnico",
+          "testo": "Va distinta dalla decadenza in senso tecnico, perdita di un diritto non esercitato in tempo (art. 2964 c.c.)",
           "chiavi": [
             "decadenz",
             "2964"
@@ -2213,11 +2213,11 @@
       "esame": [
         "lobuono"
       ],
-      "domanda": "Mi parli della compensazione.",
+      "domanda": "Mi parli della compensazione come modo di estinzione dell'obbligazione: presupposti, forme (legale, giudiziale, volontaria) e crediti non compensabili.",
       "traccia": "La **compensazione** (artt. 1241–1252 c.c.) è un modo di estinzione dell'obbligazione diverso dall'adempimento: quando due persone sono **reciprocamente** creditrici e debitrici in rapporti **autonomi**, i due debiti si estinguono fino alla **concorrenza** della somma minore, senza che nessuno paghi. Se credito e debito nascono da un **unico rapporto** si fa solo un conteggio di dare e avere.\n\nTre forme:\n- **legale**: tra debiti **omogenei** (denaro o cose fungibili dello stesso genere), **liquidi** (determinati nell'ammontare) ed **esigibili** (non sottoposti a termine o condizione) (art. 1243, comma 1, c.c.); estingue i debiti **dal giorno in cui coesistono**, ma va **eccepita** dalla parte: il giudice non la rileva d'ufficio (art. 1242 c.c.);\n- **giudiziale**: se uno dei debiti non è liquido ma è di **facile e pronta liquidazione**, la **dichiara il giudice** per la parte che riconosce esistente (art. 1243, comma 2, c.c.);\n- **volontaria**: per **accordo** delle parti, anche senza i requisiti legali (art. 1252 c.c.).\n\n**Esclusioni** (art. 1246 c.c.): crediti alla restituzione di cose sottratte ingiustamente, depositate o date in comodato; crediti **impignorabili** (alimenti); rinuncia preventiva del debitore; divieti di legge. Non si compensa un debito civile con un'obbligazione naturale, non esigibile.\n\nEsempio: Tizio deve 10 chili di grano a Caio, che gliene deve 20 dello stesso tipo: con la compensazione il debito di Tizio si estingue e Caio resta debitore di 10 chili.",
       "punti": [
         {
-          "testo": "Debiti reciproci in rapporti autonomi, fino alla concorrenza",
+          "testo": "Due debiti reciproci nati da rapporti autonomi si estinguono fino alla concorrenza della somma minore",
           "chiavi": [
             "reciproc",
             "autonom",
@@ -2225,7 +2225,7 @@
           ]
         },
         {
-          "testo": "Compensazione legale: omogenei, liquidi, esigibili",
+          "testo": "La compensazione legale richiede debiti omogenei, liquidi ed esigibili",
           "chiavi": [
             "omogene",
             "liquid",
@@ -2233,7 +2233,7 @@
           ]
         },
         {
-          "testo": "Effetto dalla coesistenza, non rilevabile d'ufficio",
+          "testo": "Opera dal giorno della coesistenza, ma va eccepita: il giudice non la rileva d'ufficio (art. 1242 c.c.)",
           "chiavi": [
             "coesist",
             "d'ufficio",
@@ -2241,21 +2241,21 @@
           ]
         },
         {
-          "testo": "Compensazione giudiziale: facile e pronta liquidazione",
+          "testo": "La compensazione giudiziale la dichiara il giudice se un debito è di facile e pronta liquidazione",
           "chiavi": [
             "giudizial",
             "pronta liquidazion"
           ]
         },
         {
-          "testo": "Compensazione volontaria",
+          "testo": "La compensazione volontaria nasce dall'accordo delle parti, anche senza i requisiti legali (art. 1252 c.c.)",
           "chiavi": [
             "volontari",
             "1252"
           ]
         },
         {
-          "testo": "Crediti non compensabili",
+          "testo": "Non si compensano, tra gli altri, i crediti impignorabili come gli alimenti (art. 1246 c.c.)",
           "chiavi": [
             "1246",
             "impignorab",
@@ -2279,11 +2279,11 @@
       "esame": [
         "lobuono"
       ],
-      "domanda": "Mi parli della novazione.",
+      "domanda": "Mi parli della novazione: nozione, novazione oggettiva e soggettiva, requisiti e differenza dalla datio in solutum.",
       "traccia": "La **novazione** (artt. 1230–1235 c.c.) è il **contratto** con cui le parti di un rapporto obbligatorio sostituiscono all'obbligazione originaria una **nuova** obbligazione, e la prima si **estingue**. È un modo di estinzione diverso dall'adempimento.\n\n**Novazione oggettiva** (art. 1230 c.c.): cambia l'**oggetto** o il **titolo** dell'obbligazione (invece di una somma, una partita di grano; invece del prezzo di una vendita, la restituzione di un mutuo). Richiede due elementi:\n- **oggettivo**: un mutamento reale di oggetto o titolo; le **modifiche accessorie** (aggiungere o togliere un termine, rilasciare un documento, cambiare la scadenza) non bastano (art. 1231 c.c.);\n- **soggettivo**: l'***animus novandi***, la comune volontà di estinguere la vecchia obbligazione, che deve risultare in modo **non equivoco**, anche se non necessariamente espresso.\n\n**Novazione soggettiva** (art. 1235 c.c.): un nuovo debitore sostituisce quello originario, che è **liberato**; si applicano le norme su delegazione, espromissione e accollo.\n\nLa novazione presuppone un'obbligazione valida: se quella originaria **non esisteva** o era **nulla**, è senza effetto; si può novare un'obbligazione da titolo **annullabile** se il debitore conosceva il vizio (art. 1234 c.c.). Va distinta dalla **datio in solutum** (art. 1197 c.c.): lì la vecchia obbligazione si estingue solo quando la prestazione diversa è eseguita; nella novazione si estingue subito, sostituita dalla nuova.",
       "punti": [
         {
-          "testo": "Contratto che sostituisce una nuova obbligazione alla vecchia",
+          "testo": "È il contratto con cui una nuova obbligazione sostituisce la vecchia, che si estingue",
           "chiavi": [
             "contratt",
             "nuova",
@@ -2291,7 +2291,7 @@
           ]
         },
         {
-          "testo": "Novazione oggettiva: oggetto o titolo",
+          "testo": "Nella novazione oggettiva cambia l'oggetto o il titolo dell'obbligazione (art. 1230 c.c.)",
           "chiavi": [
             "oggett",
             "titolo",
@@ -2299,7 +2299,7 @@
           ]
         },
         {
-          "testo": "Modifiche accessorie non bastano",
+          "testo": "Le modifiche accessorie, come aggiungere o togliere un termine, non bastano (art. 1231 c.c.)",
           "chiavi": [
             "accessori",
             "1231",
@@ -2307,7 +2307,7 @@
           ]
         },
         {
-          "testo": "Animus novandi non equivoco",
+          "testo": "Serve l'animus novandi, la volontà di estinguere la vecchia obbligazione, che risulti in modo non equivoco",
           "chiavi": [
             "animus",
             "equivoc",
@@ -2315,14 +2315,14 @@
           ]
         },
         {
-          "testo": "Novazione soggettiva",
+          "testo": "Nella novazione soggettiva cambia il debitore e quello originario è liberato (art. 1235 c.c.)",
           "chiavi": [
             "soggettiv",
             "1235"
           ]
         },
         {
-          "testo": "Obbligazione originaria nulla o annullabile; differenza dalla datio",
+          "testo": "È senza effetto se l'obbligazione originaria era nulla; a differenza della datio in solutum estingue subito",
           "chiavi": [
             "null",
             "annullab",
@@ -2360,7 +2360,7 @@
         "delegazione-passiva",
         "provvista-e-valuta"
       ],
-      "domanda": "Il delegato si è obbligato verso il delegatario senza richiamare né la provvista né la valuta (delegazione pura). Quali eccezioni può opporgli?",
+      "domanda": "Il delegato si è obbligato verso il delegatario senza richiamare né la provvista né la valuta (delegazione pura). Quali eccezioni può opporre al delegatario?",
       "opzioni": [
         "Quelle del rapporto di provvista con il delegante",
         "Quelle del rapporto di valuta tra delegante e delegatario",
@@ -2384,9 +2384,9 @@
         "espromissione",
         "accollo"
       ],
-      "affermazione": "Quando il creditore libera il debitore originario, le garanzie del credito si estinguono, salvo che chi le ha prestate consenta espressamente a mantenerle.",
-      "vero": true,
-      "spiegazione": "È la regola dell'art. 1275 c.c.: chi ha garantito il vecchio debitore non può trovarsi a garantire, senza volerlo, un debitore diverso."
+      "affermazione": "Quando, nella delegazione, nell'espromissione o nell'accollo, il creditore libera il debitore originario, le garanzie prestate da terzi continuano ad assistere il credito anche senza il consenso di chi le ha date.",
+      "vero": false,
+      "spiegazione": "È falso: con la liberazione del debitore originario le garanzie annesse al credito si estinguono, salvo che chi le ha prestate consenta espressamente a mantenerle (art. 1275 c.c.). Chi ha garantito un debitore non può trovarsi, senza volerlo, a garantirne un altro."
     },
     {
       "id": "u13-q070",
@@ -2422,9 +2422,9 @@
       "concetti": [
         "adempimento"
       ],
-      "affermazione": "Il debitore che paga in buona fede a chi appare creditore in base a circostanze univoche deve pagare una seconda volta al vero creditore.",
+      "affermazione": "Il debitore che paga in buona fede a chi appare creditore in base a circostanze univoche (creditore apparente) deve pagare una seconda volta al vero creditore.",
       "vero": false,
-      "spiegazione": "Il pagamento al creditore apparente libera il debitore in buona fede (art. 1189 c.c.): sarà chi ha ricevuto il pagamento a doverlo restituire al vero creditore, secondo le regole dell'indebito."
+      "spiegazione": "È falso: il pagamento al creditore apparente libera il debitore in buona fede (art. 1189 c.c.). Sarà chi ha ricevuto il pagamento a doverlo restituire al vero creditore, secondo le regole dell'indebito."
     },
     {
       "id": "u13-q072",
@@ -2470,12 +2470,12 @@
       ],
       "domanda": "Un incendio non imputabile al debitore distrugge metà della merce che doveva consegnare. Il debitore offre la metà rimasta: il creditore può rifiutarla?",
       "opzioni": [
-        "Sì: l'adempimento parziale si può sempre rifiutare",
-        "No: il debitore si libera eseguendo la parte rimasta possibile",
+        "Sì: l'adempimento parziale si può rifiutare",
+        "No: ma il debitore risarcisce la parte perduta",
         "Sì: l'obbligazione si è estinta per intero",
-        "No: ma il debitore deve risarcire la parte perduta"
+        "No: la parte rimasta possibile lo libera"
       ],
-      "corretta": 1,
+      "corretta": 3,
       "spiegazione": "Se la prestazione diventa impossibile solo in parte, il debitore si libera eseguendo la parte rimasta possibile (art. 1258 c.c.), che il creditore non può rifiutare: è diverso dall'adempimento parziale volontario dell'art. 1181 c.c."
     }
   ],

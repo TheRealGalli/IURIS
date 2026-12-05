@@ -619,6 +619,103 @@ try {
     assert.throws(() => store.ispezionaBackup(JSON.stringify(invalid)));
   });
 
+  // ───────── Grado delle schede (lib/grado.ts): essenziali e domande d'esame prima, contorno per ultimo ─────────
+  check('Le nuove essenziali e d\'esame entrano prima delle altre, anche di una lezione successiva', () => {
+    const f = fixture([12, 12]); f.mark(0, yesterday); f.mark(1, yesterday); store.impostaNuove(f.slug, 6);
+    const prima = ids(f.plan().nuove);
+    assert.deepEqual(prima, ids(f.questions(0).slice(0, 6)), 'senza essenziali: l\'ordine di sempre');
+    const [e1, e2, e3] = f.questions(1).slice(4, 7), esame = f.questions(1)[9];
+    for (const q of [e1, e2, e3]) q.essenziale = true;
+    esame.esame = ['docente'];
+    const plan = f.plan();
+    assert.deepEqual(ids(plan.nuove.slice(0, 4)), [esame.id, e1.id, e2.id, e3.id], 'prima quella d\'esame, poi le essenziali');
+    assert.deepEqual(ids(plan.nuove.slice(4)), ids(f.questions(0).slice(0, 2)), 'poi il programma nell\'ordine delle lezioni');
+    assert.equal(plan.nuove.length, 6); assert.equal(plan.inAttesa, 18);
+    // facoltativa vince: una domanda messa da parte non entra nemmeno se è marcata essenziale
+    e3.facoltativa = true;
+    assert(!ids(f.plan().nuove).includes(e3.id));
+    for (const q of [e1, e2, e3]) { delete q.essenziale; delete q.facoltativa; }
+    delete esame.esame;
+    assert.deepEqual(ids(f.plan().nuove), prima, 'tolte le essenziali si torna all\'ordine di prima');
+  });
+
+  check('Le scadute sono le stesse con e senza essenziali: il grado spareggia solo a pari voto e ricordo', () => {
+    const f = fixture([12]); f.mark(0, yesterday);
+    f.questions(0).forEach((q) => f.answer(q, yesterday));
+    const carta = f.read().carte[f.questions(0)[0].id];
+    store.aggiorna(f.slug, (p) => { for (const id of Object.keys(p.carte)) p.carte[id] = { ...carta, due: yesterday.toISOString() }; });
+    const senza = f.plan();
+    const essenziali = f.questions(0).slice(8);
+    for (const q of essenziali) q.essenziale = true;
+    const con = f.plan();
+    assert.deepEqual(new Set(ids(con.scadute)), new Set(ids(senza.scadute)), 'nessuna carta entra o esce dalle scadute');
+    assert.equal(con.scadute.length, 12);
+    assert.deepEqual(new Set(ids(con.scadute.slice(0, 4))), new Set(ids(essenziali)), 'a parità di voto e ricordo prima le essenziali');
+    for (const q of essenziali) delete q.essenziale;
+  });
+
+  check('La sessione si apre con le verifiche essenziali della lezione appena studiata', () => {
+    const f = fixture([12]);
+    const essenziali = f.questions(0).slice(7, 11);
+    for (const q of essenziali) q.essenziale = true;
+    f.mark(0, now, ids(f.questions(0)));
+    const plan = f.plan();
+    assert.equal(plan.verifiche.length, 12);
+    for (let k = 0; k < 5; k++) {
+      const session = sessioneRipasso(f.idx, f.read(), now);
+      assert.deepEqual(new Set(ids(session.domande.slice(0, 4))), new Set(ids(essenziali)), 'prima le essenziali');
+      assert.equal(session.domande.length, 12);
+    }
+    for (const q of essenziali) delete q.essenziale;
+  });
+
+  check('Le nuove seguono l\'ordine delle unità nel Percorso, non l\'id del file', () => {
+    const lezione = (id, unita) => ({ id, unita, titolo: id, minuti: 10, sintesi: '', puntiChiave: [], memoria: [], concetti: [] });
+    const domanda = (id, l, unita) => ({ id, lezione: l, unita, livello: 'base', tipo: 'flashcard', domanda: id, risposta: 'r' });
+    const slug = 'ordine-unita';
+    // come pubblica sync-content: unità ordinate per «ordine», domande nell'ordine dei file (u01 prima di u16)
+    const idx = indicizza({ generatedAt: now.toISOString(), materia: { slug, nome: 'Prova' },
+      unita: [{ id: 'u01', ordine: 1, titolo: 'Origini', capitolo: null, abstract: '', note: null, lezioni: [lezione('u01-l1', 'u01')], mappa: { testo: 'u' } },
+        { id: 'u16', ordine: 2, titolo: 'Età regia', capitolo: null, abstract: '', note: null, lezioni: [lezione('u16-l1', 'u16')], mappa: { testo: 'u' } },
+        { id: 'u02', ordine: 3, titolo: 'Repubblica', capitolo: null, abstract: '', note: null, lezioni: [lezione('u02-l1', 'u02')], mappa: { testo: 'u' } }],
+      concetti: [], relazioni: [], eventi: [], mancanti: [],
+      domande: [domanda('u01-q1', 'u01-l1', 'u01'), domanda('u02-q1', 'u02-l1', 'u02'), domanda('u16-q1', 'u16-l1', 'u16')] });
+    const p = read(slug);
+    for (const l of idx.lezioni) p.lezioni[l.id] = { studiata: yesterday.toISOString() };
+    assert.deepEqual(ids(ripassoDiOggi(idx, p, now).nuove), ['u01-q1', 'u16-q1', 'u02-q1']);
+  });
+
+  check('Glossario e cronologia per grado: voci delle tracce prima, persone e opere per ultime', () => {
+    const f = fixture([4]);
+    const corso = structuredClone(f.idx.corso);
+    const voce = (id, tipo) => ({ id, nome: id, tipo, alias: [], breve: 'Breve', definizione: 'Definizione', lezioni: ['l1'], unita: ['u1'], pagine: [], approfondimenti: [] });
+    // in ordine alfabetico (come le pubblica il sync): la persona verrebbe per prima
+    corso.concetti = [voce('a-persona', 'persona'), voce('b-istituto', 'istituto'), voce('c-traccia', 'istituto'), voce('d-opera-di-traccia', 'opera'), voce('e-di-essenziale', 'concetto')];
+    corso.esame = { fonti: [{ id: 'doc', docente: 'Mario Rossi', corsi: [] }], tracce: [{ id: 't1', fonte: 'doc', testo: 'Traccia', lezioni: ['l1'], concetti: ['c-traccia', 'd-opera-di-traccia'], domande: [] }] };
+    corso.domande[3].essenziale = true; corso.domande[3].concetti = ['e-di-essenziale'];
+    corso.eventi = [{ id: 'ev-a', anno: 100, data: '100', titolo: 'Evento qualunque', descrizione: '', tipo: 'evento', unita: 'u1', concetti: ['b-istituto'] },
+      { id: 'ev-b', anno: 200, data: '200', titolo: 'Evento della traccia', descrizione: '', tipo: 'evento', unita: 'u1', concetti: ['c-traccia'] }];
+    const idx = indicizza(corso), p = f.read();
+    p.lezioni.l1 = { studiata: yesterday.toISOString() };
+    const plan = ripassoDiOggi(idx, p, now);
+    assert.deepEqual(ids(plan.nuove.filter((q) => q.glossario)), ['glossario-diretta-c-traccia', 'glossario-diretta-d-opera-di-traccia',
+      'glossario-diretta-e-di-essenziale', 'glossario-diretta-b-istituto', 'glossario-diretta-a-persona']);
+    assert.deepEqual(ids(plan.nuove.filter((q) => q.cronologia)), ['cronologia-data-ev-b', 'cronologia-data-ev-a']);
+    assert.equal(plan.nuove[0].id, 'l1-q4', 'la domanda essenziale apre il giro');
+    assert.equal(plan.nuove.at(-1).id, 'glossario-diretta-a-persona', 'la persona di contorno chiude');
+    assert.equal(plan.nuove.length, 4 + 5 + 2, 'nessuna scheda resta fuori: cambia solo l\'ordine');
+  });
+
+  check('Una sessione salvata con domande essenziali passa la validazione del backup', () => {
+    const f = fixture([3]); const qs = f.questions(0).map((q) => ({ ...q, essenziale: true }));
+    const session = { origine: 'modo=ripasso', s: { titolo: 'Ripasso del giorno', domande: qs, registra: true },
+      coda: qs, i: 1, voti: [Rating.Good], quando: now.toISOString() };
+    const backup = { formato: 'iuris-backup', versione: 1, materie: { [f.slug]: f.read() }, preferenze: {}, sessioni: { [f.slug]: session }, altriDati: {} };
+    store.ispezionaBackup(JSON.stringify(backup));
+    store.importaTutto(JSON.stringify(backup));
+    assert.deepEqual(JSON.parse(storage.getItem(`iuris:v1:sessione:${f.slug}`)), JSON.parse(JSON.stringify(session)));
+  });
+
   const catalogoLetture = JSON.parse(await readFile(new URL('../src/lib/letture-catalogo.json', import.meta.url), 'utf8'));
   for (const slug of ['diritto-romano', 'filosofia-del-diritto', 'filosofia-del-diritto-ssg', 'diritto-costituzionale', 'diritto-privato', 'filosofia-del-diritto-mz', 'storia-del-diritto-italiano']) {
     const corso = JSON.parse(await readFile(new URL(`../public/content/${slug}/corso.json`, import.meta.url), 'utf8'));

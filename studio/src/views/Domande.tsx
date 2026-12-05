@@ -8,11 +8,11 @@ import { href } from '../lib/router';
 import type { Voto } from '../lib/srs';
 import { ascolta, leggiAdAltaVoce, puntiDetti, puoAscoltare, puoParlare, zitto, type Ascolto } from '../lib/speech';
 import type { Domanda } from '../lib/types';
-import { TIPI_DOMANDA } from '../lib/types';
 import { mescolaSenzaPuntiFissi, rifPagine, shuffle } from '../lib/util';
 import { lessicoDelCorso, opzioniVariate } from '../lib/varianti';
 import { Icon } from '../components/ui';
-import { BadgeEsame } from '../components/Esame';
+import { ChipRuolo } from '../components/Esame';
+import { tipoScheda } from '../lib/grado';
 import { tracceDellaDomanda } from '../lib/esame';
 
 export interface PropsDomanda {
@@ -25,10 +25,10 @@ export default function DomandaView({ q, onVoto, orale, onTogli }: PropsDomanda)
   return (
     <div className="card qcard fade-in" key={q.id}>
       <div className="row qcard-testa" style={{ gap: 6 }}>
-        <span className="chip">{q.inversa ? 'Scheda inversa' : TIPI_DOMANDA[q.tipo]}</span>
-        <span className={`chip ${q.livello === 'avanzato' ? 'chip-accent' : q.livello === 'medio' ? 'chip-gold' : ''}`}>{q.livello}</span>
+        {/* ruolo (esame, essenziale, programma, approfondimento; glossario o cronologia), tipo, pagine: il livello resta nei dati */}
+        <ChipRuolo q={q} />
+        <span className="chip">{tipoScheda(q)}</span>
         {q.pagine && <span className="chip faint">{rifPagine(q)}</span>}
-        {q.esame && <BadgeEsame fonti={q.esame} />}
         {onTogli && (
           <button type="button" className="btn btn-sm btn-ghost q-togli" onClick={onTogli} data-togli
             aria-label="Togli dal programma di studio" title="Togli dal programma di studio: non ti verrà più proposta (puoi rimetterla da Progressi)">

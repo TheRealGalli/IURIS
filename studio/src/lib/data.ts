@@ -38,6 +38,10 @@ export interface Indice {
   traccePerLezione: Map<string, TracciaEsame[]>;
   traccePerConcetto: Map<string, TracciaEsame[]>;
   traccePerUnita: Map<string, TracciaEsame[]>;
+  /** voci elencate nei `concetti` di una traccia d'esame e voci delle domande essenziali (o d'esame): portano avanti nel
+   *  ripasso le schede di glossario e cronologia che le toccano (lib/grado.ts) */
+  vociTracce: Set<string>;
+  vociEssenziali: Set<string>;
   /** pagine totali coperte dalle lezioni (unione) */
   pagineTotali: number;
 }
@@ -94,6 +98,8 @@ export function indicizza(corso: Corso): Indice {
     for (const c of t.concetti) push(traccePerConcetto, c, t);
     for (const u of new Set(t.lezioni.map((l) => unitaDiLezione.get(l)).filter((u): u is string => !!u))) push(traccePerUnita, u, t);
   }
+  const vociTracce = new Set((corso.esame?.tracce ?? []).flatMap((t) => t.concetti));
+  const vociEssenziali = new Set(corso.domande.filter((q) => !q.facoltativa && (q.essenziale || q.esame?.length)).flatMap((q) => q.concetti ?? []));
   const pagine = new Set<string>();
   for (const l of lezioni) if (l.pagine) for (let p = l.pagine[0]; p <= l.pagine[1]; p++) pagine.add(`${l.fonte ?? ''}:${p}`);
   return {
@@ -106,7 +112,7 @@ export function indicizza(corso: Corso): Indice {
     schedeInverse, domandeGlossario, domandeCronologia, requisitiDomanda,
     domandePerLezione, domandePerConcetto, relazioniPerConcetto, eventiPerConcetto,
     fontiEsame: new Map((corso.esame?.fonti ?? []).map((f) => [f.id, f])),
-    traccePerLezione, traccePerConcetto, traccePerUnita,
+    traccePerLezione, traccePerConcetto, traccePerUnita, vociTracce, vociEssenziali,
     pagineTotali: pagine.size,
   };
 }
