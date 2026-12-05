@@ -53,7 +53,7 @@
         {
           "da": "q",
           "a": "h",
-          "testo": "pratica delle regole"
+          "testo": "risposta dal punto di vista interno"
         }
       ],
       "elenco": [
@@ -83,8 +83,8 @@
       "sottotitolo": "Produzione autorizzata delle norme nel sistema dinamico",
       "livelli": [
         {
-          "titolo": "Costituzione positiva",
-          "nota": "Stabilisce competenze e procedure per produrre norme generali.",
+          "titolo": "Costituzione",
+          "nota": "Vertice positivo: con essa il sistema comincia e fissa i criteri formali e procedurali per porre le norme inferiori.",
           "voci": [
             {
               "testo": "Costituzione",
@@ -93,36 +93,22 @@
           ]
         },
         {
-          "titolo": "Legislazione",
-          "nota": "La norma inferiore riceve dalla superiore il potere di essere prodotta.",
+          "titolo": "Leggi e decreti legislativi",
+          "nota": "Norme generali e astratte: valgono se poste secondo i criteri della norma immediatamente superiore.",
           "voci": [
             {
               "testo": "Delega di competenza",
               "concetto": "delega-di-competenza"
-            },
-            {
-              "testo": "Sistema dinamico",
-              "concetto": "sistema-dinamico"
             }
           ]
         },
         {
-          "titolo": "Norme di attuazione",
-          "nota": "Ogni livello produce diritto secondo le condizioni del livello superiore.",
+          "titolo": "Atti giuridici",
+          "nota": "Alla base, infiniti atti (sentenze, provvedimenti) posti in conformità a norme più generali.",
           "voci": [
             {
-              "testo": "Stufenbau",
-              "concetto": "stufenbau"
-            }
-          ]
-        },
-        {
-          "titolo": "Atti individuali",
-          "nota": "Sentenze e atti applicativi concretizzano le norme generali.",
-          "voci": [
-            {
-              "testo": "Schema di qualificazione",
-              "concetto": "schema-di-qualificazione"
+              "testo": "Norma individuale",
+              "concetto": "norma-individuale"
             }
           ]
         }
@@ -134,9 +120,24 @@
           "concetto": "grundnorm"
         },
         {
-          "titolo": "Statico e dinamico",
-          "testo": "Nel sistema statico conta la derivazione dal contenuto; nel dinamico conta la produzione autorizzata. È questa la distinzione utilizzata da Kelsen.",
+          "titolo": "Costruzione a gradi",
+          "testo": "Ogni norma riceve validità dalla norma superiore e la trasmette all’inferiore: è la piramide nel suo insieme (Stufenbau).",
+          "concetto": "stufenbau"
+        },
+        {
+          "titolo": "Sistema dinamico",
+          "testo": "Conta la produzione autorizzata, non il contenuto: per Kelsen è il modello dell’ordinamento giuridico.",
+          "concetto": "sistema-dinamico"
+        },
+        {
+          "titolo": "Sistema statico",
+          "testo": "Le norme si deducono logicamente dal contenuto di una proposizione generale, come nei sistemi morali.",
           "concetto": "sistema-statico"
+        },
+        {
+          "titolo": "Schema di qualificazione",
+          "testo": "La norma qualifica un fatto: lo stesso gesto è illecito o legittima difesa secondo la qualifica normativa.",
+          "concetto": "schema-di-qualificazione"
         },
         {
           "titolo": "Causalità e imputazione",
@@ -154,11 +155,11 @@
       "nodi": [
         {
           "id": "x",
-          "testo": "X: supporto o fatto",
+          "testo": "X: fatto bruto",
           "x": 150,
           "y": 60,
           "concetto": "fatti-bruti-e-istituzionali",
-          "sotto": "una persona, un oggetto, un atto"
+          "sotto": "un oggetto, una persona, un atto"
         },
         {
           "id": "c",
@@ -186,33 +187,46 @@
         },
         {
           "id": "d",
-          "testo": "Documenti e durata",
+          "testo": "Documenti e archivi",
           "x": 600,
           "y": 500,
           "concetto": "documentalita",
-          "sotto": "Ferraris e la registrazione"
+          "sotto": "Derrida, Ferraris e le tracce"
+        },
+        {
+          "id": "rc",
+          "testo": "Regole costitutive",
+          "x": 150,
+          "y": 280,
+          "concetto": "regola-costitutiva",
+          "sotto": "rendono possibile l’attività"
         }
       ],
       "archi": [
         {
           "da": "x",
           "a": "c",
-          "testo": "conta nel contesto"
+          "testo": "si colloca in un"
         },
         {
           "da": "c",
           "a": "y",
-          "testo": "come"
+          "testo": "è l’ambito dello"
         },
         {
           "da": "r",
-          "a": "c",
-          "testo": "sostiene"
+          "a": "y",
+          "testo": "assegna a X lo"
+        },
+        {
+          "da": "rc",
+          "a": "y",
+          "testo": "attribuiscono lo"
         },
         {
           "da": "d",
-          "a": "r",
-          "testo": "rende persistente"
+          "a": "y",
+          "testo": "conservano nel tempo lo"
         }
       ],
       "elenco": [
@@ -230,10 +244,10 @@
         },
         {
           "chi": "Documentalità",
-          "fa": "Il corso confronta Searle con Ferraris: registrazioni e documenti permettono la persistenza degli atti sociali e pongono il problema di chi ne è escluso."
+          "fa": "Derrida e poi Ferraris obiettano a Searle che certi status, per durare nel tempo, richiedono documenti e archivi; chi è senza documenti (i sans-papiers) non può esercitare certi poteri."
         }
       ],
-      "nota": "L’ultimo nesso presenta il confronto con Ferraris: la documentalità aggiunge un problema e non è una parte indistinta della teoria di Searle."
+      "nota": "L’ultimo nesso presenta la critica di Derrida e Ferraris: la documentalità aggiunge un problema e non è una parte della teoria di Searle."
     },
     {
       "id": "osservanza",
@@ -247,7 +261,7 @@
           "x": 600,
           "y": 50,
           "concetto": "punto-di-vista",
-          "sotto": "chi guarda e da dove"
+          "sotto": "il metodo di chi osserva"
         },
         {
           "id": "e",
@@ -271,7 +285,7 @@
           "x": 1050,
           "y": 250,
           "concetto": "spettatore",
-          "sotto": "guarda la scena giuridica"
+          "sotto": "sguardo passivo su una rappresentazione"
         },
         {
           "id": "o",
@@ -288,9 +302,30 @@
           "y": 470,
           "concetto": "custodi-dell-osservanza",
           "sotto": "corti e controllo delle regole"
+        },
+        {
+          "id": "ob",
+          "testo": "Osservatore",
+          "x": 1050,
+          "y": 50,
+          "concetto": "osservatore",
+          "sotto": "sguardo attivo sui fenomeni"
+        },
+        {
+          "id": "hh",
+          "testo": "Interno secondo Hart",
+          "x": 150,
+          "y": 470,
+          "concetto": "punto-di-vista-interno-hart",
+          "sotto": "atteggiamento critico-riflessivo"
         }
       ],
       "archi": [
+        {
+          "da": "ob",
+          "a": "p",
+          "testo": "costruisce un"
+        },
         {
           "da": "p",
           "a": "e",
@@ -302,19 +337,24 @@
           "testo": "può essere"
         },
         {
-          "da": "p",
-          "a": "s",
-          "testo": "apre al ruolo dello"
+          "da": "s",
+          "a": "ob",
+          "testo": "è l’opposto dell’"
         },
         {
           "da": "i",
           "a": "o",
-          "testo": "riguarda"
+          "testo": "comprende gli"
         },
         {
           "da": "i",
           "a": "c",
-          "testo": "riguarda"
+          "testo": "comprende i"
+        },
+        {
+          "da": "hh",
+          "a": "i",
+          "testo": "è una specie del punto di vista"
         }
       ],
       "elenco": [
@@ -336,7 +376,7 @@
         },
         {
           "chi": "Spettatore",
-          "fa": "Il percorso successivo domanda come immagini, emozioni e dispositivi incidano sulla soggettività di chi guarda."
+          "fa": "Guarda con sguardo passivo una rappresentazione ed è l’opposto dell’osservatore; la seconda parte del corso si chiede come immagini ed emozioni incidano su chi guarda."
         }
       ],
       "nota": "Il significato ampio di interno/esterno impiegato nelle lezioni va distinto dall’uso tecnico del punto di vista interno in Hart."
@@ -373,11 +413,11 @@
         },
         {
           "id": "m",
-          "testo": "Logiche economiche",
+          "testo": "Neoliberismo",
           "x": 1050,
           "y": 250,
           "concetto": "neoliberismo",
-          "sotto": "mercati e organizzazione"
+          "sotto": "logiche economiche e di mercato"
         },
         {
           "id": "p",
@@ -385,7 +425,7 @@
           "x": 300,
           "y": 470,
           "concetto": "panopticon",
-          "sotto": "pochi osservano molti"
+          "sotto": "uno osserva molti, senza essere visto"
         },
         {
           "id": "s",
@@ -394,9 +434,43 @@
           "y": 470,
           "concetto": "synopticon",
           "sotto": "molti osservano uno"
+        },
+        {
+          "id": "st",
+          "testo": "Piramide di Kelsen",
+          "x": 150,
+          "y": 50,
+          "concetto": "stufenbau",
+          "sotto": "ordinamento verticale a gradi"
+        },
+        {
+          "id": "rz",
+          "testo": "Rizoma",
+          "x": 1050,
+          "y": 50,
+          "concetto": "rizoma",
+          "sotto": "rete orizzontale senza vertice"
+        },
+        {
+          "id": "ef",
+          "testo": "Efficienza",
+          "x": 600,
+          "y": 470,
+          "concetto": "efficienza",
+          "sotto": "soglie di normalità"
         }
       ],
       "archi": [
+        {
+          "da": "g",
+          "a": "st",
+          "testo": "si oppone alla"
+        },
+        {
+          "da": "rz",
+          "a": "g",
+          "testo": "è l’immagine della"
+        },
         {
           "da": "g",
           "a": "n",
@@ -414,13 +488,18 @@
         },
         {
           "da": "d",
+          "a": "ef",
+          "testo": "mirano all’"
+        },
+        {
+          "da": "d",
           "a": "p",
-          "testo": "opera anche con"
+          "testo": "hanno come modello il"
         },
         {
           "da": "d",
           "a": "s",
-          "testo": "opera anche con"
+          "testo": "hanno anche la forma del"
         }
       ],
       "elenco": [
@@ -463,35 +542,67 @@
         },
         {
           "id": "a",
-          "testo": "Acclamante",
+          "testo": "Spettatore acclamante",
           "x": 300,
-          "y": 250,
-          "concetto": "acclamazione",
-          "sotto": "identificazione e legittimazione"
+          "y": 230,
+          "concetto": "spettatore-acclamante",
+          "sotto": "sottomissione al potere"
         },
         {
           "id": "e",
-          "testo": "Entusiasta",
+          "testo": "Spettatore entusiasta",
           "x": 900,
-          "y": 250,
+          "y": 230,
           "concetto": "spettatore-entusiasta",
-          "sotto": "sentimento e giudizio"
+          "sotto": "Kant: sentimento e progresso morale"
+        },
+        {
+          "id": "ac",
+          "testo": "Acclamazione",
+          "x": 150,
+          "y": 420,
+          "concetto": "acclamazione",
+          "sotto": "Schmitt: la folla legittima il leader"
+        },
+        {
+          "id": "sp",
+          "testo": "Società dello spettacolo",
+          "x": 450,
+          "y": 420,
+          "concetto": "societa-dello-spettacolo",
+          "sotto": "Debord: concentrato e diffuso"
         },
         {
           "id": "m",
-          "testo": "Montaggio e spettacolo",
+          "testo": "Montaggio",
           "x": 300,
-          "y": 450,
+          "y": 600,
           "concetto": "montaggio",
-          "sotto": "Schmitt · Debord · Legendre"
+          "sotto": "Legendre: corpi, testi, immagini"
+        },
+        {
+          "id": "ar",
+          "testo": "Arendt",
+          "x": 750,
+          "y": 420,
+          "concetto": "hannah-arendt",
+          "sotto": "lo spettatore come pubblico"
+        },
+        {
+          "id": "fo",
+          "testo": "Foucault",
+          "x": 1050,
+          "y": 420,
+          "concetto": "michel-foucault",
+          "sotto": "coscienza critica"
         },
         {
           "id": "k",
-          "testo": "Critica ed emancipazione",
+          "testo": "Rancière",
           "x": 900,
-          "y": 450,
+          "y": 600,
           "concetto": "jacques-ranciere",
-          "sotto": "Kant · Arendt · Foucault"
+          "sotto": "lo spettatore emancipato"
         }
       ],
       "archi": [
@@ -507,23 +618,43 @@
         },
         {
           "da": "a",
+          "a": "ac",
+          "testo": "per Schmitt legittima il leader con l’"
+        },
+        {
+          "da": "a",
+          "a": "sp",
+          "testo": "è descritto da Debord nella"
+        },
+        {
+          "da": "a",
           "a": "m",
-          "testo": "si studia con"
+          "testo": "per Legendre è parte del"
+        },
+        {
+          "da": "e",
+          "a": "ar",
+          "testo": "è riletto da"
+        },
+        {
+          "da": "e",
+          "a": "fo",
+          "testo": "è riletto da"
         },
         {
           "da": "e",
           "a": "k",
-          "testo": "apre alla"
+          "testo": "è riletto da"
         }
       ],
       "elenco": [
         {
           "chi": "Acclamante",
-          "fa": "La folla riconosce il leader e partecipa alla sua legittimazione: Schmitt pone l’accento sul legame concreto, non su una norma fondamentale astratta."
+          "fa": "La folla riconosce il leader e lo legittima con l’acclamazione: Schmitt pone il fondamento nel legame concreto con il corpo del leader, non in una norma fondamentale astratta."
         },
         {
           "chi": "Spettacolo e montaggio",
-          "fa": "Debord studia la società dello spettacolo; Legendre analizza il montaggio di immagini, testi e corpi. Il corso li mette a confronto senza identificarne le tesi."
+          "fa": "Debord distingue lo spettacolare concentrato (il leader) e diffuso (le merci); Legendre fonda il potere su un montaggio di corpi, testi e immagini, oggi dominato dal mercato."
         },
         {
           "chi": "Entusiasta",
@@ -531,7 +662,7 @@
         },
         {
           "chi": "Riletture",
-          "fa": "Arendt sviluppa il giudizio e il senso comune; Foucault la coscienza critica; Rancière la possibilità di emancipazione di chi guarda."
+          "fa": "Arendt vede nello spettatore un pubblico, una condizione comunitaria; Foucault una coscienza critica; Rancière, con il montaggio, la possibilità di emancipazione di chi guarda."
         },
         {
           "chi": "Diritto e cinema",
@@ -560,7 +691,7 @@
           "x": 300,
           "y": 250,
           "concetto": "validita-pragmatica",
-          "sotto": "pragmatica"
+          "sotto": "esistenza degli atti"
         },
         {
           "id": "o",
@@ -568,21 +699,23 @@
           "x": 900,
           "y": 250,
           "concetto": "validita-sintattica",
-          "sotto": "sintattica"
+          "sotto": "esistenza delle norme nell’ordinamento"
         },
         {
           "id": "i",
-          "testo": "Idea dell’atto",
+          "testo": "Validità praxeologica",
           "x": 150,
           "y": 470,
-          "sotto": "praxeologia"
+          "sotto": "dall’idea (eidos) dell’atto",
+          "concetto": "validita-praxeologica"
         },
         {
           "id": "p",
-          "testo": "Norme sull’atto",
+          "testo": "Validità praxeonomica",
           "x": 450,
           "y": 470,
-          "sotto": "praxeonomia"
+          "sotto": "da norme positive",
+          "concetto": "validita-praxeonomica"
         },
         {
           "id": "m",
@@ -590,46 +723,47 @@
           "x": 750,
           "y": 470,
           "concetto": "metaregole",
-          "sotto": "sintasseologia"
+          "sotto": "validità sintasseologica"
         },
         {
           "id": "n",
-          "testo": "Norme su norme",
+          "testo": "Condizioni sintasseonomiche",
           "x": 1050,
           "y": 470,
-          "sotto": "sintasseonomia"
+          "sotto": "poste da norme su altre norme",
+          "concetto": "sintasseonomica"
         }
       ],
       "archi": [
         {
           "da": "d",
           "a": "a",
-          "testo": "si studia negli atti"
+          "testo": "si misura con la"
         },
         {
           "da": "d",
           "a": "o",
-          "testo": "si studia nel sistema"
+          "testo": "si misura con la"
         },
         {
           "da": "a",
           "a": "i",
-          "testo": "condizioni intrinseche"
+          "testo": "si divide nella prima,"
         },
         {
           "da": "a",
           "a": "p",
-          "testo": "condizioni poste"
+          "testo": "e nella seconda,"
         },
         {
           "da": "o",
           "a": "m",
-          "testo": "principi necessari"
+          "testo": "prima: si fonda sulle"
         },
         {
           "da": "o",
           "a": "n",
-          "testo": "condizioni poste"
+          "testo": "seconda: dipende dalle"
         }
       ],
       "elenco": [
@@ -927,6 +1061,12 @@
               "concetto": "edmund-husserl",
               "da": 1859,
               "a": 1938
+            },
+            {
+              "testo": "Searle",
+              "concetto": "john-searle",
+              "da": 1932,
+              "a": 2025
             }
           ]
         },
@@ -962,6 +1102,12 @@
               "concetto": "hannah-arendt",
               "da": 1906,
               "a": 1975
+            },
+            {
+              "testo": "Legendre",
+              "concetto": "pierre-legendre",
+              "da": 1930,
+              "a": 2023
             }
           ]
         }

@@ -434,69 +434,74 @@
     {
       "da": "metro-campione",
       "a": "grundnorm",
-      "tipo": "esempio-di",
-      "etichetta": "esistenza secundum quid"
+      "tipo": "collegato",
+      "etichetta": "illustra la validità della"
     },
     {
       "da": "regola-eidetico-costitutiva",
       "a": "grundnorm",
-      "tipo": "interpreta"
+      "tipo": "interpreta",
+      "etichetta": "spiega solo in parte la"
     },
     {
       "da": "regola-eidetico-costitutiva",
       "a": "regola-costitutiva",
-      "tipo": "esempio-di"
+      "tipo": "parte-di",
+      "etichetta": "è una specie di"
     },
     {
       "da": "stato-di-diritto",
       "a": "grundnorm",
       "tipo": "collegato",
-      "etichetta": "norma generale esclusiva"
+      "etichetta": "è connotato da una sua"
     },
     {
       "da": "ius-publicum",
       "a": "struttura-e-funzione",
       "tipo": "collegato",
-      "etichetta": "norma fondamentale della funzione"
+      "etichetta": "dà una norma alla funzione in"
     },
     {
       "da": "pubblicita",
       "a": "giustizia",
       "tipo": "collegato",
-      "etichetta": "pubblicizzabile = giusto"
+      "etichetta": "è criterio di"
     },
     {
       "da": "ius-publicum",
       "a": "grundwert",
-      "tipo": "evolve-in",
-      "etichetta": "più che Grundnorm"
+      "tipo": "collegato",
+      "etichetta": "si rivela un"
     },
     {
       "da": "grundwert",
       "a": "grundnorm",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
     },
     {
       "da": "hegel",
       "a": "coscienza-infelice",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "descrive la figura della"
     },
     {
       "da": "fenomenologia-dello-spirito",
       "a": "coscienza-infelice",
-      "tipo": "testimonia"
+      "tipo": "testimonia",
+      "etichetta": "espone la"
     },
     {
       "da": "norma-generale-esclusiva",
       "a": "stato-di-diritto",
       "tipo": "collegato",
-      "etichetta": "connota lo"
+      "etichetta": "è la norma fondamentale dello"
     },
     {
       "da": "pubblicizzabilita",
       "a": "ius-publicum",
-      "tipo": "parte-di",
-      "etichetta": "è il dovere dello"
+      "tipo": "collegato",
+      "etichetta": "è il dovere fondante dello"
     },
     {
       "da": "pubblicizzabilita",
@@ -508,7 +513,67 @@
       "da": "felix-kaufmann",
       "a": "grundnorm",
       "tipo": "interpreta",
-      "etichetta": "costitutiva dei fenomeni giuridici"
+      "etichetta": "ritiene costitutiva dei fatti la"
+    },
+    {
+      "da": "esistenza-secundum-quid",
+      "a": "grundnorm",
+      "tipo": "interpreta",
+      "etichetta": "spiega la validità della"
+    },
+    {
+      "da": "metro-campione",
+      "a": "esistenza-secundum-quid",
+      "tipo": "esempio-di",
+      "etichetta": "illustra l'"
+    },
+    {
+      "da": "norma-generale-esclusiva",
+      "a": "grundnorm",
+      "tipo": "esempio-di",
+      "etichetta": "può fungere da"
+    },
+    {
+      "da": "grundnorm",
+      "a": "ordinamento-giuridico",
+      "tipo": "crea",
+      "etichetta": "è costitutiva dell'"
+    },
+    {
+      "da": "zum-ewigen-frieden",
+      "a": "ius-publicum",
+      "tipo": "crea",
+      "etichetta": "formula lo"
+    },
+    {
+      "da": "efficacia",
+      "a": "pubblicizzabilita",
+      "tipo": "causa",
+      "etichetta": "rende necessaria la"
+    },
+    {
+      "da": "universalizzabilita",
+      "a": "imperativo-categorico",
+      "tipo": "parte-di",
+      "etichetta": "è lo schema dell'"
+    },
+    {
+      "da": "doveri-imperfetti",
+      "a": "dovere-perfetto",
+      "tipo": "contrasta",
+      "etichetta": "si distinguono dal"
+    },
+    {
+      "da": "pretesa-giuridica",
+      "a": "pubblicita",
+      "tipo": "collegato",
+      "etichetta": "implica la forma della"
+    },
+    {
+      "da": "hegel",
+      "a": "fenomenologia-dello-spirito",
+      "tipo": "crea",
+      "etichetta": "scrive la"
     }
   ],
   "eventi": [
@@ -535,66 +600,302 @@
     "figli": [
       {
         "testo": "Validità della norma fondamentale",
+        "nota": "Su che cosa si fonda la validità della norma al vertice?",
         "concetto": "grundnorm",
         "figli": [
           {
+            "testo": "Sillogismo di accertamento",
+            "nota": "Di premessa in premessa fino alla norma al vertice",
+            "concetto": "sillogismo"
+          },
+          {
             "testo": "Né valida né invalida",
-            "nota": "esistenza secundum quid, metro campione"
+            "nota": "Contiene tutte le norme: non è elemento della collezione"
           },
           {
-            "testo": "Effettività / teoreticità",
-            "concetto": "effettivita-e-teoreticita"
+            "testo": "Esistenza secundum quid",
+            "nota": "Esiste come ciò che è, a una condizione di riconoscibilità",
+            "concetto": "esistenza-secundum-quid"
           },
           {
-            "testo": "Due significati: R e schema"
+            "testo": "Il metro campione",
+            "nota": "Non misurato da altro metro, vale come campione",
+            "concetto": "metro-campione"
+          },
+          {
+            "testo": "Effettività e teoreticità",
+            "nota": "Due criteri: un fatto e un'idea logica",
+            "concetto": "effettivita-e-teoreticita",
+            "figli": [
+              {
+                "testo": "Effettività",
+                "nota": "Comportamento effettivo dei destinatari: validità possibile"
+              },
+              {
+                "testo": "Teoreticità",
+                "nota": "Un ordinamento comanda il proprio adempimento: necessaria"
+              },
+              {
+                "testo": "Norma di chiusura",
+                "nota": "Stesso senso oggettivo: nessuna norma fuori dall'ordinamento",
+                "concetto": "norma-di-chiusura"
+              }
+            ]
+          },
+          {
+            "testo": "Due significati",
+            "nota": "Il paradosso è apparente: cambia il soggetto",
+            "figli": [
+              {
+                "testo": "Ordinamento particolare («secondo R»)",
+                "nota": "Es. la Costituzione italiana: criterio di effettività"
+              },
+              {
+                "testo": "Schema logico-giuridico",
+                "nota": "Qualunque Costituzione efficace: criterio di teoreticità"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Regole ed eide",
-        "concetto": "regola-eidetico-costitutiva",
+        "nota": "La norma fondamentale letta come regola costitutiva",
         "figli": [
           {
-            "testo": "Condizione di pensabilità e possibilità"
+            "testo": "Regola costitutiva",
+            "nota": "Rende possibile ciò che regola",
+            "concetto": "regola-costitutiva"
           },
           {
-            "testo": "Norma generale esclusiva",
-            "concetto": "norma-generale-esclusiva"
+            "testo": "Regola eidetico-costitutiva",
+            "nota": "Condizione di pensabilità e di possibilità",
+            "concetto": "regola-eidetico-costitutiva",
+            "figli": [
+              {
+                "testo": "Le regole degli scacchi",
+                "nota": "Niente arrocco né scacco matto prima delle regole",
+                "concetto": "gioco-degli-scacchi"
+              },
+              {
+                "testo": "Che cosa non possono fare",
+                "nota": "Costituiscono un gioco possibile, non l'idea di gioco"
+              }
+            ]
           },
           {
-            "testo": "Nomos, eidos, logos"
+            "testo": "Condizione dell'ordinamento",
+            "nota": "Primo oggetto di cui la norma fondamentale è condizione",
+            "concetto": "ordinamento-giuridico",
+            "figli": [
+              {
+                "testo": "Norma generale esclusiva",
+                "nota": "Ciò che non è vietato né comandato è lecito",
+                "concetto": "norma-generale-esclusiva"
+              },
+              {
+                "testo": "Stato di diritto",
+                "nota": "Ne è connotato: il potere sottoposto alla legge",
+                "concetto": "stato-di-diritto"
+              }
+            ]
+          },
+          {
+            "testo": "Condizione dei fenomeni giuridici",
+            "nota": "Norma fondamentale → norme → fatti giuridici",
+            "figli": [
+              {
+                "testo": "Felix Kaufmann",
+                "nota": "Nessun fenomeno giuridico precostituito alla norma",
+                "concetto": "felix-kaufmann"
+              },
+              {
+                "testo": "Catena di qualificazioni",
+                "nota": "Come la Grundnorm per le norme, le norme per i fatti"
+              }
+            ]
+          },
+          {
+            "testo": "Nomos, eidos, logos",
+            "nota": "-nomico: da una norma; -logico: dall'idea",
+            "figli": [
+              {
+                "testo": "Nomos che forma un eidos",
+                "nota": "Regole che creano l'idea: scacchi, ordinamento"
+              },
+              {
+                "testo": "Logos ricavato da un eidos",
+                "nota": "Condizioni praxeologiche e metaregole"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Ius publicum",
+        "nota": "Norma fondamentale della funzione: la pubblicizzabilità",
         "concetto": "ius-publicum",
         "figli": [
           {
-            "testo": "Struttura (Kelsen) e funzione (Hart)"
+            "testo": "Struttura e funzione",
+            "nota": "Esiste una norma fondamentale della funzione?",
+            "concetto": "struttura-e-funzione",
+            "figli": [
+              {
+                "testo": "Normativismo",
+                "nota": "La struttura dell'ordinamento è la norma",
+                "concetto": "normativismo"
+              },
+              {
+                "testo": "Kelsen: solo struttura",
+                "nota": "Il diritto è un meccanismo coattivo",
+                "concetto": "kelsen"
+              },
+              {
+                "testo": "Hart: anche funzione",
+                "nota": "Certezza, mobilità ed efficacia",
+                "concetto": "herbert-hart"
+              },
+              {
+                "testo": "Una funzione variabile?",
+                "nota": "Proprietà e società per azioni; mezzi equifunzionali"
+              }
+            ]
           },
           {
-            "testo": "Pubblicità: fatti, giudizi di fatto, di valore",
-            "concetto": "pubblicita"
+            "testo": "Kant, Per la pace perpetua",
+            "nota": "1795: la formula trascendentale del diritto pubblico",
+            "concetto": "zum-ewigen-frieden"
           },
           {
-            "testo": "Universalizzabilità e Fuller"
+            "testo": "Il ragionamento di Incampo",
+            "nota": "Dall'efficacia alla pubblicizzabilità",
+            "figli": [
+              {
+                "testo": "Efficacia",
+                "nota": "Funzione essenziale dell'ordinamento, con Hart",
+                "concetto": "efficacia"
+              },
+              {
+                "testo": "I destinatari fanno proprie le norme",
+                "nota": "Validità anche presso i destinatari",
+                "concetto": "destinatario-della-norma"
+              },
+              {
+                "testo": "Pubblicizzabilità",
+                "nota": "Dovere necessario: massime che si possono rendere pubbliche",
+                "concetto": "pubblicizzabilita"
+              }
+            ]
+          },
+          {
+            "testo": "Forza costitutiva della pubblicità",
+            "nota": "Rende giuridici fatti, prove e valori",
+            "concetto": "pubblicita",
+            "figli": [
+              {
+                "testo": "Sui fatti",
+                "nota": "Pubblicazione di legge e sentenza: li fa essere"
+              },
+              {
+                "testo": "Sui giudizi di fatto",
+                "nota": "Atto di nascita: prova la nascita, non la crea"
+              },
+              {
+                "testo": "Sui giudizi di valore",
+                "nota": "Criterio di giustizia delle massime"
+              }
+            ]
+          },
+          {
+            "testo": "Giustizia come pubblicizzabilità",
+            "nota": "Giusta la pretesa pubblicizzabile; ingiusta la segreta",
+            "concetto": "giustizia",
+            "figli": [
+              {
+                "testo": "Pretesa giuridica",
+                "nota": "Vi è implicita la forma della pubblicità",
+                "concetto": "pretesa-giuridica"
+              },
+              {
+                "testo": "Le massime tra Stati",
+                "nota": "Parola data, attacco, annessione: riescono solo segrete"
+              },
+              {
+                "testo": "La legge impossibile di Fuller",
+                "nota": "Parlamentari liberi di rubare e uccidere: ingiusta"
+              }
+            ]
           },
           {
             "testo": "Grundwert",
+            "nota": "Principio giuridico ed etico: valore, non norma",
             "concetto": "grundwert"
           }
         ]
       },
       {
+        "testo": "Universalità e doveri",
+        "nota": "Pubblicizzabile perché universalizzabile: stessi doveri",
+        "figli": [
+          {
+            "testo": "Universalizzabilità",
+            "nota": "Dottrina della virtù: verifica interna della massima",
+            "concetto": "universalizzabilita"
+          },
+          {
+            "testo": "Imperativo categorico",
+            "nota": "La massima deve poter valere come legge universale",
+            "concetto": "imperativo-categorico"
+          },
+          {
+            "testo": "Dovere perfetto",
+            "nota": "Negazione impensabile: mantenere le promesse",
+            "concetto": "dovere-perfetto"
+          },
+          {
+            "testo": "Doveri imperfetti",
+            "nota": "Negazione pensabile ma non volibile: aiutare chi ha bisogno",
+            "concetto": "doveri-imperfetti"
+          },
+          {
+            "testo": "Fondazione della metafisica dei costumi",
+            "nota": "Il prestito promesso senza intenzione di restituire",
+            "concetto": "fondazione-della-metafisica-dei-costumi"
+          },
+          {
+            "testo": "Dal formale al materiale",
+            "nota": "Precede il principio formale; evitare l'universale falso"
+          }
+        ]
+      },
+      {
         "testo": "Coscienza infelice",
+        "nota": "La coscienza vive l'universale come negativo",
         "concetto": "coscienza-infelice",
         "figli": [
           {
-            "testo": "Stoicismo, scetticismo"
+            "testo": "Hegel",
+            "nota": "Ne descrive le figure anticipatrici",
+            "concetto": "hegel"
           },
           {
-            "testo": "Riconciliazione con l'universale"
+            "testo": "Fenomenologia dello spirito",
+            "nota": "1807: stoicismo, scetticismo, coscienza infelice",
+            "concetto": "fenomenologia-dello-spirito"
+          },
+          {
+            "testo": "Stoicismo",
+            "nota": "Libertà solo astratta, che genera tedio"
+          },
+          {
+            "testo": "Scetticismo",
+            "nota": "Fuga incessante, smarrita tra io e non io"
+          },
+          {
+            "testo": "Il punto di vista dell'universale",
+            "nota": "Riconciliazione: mondo e vita sono parte dell'universale",
+            "concetto": "punto-di-vista"
           }
         ]
       }

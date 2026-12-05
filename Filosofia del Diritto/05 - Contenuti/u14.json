@@ -730,124 +730,187 @@
       "da": "giustizia",
       "a": "trascendentale",
       "tipo": "collegato",
-      "etichetta": "costituisce il"
+      "etichetta": "è per Cotta il"
     },
     {
       "da": "giustizia-individuale",
       "a": "giustizia",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è una forma di"
     },
     {
       "da": "giustizia-societaria",
       "a": "giustizia",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è una forma di"
     },
     {
       "da": "giustizia-universale",
       "a": "giustizia",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "giustizia-societaria",
+      "a": "giustizia-individuale",
+      "tipo": "supera",
+      "etichetta": "nasce dai limiti della"
+    },
+    {
+      "da": "giustizia-universale",
+      "a": "giustizia-societaria",
+      "tipo": "contrasta",
+      "etichetta": "ha parità, non come la"
     },
     {
       "da": "giustizia-societaria",
       "a": "bene-comune",
       "tipo": "collegato",
-      "etichetta": "persegue"
+      "etichetta": "persegue il"
     },
     {
       "da": "principio-persona",
       "a": "giustizia-universale",
-      "tipo": "parte-di",
-      "etichetta": "fonda"
+      "tipo": "causa",
+      "etichetta": "fonda la"
     },
     {
       "da": "imparzialita-del-giudizio",
       "a": "giustizia-universale",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è un carattere della"
+    },
+    {
+      "da": "diritti-umani",
+      "a": "principio-persona",
+      "tipo": "collegato",
+      "etichetta": "discendono dal"
     },
     {
       "da": "regola-giuridica",
       "a": "linguaggio-deontico",
       "tipo": "collegato",
-      "etichetta": "usa il"
+      "etichetta": "si esprime nel"
     },
     {
       "da": "john-l-austin",
       "a": "linguaggio-deontico",
-      "tipo": "collegato",
-      "etichetta": "distingue"
+      "tipo": "crea",
+      "etichetta": "distingue (per gli appunti) il"
     },
     {
       "da": "linguaggio-deontico",
       "a": "linguaggio-valutativo",
       "tipo": "collegato",
-      "etichetta": "presuppone"
+      "etichetta": "presuppone il"
     },
     {
       "da": "linguaggio-valutativo",
       "a": "linguaggio-aletico",
       "tipo": "collegato",
-      "etichetta": "presuppone"
+      "etichetta": "presuppone il"
     },
     {
       "da": "regola-delinquenziale",
       "a": "regola-giuridica",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "costringe ma non obbliga come la"
     },
     {
       "da": "costrizione",
       "a": "obbligo",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "vincola col timore, non come l'"
+    },
+    {
+      "da": "obbligo",
+      "a": "regola-giuridica",
+      "tipo": "parte-di",
+      "etichetta": "contraddistingue la"
     },
     {
       "da": "regola-delinquenziale",
       "a": "costrizione",
-      "tipo": "collegato",
+      "tipo": "esempio-di",
       "etichetta": "si regge sulla"
     },
     {
       "da": "giustizia",
       "a": "regola-giuridica",
-      "tipo": "collegato",
-      "etichetta": "distingue"
+      "tipo": "causa",
+      "etichetta": "rende obbligatoria la"
     },
     {
       "da": "principio-di-giustificazione",
       "a": "obbligo",
       "tipo": "causa",
-      "etichetta": "fonda"
+      "etichetta": "fonda l'"
     },
     {
       "da": "funzionalita-coesistenziale",
       "a": "principio-di-giustificazione",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è il contenuto del"
+    },
+    {
+      "da": "direttiva",
+      "a": "comando",
+      "tipo": "contrasta",
+      "etichetta": "è generale e debole, non come il"
+    },
+    {
+      "da": "comando",
+      "a": "regola-giuridica",
+      "tipo": "contrasta",
+      "etichetta": "è particolare, a differenza della"
     },
     {
       "da": "kelsen",
       "a": "sergio-cotta",
       "tipo": "contrasta",
-      "etichetta": "validità vs giustificazione"
+      "etichetta": "si oppone, con la validità, a"
     },
     {
       "da": "agostino",
       "a": "kelsen",
       "tipo": "contrasta",
-      "etichetta": "legge=giustizia vs positivismo"
+      "etichetta": "fa legge = giustizia, contro"
+    },
+    {
+      "da": "kelsen",
+      "a": "stufenbau",
+      "tipo": "crea",
+      "etichetta": "teorizza lo"
     },
     {
       "da": "diritto-naturale-vigente",
       "a": "giuspositivismo",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "risponde alle critiche del"
+    },
+    {
+      "da": "diritto-naturale-vigente",
+      "a": "diritto-naturale",
+      "tipo": "collegato",
+      "etichetta": "rende vigente il"
+    },
+    {
+      "da": "giuspositivismo",
+      "a": "diritto-naturale",
+      "tipo": "contrasta",
+      "etichetta": "nega l'esistenza del"
     },
     {
       "da": "storicismo",
       "a": "diritto-naturale",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "riduce a storico il"
     },
     {
       "da": "legge-di-hume",
       "a": "diritto-naturale",
       "tipo": "contrasta",
-      "etichetta": "obiezione al"
+      "etichetta": "è usata come obiezione al"
     },
     {
       "da": "sein",
@@ -856,42 +919,52 @@
       "etichetta": "è all'origine del"
     },
     {
+      "da": "legge-di-hume",
+      "a": "sollen",
+      "tipo": "collegato",
+      "etichetta": "separa dal Sein il"
+    },
+    {
       "da": "relazionalita",
       "a": "diritto-naturale-vigente",
-      "tipo": "collegato",
-      "etichetta": "presupposto antropologico"
+      "tipo": "testimonia",
+      "etichetta": "mostra nel diritto positivo il"
     },
     {
       "da": "legalita",
       "a": "giustizia",
       "tipo": "collegato",
-      "etichetta": "vera legalità fondata sulla"
+      "etichetta": "è vera solo se fondata sulla"
     },
     {
       "da": "circolarita-dialettica",
       "a": "temporalita-del-diritto",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è il secondo livello della"
     },
     {
       "da": "tempo-durata",
       "a": "temporalita-del-diritto",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è la forma della"
     },
     {
       "da": "carita",
       "a": "forme-coesistenziali",
-      "tipo": "esempio-di"
+      "tipo": "parte-di",
+      "etichetta": "è una delle"
     },
     {
       "da": "carita",
       "a": "moralita-del-diritto",
       "tipo": "esempio-di",
-      "etichetta": "morale delle morali"
+      "etichetta": "è la «morale delle morali» nella"
     },
     {
       "da": "amoralita-del-diritto",
       "a": "moralita-del-diritto",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "nega la"
     },
     {
       "da": "grundwert",
@@ -909,30 +982,25 @@
       "da": "antonio-incampo",
       "a": "sergio-cotta",
       "tipo": "collegato",
-      "etichetta": "prosegue"
+      "etichetta": "prosegue idealmente"
     },
     {
       "da": "antonio-incampo",
       "a": "grundwert",
       "tipo": "crea",
-      "etichetta": "introduce"
+      "etichetta": "introduce il"
     },
     {
       "da": "kant",
       "a": "zum-ewigen-frieden",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "scrive"
     },
     {
       "da": "zum-ewigen-frieden",
       "a": "pubblicita",
-      "tipo": "collegato",
-      "etichetta": "criterio di"
-    },
-    {
-      "da": "direttiva",
-      "a": "comando",
-      "tipo": "contrasta",
-      "etichetta": "si distingue dal"
+      "tipo": "crea",
+      "etichetta": "pone come criterio di giustizia la"
     },
     {
       "da": "amoralita-del-diritto",
@@ -945,6 +1013,12 @@
       "a": "kelsen",
       "tipo": "contrasta",
       "etichetta": "si oppone al positivismo di"
+    },
+    {
+      "da": "platone",
+      "a": "giustizia-societaria",
+      "tipo": "influenza",
+      "etichetta": "anticipa con l'equa disparità la"
     }
   ],
   "eventi": [
@@ -987,66 +1061,224 @@
     "figli": [
       {
         "testo": "La regola giuridica",
+        "nota": "prescrizione deontica generale e forte, che obbliga",
         "concetto": "regola-giuridica",
         "figli": [
           {
-            "testo": "Linguaggio deontico",
-            "concetto": "linguaggio-deontico",
-            "nota": "aletico, valutativo, deontico; il deontico presuppone il valutativo"
+            "testo": "I tre linguaggi",
+            "nota": "solo l'aletico non presuppone altri linguaggi",
+            "figli": [
+              {
+                "testo": "Linguaggio aletico",
+                "nota": "vero o falso: «questa è un'auto»",
+                "concetto": "linguaggio-aletico"
+              },
+              {
+                "testo": "Linguaggio valutativo",
+                "nota": "giudizi di valore; presuppone l'aletico",
+                "concetto": "linguaggio-valutativo"
+              },
+              {
+                "testo": "Linguaggio deontico",
+                "nota": "ciò che si deve fare; presuppone il valutativo",
+                "concetto": "linguaggio-deontico"
+              },
+              {
+                "testo": "John L. Austin",
+                "nota": "gli appunti gli attribuiscono la triade dei linguaggi",
+                "concetto": "john-l-austin"
+              }
+            ]
           },
           {
-            "testo": "Direttive, comandi, regole",
-            "nota": "generali/deboli, particolari/forti, generali/forti"
+            "testo": "Prescrizioni vincolanti",
+            "nota": "le non vincolanti sono consigli e invocazioni",
+            "figli": [
+              {
+                "testo": "Direttiva",
+                "nota": "generale e debole: ci si può discostare",
+                "concetto": "direttiva"
+              },
+              {
+                "testo": "Comando",
+                "nota": "particolare e forte: un ordine militare",
+                "concetto": "comando"
+              },
+              {
+                "testo": "Regola",
+                "nota": "generale e forte: «non rubare», «non uccidere»"
+              }
+            ]
           },
           {
-            "testo": "Obbligo ≠ costrizione",
-            "concetto": "costrizione",
-            "nota": "il bandito costringe ma non obbliga"
+            "testo": "Obbligo e costrizione",
+            "nota": "il bandito costringe, ma non obbliga",
+            "figli": [
+              {
+                "testo": "Obbligo",
+                "nota": "vincola per convinzione: regola conforme al valore",
+                "concetto": "obbligo"
+              },
+              {
+                "testo": "Costrizione",
+                "nota": "vincola con la forza, finché è temuta",
+                "concetto": "costrizione"
+              },
+              {
+                "testo": "Regola delinquenziale",
+                "nota": "il racket: generalizzabile ma non universalizzabile",
+                "concetto": "regola-delinquenziale"
+              }
+            ]
           },
           {
             "testo": "Giustizia, trascendentale della regola",
+            "nota": "a priori «al di qua»: non c'è norma senza giustizia",
             "concetto": "trascendentale"
+          },
+          {
+            "testo": "Dottrina classica e Kelsen",
+            "nota": "una «rivoluzione copernicana»",
+            "figli": [
+              {
+                "testo": "Agostino d'Ippona",
+                "nota": "dottrina classica: dire legge è dire giustizia",
+                "concetto": "agostino"
+              },
+              {
+                "testo": "Hans Kelsen",
+                "nota": "la norma è frutto di un volere; giustizia ideale irrazionale",
+                "concetto": "kelsen"
+              },
+              {
+                "testo": "Stufenbau",
+                "nota": "struttura piramidale: validità dalla norma superiore",
+                "concetto": "stufenbau"
+              },
+              {
+                "testo": "Grundnorm",
+                "nota": "validità presupposta, non posta: ferma il regresso",
+                "concetto": "grundnorm"
+              },
+              {
+                "testo": "Validità",
+                "nota": "per Kelsen fonda l'obbligo: norma inserita nell'ordinamento",
+                "concetto": "validita"
+              },
+              {
+                "testo": "Efficacia",
+                "nota": "il comportamento prescritto è realmente tenuto",
+                "concetto": "efficacia"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Le tre forme della giustizia",
+        "nota": "«rendere a ciascuno il suo e non offendere l'altro»",
         "concetto": "giustizia",
         "figli": [
           {
             "testo": "Individuale",
+            "nota": "tra pari: scambio, opera, offesa e riparazione",
             "concetto": "giustizia-individuale",
             "figli": [
               {
-                "testo": "equivalenza e parità"
+                "testo": "Equivalenza e parità",
+                "nota": "contraccambio bilaterale «orizzontale-diretto»"
               },
               {
-                "testo": "limiti: terzi, parità che non permane"
+                "testo": "Limiti: terzi, parità che non dura",
+                "nota": "due ladri si spartiscono equamente la refurtiva"
               }
             ]
           },
           {
             "testo": "Societaria",
+            "nota": "nasce a fine Ottocento: gerarchica e ineguale",
             "concetto": "giustizia-societaria",
             "figli": [
               {
-                "testo": "proporzionalità e funzionalità"
+                "testo": "Proporzionalità e funzionalità",
+                "nota": "«giusta disparità di trattamento», mai definitiva"
               },
               {
-                "testo": "bene comune; limiti: chiusura, deboli"
+                "testo": "Tre criteri",
+                "nota": "ricompense per meriti, oneri per capacità, posizioni per rilevanza"
+              },
+              {
+                "testo": "Bene comune",
+                "nota": "oggetto e fine della giustizia societaria",
+                "concetto": "bene-comune"
+              },
+              {
+                "testo": "Limiti: chiusura, deboli",
+                "nota": "può giustificare razzismi e scartare vecchi e malati"
               }
             ]
           },
           {
-            "testo": "Universale",
+            "testo": "Universale (ontoesistenziale)",
+            "nota": "regole giuste, con pochissime eccezioni",
             "concetto": "giustizia-universale",
             "figli": [
               {
-                "testo": "principio persona",
+                "testo": "Principio persona",
+                "nota": "ognuno va riconosciuto alla pari: «a ciascuno il suo»",
                 "concetto": "principio-persona"
               },
               {
-                "testo": "sei caratteristiche"
+                "testo": "Diritti dell'uomo",
+                "nota": "universali: prevalgono su quelli del cittadino",
+                "concetto": "diritti-umani"
+              },
+              {
+                "testo": "Sei caratteristiche",
+                "nota": "ciò che permette alla regola di evitare le eccezioni",
+                "figli": [
+                  {
+                    "testo": "Uguaglianza ontologica",
+                    "nota": "la tortura è ingiusta perché fa della vittima una cosa"
+                  },
+                  {
+                    "testo": "Simmetria",
+                    "nota": "la libertà che rivendico la riconosco a chiunque"
+                  },
+                  {
+                    "testo": "Corrispondenza diritti-doveri",
+                    "nota": "un diritto che altri possono ignorare è solo pretesa"
+                  },
+                  {
+                    "testo": "Adeguatezza",
+                    "nota": "azioni proporzionate: no all'usura, no all'ergastolo per furto"
+                  },
+                  {
+                    "testo": "Rispetto universale del giusto",
+                    "nota": "tutti rispettano il voto meritato da uno studente"
+                  },
+                  {
+                    "testo": "Imparzialità del giudizio",
+                    "nota": "giudice terzo, ascolto delle parti, prove oggettive",
+                    "concetto": "imparzialita-del-giudizio"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Richiami classici",
+            "nota": "per Agostino la legge coincide con la giustizia",
+            "figli": [
+              {
+                "testo": "Aristotele",
+                "nota": "giustizia distributiva, simmetrica, sociale, universale",
+                "concetto": "aristotele"
+              },
+              {
+                "testo": "Platone",
+                "nota": "giustizia tra le quattro virtù; equa disparità per classi",
+                "concetto": "platone"
               }
             ]
           }
@@ -1054,63 +1286,123 @@
       },
       {
         "testo": "Giustificazione e legalità",
+        "nota": "è la giustificazione a rendere obbligatoria la norma",
         "concetto": "principio-di-giustificazione",
         "figli": [
           {
-            "testo": "Oggetto, scopo, requisiti"
+            "testo": "Non bastano",
+            "nota": "promulgazione, coercizione, autorità dell'ente"
+          },
+          {
+            "testo": "Oggetto, scopo, requisiti",
+            "nota": "possibile, razionale, per tutti, approvabile da chiunque"
           },
           {
             "testo": "Funzionalità coesistenziale",
+            "nota": "giustificata se indispensabile alla coesistenza",
             "concetto": "funzionalita-coesistenziale"
           },
           {
-            "testo": "Cotta ↔ Kelsen",
-            "nota": "giustificazione/giustizia contro validità/effettività"
+            "testo": "Cotta contro Kelsen",
+            "nota": "giustificazione contro validità ed effettività"
           },
           {
-            "testo": "Legalità formale ↔ vera",
+            "testo": "Legalità",
+            "nota": "formale (rispetto delle leggi) o vera (fondata sulla giustizia)",
             "concetto": "legalita"
           }
         ]
       },
       {
-        "testo": "Diritto naturale vigente",
-        "concetto": "diritto-naturale-vigente",
+        "testo": "Diritto naturale",
+        "nota": "fondato sulla natura ontologica dell'uomo, non fisica",
+        "concetto": "diritto-naturale",
         "figli": [
           {
             "testo": "Critiche giuspositiviste",
-            "nota": "fonte reale, giustiziabilità; risposta: equità, invenzione umana"
+            "nota": "senza fonte reale e non giustiziabile",
+            "concetto": "giuspositivismo",
+            "figli": [
+              {
+                "testo": "Risposta: il giudizio di equità",
+                "nota": "accanto alle norme positive si applicano principi equitativi"
+              },
+              {
+                "testo": "Risposta: lo «inventano» gli uomini",
+                "nota": "invenire, «trovare»: giustificato dalla coesistenza"
+              }
+            ]
+          },
+          {
+            "testo": "Diritto naturale vigente",
+            "nota": "naturale e positivo insieme: servono entrambi la coesistenza",
+            "concetto": "diritto-naturale-vigente"
+          },
+          {
+            "testo": "Assoluto e mutevole",
+            "nota": "immutabile il rispetto dell'innocente; mutevoli altre regole"
           },
           {
             "testo": "Storicismo",
+            "nota": "il diritto sarebbe solo storico, non naturale",
             "concetto": "storicismo",
             "figli": [
               {
-                "testo": "diritto trans-storico e trans-culturale"
+                "testo": "Diritto trans-storico e trans-culturale",
+                "nota": "mutano i contenuti, non la natura di base"
+              },
+              {
+                "testo": "Legislatore, giudice, esecutore",
+                "nota": "figure presenti in ogni forma di coesistenza"
               }
             ]
           },
           {
             "testo": "Dal Sein al Sollen",
-            "concetto": "legge-di-hume",
+            "nota": "obiezione positivista e replica di Cotta",
             "figli": [
               {
-                "testo": "il Sollen presuppone un valore, dato dall'uomo"
+                "testo": "Sein",
+                "nota": "l'essere: il diritto naturale prevede un essere",
+                "concetto": "sein"
+              },
+              {
+                "testo": "Sollen",
+                "nota": "il dover essere: presuppone un giudizio di valore",
+                "concetto": "sollen"
+              },
+              {
+                "testo": "Legge di Hume",
+                "nota": "dall'essere non si passa logicamente al dover essere",
+                "concetto": "legge-di-hume"
+              },
+              {
+                "testo": "Referente antropologico",
+                "nota": "il valore lo stabilisce sempre l'uomo, il Sein"
+              },
+              {
+                "testo": "Regola tecnica",
+                "nota": "senza referente umano, dirlo norma tecnica è un non-senso",
+                "concetto": "regola-tecnica"
               }
             ]
           },
           {
             "testo": "Tratti dell'uomo nel diritto",
+            "nota": "il diritto positivo ha un diritto naturale implicito",
             "figli": [
               {
-                "testo": "relazionalità",
+                "testo": "Relazionalità",
+                "nota": "presupposto antropologico: senza un altro io, niente regole",
                 "concetto": "relazionalita"
               },
               {
-                "testo": "unità interno-esterno"
+                "testo": "Unità interno-esterno",
+                "nota": "capacità d'intendere e volere, imputabilità"
               },
               {
-                "testo": "temporaneità"
+                "testo": "Temporaneità",
+                "nota": "il diritto nasce, vive e muore; il testamento"
               }
             ]
           }
@@ -1118,70 +1410,160 @@
       },
       {
         "testo": "Temporalità del diritto",
+        "nota": "il diritto, fatto umano, è segnato dal tempo",
         "concetto": "temporalita-del-diritto",
         "figli": [
           {
             "testo": "Primo livello: contrapposizione",
-            "nota": "il tempo domina il diritto / il diritto domina il tempo"
+            "nota": "tempo e diritto come potenze rivali",
+            "figli": [
+              {
+                "testo": "Il tempo domina il diritto",
+                "nota": "prescrizione, usucapione, consuetudine"
+              },
+              {
+                "testo": "Il diritto domina il tempo",
+                "nota": "termini, precedente, successione agli eredi"
+              }
+            ]
           },
           {
             "testo": "Secondo livello: circolarità",
+            "nota": "il tempo erode le norme, ne sorgono di nuove",
             "concetto": "circolarita-dialettica"
           },
           {
             "testo": "Tempo-durata",
+            "nota": "atti uniti dall'intenzione: passato, presente, futuro",
             "concetto": "tempo-durata"
           },
           {
-            "testo": "Memoria e regola",
+            "testo": "Memoria discontinua",
+            "nota": "continua nell'inconscio, discontinua nel conscio"
+          },
+          {
+            "testo": "Regola e durata",
             "nota": "la regola implica durata, il comando no"
+          },
+          {
+            "testo": "Naturale perenne, positivo nel tempo",
+            "nota": "come le due parti dell'uomo: eternità e tempo"
           }
         ]
       },
       {
         "testo": "Moralità del diritto e carità",
+        "nota": "ogni forma coesistenziale ha la sua morale",
         "concetto": "moralita-del-diritto",
         "figli": [
           {
-            "testo": "Forme coesistenziali e universalità",
+            "testo": "Morale (distinta dall'etica)",
+            "nota": "la morale lega a sé stessi, l'etica all'altro",
+            "concetto": "morale"
+          },
+          {
+            "testo": "Imperativo categorico",
+            "nota": "Kant: massima valida come legislazione universale",
+            "concetto": "imperativo-categorico"
+          },
+          {
+            "testo": "Forme coesistenziali",
+            "nota": "moralità misurata sull'universalità",
             "concetto": "forme-coesistenziali",
             "figli": [
               {
-                "testo": "amicizia, politica, gioco"
+                "testo": "Amicizia",
+                "nota": "moralità limitatissima: i soggetti sono due",
+                "concetto": "amicizia"
               },
               {
-                "testo": "diritto e carità: universali"
+                "testo": "Politica",
+                "nota": "più ampia, ma solo per chi ha lo stesso vincolo",
+                "concetto": "politica"
+              },
+              {
+                "testo": "Gioco",
+                "nota": "solo i giocatori; la vittoria li rende asimmetrici",
+                "concetto": "gioco"
+              },
+              {
+                "testo": "Diritto: simmetrico",
+                "nota": "oltre lo Stato: ogni uomo è persona; diritti e doveri",
+                "concetto": "rapporto-giuridico"
+              },
+              {
+                "testo": "Carità: asimmetrica",
+                "nota": "verso chiunque, senza reciprocità: «morale delle morali»",
+                "concetto": "carita"
               }
             ]
           },
           {
-            "testo": "Diritto simmetrico, carità asimmetrica",
-            "concetto": "carita"
+            "testo": "Supremazia della carità",
+            "nota": "dono e perdono, oltre la misura della giustizia"
           },
           {
             "testo": "Tesi dell'amoralità",
-            "concetto": "amoralita-del-diritto"
+            "nota": "tesi moderna: obbligo senza eticità né moralità",
+            "concetto": "amoralita-del-diritto",
+            "figli": [
+              {
+                "testo": "Effettività",
+                "nota": "potenza dell'imposizione; per Kelsen con la validità",
+                "concetto": "effettivita"
+              },
+              {
+                "testo": "Replica di Cotta",
+                "nota": "l'obbligo nasce dalla funzionalità coesistenziale"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Incampo e Cotta",
+        "nota": "stesso filo, metodi diversi",
         "figli": [
           {
-            "testo": "Filo rosso: intersoggettività, Mitdasein",
+            "testo": "Sergio Cotta",
+            "nota": "metodo fenomenologico-esistenziale",
+            "concetto": "sergio-cotta"
+          },
+          {
+            "testo": "Antonio Incampo",
+            "nota": "metodo logico-analitico, parte da Kelsen",
+            "concetto": "antonio-incampo"
+          },
+          {
+            "testo": "Filo rosso: Mitdasein",
+            "nota": "intersoggettività e coesistenza in entrambi",
             "concetto": "con-esserci"
           },
           {
-            "testo": "Metodo: logico-analitico ↔ fenomenologico"
+            "testo": "Grundwert",
+            "nota": "valore fondamentale affiancato alla Grundnorm",
+            "concetto": "grundwert"
           },
           {
-            "testo": "Grundnorm + Grundwert",
-            "concetto": "grundwert",
-            "nota": "il valore fondamentale deriva dalla giustizia"
+            "testo": "Immanuel Kant",
+            "nota": "riferimento comune ai due autori",
+            "concetto": "kant",
+            "figli": [
+              {
+                "testo": "Per la pace perpetua",
+                "nota": "la legge giusta dev'essere pubblicizzabile",
+                "concetto": "zum-ewigen-frieden"
+              },
+              {
+                "testo": "Pubblicità",
+                "nota": "non si grida in pubblico un pensiero losco",
+                "concetto": "pubblicita"
+              }
+            ]
           },
           {
-            "testo": "Kant: pubblicità",
-            "concetto": "zum-ewigen-frieden"
+            "testo": "Doppio fondamento",
+            "nota": "l'ordinamento poggia su norma e valore fondamentali"
           }
         ]
       }

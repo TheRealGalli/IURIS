@@ -1,0 +1,136 @@
+{
+  "mappa": {
+    "testo": "La legge nel tempo e nello spazio",
+    "figli": [
+      {
+        "testo": "Nel tempo",
+        "figli": [
+          {
+            "testo": "Entrata in vigore",
+            "nota": "poi la legge si presume conosciuta: ignorantia legis non excusat",
+            "figli": [
+              { "testo": "Promulgazione", "nota": "il Presidente della Repubblica, entro un mese (art. 73 Cost.)" },
+              { "testo": "Pubblicazione", "nota": "nella Gazzetta Ufficiale" },
+              { "testo": "Vacatio legis", "concetto": "vacatio-legis", "nota": "di regola quindici giorni (art. 10 preleggi)" }
+            ]
+          },
+          {
+            "testo": "Fine dell'efficacia",
+            "figli": [
+              { "testo": "Abrogazione", "concetto": "abrogazione", "nota": "espressa, tacita o per referendum; vale solo per l'avvenire" },
+              { "testo": "Deroga", "concetto": "deroga", "nota": "regola nuova solo per casi particolari; per gli altri resta la vecchia" },
+              { "testo": "Dichiarazione di incostituzionalità", "nota": "effetto retroattivo, salvi i rapporti esauriti" }
+            ]
+          },
+          { "testo": "Irretroattività", "concetto": "irretroattivita", "nota": "art. 11 preleggi; assoluta solo per la legge penale (art. 25 Cost.)" },
+          {
+            "testo": "Successione di leggi",
+            "nota": "quale legge regola i rapporti sorti prima e ancora in corso",
+            "figli": [
+              { "testo": "Diritto transitorio", "concetto": "diritto-transitorio", "nota": "disposizioni transitorie, es. art. 230 della riforma del 1975" },
+              { "testo": "Teoria del diritto quesito", "nota": "alla legge vecchia restano i diritti già acquisiti" },
+              { "testo": "Teoria del fatto compiuto", "nota": "oggi prevalente: restano i fatti già perfezionati" },
+              { "testo": "Ultrattività", "concetto": "ultrattivita", "nota": "la legge vecchia regola rapporti sorti dopo la nuova" }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Chiudere le liti fuori dal giudice",
+        "figli": [
+          { "testo": "Transazione", "concetto": "transazione", "nota": "contratto di reciproche concessioni (art. 1965 c.c.)" },
+          { "testo": "Compromesso", "concetto": "compromesso", "nota": "la lite è decisa da arbitri: il lodo vale come sentenza" },
+          { "testo": "Mediazione", "nota": "d.lgs. 28/2010: in alcune materie va tentata prima del giudizio" },
+          { "testo": "Negoziazione assistita", "nota": "d.l. 132/2014: gli avvocati cercano un accordo" }
+        ]
+      },
+      {
+        "testo": "Interpretazione",
+        "concetto": "interpretazione-della-legge",
+        "nota": "attribuire un senso al testo e risolvere i conflitti tra norme",
+        "figli": [
+          {
+            "testo": "Chi interpreta",
+            "figli": [
+              { "testo": "Interpretazione giudiziale", "nota": "dei giudici: vincola solo le parti del processo" },
+              { "testo": "Interpretazione dottrinale", "nota": "degli studiosi: nessun valore vincolante" },
+              { "testo": "Interpretazione autentica", "concetto": "interpretazione-autentica", "nota": "del legislatore con legge: vincola tutti ed è retroattiva" },
+              { "testo": "Giurisprudenza", "concetto": "giurisprudenza", "nota": "orientamento costante dei giudici; il precedente non vincola" }
+            ]
+          },
+          {
+            "testo": "Criteri (art. 12 preleggi)",
+            "figli": [
+              { "testo": "Criterio letterale", "nota": "significato proprio delle parole secondo la loro connessione" },
+              { "testo": "Ratio legis", "concetto": "ratio-legis", "nota": "criterio teleologico: lo scopo oggettivo della norma" },
+              { "testo": "Criterio logico", "nota": "argomenti a contrario, a simili, a fortiori, ad absurdum" },
+              { "testo": "Altri criteri", "nota": "storico, sistematico, sociologico, equitativo" }
+            ]
+          },
+          { "testo": "Interpretazione conforme", "nota": "oggi il giudice preferisce, tra più letture, quella compatibile con Costituzione e diritto UE" },
+          { "testo": "Risultati", "nota": "dichiarativa o correttiva (estensiva o restrittiva)" }
+        ]
+      },
+      {
+        "testo": "Colmare le lacune",
+        "concetto": "lacuna-del-diritto",
+        "nota": "nessuna disposizione decide il caso: art. 12, comma 2, preleggi",
+        "figli": [
+          { "testo": "Analogia legis", "concetto": "analogia", "nota": "norma di un caso simile, se c'è identità di ratio" },
+          { "testo": "Analogia iuris", "concetto": "analogia-iuris", "nota": "principi generali dell'ordinamento, se il caso resta dubbio" },
+          { "testo": "Limiti dell'analogia", "nota": "vietata per leggi penali ed eccezionali (art. 14 preleggi)" }
+        ]
+      },
+      {
+        "testo": "Nello spazio",
+        "concetto": "diritto-internazionale-privato",
+        "nota": "l. 218/1995: norme interne che scelgono la legge regolatrice",
+        "figli": [
+          { "testo": "Qualificazione", "nota": "prima si stabilisce la natura del rapporto" },
+          {
+            "testo": "Criteri di collegamento",
+            "concetto": "criterio-di-collegamento",
+            "nota": "elemento del rapporto che indica l'ordinamento competente",
+            "figli": [
+              { "testo": "Legge nazionale", "nota": "capacità, condizioni per sposarsi, stato di figlio" },
+              { "testo": "Lex rei sitae", "concetto": "lex-rei-sitae", "nota": "diritti reali: legge del luogo del bene (art. 51)" },
+              { "testo": "Regolamenti europei", "nota": "Roma I, Roma II, successioni: applicazione universale" }
+            ]
+          },
+          { "testo": "Rinvio", "concetto": "rinvio", "nota": "conta solo se accettato o se rinvia alla legge italiana" },
+          { "testo": "Ordine pubblico", "concetto": "ordine-pubblico-internazionale", "nota": "esclude la legge straniera contraria ai principi fondamentali" },
+          { "testo": "Legge straniera accertata d'ufficio", "nota": "il giudice ne ricerca il contenuto (art. 14)" }
+        ]
+      },
+      {
+        "testo": "Lo straniero",
+        "figli": [
+          { "testo": "Cittadini dell'Unione", "nota": "cittadinanza UE (art. 20 TFUE): circolazione e voto locale" },
+          { "testo": "Cittadini di Paesi terzi", "nota": "diritti fondamentali; T.U. immigrazione (d.lgs. 286/1998)" },
+          { "testo": "Condizione di reciprocità", "concetto": "condizione-di-reciprocita", "nota": "art. 16 preleggi: oggi ruolo residuale" }
+        ]
+      }
+    ]
+  },
+  "relazioni": [
+    { "da": "abrogazione", "a": "deroga", "tipo": "contrasta", "etichetta": "si distingue dalla" },
+    { "da": "interpretazione-autentica", "a": "irretroattivita", "tipo": "contrasta", "etichetta": "fa eccezione alla" },
+    { "da": "ratio-legis", "a": "analogia", "tipo": "causa", "etichetta": "giustifica l'" },
+    { "da": "analogia-iuris", "a": "analogia", "tipo": "collegato", "etichetta": "interviene dopo l'" },
+    { "da": "criterio-di-collegamento", "a": "diritto-internazionale-privato", "tipo": "parte-di", "etichetta": "è lo strumento del" },
+    { "da": "ordine-pubblico-internazionale", "a": "diritto-internazionale-privato", "tipo": "contrasta", "etichetta": "limita il" },
+    { "da": "lex-rei-sitae", "a": "criterio-di-collegamento", "tipo": "esempio-di", "etichetta": "è un" },
+    { "da": "transazione", "a": "compromesso", "tipo": "contrasta", "etichetta": "è un'alternativa al" },
+    { "da": "deroga", "a": "analogia", "tipo": "contrasta", "etichetta": "non ammette l'" },
+    { "da": "condizione-di-reciprocita", "a": "diritto-internazionale-privato", "tipo": "collegato", "etichetta": "riguarda lo straniero, come il" },
+    { "da": "interpretazione-autentica", "a": "interpretazione-della-legge", "tipo": "esempio-di", "etichetta": "è una forma di" },
+    { "da": "ratio-legis", "a": "interpretazione-della-legge", "tipo": "parte-di", "etichetta": "è un criterio di" },
+    { "da": "giurisprudenza", "a": "interpretazione-della-legge", "tipo": "influenza", "etichetta": "orienta l'" },
+    { "da": "analogia", "a": "lacuna-del-diritto", "tipo": "collegato", "etichetta": "colma la" },
+    { "da": "ultrattivita", "a": "diritto-transitorio", "tipo": "esempio-di", "etichetta": "è una soluzione del" },
+    { "da": "rinvio", "a": "diritto-internazionale-privato", "tipo": "parte-di", "etichetta": "è un meccanismo del" }
+  ],
+  "vociTolte": [],
+  "relazioniTolte": [],
+  "note": "Mappa divisa in sei rami: nel tempo, liti fuori dal giudice, interpretazione, lacune, nello spazio, straniero. «Entrata in vigore» non apre più la vacatio legis: ha sotto promulgazione, pubblicazione e vacatio legis (con la voce). Aggiunti «Fine dell'efficacia» (abrogazione, deroga, incostituzionalità), le due teorie della successione di leggi, i modi di chiudere le liti (transazione, compromesso, mediazione, negoziazione assistita).\n«Chi interpreta» e «Criteri» divisi in nodi singoli: interpretazione autentica, giurisprudenza e ratio legis ora hanno il loro nodo. Le lacune hanno un ramo proprio con la voce Lacuna (definita in u01 ma citata qui). Aggiunti alla mappa: deroga, ultrattività, transazione, compromesso, lex rei sitae, rinvio. Lo straniero ha un ramo a sé.\nCollegamenti: transazione → compromesso ora «contrasta» («è un'alternativa al»); deroga → analogia riformulato («non ammette l'»: le norme eccezionali non si estendono per analogia); aggiunti 6 (autentica e ratio legis → interpretazione, giurisprudenza orienta l'interpretazione, analogia colma la lacuna, ultrattività come soluzione transitoria, rinvio nel DIP).\nDubbi: la voce «mediazione» della materia è la mediazione contrattuale (u22), non quella conciliativa del d.lgs. 28/2010: non collegata.\nRevisione: «Interpretazione conforme» spostata fuori da «Criteri (art. 12 preleggi)» (la sintesi dice che «oggi si aggiunge» ai criteri dell'art. 12, non ne fa parte)."
+}

@@ -944,14 +944,14 @@
     {
       "da": "reiterazione-decreti-legge",
       "a": "decreto-legge",
-      "tipo": "collegato",
-      "etichetta": "prolungava di fatto il"
+      "tipo": "contrasta",
+      "etichetta": "alterava la provvisorietà del"
     },
     {
       "da": "corte-costituzionale",
       "a": "reiterazione-decreti-legge",
-      "tipo": "supera",
-      "etichetta": "ha vietato la"
+      "tipo": "contrasta",
+      "etichetta": "ha dichiarato illegittima la"
     },
     {
       "da": "decadenza-decreto-legge",
@@ -966,15 +966,15 @@
       "etichetta": "regola gli effetti della"
     },
     {
-      "da": "legge-di-sanatoria",
-      "a": "parlamento",
-      "tipo": "collegato",
-      "etichetta": "è di competenza esclusiva del"
+      "da": "parlamento",
+      "a": "legge-di-sanatoria",
+      "tipo": "crea",
+      "etichetta": "può approvare la"
     },
     {
       "da": "omogeneita-decreto-legge",
       "a": "legge-di-conversione",
-      "tipo": "collegato",
+      "tipo": "influenza",
       "etichetta": "limita gli emendamenti della"
     },
     {
@@ -987,7 +987,7 @@
       "da": "presidente-della-repubblica",
       "a": "decreto-legge",
       "tipo": "collegato",
-      "etichetta": "può rifiutare per evidente carenza il"
+      "etichetta": "può rifiutarsi di emanare il"
     },
     {
       "da": "legge-delega",
@@ -1004,8 +1004,8 @@
     {
       "da": "eccesso-di-delega",
       "a": "decreto-legislativo",
-      "tipo": "collegato",
-      "etichetta": "vizia il"
+      "tipo": "contrasta",
+      "etichetta": "rende illegittimo il"
     },
     {
       "da": "eccesso-di-delega",
@@ -1016,50 +1016,50 @@
     {
       "da": "decreti-correttivi",
       "a": "decreto-legislativo",
-      "tipo": "esempio-di",
-      "etichetta": "sono"
+      "tipo": "parte-di",
+      "etichetta": "sono una specie di"
     },
     {
-      "da": "decreti-correttivi",
-      "a": "legge-delega",
-      "tipo": "collegato",
-      "etichetta": "devono rispettare la"
+      "da": "legge-delega",
+      "a": "decreti-correttivi",
+      "tipo": "crea",
+      "etichetta": "autorizza i"
     },
     {
-      "da": "decreto-legislativo",
-      "a": "consiglio-dei-ministri",
-      "tipo": "collegato",
-      "etichetta": "è deliberato dal"
+      "da": "consiglio-dei-ministri",
+      "a": "decreto-legislativo",
+      "tipo": "crea",
+      "etichetta": "delibera il"
     },
     {
       "da": "regolamento",
       "a": "legge-in-senso-materiale",
       "tipo": "esempio-di",
-      "etichetta": "è"
+      "etichetta": "sono una forma di"
     },
     {
       "da": "regolamento",
       "a": "riserva-di-legge",
       "tipo": "contrasta",
-      "etichetta": "è limitato dalla"
+      "etichetta": "sono limitati dalla"
     },
     {
       "da": "regolamenti-di-esecuzione",
       "a": "regolamento",
-      "tipo": "esempio-di",
-      "etichetta": "sono"
+      "tipo": "parte-di",
+      "etichetta": "sono un tipo di"
     },
     {
       "da": "regolamenti-di-esecuzione",
       "a": "riserva-assoluta",
       "tipo": "collegato",
-      "etichetta": "sono tollerati anche nella"
+      "etichetta": "sono forse ammessi anche nella"
     },
     {
       "da": "regolamenti-di-attuazione",
       "a": "regolamento",
-      "tipo": "esempio-di",
-      "etichetta": "sono"
+      "tipo": "parte-di",
+      "etichetta": "sono un tipo di"
     },
     {
       "da": "regolamenti-di-attuazione",
@@ -1070,8 +1070,8 @@
     {
       "da": "regolamenti-indipendenti",
       "a": "regolamento",
-      "tipo": "esempio-di",
-      "etichetta": "sono"
+      "tipo": "parte-di",
+      "etichetta": "sono un tipo di"
     },
     {
       "da": "regolamenti-indipendenti",
@@ -1082,25 +1082,25 @@
     {
       "da": "regolamenti-di-organizzazione",
       "a": "regolamento",
-      "tipo": "esempio-di",
-      "etichetta": "sono"
+      "tipo": "parte-di",
+      "etichetta": "sono un tipo di"
     },
     {
       "da": "regolamenti-di-organizzazione",
       "a": "pubblica-amministrazione",
-      "tipo": "collegato",
+      "tipo": "influenza",
       "etichetta": "organizzano la"
     },
     {
       "da": "delegificazione",
       "a": "regolamento",
-      "tipo": "collegato",
-      "etichetta": "trasferisce materie al"
+      "tipo": "influenza",
+      "etichetta": "trasferisce materie ai"
     },
     {
       "da": "riserva-di-regolamento",
       "a": "regolamenti-di-organizzazione",
-      "tipo": "collegato",
+      "tipo": "influenza",
       "etichetta": "rafforza i"
     },
     {
@@ -1112,20 +1112,20 @@
     {
       "da": "riserva-di-legge",
       "a": "stato-di-diritto",
-      "tipo": "evolve-in",
-      "etichetta": "nasce con lo"
+      "tipo": "parte-di",
+      "etichetta": "è tipica dello"
     },
     {
       "da": "riserva-assoluta",
       "a": "riserva-di-legge",
-      "tipo": "esempio-di",
-      "etichetta": "è una forma di"
+      "tipo": "parte-di",
+      "etichetta": "è un tipo di"
     },
     {
       "da": "riserva-relativa",
       "a": "riserva-di-legge",
-      "tipo": "esempio-di",
-      "etichetta": "è una forma di"
+      "tipo": "parte-di",
+      "etichetta": "è un tipo di"
     },
     {
       "da": "riserva-assoluta",
@@ -1142,13 +1142,13 @@
     {
       "da": "riserva-di-legge-costituzionale",
       "a": "riserva-di-legge",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è un tipo di"
     },
     {
       "da": "riserva-di-legge-rinforzata",
       "a": "riserva-di-legge",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è un tipo di"
     },
     {
@@ -1166,14 +1166,14 @@
     {
       "da": "crisi-extraparlamentare",
       "a": "crisi-di-governo",
-      "tipo": "esempio-di",
-      "etichetta": "è la forma più frequente di"
+      "tipo": "parte-di",
+      "etichetta": "è la specie più frequente di"
     },
     {
-      "da": "crisi-extraparlamentare",
-      "a": "partiti-politici",
-      "tipo": "collegato",
-      "etichetta": "nasce dalle scelte dei"
+      "da": "partiti-politici",
+      "a": "crisi-extraparlamentare",
+      "tipo": "causa",
+      "etichetta": "provocano con le loro scelte la"
     },
     {
       "da": "rimpasto",
@@ -1182,34 +1182,34 @@
       "etichetta": "non è una"
     },
     {
-      "da": "rimpasto",
-      "a": "presidente-del-consiglio",
-      "tipo": "collegato",
-      "etichetta": "è deciso dal"
+      "da": "presidente-del-consiglio",
+      "a": "rimpasto",
+      "tipo": "crea",
+      "etichetta": "decide il"
     },
     {
-      "da": "governo-dimissionario",
-      "a": "crisi-di-governo",
-      "tipo": "collegato",
-      "etichetta": "nasce dalla"
+      "da": "crisi-di-governo",
+      "a": "governo-dimissionario",
+      "tipo": "causa",
+      "etichetta": "lascia in carica il"
     },
     {
       "da": "governo-dimissionario",
       "a": "indirizzo-politico",
       "tipo": "contrasta",
-      "etichetta": "non può più svolgere"
+      "etichetta": "non può impegnare l'"
     },
     {
-      "da": "responsabilita-ministeriale",
-      "a": "controfirma",
-      "tipo": "collegato",
-      "etichetta": "si estende con la"
+      "da": "controfirma",
+      "a": "responsabilita-ministeriale",
+      "tipo": "influenza",
+      "etichetta": "estende agli atti del Capo la"
     },
     {
       "da": "responsabilita-ministeriale",
       "a": "rapporto-di-fiducia",
       "tipo": "collegato",
-      "etichetta": "si fonda sul"
+      "etichetta": "politica si fonda sul"
     },
     {
       "da": "reati-ministeriali",
@@ -1268,8 +1268,8 @@
     {
       "da": "questione-di-fiducia",
       "a": "rapporto-di-fiducia",
-      "tipo": "collegato",
-      "etichetta": "verifica il"
+      "tipo": "parte-di",
+      "etichetta": "è uno strumento del"
     },
     {
       "da": "consiglio-di-stato",
@@ -1284,22 +1284,106 @@
       "etichetta": "controlla atti e gestione del"
     },
     {
-      "da": "autodichia",
-      "a": "regolamenti-parlamentari",
-      "tipo": "collegato",
-      "etichetta": "autonomia e tutela"
-    },
-    {
       "da": "circolare-amministrativa",
       "a": "regolamenti-ministeriali",
       "tipo": "contrasta",
-      "etichetta": "da distinguere dai"
+      "etichetta": "si distingue dai"
     },
     {
       "da": "norme-attuazione-statuti-speciali",
       "a": "decreto-legislativo",
+      "tipo": "parte-di",
+      "etichetta": "sono un tipo particolare di"
+    },
+    {
+      "da": "statuto-speciale",
+      "a": "norme-attuazione-statuti-speciali",
+      "tipo": "crea",
+      "etichetta": "fonda le"
+    },
+    {
+      "da": "testo-unico",
+      "a": "decreto-legislativo",
       "tipo": "esempio-di",
-      "etichetta": "sono speciali"
+      "etichetta": "se innovativo, è un"
+    },
+    {
+      "da": "fonti-primarie",
+      "a": "fonti-secondarie",
+      "tipo": "contrasta",
+      "etichetta": "si distinguono dalle"
+    },
+    {
+      "da": "regolamento",
+      "a": "fonti-secondarie",
+      "tipo": "esempio-di",
+      "etichetta": "sono"
+    },
+    {
+      "da": "decreto-legge",
+      "a": "fonti-primarie",
+      "tipo": "parte-di",
+      "etichetta": "è tra le"
+    },
+    {
+      "da": "decreto-legislativo",
+      "a": "decreto-legge",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "decadenza-decreto-legge",
+      "a": "abrogazione",
+      "tipo": "contrasta",
+      "etichetta": "è più forte dell'"
+    },
+    {
+      "da": "regolamenti-governativi",
+      "a": "regolamento",
+      "tipo": "parte-di",
+      "etichetta": "sono un tipo di"
+    },
+    {
+      "da": "regolamenti-ministeriali",
+      "a": "regolamento",
+      "tipo": "parte-di",
+      "etichetta": "sono un tipo di"
+    },
+    {
+      "da": "riserva-di-assemblea",
+      "a": "riserva-di-legge",
+      "tipo": "parte-di",
+      "etichetta": "è una forma implicita di"
+    },
+    {
+      "da": "sentenza-mancuso",
+      "a": "mozione-di-sfiducia",
+      "tipo": "interpreta",
+      "etichetta": "ammette in forma individuale la"
+    },
+    {
+      "da": "terzo-settore",
+      "a": "cnel",
+      "tipo": "parte-di",
+      "etichetta": "è rappresentato nel"
+    },
+    {
+      "da": "regolamenti-parlamentari",
+      "a": "criterio-di-competenza",
+      "tipo": "collegato",
+      "etichetta": "si rapportano alla legge per"
+    },
+    {
+      "da": "questione-di-fiducia",
+      "a": "crisi-di-governo",
+      "tipo": "causa",
+      "etichetta": "se il voto è negativo apre la"
+    },
+    {
+      "da": "coalizione-di-governo",
+      "a": "crisi-di-governo",
+      "tipo": "influenza",
+      "etichetta": "se disomogenea favorisce la"
     }
   ],
   "eventi": [
@@ -1511,169 +1595,390 @@
     "concetto": "governo",
     "figli": [
       {
-        "testo": "Atti con forza di legge",
+        "testo": "Legge in senso materiale",
+        "nota": "atto con il contenuto della legge ma non la sua forma",
         "concetto": "legge-in-senso-materiale",
         "figli": [
           {
-            "testo": "Decreto-legge",
-            "concetto": "decreto-legge",
+            "testo": "Legge in senso formale",
+            "nota": "atto delle Camere con il procedimento degli artt. 70 ss.",
+            "concetto": "legge-formale"
+          },
+          {
+            "testo": "Forza di legge",
+            "nota": "decreti-legge e legislativi equiparati alla legge",
+            "concetto": "forza-di-legge"
+          }
+        ]
+      },
+      {
+        "testo": "Decreto-legge (art. 77)",
+        "nota": "provvedimento provvisorio in casi straordinari di necessità e urgenza",
+        "concetto": "decreto-legge",
+        "figli": [
+          {
+            "testo": "Presupposti e controlli",
+            "nota": "straordinaria necessità e urgenza di provvedere",
             "figli": [
               {
-                "testo": "Necessità e urgenza",
-                "nota": "art. 77"
+                "testo": "Controllo della Corte",
+                "nota": "solo evidente carenza (sent. 29/1995, 171/2007, 128/2008)"
               },
               {
-                "testo": "Conversione in 60 giorni",
-                "concetto": "legge-di-conversione"
+                "testo": "Rilievi del Capo dello Stato",
+                "nota": "carenza evidente: rifiuto di emanare (febbraio 2009)"
               },
               {
-                "testo": "Decadenza ex tunc",
-                "concetto": "decadenza-decreto-legge"
-              },
-              {
-                "testo": "Sanatoria",
-                "concetto": "legge-di-sanatoria"
-              },
-              {
-                "testo": "Omogeneità",
-                "concetto": "omogeneita-decreto-legge"
-              },
-              {
-                "testo": "No reiterazione",
-                "concetto": "reiterazione-decreti-legge",
-                "nota": "sent. 360/1996"
+                "testo": "Controllo politico delle Camere",
+                "nota": "negano la conversione; responsabilità del Governo"
               }
             ]
           },
           {
-            "testo": "Decreto legislativo",
-            "concetto": "decreto-legislativo",
+            "testo": "Limiti della l. 400/1988",
+            "nota": "art. 15: niente deleghe, materie dell'art. 72, c. 4, sanatorie",
             "figli": [
               {
-                "testo": "Legge delega",
-                "concetto": "legge-delega",
-                "nota": "art. 76"
+                "testo": "Omogeneità",
+                "nota": "contenuto specifico, anche in conversione (sent. 22/2012)",
+                "concetto": "omogeneita-decreto-legge"
               },
               {
-                "testo": "Eccesso di delega",
-                "concetto": "eccesso-di-delega"
+                "testo": "Divieto di reiterazione",
+                "nota": "riadottare il decreto è illegittimo (sent. 360/1996)",
+                "concetto": "reiterazione-decreti-legge"
+              }
+            ]
+          },
+          {
+            "testo": "Conversione in 60 giorni",
+            "nota": "dalla pubblicazione; emendamenti efficaci ex nunc",
+            "concetto": "legge-di-conversione"
+          },
+          {
+            "testo": "Decadenza ex tunc",
+            "nota": "senza conversione perde efficacia dall'inizio",
+            "concetto": "decadenza-decreto-legge",
+            "figli": [
+              {
+                "testo": "Più forte dell'abrogazione",
+                "nota": "l'abrogazione vale solo per il futuro",
+                "concetto": "abrogazione"
               },
               {
-                "testo": "Correttivi",
-                "concetto": "decreti-correttivi"
+                "testo": "Effetti irreversibili",
+                "nota": "gli effetti «naturali» già prodotti restano"
+              }
+            ]
+          },
+          {
+            "testo": "Legge di sanatoria",
+            "nota": "facoltà delle Camere: regola i rapporti sorti (art. 77, c. 3)",
+            "concetto": "legge-di-sanatoria"
+          }
+        ]
+      },
+      {
+        "testo": "Decreto legislativo (art. 76)",
+        "nota": "atto con forza di legge su delega delle Camere",
+        "concetto": "decreto-legislativo",
+        "figli": [
+          {
+            "testo": "Legge delega",
+            "nota": "delega l'esercizio, non la titolarità; approvata in Assemblea",
+            "concetto": "legge-delega",
+            "figli": [
+              {
+                "testo": "Tempo limitato",
+                "nota": "termine dall'entrata in vigore della legge delega"
+              },
+              {
+                "testo": "Oggetto definito",
+                "nota": "niente delega in bianco, salvo lo stato di guerra"
+              },
+              {
+                "testo": "Principi e criteri direttivi",
+                "nota": "il limite più stringente e più spesso violato"
+              }
+            ]
+          },
+          {
+            "testo": "Eccesso di delega",
+            "nota": "la legge delega è parametro interposto",
+            "concetto": "eccesso-di-delega"
+          },
+          {
+            "testo": "Decreti correttivi",
+            "nota": "integrano o correggono entro i principi originari",
+            "concetto": "decreti-correttivi"
+          },
+          {
+            "testo": "Testi unici",
+            "nota": "innovativi se su delega; altrimenti solo compilativi",
+            "concetto": "testo-unico"
+          },
+          {
+            "testo": "Attuazione degli statuti speciali",
+            "nota": "decreti legislativi fondati sullo statuto, non su una delega",
+            "concetto": "norme-attuazione-statuti-speciali",
+            "figli": [
+              {
+                "testo": "Statuto speciale",
+                "nota": "legge costituzionale da cui derivano direttamente",
+                "concetto": "statuto-speciale"
+              },
+              {
+                "testo": "Commissione paritetica",
+                "nota": "Stato-Regione: propone le norme; il Parlamento non interviene"
               }
             ]
           }
         ]
       },
       {
-        "testo": "Regolamenti",
+        "testo": "Regolamenti dell'esecutivo",
+        "nota": "formalmente amministrativi, sostanzialmente legislativi (art. 17 l. 400)",
         "concetto": "regolamento",
         "figli": [
           {
-            "testo": "Esecuzione",
-            "concetto": "regolamenti-di-esecuzione"
+            "testo": "Regolamenti governativi",
+            "nota": "delibera del CdM, parere del Consiglio di Stato, DPR (art. 87)",
+            "concetto": "regolamenti-governativi"
           },
           {
-            "testo": "Attuazione",
-            "concetto": "regolamenti-di-attuazione"
+            "testo": "Tipi (art. 17, c. 1)",
+            "figli": [
+              {
+                "testo": "Di esecuzione",
+                "nota": "norme di dettaglio per applicare la legge",
+                "concetto": "regolamenti-di-esecuzione"
+              },
+              {
+                "testo": "Di attuazione e integrazione",
+                "nota": "sviluppano leggi di principio; non nelle riserve assolute",
+                "concetto": "regolamenti-di-attuazione"
+              },
+              {
+                "testo": "Indipendenti",
+                "nota": "materie non disciplinate né riservate alla legge",
+                "concetto": "regolamenti-indipendenti"
+              },
+              {
+                "testo": "Di organizzazione",
+                "nota": "struttura delle amministrazioni (artt. 95 e 97)",
+                "concetto": "regolamenti-di-organizzazione"
+              }
+            ]
           },
           {
-            "testo": "Indipendenti",
-            "concetto": "regolamenti-indipendenti"
-          },
-          {
-            "testo": "Organizzazione",
-            "concetto": "regolamenti-di-organizzazione"
+            "testo": "Regolamenti ministeriali",
+            "nota": "solo con autorizzazione espressa della legge (art. 17, c. 3)",
+            "concetto": "regolamenti-ministeriali"
           },
           {
             "testo": "Delegificazione",
-            "concetto": "delegificazione",
-            "nota": "art. 17, c. 2"
+            "nota": "art. 17, c. 2: l'effetto abrogativo è imputato alla legge",
+            "concetto": "delegificazione"
           },
           {
             "testo": "Riserva di regolamento",
+            "nota": "uffici dei ministeri (l. 59/1997, art. 17, c. 4-bis)",
             "concetto": "riserva-di-regolamento"
+          },
+          {
+            "testo": "Da non confondere",
+            "figli": [
+              {
+                "testo": "Circolare amministrativa",
+                "nota": "istruzione interna agli uffici: non è fonte del diritto",
+                "concetto": "circolare-amministrativa"
+              },
+              {
+                "testo": "Regolamenti delle Camere",
+                "nota": "art. 64; rapporto con la legge per competenza",
+                "concetto": "regolamenti-parlamentari"
+              }
+            ]
+          },
+          {
+            "testo": "Posto tra le fonti",
+            "figli": [
+              {
+                "testo": "Fonti primarie",
+                "nota": "legge e atti con forza di legge: sistema chiuso",
+                "concetto": "fonti-primarie"
+              },
+              {
+                "testo": "Fonti secondarie",
+                "nota": "regolamenti: fondamento e limiti nella legge",
+                "concetto": "fonti-secondarie"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Riserva di legge",
+        "nota": "la Costituzione riserva una materia alla legge, limitando i regolamenti",
         "concetto": "riserva-di-legge",
         "figli": [
           {
+            "testo": "Origine: Stato di diritto",
+            "nota": "nata coi Parlamenti medievali, propria dello Stato di diritto",
+            "concetto": "stato-di-diritto"
+          },
+          {
+            "testo": "Anche legge regionale",
+            "nota": "la riserva si soddisfa con leggi regionali (sent. 64/1965)"
+          },
+          {
             "testo": "Assoluta",
+            "nota": "solo legge e atti con forza di legge: es. materia penale",
             "concetto": "riserva-assoluta"
           },
           {
             "testo": "Relativa",
+            "nota": "la legge fissa le linee essenziali: es. artt. 23 e 97",
             "concetto": "riserva-relativa"
           },
           {
             "testo": "Rinforzata",
+            "nota": "la Costituzione vincola anche i contenuti: es. art. 16",
             "concetto": "riserva-di-legge-rinforzata"
           },
           {
-            "testo": "Di assemblea",
+            "testo": "Di assemblea (implicita)",
+            "nota": "art. 72, c. 4: solo legge delle Camere, in Assemblea",
             "concetto": "riserva-di-assemblea"
           },
           {
-            "testo": "Costituzionale",
+            "testo": "Di legge costituzionale",
+            "nota": "statuti speciali, nuove Regioni, Corte (artt. 116, 132, 137)",
             "concetto": "riserva-di-legge-costituzionale"
           }
         ]
       },
       {
-        "testo": "Cessazione",
+        "testo": "Crisi di governo",
+        "nota": "dimissioni per il venir meno della maggioranza",
         "concetto": "crisi-di-governo",
         "figli": [
           {
-            "testo": "Extraparlamentare",
+            "testo": "Mozione di sfiducia",
+            "nota": "crisi parlamentare: firme di un decimo, voto dopo tre giorni",
+            "concetto": "mozione-di-sfiducia"
+          },
+          {
+            "testo": "Crisi extraparlamentare",
+            "nota": "senza voto formale: la più frequente in Italia",
             "concetto": "crisi-extraparlamentare"
           },
           {
+            "testo": "Questione di fiducia",
+            "nota": "se il Governo perde il voto deve dimettersi",
+            "concetto": "questione-di-fiducia"
+          },
+          {
+            "testo": "Altre cause di dimissioni",
+            "nota": "morte del Presidente del Consiglio; nuovo Capo dello Stato"
+          },
+          {
+            "testo": "Coalizione di governo",
+            "nota": "maggioranze disomogenee rendono frequenti le crisi",
+            "concetto": "coalizione-di-governo"
+          },
+          {
             "testo": "Rimpasto",
+            "nota": "sostituzione di ministri senza crisi",
             "concetto": "rimpasto"
           },
           {
-            "testo": "Dimissionario",
+            "testo": "Governo dimissionario",
+            "nota": "solo affari correnti fino al nuovo Governo",
             "concetto": "governo-dimissionario"
           }
         ]
       },
       {
-        "testo": "Responsabilità",
+        "testo": "Responsabilità dei ministri",
+        "nota": "art. 95: collegiale per il Consiglio, individuale per il dicastero",
         "concetto": "responsabilita-ministeriale",
         "figli": [
           {
-            "testo": "Reati ministeriali",
-            "concetto": "reati-ministeriali",
-            "nota": "art. 96"
+            "testo": "Politica",
+            "nota": "verso le Camere, sanzionata con la sfiducia",
+            "figli": [
+              {
+                "testo": "Rapporto di fiducia",
+                "nota": "fonda la responsabilità politica del Governo",
+                "concetto": "rapporto-di-fiducia"
+              },
+              {
+                "testo": "Caso Mancuso",
+                "nota": "sent. 7/1996: ammessa la sfiducia al singolo ministro",
+                "concetto": "sentenza-mancuso"
+              }
+            ]
           },
           {
             "testo": "Controfirma",
+            "nota": "estende la responsabilità agli atti del Capo dello Stato (art. 89)",
             "concetto": "controfirma"
+          },
+          {
+            "testo": "Giuridica",
+            "figli": [
+              {
+                "testo": "Civile",
+                "nota": "danni a terzi nell'esercizio delle funzioni (art. 28)"
+              },
+              {
+                "testo": "Reati ministeriali",
+                "nota": "giudice ordinario, previa autorizzazione parlamentare (art. 96)",
+                "concetto": "reati-ministeriali"
+              },
+              {
+                "testo": "Amministrativa",
+                "nota": "davanti alla Corte dei conti, per i danni all'amministrazione"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Organi ausiliari",
+        "nota": "iniziativa, consulenza e controllo; non amministrazione attiva",
         "concetto": "organi-ausiliari",
         "figli": [
           {
             "testo": "CNEL",
-            "concetto": "cnel"
+            "nota": "art. 99: categorie produttive; iniziativa legislativa",
+            "concetto": "cnel",
+            "figli": [
+              {
+                "testo": "Terzo settore",
+                "nota": "rappresentato tra i 64 consiglieri",
+                "concetto": "terzo-settore"
+              },
+              {
+                "testo": "Sopravvissuto al 2016",
+                "nota": "la riforma che lo sopprimeva fu respinta al referendum"
+              }
+            ]
           },
           {
             "testo": "Consiglio di Stato",
+            "nota": "art. 100: pareri al Governo; giudice d'appello sui TAR",
             "concetto": "consiglio-di-stato"
           },
           {
             "testo": "Corte dei conti",
+            "nota": "art. 100: visto preventivo, controllo del bilancio, giurisdizione",
             "concetto": "corte-dei-conti"
           },
           {
             "testo": "Avvocatura dello Stato",
+            "nota": "difende in giudizio Stato e pubbliche amministrazioni",
             "concetto": "avvocatura-dello-stato"
           }
         ]

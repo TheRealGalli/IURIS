@@ -365,95 +365,152 @@
     {
       "da": "jeremy-bentham",
       "a": "utilitarismo",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "fonda"
     },
     {
       "da": "utilitarismo",
       "a": "panopticon",
-      "tipo": "causa",
-      "etichetta": "ispira"
+      "tipo": "influenza",
+      "etichetta": "ispira il"
     },
     {
       "da": "michel-foucault",
       "a": "panopticon",
       "tipo": "interpreta",
-      "etichetta": "metafora delle società disciplinari"
+      "etichetta": "legge come metafora il"
     },
     {
       "da": "jacques-derrida",
       "a": "effetto-visiera",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "conia la formula"
     },
     {
       "da": "effetto-visiera",
       "a": "panopticon",
-      "tipo": "interpreta"
+      "tipo": "interpreta",
+      "etichetta": "dà un nome allo sguardo del"
     },
     {
       "da": "panopticon",
       "a": "dressage",
-      "tipo": "causa"
+      "tipo": "causa",
+      "etichetta": "produce il"
     },
     {
       "da": "dispositivo",
       "a": "normalizzazione",
-      "tipo": "causa"
+      "tipo": "causa",
+      "etichetta": "produce la"
     },
     {
       "da": "dispositivo",
       "a": "custodi-dell-osservanza",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "è la seconda figura dei"
     },
     {
       "da": "efficienza",
       "a": "efficacia",
       "tipo": "supera",
-      "etichetta": "dall'efficacia all'"
+      "etichetta": "subentra all'"
     },
     {
       "da": "utilitarismo",
       "a": "efficienza",
-      "tipo": "collegato"
+      "tipo": "influenza",
+      "etichetta": "imprime la ricerca dell'"
     },
     {
       "da": "dispositivo",
       "a": "governance",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è una delle fonti della"
     },
     {
       "da": "spinoza",
       "a": "panopticon",
       "tipo": "collegato",
-      "etichetta": "sub specie aeternitatis"
+      "etichetta": "prefigura lo sguardo del"
     },
     {
       "da": "friedrich-durrenmatt",
       "a": "panopticon",
       "tipo": "contrasta",
-      "etichetta": "chi osserva gli osservatori?"
+      "etichetta": "denuncia il limite del"
     },
     {
-      "da": "normalizzazione",
-      "a": "norma-giuridica",
+      "da": "norma-giuridica",
+      "a": "normalizzazione",
       "tipo": "evolve-in",
-      "etichetta": "nuovo concetto di norma"
+      "etichetta": "si trasforma in"
     },
     {
       "da": "michel-foucault",
       "a": "storia-della-follia",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "scrive"
     },
     {
       "da": "storia-della-follia",
       "a": "panopticon",
       "tipo": "collegato",
-      "etichetta": "dalla segregazione dei folli al carcere"
+      "etichetta": "prepara lo studio del"
     },
     {
       "da": "panopticon",
       "a": "societa-disciplinare",
       "tipo": "esempio-di",
-      "etichetta": "metafora delle"
+      "etichetta": "è la metafora delle"
+    },
+    {
+      "da": "jeremy-bentham",
+      "a": "panopticon",
+      "tipo": "crea",
+      "etichetta": "progetta"
+    },
+    {
+      "da": "michel-foucault",
+      "a": "societa-disciplinare",
+      "tipo": "crea",
+      "etichetta": "descrive le"
+    },
+    {
+      "da": "michel-foucault",
+      "a": "alf-ross",
+      "tipo": "contrasta",
+      "etichetta": "nega lo spazio di scelta di"
+    },
+    {
+      "da": "algoritmi",
+      "a": "dispositivo",
+      "tipo": "esempio-di",
+      "etichetta": "sono un esempio di"
+    },
+    {
+      "da": "governance",
+      "a": "sovranita",
+      "tipo": "contrasta",
+      "etichetta": "si oppone alla"
+    },
+    {
+      "da": "michel-foucault",
+      "a": "stato-nazione",
+      "tipo": "collegato",
+      "etichetta": "prevede la crisi dello"
+    },
+    {
+      "da": "michel-foucault",
+      "a": "dressage",
+      "tipo": "collegato",
+      "etichetta": "usa il termine"
+    },
+    {
+      "da": "platone",
+      "a": "custodi-dell-osservanza",
+      "tipo": "collegato",
+      "etichetta": "si chiede chi controlli i"
     }
   ],
   "eventi": [
@@ -528,73 +585,253 @@
     "testo": "Foucault e il Panopticon",
     "figli": [
       {
-        "testo": "Non scelgo: non posso fare altrimenti",
+        "testo": "Michel Foucault: non posso fare altrimenti",
+        "nota": "Anni Settanta del XX sec. d.C.: obbedire alle regole non è più una scelta",
         "concetto": "michel-foucault",
         "figli": [
           {
-            "testo": "Società industriale e reclusione",
-            "concetto": "utilitarismo"
+            "testo": "Dal custode di Ross ai dispositivi",
+            "nota": "Pressione costante e continua che rimodella la sensibilità",
+            "concetto": "custodi-dell-osservanza",
+            "figli": [
+              {
+                "testo": "Pressione psicosociale di Ross",
+                "nota": "Esercitata dalle corti: lascia uno spazio di scelta",
+                "concetto": "fatto-psicosociale"
+              },
+              {
+                "testo": "Pressione dei dispositivi",
+                "nota": "Costante e totale: lascia al soggetto spazi minimi"
+              }
+            ]
           },
           {
-            "testo": "Storia della follia",
-            "nota": "segregare ogni diversità"
+            "testo": "Società industriale e reclusione",
+            "nota": "Operai, periferie, disordini: la risposta è chiudere in una stanza"
+          },
+          {
+            "testo": "Storia della follia nell'età classica",
+            "nota": "1961: si segrega chi è distante dalla norma sociale, non chi è pericoloso",
+            "concetto": "storia-della-follia"
           },
           {
             "testo": "Carcere conosciuto per immagini",
-            "nota": "epistemologia mediata"
+            "nota": "Epistemologia mediata: film e serie TV ci danno l'idea delle sbarre"
+          },
+          {
+            "testo": "Dimensione visiva del diritto",
+            "nota": "Fonti antiche e medievali figurali: il Panopticon va anche guardato"
+          },
+          {
+            "testo": "Crisi dello Stato-nazione",
+            "nota": "Prevista da Foucault, con il diritto che diventa controllo continuo",
+            "concetto": "stato-nazione"
           }
         ]
       },
       {
         "testo": "Il Panopticon",
+        "nota": "Carcere circolare: il detenuto è sempre visto e non vede chi lo guarda",
         "concetto": "panopticon",
         "figli": [
           {
-            "testo": "Celle trasparenti, torre oscurata"
+            "testo": "Jeremy Bentham",
+            "nota": "Ne disegna il progetto; non riesce a costruirlo",
+            "concetto": "jeremy-bentham",
+            "figli": [
+              {
+                "testo": "Utilitarismo",
+                "nota": "Reclusione utile: massime attività dei detenuti, costi minimi",
+                "concetto": "utilitarismo"
+              }
+            ]
           },
           {
-            "testo": "Effetto visiera (Derrida)",
-            "concetto": "effetto-visiera"
+            "testo": "Celle trasparenti, torre oscurata",
+            "nota": "Pianta circolare: la guardia vede sempre, il detenuto mai",
+            "figli": [
+              {
+                "testo": "Osservatore nella torre",
+                "nota": "Invisibile: potrebbe anche non esserci, conta la possibilità",
+                "concetto": "osservatore"
+              },
+              {
+                "testo": "Esempio: la fotocellula al semaforo",
+                "nota": "Non si sa se sia accesa, eppure condiziona"
+              }
+            ]
           },
           {
-            "testo": "Disciplinamento, dressage",
+            "testo": "Effetto visiera",
+            "nota": "Chi guarda è coperto e non può essere visto: società del controllo",
+            "concetto": "effetto-visiera",
+            "figli": [
+              {
+                "testo": "Jacques Derrida",
+                "nota": "Filosofo francese: conia la formula in Spettri di Marx (1993)",
+                "concetto": "jacques-derrida"
+              }
+            ]
+          },
+          {
+            "testo": "Metafora delle società disciplinari",
+            "nota": "Pressione nata da un'osservazione che non si interrompe mai",
+            "concetto": "societa-disciplinare"
+          },
+          {
+            "testo": "Dressage",
+            "nota": "Addestramento: ci autodiscipliniamo anche quando nessuno guarda",
             "concetto": "dressage"
+          },
+          {
+            "testo": "Panottici costruiti",
+            "nota": "Parte antica del carcere di Bari, Milano (poi abbandonato), Stati Uniti"
           }
         ]
       },
       {
-        "testo": "Nuovo concetto di norma",
+        "testo": "Perché seguo le regole? Tre risposte",
+        "nota": "Le prime due conservano uno spazio di scelta che la terza nega",
+        "figli": [
+          {
+            "testo": "Kelsen: la forma tipica della norma",
+            "nota": "Posso ancora trasgredire",
+            "concetto": "kelsen"
+          },
+          {
+            "testo": "Ross: la norma è efficace",
+            "nota": "Le corti la applicano: prevedo e calcolo il rischio",
+            "concetto": "alf-ross"
+          },
+          {
+            "testo": "Foucault: non posso fare altrimenti",
+            "nota": "I dispositivi mi hanno reso sensibile alle regole: nessuna libertà"
+          }
+        ]
+      },
+      {
+        "testo": "La norma come normalizzazione",
+        "nota": "Norma come standard di normalità a cui conformarsi",
         "concetto": "normalizzazione",
         "figli": [
           {
-            "testo": "Dispositivi, anche contro-giuridici",
+            "testo": "Norma giuridica classica",
+            "nota": "Qualifica l'illecito e vi collega la sanzione, dopo la trasgressione",
+            "concetto": "norma-giuridica"
+          },
+          {
+            "testo": "Dispositivi",
+            "nota": "Meccanismi di sorveglianza e controllo che normalizzano di continuo",
             "concetto": "dispositivo",
-            "nota": "privacy, algoritmi"
+            "figli": [
+              {
+                "testo": "Che rafforzano il diritto",
+                "nota": "La fotocellula al semaforo"
+              },
+              {
+                "testo": "Contro-giuridici",
+                "nota": "Telecamere che cronometrano i dipendenti: serve il diritto (privacy)"
+              },
+              {
+                "testo": "Algoritmi",
+                "nota": "Ci osservano di continuo con finalità economiche",
+                "concetto": "algoritmi"
+              }
+            ]
+          },
+          {
+            "testo": "Legittimazione economica, non giuridica",
+            "nota": "Ordini sociali che non nascono dalle leggi e mirano al profitto"
           },
           {
             "testo": "Dall'efficacia all'efficienza",
-            "concetto": "efficienza"
+            "nota": "Dal timore della sanzione agli standard prefissati",
+            "figli": [
+              {
+                "testo": "Efficacia (Ross)",
+                "nota": "Pressione delle regole giuridiche: timore che il giudice sanzioni",
+                "concetto": "efficacia"
+              },
+              {
+                "testo": "Efficienza (Foucault)",
+                "nota": "Condotte orientate a soglie di normalità, spesso economiche",
+                "concetto": "efficienza"
+              }
+            ]
           },
           {
             "testo": "Verso la governance",
-            "concetto": "governance"
+            "nota": "Rete di fonti diverse: norme, dispositivi, economia",
+            "concetto": "governance",
+            "figli": [
+              {
+                "testo": "Sovranità degli ordinamenti",
+                "nota": "Potere supremo dello Stato, a cui la governance si oppone",
+                "concetto": "sovranita"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Chi osserva gli osservatori?",
-        "concetto": "friedrich-durrenmatt",
+        "nota": "Il problema del panottico che Foucault non vede",
         "figli": [
           {
             "testo": "L'occhio di Dio",
-            "concetto": "spinoza",
-            "nota": "sub specie aeternitatis"
+            "nota": "Forma originaria del panottico: «Gesù ti vede»",
+            "figli": [
+              {
+                "testo": "Spinoza: sub specie aeternitatis",
+                "nota": "Dal punto di vista dell'eternità, a cui nulla sfugge",
+                "concetto": "spinoza"
+              },
+              {
+                "testo": "Debito teologico del diritto",
+                "nota": "Come con Schmitt e la piramide: immaginario cristiano-cattolico",
+                "concetto": "teologia-politica"
+              }
+            ]
           },
           {
-            "testo": "Orwell, Buñuel, Dick, Watchmen"
+            "testo": "Platone: chi controlla i custodi?",
+            "nota": "Nella Repubblica; in latino: quis custodiet ipsos custodes?",
+            "concetto": "platone"
           },
           {
-            "testo": "Tutela democratica vs dispositivi"
+            "testo": "Friedrich Dürrenmatt",
+            "nota": "L'incarico (1986): l'osservatore degli osservatori",
+            "concetto": "friedrich-durrenmatt"
+          },
+          {
+            "testo": "Watchmen (Alan Moore)",
+            "nota": "Supereroi controllori che a loro volta vanno controllati"
+          },
+          {
+            "testo": "Immaginario dello sguardo",
+            "nota": "Arte e cultura di massa sul potere dell'occhio",
+            "figli": [
+              {
+                "testo": "Un chien andalou (Buñuel)",
+                "nota": "Un occhio tagliato dal rasoio: il potere dell'occhio"
+              },
+              {
+                "testo": "1984 (Orwell)",
+                "nota": "Grande figura novecentesca del panottico"
+              },
+              {
+                "testo": "Un oscuro scrutare (Dick)",
+                "nota": "Fantascienza sull'occhio che osserva e condiziona"
+              },
+              {
+                "testo": "Il quinto potere",
+                "nota": "Film sul controllo nel mondo di oggi"
+              }
+            ]
+          },
+          {
+            "testo": "Deficit democratico dei dispositivi",
+            "nota": "Diritto: origine parlamentare; dispositivi: privati, nessun controllo"
           }
         ]
       }

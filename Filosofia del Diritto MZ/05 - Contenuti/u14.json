@@ -392,7 +392,7 @@
       "da": "richard-posner",
       "a": "defettibilita",
       "tipo": "interpreta",
-      "etichetta": "parla di eccezioni ad hoc:"
+      "etichetta": "esprime con «eccezioni ad hoc» la"
     },
     {
       "da": "richard-posner",
@@ -416,7 +416,7 @@
       "da": "lord-mansfield",
       "a": "jeremy-bentham",
       "tipo": "contrasta",
-      "etichetta": "ha sul common law la visione opposta a"
+      "etichetta": "è più ottimista di"
     },
     {
       "da": "retroattivita-del-common-law",
@@ -440,13 +440,13 @@
       "da": "trinceramento-delle-regole",
       "a": "common-law",
       "tipo": "collegato",
-      "etichetta": "fa del diritto il"
+      "etichetta": "rende vero diritto il"
     },
     {
       "da": "trinceramento-delle-regole",
       "a": "regola",
-      "tipo": "parte-di",
-      "etichetta": "è condizione della"
+      "tipo": "collegato",
+      "etichetta": "fa restare tali le"
     },
     {
       "da": "aristotele",
@@ -463,7 +463,7 @@
     {
       "da": "equita",
       "a": "equity",
-      "tipo": "evolve-in",
+      "tipo": "influenza",
       "etichetta": "ispira l'"
     },
     {
@@ -476,13 +476,7 @@
       "da": "consuetudine",
       "a": "common-law",
       "tipo": "collegato",
-      "etichetta": "spiega tradizionalmente i mutamenti del"
-    },
-    {
-      "da": "consuetudine",
-      "a": "retroattivita-del-common-law",
-      "tipo": "collegato",
-      "etichetta": "accompagna le modifiche e la"
+      "etichetta": "giustifica i mutamenti del"
     },
     {
       "da": "stato-di-diritto",
@@ -511,14 +505,50 @@
     {
       "da": "aequitas",
       "a": "equity",
-      "tipo": "evolve-in",
-      "etichetta": "anticipa l'"
+      "tipo": "collegato",
+      "etichetta": "precede storicamente l'"
     },
     {
       "da": "cicerone",
       "a": "aequitas",
-      "tipo": "interpreta",
+      "tipo": "influenza",
       "etichetta": "sviluppa l'"
+    },
+    {
+      "da": "codificazione",
+      "a": "civil-law",
+      "tipo": "parte-di",
+      "etichetta": "è il cuore del"
+    },
+    {
+      "da": "creazione-giudiziale-del-diritto",
+      "a": "common-law",
+      "tipo": "parte-di",
+      "etichetta": "è il tratto principale del"
+    },
+    {
+      "da": "trinceramento-delle-regole",
+      "a": "jeremy-bentham",
+      "tipo": "contrasta",
+      "etichetta": "risponde all'obiezione di"
+    },
+    {
+      "da": "aequitas",
+      "a": "equita",
+      "tipo": "parte-di",
+      "etichetta": "è la forma romana dell'"
+    },
+    {
+      "da": "certezza-del-diritto",
+      "a": "stato-di-diritto",
+      "tipo": "parte-di",
+      "etichetta": "è un valore dello"
+    },
+    {
+      "da": "cambiamento-incrementale",
+      "a": "common-law",
+      "tipo": "parte-di",
+      "etichetta": "è il metodo del"
     }
   ],
   "eventi": [],
@@ -527,93 +557,168 @@
     "figli": [
       {
         "testo": "Common law",
+        "nota": "Sistema senza codice esauriente: il diritto lo creano i giudici",
         "concetto": "common-law",
         "figli": [
           {
             "testo": "Diritto creato dai giudici sui casi",
-            "nota": "Holmes: prima il caso, poi il principio"
+            "nota": "La norma si astrae a posteriori da più sentenze",
+            "figli": [
+              {
+                "testo": "Holmes: prima il caso, poi il principio",
+                "nota": "Rovescia l'ordine del modello codificato",
+                "concetto": "oliver-wendell-holmes"
+              },
+              {
+                "testo": "Il precedente al centro",
+                "nota": "Le decisioni sono l'elemento base degli argomenti",
+                "concetto": "precedente-giudiziale"
+              }
+            ]
           },
           {
             "testo": "Norme defettibili",
+            "nota": "Valgono «salvo che»: l'elenco delle eccezioni resta aperto",
             "concetto": "defettibilita",
-            "nota": "Hart: «a meno che»; Posner: eccezioni ad hoc"
+            "figli": [
+              {
+                "testo": "Hart: gli «a meno che»",
+                "nota": "Non si possono stabilire in anticipo",
+                "concetto": "hart"
+              },
+              {
+                "testo": "Posner: «eccezioni ad hoc»",
+                "nota": "Le norme giuridiche vi sono sempre soggette",
+                "concetto": "richard-posner"
+              }
+            ]
           },
           {
             "testo": "Scoperto o creato?",
-            "nota": "visione realistica: creato"
+            "nota": "Tradizione: scoperto; visione realistica: creato",
+            "concetto": "creazione-giudiziale-del-diritto"
           },
           {
             "testo": "Rischio: caso poco rappresentativo",
-            "nota": "rimedio: correzione caso per caso"
+            "nota": "Il caso vivido può non essere tipico della categoria"
+          },
+          {
+            "testo": "Rimedio: correzione caso per caso",
+            "nota": "I casi successivi correggono la prima decisione",
+            "concetto": "cambiamento-incrementale"
+          },
+          {
+            "testo": "Oggi anche leggi dettagliate",
+            "nota": "L'autopurificazione non ha pieno riscontro reale"
           }
         ]
       },
       {
         "testo": "Civil law",
+        "nota": "Tradizione romanistica: diritto nei codici del Parlamento",
         "concetto": "civil-law",
         "figli": [
           {
             "testo": "Codici, Parlamento, poco precedente",
-            "nota": "immagine caricaturale"
+            "nota": "Codice completo e coerente: immagine più caricaturale che reale",
+            "concetto": "codificazione"
+          },
+          {
+            "testo": "Anche qui giudici discrezionali",
+            "nota": "Più potere e più precedente di quanto si dica",
+            "concetto": "discrezionalita"
           },
           {
             "testo": "Convergenza dei sistemi",
+            "nota": "I due sistemi si scambiano elementi",
             "concetto": "convergenza-dei-sistemi"
           },
           {
-            "testo": "Resta: codice contro caso"
+            "testo": "Resta: codice contro caso",
+            "nota": "Civil law incentrato sui codici, common law sui giudici"
           }
         ]
       },
       {
         "testo": "Come cambia",
+        "nota": "Modifica le regole nel momento in cui le applica",
         "figli": [
           {
             "testo": "Mansfield: si autopurifica",
+            "nota": "«Works itself pure»: errori grandi sostituiti da piccoli",
             "concetto": "lord-mansfield"
           },
           {
             "testo": "Regole cambiate mentre si applicano",
-            "concetto": "retroattivita-del-common-law",
-            "nota": "retroattività verso le parti"
+            "nota": "La regola nuova vale anche per le parti del caso",
+            "concetto": "retroattivita-del-common-law"
           },
           {
             "testo": "Ragione e consuetudine",
-            "concetto": "consuetudine",
-            "nota": "lo sguardo alla società"
+            "nota": "Spiegazioni «misteriose»; di fatto si guarda alla società",
+            "concetto": "consuetudine"
           }
         ]
       },
       {
         "testo": "È diritto?",
+        "nota": "Dipende da quanto pesano le regole",
         "figli": [
           {
             "testo": "Bentham: no, regole ignote in anticipo",
+            "nota": "«Dog law»: si punisce dopo il fatto",
             "concetto": "jeremy-bentham"
           },
           {
             "testo": "Schauer: sì, se le regole sono trincerate",
-            "concetto": "trinceramento-delle-regole",
-            "nota": "tollerano esiti subottimali"
+            "nota": "Tollerano esiti lievemente subottimali",
+            "concetto": "trinceramento-delle-regole"
+          },
+          {
+            "testo": "La soglia: si cambia solo l'esito grave",
+            "nota": "Separa le regole dalle pure decisioni caso per caso"
           }
         ]
       },
       {
         "testo": "Equità",
+        "nota": "Correggere la legge dove fallisce perché generale",
         "concetto": "equita",
         "figli": [
           {
             "testo": "Aristotele: correggere la legge universale",
+            "nota": "Epieikeia, «Etica Nicomachea», libro V",
             "concetto": "aristotele"
           },
           {
+            "testo": "Aequitas (Cicerone)",
+            "nota": "Tempera la rigidità del diritto romano",
+            "concetto": "aequitas"
+          },
+          {
             "testo": "Equity del cancelliere",
+            "nota": "Rimedi dove il common law, incompleto, non ne offriva",
             "concetto": "equity",
-            "nota": "da potere illimitato a corpo di norme"
+            "figli": [
+              {
+                "testo": "Cancelliere (Lord Chancellor)",
+                "nota": "Titolare del potere equitativo in Inghilterra",
+                "concetto": "cancelliere"
+              },
+              {
+                "testo": "Da potere illimitato a corpo di norme",
+                "nota": "Oggi corti di equity soppresse, procedure fuse"
+              }
+            ]
+          },
+          {
+            "testo": "Limite: lo stato di diritto",
+            "nota": "Esige certezza, prevedibilità, stabilità",
+            "concetto": "stato-di-diritto"
           },
           {
             "testo": "Bilanciamento flessibilità / certezza",
-            "concetto": "stato-di-diritto"
+            "nota": "Tra soluzione corretta e soluzione affidabile"
           }
         ]
       }

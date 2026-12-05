@@ -629,7 +629,7 @@
     {
       "da": "liberta-positive",
       "a": "liberta-negative",
-      "tipo": "contrasta",
+      "tipo": "collegato",
       "etichetta": "si affiancano alle"
     },
     {
@@ -641,19 +641,19 @@
     {
       "da": "liberta-positive",
       "a": "stato-sociale",
-      "tipo": "collegato",
+      "tipo": "parte-di",
       "etichetta": "caratterizzano lo"
     },
     {
       "da": "diritti-sociali",
       "a": "liberta-positive",
       "tipo": "esempio-di",
-      "etichetta": "sono"
+      "etichetta": "sono un caso di"
     },
     {
       "da": "diritti-sociali",
       "a": "stato-sociale",
-      "tipo": "collegato",
+      "tipo": "parte-di",
       "etichetta": "sono tipici dello"
     },
     {
@@ -713,7 +713,7 @@
     {
       "da": "espropriazione",
       "a": "funzione-sociale-della-proprieta",
-      "tipo": "causa",
+      "tipo": "collegato",
       "etichetta": "è giustificata dalla"
     },
     {
@@ -738,7 +738,7 @@
       "da": "nuovi-diritti",
       "a": "diritti-inviolabili",
       "tipo": "collegato",
-      "etichetta": "trovano copertura nell'elenco aperto dei"
+      "etichetta": "rientrano nell'elenco aperto dei"
     },
     {
       "da": "nuovi-diritti",
@@ -774,7 +774,7 @@
       "da": "corte-europea-dei-diritti-dell-uomo",
       "a": "corte-costituzionale",
       "tipo": "influenza",
-      "etichetta": "orienta con la sua interpretazione la"
+      "etichetta": "orienta con le sue sentenze la"
     },
     {
       "da": "parametro-interposto",
@@ -810,7 +810,7 @@
       "da": "condizione-giuridica-dello-straniero",
       "a": "principio-internazionalista",
       "tipo": "collegato",
-      "etichetta": "è retta dal"
+      "etichetta": "si ispira anche al"
     },
     {
       "da": "diritto-di-asilo",
@@ -849,40 +849,40 @@
       "etichetta": "godono di"
     },
     {
-      "da": "diritti-sociali",
-      "a": "uguaglianza-sostanziale",
-      "tipo": "collegato",
-      "etichetta": "prestazioni e opportunità"
-    },
-    {
       "da": "liberta-di-iniziativa-economica",
       "a": "diritto-salute",
-      "tipo": "collegato",
-      "etichetta": "limite espresso"
-    },
-    {
-      "da": "capacita-contributiva",
-      "a": "doveri-costituzionali",
-      "tipo": "parte-di",
-      "etichetta": "criterio della contribuzione"
-    },
-    {
-      "da": "progressivita-tributaria",
-      "a": "capacita-contributiva",
-      "tipo": "collegato",
-      "etichetta": "distribuzione del peso fiscale"
-    },
-    {
-      "da": "trattamento-sanitario-obbligatorio",
-      "a": "diritto-salute",
-      "tipo": "collegato",
-      "etichetta": "eccezione al consenso"
+      "tipo": "contrasta",
+      "etichetta": "non può ledere il"
     },
     {
       "da": "tutela-giurisdizionale",
       "a": "diritti-sociali",
       "tipo": "collegato",
-      "etichetta": "rende azionabili"
+      "etichetta": "rende azionabili i"
+    },
+    {
+      "da": "cedu",
+      "a": "primato-del-diritto-ue",
+      "tipo": "contrasta",
+      "etichetta": "non ha l'efficacia diretta del"
+    },
+    {
+      "da": "servizi-pubblici-essenziali",
+      "a": "nazionalizzazione",
+      "tipo": "collegato",
+      "etichetta": "possono essere oggetto di"
+    },
+    {
+      "da": "statuto-dei-lavoratori",
+      "a": "formazioni-sociali",
+      "tipo": "collegato",
+      "etichetta": "tutela il lavoratore dentro le"
+    },
+    {
+      "da": "nuovi-diritti",
+      "a": "interessi-diffusi",
+      "tipo": "collegato",
+      "etichetta": "sono espressione di"
     }
   ],
   "eventi": [
@@ -1114,21 +1114,75 @@
     "figli": [
       {
         "testo": "Libertà positive",
+        "nota": "Pretesa a un comportamento attivo dei pubblici poteri",
         "concetto": "liberta-positive",
         "figli": [
           {
-            "testo": "Comportamento attivo dello Stato",
-            "nota": "eguaglianza sostanziale"
+            "testo": "Tipiche dello Stato sociale",
+            "nota": "Accanto alle libertà negative dello Stato di diritto",
+            "concetto": "stato-sociale"
+          },
+          {
+            "testo": "Attuano l'eguaglianza sostanziale",
+            "nota": "Rimuovono gli ostacoli all'esercizio effettivo",
+            "concetto": "uguaglianza-sostanziale"
+          },
+          {
+            "testo": "Altra faccia delle libertà",
+            "nota": "Es. art. 49: l'associazione diventa concorso nei partiti"
           },
           {
             "testo": "Diritti sociali",
+            "nota": "Riconosciuti a determinate categorie contro le disparità",
             "concetto": "diritti-sociali",
-            "nota": "artt. 4, 32, 34, 36, 37, 38"
+            "figli": [
+              {
+                "testo": "Diritto alla salute",
+                "nota": "Art. 32: libertà e insieme diritto sociale",
+                "concetto": "diritto-salute",
+                "figli": [
+                  {
+                    "testo": "Trattamento sanitario obbligatorio",
+                    "nota": "Solo per legge, nel rispetto della persona (vaccinazioni)",
+                    "concetto": "trattamento-sanitario-obbligatorio"
+                  },
+                  {
+                    "testo": "Servizio sanitario nazionale",
+                    "nota": "Istituito nel 1978; universalistico, cure gratuite agli indigenti"
+                  },
+                  {
+                    "testo": "Bilanciamento: caso Ilva",
+                    "nota": "Lavoro e salute: nessun diritto «tiranno»"
+                  }
+                ]
+              },
+              {
+                "testo": "Diritto all'istruzione",
+                "nota": "Art. 34: capaci e meritevoli ai gradi più alti",
+                "concetto": "diritto-istruzione"
+              },
+              {
+                "testo": "Retribuzione, riposo, ferie",
+                "nota": "Art. 36: retribuzione sufficiente; ferie irrinunciabili"
+              },
+              {
+                "testo": "Donne e minori lavoratori",
+                "nota": "Art. 37: parità di diritti e di retribuzione"
+              },
+              {
+                "testo": "Assistenza e previdenza",
+                "nota": "Art. 38: inabili, infortunio, vecchiaia, disoccupazione"
+              },
+              {
+                "testo": "Spesso norme programmatiche",
+                "nota": "Le leggi di attuazione non sempre li rendono operanti"
+              }
+            ]
           },
           {
-            "testo": "Salute",
-            "concetto": "diritto-salute",
-            "nota": "bilanciamento, caso Ilva"
+            "testo": "Tutela giurisdizionale",
+            "nota": "Artt. 24, 111, 113: rende azionabili i diritti",
+            "concetto": "tutela-giurisdizionale"
           }
         ]
       },
@@ -1136,107 +1190,309 @@
         "testo": "Libertà economiche",
         "figli": [
           {
-            "testo": "Proprietà",
-            "concetto": "proprieta-privata",
+            "testo": "Beni pubblici",
+            "nota": "Art. 42: proprietà pubblica o privata",
+            "concetto": "beni-pubblici",
             "figli": [
               {
-                "testo": "Funzione sociale",
-                "concetto": "funzione-sociale-della-proprieta"
+                "testo": "Demanio necessario",
+                "nota": "Solo dello Stato: spiagge, porti, fiumi; inalienabile"
               },
               {
-                "testo": "Beni pubblici",
-                "concetto": "beni-pubblici",
-                "nota": "demanio e patrimonio"
+                "testo": "Demanio accidentale",
+                "nota": "Anche degli enti territoriali: strade, musei"
               },
               {
-                "testo": "Espropriazione",
-                "concetto": "espropriazione",
-                "nota": "salvo indennizzo"
+                "testo": "Patrimonio indisponibile",
+                "nota": "Vincolato alla destinazione: miniere, caserme"
               },
               {
-                "testo": "Art. 43",
-                "concetto": "nazionalizzazione",
-                "nota": "ENEL, 1962"
+                "testo": "Patrimonio disponibile",
+                "nota": "Regime pari alla proprietà privata"
+              },
+              {
+                "testo": "Paesaggio e ambiente (art. 9)",
+                "nota": "Norma-principio; dal 2022 anche ambiente ed ecosistemi"
               }
             ]
           },
           {
-            "testo": "Iniziativa economica",
-            "concetto": "liberta-di-iniziativa-economica",
-            "nota": "art. 41"
+            "testo": "Proprietà privata",
+            "nota": "Art. 42 c. II: non più «inviolabile» come nello Statuto",
+            "concetto": "proprieta-privata",
+            "figli": [
+              {
+                "testo": "Funzione sociale",
+                "nota": "Garantita se serve anche la collettività (Pugliatti)",
+                "concetto": "funzione-sociale-della-proprieta"
+              },
+              {
+                "testo": "Espropriazione",
+                "nota": "Art. 42 c. III: indennizzo come serio ristoro (2007)",
+                "concetto": "espropriazione"
+              },
+              {
+                "testo": "Proprietà terriera (art. 44)",
+                "nota": "Obblighi e limiti di estensione; bonifica del latifondo"
+              },
+              {
+                "testo": "Successione",
+                "nota": "Anche la successione è coperta dalla garanzia"
+              }
+            ]
           },
           {
-            "testo": "Lavoro",
-            "concetto": "diritto-al-lavoro",
-            "nota": "non è diritto a un posto"
+            "testo": "Nazionalizzazione (art. 43)",
+            "nota": "Con legge e indennizzo; ENEL (1962)",
+            "concetto": "nazionalizzazione",
+            "figli": [
+              {
+                "testo": "Servizi pubblici essenziali",
+                "nota": "Imprese di preminente interesse generale",
+                "concetto": "servizi-pubblici-essenziali"
+              },
+              {
+                "testo": "Fonti di energia e monopoli",
+                "nota": "Le altre imprese trasferibili allo Stato o a enti"
+              }
+            ]
+          },
+          {
+            "testo": "Iniziativa economica (art. 41)",
+            "nota": "Libera, nel rispetto di sicurezza, libertà, dignità, salute",
+            "concetto": "liberta-di-iniziativa-economica"
+          },
+          {
+            "testo": "Diritto al lavoro (art. 4)",
+            "nota": "Promuovere le condizioni: non è diritto a un posto",
+            "concetto": "diritto-al-lavoro"
+          },
+          {
+            "testo": "Cooperazione e risparmio",
+            "nota": "Artt. 45–47; art. 46 attuato dalla l. 76/2025"
+          },
+          {
+            "testo": "Doveri di solidarietà",
+            "nota": "Lavoro, fedeltà, difesa, tributi",
+            "concetto": "doveri-costituzionali",
+            "figli": [
+              {
+                "testo": "Capacità contributiva",
+                "nota": "Art. 53: tutti concorrono alle spese",
+                "concetto": "capacita-contributiva"
+              },
+              {
+                "testo": "Progressività tributaria",
+                "nota": "Del sistema nel complesso, non di ogni imposta",
+                "concetto": "progressivita-tributaria"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Nuovi diritti",
+        "nota": "Diritti della terza generazione, tutela affidata alla legge",
         "concetto": "nuovi-diritti",
-        "nota": "interessi diffusi, terza generazione"
+        "figli": [
+          {
+            "testo": "Interessi diffusi",
+            "nota": "I nuovi diritti ne sono espressione",
+            "concetto": "interessi-diffusi"
+          },
+          {
+            "testo": "Vecchi temi riletti come diritti",
+            "nota": "Carcerati, aborto, droghe"
+          },
+          {
+            "testo": "Questioni poste dalla scienza",
+            "nota": "Ingegneria genetica, eutanasia, bioetica"
+          }
+        ]
       },
       {
-        "testo": "Protezione internazionale",
+        "testo": "Protezione internazionale ed europea",
         "figli": [
           {
             "testo": "Dichiarazione universale",
-            "concetto": "dichiarazione-universale-dei-diritti-dell-uomo",
-            "nota": "ONU 1948, programmatica"
+            "nota": "ONU, 10 dicembre 1948: programmatica, senza sanzioni",
+            "concetto": "dichiarazione-universale-dei-diritti-dell-uomo"
+          },
+          {
+            "testo": "Patti ONU del 1966",
+            "nota": "Diritti economico-sociali e civili-politici; in Italia dal 1977"
           },
           {
             "testo": "CEDU",
+            "nota": "Roma, 4 novembre 1950; esecutiva in Italia dal 1955",
             "concetto": "cedu",
-            "nota": "Roma 1950",
             "figli": [
               {
+                "testo": "Riduttiva nei diritti, estensiva nella tutela",
+                "nota": "Solo libertà negative, ma con organi di garanzia"
+              },
+              {
                 "testo": "Corte di Strasburgo",
+                "nota": "Ricorso individuale diretto; decisioni definitive",
                 "concetto": "corte-europea-dei-diritti-dell-uomo"
               },
               {
                 "testo": "Parametro interposto",
+                "nota": "Sentt. 348 e 349/2007, tramite l'art. 117 c. I",
                 "concetto": "parametro-interposto",
-                "nota": "sentt. 348 e 349/2007"
+                "figli": [
+                  {
+                    "testo": "Non come il diritto UE",
+                    "nota": "Niente disapplicazione: si solleva la questione alla Corte",
+                    "concetto": "primato-del-diritto-ue"
+                  },
+                  {
+                    "testo": "Deve essere conforme a Costituzione",
+                    "nota": "Una norma CEDU incostituzionale non fa da parametro"
+                  }
+                ]
               }
             ]
           },
           {
             "testo": "Carta di Nizza",
+            "nota": "2000; con Lisbona stesso valore giuridico dei trattati",
             "concetto": "carta-diritti-ue",
-            "nota": "stesso valore dei trattati"
+            "figli": [
+              {
+                "testo": "Massima espansione dei diritti",
+                "nota": "La Carta non limita i diritti delle costituzioni nazionali"
+              },
+              {
+                "testo": "Controlimiti",
+                "nota": "Dal 1973: la tutela europea non restringe i diritti italiani",
+                "concetto": "controlimiti"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Straniero",
+        "testo": "Condizione dello straniero",
+        "nota": "Regolata dalla legge secondo norme e trattati (art. 10 c. II)",
         "concetto": "condizione-giuridica-dello-straniero",
         "figli": [
           {
-            "testo": "Parificazione, non diritti politici"
+            "testo": "Art. 10: vincolo limitato",
+            "nota": "C. I solo consuetudini; c. II nei limiti dei principi"
           },
           {
-            "testo": "Asilo",
-            "concetto": "diritto-di-asilo",
-            "nota": "art. 10 comma III"
+            "testo": "Criterio letterale",
+            "nota": "Solo i diritti non riservati ai cittadini: troppo limitativo"
+          },
+          {
+            "testo": "Criterio della parificazione",
+            "nota": "Prevalente: salvo i preminenti interessi dello Stato",
+            "figli": [
+              {
+                "testo": "Principio internazionalista",
+                "nota": "Art. 11: tra i fondamenti della parificazione",
+                "concetto": "principio-internazionalista"
+              },
+              {
+                "testo": "Reciprocità per i diritti civili",
+                "nota": "Disposizioni sulla legge in generale"
+              }
+            ]
+          },
+          {
+            "testo": "Esclusi i diritti politici",
+            "nota": "Voto, partiti, petizione, dovere di fedeltà"
+          },
+          {
+            "testo": "Diritto di asilo",
+            "nota": "Art. 10 c. III; niente estradizione per reati politici",
+            "concetto": "diritto-di-asilo"
+          },
+          {
+            "testo": "Testo unico sull'immigrazione",
+            "nota": "Permesso di soggiorno; quote d'ingresso con il decreto flussi"
           }
         ]
       },
       {
         "testo": "Formazioni sociali",
+        "nota": "Gruppi in cui si svolge la personalità",
         "concetto": "formazioni-sociali",
         "figli": [
           {
-            "testo": "Diritti inviolabili",
-            "concetto": "diritti-inviolabili",
-            "nota": "art. 2, elenco aperto"
+            "testo": "Diritti inviolabili (art. 2)",
+            "nota": "Elenco aperto: interpretazione storico-evolutiva",
+            "concetto": "diritti-inviolabili"
           },
           {
-            "testo": "Limiti esterni",
-            "nota": "democraticità ed eguaglianza"
+            "testo": "Principio personalistico",
+            "nota": "Persona tutelata come singolo e nelle formazioni sociali",
+            "concetto": "principio-personalistico"
           },
           {
-            "testo": "Tutela verso il potere privato"
+            "testo": "Impegno dello Stato-istituzione",
+            "nota": "Non del solo Stato-apparato",
+            "concetto": "stato-istituzione"
+          },
+          {
+            "testo": "Limiti esterni all'autonomia",
+            "nota": "Democraticità ed eguaglianza",
+            "figli": [
+              {
+                "testo": "Confessioni religiose",
+                "nota": "Art. 8 c. II: statuti non contrastanti con l'ordinamento",
+                "concetto": "confessioni-religiose"
+              },
+              {
+                "testo": "Famiglia",
+                "nota": "Art. 29 c. II: eguaglianza dei coniugi",
+                "concetto": "famiglia"
+              },
+              {
+                "testo": "Scuole non statali",
+                "nota": "Art. 33 c. IV: trattamento scolastico equipollente"
+              },
+              {
+                "testo": "Sindacati",
+                "nota": "Art. 39 c. III: ordinamento interno democratico",
+                "concetto": "liberta-sindacale"
+              },
+              {
+                "testo": "Partiti",
+                "nota": "Art. 49: metodo democratico",
+                "concetto": "partiti-politici"
+              }
+            ]
+          },
+          {
+            "testo": "Tutela verso il potere privato",
+            "figli": [
+              {
+                "testo": "Protezione giurisdizionale",
+                "nota": "Artt. 2 e 24: il giudice tutela l'associato"
+              },
+              {
+                "testo": "Limite dell'autonomia privata",
+                "nota": "Il giudice interviene rispettandola",
+                "concetto": "autonomia-privata"
+              },
+              {
+                "testo": "Statuto dei lavoratori",
+                "nota": "L. 300/1970: diritti del lavoratore nell'impresa",
+                "concetto": "statuto-dei-lavoratori"
+              },
+              {
+                "testo": "Riforma del diritto di famiglia",
+                "nota": "Eguaglianza dei coniugi e tutela dei figli",
+                "concetto": "riforma-del-diritto-di-famiglia"
+              }
+            ]
+          },
+          {
+            "testo": "Riservatezza nella società tecnologica",
+            "nota": "Tutelata comunque dagli artt. 2 e 3",
+            "concetto": "diritto-alla-riservatezza"
           }
         ]
       }

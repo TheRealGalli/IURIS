@@ -643,7 +643,7 @@
       "da": "censura-spettacoli",
       "a": "liberta-di-stampa",
       "tipo": "contrasta",
-      "etichetta": "è vietata invece per la"
+      "etichetta": "è ammessa, a differenza della"
     },
     {
       "da": "agcom",
@@ -660,7 +660,7 @@
     {
       "da": "legge-gasparri",
       "a": "pluralismo-informazione",
-      "tipo": "collegato",
+      "tipo": "contrasta",
       "etichetta": "è criticata in nome del"
     },
     {
@@ -691,7 +691,7 @@
       "da": "diritto-all-informazione",
       "a": "liberta-positive",
       "tipo": "esempio-di",
-      "etichetta": "negli Statuti regionali è una delle"
+      "etichetta": "negli Statuti è una delle"
     },
     {
       "da": "segreto-professionale-dei-giornalisti",
@@ -739,25 +739,43 @@
       "da": "questione-romana",
       "a": "liberta-religiosa",
       "tipo": "influenza",
-      "etichetta": "spiega la disciplina costituzionale della"
+      "etichetta": "fa da sfondo alla"
     },
     {
       "da": "statuto-albertino",
       "a": "questione-romana",
       "tipo": "collegato",
-      "etichetta": "proclamava la religione di Stato al tempo della"
+      "etichetta": "era in vigore durante la"
     },
     {
       "da": "questione-romana",
       "a": "costituzione-italiana",
       "tipo": "influenza",
-      "etichetta": "è chiusa dai Patti richiamati dall'art. 7 della"
+      "etichetta": "è all'origine dell'art. 7 della"
     },
     {
       "da": "questione-romana",
       "a": "patti-lateranensi",
       "tipo": "collegato",
       "etichetta": "si chiude con i"
+    },
+    {
+      "da": "legge-delle-guarentigie",
+      "a": "questione-romana",
+      "tipo": "collegato",
+      "etichetta": "regola da sola, senza accordo, la"
+    },
+    {
+      "da": "legge-mammi",
+      "a": "pluralismo-informazione",
+      "tipo": "collegato",
+      "etichetta": "pone limiti antitrust a tutela del"
+    },
+    {
+      "da": "messaggi-presidenziali",
+      "a": "pluralismo-informazione",
+      "tipo": "collegato",
+      "etichetta": "con Ciampi (2002) richiamano il"
     }
   ],
   "eventi": [
@@ -1083,122 +1101,280 @@
     "testo": "Religione, pensiero, informazione, cultura",
     "figli": [
       {
-        "testo": "Libertà religiosa",
+        "testo": "Libertà religiosa (art. 19)",
+        "nota": "Professare la fede, farne propaganda, esercitare il culto; per tutti",
         "concetto": "liberta-religiosa",
         "figli": [
           {
-            "testo": "Fede, propaganda, culto",
-            "nota": "art. 19"
-          },
-          {
-            "testo": "Limite del buon costume",
+            "testo": "Unico limite: il buon costume",
+            "nota": "Riti contrari alla morale sessuale comune; concetto-valvola",
             "concetto": "buon-costume"
           },
           {
             "testo": "Libertà di non credere",
-            "nota": "giuramento-cariche-pubbliche"
+            "nota": "Sent. 85/1963; niente giuramento davanti a Dio nei processi"
           },
           {
-            "testo": "Laicità",
-            "concetto": "laicita-dello-stato",
-            "nota": "sentt. 440/1995 e 508/2000"
-          }
-        ]
-      },
-      {
-        "testo": "Manifestazione del pensiero",
-        "concetto": "liberta-di-manifestazione-del-pensiero",
-        "figli": [
-          {
-            "testo": "Parola e reati di opinione",
-            "concetto": "reati-di-opinione",
-            "nota": "critica ≠ vilipendio"
+            "testo": "Niente gravami speciali (art. 20)",
+            "nota": "Per carattere ecclesiastico o fine di culto di un ente"
           },
           {
-            "testo": "Stampa",
-            "concetto": "liberta-di-stampa",
+            "testo": "Tutela penale della religione",
             "figli": [
               {
-                "testo": "Né autorizzazioni né censure"
+                "testo": "Bestemmia (art. 724 c.p.)",
+                "nota": "Sent. 440/1995: vale per ogni religione; oggi depenalizzata"
               },
               {
-                "testo": "Sequestro",
-                "concetto": "sequestro-della-stampa",
-                "nota": "giudice; 24 + 24 ore"
-              },
-              {
-                "testo": "Finanziamento e concentrazioni",
-                "nota": "art. 21 comma V"
+                "testo": "Vilipendio della religione (art. 402 c.p.)",
+                "nota": "Dichiarato illegittimo dalla sent. 508/2000"
               }
             ]
           },
           {
-            "testo": "Cronaca",
-            "concetto": "liberta-di-cronaca",
-            "nota": "segreto istruttorio, silenzio stampa"
+            "testo": "Laicità dello Stato",
+            "nota": "Principio supremo (sent. 203/1989): convivenza di fedi diverse",
+            "concetto": "laicita-dello-stato"
+          }
+        ]
+      },
+      {
+        "testo": "Stato e Chiesa",
+        "figli": [
+          {
+            "testo": "Religione di Stato nello Statuto",
+            "nota": "Art. 1: cattolicesimo «sola religione dello Stato»",
+            "concetto": "statuto-albertino"
           },
           {
-            "testo": "Spettacoli",
-            "concetto": "censura-spettacoli",
-            "nota": "controllo preventivo ammesso"
-          },
-          {
-            "testo": "Radio e televisione",
+            "testo": "Questione romana",
+            "nota": "Aperta dalla presa di Roma, 20 settembre 1870",
+            "concetto": "questione-romana",
             "figli": [
               {
-                "testo": "Autorità",
-                "concetto": "agcom",
-                "nota": "legge n. 249/1997"
+                "testo": "Legge delle Guarentigie",
+                "nota": "1871: lo Stato regola da solo la posizione del Papa",
+                "concetto": "legge-delle-guarentigie"
               },
               {
-                "testo": "Legge Gasparri",
-                "concetto": "legge-gasparri",
-                "nota": "rinvio 2003, legge n. 112/2004"
+                "testo": "Rifiuto di Pio IX",
+                "nota": "Relazioni con la Santa Sede interrotte fino al 1929"
+              }
+            ]
+          },
+          {
+            "testo": "Patti lateranensi",
+            "nota": "11 febbraio 1929: Trattato, Concordato, convenzione finanziaria",
+            "concetto": "patti-lateranensi"
+          },
+          {
+            "testo": "Art. 7: indipendenti e sovrani",
+            "nota": "Patti modificabili d'accordo senza revisione costituzionale",
+            "concetto": "principio-concordatario"
+          },
+          {
+            "testo": "Art. 8: confessioni egualmente libere",
+            "nota": "Propri statuti; rapporti regolati per legge",
+            "concetto": "confessioni-religiose"
+          },
+          {
+            "testo": "Intese con le confessioni",
+            "nota": "Base delle leggi; la prima con la Tavola valdese (1984)",
+            "concetto": "intese-con-le-confessioni"
+          },
+          {
+            "testo": "Accordo di Villa Madama",
+            "nota": "1984: supera la religione di Stato",
+            "concetto": "accordo-di-villa-madama"
+          }
+        ]
+      },
+      {
+        "testo": "Manifestazione del pensiero (art. 21)",
+        "nota": "Parola, scritto e ogni altro mezzo: misura della democrazia",
+        "concetto": "liberta-di-manifestazione-del-pensiero",
+        "figli": [
+          {
+            "testo": "Con ogni mezzo di diffusione",
+            "nota": "Possibilità giuridica di accesso, non disponibilità materiale"
+          },
+          {
+            "testo": "Funzione sociale",
+            "nota": "Nessuna verità ufficiale; anche diritto al silenzio"
+          },
+          {
+            "testo": "Reati di opinione",
+            "nota": "Limiti impliciti; critica ≠ vilipendio; l. 85/2006",
+            "concetto": "reati-di-opinione"
+          },
+          {
+            "testo": "Libertà di stampa",
+            "nota": "Art. 21 c. II: né autorizzazioni né censure",
+            "concetto": "liberta-di-stampa",
+            "figli": [
+              {
+                "testo": "Registrazione dei periodici",
+                "nota": "Presso il tribunale: identifica i responsabili, non limita"
               },
               {
-                "testo": "Vigilanza",
-                "concetto": "commissione-di-vigilanza-rai",
-                "nota": "diritto di accesso"
+                "testo": "Sequestro della stampa",
+                "nota": "Unico limite espresso: repressivo, dopo la pubblicazione",
+                "concetto": "sequestro-della-stampa",
+                "figli": [
+                  {
+                    "testo": "Regola: atto motivato del giudice",
+                    "nota": "Solo per i delitti previsti dalla legge sulla stampa"
+                  },
+                  {
+                    "testo": "Urgenza: polizia giudiziaria",
+                    "nota": "Solo stampa periodica; 24 + 24 ore"
+                  }
+                ]
+              },
+              {
+                "testo": "Stampa contraria al buon costume",
+                "nota": "Sent. 9/1965: precetti della vita sociale, non la morale"
+              },
+              {
+                "testo": "Finanziamento e concentrazioni",
+                "nota": "Art. 21 c. V; antitrust l. 67/1987; editoria l. 62/2001"
+              }
+            ]
+          },
+          {
+            "testo": "Libertà di cronaca",
+            "nota": "Verità non incompleta, forma civile (Cassazione)",
+            "concetto": "liberta-di-cronaca",
+            "figli": [
+              {
+                "testo": "Segreto istruttorio",
+                "nota": "Art. 684 c.p.; sent. 18/1981"
+              },
+              {
+                "testo": "Silenzio stampa",
+                "nota": "Autolimitazione: imposto per legge sarebbe censura"
+              },
+              {
+                "testo": "Esternazioni del Presidente",
+                "nota": "Da contenere in stretta connessione con le funzioni",
+                "concetto": "potere-di-esternazione"
               }
             ]
           },
           {
             "testo": "Internet",
-            "nota": "attendibilità, diritto d'autore"
+            "nota": "Si ricollega all'art. 21; attendibilità e diritto d'autore"
           }
         ]
       },
       {
-        "testo": "Informazione",
+        "testo": "Spettacolo e radiotelevisione",
+        "figli": [
+          {
+            "testo": "Censura sugli spettacoli",
+            "nota": "Non vietata; nulla osta per i film (l. 161/1962)",
+            "concetto": "censura-spettacoli",
+            "figli": [
+              {
+                "testo": "Nulla osta ministeriale",
+                "nota": "Divieti ai minori di 14 o 18 anni; ricorso al TAR"
+              },
+              {
+                "testo": "Oggi: classificazione per età",
+                "nota": "D.lgs. 203/2017, dal 2021: revisione preventiva abolita"
+              }
+            ]
+          },
+          {
+            "testo": "Dal monopolio RAI al sistema misto",
+            "nota": "1976: la Corte apre l'ambito locale ai privati",
+            "figli": [
+              {
+                "testo": "Legge Mammì",
+                "nota": "L. 223/1990: massimo tre reti nazionali a un soggetto",
+                "concetto": "legge-mammi"
+              },
+              {
+                "testo": "Messaggio di Ciampi (2002)",
+                "nota": "Art. 87: principi su pluralismo e par condicio",
+                "concetto": "messaggi-presidenziali"
+              },
+              {
+                "testo": "Rinvio della legge (2003)",
+                "nota": "Art. 74: rilievi di legittimità costituzionale",
+                "concetto": "rinvio-presidenziale"
+              },
+              {
+                "testo": "Legge Gasparri",
+                "nota": "L. 112/2004: punta sul digitale terrestre",
+                "concetto": "legge-gasparri"
+              }
+            ]
+          },
+          {
+            "testo": "AGCOM",
+            "nota": "L. 249/1997: poteri antitrust; commissari eletti dalle Camere",
+            "concetto": "agcom"
+          },
+          {
+            "testo": "Commissione di vigilanza RAI",
+            "nota": "Indirizzo del servizio pubblico e diritto di accesso",
+            "concetto": "commissione-di-vigilanza-rai"
+          }
+        ]
+      },
+      {
+        "testo": "Diritto all'informazione",
+        "nota": "Interesse generale tutelato dal lato dei destinatari",
         "concetto": "diritto-all-informazione",
         "figli": [
           {
-            "testo": "Pluralismo",
+            "testo": "Fonti plurali e accessibili",
+            "nota": "Pluralità, libero accesso, libera circolazione di notizie"
+          },
+          {
+            "testo": "Pluralismo dell'informazione",
+            "nota": "Contro concentrazioni e posizioni dominanti",
             "concetto": "pluralismo-informazione"
           },
           {
-            "testo": "Segreto del giornalista",
-            "concetto": "segreto-professionale-dei-giornalisti",
-            "nota": "art. 200 c.p.p."
+            "testo": "Libertà positiva negli Statuti regionali",
+            "nota": "Libertà positiva: la Regione deve informare",
+            "concetto": "liberta-positive"
+          },
+          {
+            "testo": "Segreto professionale dei giornalisti",
+            "nota": "Art. 200 c.p.p.: il giudice può ordinare di rivelare la fonte",
+            "concetto": "segreto-professionale-dei-giornalisti"
           }
         ]
       },
       {
-        "testo": "Arte, scienza, insegnamento",
+        "testo": "Arte e scienza (art. 33)",
+        "nota": "Arte e scienza libere, e libero il loro insegnamento",
         "concetto": "liberta-dell-arte-e-della-scienza",
         "figli": [
           {
             "testo": "Nessuna arte o scienza di Stato",
-            "nota": "artt. 9 e 33"
+            "nota": "L'opera d'arte o di scienza non è oscena (sent. 9/1965)"
           },
           {
-            "testo": "Università",
+            "testo": "Promozione della cultura (art. 9)",
+            "nota": "Ricerca e suo finanziamento; libertà non pienamente assicurata"
+          },
+          {
+            "testo": "Autonomia universitaria",
+            "nota": "Art. 33 ult. c.: anche ampia autonomia didattica",
             "concetto": "autonomia-universitaria"
           },
           {
-            "testo": "Insegnamento",
-            "concetto": "liberta-di-insegnamento",
-            "nota": "libertà del discente"
+            "testo": "Libertà di insegnamento",
+            "nota": "Autonomia del docente; limite: libertà del discente",
+            "concetto": "liberta-di-insegnamento"
+          },
+          {
+            "testo": "Attività sportiva",
+            "nota": "Dal 2023 l'art. 33 ne riconosce il valore educativo"
           }
         ]
       }

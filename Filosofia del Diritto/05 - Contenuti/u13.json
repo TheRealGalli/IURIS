@@ -722,287 +722,356 @@
     {
       "da": "forme-integrativo-escludenti",
       "a": "forme-coesistenziali",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "sono una branca delle"
     },
     {
       "da": "forme-integrativo-includenti",
       "a": "forme-coesistenziali",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "sono una branca delle"
+    },
+    {
+      "da": "forme-integrativo-includenti",
+      "a": "forme-integrativo-escludenti",
+      "tipo": "contrasta",
+      "etichetta": "aperte, a differenza delle"
     },
     {
       "da": "amicizia",
       "a": "forme-integrativo-escludenti",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è una delle"
     },
     {
       "da": "politica",
       "a": "forme-integrativo-escludenti",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è una delle"
     },
     {
       "da": "famiglia",
       "a": "forme-integrativo-escludenti",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è una delle"
     },
     {
       "da": "gioco",
       "a": "forme-integrativo-includenti",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è una delle"
     },
     {
       "da": "rapporto-giuridico",
       "a": "forme-integrativo-includenti",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è una delle"
     },
     {
       "da": "carita",
       "a": "forme-integrativo-includenti",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è una delle"
     },
     {
       "da": "giuridicita",
       "a": "forme-coesistenziali",
-      "tipo": "collegato",
-      "etichetta": "le fonda"
+      "tipo": "parte-di",
+      "etichetta": "è comune a tutte le"
     },
     {
       "da": "con-esserci",
       "a": "giuridicita",
-      "tipo": "collegato",
-      "etichetta": "la presuppone"
+      "tipo": "causa",
+      "etichetta": "è il presupposto della"
     },
     {
       "da": "legge-fondamentale-della-coesistenza",
       "a": "coesistenza",
-      "tipo": "collegato",
-      "etichetta": "regola"
+      "tipo": "parte-di",
+      "etichetta": "è la legge della"
     },
     {
       "da": "teoria-dello-specchio",
       "a": "legge-fondamentale-della-coesistenza",
-      "tipo": "interpreta"
+      "tipo": "interpreta",
+      "etichetta": "spiega con la parità la"
     },
     {
       "da": "kant",
       "a": "teoria-dello-specchio",
+      "tipo": "influenza",
+      "etichetta": "ispira (fine e mai mezzo) la"
+    },
+    {
+      "da": "liberta",
+      "a": "legge-fondamentale-della-coesistenza",
       "tipo": "collegato",
-      "etichetta": "fine e mai mezzo"
+      "etichetta": "va accordata secondo la"
+    },
+    {
+      "da": "coesistenza",
+      "a": "con-esserci",
+      "tipo": "collegato",
+      "etichetta": "si fonda sul"
     },
     {
       "da": "simpatia",
       "a": "amicizia",
       "tipo": "parte-di",
-      "etichetta": "la costituisce"
+      "etichetta": "è il principio costitutivo dell'"
     },
     {
       "da": "identita-sovraindividuale",
       "a": "politica",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è l'ambito della"
     },
     {
       "da": "bene-comune",
       "a": "politica",
       "tipo": "parte-di",
-      "etichetta": "la costituisce"
+      "etichetta": "è il principio costitutivo della"
     },
     {
-      "da": "solidarieta",
+      "da": "solidarieta-sociale",
       "a": "politica",
       "tipo": "parte-di",
-      "etichetta": "la regola"
+      "etichetta": "è il principio regolativo della"
     },
     {
       "da": "simbolo-e-mito",
       "a": "politica",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "esprimono l'unità solidale della"
     },
     {
       "da": "aristotele",
       "a": "politica",
-      "tipo": "collegato",
-      "etichetta": "animale politico"
+      "tipo": "interpreta",
+      "etichetta": "vede l'uomo fatto per la"
     },
     {
       "da": "homo-homini-lupus",
       "a": "ambivalenza-della-politica",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "esprime il lato esterno dell'"
+    },
+    {
+      "da": "thomas-hobbes",
+      "a": "homo-homini-lupus",
+      "tipo": "testimonia",
+      "etichetta": "cita nel De cive la formula"
     },
     {
       "da": "ambivalenza-della-politica",
       "a": "politica",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è strutturale nella"
     },
     {
       "da": "cosmopoli",
       "a": "ambivalenza-della-politica",
-      "tipo": "collegato",
-      "etichetta": "non la elimina"
+      "tipo": "contrasta",
+      "etichetta": "non riesce a superare l'"
     },
     {
       "da": "ambivalenza-della-politica",
       "a": "guerra",
-      "tipo": "collegato",
-      "etichetta": "ne è legata"
+      "tipo": "causa",
+      "etichetta": "rende strutturale la"
     },
     {
       "da": "carl-von-clausewitz",
       "a": "guerra",
       "tipo": "interpreta",
-      "etichetta": "politica con altri mezzi"
+      "etichetta": "chiama politica con altri mezzi la"
     },
     {
       "da": "famiglia",
       "a": "societa-naturale",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "è una"
     },
     {
       "da": "famiglia",
       "a": "amicizia",
       "tipo": "collegato",
-      "etichetta": "affine nella dualità"
+      "etichetta": "ha la dualità come l'"
     },
     {
       "da": "famiglia",
       "a": "politica",
       "tipo": "collegato",
-      "etichetta": "affine nella pluralità"
+      "etichetta": "ha la pluralità come la"
     },
     {
       "da": "principio-di-legalita",
       "a": "rapporto-giuridico",
       "tipo": "parte-di",
-      "etichetta": "lo regola"
+      "etichetta": "è il principio regolativo del"
+    },
+    {
+      "da": "principio-di-legalita",
+      "a": "gioco",
+      "tipo": "parte-di",
+      "etichetta": "vale anche nel"
     },
     {
       "da": "rapporto-giuridico",
       "a": "politica",
       "tipo": "supera",
-      "etichetta": "oltre i confini"
+      "etichetta": "travalica i confini della"
     },
     {
       "da": "rapporto-giuridico",
       "a": "gioco",
       "tipo": "contrasta",
-      "etichetta": "parità fino alla fine"
+      "etichetta": "tutela la parità, a differenza del"
     },
     {
       "da": "rapporto-giuridico",
       "a": "ordinamento-giuridico",
-      "tipo": "collegato",
-      "etichetta": "non si esaurisce in"
+      "tipo": "contrasta",
+      "etichetta": "non si esaurisce nell'"
+    },
+    {
+      "da": "sanzione",
+      "a": "rapporto-giuridico",
+      "tipo": "parte-di",
+      "etichetta": "arma il"
     },
     {
       "da": "carita",
       "a": "filantropia",
       "tipo": "evolve-in",
-      "etichetta": "versione secolarizzata"
+      "etichetta": "si secolarizza nella"
     },
     {
       "da": "carita",
       "a": "rapporto-giuridico",
       "tipo": "contrasta",
-      "etichetta": "senza reciprocità"
+      "etichetta": "è disarmante e senza reciprocità"
     },
     {
       "da": "carita",
       "a": "do-ut-des",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "non chiede nulla, a differenza del"
     },
     {
       "da": "doverosita",
       "a": "giuridicita",
-      "tipo": "collegato"
+      "tipo": "parte-di",
+      "etichetta": "è il principio regolativo della"
     },
     {
       "da": "egotismo",
       "a": "coesistenza",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "non rispetta la parità della"
     },
     {
       "da": "funzione-del-diritto",
       "a": "riduzionismo-giuridico",
       "tipo": "contrasta",
-      "etichetta": "lo supera"
+      "etichetta": "intesa da Cotta, si oppone al"
     },
     {
       "da": "funzione-del-diritto",
       "a": "diritto-naturale",
       "tipo": "collegato",
-      "etichetta": "si torna a"
+      "etichetta": "si ritrova tornando al"
     },
     {
       "da": "funzione-del-diritto",
       "a": "giustizia",
       "tipo": "collegato",
-      "etichetta": "secondo"
+      "etichetta": "si realizza secondo la"
     },
     {
       "da": "marx",
       "a": "riduzionismo-giuridico",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "riduce il diritto all'economia:"
     },
     {
       "da": "benedetto-croce",
       "a": "riduzionismo-giuridico",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "riduce il diritto al privato:"
     },
     {
       "da": "carl-schmitt",
       "a": "riduzionismo-giuridico",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "riduce il diritto alla politica:"
     },
     {
       "da": "kelsen",
       "a": "riduzionismo-giuridico",
       "tipo": "esempio-di",
-      "etichetta": "diritto come forza"
+      "etichetta": "riduce il diritto a forza:"
     },
     {
       "da": "thomas-hobbes",
       "a": "riduzionismo-giuridico",
       "tipo": "esempio-di",
-      "etichetta": "norma = Sovrano"
+      "etichetta": "fa nascere la norma dal Sovrano:"
+    },
+    {
+      "da": "thomas-hobbes",
+      "a": "carl-schmitt",
+      "tipo": "influenza",
+      "etichetta": "anticipa la tesi sovranista di"
     },
     {
       "da": "hegel",
       "a": "riduzionismo-giuridico",
       "tipo": "influenza",
-      "etichetta": "ne è il retroterra"
+      "etichetta": "è il retroterra del"
     },
     {
       "da": "hegel",
       "a": "eticita-dello-stato",
-      "tipo": "collegato"
+      "tipo": "crea",
+      "etichetta": "teorizza l'"
     },
     {
       "da": "hegel",
       "a": "societa-civile",
-      "tipo": "collegato",
-      "etichetta": "la distingue dallo Stato"
+      "tipo": "crea",
+      "etichetta": "per primo distingue dallo Stato la"
+    },
+    {
+      "da": "eticita-dello-stato",
+      "a": "societa-civile",
+      "tipo": "supera",
+      "etichetta": "supera le contraddizioni della"
     },
     {
       "da": "hegel",
       "a": "diritto-internazionale",
-      "tipo": "collegato",
-      "etichetta": "diritto statale esterno"
+      "tipo": "interpreta",
+      "etichetta": "riduce a «statale esterno» il"
     },
     {
       "da": "hegel",
       "a": "diritto-naturale",
-      "tipo": "supera",
-      "etichetta": "rovescia la concezione classica"
+      "tipo": "contrasta",
+      "etichetta": "rovescia la visione classica del"
     },
     {
       "da": "zoon-politikon",
       "a": "politica",
       "tipo": "collegato",
-      "etichetta": "fonda la"
+      "etichetta": "fa dell'uomo un essere per la"
     },
     {
-      "da": "zoon-politikon",
-      "a": "aristotele",
-      "tipo": "collegato",
-      "etichetta": "è formula di"
+      "da": "aristotele",
+      "a": "zoon-politikon",
+      "tipo": "crea",
+      "etichetta": "definisce l'uomo uno"
     }
   ],
   "eventi": [
@@ -1045,61 +1114,187 @@
     "figli": [
       {
         "testo": "Premessa: coesistenza e giuridicità",
+        "nota": "l'esistenza si esprime sempre in forme co-esistenziali",
         "concetto": "coesistenza",
         "figli": [
           {
-            "testo": "uomo indigente, finito/infinito",
-            "nota": "la libertà nasce dalla dualità interna"
+            "testo": "Uomo indigente e bisognoso",
+            "nota": "per sopravvivere cerca sicurezza, cooperazione e durata"
           },
           {
-            "testo": "legge fondamentale della coesistenza",
-            "concetto": "legge-fondamentale-della-coesistenza"
+            "testo": "Libertà dalla dualità interna",
+            "nota": "finito/infinito, anima/corpo: la scelta presuppone la libertà",
+            "concetto": "liberta"
           },
           {
-            "testo": "teoria dello specchio",
-            "concetto": "teoria-dello-specchio",
-            "nota": "parità ontologica; l'altro è fine, non mezzo"
+            "testo": "Legge fondamentale della coesistenza",
+            "nota": "accordare il proprio arbitrio con la libertà di ogni altro",
+            "concetto": "legge-fondamentale-della-coesistenza",
+            "figli": [
+              {
+                "testo": "Teoria dello specchio",
+                "nota": "io mi specchio nell'altro e l'altro in me: parità ontologica",
+                "concetto": "teoria-dello-specchio"
+              },
+              {
+                "testo": "Immanuel Kant",
+                "nota": "richiamato da Cotta: il prossimo è fine e mai mezzo",
+                "concetto": "kant"
+              }
+            ]
           },
           {
-            "testo": "6 forme, 4 parametri",
+            "testo": "Con-esserci (Mitdasein)",
+            "nota": "intersoggettività: a ogni mio diritto corrisponde un dovere",
+            "concetto": "con-esserci"
+          },
+          {
+            "testo": "Forme coesistenziali",
+            "nota": "sei forme in due branche: escludenti e includenti",
             "concetto": "forme-coesistenziali",
-            "nota": "ambito, costitutivo, movimento, regolativo"
+            "figli": [
+              {
+                "testo": "Quattro parametri",
+                "nota": "ambito, principio costitutivo, movimento, principio regolativo"
+              },
+              {
+                "testo": "Egotismo (relazione estetica)",
+                "nota": "forma ulteriore: più esistenza che coesistenza, senza parità",
+                "concetto": "egotismo"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Integrativo-escludenti (chiuse)",
+        "nota": "alta integrazione interna, ma escludono chi non vi partecipa",
         "concetto": "forme-integrativo-escludenti",
         "figli": [
           {
             "testo": "Amicizia",
+            "nota": "comprensione-integrazione fra due persone",
             "concetto": "amicizia",
             "figli": [
               {
-                "testo": "io-tu · simpatia · centripeta · lealtà"
+                "testo": "Ambito: dualità io-tu",
+                "nota": "non esiste «amicizia di gruppo»"
+              },
+              {
+                "testo": "Simpatia",
+                "nota": "principio costitutivo: il «con-sentire»",
+                "concetto": "simpatia"
+              },
+              {
+                "testo": "Movimento centripeto",
+                "nota": "il «terzo» è un estraneo disturbante"
+              },
+              {
+                "testo": "Lealtà",
+                "nota": "principio regolativo: gli amici devono potersi fidare"
+              },
+              {
+                "testo": "Limite: chiusa e temporanea",
+                "nota": "finisce al più con la morte di uno dei due"
               }
             ]
           },
           {
             "testo": "Politica",
+            "nota": "rapporti associativi organizzati: «amicizia in grande»",
             "concetto": "politica",
             "figli": [
               {
-                "testo": "io-noi · bene comune · solidarietà"
+                "testo": "Zôon politikón",
+                "nota": "Aristotele: l'uomo è un animale politico",
+                "concetto": "zoon-politikon"
               },
               {
-                "testo": "ambivalenza amicizia-inimicizia",
+                "testo": "Identità sovraindividuale",
+                "nota": "ambito: il «noi», per origine o per idee",
+                "concetto": "identita-sovraindividuale"
+              },
+              {
+                "testo": "Bene comune",
+                "nota": "principio costitutivo; il potere è solo uno strumento",
+                "concetto": "bene-comune"
+              },
+              {
+                "testo": "Movimento centripeto-aggregativo",
+                "nota": "perde intensità, guadagna estensione, resta chiuso"
+              },
+              {
+                "testo": "Solidarietà",
+                "nota": "principio regolativo: resta anche se un membro muore o parte",
+                "concetto": "solidarieta-sociale"
+              },
+              {
+                "testo": "Simbolo e mito",
+                "nota": "segnali dell'unità solidale: madrepatria, Re Sole",
+                "concetto": "simbolo-e-mito"
+              },
+              {
+                "testo": "Ambivalenza amicizia-inimicizia",
+                "nota": "pacifica all'interno, separa all'esterno: non sembra superabile",
                 "concetto": "ambivalenza-della-politica",
-                "nota": "Impero e guerra non la superano"
+                "figli": [
+                  {
+                    "testo": "Homo homini lupus",
+                    "nota": "verso gli stranieri; homo homini Deus verso i concittadini",
+                    "concetto": "homo-homini-lupus"
+                  },
+                  {
+                    "testo": "Cosmopoli (Impero universale)",
+                    "nota": "nata da conquista, decade all'acme: non elimina l'inimicizia",
+                    "concetto": "cosmopoli"
+                  },
+                  {
+                    "testo": "Guerra",
+                    "nota": "legata alla politica in modo strutturale",
+                    "concetto": "guerra"
+                  },
+                  {
+                    "testo": "Carl von Clausewitz",
+                    "nota": "la guerra è seguito della politica con altri mezzi",
+                    "concetto": "carl-von-clausewitz"
+                  },
+                  {
+                    "testo": "Alleanze e teoria dei giochi",
+                    "nota": "mezzi inadeguati: presuppongono il nemico"
+                  }
+                ]
               }
             ]
           },
           {
             "testo": "Famiglia",
+            "nota": "forma doppiamente complessa, fondata sull'amore",
             "concetto": "famiglia",
             "figli": [
               {
-                "testo": "doppia bidimensionalità · amore · fedeltà e cura"
+                "testo": "Doppia bidimensionalità",
+                "nota": "biologico/spirituale; orizzontale (coniugi) e verticale (figli)"
+              },
+              {
+                "testo": "Ambito strettamente personale",
+                "nota": "dualità marito-moglie e pluralità genitori-figli"
+              },
+              {
+                "testo": "Amore interpersonale aggregativo",
+                "nota": "principio costitutivo: rende «uno e altro» complementari"
+              },
+              {
+                "testo": "Centripeta ma non assoluta",
+                "nota": "parentele e matrimoni superano i confini politici"
+              },
+              {
+                "testo": "Fedeltà e cure reciproche",
+                "nota": "principio regolativo: «fedeltà nell'aver cura»"
+              },
+              {
+                "testo": "Società naturale",
+                "nota": "nasce con l'homo sapiens, non per ordine di un'autorità",
+                "concetto": "societa-naturale"
               }
             ]
           }
@@ -1107,41 +1302,113 @@
       },
       {
         "testo": "Integrativo-includenti (aperte)",
+        "nota": "rapporti non con certe persone ma con chiunque",
         "concetto": "forme-integrativo-includenti",
         "figli": [
           {
             "testo": "Gioco",
+            "nota": "forma antichissima, aperta a chi sceglie di giocare",
             "concetto": "gioco",
             "figli": [
               {
-                "testo": "libera scelta · regole · correttezza"
+                "testo": "Ambito: libera scelta",
+                "nota": "comune interesse a giocare: nessuno è obbligato"
               },
               {
-                "testo": "limiti: solo giocatori, asimmetria"
+                "testo": "Regole e parità iniziale",
+                "nota": "principio costitutivo: distinguono il pugilato dalla rissa"
+              },
+              {
+                "testo": "Movimento centrifugo-diffusivo",
+                "nota": "include chiunque aderisca"
+              },
+              {
+                "testo": "Correttezza",
+                "nota": "principio regolativo: rispetto della persona dell'avversario"
+              },
+              {
+                "testo": "Limiti: solo giocatori, asimmetria",
+                "nota": "mira alla vittoria di una parte: è «disgiuntivo»"
               }
             ]
           },
           {
             "testo": "Diritto",
+            "nota": "coesistenza secondo il diritto: relazione aperta",
             "concetto": "rapporto-giuridico",
             "figli": [
               {
-                "testo": "universalità · regola · legalità"
+                "testo": "Non è sottosistema della politica",
+                "nota": "tesi che Cotta ritiene errata"
               },
               {
-                "testo": "non è sottosistema della politica"
+                "testo": "Ordinamento giuridico: non lo esaurisce",
+                "nota": "i rapporti giuridici travalicano gli enti politici",
+                "concetto": "ordinamento-giuridico"
+              },
+              {
+                "testo": "Ambito: universalità",
+                "nota": "vale con chiunque, senza discriminazioni",
+                "concetto": "universalizzabilita"
+              },
+              {
+                "testo": "La regola",
+                "nota": "principio costitutivo: elimina l'incertezza del rapporto io-altro"
+              },
+              {
+                "testo": "Movimento diffusivo-includente",
+                "nota": "contraenti sostituibili; diritto romano, islamico, common law"
+              },
+              {
+                "testo": "Principio di legalità",
+                "nota": "principio regolativo: rispettare la regola basta",
+                "concetto": "principio-di-legalita"
+              },
+              {
+                "testo": "Sanzione: il diritto è «armato»",
+                "nota": "pena per chi non si comporta come l'altro è tenuto a fare",
+                "concetto": "sanzione"
+              },
+              {
+                "testo": "Significato pacifico",
+                "nota": "lo distingue dalla politica; protegge sempre la parità"
               }
             ]
           },
           {
             "testo": "Carità",
+            "nota": "rapporto ternario: Io, Tu e Dio (o l'Umanità)",
             "concetto": "carita",
             "figli": [
               {
-                "testo": "ternaria · Tutto comprendente · accettazione"
+                "testo": "Ambito: universalità",
+                "nota": "il prossimo come se stessi"
               },
               {
-                "testo": "non reciproca, disarmante"
+                "testo": "Il Tutto comprendente",
+                "nota": "principio costitutivo: un terzo media tra le diversità"
+              },
+              {
+                "testo": "Movimento diffusivo",
+                "nota": "dal soggetto a ogni uomo"
+              },
+              {
+                "testo": "Accettazione dell'altro",
+                "nota": "principio regolativo: aiutarlo come si vorrebbe essere aiutati"
+              },
+              {
+                "testo": "Filantropia",
+                "nota": "versione secolarizzata: amore per l'Uomo",
+                "concetto": "filantropia"
+              },
+              {
+                "testo": "Do ut des: assente",
+                "nota": "«do perché tu dia»: la carità non chiede nulla in cambio",
+                "concetto": "do-ut-des"
+              },
+              {
+                "testo": "Non reciproca, disarmante",
+                "nota": "il diritto è armato dalla sanzione, la carità no"
               }
             ]
           }
@@ -1149,49 +1416,113 @@
       },
       {
         "testo": "Giuridicità nelle sei forme",
+        "nota": "sistema di diritti e doveri comune a tutte le forme",
         "concetto": "giuridicita",
         "figli": [
           {
-            "testo": "subalterna e particolare",
-            "nota": "amicizia, politica, famiglia"
+            "testo": "Subalterna e particolare",
+            "nota": "amicizia, politica, famiglia: l'uomo è destinatario della regola"
           },
           {
-            "testo": "costitutiva e universale",
-            "nota": "gioco e diritto"
+            "testo": "Costitutiva e universale",
+            "nota": "gioco e diritto: senza regole la relazione non nasce"
           },
           {
-            "testo": "doverosità comune",
+            "testo": "Carità: caso atipico",
+            "nota": "forse senza vero sistema di regole: non chiede reciprocità"
+          },
+          {
+            "testo": "Doverosità",
+            "nota": "principio regolativo comune: lealtà, solidarietà, cura, legalità…",
             "concetto": "doverosita"
           }
         ]
       },
       {
         "testo": "Funzione del diritto",
+        "nota": "per Cotta: realizzare la coesistenza nella legalità universale",
         "concetto": "funzione-del-diritto",
         "figli": [
           {
-            "testo": "teorie su valori e interessi: non conclusive"
+            "testo": "Teorie su valori e interessi",
+            "nota": "non conclusive: valori e liti si curano anche in altri modi"
           },
           {
-            "testo": "riduzionismi",
+            "testo": "Riduzionismi",
+            "nota": "il diritto ridotto a strumento di scopi non suoi",
             "concetto": "riduzionismo-giuridico",
             "figli": [
               {
-                "testo": "Marx · Croce · Schmitt · Kelsen"
+                "testo": "Karl Marx",
+                "nota": "sovrastruttura dell'economia; scomparirebbe nel comunismo",
+                "concetto": "marx"
               },
               {
-                "testo": "retroterra: Hegel",
+                "testo": "Benedetto Croce",
+                "nota": "lo riduce al diritto privato empirico degli affari",
+                "concetto": "benedetto-croce"
+              },
+              {
+                "testo": "Thomas Hobbes",
+                "nota": "primo sostenitore: la norma nasce dal Sovrano",
+                "concetto": "thomas-hobbes"
+              },
+              {
+                "testo": "Carl Schmitt",
+                "nota": "lo riduce alla politica: norma fondata nella comunità politica",
+                "concetto": "carl-schmitt"
+              },
+              {
+                "testo": "Hans Kelsen",
+                "nota": "diritto come forza, finché la sanzione è efficace",
+                "concetto": "kelsen"
+              },
+              {
+                "testo": "Retroterra: Hegel",
+                "nota": "rovescia la concezione classica: il diritto dipende dallo Stato",
                 "concetto": "hegel",
-                "nota": "diritto dipendente dallo Stato"
+                "figli": [
+                  {
+                    "testo": "Eticità dello Stato",
+                    "nota": "lo Stato realizza l'eticità di un popolo autocosciente",
+                    "concetto": "eticita-dello-stato"
+                  },
+                  {
+                    "testo": "Società civile",
+                    "nota": "regno dell'individuo e dell'atomismo, superato dallo Stato",
+                    "concetto": "societa-civile"
+                  },
+                  {
+                    "testo": "Costituzione",
+                    "nota": "raccoglie l'ordinamento positivo in cui si risolve il diritto",
+                    "concetto": "costituzione"
+                  },
+                  {
+                    "testo": "Diritto internazionale",
+                    "nota": "per Hegel solo «diritto statale esterno»",
+                    "concetto": "diritto-internazionale"
+                  }
+                ]
               }
             ]
           },
           {
-            "testo": "ritorno al diritto naturale",
+            "testo": "Ritorno al diritto naturale",
+            "nota": "per vie nuove: minaccia comune, un'unica patria degli uomini",
             "concetto": "diritto-naturale"
           },
           {
-            "testo": "legalità universale secondo giustizia"
+            "testo": "Legalità universale",
+            "nota": "eguaglianza e libertà esistenziali compatibili"
+          },
+          {
+            "testo": "Giustizia",
+            "nota": "la coscienza comune la vede come ciò che trascende la legge",
+            "concetto": "giustizia"
+          },
+          {
+            "testo": "Diritto come mero strumento",
+            "nota": "origine delle leggi antigiuridiche e degli usi politici del diritto"
           }
         ]
       }

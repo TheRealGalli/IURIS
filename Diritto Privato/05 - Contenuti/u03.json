@@ -394,14 +394,14 @@
     {
       "da": "abuso-del-diritto",
       "a": "diritto-soggettivo",
-      "tipo": "contrasta",
-      "etichetta": "limita l'esercizio del"
+      "tipo": "collegato",
+      "etichetta": "è l'esercizio distorto del"
     },
     {
       "da": "diritti-assoluti",
       "a": "diritti-relativi",
       "tipo": "contrasta",
-      "etichetta": "si oppongono ai"
+      "etichetta": "si distinguono dai"
     },
     {
       "da": "soggezione",
@@ -416,10 +416,10 @@
       "etichetta": "corrisponde ai"
     },
     {
-      "da": "successione",
-      "a": "acquisto-a-titolo-derivativo",
-      "tipo": "parte-di",
-      "etichetta": "si verifica nell'"
+      "da": "acquisto-a-titolo-derivativo",
+      "a": "successione",
+      "tipo": "causa",
+      "etichetta": "dà luogo alla"
     },
     {
       "da": "acquisto-a-titolo-originario",
@@ -431,13 +431,61 @@
       "da": "aspettativa",
       "a": "fattispecie",
       "tipo": "collegato",
-      "etichetta": "effetto anticipato di una"
+      "etichetta": "è un effetto anticipato della"
     },
     {
       "da": "interesse-legittimo",
-      "a": "danno-patrimoniale",
-      "tipo": "collegato",
-      "etichetta": "la lesione dà diritto al risarcimento del"
+      "a": "danno-ingiusto",
+      "tipo": "causa",
+      "etichetta": "se leso, può dar luogo a un"
+    },
+    {
+      "da": "interesse-legittimo",
+      "a": "diritto-soggettivo",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "onere",
+      "a": "obbligo",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "diritti-reali",
+      "a": "diritti-assoluti",
+      "tipo": "parte-di",
+      "etichetta": "sono una specie di"
+    },
+    {
+      "da": "diritti-della-personalita",
+      "a": "diritti-assoluti",
+      "tipo": "parte-di",
+      "etichetta": "sono una specie di"
+    },
+    {
+      "da": "atti-emulativi",
+      "a": "abuso-del-diritto",
+      "tipo": "esempio-di",
+      "etichetta": "sono un caso di"
+    },
+    {
+      "da": "possesso",
+      "a": "situazioni-di-fatto",
+      "tipo": "esempio-di",
+      "etichetta": "è la figura principale delle"
+    },
+    {
+      "da": "detenzione",
+      "a": "situazioni-di-fatto",
+      "tipo": "esempio-di",
+      "etichetta": "è una delle"
+    },
+    {
+      "da": "potesta",
+      "a": "diritti-indisponibili",
+      "tipo": "esempio-di",
+      "etichetta": "rientra tra i"
     }
   ],
   "eventi": [
@@ -1389,10 +1437,16 @@
     "figli": [
       {
         "testo": "Il rapporto",
+        "nota": "relazione tra due soggetti regolata dal diritto oggettivo",
         "concetto": "rapporto-giuridico",
         "figli": [
           {
-            "testo": "Parti e terzi"
+            "testo": "Soggetto attivo e passivo",
+            "nota": "al potere dell'uno corrisponde il dovere dell'altro"
+          },
+          {
+            "testo": "Parti e terzi",
+            "nota": "in linea di principio il rapporto non tocca i terzi"
           }
         ]
       },
@@ -1401,27 +1455,95 @@
         "figli": [
           {
             "testo": "Diritto soggettivo",
-            "concetto": "diritto-soggettivo"
+            "nota": "potere di agire per un proprio interesse, protetto dall'ordinamento",
+            "concetto": "diritto-soggettivo",
+            "figli": [
+              {
+                "testo": "Facoltà",
+                "nota": "singola manifestazione del diritto, senza autonomia",
+                "concetto": "facolta"
+              },
+              {
+                "testo": "Esercizio e realizzazione",
+                "nota": "realizzazione spontanea o coattiva (art. 2910 c.c.)"
+              },
+              {
+                "testo": "Abuso del diritto",
+                "nota": "poteri usati per scopi estranei all'interesse protetto; nessun divieto generale",
+                "concetto": "abuso-del-diritto",
+                "figli": [
+                  {
+                    "testo": "Atti emulativi",
+                    "nota": "solo per nuocere o molestare (art. 833 c.c.)",
+                    "concetto": "atti-emulativi"
+                  },
+                  {
+                    "testo": "Immissioni",
+                    "nota": "disciplina dell'art. 844 c.c.",
+                    "concetto": "immissioni"
+                  },
+                  {
+                    "testo": "Correttezza",
+                    "nota": "dovere di debitore e creditore (art. 1175 c.c.)"
+                  }
+                ]
+              }
+            ]
           },
           {
             "testo": "Potestà",
+            "nota": "potere-dovere per un interesse altrui (genitori, tutore)",
             "concetto": "potesta"
           },
           {
-            "testo": "Facoltà",
-            "concetto": "facolta"
-          },
-          {
             "testo": "Aspettativa",
+            "nota": "attesa tutelata: effetto anticipato della fattispecie in corso",
             "concetto": "aspettativa"
           },
           {
             "testo": "Status",
+            "nota": "qualità legata alla posizione nella collettività: cittadino, figlio",
             "concetto": "status"
+          }
+        ]
+      },
+      {
+        "testo": "Interesse legittimo",
+        "nota": "pretesa che la P.A. eserciti il potere secondo la legge",
+        "concetto": "interesse-legittimo",
+        "figli": [
+          {
+            "testo": "Vizi di legittimità",
+            "nota": "incompetenza, violazione di legge, eccesso di potere"
           },
           {
-            "testo": "Interesse legittimo",
-            "concetto": "interesse-legittimo"
+            "testo": "Giudice amministrativo",
+            "nota": "TAR in primo grado, Consiglio di Stato in appello"
+          },
+          {
+            "testo": "Risarcibilità",
+            "nota": "ammessa da Cass. S.U. 500/1999; oggi art. 30 c.p.a."
+          }
+        ]
+      },
+      {
+        "testo": "Situazioni di fatto",
+        "nota": "protette in via provvisoria, anche senza un diritto",
+        "concetto": "situazioni-di-fatto",
+        "figli": [
+          {
+            "testo": "Possesso",
+            "nota": "potere di fatto come quello del proprietario",
+            "concetto": "possesso"
+          },
+          {
+            "testo": "Detenzione",
+            "nota": "potere di fatto riconoscendo il diritto altrui",
+            "concetto": "detenzione"
+          },
+          {
+            "testo": "Altre situazioni di fatto",
+            "nota": "società di fatto, preuso del marchio, convivenza di fatto"
           }
         ]
       },
@@ -1429,18 +1551,40 @@
         "testo": "Categorie di diritti",
         "figli": [
           {
-            "testo": "Assoluti",
-            "nota": "reali, della personalità",
-            "concetto": "diritti-assoluti"
+            "testo": "Diritti assoluti",
+            "nota": "valgono verso tutti (erga omnes): dovere generico di astensione",
+            "concetto": "diritti-assoluti",
+            "figli": [
+              {
+                "testo": "Diritti reali",
+                "nota": "potere diretto sulla cosa, come la proprietà",
+                "concetto": "diritti-reali"
+              },
+              {
+                "testo": "Diritti della personalità",
+                "nota": "integrità fisica, nome, immagine",
+                "concetto": "diritti-della-personalita"
+              }
+            ]
           },
           {
-            "testo": "Relativi",
-            "nota": "di credito",
+            "testo": "Diritti relativi",
+            "nota": "diritti di credito verso persone determinate",
             "concetto": "diritti-relativi"
           },
           {
-            "testo": "Potestativi",
+            "testo": "Diritti potestativi",
+            "nota": "modificare la sfera altrui, es. chiedere la divisione",
             "concetto": "diritto-potestativo"
+          },
+          {
+            "testo": "Diritti personali di godimento",
+            "nota": "natura mista: locazione, comodato"
+          },
+          {
+            "testo": "Diritti indisponibili",
+            "nota": "non trasferibili né rinunciabili: potestà, diritti familiari",
+            "concetto": "diritti-indisponibili"
           }
         ]
       },
@@ -1448,19 +1592,22 @@
         "testo": "Situazioni passive",
         "figli": [
           {
-            "testo": "Dovere di astensione"
+            "testo": "Dovere di astensione",
+            "nota": "grava su tutti di fronte al diritto assoluto"
           },
           {
             "testo": "Obbligo",
+            "nota": "eseguire la prestazione dovuta al creditore",
             "concetto": "obbligo"
           },
           {
             "testo": "Soggezione",
+            "nota": "subire l'effetto del diritto potestativo altrui",
             "concetto": "soggezione"
           },
           {
             "testo": "Onere",
-            "nota": "nel proprio interesse",
+            "nota": "nel proprio interesse, senza sanzione (es. art. 1495 c.c.)",
             "concetto": "onere"
           }
         ]
@@ -1470,19 +1617,32 @@
         "figli": [
           {
             "testo": "Acquisto originario",
+            "nota": "nessuno trasmette il diritto: occupazione, usucapione",
             "concetto": "acquisto-a-titolo-originario"
           },
           {
             "testo": "Acquisto derivativo",
-            "concetto": "acquisto-a-titolo-derivativo"
+            "nota": "il diritto passa da un titolare all'altro: nemo plus iuris",
+            "concetto": "acquisto-a-titolo-derivativo",
+            "figli": [
+              {
+                "testo": "Derivativo-traslativo",
+                "nota": "passa lo stesso diritto (proprietà venduta)"
+              },
+              {
+                "testo": "Derivativo-costitutivo",
+                "nota": "nasce un diritto diverso e minore (usufrutto)"
+              }
+            ]
           },
           {
             "testo": "Successione",
-            "nota": "universale o particolare",
+            "nota": "universale (erede) o particolare (legatario, compratore)",
             "concetto": "successione"
           },
           {
-            "testo": "Estinzione"
+            "testo": "Estinzione",
+            "nota": "il diritto viene meno senza passare ad altri"
           }
         ]
       }

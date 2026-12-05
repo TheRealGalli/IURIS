@@ -601,37 +601,37 @@
       "da": "numerus-clausus",
       "a": "diritti-reali",
       "tipo": "collegato",
-      "etichetta": "limita i"
+      "etichetta": "riserva alla legge i"
     },
     {
       "da": "funzione-sociale",
       "a": "proprieta",
-      "tipo": "contrasta",
+      "tipo": "influenza",
       "etichetta": "giustifica i limiti della"
     },
     {
       "da": "espropriazione-per-pubblica-utilita",
       "a": "proprieta",
       "tipo": "contrasta",
-      "etichetta": "sottrae la"
+      "etichetta": "sottrae coattivamente la"
     },
     {
       "da": "immissioni",
       "a": "proprieta",
-      "tipo": "contrasta",
-      "etichetta": "limitano la"
+      "tipo": "influenza",
+      "etichetta": "se tollerabili, limitano la"
     },
     {
       "da": "atti-emulativi",
       "a": "proprieta",
       "tipo": "contrasta",
-      "etichetta": "limitano la"
+      "etichetta": "sono vietati al titolare della"
     },
     {
       "da": "accessione-invertita",
       "a": "accessione",
       "tipo": "contrasta",
-      "etichetta": "rovescia l'"
+      "etichetta": "rovescia la regola dell'"
     },
     {
       "da": "occupazione",
@@ -654,13 +654,13 @@
     {
       "da": "azione-di-rivendicazione",
       "a": "azioni-petitorie",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è la principale delle"
     },
     {
       "da": "azione-negatoria",
       "a": "azioni-petitorie",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è una delle"
     },
     {
@@ -690,20 +690,20 @@
     {
       "da": "proprieta-fondiaria",
       "a": "proprieta",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è uno statuto della"
     },
     {
       "da": "distanze-legali",
       "a": "proprieta",
-      "tipo": "contrasta",
+      "tipo": "influenza",
       "etichetta": "limitano la"
     },
     {
       "da": "immissioni",
       "a": "diritto-alla-salute",
       "tipo": "collegato",
-      "etichetta": "trovano un limite invalicabile nel"
+      "etichetta": "non possono ledere il"
     },
     {
       "da": "espropriazione-per-pubblica-utilita",
@@ -750,13 +750,13 @@
     {
       "da": "regolamento-di-confini",
       "a": "azioni-petitorie",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è una delle"
     },
     {
       "da": "apposizione-di-termini",
       "a": "azioni-petitorie",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è una delle"
     },
     {
@@ -794,6 +794,120 @@
       "a": "onere-reale",
       "tipo": "collegato",
       "etichetta": "vale anche per l'"
+    },
+    {
+      "da": "diritti-reali-di-godimento",
+      "a": "diritti-reali",
+      "tipo": "parte-di",
+      "etichetta": "sono una categoria dei"
+    },
+    {
+      "da": "diritti-reali-di-garanzia",
+      "a": "diritti-reali",
+      "tipo": "parte-di",
+      "etichetta": "sono una categoria dei"
+    },
+    {
+      "da": "invenzione",
+      "a": "modi-di-acquisto-della-proprieta",
+      "tipo": "esempio-di",
+      "etichetta": "è uno dei"
+    },
+    {
+      "da": "unione-e-commistione",
+      "a": "modi-di-acquisto-della-proprieta",
+      "tipo": "esempio-di",
+      "etichetta": "è uno dei"
+    },
+    {
+      "da": "occupazione",
+      "a": "acquisto-a-titolo-originario",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "invenzione",
+      "a": "acquisto-a-titolo-originario",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "unione-e-commistione",
+      "a": "acquisto-a-titolo-originario",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "espropriazione-per-pubblica-utilita",
+      "a": "acquisto-a-titolo-derivativo",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "acquisto-a-titolo-originario",
+      "a": "acquisto-a-titolo-derivativo",
+      "tipo": "contrasta",
+      "etichetta": "si contrappone all'"
+    },
+    {
+      "da": "tesoro",
+      "a": "invenzione",
+      "tipo": "contrasta",
+      "etichetta": "spetta subito, a differenza dell'"
+    },
+    {
+      "da": "specificazione",
+      "a": "unione-e-commistione",
+      "tipo": "contrasta",
+      "etichetta": "crea una cosa nuova, non come l'"
+    },
+    {
+      "da": "azioni-petitorie",
+      "a": "azioni-possessorie",
+      "tipo": "contrasta",
+      "etichetta": "si distinguono dalle"
+    },
+    {
+      "da": "azione-negatoria",
+      "a": "azione-confessoria",
+      "tipo": "contrasta",
+      "etichetta": "è il rovescio dell'"
+    },
+    {
+      "da": "azione-negatoria",
+      "a": "immissioni",
+      "tipo": "collegato",
+      "etichetta": "si usa contro le materiali"
+    },
+    {
+      "da": "usucapione",
+      "a": "azione-di-rivendicazione",
+      "tipo": "collegato",
+      "etichetta": "alleggerisce la prova nell'"
+    },
+    {
+      "da": "atti-emulativi",
+      "a": "abuso-del-diritto",
+      "tipo": "esempio-di",
+      "etichetta": "sono un caso di"
+    },
+    {
+      "da": "luci-e-vedute",
+      "a": "servitu-apparenti",
+      "tipo": "evolve-in",
+      "etichetta": "se irregolari, usucapite come"
+    },
+    {
+      "da": "superficie",
+      "a": "accessione",
+      "tipo": "contrasta",
+      "etichetta": "deroga alla regola dell'"
+    },
+    {
+      "da": "proprieta-fondiaria",
+      "a": "superficie",
+      "tipo": "collegato",
+      "etichetta": "è limitata in verticale dalla"
     }
   ],
   "eventi": [
@@ -2971,105 +3085,336 @@
     "figli": [
       {
         "testo": "Diritti reali",
+        "nota": "iura in re: potere immediato su una cosa determinata, verso tutti",
         "concetto": "diritti-reali",
         "figli": [
           {
             "testo": "Caratteri",
-            "nota": "immediatezza, assolutezza, inerenza"
+            "nota": "immediatezza, assolutezza, inerenza (sequela); tipicità"
           },
           {
             "testo": "Numero chiuso",
+            "nota": "solo quelli previsti dalla legge: tutela dei terzi",
             "concetto": "numerus-clausus"
           },
           {
-            "testo": "Su cosa altrui",
-            "nota": "godimento e garanzia"
+            "testo": "Diritti reali di godimento",
+            "nota": "superficie, enfiteusi, usufrutto, uso, abitazione, servitù",
+            "concetto": "diritti-reali-di-godimento"
+          },
+          {
+            "testo": "Diritti reali di garanzia",
+            "nota": "pegno e ipoteca: prelazione sul ricavato della vendita",
+            "concetto": "diritti-reali-di-garanzia"
           },
           {
             "testo": "Figure vicine",
-            "nota": "obbligazioni propter rem, oneri reali",
-            "concetto": "obbligazione-propter-rem"
+            "figli": [
+              {
+                "testo": "Obbligazione propter rem",
+                "nota": "debitore è chi è titolare di un diritto sul bene",
+                "concetto": "obbligazione-propter-rem"
+              },
+              {
+                "testo": "Onere reale",
+                "nota": "prestazioni periodiche garantite dall'immobile: contributi di bonifica",
+                "concetto": "onere-reale"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "La proprietà",
+        "nota": "art. 832: godere e disporre in modo pieno ed esclusivo, nei limiti di legge",
         "concetto": "proprieta",
         "figli": [
           {
-            "testo": "Godere e disporre",
-            "nota": "art. 832 c.c."
+            "testo": "Godimento e disposizione",
+            "nota": "usare e trarre frutti / cedere o costituire diritti altrui"
           },
           {
-            "testo": "Funzione sociale",
-            "concetto": "funzione-sociale"
+            "testo": "Pienezza ed esclusività",
+            "nota": "ius utendi et abutendi; ius excludendi alios"
+          },
+          {
+            "testo": "Imprescrittibile, perpetua, elastica",
+            "nota": "non si perde per non uso; si riespande quando cessa il peso"
+          },
+          {
+            "testo": "Proprietà nella Costituzione",
+            "nota": "tra i rapporti economici (artt. 42–44 Cost.), non più inviolabile",
+            "figli": [
+              {
+                "testo": "Funzione sociale",
+                "nota": "art. 42, comma 2: la legge conforma acquisto, godimento e limiti",
+                "concetto": "funzione-sociale"
+              },
+              {
+                "testo": "Riserva di imprese (art. 43)",
+                "nota": "servizi essenziali, energia, monopoli: ENEL nel 1962"
+              },
+              {
+                "testo": "Proprietà terriera (art. 44)",
+                "nota": "obblighi, limiti di estensione, bonifica del latifondo"
+              }
+            ]
           },
           {
             "testo": "Espropriazione",
-            "concetto": "espropriazione-per-pubblica-utilita"
+            "nota": "interesse generale, legge e indennizzo (art. 42, comma 3, Cost.)",
+            "concetto": "espropriazione-per-pubblica-utilita",
+            "figli": [
+              {
+                "testo": "Traslativa e larvata",
+                "nota": "trasferimento del bene / vincoli che lo svuotano di contenuto"
+              },
+              {
+                "testo": "Norme conformative ed espropriative",
+                "nota": "categorie di beni, senza indennizzo / singoli beni, con indennizzo"
+              },
+              {
+                "testo": "Indennità",
+                "nota": "serio ristoro, di regola il valore venale: C. cost. 348/2007, 181/2011"
+              },
+              {
+                "testo": "Acquisizione sanante",
+                "nota": "art. 42-bis d.P.R. 327/2001: sostituisce l'occupazione acquisitiva"
+              }
+            ]
+          },
+          {
+            "testo": "Beni culturali",
+            "nota": "d.lgs. 42/2004: limiti conformativi, prelazione dello Stato"
+          },
+          {
+            "testo": "Perdita della proprietà",
+            "nota": "trasferimento, acquisto originario altrui, esproprio, rinuncia, perimento"
           }
         ]
       },
       {
-        "testo": "Vicinato",
+        "testo": "Proprietà edilizia e fondiaria",
+        "figli": [
+          {
+            "testo": "Titoli edilizi",
+            "nota": "d.P.R. 380/2001: ogni trasformazione richiede un titolo",
+            "figli": [
+              {
+                "testo": "Permesso di costruire",
+                "nota": "nuove costruzioni; si paga il contributo di costruzione"
+              },
+              {
+                "testo": "SCIA",
+                "nota": "lavori subito con asseverazione; il Comune controlla dopo"
+              },
+              {
+                "testo": "CILA",
+                "nota": "comunicazione asseverata: manutenzione straordinaria non strutturale"
+              },
+              {
+                "testo": "Edilizia libera",
+                "nota": "manutenzione ordinaria: nessun titolo"
+              }
+            ]
+          },
+          {
+            "testo": "Abusivismo: effetti civili",
+            "nota": "nulli gli atti senza titolo dichiarato (art. 46 d.P.R. 380/2001)"
+          },
+          {
+            "testo": "Pianificazione urbanistica",
+            "nota": "l. 1150/1942: PRG, piani attuativi, convenzione di lottizzazione"
+          },
+          {
+            "testo": "Proprietà fondiaria",
+            "nota": "si estende a sottosuolo e spazio nei limiti dell'interesse",
+            "concetto": "proprieta-fondiaria",
+            "figli": [
+              {
+                "testo": "In senso verticale",
+                "nota": "art. 840: non si può opporre ad attività che non ha interesse a escludere"
+              },
+              {
+                "testo": "In senso orizzontale",
+                "nota": "art. 841: può chiudere il fondo; accessi per caccia e riparazioni"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Rapporti di vicinato",
+        "nota": "regole che conformano la proprietà immobiliare",
         "figli": [
           {
             "testo": "Atti emulativi",
+            "nota": "art. 833: atti col solo scopo di nuocere; serve un'azione",
             "concetto": "atti-emulativi"
           },
           {
             "testo": "Immissioni",
-            "concetto": "immissioni"
+            "nota": "art. 844: lecite entro la normale tollerabilità",
+            "concetto": "immissioni",
+            "figli": [
+              {
+                "testo": "Immissioni materiali",
+                "nota": "sempre vietate: azione negatoria (art. 949)"
+              },
+              {
+                "testo": "Immissioni immateriali",
+                "nota": "fumo, rumori: oltre la soglia cessazione o indennizzo"
+              }
+            ]
           },
           {
-            "testo": "Distanze",
+            "testo": "Distanze legali",
+            "nota": "art. 873: almeno tre metri; prevenzione; riduzione in pristino",
             "concetto": "distanze-legali"
           },
           {
+            "testo": "Muri al confine",
+            "nota": "comunione forzosa: il vicino diventa comproprietario (art. 874)",
+            "concetto": "comunione-forzosa"
+          },
+          {
+            "testo": "Pozzi, opere pericolose, alberi",
+            "nota": "pozzi a 2 m, tubi a 1 m; rami e radici sporgenti (art. 896)"
+          },
+          {
             "testo": "Luci e vedute",
-            "concetto": "luci-e-vedute"
+            "nota": "artt. 900 ss. c.c.: aperture verso il fondo del vicino",
+            "concetto": "luci-e-vedute",
+            "figli": [
+              {
+                "testo": "Luci",
+                "nota": "luce e aria senza affaccio; grata fissa e altezze (art. 901)"
+              },
+              {
+                "testo": "Vedute",
+                "nota": "affaccio; 1,5 m dirette, 75 cm laterali e oblique"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Modi di acquisto",
+        "nota": "art. 922 c.c.: elenco dei fatti e atti di acquisto",
         "concetto": "modi-di-acquisto-della-proprieta",
         "figli": [
           {
+            "testo": "Originario e derivativo",
+            "figli": [
+              {
+                "testo": "Acquisto a titolo originario",
+                "nota": "nasce un diritto nuovo: basta provare il fatto d'acquisto",
+                "concetto": "acquisto-a-titolo-originario"
+              },
+              {
+                "testo": "Acquisto a titolo derivativo",
+                "nota": "si succede nel diritto altrui, con i suoi vizi",
+                "concetto": "acquisto-a-titolo-derivativo"
+              }
+            ]
+          },
+          {
             "testo": "Occupazione",
+            "nota": "presa di possesso di mobili di nessuno o abbandonati",
             "concetto": "occupazione"
           },
           {
-            "testo": "Invenzione e tesoro",
-            "concetto": "invenzione"
+            "testo": "Ritrovamento",
+            "figli": [
+              {
+                "testo": "Invenzione",
+                "nota": "cosa smarrita: al sindaco; al ritrovatore dopo un anno",
+                "concetto": "invenzione"
+              },
+              {
+                "testo": "Tesoro",
+                "nota": "al proprietario del fondo; metà al ritrovatore casuale (art. 932)",
+                "concetto": "tesoro"
+              },
+              {
+                "testo": "Bene culturale ritrovato",
+                "nota": "allo Stato; premio fino a un quarto del valore"
+              }
+            ]
           },
           {
             "testo": "Accessione",
-            "concetto": "accessione"
+            "nota": "il proprietario della cosa principale acquista ciò che vi si unisce",
+            "concetto": "accessione",
+            "figli": [
+              {
+                "testo": "Mobile a immobile",
+                "nota": "superficies solo cedit (art. 934); artt. 935–937"
+              },
+              {
+                "testo": "Accessione invertita",
+                "nota": "art. 938: sconfino in buona fede, si paga il doppio",
+                "concetto": "accessione-invertita"
+              },
+              {
+                "testo": "Immobile a immobile",
+                "nota": "alluvione e avulsione; isole e alveo vanno al demanio"
+              },
+              {
+                "testo": "Unione e commistione",
+                "nota": "mobili uniti senza cosa nuova: comunione (art. 939)",
+                "concetto": "unione-e-commistione"
+              }
+            ]
           },
           {
             "testo": "Specificazione",
+            "nota": "cosa nuova con materia altrui: va a chi l'ha fatta (art. 940)",
             "concetto": "specificazione"
           }
         ]
       },
       {
-        "testo": "Azioni",
+        "testo": "Azioni petitorie",
+        "nota": "difendono il diritto, reali e imprescrittibili",
         "concetto": "azioni-petitorie",
         "figli": [
           {
             "testo": "Rivendicazione",
-            "concetto": "azione-di-rivendicazione"
+            "nota": "art. 948: il proprietario non possessore chiede la restituzione",
+            "concetto": "azione-di-rivendicazione",
+            "figli": [
+              {
+                "testo": "Probatio diabolica",
+                "nota": "prova del diritto: alleggerita da art. 1153 e usucapione"
+              },
+              {
+                "testo": "Restituzione e mero accertamento",
+                "nota": "azione personale da un rapporto / dichiarazione della proprietà"
+              }
+            ]
           },
           {
             "testo": "Negatoria",
+            "nota": "art. 949: accerta che il bene è libero da diritti altrui",
             "concetto": "azione-negatoria"
           },
           {
-            "testo": "Confini e termini",
+            "testo": "Regolamento di confini",
+            "nota": "art. 950: confine incerto; ogni prova, infine il catasto",
             "concetto": "regolamento-di-confini"
+          },
+          {
+            "testo": "Apposizione di termini",
+            "nota": "art. 951: confine certo, segni mancanti; spese comuni",
+            "concetto": "apposizione-di-termini"
           }
         ]
+      },
+      {
+        "testo": "Azioni possessorie",
+        "nota": "da distinguere: tutelano il possesso, non il diritto",
+        "concetto": "azioni-possessorie"
       }
     ]
   }

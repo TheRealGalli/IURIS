@@ -668,8 +668,8 @@
     {
       "da": "amministrazione-di-sostegno",
       "a": "interdizione-giudiziale",
-      "tipo": "supera",
-      "etichetta": "è preferita all'"
+      "tipo": "contrasta",
+      "etichetta": "è più flessibile dell'"
     },
     {
       "da": "incapacita-naturale",
@@ -684,16 +684,16 @@
       "etichetta": "dispone l'"
     },
     {
-      "da": "tutela",
-      "a": "interdizione-giudiziale",
-      "tipo": "collegato",
-      "etichetta": "segue all'"
+      "da": "interdizione-giudiziale",
+      "a": "tutela",
+      "tipo": "causa",
+      "etichetta": "comporta la"
     },
     {
-      "da": "morte-presunta",
-      "a": "assenza",
-      "tipo": "collegato",
-      "etichetta": "segue di regola all'"
+      "da": "assenza",
+      "a": "morte-presunta",
+      "tipo": "evolve-in",
+      "etichetta": "può sfociare nella"
     },
     {
       "da": "affinita",
@@ -741,19 +741,19 @@
       "da": "inabilitazione",
       "a": "interdizione-giudiziale",
       "tipo": "contrasta",
-      "etichetta": "si applica quando l'infermità non giustifica l'"
+      "etichetta": "è una misura più lieve dell'"
     },
     {
       "da": "emancipazione",
       "a": "inabilitazione",
       "tipo": "collegato",
-      "etichetta": "dà la stessa capacità limitata dell'"
+      "etichetta": "equivale, per capacità, all'"
     },
     {
       "da": "emancipazione",
       "a": "giudice-tutelare",
       "tipo": "collegato",
-      "etichetta": "richiede per gli atti più gravi l'autorizzazione del"
+      "etichetta": "richiede l'autorizzazione del"
     },
     {
       "da": "incapacita-naturale",
@@ -764,8 +764,8 @@
     {
       "da": "minore-eta",
       "a": "domicilio",
-      "tipo": "collegato",
-      "etichetta": "comporta per legge un"
+      "tipo": "causa",
+      "etichetta": "determina per legge il"
     },
     {
       "da": "minore-eta",
@@ -776,8 +776,8 @@
     {
       "da": "residenza",
       "a": "cittadinanza",
-      "tipo": "collegato",
-      "etichetta": "protratta in Italia consente di chiedere la"
+      "tipo": "causa",
+      "etichetta": "protratta, consente di chiedere la"
     },
     {
       "da": "parentela",
@@ -789,7 +789,7 @@
       "da": "assenza",
       "a": "successione-mortis-causa",
       "tipo": "collegato",
-      "etichetta": "anticipa in via provvisoria gli effetti della"
+      "etichetta": "anticipa in via provvisoria la"
     },
     {
       "da": "morte-presunta",
@@ -807,19 +807,19 @@
       "da": "diritto-all-immagine",
       "a": "danno-non-patrimoniale",
       "tipo": "causa",
-      "etichetta": "se leso dà diritto al risarcimento del"
+      "etichetta": "se leso, fa risarcire anche il"
     },
     {
       "da": "diritto-alla-riservatezza",
       "a": "diritto-all-identita-personale",
       "tipo": "contrasta",
-      "etichetta": "tutela il segreto, a differenza del"
+      "etichetta": "si distingue dal"
     },
     {
       "da": "giudice-tutelare",
       "a": "responsabilita-genitoriale",
       "tipo": "collegato",
-      "etichetta": "autorizza gli atti straordinari di chi esercita la"
+      "etichetta": "autorizza atti straordinari nella"
     },
     {
       "da": "interdizione-giudiziale",
@@ -828,16 +828,58 @@
       "etichetta": "esclude la capacità di fare"
     },
     {
-      "da": "apparenza",
-      "a": "possesso-vale-titolo",
-      "tipo": "collegato",
-      "etichetta": "trova un'applicazione nella regola"
+      "da": "possesso-vale-titolo",
+      "a": "apparenza",
+      "tipo": "esempio-di",
+      "etichetta": "è un'applicazione dell'"
     },
     {
-      "da": "cittadinanza",
-      "a": "matrimonio",
+      "da": "matrimonio",
+      "a": "cittadinanza",
+      "tipo": "causa",
+      "etichetta": "consente di chiedere la"
+    },
+    {
+      "da": "legittimazione",
+      "a": "capacita-di-agire",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "apparenza",
+      "a": "legittimazione",
       "tipo": "collegato",
-      "etichetta": "può essere chiesta dopo il"
+      "etichetta": "supplisce alla mancanza di"
+    },
+    {
+      "da": "negozio-claudicante",
+      "a": "annullabilita",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "matrimonio",
+      "a": "emancipazione",
+      "tipo": "causa",
+      "etichetta": "del minore produce l'"
+    },
+    {
+      "da": "interdizione-legale",
+      "a": "interdizione-giudiziale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "domicilio",
+      "a": "residenza",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "diritto-all-identita-personale",
+      "a": "diritti-della-personalita",
+      "tipo": "esempio-di",
+      "etichetta": "è uno dei"
     }
   ],
   "eventi": [
@@ -3394,103 +3436,237 @@
         "testo": "Capacità",
         "figli": [
           {
-            "testo": "Giuridica",
-            "nota": "dalla nascita",
-            "concetto": "capacita-giuridica"
+            "testo": "Capacità giuridica",
+            "nota": "essere titolari di diritti e doveri: dalla nascita alla morte",
+            "concetto": "capacita-giuridica",
+            "figli": [
+              {
+                "testo": "Concepito",
+                "nota": "diritti subordinati all'evento della nascita (art. 1 c.c.)",
+                "concetto": "concepito"
+              },
+              {
+                "testo": "Incapacità speciali",
+                "nota": "requisiti ulteriori: matrimonio a 16 anni, testamento a 18"
+              },
+              {
+                "testo": "Morte e commorienza",
+                "nota": "morte cerebrale; morti nello stesso incidente: stesso momento (art. 4)"
+              }
+            ]
           },
           {
-            "testo": "Concepito",
-            "concetto": "concepito"
-          },
-          {
-            "testo": "Di agire",
-            "nota": "a diciotto anni",
+            "testo": "Capacità di agire",
+            "nota": "compiere da sé atti validi: con la maggiore età (art. 2 c.c.)",
             "concetto": "capacita-di-agire"
+          },
+          {
+            "testo": "Legittimazione",
+            "nota": "idoneità a esercitare un diritto o a disporne",
+            "concetto": "legittimazione",
+            "figli": [
+              {
+                "testo": "Apparenza",
+                "nota": "tutela l'affidamento incolpevole del terzo (es. art. 1153 c.c.)",
+                "concetto": "apparenza"
+              },
+              {
+                "testo": "Legittimazione e titolarità",
+                "nota": "non sempre coincidono: il mandatario vende cose del mandante"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Protezione degli incapaci",
+        "testo": "Incapacità di agire",
         "figli": [
           {
-            "testo": "Minore",
-            "concetto": "minore-eta"
+            "testo": "Incapacità assolute",
+            "figli": [
+              {
+                "testo": "Minore età",
+                "nota": "fino a 18 anni (l. 39/1975): contratti annullabili (art. 1425)",
+                "concetto": "minore-eta",
+                "figli": [
+                  {
+                    "testo": "Negozio claudicante",
+                    "nota": "solo l'incapace può chiedere l'annullamento",
+                    "concetto": "negozio-claudicante"
+                  },
+                  {
+                    "testo": "Responsabilità genitoriale",
+                    "nota": "i genitori rappresentano il figlio e ne amministrano i beni",
+                    "concetto": "responsabilita-genitoriale"
+                  }
+                ]
+              },
+              {
+                "testo": "Interdizione giudiziale",
+                "nota": "sentenza per abituale e grave infermità di mente (art. 414)",
+                "concetto": "interdizione-giudiziale"
+              }
+            ]
           },
           {
-            "testo": "Interdizione",
-            "concetto": "interdizione-giudiziale"
-          },
-          {
-            "testo": "Inabilitazione ed emancipazione",
-            "concetto": "inabilitazione"
+            "testo": "Incapacità relative",
+            "nota": "da soli solo l'ordinaria amministrazione; per il resto il curatore",
+            "figli": [
+              {
+                "testo": "Emancipazione",
+                "nota": "di diritto col matrimonio del minore ammesso dal tribunale",
+                "concetto": "emancipazione"
+              },
+              {
+                "testo": "Inabilitazione",
+                "nota": "infermità meno grave, prodigalità, abuso di alcol o droghe",
+                "concetto": "inabilitazione"
+              }
+            ]
           },
           {
             "testo": "Amministrazione di sostegno",
+            "nota": "decreto del giudice tutelare (l. 6/2004): capacità conservata",
             "concetto": "amministrazione-di-sostegno"
           },
           {
             "testo": "Incapacità naturale",
+            "nota": "incapacità di fatto nel momento dell'atto (art. 428 c.c.)",
             "concetto": "incapacita-naturale"
+          },
+          {
+            "testo": "Interdizione legale",
+            "nota": "pena accessoria (art. 32 c.p.): solo atti patrimoniali",
+            "concetto": "interdizione-legale"
+          },
+          {
+            "testo": "Chi assiste l'incapace",
+            "figli": [
+              {
+                "testo": "Tutela",
+                "nota": "il tutore rappresenta il minore senza genitori o l'interdetto",
+                "concetto": "tutela"
+              },
+              {
+                "testo": "Curatore",
+                "nota": "affianca emancipato e inabilitato senza sostituirli"
+              },
+              {
+                "testo": "Giudice tutelare",
+                "nota": "vigila e autorizza gli atti più importanti",
+                "concetto": "giudice-tutelare"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Collocazione",
+        "testo": "Sede e stato della persona",
         "figli": [
           {
-            "testo": "Domicilio e residenza",
-            "concetto": "domicilio"
+            "testo": "Sede della persona",
+            "nota": "art. 43 c.c.",
+            "figli": [
+              {
+                "testo": "Domicilio",
+                "nota": "centro principale degli affari e interessi",
+                "concetto": "domicilio"
+              },
+              {
+                "testo": "Residenza",
+                "nota": "luogo della dimora abituale",
+                "concetto": "residenza"
+              },
+              {
+                "testo": "Dimora",
+                "nota": "dove la persona si trova in un certo momento"
+              }
+            ]
           },
           {
             "testo": "Cittadinanza",
+            "nota": "l. 91/1992: discendenza, nascita, matrimonio, concessione",
             "concetto": "cittadinanza"
           },
           {
-            "testo": "Parentela e affinità",
+            "testo": "Parentela",
+            "nota": "discendenza dallo stesso stipite; effetti fino al sesto grado",
             "concetto": "parentela"
+          },
+          {
+            "testo": "Affinità",
+            "nota": "lega un coniuge ai parenti dell'altro (art. 78 c.c.)",
+            "concetto": "affinita"
+          },
+          {
+            "testo": "Registri dello stato civile",
+            "nota": "pubblici: nascita, matrimonio, morte, unioni civili"
           }
         ]
       },
       {
         "testo": "Incertezza sull'esistenza",
+        "nota": "termini accorciati dalla l. 182/2025",
         "figli": [
           {
-            "testo": "Scomparsa"
+            "testo": "Scomparsa",
+            "nota": "nessuna notizia: curatore per conservare il patrimonio (art. 48)"
           },
           {
             "testo": "Assenza",
-            "nota": "un anno",
+            "nota": "un anno senza notizie: possesso temporaneo dei beni",
             "concetto": "assenza"
           },
           {
             "testo": "Morte presunta",
-            "nota": "cinque anni",
+            "nota": "cinque anni: effetti della morte; se torna riprende i beni",
             "concetto": "morte-presunta"
           }
         ]
       },
       {
         "testo": "Diritti della personalità",
+        "nota": "art. 2 Cost.: necessari, imprescrittibili, assoluti, indisponibili",
         "concetto": "diritti-della-personalita",
         "figli": [
           {
             "testo": "Salute",
-            "concetto": "diritto-alla-salute"
+            "nota": "art. 32 Cost.: trattamenti obbligatori solo per legge",
+            "concetto": "diritto-alla-salute",
+            "figli": [
+              {
+                "testo": "Consenso informato",
+                "nota": "l. 219/2017, con le disposizioni anticipate di trattamento",
+                "concetto": "consenso-informato"
+              },
+              {
+                "testo": "Disposizione del corpo",
+                "nota": "vietate le diminuzioni permanenti dell'integrità (art. 5 c.c.)"
+              }
+            ]
           },
           {
             "testo": "Nome",
+            "nota": "prenome e cognome; contro contestazione e usurpazione (art. 7)",
             "concetto": "diritto-al-nome"
           },
           {
+            "testo": "Integrità morale",
+            "nota": "onore, decoro, reputazione; limite: cronaca vera e continente"
+          },
+          {
             "testo": "Immagine",
+            "nota": "ritratto esposto solo con consenso (art. 10 c.c.)",
             "concetto": "diritto-all-immagine"
           },
           {
-            "testo": "Riservatezza e dati",
+            "testo": "Riservatezza",
+            "nota": "vita privata; dati personali tutelati dal GDPR (2016/679)",
             "concetto": "diritto-alla-riservatezza"
           },
           {
             "testo": "Identità personale",
+            "nota": "essere rappresentati secondo verità; creazione giurisprudenziale",
             "concetto": "diritto-all-identita-personale"
           }
         ]

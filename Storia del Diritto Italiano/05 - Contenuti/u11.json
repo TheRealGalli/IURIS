@@ -882,10 +882,10 @@
   ],
   "relazioni": [
     {
-      "da": "scuola-di-salamanca",
-      "a": "tommaso-d-aquino",
+      "da": "tommaso-d-aquino",
+      "a": "scuola-di-salamanca",
       "tipo": "influenza",
-      "etichetta": "si ispira a"
+      "etichetta": "ispira la"
     },
     {
       "da": "scuola-di-salamanca",
@@ -945,7 +945,7 @@
       "da": "bartolome-de-las-casas",
       "a": "guerra-giusta",
       "tipo": "contrasta",
-      "etichetta": "condanna la conquista come falsa"
+      "etichetta": "nega che la conquista sia"
     },
     {
       "da": "bartolome-de-las-casas",
@@ -962,8 +962,8 @@
     {
       "da": "consilium-pro-veritate",
       "a": "communis-opinio",
-      "tipo": "causa",
-      "etichetta": "moltiplicano le opinioni e cercano la"
+      "tipo": "collegato",
+      "etichetta": "si fonda spesso sulla"
     },
     {
       "da": "andrea-alciato",
@@ -972,16 +972,16 @@
       "etichetta": "critica la pubblicazione dei"
     },
     {
-      "da": "consilium-pro-veritate",
-      "a": "decisiones",
-      "tipo": "evolve-in",
-      "etichetta": "sostituiti nelle raccolte dalle"
+      "da": "decisiones",
+      "a": "consilium-pro-veritate",
+      "tipo": "supera",
+      "etichetta": "sostituiscono nelle raccolte i"
     },
     {
       "da": "communis-opinio",
       "a": "ius-commune",
-      "tipo": "collegato",
-      "etichetta": "traguardo dell'interpretazione nello"
+      "tipo": "interpreta",
+      "etichetta": "guida l'interpretazione dello"
     },
     {
       "da": "ideologia-antigiurisprudenziale",
@@ -1005,7 +1005,7 @@
       "da": "rota-romana",
       "a": "grandi-tribunali",
       "tipo": "esempio-di",
-      "etichetta": "modello delle Rote tra i"
+      "etichetta": "è il modello delle Rote fra i"
     },
     {
       "da": "grandi-tribunali",
@@ -1016,8 +1016,8 @@
     {
       "da": "decisiones",
       "a": "precedente",
-      "tipo": "collegato",
-      "etichetta": "valgono di fatto come"
+      "tipo": "esempio-di",
+      "etichetta": "valgono come"
     },
     {
       "da": "stato-patrimoniale",
@@ -1029,7 +1029,7 @@
       "da": "stato-patrimoniale",
       "a": "sovranita",
       "tipo": "collegato",
-      "etichetta": "ha una sovranità ancora incompleta"
+      "etichetta": "ha ancora immatura la"
     },
     {
       "da": "jean-bodin",
@@ -1046,8 +1046,8 @@
     {
       "da": "jean-bodin",
       "a": "leggi-fondamentali-del-regno",
-      "tipo": "collegato",
-      "etichetta": "pone come limite le"
+      "tipo": "interpreta",
+      "etichetta": "indica come limite al re le"
     },
     {
       "da": "jean-bodin",
@@ -1058,14 +1058,14 @@
     {
       "da": "sei-libri-della-repubblica",
       "a": "re-legislatore",
-      "tipo": "testimonia",
+      "tipo": "interpreta",
       "etichetta": "teorizza il"
     },
     {
-      "da": "re-legislatore",
-      "a": "ordonnances",
+      "da": "ordonnances",
+      "a": "re-legislatore",
       "tipo": "esempio-di",
-      "etichetta": "si esprime nelle"
+      "etichetta": "sono un esempio del"
     },
     {
       "da": "re-legislatore",
@@ -1077,13 +1077,7 @@
       "da": "burocrazia",
       "a": "stato-assoluto",
       "tipo": "parte-di",
-      "etichetta": "macchina dello"
-    },
-    {
-      "da": "burocrazia",
-      "a": "stato-di-polizia",
-      "tipo": "collegato",
-      "etichetta": "cresce con lo"
+      "etichetta": "è l'apparato di funzionari dello"
     },
     {
       "da": "giustizia-alta-e-bassa",
@@ -1094,20 +1088,14 @@
     {
       "da": "interinazione",
       "a": "grandi-tribunali",
-      "tipo": "collegato",
-      "etichetta": "è compito dei"
+      "tipo": "parte-di",
+      "etichetta": "è una funzione dei"
     },
     {
       "da": "interinazione",
       "a": "stato-assoluto",
       "tipo": "contrasta",
       "etichetta": "frena lo"
-    },
-    {
-      "da": "giustizia-d-apparato",
-      "a": "duello",
-      "tipo": "contrasta",
-      "etichetta": "convive con il"
     },
     {
       "da": "ippolito-marsili",
@@ -1119,19 +1107,19 @@
       "da": "giulio-claro",
       "a": "tiberio-deciani",
       "tipo": "collegato",
-      "etichetta": "fonda la criminalistica con"
+      "etichetta": "si affianca a"
     },
     {
       "da": "tiberio-deciani",
       "a": "prospero-farinacci",
       "tipo": "collegato",
-      "etichetta": "precede"
+      "etichetta": "si affianca a"
     },
     {
       "da": "tiberio-deciani",
       "a": "principio-di-legalita",
       "tipo": "influenza",
-      "etichetta": "lega il reato alla legge, anticipando il"
+      "etichetta": "anticipa il"
     },
     {
       "da": "prospero-farinacci",
@@ -1146,22 +1134,22 @@
       "etichetta": "fonda il penale sulla"
     },
     {
-      "da": "donativo",
-      "a": "stati-generali",
-      "tipo": "collegato",
-      "etichetta": "è votato dagli"
+      "da": "stati-generali",
+      "a": "donativo",
+      "tipo": "crea",
+      "etichetta": "votano il"
     },
     {
       "da": "vendita-degli-uffici",
       "a": "stato-patrimoniale",
       "tipo": "esempio-di",
-      "etichetta": "rivela lo"
+      "etichetta": "è un segno dello"
     },
     {
       "da": "sportule",
       "a": "vendita-degli-uffici",
       "tipo": "collegato",
-      "etichetta": "meno grave della"
+      "etichetta": "si affiancano alla"
     },
     {
       "da": "concilio-di-trento",
@@ -1194,10 +1182,10 @@
       "etichetta": "esercita senza intermediari la"
     },
     {
-      "da": "scienza-dell-onore",
-      "a": "duello",
-      "tipo": "crea",
-      "etichetta": "ha come istituto centrale il"
+      "da": "duello",
+      "a": "scienza-dell-onore",
+      "tipo": "parte-di",
+      "etichetta": "è uno strumento della"
     },
     {
       "da": "professori-d-onore",
@@ -1224,46 +1212,34 @@
       "etichetta": "fa crescere la"
     },
     {
-      "da": "domini-spagnoli-in-italia",
-      "a": "vicere",
-      "tipo": "collegato",
-      "etichetta": "sono retti da"
+      "da": "constitutiones-dominii-mediolanensis",
+      "a": "domini-spagnoli-in-italia",
+      "tipo": "parte-di",
+      "etichetta": "valgono in Lombardia tra i"
     },
     {
-      "da": "domini-spagnoli-in-italia",
-      "a": "constitutiones-dominii-mediolanensis",
+      "da": "carta-de-logu",
+      "a": "domini-spagnoli-in-italia",
       "tipo": "parte-di",
-      "etichetta": "in Lombardia hanno le"
-    },
-    {
-      "da": "domini-spagnoli-in-italia",
-      "a": "carta-de-logu",
-      "tipo": "parte-di",
-      "etichetta": "in Sardegna hanno la"
+      "etichetta": "vale in Sardegna tra i"
     },
     {
       "da": "constitutiones-dominii-mediolanensis",
       "a": "carta-de-logu",
       "tipo": "collegato",
-      "etichetta": "legislazione territoriale come la"
+      "etichetta": "è legge territoriale come la"
     },
     {
       "da": "vicere",
       "a": "stato-assoluto",
       "tipo": "collegato",
-      "etichetta": "rappresentano il re assoluto"
+      "etichetta": "rappresentano il re dello"
     },
     {
       "da": "precedente",
       "a": "ius-commune",
       "tipo": "contrasta",
       "etichetta": "incrina l'unità dello"
-    },
-    {
-      "da": "summa-theologiae",
-      "a": "tommaso-d-aquino",
-      "tipo": "collegato",
-      "etichetta": "è opera di"
     },
     {
       "da": "francisco-de-vitoria",
@@ -1276,24 +1252,6 @@
       "a": "giusnaturalismo",
       "tipo": "influenza",
       "etichetta": "prepara il"
-    },
-    {
-      "da": "bartolome-de-las-casas",
-      "a": "juan-gines-de-sepulveda",
-      "tipo": "contrasta",
-      "etichetta": "si oppone a"
-    },
-    {
-      "da": "benvenuto-stracca",
-      "a": "consilium-pro-veritate",
-      "tipo": "collegato",
-      "etichetta": "scrive accanto ai"
-    },
-    {
-      "da": "communis-opinio",
-      "a": "decisiones",
-      "tipo": "evolve-in",
-      "etichetta": "lascia il posto alle"
     },
     {
       "da": "ideologia-antigiurisprudenziale",
@@ -1370,20 +1328,14 @@
     {
       "da": "donativo",
       "a": "stato-patrimoniale",
-      "tipo": "parte-di",
+      "tipo": "collegato",
       "etichetta": "finanzia lo"
     },
     {
       "da": "sportule",
       "a": "stato-patrimoniale",
       "tipo": "esempio-di",
-      "etichetta": "rivela lo"
-    },
-    {
-      "da": "tametsi",
-      "a": "scienza-dell-onore",
-      "tipo": "contrasta",
-      "etichetta": "limita le strategie familiari dei ceti di"
+      "etichetta": "sono un segno dello"
     },
     {
       "da": "pace-di-cateau-cambresis",
@@ -1395,7 +1347,7 @@
       "da": "stato-assoluto",
       "a": "stato-patrimoniale",
       "tipo": "collegato",
-      "etichetta": "nel Seicento è ancora uno"
+      "etichetta": "è ancora pensato come uno"
     },
     {
       "da": "duello",
@@ -1404,15 +1356,15 @@
       "etichetta": "si sottrae alla"
     },
     {
-      "da": "stato-di-polizia",
-      "a": "stato-assoluto",
+      "da": "stato-assoluto",
+      "a": "stato-di-polizia",
       "tipo": "evolve-in",
-      "etichetta": "evoluzione settecentesca dello"
+      "etichetta": "diventa nel Settecento lo"
     },
     {
       "da": "vicere",
       "a": "domini-spagnoli-in-italia",
-      "tipo": "parte-di",
+      "tipo": "collegato",
       "etichetta": "governano i"
     },
     {
@@ -1437,62 +1389,103 @@
       "da": "sovranita",
       "a": "stato-moderno",
       "tipo": "parte-di",
-      "etichetta": "elemento dello"
+      "etichetta": "è un elemento dello"
     },
     {
-      "da": "duello",
-      "a": "professori-d-onore",
-      "tipo": "collegato"
+      "da": "professori-d-onore",
+      "a": "duello",
+      "tipo": "interpreta",
+      "etichetta": "fondano sull'onore il"
     },
     {
       "da": "giulio-claro",
       "a": "prospero-farinacci",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "precede nella scienza penale"
     },
     {
-      "da": "francisco-suarez",
-      "a": "francisco-de-vitoria",
-      "tipo": "collegato"
+      "da": "francisco-de-vitoria",
+      "a": "francisco-suarez",
+      "tipo": "influenza",
+      "etichetta": "ispira"
     },
     {
-      "da": "re-legislatore",
-      "a": "jean-bodin",
-      "tipo": "collegato"
+      "da": "jean-bodin",
+      "a": "re-legislatore",
+      "tipo": "interpreta",
+      "etichetta": "fonda sulla sovranità il"
     },
     {
       "da": "tommaso-d-aquino",
       "a": "diritto-naturale",
-      "tipo": "collegato"
+      "tipo": "interpreta",
+      "etichetta": "teorizza il"
     },
     {
-      "da": "guerra-giusta",
-      "a": "ugo-grozio",
-      "tipo": "collegato"
+      "da": "ugo-grozio",
+      "a": "guerra-giusta",
+      "tipo": "interpreta",
+      "etichetta": "riprende la dottrina della"
     },
     {
-      "da": "diritto-naturale",
-      "a": "ugo-grozio",
-      "tipo": "collegato"
+      "da": "ugo-grozio",
+      "a": "diritto-naturale",
+      "tipo": "interpreta",
+      "etichetta": "fonda sulla ragione il"
     },
     {
-      "da": "diritto-naturale",
-      "a": "jean-bodin",
-      "tipo": "collegato"
+      "da": "jean-bodin",
+      "a": "diritto-naturale",
+      "tipo": "interpreta",
+      "etichetta": "pone come limite al re il"
     },
     {
       "da": "ippolito-marsili",
       "a": "giulio-claro",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "precede nella scienza penale"
     },
     {
       "da": "ippolito-marsili",
       "a": "tiberio-deciani",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "precede nella scienza penale"
     },
     {
       "da": "ippolito-marsili",
       "a": "prospero-farinacci",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "precede nella scienza penale"
+    },
+    {
+      "da": "sei-libri-della-repubblica",
+      "a": "sovranita",
+      "tipo": "interpreta",
+      "etichetta": "definisce assoluta e perpetua la"
+    },
+    {
+      "da": "consilium-pro-veritate",
+      "a": "mos-italicus",
+      "tipo": "parte-di",
+      "etichetta": "è un genere del"
+    },
+    {
+      "da": "consilium-sapientis",
+      "a": "consilium-pro-veritate",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "francisco-de-vitoria",
+      "a": "diritto-internazionale",
+      "tipo": "crea",
+      "etichetta": "è tra i padri del"
+    },
+    {
+      "da": "costituzioni-di-melfi",
+      "a": "domini-spagnoli-in-italia",
+      "tipo": "parte-di",
+      "etichetta": "valgono a Napoli e Sicilia tra i"
     }
   ],
   "eventi": [
@@ -3051,17 +3044,88 @@
         "testo": "Nuove dottrine",
         "figli": [
           {
+            "testo": "Fedeltà al mos italicus",
+            "nota": "Italia, Spagna, Germania: commentaria, consilia, tractatus",
+            "concetto": "mos-italicus"
+          },
+          {
             "testo": "Scuola di Salamanca",
-            "nota": "Vitoria, Suárez",
-            "concetto": "scuola-di-salamanca"
+            "nota": "seconda scolastica: diritto fondato su ragione e morale",
+            "concetto": "scuola-di-salamanca",
+            "figli": [
+              {
+                "testo": "Il modello tomista",
+                "figli": [
+                  {
+                    "testo": "Tommaso d'Aquino",
+                    "nota": "teologo domenicano del XIII sec. d.C.",
+                    "concetto": "tommaso-d-aquino"
+                  },
+                  {
+                    "testo": "Summa theologiae",
+                    "nota": "la sua parte giuridica ispira la scuola",
+                    "concetto": "summa-theologiae"
+                  }
+                ]
+              },
+              {
+                "testo": "Gli esponenti",
+                "figli": [
+                  {
+                    "testo": "Francisco de Vitoria",
+                    "nota": "domenicano, fondatore; critica i conquistatori",
+                    "concetto": "francisco-de-vitoria"
+                  },
+                  {
+                    "testo": "Francisco Suárez",
+                    "nota": "gesuita, continuatore della scuola",
+                    "concetto": "francisco-suarez"
+                  }
+                ]
+              },
+              {
+                "testo": "Diritto naturale",
+                "nota": "fondato sulla ragione, deve ispirare il diritto positivo",
+                "concetto": "diritto-naturale"
+              },
+              {
+                "testo": "Guerra giusta",
+                "nota": "quando è legittima la forza tra popoli?",
+                "concetto": "guerra-giusta",
+                "figli": [
+                  {
+                    "testo": "Sepúlveda",
+                    "nota": "indios inferiori per natura: giustifica la conquista",
+                    "concetto": "juan-gines-de-sepulveda"
+                  },
+                  {
+                    "testo": "Las Casas",
+                    "nota": "denuncia le devastazioni, difende la dignità degli indios",
+                    "concetto": "bartolome-de-las-casas"
+                  }
+                ]
+              },
+              {
+                "testo": "L'eredità",
+                "nota": "ponte tra tradizione cristiana medievale ed età moderna",
+                "figli": [
+                  {
+                    "testo": "Diritto internazionale",
+                    "nota": "Vitoria è tra i suoi padri",
+                    "concetto": "diritto-internazionale"
+                  },
+                  {
+                    "testo": "Giusnaturalismo moderno",
+                    "nota": "la scuola ne è un punto di partenza, con i diritti soggettivi",
+                    "concetto": "giusnaturalismo"
+                  }
+                ]
+              }
+            ]
           },
           {
-            "testo": "Guerra giusta",
-            "nota": "Sepúlveda contro Las Casas",
-            "concetto": "guerra-giusta"
-          },
-          {
-            "testo": "Stracca e il diritto mercantile",
+            "testo": "Benvenuto Stracca",
+            "nota": "1553: Tractatus de mercatura, il diritto dei mercanti",
             "concetto": "benvenuto-stracca"
           }
         ]
@@ -3070,41 +3134,155 @@
         "testo": "Crisi del diritto comune",
         "figli": [
           {
-            "testo": "Consilia pro veritate",
-            "nota": "sottigliezza, quantità, brevità",
-            "concetto": "consilium-pro-veritate"
+            "testo": "Due tipi di consilium",
+            "figli": [
+              {
+                "testo": "Consilium sapientis",
+                "nota": "chiesto dal giudice, spesso non giurista",
+                "concetto": "consilium-sapientis"
+              },
+              {
+                "testo": "Consilium pro veritate",
+                "nota": "chiesto e pagato da una parte: imparzialità dubbia",
+                "concetto": "consilium-pro-veritate"
+              }
+            ]
+          },
+          {
+            "testo": "Tre stili di parere (Alciato)",
+            "figli": [
+              {
+                "testo": "Sottigliezza",
+                "nota": "il giurista che inventa"
+              },
+              {
+                "testo": "Quantità",
+                "nota": "accumula autorità e communis opinio: comodo per i giudici"
+              },
+              {
+                "testo": "Brevità",
+                "nota": "segue la ratio legis: lo stile che Alciato propone"
+              }
+            ]
           },
           {
             "testo": "Communis opinio",
+            "nota": "la stampa moltiplica le opinioni: rinvii a decine di autori",
             "concetto": "communis-opinio"
           },
           {
-            "testo": "Tribunali supremi e precedente",
-            "nota": "Senati e Rote",
-            "concetto": "grandi-tribunali"
+            "testo": "Ideologia antigiurisprudenziale",
+            "nota": "critica di giuristi e leggi (Boccalini, Campanella)",
+            "concetto": "ideologia-antigiurisprudenziale"
+          },
+          {
+            "testo": "Grandi tribunali",
+            "nota": "il principe rafforza un tribunale supremo",
+            "concetto": "grandi-tribunali",
+            "figli": [
+              {
+                "testo": "Senati e consigli regi",
+                "nota": "giudici a vita, anche funzioni politiche, niente motivazione"
+              },
+              {
+                "testo": "Rota romana (1331)",
+                "nota": "modello delle Rote: tecnici a tempo, obbligo di motivazione",
+                "concetto": "rota-romana"
+              },
+              {
+                "testo": "Precedente",
+                "nota": "decisione a cui tutti i giudici si attengono",
+                "concetto": "precedente"
+              },
+              {
+                "testo": "Decisiones",
+                "nota": "raccolte a stampa che sostituiscono quelle di consilia",
+                "concetto": "decisiones"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Lo Stato moderno",
+        "nota": "popolo, territorio, sovranità: elementi non ancora maturi",
         "figli": [
           {
             "testo": "Stato patrimoniale",
+            "nota": "il principe tratta il territorio come un patrimonio",
             "concetto": "stato-patrimoniale"
           },
           {
-            "testo": "Bodin e la sovranità",
-            "nota": "assoluta e perpetua",
-            "concetto": "jean-bodin"
+            "testo": "Jean Bodin",
+            "nota": "teorico della sovranità (1530–1596)",
+            "concetto": "jean-bodin",
+            "figli": [
+              {
+                "testo": "Sei libri della Repubblica",
+                "nota": "1576",
+                "concetto": "sei-libri-della-repubblica"
+              },
+              {
+                "testo": "Sovranità",
+                "nota": "potere assoluto e perpetuo; si esprime nel fare la legge",
+                "concetto": "sovranita"
+              },
+              {
+                "testo": "Leggi fondamentali del regno",
+                "nota": "limite al sovrano con il diritto divino e naturale",
+                "concetto": "leggi-fondamentali-del-regno"
+              },
+              {
+                "testo": "Re legislatore",
+                "nota": "la legge affianca e chiarisce il diritto comune",
+                "concetto": "re-legislatore"
+              }
+            ]
           },
           {
-            "testo": "Burocrazia e interinazione",
-            "concetto": "interinazione"
+            "testo": "Burocrazia",
+            "nota": "consiglio, cancellieri, segretari: logica del funzionario",
+            "concetto": "burocrazia"
+          },
+          {
+            "testo": "La giustizia del principe",
+            "figli": [
+              {
+                "testo": "Giustizia alta e bassa",
+                "nota": "al principe delitti gravi e appello; il resto ai locali",
+                "concetto": "giustizia-alta-e-bassa"
+              },
+              {
+                "testo": "Interinazione",
+                "nota": "la legge vale solo dopo la registrazione della corte",
+                "concetto": "interinazione"
+              }
+            ]
           },
           {
             "testo": "Esercito e finanze",
-            "nota": "donativo, appalti, sportule",
-            "concetto": "vendita-degli-uffici"
+            "nota": "esercito regio e armi da fuoco fanno esplodere la spesa",
+            "figli": [
+              {
+                "testo": "Donativo",
+                "nota": "contributo votato dai Tre Stati",
+                "concetto": "donativo"
+              },
+              {
+                "testo": "Appalto della riscossione",
+                "nota": "i privati versano un forfait e ne corrono il rischio"
+              },
+              {
+                "testo": "Vendita degli uffici",
+                "nota": "cariche pagate al principe: concezione patrimoniale",
+                "concetto": "vendita-degli-uffici"
+              },
+              {
+                "testo": "Sportule",
+                "nota": "percentuali sulla lite al giudice: zelo interessato",
+                "concetto": "sportule"
+              }
+            ]
           }
         ]
       },
@@ -3113,16 +3291,81 @@
         "figli": [
           {
             "testo": "Giustizia criminale",
-            "nota": "Marsili, Claro, Deciani, Farinacci",
-            "concetto": "giustizia-d-apparato"
+            "nota": "convive con paci private, faide, vendette, grazie",
+            "concetto": "giustizia-d-apparato",
+            "figli": [
+              {
+                "testo": "Pena per intimidire",
+                "nota": "ad deterrendum: senza polizia, molte condanne in contumacia"
+              },
+              {
+                "testo": "La scienza penale",
+                "nota": "nasce nel Cinquecento",
+                "figli": [
+                  {
+                    "testo": "Ippolito Marsili",
+                    "nota": "prima cattedra di diritto criminale (Bologna, 1509)",
+                    "concetto": "ippolito-marsili"
+                  },
+                  {
+                    "testo": "Giulio Claro",
+                    "nota": "Receptae sententiae (1568): consuetudine e prassi",
+                    "concetto": "giulio-claro"
+                  },
+                  {
+                    "testo": "Tiberio Deciani",
+                    "nota": "Tractatus criminalis (1590): delitto distinto dal peccato",
+                    "concetto": "tiberio-deciani"
+                  },
+                  {
+                    "testo": "Prospero Farinacci",
+                    "nota": "Praxis et theorica criminalis: enciclopedia per i pratici",
+                    "concetto": "prospero-farinacci"
+                  }
+                ]
+              }
+            ]
           },
           {
-            "testo": "Trento e il Tametsi",
-            "concetto": "concilio-di-trento"
+            "testo": "Concilio di Trento",
+            "nota": "1545–1563: la risposta della Chiesa alla Riforma",
+            "concetto": "concilio-di-trento",
+            "figli": [
+              {
+                "testo": "Registri parrocchiali",
+                "nota": "battesimi, matrimoni e sepolture"
+              },
+              {
+                "testo": "Indice dei libri proibiti",
+                "nota": "1564"
+              },
+              {
+                "testo": "Decreto Tametsi",
+                "nota": "1563: matrimonio valido senza consenso dei genitori",
+                "concetto": "tametsi"
+              }
+            ]
           },
           {
-            "testo": "Onore e duello",
-            "concetto": "scienza-dell-onore"
+            "testo": "Scienza dell'onore",
+            "nota": "onore innato dei nobili: chi tollera l'ingiuria perde rango",
+            "concetto": "scienza-dell-onore",
+            "figli": [
+              {
+                "testo": "Duello",
+                "nota": "con la pace d'onore, strumento della giustizia di ceto",
+                "concetto": "duello"
+              },
+              {
+                "testo": "Professori d'onore",
+                "nota": "fondano il duello sull'onore, non sul diritto comune",
+                "concetto": "professori-d-onore"
+              },
+              {
+                "testo": "Duello «alla macchia»",
+                "nota": "privato, illecito e senza garanzie"
+              }
+            ]
           }
         ]
       },
@@ -3131,16 +3374,45 @@
         "figli": [
           {
             "testo": "Stato assoluto",
+            "nota": "sovranità senza intermediari; garantisce l'ordine",
             "concetto": "stato-assoluto"
           },
           {
             "testo": "Verso lo Stato di polizia",
+            "nota": "Settecento: anche benessere, quindi debito pubblico",
             "concetto": "stato-di-polizia"
           },
           {
+            "testo": "Pace di Cateau-Cambrésis",
+            "nota": "1559: predominio spagnolo in Italia",
+            "concetto": "pace-di-cateau-cambresis"
+          },
+          {
             "testo": "Domini spagnoli",
-            "nota": "unione personale",
-            "concetto": "domini-spagnoli-in-italia"
+            "nota": "unione personale; coordinati dal Consiglio d'Italia",
+            "concetto": "domini-spagnoli-in-italia",
+            "figli": [
+              {
+                "testo": "Viceré e governatori",
+                "nota": "poteri ampi ma a termine",
+                "concetto": "vicere"
+              },
+              {
+                "testo": "Lombardia: Constitutiones (1541)",
+                "nota": "sotto un governatore militare",
+                "concetto": "constitutiones-dominii-mediolanensis"
+              },
+              {
+                "testo": "Napoli e Sicilia: Costituzioni di Melfi",
+                "nota": "di Federico II (1231), sotto un viceré",
+                "concetto": "costituzioni-di-melfi"
+              },
+              {
+                "testo": "Sardegna: Carta de Logu",
+                "nota": "leggi del giudicato di Arborea, sotto un viceré",
+                "concetto": "carta-de-logu"
+              }
+            ]
           }
         ]
       }

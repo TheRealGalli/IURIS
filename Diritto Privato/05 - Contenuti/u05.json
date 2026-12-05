@@ -331,13 +331,13 @@
       "da": "personalita-giuridica",
       "a": "autonomia-patrimoniale",
       "tipo": "collegato",
-      "etichetta": "richiede l'"
+      "etichetta": "presuppone l'"
     },
     {
       "da": "associazione-riconosciuta",
       "a": "personalita-giuridica",
-      "tipo": "esempio-di",
-      "etichetta": "ha la"
+      "tipo": "collegato",
+      "etichetta": "è dotata di"
     },
     {
       "da": "associazione-non-riconosciuta",
@@ -355,7 +355,7 @@
       "da": "registro-delle-persone-giuridiche",
       "a": "personalita-giuridica",
       "tipo": "crea",
-      "etichetta": "attribuisce la"
+      "etichetta": "con l'iscrizione attribuisce la"
     },
     {
       "da": "atto-di-fondazione",
@@ -373,19 +373,19 @@
       "da": "sussidiarieta",
       "a": "terzo-settore",
       "tipo": "causa",
-      "etichetta": "fonda il"
+      "etichetta": "è il fondamento costituzionale del"
     },
     {
       "da": "associazione-non-riconosciuta",
       "a": "ente",
       "tipo": "esempio-di",
-      "etichetta": "è priva di personalità ma resta un"
+      "etichetta": "è un"
     },
     {
       "da": "fondazione",
       "a": "personalita-giuridica",
-      "tipo": "esempio-di",
-      "etichetta": "ha la"
+      "tipo": "collegato",
+      "etichetta": "è dotata di"
     },
     {
       "da": "atto-di-fondazione",
@@ -409,7 +409,7 @@
       "da": "comitato",
       "a": "fondazione",
       "tipo": "evolve-in",
-      "etichetta": "con il riconoscimento diventa di regola una"
+      "etichetta": "riconosciuto diventa di solito una"
     },
     {
       "da": "registro-delle-persone-giuridiche",
@@ -426,8 +426,8 @@
     {
       "da": "organo-dell-ente",
       "a": "capacita-di-agire",
-      "tipo": "collegato",
-      "etichetta": "consente all'ente la"
+      "tipo": "causa",
+      "etichetta": "dà all'ente la"
     },
     {
       "da": "autonomia-patrimoniale",
@@ -439,19 +439,19 @@
       "da": "fondo-comune",
       "a": "comunione",
       "tipo": "contrasta",
-      "etichetta": "non è divisibile a richiesta come la"
+      "etichetta": "non è divisibile come la"
     },
     {
       "da": "comitato",
       "a": "autonomia-patrimoniale",
       "tipo": "collegato",
-      "etichetta": "senza riconoscimento ha solo un'imperfetta"
+      "etichetta": "ha un'imperfetta"
     },
     {
       "da": "terzo-settore",
       "a": "personalita-giuridica",
       "tipo": "collegato",
-      "etichetta": "con l'iscrizione al RUNTS consente di acquistare la"
+      "etichetta": "con l'iscrizione al RUNTS dà la"
     },
     {
       "da": "ente",
@@ -462,8 +462,8 @@
     {
       "da": "fondazione-di-partecipazione",
       "a": "associazione-riconosciuta",
-      "tipo": "collegato",
-      "etichetta": "riprende l'elemento personale dell'"
+      "tipo": "influenza",
+      "etichetta": "riprende le adesioni dell'"
     },
     {
       "da": "associazione-non-riconosciuta",
@@ -476,6 +476,54 @@
       "a": "atto-pubblico",
       "tipo": "collegato",
       "etichetta": "si costituisce con"
+    },
+    {
+      "da": "fondazione-di-partecipazione",
+      "a": "fondazione",
+      "tipo": "parte-di",
+      "etichetta": "è una variante atipica della"
+    },
+    {
+      "da": "associazione-riconosciuta",
+      "a": "ente",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "fondazione",
+      "a": "ente",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "comitato",
+      "a": "ente",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "organo-dell-ente",
+      "a": "ente",
+      "tipo": "parte-di",
+      "etichetta": "è la struttura che fa agire l'"
+    },
+    {
+      "da": "registro-delle-persone-giuridiche",
+      "a": "associazione-riconosciuta",
+      "tipo": "collegato",
+      "etichetta": "iscrive l'"
+    },
+    {
+      "da": "atto-di-fondazione",
+      "a": "contratto",
+      "tipo": "contrasta",
+      "etichetta": "è unilaterale, a differenza del"
+    },
+    {
+      "da": "associazione-non-riconosciuta",
+      "a": "personalita-giuridica",
+      "tipo": "contrasta",
+      "etichetta": "è priva di"
     }
   ],
   "eventi": [
@@ -1709,82 +1757,160 @@
     "testo": "Gli enti",
     "figli": [
       {
-        "testo": "Nozioni",
+        "testo": "Ente e soggettività",
+        "nota": "organizzazione titolare di diritti e obblighi, anche senza personalità",
         "concetto": "ente",
         "figli": [
           {
-            "testo": "Soggettività giuridica"
+            "testo": "Soggettività giuridica",
+            "nota": "capacità di essere titolare di diritti e obblighi: spetta a ogni ente"
           },
           {
             "testo": "Personalità giuridica",
-            "concetto": "personalita-giuridica"
-          },
-          {
-            "testo": "Autonomia patrimoniale",
-            "concetto": "autonomia-patrimoniale"
+            "nota": "solo per gli enti con autonomia patrimoniale perfetta",
+            "concetto": "personalita-giuridica",
+            "figli": [
+              {
+                "testo": "Autonomia patrimoniale",
+                "nota": "perfetta: risponde solo l'ente; imperfetta: anche persone determinate",
+                "concetto": "autonomia-patrimoniale"
+              },
+              {
+                "testo": "Registro delle persone giuridiche",
+                "nota": "prefettura o Regione; l'iscrizione è pubblicità costitutiva (d.P.R. 361/2000)",
+                "concetto": "registro-delle-persone-giuridiche"
+              }
+            ]
           },
           {
             "testo": "Organi",
+            "nota": "persone fisiche nella struttura dell'ente: interni ed esterni",
             "concetto": "organo-dell-ente"
+          },
+          {
+            "testo": "Classificazioni",
+            "figli": [
+              {
+                "testo": "Pubblici e privati",
+                "nota": "art. 11 c.c.; indici: poteri autoritativi, istituzione, controlli"
+              },
+              {
+                "testo": "Iscritti e non iscritti",
+                "nota": "registro persone giuridiche o delle imprese (art. 2200 c.c.)"
+              },
+              {
+                "testo": "Associativi e istituzionali",
+                "nota": "contratto tra più persone / volontà di un fondatore"
+              },
+              {
+                "testo": "Lucrativi e non profit",
+                "nota": "società dividono utili; associazioni, fondazioni, comitati no"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Associazioni",
+        "nota": "scopo non economico, senza lucro soggettivo; libere (art. 18 Cost.)",
         "figli": [
           {
-            "testo": "Riconosciuta",
-            "nota": "registro delle persone giuridiche",
-            "concetto": "associazione-riconosciuta"
+            "testo": "Associazione riconosciuta",
+            "nota": "artt. 14 ss. c.c.: atto pubblico e iscrizione nel registro",
+            "concetto": "associazione-riconosciuta",
+            "figli": [
+              {
+                "testo": "Assemblea e amministratori",
+                "nota": "l'assemblea approva il bilancio e delibera a maggioranza"
+              },
+              {
+                "testo": "Recesso ed esclusione",
+                "nota": "esclusione solo per gravi motivi; contributi non restituiti"
+              }
+            ]
           },
           {
-            "testo": "Non riconosciuta",
-            "nota": "art. 38 c.c.",
-            "concetto": "associazione-non-riconosciuta"
-          },
-          {
-            "testo": "Fondo comune",
-            "concetto": "fondo-comune"
+            "testo": "Associazione non riconosciuta",
+            "nota": "artt. 36–38 c.c.: senza forme, autonomia patrimoniale imperfetta",
+            "concetto": "associazione-non-riconosciuta",
+            "figli": [
+              {
+                "testo": "Fondo comune",
+                "nota": "contributi e acquisti: indivisibile finché l'associazione dura",
+                "concetto": "fondo-comune"
+              },
+              {
+                "testo": "Responsabilità di chi ha agito",
+                "nota": "art. 38 c.c.: personale e solidale, non dei semplici associati"
+              },
+              {
+                "testo": "Partiti e sindacati",
+                "nota": "non registrati (art. 39 Cost.) per evitare ingerenze dello Stato"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Fondazione",
+        "nota": "patrimonio destinato a uno scopo non economico; prevale il patrimonio",
         "concetto": "fondazione",
         "figli": [
           {
             "testo": "Atto di fondazione",
+            "nota": "unilaterale: atto pubblico tra vivi o testamento",
             "concetto": "atto-di-fondazione"
           },
           {
-            "testo": "Vigilanza dell'autorità"
+            "testo": "Vigilanza dell'autorità",
+            "nota": "art. 25 c.c.: annulla delibere, sostituisce amministratori"
+          },
+          {
+            "testo": "Trasformazione ed estinzione",
+            "nota": "scopo esaurito: trasformazione (art. 28 c.c.) o liquidazione"
+          },
+          {
+            "testo": "Fondazione di partecipazione",
+            "nota": "ente atipico: patrimonio vincolato e nuove adesioni",
+            "concetto": "fondazione-di-partecipazione"
           }
         ]
       },
       {
         "testo": "Comitato",
+        "nota": "artt. 39–42 c.c.: raccoglie fondi presso il pubblico per scopo altruistico",
         "concetto": "comitato",
         "figli": [
           {
-            "testo": "Oblazioni vincolate"
+            "testo": "Oblazioni vincolate",
+            "nota": "destinate allo scopo annunciato: non sono di promotori né oblatori"
           },
           {
-            "testo": "Responsabilità personale"
+            "testo": "Responsabilità personale",
+            "nota": "organizzatori per i fondi (art. 40); componenti per i debiti (art. 41)"
           }
         ]
       },
       {
         "testo": "Terzo settore",
+        "nota": "enti privati non profit di interesse generale: d.lgs. 117/2017",
         "concetto": "terzo-settore",
         "figli": [
           {
             "testo": "Sussidiarietà",
+            "nota": "art. 118 Cost.: l'orizzontale fonda il Terzo settore",
             "concetto": "sussidiarieta"
           },
           {
-            "testo": "Registro unico"
+            "testo": "Registro unico (RUNTS)",
+            "nota": "l'iscrizione dà la qualifica e può dare la personalità"
           }
         ]
+      },
+      {
+        "testo": "Diritti della personalità degli enti",
+        "nota": "solo quelli compatibili: nome, reputazione, riservatezza, identità",
+        "concetto": "diritti-della-personalita"
       }
     ]
   }

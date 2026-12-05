@@ -546,44 +546,38 @@
     {
       "da": "beni-mobili-registrati",
       "a": "beni-mobili",
-      "tipo": "esempio-di",
-      "etichetta": "sono"
+      "tipo": "parte-di",
+      "etichetta": "sono una specie dei"
     },
     {
       "da": "pertinenza",
       "a": "bene",
-      "tipo": "collegato",
+      "tipo": "esempio-di",
       "etichetta": "è un"
-    },
-    {
-      "da": "azienda",
-      "a": "universalita-di-mobili",
-      "tipo": "collegato",
-      "etichetta": "è avvicinata all'"
     },
     {
       "da": "patrimonio-separato",
       "a": "patrimonio",
       "tipo": "parte-di",
-      "etichetta": "è una parte del"
+      "etichetta": "è una parte vincolata del"
     },
     {
       "da": "atto-giuridico",
       "a": "fatto-giuridico",
-      "tipo": "esempio-di",
-      "etichetta": "è un"
+      "tipo": "parte-di",
+      "etichetta": "è una specie di"
     },
     {
       "da": "negozio-giuridico",
       "a": "atto-giuridico",
-      "tipo": "esempio-di",
-      "etichetta": "è un"
+      "tipo": "parte-di",
+      "etichetta": "è una specie di"
     },
     {
       "da": "negozio-unilaterale",
       "a": "negozio-giuridico",
-      "tipo": "esempio-di",
-      "etichetta": "è un tipo di"
+      "tipo": "parte-di",
+      "etichetta": "è una specie di"
     },
     {
       "da": "rinunzia",
@@ -601,13 +595,13 @@
       "da": "pubblicita",
       "a": "negozio-giuridico",
       "tipo": "collegato",
-      "etichetta": "rende conoscibile il"
+      "etichetta": "rende conoscibile ai terzi il"
     },
     {
       "da": "beni-consumabili",
       "a": "usufrutto",
       "tipo": "contrasta",
-      "etichetta": "non possono formare oggetto di vero"
+      "etichetta": "escludono il vero"
     },
     {
       "da": "beni-mobili-registrati",
@@ -637,13 +631,13 @@
       "da": "frutti",
       "a": "beni-futuri",
       "tipo": "esempio-di",
-      "etichetta": "finché pendenti sono trattati come"
+      "etichetta": "finché pendenti sono"
     },
     {
       "da": "interessi",
       "a": "frutti",
       "tipo": "esempio-di",
-      "etichetta": "sono (civili)"
+      "etichetta": "sono frutti civili:"
     },
     {
       "da": "frutti-e-spese-del-possessore",
@@ -679,7 +673,7 @@
       "da": "fatto-giuridico",
       "a": "rapporto-giuridico",
       "tipo": "causa",
-      "etichetta": "costituisce, modifica o estingue il"
+      "etichetta": "costituisce o estingue il"
     },
     {
       "da": "atto-giuridico",
@@ -702,14 +696,14 @@
     {
       "da": "negozio-a-titolo-oneroso",
       "a": "azione-revocatoria",
-      "tipo": "collegato",
+      "tipo": "contrasta",
       "etichetta": "resiste più del gratuito all'"
     },
     {
       "da": "remissione-del-debito",
       "a": "rinunzia",
       "tipo": "esempio-di",
-      "etichetta": "è una"
+      "etichetta": "è una rinunzia a un credito:"
     },
     {
       "da": "rinuncia-eredita",
@@ -721,25 +715,91 @@
       "da": "requisiti-del-contratto",
       "a": "elementi-del-negozio",
       "tipo": "esempio-di",
-      "etichetta": "sono, per il contratto, gli essenziali tra gli"
+      "etichetta": "sono, nel contratto, gli"
     },
     {
       "da": "elementi-del-negozio",
       "a": "nullita",
       "tipo": "causa",
-      "etichetta": "se essenziali e mancanti, portano alla"
+      "etichetta": "se essenziali e mancanti, danno"
     },
     {
       "da": "iscrizione-ipotecaria",
       "a": "pubblicita",
       "tipo": "esempio-di",
-      "etichetta": "è un caso di (costitutiva)"
+      "etichetta": "è pubblicità costitutiva:"
     },
     {
       "da": "forma-ad-substantiam",
       "a": "donazione",
       "tipo": "collegato",
       "etichetta": "è richiesta per la"
+    },
+    {
+      "da": "atto-recettizio",
+      "a": "negozio-unilaterale",
+      "tipo": "parte-di",
+      "etichetta": "è una specie di"
+    },
+    {
+      "da": "elementi-del-negozio",
+      "a": "negozio-giuridico",
+      "tipo": "parte-di",
+      "etichetta": "sono le componenti del"
+    },
+    {
+      "da": "forma-ad-probationem",
+      "a": "forma-ad-substantiam",
+      "tipo": "contrasta",
+      "etichetta": "serve solo alla prova, non come la"
+    },
+    {
+      "da": "contratto",
+      "a": "negozio-giuridico",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "beni-fungibili",
+      "a": "mutuo",
+      "tipo": "collegato",
+      "etichetta": "sono l'oggetto del"
+    },
+    {
+      "da": "beni-consumabili",
+      "a": "quasi-usufrutto",
+      "tipo": "causa",
+      "etichetta": "nell'usufrutto danno luogo al"
+    },
+    {
+      "da": "beni-mobili",
+      "a": "possesso-vale-titolo",
+      "tipo": "collegato",
+      "etichetta": "si acquistano a non domino con"
+    },
+    {
+      "da": "trascrizione",
+      "a": "pubblicita",
+      "tipo": "esempio-di",
+      "etichetta": "è pubblicità dichiarativa:"
+    },
+    {
+      "da": "beni-immobili",
+      "a": "trascrizione",
+      "tipo": "collegato",
+      "etichetta": "sono soggetti alla"
+    },
+    {
+      "da": "fondo-patrimoniale",
+      "a": "patrimonio-separato",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "beni-immateriali",
+      "a": "bene",
+      "tipo": "parte-di",
+      "etichetta": "sono una specie di"
     }
   ],
   "eventi": [
@@ -2179,94 +2239,329 @@
     "figli": [
       {
         "testo": "I beni",
+        "nota": "cose utili e appropriabili che possono essere oggetto di diritti (art. 810)",
         "concetto": "bene",
         "figli": [
           {
             "testo": "Materiali e immateriali",
-            "concetto": "beni-immateriali"
+            "figli": [
+              {
+                "testo": "Beni materiali",
+                "nota": "corporei o percepibili; comprese le energie (art. 814 c.c.)"
+              },
+              {
+                "testo": "Beni immateriali",
+                "nota": "opere dell'ingegno, marchi, invenzioni, dati, know-how",
+                "concetto": "beni-immateriali"
+              }
+            ]
           },
           {
             "testo": "Immobili e mobili",
-            "concetto": "beni-immobili"
+            "nota": "art. 812 c.c.: diversi forma, pubblicità e acquisto a non domino",
+            "figli": [
+              {
+                "testo": "Beni immobili",
+                "nota": "suolo e ciò che vi è incorporato; forma scritta (art. 1350)",
+                "concetto": "beni-immobili"
+              },
+              {
+                "testo": "Beni mobili",
+                "nota": "categoria residuale; possesso vale titolo (art. 1153)",
+                "concetto": "beni-mobili"
+              },
+              {
+                "testo": "Beni mobili registrati",
+                "nota": "auto, navi, aerei: si trascrivono, niente art. 1153 (art. 1156)",
+                "concetto": "beni-mobili-registrati"
+              }
+            ]
           },
           {
-            "testo": "Registrati",
-            "concetto": "beni-mobili-registrati"
+            "testo": "Prodotti finanziari",
+            "nota": "TUF (d.lgs. 58/1998): prospetto; servizi riservati a banche e SIM"
           },
           {
-            "testo": "Fungibili, consumabili, futuri",
-            "concetto": "beni-fungibili"
+            "testo": "Altre distinzioni",
+            "figli": [
+              {
+                "testo": "Beni fungibili",
+                "nota": "conta genere e quantità: genus numquam perit; mutuo",
+                "concetto": "beni-fungibili"
+              },
+              {
+                "testo": "Beni consumabili",
+                "nota": "l'uso li distrugge: su di essi il quasi-usufrutto",
+                "concetto": "beni-consumabili"
+              },
+              {
+                "testo": "Divisibili e indivisibili",
+                "nota": "frazionabili senza alterarne la destinazione, o no"
+              },
+              {
+                "testo": "Beni futuri",
+                "nota": "non esistono ancora: solo rapporti obbligatori (art. 1348)",
+                "concetto": "beni-futuri"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Beni in relazione",
+        "testo": "Beni in relazione tra loro",
         "figli": [
           {
             "testo": "Frutti",
-            "concetto": "frutti"
+            "nota": "artt. 820–821 c.c.: prodotti periodici della cosa madre",
+            "concetto": "frutti",
+            "figli": [
+              {
+                "testo": "Frutti naturali",
+                "nota": "vengono dalla cosa; si acquistano con la separazione"
+              },
+              {
+                "testo": "Frutti civili",
+                "nota": "corrispettivo del godimento; si acquistano giorno per giorno"
+              }
+            ]
+          },
+          {
+            "testo": "Beni semplici e composti",
+            "nota": "parti fuse (un animale) / unione fisica di cose (un'auto)"
           },
           {
             "testo": "Pertinenze",
+            "nota": "cosa destinata durevolmente a servizio o ornamento di un'altra",
             "concetto": "pertinenza"
           },
           {
-            "testo": "Universalità",
-            "concetto": "universalita-di-mobili"
+            "testo": "Universalità di mobili",
+            "nota": "art. 816 c.c.: cose della stessa persona con destinazione unitaria",
+            "concetto": "universalita-di-mobili",
+            "figli": [
+              {
+                "testo": "Universalità di fatto",
+                "nota": "creata dalla volontà del proprietario: la biblioteca"
+              },
+              {
+                "testo": "Universalità di diritto",
+                "nota": "unità data dalla legge: l'eredità, il fondo patrimoniale"
+              }
+            ]
           },
           {
             "testo": "Azienda",
-            "concetto": "azienda"
+            "nota": "beni organizzati dall'imprenditore per l'impresa (art. 2555)",
+            "concetto": "azienda",
+            "figli": [
+              {
+                "testo": "Impresa",
+                "nota": "l'attività dell'imprenditore (art. 2082); l'azienda è ciò che usa"
+              },
+              {
+                "testo": "Avviamento",
+                "nota": "capacità di produrre profitto: qualità dell'azienda"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Patrimonio",
+        "nota": "rapporti attivi e passivi valutabili in denaro di un soggetto",
+        "concetto": "patrimonio",
+        "figli": [
+          {
+            "testo": "Patrimonio separato",
+            "nota": "parte vincolata a uno scopo, dello stesso titolare",
+            "concetto": "patrimonio-separato"
           },
           {
-            "testo": "Patrimonio",
-            "concetto": "patrimonio"
-          },
+            "testo": "Patrimonio autonomo",
+            "nota": "appartiene a un ente distinto dalle persone che lo compongono"
+          }
+        ]
+      },
+      {
+        "testo": "Beni pubblici",
+        "nota": "di enti pubblici o sottoposti a regime speciale per fini pubblici",
+        "figli": [
           {
-            "testo": "Beni pubblici",
+            "testo": "Demanio",
+            "nota": "artt. 822–825 c.c.: inalienabili",
             "concetto": "beni-demaniali"
+          },
+          {
+            "testo": "Patrimonio indisponibile",
+            "nota": "artt. 826–828: foreste, miniere; vincolati alla destinazione"
+          },
+          {
+            "testo": "Patrimonio disponibile",
+            "nota": "gli altri beni dell'ente: regole della proprietà privata"
           }
         ]
       },
       {
         "testo": "Fatti e atti",
+        "nota": "fatto giuridico: avvenimento a cui la norma collega effetti",
         "concetto": "fatto-giuridico",
         "figli": [
           {
-            "testo": "Fatti naturali"
+            "testo": "Fatti in senso stretto",
+            "nota": "naturali: morte naturale, alluvione, decorso del tempo"
           },
           {
-            "testo": "Atti in senso stretto",
-            "concetto": "atto-giuridico"
-          },
-          {
-            "testo": "Atti illeciti"
+            "testo": "Atto giuridico",
+            "nota": "comportamento umano consapevole e volontario",
+            "concetto": "atto-giuridico",
+            "figli": [
+              {
+                "testo": "Atti illeciti",
+                "nota": "violano un dovere e ledono un diritto altrui (art. 2043)"
+              },
+              {
+                "testo": "Operazioni",
+                "nota": "atti leciti che modificano il mondo esterno"
+              },
+              {
+                "testo": "Dichiarazioni di scienza",
+                "nota": "comunicano la conoscenza di un fatto: la confessione"
+              },
+              {
+                "testo": "Atti in senso stretto",
+                "nota": "effetti fissati dalla legge; basta la capacità naturale"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Il negozio",
+        "nota": "dichiarazione di volontà con effetti conformi al voluto",
         "concetto": "negozio-giuridico",
         "figli": [
           {
-            "testo": "Unilaterale, bilaterale",
-            "concetto": "negozio-unilaterale"
+            "testo": "Per struttura",
+            "figli": [
+              {
+                "testo": "Negozio unilaterale",
+                "nota": "una sola parte, intesa come centro di interessi",
+                "concetto": "negozio-unilaterale",
+                "figli": [
+                  {
+                    "testo": "Atto recettizio",
+                    "nota": "efficace quando giunge al destinatario: la disdetta",
+                    "concetto": "atto-recettizio"
+                  },
+                  {
+                    "testo": "Atto non recettizio",
+                    "nota": "efficace senza comunicazione: il riconoscimento del figlio"
+                  }
+                ]
+              },
+              {
+                "testo": "Bilaterale e plurilaterale",
+                "nota": "più parti: il numero delle persone non conta"
+              },
+              {
+                "testo": "Atto collegiale",
+                "nota": "volontà del gruppo a maggioranza; prova di resistenza"
+              },
+              {
+                "testo": "Atto complesso",
+                "nota": "più volontà fuse: il vizio di una travolge il tutto"
+              }
+            ]
+          },
+          {
+            "testo": "Per funzione",
+            "figli": [
+              {
+                "testo": "Mortis causa e inter vivos",
+                "nota": "unico negozio mortis causa: il testamento"
+              },
+              {
+                "testo": "Accertamento e attribuzione",
+                "nota": "eliminano dubbi / spostano diritti tra soggetti"
+              },
+              {
+                "testo": "Obbligatori e di disposizione",
+                "nota": "fanno nascere obbligazioni / riducono subito il patrimonio"
+              },
+              {
+                "testo": "Rinunzia",
+                "nota": "negozio abdicativo: dismette il diritto senza trasferirlo",
+                "concetto": "rinunzia"
+              }
+            ]
           },
           {
             "testo": "Oneroso e gratuito",
+            "nota": "sacrificio corrispondente o no; gratuità non è liberalità",
             "concetto": "negozio-a-titolo-oneroso"
           },
           {
             "testo": "Elementi",
-            "concetto": "elementi-del-negozio"
+            "nota": "essenziali (pena la nullità) e accidentali",
+            "concetto": "elementi-del-negozio",
+            "figli": [
+              {
+                "testo": "Requisiti del contratto",
+                "nota": "art. 1325: accordo, causa, oggetto, forma prescritta",
+                "concetto": "requisiti-del-contratto"
+              },
+              {
+                "testo": "Elementi accidentali",
+                "nota": "condizione, termine, modo: liberi per le parti"
+              },
+              {
+                "testo": "Presupposti ed effetti naturali",
+                "nota": "capacità e legittimazione; es. garanzia per evizione"
+              }
+            ]
+          },
+          {
+            "testo": "Dichiarazione",
+            "nota": "espressa o tacita; il silenzio vale solo se univoco"
           },
           {
             "testo": "Forma",
-            "concetto": "forma-ad-substantiam"
+            "nota": "di regola libera",
+            "figli": [
+              {
+                "testo": "Forma ad substantiam",
+                "nota": "per la validità: senza, atto nullo (art. 1350)",
+                "concetto": "forma-ad-substantiam"
+              },
+              {
+                "testo": "Forma ad probationem",
+                "nota": "solo per la prova: niente testimoni né presunzioni",
+                "concetto": "forma-ad-probationem"
+              },
+              {
+                "testo": "Bollo e registrazione",
+                "nota": "scopi fiscali, non di forma; la registrazione dà data certa"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Pubblicità",
+        "nota": "rende conoscibili ai terzi atti e fatti tramite registri",
+        "concetto": "pubblicita",
+        "figli": [
+          {
+            "testo": "Pubblicità notizia",
+            "nota": "se manca, solo una sanzione: pubblicazioni matrimoniali"
           },
           {
-            "testo": "Pubblicità",
-            "concetto": "pubblicita"
+            "testo": "Pubblicità dichiarativa",
+            "nota": "se manca, atto non opponibile: trascrizione (art. 2644)"
+          },
+          {
+            "testo": "Pubblicità costitutiva",
+            "nota": "se manca, nessun effetto: ipoteca, S.p.A. (art. 2331)"
           }
         ]
       }

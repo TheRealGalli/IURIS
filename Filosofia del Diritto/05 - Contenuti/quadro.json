@@ -19,14 +19,14 @@
           "testo": "Secondo la forza",
           "x": 300,
           "y": 230,
-          "sotto": "rapporto con la pensabilità del diritto"
+          "sotto": "rapporto con l’ordinamento"
         },
         {
           "id": "o",
           "testo": "Secondo l’oggetto",
           "x": 900,
           "y": 230,
-          "sotto": "che cosa viene regolato"
+          "sotto": "a che cosa serve il dovere"
         },
         {
           "id": "n",
@@ -96,11 +96,11 @@
       "elenco": [
         {
           "chi": "Forza",
-          "fa": "Incampo distingue ciò senza cui il diritto sarebbe impensabile da scelte normative contingenti: una norma posta può cambiare senza far venir meno il diritto."
+          "fa": "Criterio ad intra: il rapporto tra la norma e l’ordinamento nel suo complesso. Senza i doveri necessari il diritto sarebbe impensabile; quelli solo possibili possono cambiare senza far venir meno il diritto."
         },
         {
           "chi": "Oggetto",
-          "fa": "Le norme di condotta orientano l’azione; quelle di struttura regolano produzione, trasformazione e riconoscimento delle norme."
+          "fa": "Criterio ad extra: le norme di condotta (primarie) istituiscono e regolano i rapporti giuridici; quelle di struttura (secondarie) organizzano le norme, ne fissano autori e criteri di validità."
         },
         {
           "chi": "Obbligo e permesso",
@@ -271,20 +271,20 @@
           "testo": "Verità dell’affermazione",
           "x": 900,
           "y": 450,
-          "concetto": "verita",
-          "sotto": "dipende dalla norma esistente"
+          "concetto": "verita-semantica",
+          "sotto": "falsa se l’obbligo non esiste"
         }
       ],
       "archi": [
         {
           "da": "l",
           "a": "t",
-          "testo": "può porre"
+          "testo": "comprende"
         },
         {
           "da": "l",
           "a": "r",
-          "testo": "può descrivere"
+          "testo": "comprende"
         },
         {
           "da": "t",
@@ -294,25 +294,25 @@
         {
           "da": "r",
           "a": "v",
-          "testo": "si valuta per"
+          "testo": "si misura con la"
         }
       ],
       "elenco": [
         {
           "chi": "Thetica",
-          "fa": "Il legislatore dispone un obbligo: l’enunciazione pone deonticamente lo status. L’analisi della sua autoverificazione presuppone l’atto giuridico valido."
+          "fa": "Il legislatore dice «Si dispone che Op»: l’obbligo nasce con l’enunciazione, che perciò si autoverifica. Il mondo si adatta alle parole."
         },
         {
           "chi": "Rhetica",
-          "fa": "Il giurista afferma che un obbligo esiste: la sua affermazione può essere falsa e non crea da sola l’obbligo."
+          "fa": "Il giurista dice «Affermo che Op»: conosce un obbligo che esiste già, non lo crea; la sua affermazione è falsa se l’obbligo non c’è."
         },
         {
           "chi": "Condizioni dell’atto",
-          "fa": "Competenza, contesto e condizioni di felicità distinguono l’atto riuscito da una frase pronunciata senza il potere di produrne gli effetti."
+          "fa": "Le condizioni di felicità (presente indicativo, prima persona, qui e ora) sono i requisiti perché un atto linguistico come la promessa riesca."
         },
         {
-          "chi": "Regole costitutive",
-          "fa": "Una regola può rendere possibile un fatto istituzionale; non si limita sempre a comandare una condotta già pensabile senza di essa."
+          "chi": "Norme costitutive",
+          "fa": "Eseguono se stesse appena validamente poste, senza un destinatario che le adempia, e agiscono su un fatto istituzionale (la chiusura di una seduta)."
         }
       ],
       "nota": "Le distinzioni riprendono il percorso da Austin e Searle a Conte e Carcaterra svolto nelle lezioni di Incampo."
@@ -387,19 +387,19 @@
           "testo": "si realizza nella"
         },
         {
-          "da": "s",
+          "da": "st",
           "a": "l",
-          "testo": "si comprende con"
+          "testo": "unisce"
         },
         {
           "da": "s",
           "a": "st",
-          "testo": "si svolge nello"
+          "testo": "si fa"
         },
         {
-          "da": "s",
+          "da": "st",
           "a": "so",
-          "testo": "si comprende con"
+          "testo": "unisce"
         },
         {
           "da": "st",
@@ -419,7 +419,7 @@
         },
         {
           "chi": "Liberale e sociale",
-          "fa": "Le due idee si integrano quando la società è sviluppo della persona. Le versioni unilaterali sacrificano rispettivamente il legame sociale o il valore del singolo."
+          "fa": "Per Moro lo Stato è «liberale perché sociale e sociale perché liberale»: le due idee si integrano. Le versioni unilaterali sacrificano il legame sociale o il valore del singolo."
         },
         {
           "chi": "Stato e giustizia",
@@ -464,7 +464,7 @@
           "x": 600,
           "y": 240,
           "concetto": "politica",
-          "sotto": "identità comune · solidarietà"
+          "sotto": "bene comune · solidarietà"
         },
         {
           "id": "f",
@@ -504,7 +504,7 @@
           "x": 1050,
           "y": 630,
           "concetto": "carita",
-          "sotto": "accettazione dell’altro"
+          "sotto": "Tutto comprendente · accettazione"
         }
       ],
       "archi": [
@@ -546,7 +546,7 @@
         },
         {
           "chi": "Politica",
-          "fa": "Integra mediante un’identità sovraindividuale e il bene comune; la sua appartenenza può escludere chi resta fuori."
+          "fa": "Fondata sul bene comune e regolata dalla solidarietà; crea un’identità sovraindividuale, ma la sua appartenenza può escludere chi resta fuori."
         },
         {
           "chi": "Famiglia",
@@ -562,7 +562,7 @@
         },
         {
           "chi": "Carità",
-          "fa": "Accoglie l’altro senza pretendere reciprocità: il suo rapporto con la giuridicità è atipico nel testo di Cotta."
+          "fa": "Rapporto ternario (Io, Tu e un terzo: Dio o l’Umanità) fondato sul Tutto comprendente e regolato dall’accettazione dell’altro, senza pretendere reciprocità."
         }
       ],
       "nota": "Per confrontare le forme considera ambito, principio costitutivo, movimento e principio regolativo. Includente/escludente descrive la struttura della relazione."

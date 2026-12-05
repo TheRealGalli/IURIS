@@ -390,22 +390,28 @@
   ],
   "relazioni": [
     {
-      "da": "obbligazione-naturale",
+      "da": "obbligazione",
+      "a": "rapporto-giuridico",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "obbligazione",
+      "a": "diritti-relativi",
+      "tipo": "crea",
+      "etichetta": "dà al creditore un diritto di tipo"
+    },
+    {
+      "da": "responsabilita-patrimoniale",
       "a": "obbligazione",
-      "tipo": "contrasta",
-      "etichetta": "non è coercibile come"
+      "tipo": "collegato",
+      "etichetta": "rende giuridico il vincolo dell'"
     },
     {
-      "da": "regresso",
-      "a": "solidarieta",
-      "tipo": "collegato",
-      "etichetta": "ripartisce il peso della"
-    },
-    {
-      "da": "anatocismo",
-      "a": "interessi",
-      "tipo": "collegato",
-      "etichetta": "capitalizza gli"
+      "da": "fonti-delle-obbligazioni",
+      "a": "obbligazione",
+      "tipo": "crea",
+      "etichetta": "fanno nascere l'"
     },
     {
       "da": "contratto",
@@ -414,16 +420,52 @@
       "etichetta": "è la prima delle"
     },
     {
+      "da": "responsabilita-extracontrattuale",
+      "a": "fonti-delle-obbligazioni",
+      "tipo": "esempio-di",
+      "etichetta": "è una fonte tra le"
+    },
+    {
+      "da": "promessa-unilaterale",
+      "a": "fonti-delle-obbligazioni",
+      "tipo": "esempio-di",
+      "etichetta": "è una delle"
+    },
+    {
+      "da": "gestione-di-affari-altrui",
+      "a": "fonti-delle-obbligazioni",
+      "tipo": "esempio-di",
+      "etichetta": "è una delle"
+    },
+    {
+      "da": "pagamento-dell-indebito",
+      "a": "fonti-delle-obbligazioni",
+      "tipo": "esempio-di",
+      "etichetta": "è una delle"
+    },
+    {
+      "da": "arricchimento-senza-causa",
+      "a": "fonti-delle-obbligazioni",
+      "tipo": "esempio-di",
+      "etichetta": "è una delle"
+    },
+    {
       "da": "inadempimento",
       "a": "obbligazione",
       "tipo": "contrasta",
-      "etichetta": "è la mancata o inesatta attuazione dell'"
+      "etichetta": "è la mancata attuazione dell'"
     },
     {
       "da": "adempimento",
       "a": "prestazione",
       "tipo": "collegato",
       "etichetta": "è l'esatta esecuzione della"
+    },
+    {
+      "da": "obbligazione-naturale",
+      "a": "obbligazione",
+      "tipo": "contrasta",
+      "etichetta": "non è coercibile come l'"
     },
     {
       "da": "obbligazione-naturale",
@@ -435,7 +477,13 @@
       "da": "convivenza-di-fatto",
       "a": "obbligazione-naturale",
       "tipo": "esempio-di",
-      "etichetta": "offre con i contributi al partner un esempio di"
+      "etichetta": "offre un caso tipico di"
+    },
+    {
+      "da": "prestazione",
+      "a": "obbligazione",
+      "tipo": "parte-di",
+      "etichetta": "è l'oggetto dell'"
     },
     {
       "da": "obbligazioni-di-mezzi-e-di-risultato",
@@ -444,10 +492,10 @@
       "etichetta": "indicano quando si ha"
     },
     {
-      "da": "fideiussione",
-      "a": "solidarieta",
-      "tipo": "crea",
-      "etichetta": "obbliga il garante in"
+      "da": "solidarieta",
+      "a": "obbligazione-parziaria",
+      "tipo": "contrasta",
+      "etichetta": "si oppone all'"
     },
     {
       "da": "solidarieta",
@@ -456,16 +504,22 @@
       "etichetta": "estende a tutti i condebitori l'"
     },
     {
-      "da": "responsabilita-extracontrattuale",
+      "da": "regresso",
       "a": "solidarieta",
-      "tipo": "crea",
-      "etichetta": "vincola più danneggianti in"
+      "tipo": "parte-di",
+      "etichetta": "ripartisce il peso della"
     },
     {
-      "da": "erede",
-      "a": "obbligazione-parziaria",
+      "da": "obbligazione-indivisibile",
+      "a": "solidarieta",
       "tipo": "collegato",
-      "etichetta": "paga i debiti ereditari pro quota, come in un'"
+      "etichetta": "segue le norme della"
+    },
+    {
+      "da": "fideiussione",
+      "a": "solidarieta",
+      "tipo": "crea",
+      "etichetta": "obbliga il garante in"
     },
     {
       "da": "fideiussione",
@@ -474,22 +528,10 @@
       "etichetta": "dà al garante che ha pagato il"
     },
     {
-      "da": "impossibilita-sopravvenuta",
-      "a": "obbligazione-alternativa",
-      "tipo": "causa",
-      "etichetta": "di una prestazione rende semplice l'"
-    },
-    {
-      "da": "obbligazione-facoltativa",
-      "a": "prestazione-in-luogo-dell-adempimento",
-      "tipo": "contrasta",
-      "etichetta": "prevede la sostituzione fin dall'origine, a differenza della"
-    },
-    {
-      "da": "principio-nominalistico",
-      "a": "mutuo",
-      "tipo": "collegato",
-      "etichetta": "governa la restituzione del denaro nel"
+      "da": "responsabilita-extracontrattuale",
+      "a": "solidarieta",
+      "tipo": "crea",
+      "etichetta": "vincola più danneggianti in"
     },
     {
       "da": "responsabilita-extracontrattuale",
@@ -498,10 +540,76 @@
       "etichetta": "fa nascere un"
     },
     {
+      "da": "erede",
+      "a": "obbligazione-parziaria",
+      "tipo": "collegato",
+      "etichetta": "deve i debiti ereditari in un'"
+    },
+    {
+      "da": "obbligazione-alternativa",
+      "a": "obbligazione-facoltativa",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "impossibilita-sopravvenuta",
+      "a": "obbligazione-alternativa",
+      "tipo": "causa",
+      "etichetta": "di una prestazione concentra l'"
+    },
+    {
+      "da": "obbligazione-facoltativa",
+      "a": "prestazione-in-luogo-dell-adempimento",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "principio-nominalistico",
+      "a": "debito-di-valore",
+      "tipo": "contrasta",
+      "etichetta": "non si applica al"
+    },
+    {
+      "da": "principio-nominalistico",
+      "a": "mutuo",
+      "tipo": "collegato",
+      "etichetta": "regola la restituzione nel"
+    },
+    {
+      "da": "interessi-moratori",
+      "a": "interessi",
+      "tipo": "esempio-di",
+      "etichetta": "sono una specie di"
+    },
+    {
+      "da": "interessi-moratori",
+      "a": "mora-del-debitore",
+      "tipo": "collegato",
+      "etichetta": "decorrono dalla"
+    },
+    {
       "da": "interessi-moratori",
       "a": "danno-da-inadempimento",
       "tipo": "collegato",
       "etichetta": "liquidano senza prova il"
+    },
+    {
+      "da": "anatocismo",
+      "a": "interessi",
+      "tipo": "collegato",
+      "etichetta": "capitalizza gli"
+    },
+    {
+      "da": "anatocismo",
+      "a": "conto-corrente-bancario",
+      "tipo": "collegato",
+      "etichetta": "ha regole speciali nel"
+    },
+    {
+      "da": "usura",
+      "a": "interessi",
+      "tipo": "collegato",
+      "etichetta": "colpisce gli eccessivi"
     },
     {
       "da": "usura",
@@ -510,10 +618,10 @@
       "etichetta": "rende senza interessi il"
     },
     {
-      "da": "anatocismo",
-      "a": "conto-corrente-bancario",
+      "da": "ritardi-nelle-transazioni-commerciali",
+      "a": "interessi",
       "tipo": "collegato",
-      "etichetta": "ha regole speciali nel"
+      "etichetta": "fissano un tasso più alto per gli"
     }
   ],
   "eventi": [
@@ -1929,55 +2037,224 @@
     "testo": "Il rapporto obbligatorio",
     "figli": [
       {
-        "testo": "Rapporto e prestazione",
+        "testo": "L'obbligazione",
+        "nota": "il debitore deve una prestazione patrimoniale al creditore",
+        "concetto": "obbligazione",
         "figli": [
           {
-            "testo": "Obbligazione",
-            "concetto": "obbligazione"
+            "testo": "Credito come diritto relativo",
+            "nota": "si fa valere solo verso il debitore, con la sua cooperazione",
+            "concetto": "diritti-relativi"
           },
           {
-            "testo": "Fonti delle obbligazioni",
-            "concetto": "fonti-delle-obbligazioni"
+            "testo": "Credito e diritto reale",
+            "nota": "pretesa verso una persona vs potere immediato e assoluto sulla cosa"
           },
           {
-            "testo": "Obbligazione naturale",
-            "concetto": "obbligazione-naturale"
+            "testo": "Dovere di correttezza",
+            "nota": "per debitore e creditore (art. 1175)"
           },
           {
-            "testo": "Prestazione",
-            "concetto": "prestazione"
-          },
-          {
-            "testo": "Obbligazioni di mezzi e di risultato",
-            "concetto": "obbligazioni-di-mezzi-e-di-risultato"
+            "testo": "Responsabilità patrimoniale",
+            "nota": "il debitore risponde con tutti i beni presenti e futuri (art. 2740)",
+            "concetto": "responsabilita-patrimoniale",
+            "figli": [
+              {
+                "testo": "Espropriazione forzata",
+                "nota": "per i debiti di denaro: vendita dei beni del debitore",
+                "concetto": "espropriazione-forzata"
+              },
+              {
+                "testo": "Esecuzione in forma specifica",
+                "nota": "consegna, fare fungibile, distruzione di quanto fatto (artt. 2930-2933)"
+              },
+              {
+                "testo": "Esecuzione dell'obbligo di contrarre",
+                "nota": "sentenza con gli effetti del contratto non concluso (art. 2932)",
+                "concetto": "esecuzione-specifica-dell-obbligo-di-contrarre"
+              },
+              {
+                "testo": "Risarcimento del danno",
+                "nota": "negli altri casi (fare infungibile): credito in denaro"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Soggetti e oggetto",
+        "testo": "Fonti delle obbligazioni",
+        "nota": "contratto, fatto illecito, altri atti o fatti idonei (art. 1173)",
+        "concetto": "fonti-delle-obbligazioni",
         "figli": [
           {
+            "testo": "Contratto",
+            "nota": "accordo che costituisce un rapporto patrimoniale (artt. 1321 ss.)",
+            "concetto": "contratto"
+          },
+          {
+            "testo": "Fatto illecito",
+            "nota": "fonte della responsabilità extracontrattuale (artt. 2043 ss.)",
+            "concetto": "responsabilita-extracontrattuale"
+          },
+          {
+            "testo": "Altri atti o fatti idonei",
+            "nota": "categoria aperta, ma serve il riconoscimento dell'ordinamento",
+            "figli": [
+              {
+                "testo": "Promesse unilaterali",
+                "nota": "artt. 1987-1991 c.c.",
+                "concetto": "promessa-unilaterale"
+              },
+              {
+                "testo": "Titoli di credito",
+                "nota": "artt. 1992-2027 c.c.",
+                "concetto": "titolo-di-credito"
+              },
+              {
+                "testo": "Gestione di affari altrui",
+                "nota": "artt. 2028-2032 c.c.",
+                "concetto": "gestione-di-affari-altrui"
+              },
+              {
+                "testo": "Pagamento dell'indebito",
+                "nota": "artt. 2033-2040 c.c.",
+                "concetto": "pagamento-dell-indebito"
+              },
+              {
+                "testo": "Arricchimento senza causa",
+                "nota": "artt. 2041-2042 c.c.",
+                "concetto": "arricchimento-senza-causa"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Obbligazione naturale",
+        "nota": "dovere morale o sociale senza azione in giudizio (art. 2034)",
+        "concetto": "obbligazione-naturale",
+        "figli": [
+          {
+            "testo": "Soluti retentio",
+            "nota": "unico effetto: ciò che si è pagato non si ripete"
+          },
+          {
+            "testo": "Condizioni dell'irripetibilità",
+            "nota": "prestazione spontanea, adempiente capace, proporzionalità"
+          },
+          {
+            "testo": "Convivenza di fatto",
+            "nota": "esempio: i contributi al mantenimento del partner",
+            "concetto": "convivenza-di-fatto"
+          },
+          {
+            "testo": "Debito di gioco",
+            "nota": "esempio previsto dalla legge (art. 1933)"
+          },
+          {
+            "testo": "Donazione",
+            "nota": "diversa: nasce da spirito di liberalità, non da un dovere",
+            "concetto": "donazione"
+          }
+        ]
+      },
+      {
+        "testo": "La prestazione",
+        "nota": "valutabile in denaro, per un interesse anche non patrimoniale (art. 1174)",
+        "concetto": "prestazione",
+        "figli": [
+          {
+            "testo": "Requisiti",
+            "nota": "possibile, lecita, determinata o determinabile"
+          },
+          {
+            "testo": "Dare, fare, non fare",
+            "nota": "le tre forme della condotta dovuta"
+          },
+          {
+            "testo": "Obbligazioni di mezzi e di risultato",
+            "nota": "attività diligente (medico) o esito promesso (appaltatore)",
+            "concetto": "obbligazioni-di-mezzi-e-di-risultato"
+          },
+          {
+            "testo": "Fungibile e infungibile",
+            "nota": "secondo che conti o no chi esegue"
+          },
+          {
+            "testo": "Generica e specifica",
+            "nota": "diventa specifica con l'individuazione; qualità media (art. 1178)"
+          }
+        ]
+      },
+      {
+        "testo": "I soggetti",
+        "nota": "creditore (attivo) e debitore (passivo)",
+        "figli": [
+          {
+            "testo": "Soggetto determinabile",
+            "nota": "individuato dopo: chi ritrova il cane smarrito"
+          },
+          {
+            "testo": "Obbligazione ambulatoria",
+            "nota": "il credito circola: titoli di credito, cambiale"
+          },
+          {
             "testo": "Solidarietà",
-            "concetto": "solidarieta"
+            "nota": "ciascuno deve o può esigere l'intero; passiva presunta (art. 1294)",
+            "concetto": "solidarieta",
+            "figli": [
+              {
+                "testo": "Rapporti esterni",
+                "nota": "il pagamento di uno libera tutti; eccezioni comuni e personali"
+              },
+              {
+                "testo": "Rapporti interni",
+                "nota": "quote presunte uguali, salvo interesse esclusivo (art. 1298)"
+              },
+              {
+                "testo": "Regresso",
+                "nota": "chi ha pagato recupera le quote degli altri (art. 1299)",
+                "concetto": "regresso"
+              }
+            ]
           },
           {
             "testo": "Obbligazione parziaria",
+            "nota": "ciascuno deve o esige solo la sua quota (debiti ereditari)",
             "concetto": "obbligazione-parziaria"
           },
           {
-            "testo": "Regresso",
-            "concetto": "regresso"
-          },
-          {
             "testo": "Obbligazione indivisibile",
+            "nota": "prestazione non frazionabile: regole della solidarietà (art. 1317)",
             "concetto": "obbligazione-indivisibile"
+          }
+        ]
+      },
+      {
+        "testo": "Semplici, alternative, facoltative",
+        "figli": [
+          {
+            "testo": "Obbligazione semplice",
+            "nota": "una sola prestazione dovuta"
           },
           {
             "testo": "Obbligazione alternativa",
-            "concetto": "obbligazione-alternativa"
+            "nota": "più prestazioni dedotte, il debitore ne esegue una (art. 1285)",
+            "concetto": "obbligazione-alternativa",
+            "figli": [
+              {
+                "testo": "Scelta",
+                "nota": "al debitore, salvo che spetti al creditore o a un terzo (art. 1286)"
+              },
+              {
+                "testo": "Concentrazione",
+                "nota": "con la scelta o l'impossibilità di una diventa semplice"
+              }
+            ]
           },
           {
             "testo": "Obbligazione facoltativa",
+            "nota": "una prestazione dovuta, ma ci si libera con un'altra",
             "concetto": "obbligazione-facoltativa"
           }
         ]
@@ -1986,28 +2263,81 @@
         "testo": "Denaro e interessi",
         "figli": [
           {
-            "testo": "Principio nominalistico",
-            "concetto": "principio-nominalistico"
+            "testo": "Obbligazione pecuniaria",
+            "nota": "per alcuni obbligazione generica, per altri figura autonoma"
           },
           {
-            "testo": "Debito di valore",
-            "concetto": "debito-di-valore"
+            "testo": "Principio nominalistico",
+            "nota": "si paga il valore nominale in moneta legale (art. 1277)",
+            "concetto": "principio-nominalistico",
+            "figli": [
+              {
+                "testo": "Debito di valuta",
+                "nota": "una somma di denaro fin dall'inizio: nominalismo pieno"
+              },
+              {
+                "testo": "Debito di valore",
+                "nota": "si stima e rivaluta alla liquidazione (risarcimento)",
+                "concetto": "debito-di-valore"
+              },
+              {
+                "testo": "Debito in moneta estera",
+                "nota": "si paga in euro, salvo clausola «effettivo» (artt. 1278-1279)"
+              }
+            ]
           },
           {
             "testo": "Interessi",
-            "concetto": "interessi"
-          },
-          {
-            "testo": "Interessi moratori",
-            "concetto": "interessi-moratori"
-          },
-          {
-            "testo": "Anatocismo",
-            "concetto": "anatocismo"
-          },
-          {
-            "testo": "Usura",
-            "concetto": "usura"
+            "nota": "obbligazione pecuniaria accessoria, in percentuale e nel tempo",
+            "concetto": "interessi",
+            "figli": [
+              {
+                "testo": "Per fonte",
+                "figli": [
+                  {
+                    "testo": "Interessi legali",
+                    "nota": "tasso dell'art. 1284: 1,60% dal 1° gennaio 2026"
+                  },
+                  {
+                    "testo": "Interessi convenzionali",
+                    "nota": "oltre il tasso legale solo per iscritto"
+                  },
+                  {
+                    "testo": "Tasso dei ritardi commerciali",
+                    "nota": "dalla domanda giudiziale, se le parti non hanno fissato il tasso",
+                    "concetto": "ritardi-nelle-transazioni-commerciali"
+                  }
+                ]
+              },
+              {
+                "testo": "Per funzione",
+                "figli": [
+                  {
+                    "testo": "Interessi corrispettivi",
+                    "nota": "remunerano il godimento del denaro altrui (mutuo)"
+                  },
+                  {
+                    "testo": "Interessi compensativi",
+                    "nota": "ristorano il mancato godimento di un'utilità (art. 1499)"
+                  },
+                  {
+                    "testo": "Interessi moratori",
+                    "nota": "dal giorno della mora, senza prova del danno (art. 1224)",
+                    "concetto": "interessi-moratori"
+                  }
+                ]
+              },
+              {
+                "testo": "Usura",
+                "nota": "interessi oltre la soglia (l. 108/1996): nel mutuo non sono dovuti",
+                "concetto": "usura"
+              },
+              {
+                "testo": "Anatocismo",
+                "nota": "interessi sugli interessi: solo dalla domanda o per patto successivo",
+                "concetto": "anatocismo"
+              }
+            ]
           }
         ]
       }

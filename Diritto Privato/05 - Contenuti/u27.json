@@ -327,13 +327,13 @@
       "da": "revocazione-donazione",
       "a": "donazione",
       "tipo": "contrasta",
-      "etichetta": "scioglie nei soli casi di legge la"
+      "etichetta": "scioglie, nei casi di legge, la"
     },
     {
       "da": "trascrizione",
       "a": "efficacia-dichiarativa-trascrizione",
-      "tipo": "collegato",
-      "etichetta": "ha di regola"
+      "tipo": "crea",
+      "etichetta": "produce di regola l'"
     },
     {
       "da": "continuita-trascrizioni",
@@ -344,20 +344,122 @@
     {
       "da": "titolo-per-trascrizione",
       "a": "trascrizione",
-      "tipo": "collegato",
-      "etichetta": "è il documento necessario per la"
+      "tipo": "parte-di",
+      "etichetta": "è un requisito della"
     },
     {
       "da": "donazione-indiretta",
       "a": "simulazione",
       "tipo": "contrasta",
-      "etichetta": "si distingue dalla donazione dissimulata della"
+      "etichetta": "si distingue dalla"
     },
     {
       "da": "doppia-alienazione-immobiliare",
       "a": "consenso-traslativo",
       "tipo": "contrasta",
       "etichetta": "fa prevalere la trascrizione sul"
+    },
+    {
+      "da": "donazione",
+      "a": "contratto",
+      "tipo": "esempio-di",
+      "etichetta": "è un tipo di"
+    },
+    {
+      "da": "donazione-indiretta",
+      "a": "donazione",
+      "tipo": "collegato",
+      "etichetta": "produce lo stesso risultato della"
+    },
+    {
+      "da": "comodato",
+      "a": "donazione",
+      "tipo": "contrasta",
+      "etichetta": "è gratuito ma non è una"
+    },
+    {
+      "da": "revocazione-donazione",
+      "a": "azione-di-riduzione",
+      "tipo": "contrasta",
+      "etichetta": "è un rimedio diverso dall'"
+    },
+    {
+      "da": "revocazione-donazione",
+      "a": "risoluzione-per-inadempimento",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "trascrizione",
+      "a": "pubblicita",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "trascrizione",
+      "a": "doppia-alienazione-immobiliare",
+      "tipo": "collegato",
+      "etichetta": "risolve la"
+    },
+    {
+      "da": "doppia-alienazione-immobiliare",
+      "a": "possesso-vale-titolo",
+      "tipo": "contrasta",
+      "etichetta": "segue regole diverse dal"
+    },
+    {
+      "da": "trascrizione",
+      "a": "usucapione-abbreviata",
+      "tipo": "causa",
+      "etichetta": "concorre a produrre l'"
+    },
+    {
+      "da": "trascrizione",
+      "a": "iscrizione-ipotecaria",
+      "tipo": "contrasta",
+      "etichetta": "è dichiarativa, a differenza dell'"
+    },
+    {
+      "da": "trascrizione-acquisti-successori",
+      "a": "trascrizione",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "trascrizione-divisione",
+      "a": "trascrizione",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "trascrizione-domande-giudiziali",
+      "a": "trascrizione",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "trascrizione-del-preliminare",
+      "a": "trascrizione",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "trascrizione-acquisti-successori",
+      "a": "continuita-trascrizioni",
+      "tipo": "influenza",
+      "etichetta": "assicura la"
+    },
+    {
+      "da": "trascrizione-domande-giudiziali",
+      "a": "azione-di-riduzione",
+      "tipo": "influenza",
+      "etichetta": "prenota gli effetti dell'"
+    },
+    {
+      "da": "atto-pubblico",
+      "a": "titolo-per-trascrizione",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
     }
   ],
   "eventi": [
@@ -1841,19 +1943,171 @@
         "figli": [
           {
             "testo": "Donazione",
-            "concetto": "donazione"
+            "nota": "contratto che arricchisce per spirito di liberalità (art. 769)",
+            "concetto": "donazione",
+            "figli": [
+              {
+                "testo": "Spirito di liberalità",
+                "nota": "è la causa della donazione; l'atto è spontaneo",
+                "concetto": "causa-del-contratto"
+              },
+              {
+                "testo": "Arricchimento",
+                "nota": "donazione dispositiva (diritto) od obbligatoria (obbligo)"
+              },
+              {
+                "testo": "Donazione remuneratoria",
+                "nota": "per riconoscenza o meriti; non revocabile (art. 770)"
+              },
+              {
+                "testo": "Liberalità d'uso",
+                "nota": "regali di nozze o compleanno: non sono donazioni"
+              },
+              {
+                "testo": "Gratuito senza arricchimento",
+                "nota": "il comodato è gratuito ma non arricchisce stabilmente",
+                "concetto": "comodato"
+              }
+            ]
           },
           {
             "testo": "Donazione indiretta",
-            "concetto": "donazione-indiretta"
+            "nota": "atto con causa diversa che arricchisce (art. 809)",
+            "concetto": "donazione-indiretta",
+            "figli": [
+              {
+                "testo": "Pagamento del debito altrui",
+                "nota": "es. pagare le tasse universitarie di uno studente"
+              },
+              {
+                "testo": "Negozio misto con donazione",
+                "nota": "vendita a prezzo molto inferiore, voluta come liberalità"
+              },
+              {
+                "testo": "Regime",
+                "nota": "forma dell'atto usato; revocazione, riduzione e collazione"
+              }
+            ]
           },
           {
-            "testo": "Donazione modale",
-            "concetto": "donazione-modale"
+            "testo": "Donazione simulata",
+            "nota": "vendita finta che nasconde una donazione; vale se in atto pubblico",
+            "concetto": "simulazione"
+          },
+          {
+            "testo": "Capacità e forma",
+            "figli": [
+              {
+                "testo": "Capacità di donare",
+                "nota": "esclusi minori, interdetti, inabilitati (art. 774)"
+              },
+              {
+                "testo": "Atto pubblico con due testimoni",
+                "nota": "forma richiesta a pena di nullità (art. 782)",
+                "concetto": "atto-pubblico"
+              },
+              {
+                "testo": "Donazione di modico valore",
+                "nota": "per i mobili basta la consegna (art. 783)"
+              },
+              {
+                "testo": "Divieti",
+                "nota": "mandato a scegliere il donatario; dono all'ex tutore (artt. 778–779)"
+              }
+            ]
+          },
+          {
+            "testo": "Oggetto",
+            "figli": [
+              {
+                "testo": "Beni futuri",
+                "nota": "la loro donazione è nulla (art. 771)",
+                "concetto": "beni-futuri"
+              },
+              {
+                "testo": "Cosa altrui",
+                "nota": "nulla se data come propria; obbligatoria se consapevole (SU 5068/2016)"
+              }
+            ]
+          },
+          {
+            "testo": "Clausole",
+            "figli": [
+              {
+                "testo": "Riserva di usufrutto",
+                "nota": "per il donante e poi altri, non in modo successivo (art. 796)",
+                "concetto": "usufrutto"
+              },
+              {
+                "testo": "Donazione obnuziale",
+                "nota": "in vista di un matrimonio; effetto se celebrato (art. 785)"
+              },
+              {
+                "testo": "Riversibilità",
+                "nota": "i beni tornano se il donatario muore prima (art. 791)"
+              },
+              {
+                "testo": "Donazione modale",
+                "nota": "onere entro il valore ricevuto, non è corrispettivo (art. 793)",
+                "concetto": "donazione-modale",
+                "figli": [
+                  {
+                    "testo": "Adempimento dell'onere",
+                    "nota": "può chiederlo qualsiasi interessato"
+                  },
+                  {
+                    "testo": "Risoluzione per inadempimento",
+                    "nota": "solo se prevista nell'atto; la chiedono donante o eredi",
+                    "concetto": "risoluzione-per-inadempimento"
+                  }
+                ]
+              },
+              {
+                "testo": "Sostituzioni",
+                "nota": "negli stessi limiti dei testamenti (art. 795)"
+              }
+            ]
+          },
+          {
+            "testo": "Invalidità",
+            "figli": [
+              {
+                "testo": "Errore sul motivo",
+                "nota": "annulla se risulta dall'atto ed è l'unico (art. 787)"
+              },
+              {
+                "testo": "Motivo illecito",
+                "nota": "rende nulla la donazione alle stesse condizioni (art. 788)"
+              },
+              {
+                "testo": "Conferma degli eredi",
+                "nota": "sana la nulla dopo la morte del donante (art. 799)"
+              }
+            ]
           },
           {
             "testo": "Revocazione della donazione",
-            "concetto": "revocazione-donazione"
+            "nota": "solo per le cause di legge, con domanda giudiziale (art. 800)",
+            "concetto": "revocazione-donazione",
+            "figli": [
+              {
+                "testo": "Ingratitudine",
+                "nota": "ingiuria grave, rifiuto degli alimenti; entro un anno (art. 801)"
+              },
+              {
+                "testo": "Sopravvenienza di figli",
+                "nota": "entro cinque anni dall'ultimo figlio (artt. 803–804)"
+              },
+              {
+                "testo": "Donazioni irrevocabili",
+                "nota": "remuneratorie e obnuziali (art. 805)"
+              },
+              {
+                "testo": "Riduzione: rimedio diverso",
+                "nota": "tutela i legittimari, non il donante",
+                "concetto": "azione-di-riduzione"
+              }
+            ]
           }
         ]
       },
@@ -1862,40 +2116,245 @@
         "figli": [
           {
             "testo": "Trascrizione",
-            "concetto": "trascrizione"
+            "nota": "pubblicità di immobili e mobili registrati",
+            "concetto": "trascrizione",
+            "figli": [
+              {
+                "testo": "Pubblicità nei registri",
+                "nota": "rende conoscibili ai terzi atti, sentenze, domande",
+                "concetto": "pubblicita"
+              },
+              {
+                "testo": "Iscrizione dell'ipoteca",
+                "nota": "pubblicità dell'ipoteca: è costitutiva",
+                "concetto": "iscrizione-ipotecaria"
+              }
+            ]
           },
           {
-            "testo": "Efficacia dichiarativa della trascrizione",
-            "concetto": "efficacia-dichiarativa-trascrizione"
+            "testo": "Conflitto fra acquirenti",
+            "nota": "lo stesso titolare vende due volte",
+            "figli": [
+              {
+                "testo": "Mobili non registrati",
+                "nota": "prevale chi riceve per primo il possesso in buona fede",
+                "concetto": "possesso-vale-titolo"
+              },
+              {
+                "testo": "Doppia alienazione immobiliare",
+                "nota": "prevale chi trascrive per primo (art. 2644)",
+                "concetto": "doppia-alienazione-immobiliare"
+              }
+            ]
           },
           {
-            "testo": "Doppia alienazione immobiliare",
-            "concetto": "doppia-alienazione-immobiliare"
+            "testo": "Efficacia dichiarativa",
+            "nota": "rende l'acquisto opponibile, non lo produce",
+            "concetto": "efficacia-dichiarativa-trascrizione",
+            "figli": [
+              {
+                "testo": "Il diritto passa col consenso",
+                "nota": "la trascrizione non è elemento del contratto",
+                "concetto": "consenso-traslativo"
+              },
+              {
+                "testo": "Aspetto negativo",
+                "nota": "l'atto non trascritto non si oppone a chi trascrive prima"
+              },
+              {
+                "testo": "Aspetto positivo",
+                "nota": "l'atto trascritto vale anche verso chi non lo conosceva"
+              },
+              {
+                "testo": "Non sana l'invalidità",
+                "nota": "né fa acquistare dal non proprietario"
+              },
+              {
+                "testo": "Usucapione abbreviata",
+                "nota": "eccezione: titolo trascritto, dieci anni (art. 1159)",
+                "concetto": "usucapione-abbreviata"
+              }
+            ]
           },
           {
-            "testo": "Titolo per la trascrizione",
-            "concetto": "titolo-per-trascrizione"
+            "testo": "Chi sono i terzi",
+            "figli": [
+              {
+                "testo": "Terzi",
+                "nota": "aventi causa dallo stesso autore sullo stesso immobile"
+              },
+              {
+                "testo": "Non terzi",
+                "nota": "subacquirente, rappresentante, notaio, creditore chirografario"
+              }
+            ]
+          },
+          {
+            "testo": "Registri e titolo",
+            "figli": [
+              {
+                "testo": "Registri a base personale",
+                "nota": "formalità annotate per persona, non per immobile"
+              },
+              {
+                "testo": "Sistema tavolare",
+                "nota": "a base reale, in alcune province del Nord-Est"
+              },
+              {
+                "testo": "Conservatore",
+                "nota": "non controlla la validità, solo titolo e nota"
+              },
+              {
+                "testo": "Titolo per la trascrizione",
+                "nota": "sentenza, atto pubblico, scrittura autenticata (art. 2657)",
+                "concetto": "titolo-per-trascrizione"
+              },
+              {
+                "testo": "Scrittura privata semplice",
+                "nota": "basta per la vendita, non per trascriverla",
+                "concetto": "scrittura-privata"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Continuità, acquisti ereditari e domande giudiziali",
+        "testo": "Continuità, acquisti ereditari e domande",
         "figli": [
           {
             "testo": "Continuità delle trascrizioni",
-            "concetto": "continuita-trascrizioni"
+            "nota": "contro l'acquirente nulla vale se il suo acquisto non è trascritto",
+            "concetto": "continuita-trascrizioni",
+            "figli": [
+              {
+                "testo": "Catena dei passaggi",
+                "nota": "si risale ai titoli dei venditori precedenti (art. 2650)"
+              },
+              {
+                "testo": "Lacuna colmata",
+                "nota": "le formalità successive valgono secondo il loro ordine"
+              }
+            ]
           },
           {
-            "testo": "Trascrizione degli acquisti successori",
-            "concetto": "trascrizione-acquisti-successori"
+            "testo": "Atti da trascrivere (art. 2643)",
+            "figli": [
+              {
+                "testo": "Trasferimenti e diritti reali",
+                "nota": "su immobili, comprese le rinunce",
+                "concetto": "diritti-reali"
+              },
+              {
+                "testo": "Locazioni ultranovennali",
+                "nota": "diritti personali di godimento di lunga durata",
+                "concetto": "locazione"
+              },
+              {
+                "testo": "Transazioni",
+                "nota": "su questi diritti",
+                "concetto": "transazione"
+              },
+              {
+                "testo": "Sentenze costitutive",
+                "nota": "e atti con gli stessi effetti (art. 2645)"
+              },
+              {
+                "testo": "Contratto preliminare",
+                "nota": "dal 1997: prenota gli effetti del definitivo (art. 2645-bis)",
+                "concetto": "trascrizione-del-preliminare"
+              },
+              {
+                "testo": "Mobili registrati",
+                "nota": "regole proprie (artt. 2683 ss.)"
+              }
+            ]
           },
           {
-            "testo": "Trascrizione della divisione",
-            "concetto": "trascrizione-divisione"
+            "testo": "Acquisti a causa di morte",
+            "nota": "serve soprattutto alla continuità (art. 2648)",
+            "concetto": "trascrizione-acquisti-successori",
+            "figli": [
+              {
+                "testo": "Accettazione dell'eredità",
+                "nota": "se comprende immobili, anche tacita",
+                "concetto": "accettazione-eredita"
+              },
+              {
+                "testo": "Acquisto del legato",
+                "nota": "di immobili",
+                "concetto": "legato"
+              }
+            ]
           },
           {
-            "testo": "Trascrizione delle domande giudiziali",
-            "concetto": "trascrizione-domande-giudiziali"
+            "testo": "Divisioni",
+            "nota": "si trascrivono le divisioni di immobili (art. 2646)",
+            "concetto": "trascrizione-divisione",
+            "figli": [
+              {
+                "testo": "Opposizione dei creditori",
+                "nota": "trascritta prima, rende la divisione inopponibile (art. 1113)"
+              },
+              {
+                "testo": "Partecipazione alla divisione",
+                "nota": "creditori e aventi causa dei comunisti"
+              }
+            ]
+          },
+          {
+            "testo": "Rapporti fra coniugi (art. 2647)",
+            "figli": [
+              {
+                "testo": "Fondo patrimoniale",
+                "nota": "la sua costituzione sugli immobili",
+                "concetto": "fondo-patrimoniale"
+              },
+              {
+                "testo": "Convenzioni matrimoniali",
+                "nota": "che escludono beni dalla comunione; serve anche l'annotazione"
+              },
+              {
+                "testo": "Scioglimento della comunione",
+                "nota": "e acquisti di beni personali",
+                "concetto": "scioglimento-della-comunione"
+              }
+            ]
+          },
+          {
+            "testo": "Domande giudiziali",
+            "nota": "effetto prenotativo: sentenza opponibile a chi acquista dopo",
+            "concetto": "trascrizione-domande-giudiziali",
+            "figli": [
+              {
+                "testo": "Non è vittoria",
+                "nota": "l'effetto dipende dall'accoglimento"
+              },
+              {
+                "testo": "Domande diverse",
+                "nota": "risoluzione, simulazione, nullità, annullamento, revocatoria"
+              },
+              {
+                "testo": "Riduzione delle donazioni",
+                "nota": "art. 2652 n. 1 dopo la l. 182/2025"
+              },
+              {
+                "testo": "Riduzione delle disposizioni testamentarie",
+                "nota": "n. 8: salvi gli acquirenti se trascritta dopo tre anni"
+              }
+            ]
+          },
+          {
+            "testo": "Come si esegue",
+            "figli": [
+              {
+                "testo": "Ufficio di pubblicità immobiliare",
+                "nota": "del luogo del bene: titolo e nota di trascrizione"
+              },
+              {
+                "testo": "Errori della nota",
+                "nota": "invalidano solo se creano incertezza (art. 2665)"
+              }
+            ]
           }
         ]
       }

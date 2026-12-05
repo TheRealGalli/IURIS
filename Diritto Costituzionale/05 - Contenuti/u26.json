@@ -340,169 +340,187 @@
   }
  ],
  "relazioni": [
-  {
-   "da": "regioni",
-   "a": "stato-regionale",
-   "tipo": "parte-di",
-   "etichetta": "caratterizzano lo"
-  },
-  {
-   "da": "riforma-del-titolo-v",
-   "a": "regioni",
-   "tipo": "evolve-in",
-   "etichetta": "rafforza le"
-  },
-  {
-   "da": "riforma-del-titolo-v",
-   "a": "autonomia-differenziata",
-   "tipo": "crea",
-   "etichetta": "introduce l'"
-  },
-  {
-   "da": "riforma-del-titolo-v",
-   "a": "sussidiarieta",
-   "tipo": "crea",
-   "etichetta": "costituzionalizza la"
-  },
-  {
-   "da": "principio-autonomista",
-   "a": "regioni",
-   "tipo": "causa",
-   "etichetta": "fonda le"
-  },
-  {
-   "da": "commissione-dei-75",
-   "a": "regioni",
-   "tipo": "crea",
-   "etichetta": "progetta l'ordinamento delle"
-  },
-  {
-   "da": "costantino-mortati",
-   "a": "autonomia-regionale",
-   "tipo": "interpreta",
-   "etichetta": "definisce l'autonomia"
-  },
-  {
-   "da": "autonomia-regionale",
-   "a": "regioni",
-   "tipo": "parte-di",
-   "etichetta": "è il carattere delle"
-  },
-  {
-   "da": "autonomia-finanziaria",
-   "a": "autonomia-regionale",
-   "tipo": "parte-di",
-   "etichetta": "è una qualità dell'"
-  },
-  {
-   "da": "autarchia",
-   "a": "autonomia-regionale",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dall'"
-  },
-  {
-   "da": "autonomia-regionale",
-   "a": "indirizzo-politico",
-   "tipo": "collegato",
-   "etichetta": "comprende un proprio"
-  },
-  {
-   "da": "unita-e-indivisibilita-della-repubblica",
-   "a": "autonomia-regionale",
-   "tipo": "contrasta",
-   "etichetta": "segna il confine dell'"
-  },
-  {
-   "da": "regioni",
-   "a": "stato-federale",
-   "tipo": "contrasta",
-   "etichetta": "si distinguono dagli Stati membri dello"
-  },
-  {
-   "da": "variazioni-territoriali-regionali",
-   "a": "regioni",
-   "tipo": "collegato",
-   "etichetta": "modificano il territorio delle"
-  },
-  {
-   "da": "variazioni-territoriali-regionali",
-   "a": "legge-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "per nuove Regioni richiedono una"
-  },
-  {
-   "da": "corpo-elettorale-regionale",
-   "a": "regioni",
-   "tipo": "parte-di",
-   "etichetta": "è la comunità attiva delle"
-  },
-  {
-   "da": "regioni",
-   "a": "conflitto-tra-stato-e-regioni",
-   "tipo": "collegato",
-   "etichetta": "difendono la loro sfera con il"
-  },
-  {
-   "da": "statuto-speciale",
-   "a": "legge-costituzionale",
-   "tipo": "esempio-di",
-   "etichetta": "è adottato con"
-  },
-  {
-   "da": "statuto-speciale",
-   "a": "minoranze-linguistiche",
-   "tipo": "collegato",
-   "etichetta": "tutela le"
-  },
-  {
-   "da": "statuto-regionale",
-   "a": "consiglio-regionale",
-   "tipo": "collegato",
-   "etichetta": "è approvato dal"
-  },
-  {
-   "da": "statuto-regionale",
-   "a": "referendum-regionale",
-   "tipo": "collegato",
-   "etichetta": "può essere sottoposto a"
-  },
-  {
-   "da": "statuto-regionale",
-   "a": "statuto-speciale",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dallo"
-  },
-  {
-   "da": "autonomia-differenziata",
-   "a": "statuto-speciale",
-   "tipo": "collegato",
-   "etichetta": "avvicina le Regioni ordinarie a quelle a"
-  },
-  {
-   "da": "legge-statutaria",
-   "a": "statuto-speciale",
-   "tipo": "collegato",
-   "etichetta": "decostituzionalizza la forma di governo dello"
-  },
-  {
-   "da": "statuto-speciale",
-   "a": "revisione-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "si modifica con la"
-  },
-  {
-   "da": "regioni",
-   "a": "ente-territoriale",
-   "tipo": "esempio-di",
-   "etichetta": "sono un"
-  },
-  {
-   "da": "autonomia-differenziata",
-   "a": "regioni",
-   "tipo": "collegato",
-   "etichetta": "può ampliare le funzioni delle"
-  }
- ],
+    {
+      "da": "regioni",
+      "a": "stato-regionale",
+      "tipo": "parte-di",
+      "etichetta": "caratterizzano lo"
+    },
+    {
+      "da": "riforma-del-titolo-v",
+      "a": "regioni",
+      "tipo": "influenza",
+      "etichetta": "rafforza le"
+    },
+    {
+      "da": "riforma-del-titolo-v",
+      "a": "autonomia-differenziata",
+      "tipo": "crea",
+      "etichetta": "introduce l'"
+    },
+    {
+      "da": "riforma-del-titolo-v",
+      "a": "sussidiarieta",
+      "tipo": "crea",
+      "etichetta": "costituzionalizza la"
+    },
+    {
+      "da": "principio-autonomista",
+      "a": "regioni",
+      "tipo": "causa",
+      "etichetta": "fonda le"
+    },
+    {
+      "da": "commissione-dei-75",
+      "a": "regioni",
+      "tipo": "crea",
+      "etichetta": "progetta l'ordinamento delle"
+    },
+    {
+      "da": "costantino-mortati",
+      "a": "autonomia",
+      "tipo": "interpreta",
+      "etichetta": "definisce l'"
+    },
+    {
+      "da": "autonomia-regionale",
+      "a": "autonomia",
+      "tipo": "esempio-di",
+      "etichetta": "è la forma più piena di"
+    },
+    {
+      "da": "autonomia-regionale",
+      "a": "regioni",
+      "tipo": "parte-di",
+      "etichetta": "è il carattere delle"
+    },
+    {
+      "da": "autonomia-finanziaria",
+      "a": "autonomia-regionale",
+      "tipo": "parte-di",
+      "etichetta": "è una qualità dell'"
+    },
+    {
+      "da": "autarchia",
+      "a": "autonomia-regionale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "autonomia-regionale",
+      "a": "indirizzo-politico",
+      "tipo": "collegato",
+      "etichetta": "comprende un proprio"
+    },
+    {
+      "da": "unita-e-indivisibilita-della-repubblica",
+      "a": "autonomia-regionale",
+      "tipo": "contrasta",
+      "etichetta": "segna il confine dell'"
+    },
+    {
+      "da": "regioni",
+      "a": "stato-federale",
+      "tipo": "contrasta",
+      "etichetta": "differiscono dai membri dello"
+    },
+    {
+      "da": "regioni",
+      "a": "decentramento-istituzionale",
+      "tipo": "esempio-di",
+      "etichetta": "realizzano il"
+    },
+    {
+      "da": "regioni",
+      "a": "enti-locali",
+      "tipo": "contrasta",
+      "etichetta": "fanno leggi, a differenza degli"
+    },
+    {
+      "da": "variazioni-territoriali-regionali",
+      "a": "regioni",
+      "tipo": "collegato",
+      "etichetta": "modificano il territorio delle"
+    },
+    {
+      "da": "variazioni-territoriali-regionali",
+      "a": "legge-costituzionale",
+      "tipo": "collegato",
+      "etichetta": "per nuove Regioni esigono una"
+    },
+    {
+      "da": "corpo-elettorale-regionale",
+      "a": "regioni",
+      "tipo": "parte-di",
+      "etichetta": "è il corpo elettorale delle"
+    },
+    {
+      "da": "regioni",
+      "a": "conflitto-tra-stato-e-regioni",
+      "tipo": "collegato",
+      "etichetta": "difendono la loro sfera con il"
+    },
+    {
+      "da": "statuto-speciale",
+      "a": "legge-costituzionale",
+      "tipo": "esempio-di",
+      "etichetta": "è una"
+    },
+    {
+      "da": "statuto-speciale",
+      "a": "province-autonome",
+      "tipo": "crea",
+      "etichetta": "istituisce le"
+    },
+    {
+      "da": "statuto-regionale",
+      "a": "referendum-regionale",
+      "tipo": "collegato",
+      "etichetta": "può essere sottoposto a"
+    },
+    {
+      "da": "statuto-regionale",
+      "a": "statuto-speciale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dallo"
+    },
+    {
+      "da": "statuto-regionale",
+      "a": "questione-di-legittimita",
+      "tipo": "collegato",
+      "etichetta": "può essere impugnato con la"
+    },
+    {
+      "da": "autonomia-differenziata",
+      "a": "statuto-speciale",
+      "tipo": "collegato",
+      "etichetta": "attenua la distanza dallo"
+    },
+    {
+      "da": "legge-statutaria",
+      "a": "statuto-speciale",
+      "tipo": "collegato",
+      "etichetta": "decostituzionalizza in parte lo"
+    },
+    {
+      "da": "statuto-speciale",
+      "a": "revisione-costituzionale",
+      "tipo": "collegato",
+      "etichetta": "si modifica con la"
+    },
+    {
+      "da": "regioni",
+      "a": "ente-territoriale",
+      "tipo": "esempio-di",
+      "etichetta": "sono un"
+    },
+    {
+      "da": "autonomia-differenziata",
+      "a": "regioni",
+      "tipo": "collegato",
+      "etichetta": "può ampliare le funzioni delle"
+    }
+  ],
  "eventi": [
   {
    "id": "ev-statuto-siciliano",
@@ -700,116 +718,265 @@
   }
  ],
  "mappa": {
-  "testo": "Le Regioni: origine, natura e statuti",
-  "figli": [
-   {
-    "testo": "Origine",
-    "concetto": "regioni",
+    "testo": "Le Regioni: origine, natura e statuti",
     "figli": [
-     {
-      "testo": "Fattori",
-      "nota": "geografico, storico, squilibri economici"
-     },
-     {
-      "testo": "Costituente",
-      "concetto": "commissione-dei-75",
-      "nota": "Comitato Ambrosini, regionalisti unitari"
-     },
-     {
-      "testo": "Titolo V",
-      "concetto": "riforma-del-titolo-v",
-      "nota": "riformato nel 2001"
-     }
+      {
+        "testo": "Regioni",
+        "nota": "20 enti intermedi fra Stato e Comuni (art. 131); ultimo il Molise (1963)",
+        "concetto": "regioni",
+        "figli": [
+          {
+            "testo": "Perché nascono",
+            "nota": "squilibri economici e sociali mai sanati dallo Stato accentrato",
+            "figli": [
+              {
+                "testo": "Fattore geografico",
+                "nota": "penisola frammentata in realtà locali molto diverse"
+              },
+              {
+                "testo": "Fattore storico",
+                "nota": "secoli di dominazioni straniere e di divisione in più Stati"
+              },
+              {
+                "testo": "Decentramento istituzionale",
+                "nota": "funzioni statali affidate a enti distinti dallo Stato",
+                "concetto": "decentramento-istituzionale"
+              }
+            ]
+          },
+          {
+            "testo": "Commissione dei 75",
+            "nota": "Comitato Ambrosini: la Regione come ente intermedio",
+            "concetto": "commissione-dei-75",
+            "figli": [
+              {
+                "testo": "Regionalisti unitari",
+                "nota": "prevalgono su decentramento amministrativo e federalismo"
+              },
+              {
+                "testo": "Principio autonomista (art. 5)",
+                "nota": "la Repubblica riconosce e promuove le autonomie locali",
+                "concetto": "principio-autonomista"
+              }
+            ]
+          },
+          {
+            "testo": "Riforma del Titolo V",
+            "nota": "l. cost. 18 ottobre 2001, n. 3: rafforza le Regioni",
+            "concetto": "riforma-del-titolo-v"
+          },
+          {
+            "testo": "Regioni ordinarie dal 1970",
+            "nota": "prime elezioni nel 1970; trasferimenti del 1972 e 1977 parziali"
+          }
+        ]
+      },
+      {
+        "testo": "Significati di autonomia",
+        "nota": "concetto non unitario: tre significati",
+        "concetto": "autonomia",
+        "figli": [
+          {
+            "testo": "Costantino Mortati",
+            "nota": "autonomia: «libertà di determinazione consentita ad un soggetto»",
+            "concetto": "costantino-mortati"
+          },
+          {
+            "testo": "Autonomia normativa",
+            "nota": "per Giannini: porre norme dell'ordinamento statale"
+          },
+          {
+            "testo": "Autonomia organizzatoria",
+            "nota": "darsi un regime giuridico diverso da altri enti",
+            "figli": [
+              {
+                "testo": "Autonomia finanziaria",
+                "nota": "qualità dell'organizzatoria: tributi ed entrate propri (art. 119)",
+                "concetto": "autonomia-finanziaria"
+              }
+            ]
+          },
+          {
+            "testo": "Autonomia politica: indirizzo politico",
+            "nota": "darsi un indirizzo politico diverso da quello statale",
+            "concetto": "indirizzo-politico"
+          },
+          {
+            "testo": "Autarchia",
+            "nota": "provvedimenti concreti esecutori come gli atti dello Stato",
+            "concetto": "autarchia"
+          }
+        ]
+      },
+      {
+        "testo": "Autonomia regionale",
+        "nota": "normativa, organizzatoria e politica insieme",
+        "concetto": "autonomia-regionale",
+        "figli": [
+          {
+            "testo": "Concordia discors",
+            "nota": "politiche differenziate come garanzia dell'unità nazionale"
+          },
+          {
+            "testo": "Tutela davanti alla Corte",
+            "nota": "situazione attiva della Regione, azionabile contro lo Stato",
+            "figli": [
+              {
+                "testo": "Giudizio in via principale",
+                "nota": "ricorso contro le leggi statali invasive",
+                "concetto": "giudizio-in-via-principale"
+              },
+              {
+                "testo": "Conflitto fra Stato e Regioni",
+                "nota": "contro atti non legislativi che invadono la sfera regionale",
+                "concetto": "conflitto-tra-stato-e-regioni"
+              }
+            ]
+          },
+          {
+            "testo": "Sussidiarietà",
+            "nota": "dal 2001: nuova dignità all'autonomia comunale",
+            "concetto": "sussidiarieta"
+          },
+          {
+            "testo": "Unità e indivisibilità",
+            "nota": "art. 5: confine dell'autonomia; regime di separazione",
+            "concetto": "unita-e-indivisibilita-della-repubblica"
+          }
+        ]
+      },
+      {
+        "testo": "Natura giuridica della Regione",
+        "nota": "ente pubblico a rilevanza costituzionale",
+        "figli": [
+          {
+            "testo": "Stato regionale",
+            "nota": "Regioni sostanzialmente pariordinate allo Stato-soggetto",
+            "concetto": "stato-regionale"
+          },
+          {
+            "testo": "Differenza dallo Stato federale",
+            "nota": "lo Stato regionale si tiene giurisdizione e polizia",
+            "concetto": "stato-federale"
+          },
+          {
+            "testo": "Ente territoriale",
+            "nota": "tre elementi costitutivi",
+            "concetto": "ente-territoriale",
+            "figli": [
+              {
+                "testo": "Territorio",
+                "nota": "centro di riferimento degli interessi della comunità",
+                "figli": [
+                  {
+                    "testo": "Variazioni territoriali",
+                    "nota": "art. 132: legge costituzionale o ordinaria, con referendum",
+                    "concetto": "variazioni-territoriali-regionali"
+                  }
+                ]
+              },
+              {
+                "testo": "Comunità regionale",
+                "nota": "destinataria di norme regionali e statali",
+                "figli": [
+                  {
+                    "testo": "Corpo elettorale regionale",
+                    "nota": "elegge il Consiglio, chiede referendum, propone leggi",
+                    "concetto": "corpo-elettorale-regionale"
+                  }
+                ]
+              },
+              {
+                "testo": "Apparato non sovrano",
+                "nota": "persona giuridica (art. 114) con ordinamento non originario"
+              }
+            ]
+          },
+          {
+            "testo": "Enti locali",
+            "nota": "art. 114: solo statuti e regolamenti, non leggi",
+            "concetto": "enti-locali"
+          }
+        ]
+      },
+      {
+        "testo": "Due tipi di Regione",
+        "nota": "diverso grado di autonomia (art. 116)",
+        "figli": [
+          {
+            "testo": "Regioni ordinarie",
+            "nota": "disciplina uniforme nel Titolo V",
+            "figli": [
+              {
+                "testo": "Statuto ordinario",
+                "nota": "art. 123: «costituzione in piccolo», senza controlli politici",
+                "concetto": "statuto-regionale",
+                "figli": [
+                  {
+                    "testo": "Consiglio regionale",
+                    "nota": "approva: maggioranza assoluta, due delibere a due mesi",
+                    "concetto": "consiglio-regionale"
+                  },
+                  {
+                    "testo": "Ricorso del Governo",
+                    "nota": "alla Corte entro 30 giorni dalla pubblicazione notiziale",
+                    "concetto": "questione-di-legittimita"
+                  },
+                  {
+                    "testo": "Referendum statutario",
+                    "nota": "entro tre mesi, se lo chiede 1/50 degli elettori o 1/5 dei consiglieri",
+                    "concetto": "referendum-regionale"
+                  }
+                ]
+              },
+              {
+                "testo": "Autonomia differenziata",
+                "nota": "art. 116 c. III; l. 86/2024 in parte annullata (sent. 192/2024)",
+                "concetto": "autonomia-differenziata"
+              }
+            ]
+          },
+          {
+            "testo": "Regioni speciali",
+            "nota": "Sicilia, Sardegna, Trentino-A.A., Friuli-V.G., Valle d'Aosta",
+            "figli": [
+              {
+                "testo": "Minoranze linguistiche",
+                "nota": "uno dei fattori etnici della specialità",
+                "concetto": "minoranze-linguistiche"
+              },
+              {
+                "testo": "Statuto speciale",
+                "nota": "legge costituzionale: diritto eccezionale, deroga al Titolo V",
+                "concetto": "statuto-speciale",
+                "figli": [
+                  {
+                    "testo": "Statuti del 1948 e del 1963",
+                    "nota": "Sicilia 1946 (l. cost. 2/1948); Friuli-V.G. l. cost. 1/1963"
+                  },
+                  {
+                    "testo": "Revisione costituzionale",
+                    "nota": "per modificarli art. 138, senza referendum nazionale",
+                    "concetto": "revisione-costituzionale"
+                  }
+                ]
+              },
+              {
+                "testo": "Legge statutaria",
+                "nota": "dal 2001: forma di governo con legge regionale aggravata",
+                "concetto": "legge-statutaria"
+              },
+              {
+                "testo": "Province autonome",
+                "nota": "Trento e Bolzano: fanno leggi, per lo statuto del Trentino-A.A.",
+                "concetto": "province-autonome"
+              }
+            ]
+          }
+        ]
+      }
     ]
-   },
-   {
-    "testo": "Autonomia",
-    "concetto": "autonomia-regionale",
-    "figli": [
-     {
-      "testo": "Normativa",
-      "nota": "Giannini"
-     },
-     {
-      "testo": "Organizzatoria",
-      "nota": "con la qualità finanziaria"
-     },
-     {
-      "testo": "Politica",
-      "concetto": "indirizzo-politico",
-      "nota": "concordia discors"
-     },
-     {
-      "testo": "Autarchia",
-      "concetto": "autarchia",
-      "nota": "esecutorietà dei provvedimenti"
-     }
-    ]
-   },
-   {
-    "testo": "Natura",
-    "figli": [
-     {
-      "testo": "Stato regionale",
-      "concetto": "stato-regionale",
-      "nota": "non federale in senso stretto"
-     },
-     {
-      "testo": "Unità e indivisibilità",
-      "concetto": "unita-e-indivisibilita-della-repubblica",
-      "nota": "regime di separazione"
-     },
-     {
-      "testo": "Elementi costitutivi",
-      "figli": [
-       {
-        "testo": "Territorio",
-        "concetto": "variazioni-territoriali-regionali",
-        "nota": "art. 132"
-       },
-       {
-        "testo": "Comunità",
-        "concetto": "corpo-elettorale-regionale"
-       },
-       {
-        "testo": "Apparato non sovrano"
-       }
-      ]
-     },
-     {
-      "testo": "Diversa dallo Stato membro",
-      "concetto": "stato-federale",
-      "nota": "niente giurisdizione né polizia"
-     }
-    ]
-   },
-   {
-    "testo": "Due tipi di Regione",
-    "figli": [
-     {
-      "testo": "Ordinarie",
-      "concetto": "statuto-regionale",
-      "nota": "art. 123, costituzione in piccolo"
-     },
-     {
-      "testo": "Speciali",
-      "concetto": "statuto-speciale",
-      "nota": "legge costituzionale, diritto eccezionale"
-     },
-     {
-      "testo": "Autonomia differenziata",
-      "concetto": "autonomia-differenziata",
-      "nota": "art. 116 comma III"
-     },
-     {
-      "testo": "Forma di governo speciale",
-      "concetto": "legge-statutaria",
-      "nota": "decostituzionalizzazione 2001"
-     }
-    ]
-   }
-  ]
- },
+  },
  "domande": [
   {
    "id": "u26-q001",

@@ -578,13 +578,13 @@
       "da": "jeremy-bentham",
       "a": "ragionamento-giuridico",
       "tipo": "contrasta",
-      "etichetta": "critica"
+      "etichetta": "nega la specialità del"
     },
     {
       "da": "realismo-giuridico-americano",
       "a": "ragionamento-giuridico",
       "tipo": "contrasta",
-      "etichetta": "ridimensiona"
+      "etichetta": "ridimensiona il"
     },
     {
       "da": "regola",
@@ -593,16 +593,46 @@
       "etichetta": "è uno strumento del"
     },
     {
+      "da": "autorita",
+      "a": "ragionamento-giuridico",
+      "tipo": "parte-di",
+      "etichetta": "è un tratto tipico del"
+    },
+    {
+      "da": "precedente-giudiziale",
+      "a": "ragionamento-giuridico",
+      "tipo": "parte-di",
+      "etichetta": "è un tratto tipico del"
+    },
+    {
+      "da": "onere-della-prova",
+      "a": "ragionamento-giuridico",
+      "tipo": "parte-di",
+      "etichetta": "è un tratto tipico del"
+    },
+    {
+      "da": "competenza-giurisdizionale",
+      "a": "ragionamento-giuridico",
+      "tipo": "parte-di",
+      "etichetta": "è un tratto tipico del"
+    },
+    {
       "da": "giustificazione-soggiacente",
       "a": "regola",
-      "tipo": "collegato",
-      "etichetta": "sorregge la"
+      "tipo": "parte-di",
+      "etichetta": "è la ragione di fondo della"
     },
     {
       "da": "hart",
       "a": "nucleo-e-penombra",
       "tipo": "crea",
       "etichetta": "distingue"
+    },
+    {
+      "da": "hart",
+      "a": "veicoli-nel-parco",
+      "tipo": "crea",
+      "etichetta": "propone l'esempio dei"
     },
     {
       "da": "veicoli-nel-parco",
@@ -613,7 +643,7 @@
     {
       "da": "nucleo-e-penombra",
       "a": "regola",
-      "tipo": "parte-di",
+      "tipo": "interpreta",
       "etichetta": "descrive il significato della"
     },
     {
@@ -626,7 +656,7 @@
       "da": "stewart-v-dutra",
       "a": "nucleo-e-penombra",
       "tipo": "esempio-di",
-      "etichetta": "sta nella penombra"
+      "etichetta": "illustra la penombra di"
     },
     {
       "da": "effetto-selettivo",
@@ -656,7 +686,7 @@
       "da": "generalita-delle-norme",
       "a": "regola",
       "tipo": "parte-di",
-      "etichetta": "è carattere della"
+      "etichetta": "è un carattere della"
     },
     {
       "da": "aristotele",
@@ -668,19 +698,19 @@
       "da": "church-of-the-holy-trinity",
       "a": "lettera-e-spirito-della-legge",
       "tipo": "esempio-di",
-      "etichetta": "fa prevalere lo spirito"
+      "etichetta": "fa vincere lo spirito in"
     },
     {
       "da": "church-of-the-holy-trinity",
       "a": "sovrainclusivita",
       "tipo": "esempio-di",
-      "etichetta": "mostra una norma con"
+      "etichetta": "è un esempio di"
     },
     {
       "da": "united-states-v-locke",
       "a": "lettera-e-spirito-della-legge",
       "tipo": "esempio-di",
-      "etichetta": "fa prevalere la lettera"
+      "etichetta": "fa vincere la lettera in"
     },
     {
       "da": "united-states-v-locke",
@@ -691,8 +721,8 @@
     {
       "da": "formalismo-giuridico",
       "a": "lettera-e-spirito-della-legge",
-      "tipo": "collegato",
-      "etichetta": "privilegia la lettera"
+      "tipo": "interpreta",
+      "etichetta": "sceglie la lettera fra"
     },
     {
       "da": "formalismo-giuridico",
@@ -701,10 +731,16 @@
       "etichetta": "è tratto tipico del"
     },
     {
+      "da": "formalismo-giuridico",
+      "a": "discrezionalita",
+      "tipo": "contrasta",
+      "etichetta": "sembra negare ai giudici la"
+    },
+    {
       "da": "riggs-v-palmer",
       "a": "lettera-e-spirito-della-legge",
       "tipo": "esempio-di",
-      "etichetta": "supera lettera e scopo"
+      "etichetta": "supera lettera e scopo in"
     },
     {
       "da": "riggs-v-palmer",
@@ -740,7 +776,7 @@
       "da": "ragionamento-giuridico",
       "a": "decisione-tutto-considerato",
       "tipo": "contrasta",
-      "etichetta": "si allontana da"
+      "etichetta": "si allontana dalla"
     },
     {
       "da": "united-states-v-locke",
@@ -837,104 +873,209 @@
     "figli": [
       {
         "testo": "Esiste il ragionamento giuridico?",
+        "nota": "Metodi con cui i giuristi inquadrano i problemi e decidono",
         "concetto": "ragionamento-giuridico",
         "figli": [
           {
-            "testo": "Sì: Lord Coke, ragione artificiale",
-            "concetto": "ragione-artificiale",
-            "nota": "1628: metodi speciali del diritto e dei giudici"
+            "testo": "Posizione tradizionale",
+            "nota": "Il diritto ha una ragione propria, diversa da quella comune",
+            "figli": [
+              {
+                "testo": "Edward Coke",
+                "nota": "Giurista inglese: nel 1628 parla di ragione «artificiale»",
+                "concetto": "edward-coke"
+              },
+              {
+                "testo": "Ragione artificiale",
+                "nota": "Propria del diritto e dei giudici, distinta da quella ordinaria",
+                "concetto": "ragione-artificiale"
+              }
+            ]
           },
           {
-            "testo": "Scettici: realisti e Bentham",
-            "concetto": "realismo-giuridico-americano",
-            "nota": "giudici e avvocati ragionano come tutti"
+            "testo": "Posizione scettica o deflattiva",
+            "nota": "Avvocati e giudici ragionano come tutti",
+            "figli": [
+              {
+                "testo": "Bentham",
+                "nota": "Inizio XIX sec. d.C.: aspra critica al ceto giuridico",
+                "concetto": "jeremy-bentham"
+              },
+              {
+                "testo": "Realisti statunitensi",
+                "nota": "Frank e Llewellyn: nessun metodo speciale dei giuristi",
+                "concetto": "realismo-giuridico-americano"
+              }
+            ]
           },
           {
-            "testo": "Schauer: differenza di grado",
+            "testo": "Schauer: posizione intermedia",
+            "nota": "Non talenti speciali, ma metodi inferenziali imposti dal diritto",
             "concetto": "frederick-schauer",
-            "nota": "regole, precedenti, autorità, onere della prova"
+            "figli": [
+              {
+                "testo": "Il ragionamento giuridico",
+                "nota": "Introduzione per le matricole: come pensano avvocati e giudici",
+                "concetto": "il-ragionamento-giuridico"
+              },
+              {
+                "testo": "Tratti peculiari del diritto",
+                "nota": "Oltre alle regole, i temi delle unità seguenti",
+                "figli": [
+                  {
+                    "testo": "Autorità",
+                    "nota": "Conta chi ha detto una cosa, non quanto convince",
+                    "concetto": "autorita"
+                  },
+                  {
+                    "testo": "Precedente",
+                    "nota": "Va seguito anche se il giudice di oggi lo ritiene sbagliato",
+                    "concetto": "precedente-giudiziale"
+                  },
+                  {
+                    "testo": "Onere della prova",
+                    "nota": "Nell'incertezza decide chi deve provare",
+                    "concetto": "onere-della-prova"
+                  },
+                  {
+                    "testo": "Competenza",
+                    "nota": "Prima di che cosa è giusto, chi ha il potere di decidere",
+                    "concetto": "competenza-giurisdizionale"
+                  }
+                ]
+              }
+            ]
           },
           {
-            "testo": "Decisione ≠ tutto considerato migliore",
-            "nota": "i casi come membri di classi generali"
-          },
-          {
-            "testo": "United States v. Locke",
-            "concetto": "united-states-v-locke",
-            "nota": "«prima del 31 dicembre»"
+            "testo": "Decisione «tutto considerato»",
+            "nota": "La migliore per il caso: il diritto se ne allontana di proposito",
+            "concetto": "decisione-tutto-considerato",
+            "figli": [
+              {
+                "testo": "I casi come membri di classi",
+                "nota": "Prevedibilità e uguaglianza in cambio dell'ottimo nel caso"
+              },
+              {
+                "testo": "United States v. Locke",
+                "nota": "Domanda del 31 dicembre tardiva: la legge diceva «prima del»",
+                "concetto": "united-states-v-locke"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Le regole",
+        "nota": "Contano per ciò che dispongono, anche contro la loro ragione",
         "concetto": "regola",
         "figli": [
           {
             "testo": "Giustificazione soggiacente",
-            "concetto": "giustificazione-soggiacente",
-            "nota": "ma conta ciò che la regola dispone"
+            "nota": "L'obiettivo che la regola vuole servire",
+            "concetto": "giustificazione-soggiacente"
           },
           {
-            "testo": "Nucleo e penombra (Hart)",
+            "testo": "Nucleo e penombra",
+            "nota": "Centro chiaro della norma e margini controvertibili",
             "concetto": "nucleo-e-penombra",
             "figli": [
               {
+                "testo": "Hart",
+                "nota": "Autore della distinzione",
+                "concetto": "hart"
+              },
+              {
                 "testo": "Veicoli nel parco",
+                "nota": "Auto nel nucleo; biciclette e pattini nella penombra",
                 "concetto": "veicoli-nel-parco"
               },
               {
                 "testo": "Super Scoop: è una nave?",
+                "nota": "Corte Suprema all'unanimità: la draga è una nave",
                 "concetto": "stewart-v-dutra"
               }
             ]
           },
           {
-            "testo": "Effetto selettivo",
-            "concetto": "effetto-selettivo",
-            "nota": "in tribunale solo i casi ai limiti della norma"
+            "testo": "Casi facili e casi difficili",
+            "nota": "Difficili: testo indeterminato o soluzione che pare sbagliata",
+            "concetto": "casi-difficili",
+            "figli": [
+              {
+                "testo": "Casi facili",
+                "nota": "Norma chiara: sono moltissimi ma poco discussi in tribunale",
+                "concetto": "casi-facili"
+              },
+              {
+                "testo": "Effetto selettivo",
+                "nota": "In tribunale arrivano i casi ai limiti della norma",
+                "concetto": "effetto-selettivo"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Generalità delle norme",
+        "nota": "Molte persone, molte azioni, nel tempo: può non adattarsi al caso",
         "concetto": "generalita-delle-norme",
         "figli": [
           {
             "testo": "Sovrainclusività",
-            "concetto": "sovrainclusivita",
-            "nota": "norma più ampia della sua ragione"
+            "nota": "Norma più ampia della sua ragione (Holy Trinity)",
+            "concetto": "sovrainclusivita"
           },
           {
             "testo": "Sottoinclusività",
-            "concetto": "sottoinclusivita",
-            "nota": "norma più stretta della sua ragione"
+            "nota": "Norma più stretta della sua ragione",
+            "concetto": "sottoinclusivita"
           },
           {
-            "testo": "Aristotele: la legge è universale",
-            "concetto": "aristotele",
-            "nota": "l'errore è nella natura della cosa"
+            "testo": "Aristotele",
+            "nota": "La legge è universale: l'errore sta nella natura della cosa",
+            "concetto": "aristotele"
           }
         ]
       },
       {
         "testo": "Carattere formale del diritto",
+        "nota": "Più peso alle parole della norma che al suo scopo",
         "concetto": "formalismo-giuridico",
         "figli": [
           {
-            "testo": "Lettera contro spirito",
+            "testo": "Lettera e spirito della legge",
+            "nota": "Approccio formale (parole) o informale (scopo, buon senso)",
             "concetto": "lettera-e-spirito-della-legge"
           },
           {
-            "testo": "Holy Trinity: vince lo scopo",
-            "concetto": "church-of-the-holy-trinity"
+            "testo": "Quando la lettera cede",
+            "nota": "Spesso allo scopo, raramente anche a un principio",
+            "figli": [
+              {
+                "testo": "Holy Trinity: vince lo scopo",
+                "nota": "Il divieto non si applica alla chiesa che chiama un pastore",
+                "concetto": "church-of-the-holy-trinity"
+              },
+              {
+                "testo": "United States v. Kirby",
+                "nota": "Precedente richiamato in Holy Trinity",
+                "concetto": "united-states-v-kirby"
+              },
+              {
+                "testo": "Riggs v. Palmer: vince un principio",
+                "nota": "Nessuno può trarre beneficio dal proprio illecito",
+                "concetto": "riggs-v-palmer"
+              }
+            ]
           },
           {
-            "testo": "Riggs v. Palmer: vince la giustizia",
-            "concetto": "riggs-v-palmer",
-            "nota": "nessuno profitti del proprio illecito"
+            "testo": "Discrezionalità dei giudici",
+            "nota": "Il formalista è accusato di negarla",
+            "concetto": "discrezionalita"
           },
           {
-            "testo": "Chi decide quando superare la lettera?"
+            "testo": "Chi decide quando superare la lettera?",
+            "nota": "Il formalismo diffida di quel potere in mano a chi decide"
           }
         ]
       }

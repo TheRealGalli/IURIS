@@ -487,26 +487,26 @@
     {
       "da": "cessione-del-credito",
       "a": "factoring",
-      "tipo": "collegato",
-      "etichetta": "è strumento del"
+      "tipo": "parte-di",
+      "etichetta": "è il mezzo giuridico del"
     },
     {
       "da": "cessione-del-credito",
       "a": "cartolarizzazione",
-      "tipo": "collegato",
+      "tipo": "parte-di",
       "etichetta": "è alla base della"
     },
     {
       "da": "delegazione-passiva",
       "a": "espromissione",
       "tipo": "contrasta",
-      "etichetta": "si distingue dall’"
+      "etichetta": "manca della spontaneità dell'"
     },
     {
       "da": "accollo",
       "a": "espromissione",
       "tipo": "contrasta",
-      "etichetta": "coinvolge parti diverse dall’"
+      "etichetta": "si conclude col debitore, non l'"
     },
     {
       "da": "adempimento-del-terzo",
@@ -517,49 +517,49 @@
     {
       "da": "pagamento-con-surrogazione",
       "a": "cessione-del-credito",
-      "tipo": "collegato",
-      "etichetta": "modifica il creditore come la"
+      "tipo": "contrasta",
+      "etichetta": "presuppone il pagamento, non la"
     },
     {
       "da": "novazione",
       "a": "prestazione-in-luogo-dell-adempimento",
       "tipo": "contrasta",
-      "etichetta": "si distingue dalla"
+      "etichetta": "estingue subito, non come la"
     },
     {
       "da": "mora-del-creditore",
       "a": "adempimento",
-      "tipo": "collegato",
-      "etichetta": "ostacola l’"
+      "tipo": "contrasta",
+      "etichetta": "ostacola senza motivo l'"
     },
     {
       "da": "cartolarizzazione",
       "a": "factoring",
       "tipo": "collegato",
-      "etichetta": "mobilizza crediti d'impresa come il"
+      "etichetta": "mobilizza crediti come il"
     },
     {
       "da": "remissione-del-debito",
       "a": "negozio-unilaterale",
       "tipo": "esempio-di",
-      "etichetta": "è un"
+      "etichetta": "è di regola un"
     },
     {
       "da": "adempimento-del-terzo",
       "a": "mora-del-creditore",
-      "tipo": "collegato",
-      "etichetta": "il rifiuto ingiustificato dà luogo a"
+      "tipo": "causa",
+      "etichetta": "se rifiutato a torto, causa la"
     },
     {
       "da": "compensazione",
       "a": "credito-alimentare",
       "tipo": "contrasta",
-      "etichetta": "esclusa per il"
+      "etichetta": "è esclusa per il"
     },
     {
       "da": "imputazione-del-pagamento",
       "a": "norme-suppletive",
-      "tipo": "esempio-di",
+      "tipo": "collegato",
       "etichetta": "è regolata da"
     },
     {
@@ -573,6 +573,66 @@
       "a": "termine-di-efficacia",
       "tipo": "contrasta",
       "etichetta": "si distingue dal"
+    },
+    {
+      "da": "cessione-pro-soluto-e-pro-solvendo",
+      "a": "cessione-del-credito",
+      "tipo": "parte-di",
+      "etichetta": "regola le garanzie della"
+    },
+    {
+      "da": "provvista-e-valuta",
+      "a": "delegazione-passiva",
+      "tipo": "parte-di",
+      "etichetta": "sono i rapporti sottostanti alla"
+    },
+    {
+      "da": "accollo",
+      "a": "contratto-a-favore-di-terzo",
+      "tipo": "esempio-di",
+      "etichetta": "se esterno, è un"
+    },
+    {
+      "da": "espromissione",
+      "a": "solidarieta",
+      "tipo": "crea",
+      "etichetta": "di regola crea"
+    },
+    {
+      "da": "cartolarizzazione",
+      "a": "patrimonio-separato",
+      "tipo": "crea",
+      "etichetta": "forma per ogni operazione un"
+    },
+    {
+      "da": "mora-del-creditore",
+      "a": "mora-del-debitore",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "remissione-del-debito",
+      "a": "atto-recettizio",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "remissione-del-debito",
+      "a": "rinunzia",
+      "tipo": "esempio-di",
+      "etichetta": "è una"
+    },
+    {
+      "da": "factoring",
+      "a": "cessione-pro-soluto-e-pro-solvendo",
+      "tipo": "collegato",
+      "etichetta": "si attua con una"
+    },
+    {
+      "da": "prestazione-in-luogo-dell-adempimento",
+      "a": "adempimento",
+      "tipo": "contrasta",
+      "etichetta": "sostituisce, col consenso, l'"
     }
   ],
   "eventi": [
@@ -2423,94 +2483,438 @@
     "testo": "Modificazioni soggettive ed estinzione dell’obbligazione",
     "figli": [
       {
-        "testo": "Cessione, factoring e cartolarizzazione",
+        "testo": "Cambio del creditore",
+        "nota": "per successione o, tra vivi, con cessione, delegazione attiva, surrogazione",
         "figli": [
           {
-            "testo": "Cessione del credito",
-            "concetto": "cessione-del-credito"
+            "testo": "Successione nel credito",
+            "nota": "a titolo universale (eredità) o particolare (singolo rapporto)",
+            "concetto": "successione"
           },
           {
-            "testo": "Cessione pro soluto e pro solvendo",
-            "concetto": "cessione-pro-soluto-e-pro-solvendo"
+            "testo": "Cessione del credito",
+            "nota": "contratto cedente-cessionario; non serve il consenso del ceduto (art. 1260 c.c.)",
+            "concetto": "cessione-del-credito",
+            "figli": [
+              {
+                "testo": "Crediti non cedibili",
+                "nota": "strettamente personali, vietati dalla legge, incedibili per patto noto"
+              },
+              {
+                "testo": "Effetti della cessione",
+                "figli": [
+                  {
+                    "testo": "Tra cedente e cessionario",
+                    "nota": "subito, con l'accordo: principio consensualistico (art. 1376 c.c.)"
+                  },
+                  {
+                    "testo": "Verso il debitore ceduto",
+                    "nota": "da notificazione o accettazione (art. 1264 c.c.)"
+                  },
+                  {
+                    "testo": "Verso i terzi",
+                    "nota": "prevale la cessione notificata o accettata con data certa per prima"
+                  },
+                  {
+                    "testo": "Accessori ed eccezioni",
+                    "nota": "passano privilegi e garanzie; il ceduto conserva le eccezioni"
+                  }
+                ]
+              },
+              {
+                "testo": "Pro soluto e pro solvendo",
+                "nota": "chi sopporta il rischio dell'insolvenza del debitore ceduto",
+                "concetto": "cessione-pro-soluto-e-pro-solvendo",
+                "figli": [
+                  {
+                    "testo": "Pro soluto (regola)",
+                    "nota": "il cedente garantisce solo l'esistenza del credito (art. 1266 c.c.)"
+                  },
+                  {
+                    "testo": "Pro solvendo (patto)",
+                    "nota": "garantisce anche la solvenza, nei limiti del ricevuto (art. 1267 c.c.)"
+                  }
+                ]
+              }
+            ]
           },
           {
             "testo": "Factoring",
-            "concetto": "factoring"
+            "nota": "contratto atipico: l'imprenditore cede i crediti d'impresa al factor",
+            "concetto": "factoring",
+            "figli": [
+              {
+                "testo": "Servizi del factor",
+                "nota": "gestione e riscossione, garanzia di solvenza, anticipo dei crediti"
+              },
+              {
+                "testo": "Forme del factoring",
+                "figli": [
+                  {
+                    "testo": "Full factoring",
+                    "nota": "tutti i servizi, acquisto continuativo dei crediti"
+                  },
+                  {
+                    "testo": "Maturity factoring",
+                    "nota": "niente anticipi: il factor paga alla scadenza"
+                  },
+                  {
+                    "testo": "International factoring",
+                    "nota": "cliente e debitori in Paesi diversi"
+                  }
+                ]
+              },
+              {
+                "testo": "Legge 52/1991",
+                "nota": "cessione in massa anche di crediti futuri (24 mesi); di regola pro solvendo"
+              }
+            ]
           },
           {
             "testo": "Cartolarizzazione",
-            "concetto": "cartolarizzazione"
-          }
-        ]
-      },
-      {
-        "testo": "Delegazione, espromissione e accollo",
-        "figli": [
-          {
-            "testo": "Delegazione passiva",
-            "concetto": "delegazione-passiva"
+            "nota": "securitisation, l. 130/1999: crediti ceduti a una società veicolo",
+            "concetto": "cartolarizzazione",
+            "figli": [
+              {
+                "testo": "Originator e società veicolo",
+                "nota": "la società veicolo paga i crediti emettendo titoli per gli investitori"
+              },
+              {
+                "testo": "Patrimonio separato",
+                "nota": "i crediti di ogni operazione servono solo ai portatori dei titoli",
+                "concetto": "patrimonio-separato"
+              },
+              {
+                "testo": "Tesi dualistica e monistica",
+                "nota": "due contratti collegati o un unico negozio con causa unitaria"
+              }
+            ]
           },
           {
-            "testo": "Espromissione",
-            "concetto": "espromissione"
-          },
-          {
-            "testo": "Accollo",
-            "concetto": "accollo"
-          },
-          {
-            "testo": "Provvista e valuta",
-            "concetto": "provvista-e-valuta"
-          }
-        ]
-      },
-      {
-        "testo": "Esatto adempimento, pagamento e surrogazione",
-        "figli": [
-          {
-            "testo": "Adempimento",
-            "concetto": "adempimento"
-          },
-          {
-            "testo": "Adempimento del terzo",
-            "concetto": "adempimento-del-terzo"
-          },
-          {
-            "testo": "Prestazione in luogo dell’adempimento",
-            "concetto": "prestazione-in-luogo-dell-adempimento"
+            "testo": "Delegazione attiva",
+            "nota": "il creditore incarica il proprio debitore di pagare a un terzo; cumulativa"
           },
           {
             "testo": "Pagamento con surrogazione",
-            "concetto": "pagamento-con-surrogazione"
-          },
-          {
-            "testo": "Imputazione del pagamento",
-            "concetto": "imputazione-del-pagamento"
+            "nota": "il terzo che ha pagato subentra nei diritti del creditore (artt. 1201–1205)",
+            "concetto": "pagamento-con-surrogazione",
+            "figli": [
+              {
+                "testo": "Per volontà del creditore",
+                "nota": "dichiarazione espressa e contestuale al pagamento (art. 1201 c.c.)"
+              },
+              {
+                "testo": "Per volontà del debitore",
+                "nota": "surroga chi gli presta la somma, con data certa (art. 1202 c.c.)"
+              },
+              {
+                "testo": "Surrogazione legale",
+                "nota": "di diritto nei soli casi dell'art. 1203 c.c."
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Mora del creditore e altri modi di estinzione",
+        "testo": "Cambio del debitore",
+        "nota": "senza volontà espressa del creditore il nuovo debitore si aggiunge al vecchio",
         "figli": [
           {
-            "testo": "Mora del creditore",
-            "concetto": "mora-del-creditore"
+            "testo": "Effetto cumulativo o liberatorio",
+            "nota": "se il vecchio è liberato cadono le garanzie, salvo consenso (art. 1275)"
           },
           {
+            "testo": "Delegazione passiva",
+            "nota": "il debitore incarica un terzo di obbligarsi o pagare al creditore",
+            "concetto": "delegazione-passiva",
+            "figli": [
+              {
+                "testo": "Delegazione a promettere",
+                "nota": "il delegato si obbliga verso il delegatario; di regola cumulativa (art. 1268)"
+              },
+              {
+                "testo": "Delegazione di pagamento",
+                "nota": "il delegato paga direttamente: estingue valuta e provvista (art. 1269)"
+              },
+              {
+                "testo": "Provvista e valuta",
+                "nota": "provvista: delegante-delegato; valuta: delegante-delegatario",
+                "concetto": "provvista-e-valuta",
+                "figli": [
+                  {
+                    "testo": "Delegazione titolata",
+                    "nota": "richiama provvista o valuta: il delegato ne oppone le eccezioni"
+                  },
+                  {
+                    "testo": "Delegazione pura",
+                    "nota": "non richiama i rapporti: niente eccezioni, salvo valuta nulla"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Espromissione",
+            "nota": "il terzo si obbliga verso il creditore spontaneamente (art. 1272 c.c.)",
+            "concetto": "espromissione",
+            "figli": [
+              {
+                "testo": "Obbligo in solido",
+                "nota": "di regola cumulativa: espromittente e debitore rispondono in solido",
+                "concetto": "solidarieta"
+              },
+              {
+                "testo": "Eccezioni dell'espromittente",
+                "nota": "non quelle dei suoi rapporti col debitore, né la compensazione"
+              }
+            ]
+          },
+          {
+            "testo": "Accollo",
+            "nota": "accordo tra terzo (accollante) e debitore (accollato) (art. 1273 c.c.)",
+            "concetto": "accollo",
+            "figli": [
+              {
+                "testo": "Accollo interno",
+                "nota": "obbliga l'accollante solo verso il debitore: il creditore non ha azione"
+              },
+              {
+                "testo": "Accollo esterno",
+                "nota": "contratto a favore del creditore, irrevocabile con la sua adesione"
+              }
+            ]
+          },
+          {
+            "testo": "Cessione del contratto",
+            "nota": "subentro nell'intera posizione contrattuale, debiti compresi",
+            "concetto": "cessione-del-contratto"
+          }
+        ]
+      },
+      {
+        "testo": "Adempimento",
+        "nota": "esecuzione esatta della prestazione dovuta (artt. 1176–1217 c.c.)",
+        "concetto": "adempimento",
+        "figli": [
+          {
+            "testo": "Esattezza della prestazione",
+            "figli": [
+              {
+                "testo": "Diligenza",
+                "nota": "del buon padre di famiglia; nelle professioni secondo l'attività (art. 1176)"
+              },
+              {
+                "testo": "Adempimento parziale",
+                "nota": "il creditore può rifiutarlo anche se la prestazione è divisibile (1181)"
+              },
+              {
+                "testo": "Ausiliari",
+                "nota": "il debitore risponde dei loro fatti dolosi o colposi (art. 1228 c.c.)"
+              },
+              {
+                "testo": "Quietanza",
+                "nota": "dichiarazione scritta di ricevuto; vale come confessione (art. 1199)"
+              }
+            ]
+          },
+          {
+            "testo": "A chi e dove si paga",
+            "figli": [
+              {
+                "testo": "Creditore o legittimato",
+                "nota": "libera; a chi non è legittimato solo con ratifica o profitto (1188)"
+              },
+              {
+                "testo": "Creditore incapace",
+                "nota": "non libera, salvo vantaggio provato per l'incapace (art. 1190 c.c.)"
+              },
+              {
+                "testo": "Creditore apparente",
+                "nota": "libera il debitore in buona fede (art. 1189 c.c.)"
+              },
+              {
+                "testo": "Luogo dell'adempimento",
+                "nota": "denaro: domicilio del creditore; cosa certa: dove si trovava (1182)"
+              },
+              {
+                "testo": "Limite al contante",
+                "nota": "vietati trasferimenti da 5.000 euro in su (art. 49 d.lgs. 231/2007)"
+              }
+            ]
+          },
+          {
+            "testo": "Termine di adempimento",
+            "nota": "se manca, il creditore può esigere subito (art. 1183 c.c.)",
+            "concetto": "termine-di-adempimento",
+            "figli": [
+              {
+                "testo": "A favore del debitore",
+                "nota": "presunzione: può pagare prima, il creditore non può esigere (1184)"
+              },
+              {
+                "testo": "Decadenza dal beneficio",
+                "nota": "per insolvenza o garanzie diminuite o non date (art. 1186 c.c.)"
+              },
+              {
+                "testo": "Transazioni commerciali",
+                "nota": "d.lgs. 231/2002: in mancanza di patto, pagamento entro 30 giorni",
+                "concetto": "ritardi-nelle-transazioni-commerciali"
+              }
+            ]
+          },
+          {
+            "testo": "Adempimento del terzo",
+            "nota": "ammesso anche contro il creditore, salvo infungibilità o opposizione (1180)",
+            "concetto": "adempimento-del-terzo"
+          },
+          {
+            "testo": "Imputazione del pagamento",
+            "nota": "quale debito si estingue tra più debiti della stessa specie",
+            "concetto": "imputazione-del-pagamento",
+            "figli": [
+              {
+                "testo": "Scelta del debitore",
+                "nota": "dichiarata al momento del pagamento"
+              },
+              {
+                "testo": "Criteri legali",
+                "nota": "scaduto, meno garantito, più oneroso, più antico, in proporzione (1193)"
+              },
+              {
+                "testo": "Prima interessi e spese",
+                "nota": "poi il capitale, salvo consenso del creditore (art. 1194 c.c.)"
+              }
+            ]
+          },
+          {
+            "testo": "Prestazione in luogo dell'adempimento",
+            "nota": "datio in solutum: estingue quando la prestazione diversa è eseguita",
+            "concetto": "prestazione-in-luogo-dell-adempimento"
+          }
+        ]
+      },
+      {
+        "testo": "Mora del creditore",
+        "nota": "rifiuto senza motivo legittimo del pagamento offerto (art. 1206 c.c.)",
+        "concetto": "mora-del-creditore",
+        "figli": [
+          {
+            "testo": "Offerta",
+            "nota": "deve comprendere tutta la prestazione: capitale, interessi, spese (1208)",
+            "figli": [
+              {
+                "testo": "Offerta formale reale",
+                "nota": "il pubblico ufficiale porta ciò che è dovuto (art. 1209 c.c.)"
+              },
+              {
+                "testo": "Offerta per intimazione",
+                "nota": "mobili altrove, immobili, obbligazioni di fare (artt. 1209, 1216–1217)"
+              },
+              {
+                "testo": "Offerta secondo gli usi",
+                "nota": "senza pubblico ufficiale; effetti dal deposito (art. 1214 c.c.)"
+              }
+            ]
+          },
+          {
+            "testo": "Effetti della mora",
+            "nota": "passa il rischio; niente interessi; danni e custodia a carico (1207)"
+          },
+          {
+            "testo": "Deposito liberatorio",
+            "nota": "solo deposito o sequestratario liberano il debitore (artt. 1210, 1216)"
+          },
+          {
+            "testo": "Mora del debitore esclusa",
+            "nota": "un'offerta tempestiva anche non formale la impedisce (art. 1220 c.c.)",
+            "concetto": "mora-del-debitore"
+          }
+        ]
+      },
+      {
+        "testo": "Modi diversi dall'adempimento",
+        "nota": "estinguono l'obbligazione senza adempimento (artt. 1230–1259 c.c.)",
+        "figli": [
+          {
             "testo": "Compensazione",
-            "concetto": "compensazione"
+            "nota": "debiti reciproci si elidono fino alla somma minore (artt. 1241–1252)",
+            "concetto": "compensazione",
+            "figli": [
+              {
+                "testo": "Compensazione legale",
+                "nota": "debiti omogenei, liquidi, esigibili: opera da quando coesistono"
+              },
+              {
+                "testo": "Compensazione giudiziale",
+                "nota": "debito di facile e pronta liquidazione: la dichiara il giudice"
+              },
+              {
+                "testo": "Compensazione volontaria",
+                "nota": "per accordo, anche senza i requisiti legali (art. 1252 c.c.)"
+              },
+              {
+                "testo": "Crediti non compensabili",
+                "nota": "cose sottratte, depositate, in comodato; crediti impignorabili (1246)"
+              }
+            ]
+          },
+          {
+            "testo": "Confusione",
+            "nota": "creditore e debitore diventano la stessa persona (art. 1253 c.c.)"
           },
           {
             "testo": "Novazione",
-            "concetto": "novazione"
+            "nota": "contratto che sostituisce una nuova obbligazione alla vecchia",
+            "concetto": "novazione",
+            "figli": [
+              {
+                "testo": "Novazione oggettiva",
+                "nota": "nuovo oggetto o titolo e animus novandi non equivoco (art. 1230)"
+              },
+              {
+                "testo": "Novazione soggettiva",
+                "nota": "cambia il debitore e l'originario è liberato (art. 1235 c.c.)"
+              }
+            ]
           },
           {
             "testo": "Remissione del debito",
-            "concetto": "remissione-del-debito"
+            "nota": "rinuncia gratuita del creditore: estinzione non satisfattiva",
+            "concetto": "remissione-del-debito",
+            "figli": [
+              {
+                "testo": "Atto recettizio",
+                "nota": "effetto dalla comunicazione; il debitore può rifiutare (art. 1236)",
+                "concetto": "atto-recettizio"
+              },
+              {
+                "testo": "Restituzione del titolo",
+                "nota": "prova la liberazione; copia esecutiva: solo presunzione (art. 1237)"
+              }
+            ]
           },
           {
             "testo": "Impossibilità sopravvenuta",
-            "concetto": "impossibilita-sopravvenuta"
+            "nota": "estingue se la causa non è imputabile al debitore (art. 1256 c.c.)",
+            "concetto": "impossibilita-sopravvenuta",
+            "figli": [
+              {
+                "testo": "Oggettiva e assoluta o diligenza",
+                "nota": "tesi tradizionale contro lettura degli artt. 1218 e 1176 c.c."
+              },
+              {
+                "testo": "Impossibilità temporanea",
+                "nota": "nessuna responsabilità per il ritardo finché dura (1256, c. 2)"
+              },
+              {
+                "testo": "Impossibilità parziale",
+                "nota": "si esegue la parte possibile, che il creditore non può rifiutare (1258)"
+              },
+              {
+                "testo": "Perimento di cosa determinata",
+                "nota": "il creditore subentra nei diritti verso chi l'ha causato (1259)"
+              }
+            ]
           }
         ]
       }

@@ -614,235 +614,271 @@
   }
  ],
  "relazioni": [
-  {
-   "da": "giudizio-incidentale",
-   "a": "questione-di-legittimita",
-   "tipo": "collegato",
-   "etichetta": "è una via per proporre la"
-  },
-  {
-   "da": "giudizio-incidentale",
-   "a": "giudizio-in-via-principale",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dal"
-  },
-  {
-   "da": "giudice-a-quo",
-   "a": "giudizio-incidentale",
-   "tipo": "collegato",
-   "etichetta": "introduce il"
-  },
-  {
-   "da": "giudice-a-quo",
-   "a": "ordinanza-rimessione",
-   "tipo": "crea",
-   "etichetta": "emette l’"
-  },
-  {
-   "da": "giudice-a-quo",
-   "a": "rilevanza-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "accerta la"
-  },
-  {
-   "da": "giudice-a-quo",
-   "a": "non-manifesta-infondatezza",
-   "tipo": "collegato",
-   "etichetta": "accerta la"
-  },
-  {
-   "da": "rilevanza-costituzionale",
-   "a": "non-manifesta-infondatezza",
-   "tipo": "collegato",
-   "etichetta": "è verificata prima della"
-  },
-  {
-   "da": "interpretazione-conforme-a-costituzione",
-   "a": "giudice-a-quo",
-   "tipo": "collegato",
-   "etichetta": "va tentata dal"
-  },
-  {
-   "da": "interpretazione-conforme-a-costituzione",
-   "a": "sentenza-interpretativa",
-   "tipo": "collegato",
-   "etichetta": "è la tecnica usata nella"
-  },
-  {
-   "da": "norma-interposta",
-   "a": "parametro-costituzionale",
-   "tipo": "parte-di",
-   "etichetta": "integra il"
-  },
-  {
-   "da": "legge-delega",
-   "a": "norma-interposta",
-   "tipo": "esempio-di",
-   "etichetta": "è, per il decreto legislativo, una"
-  },
-  {
-   "da": "parametro-costituzionale",
-   "a": "questione-di-legittimita",
-   "tipo": "parte-di",
-   "etichetta": "è elemento della"
-  },
-  {
-   "da": "ordinanza-rimessione",
-   "a": "giudizio-incidentale",
-   "tipo": "parte-di",
-   "etichetta": "apre davanti alla Corte il"
-  },
-  {
-   "da": "ordinanza-rimessione",
-   "a": "corrispondenza-tra-chiesto-e-pronunciato",
-   "tipo": "collegato",
-   "etichetta": "fissa il thema decidendum, base della"
-  },
-  {
-   "da": "piero-calamandrei",
-   "a": "giudice-a-quo",
-   "tipo": "interpreta",
-   "etichetta": "definisce «portiere» della Corte il"
-  },
-  {
-   "da": "piero-calamandrei",
-   "a": "giudizio-incidentale",
-   "tipo": "interpreta",
-   "etichetta": "descrive il meccanismo del"
-  },
-  {
-   "da": "giudizio-in-via-principale",
-   "a": "regioni",
-   "tipo": "collegato",
-   "etichetta": "oppone lo Stato alle"
-  },
-  {
-   "da": "giudizio-in-via-principale",
-   "a": "legge-regionale",
-   "tipo": "collegato",
-   "etichetta": "ha spesso per oggetto la"
-  },
-  {
-   "da": "corrispondenza-tra-chiesto-e-pronunciato",
-   "a": "corte-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "limita il giudizio della"
-  },
-  {
-   "da": "illegittimita-consequenziale",
-   "a": "corrispondenza-tra-chiesto-e-pronunciato",
-   "tipo": "contrasta",
-   "etichetta": "deroga alla"
-  },
-  {
-   "da": "illegittimita-consequenziale",
-   "a": "sentenza-di-accoglimento",
-   "tipo": "parte-di",
-   "etichetta": "è contenuta nella"
-  },
-  {
-   "da": "sentenza-di-accoglimento",
-   "a": "sentenza-di-rigetto",
-   "tipo": "contrasta",
-   "etichetta": "si contrappone alla"
-  },
-  {
-   "da": "sentenza-di-accoglimento",
-   "a": "annullamento",
-   "tipo": "causa",
-   "etichetta": "produce l’"
-  },
-  {
-   "da": "sentenza-di-accoglimento",
-   "a": "reviviscenza",
-   "tipo": "causa",
-   "etichetta": "provoca la"
-  },
-  {
-   "da": "reviviscenza",
-   "a": "abrogazione",
-   "tipo": "contrasta",
-   "etichetta": "rimuove gli effetti dell’"
-  },
-  {
-   "da": "sentenza-di-rigetto",
-   "a": "giudice-a-quo",
-   "tipo": "collegato",
-   "etichetta": "vincola soltanto il"
-  },
-  {
-   "da": "sentenza-interpretativa",
-   "a": "diritto-vivente",
-   "tipo": "collegato",
-   "etichetta": "trova un limite nel"
-  },
-  {
-   "da": "diritto-vivente",
-   "a": "interpretazione-giuridica",
-   "tipo": "esempio-di",
-   "etichetta": "è il risultato consolidato dell’"
-  },
-  {
-   "da": "sentenza-interpretativa",
-   "a": "sentenza-di-rigetto",
-   "tipo": "esempio-di",
-   "etichetta": "può essere una forma di"
-  },
-  {
-   "da": "giuseppe-branca",
-   "a": "sentenza-interpretativa",
-   "tipo": "interpreta",
-   "etichetta": "giustifica con l’horror vacui la"
-  },
-  {
-   "da": "giuseppe-branca",
-   "a": "corte-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "è stato Presidente della"
-  },
-  {
-   "da": "sentenza-manipolativa",
-   "a": "sentenza-di-accoglimento",
-   "tipo": "esempio-di",
-   "etichetta": "è un tipo di"
-  },
-  {
-   "da": "sentenza-additiva",
-   "a": "sentenza-manipolativa",
-   "tipo": "esempio-di",
-   "etichetta": "è un tipo di"
-  },
-  {
-   "da": "sentenza-monito",
-   "a": "sentenza-additiva",
-   "tipo": "contrasta",
-   "etichetta": "non immette norme, a differenza della"
-  },
-  {
-   "da": "sentenza-monito",
-   "a": "parlamento",
-   "tipo": "collegato",
-   "etichetta": "si rivolge al legislatore, cioè al"
-  },
-  {
-   "da": "rilevanza-costituzionale",
-   "a": "giudizio-incidentale",
-   "tipo": "parte-di",
-   "etichetta": "requisito"
-  },
-  {
-   "da": "non-manifesta-infondatezza",
-   "a": "giudizio-incidentale",
-   "tipo": "parte-di",
-   "etichetta": "requisito"
-  },
-  {
-   "da": "inammissibilita-della-questione",
-   "a": "sentenza-di-rigetto",
-   "tipo": "collegato",
-   "etichetta": "diversa dal rigetto: niente merito"
-  }
- ],
+    {
+      "da": "giudizio-incidentale",
+      "a": "questione-di-legittimita",
+      "tipo": "collegato",
+      "etichetta": "porta alla Corte la"
+    },
+    {
+      "da": "giudizio-incidentale",
+      "a": "giudizio-in-via-principale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "giudice-a-quo",
+      "a": "giudizio-incidentale",
+      "tipo": "crea",
+      "etichetta": "introduce il"
+    },
+    {
+      "da": "giudice-a-quo",
+      "a": "ordinanza-rimessione",
+      "tipo": "crea",
+      "etichetta": "emette l’"
+    },
+    {
+      "da": "giudice-a-quo",
+      "a": "rilevanza-costituzionale",
+      "tipo": "collegato",
+      "etichetta": "accerta la"
+    },
+    {
+      "da": "giudice-a-quo",
+      "a": "non-manifesta-infondatezza",
+      "tipo": "collegato",
+      "etichetta": "accerta la"
+    },
+    {
+      "da": "rilevanza-costituzionale",
+      "a": "non-manifesta-infondatezza",
+      "tipo": "collegato",
+      "etichetta": "va accertata insieme alla"
+    },
+    {
+      "da": "rilevanza-costituzionale",
+      "a": "giudizio-incidentale",
+      "tipo": "parte-di",
+      "etichetta": "è requisito del"
+    },
+    {
+      "da": "non-manifesta-infondatezza",
+      "a": "giudizio-incidentale",
+      "tipo": "parte-di",
+      "etichetta": "è requisito del"
+    },
+    {
+      "da": "interpretazione-conforme-a-costituzione",
+      "a": "giudice-a-quo",
+      "tipo": "collegato",
+      "etichetta": "va tentata dal"
+    },
+    {
+      "da": "interpretazione-conforme-a-costituzione",
+      "a": "sentenza-interpretativa",
+      "tipo": "collegato",
+      "etichetta": "è affine alla"
+    },
+    {
+      "da": "pubblico-ministero",
+      "a": "questione-di-legittimita",
+      "tipo": "collegato",
+      "etichetta": "può sollevare la"
+    },
+    {
+      "da": "norma-interposta",
+      "a": "parametro-costituzionale",
+      "tipo": "parte-di",
+      "etichetta": "integra il"
+    },
+    {
+      "da": "legge-delega",
+      "a": "norma-interposta",
+      "tipo": "esempio-di",
+      "etichetta": "è, per il decreto legislativo, una"
+    },
+    {
+      "da": "cedu",
+      "a": "norma-interposta",
+      "tipo": "esempio-di",
+      "etichetta": "è riconosciuta dal 2007 come"
+    },
+    {
+      "da": "parametro-costituzionale",
+      "a": "questione-di-legittimita",
+      "tipo": "parte-di",
+      "etichetta": "è elemento della"
+    },
+    {
+      "da": "ordinanza-rimessione",
+      "a": "giudizio-incidentale",
+      "tipo": "causa",
+      "etichetta": "avvia davanti alla Corte il"
+    },
+    {
+      "da": "ordinanza-rimessione",
+      "a": "corrispondenza-tra-chiesto-e-pronunciato",
+      "tipo": "influenza",
+      "etichetta": "fissa il thema decidendum della"
+    },
+    {
+      "da": "piero-calamandrei",
+      "a": "giudice-a-quo",
+      "tipo": "interpreta",
+      "etichetta": "chiama «portiere» il"
+    },
+    {
+      "da": "piero-calamandrei",
+      "a": "giudizio-incidentale",
+      "tipo": "interpreta",
+      "etichetta": "descrive il meccanismo del"
+    },
+    {
+      "da": "giudizio-in-via-principale",
+      "a": "regioni",
+      "tipo": "collegato",
+      "etichetta": "oppone lo Stato alle"
+    },
+    {
+      "da": "giudizio-in-via-principale",
+      "a": "legge-regionale",
+      "tipo": "collegato",
+      "etichetta": "ha spesso per oggetto la"
+    },
+    {
+      "da": "corrispondenza-tra-chiesto-e-pronunciato",
+      "a": "corte-costituzionale",
+      "tipo": "influenza",
+      "etichetta": "limita il giudizio della"
+    },
+    {
+      "da": "inammissibilita-della-questione",
+      "a": "sentenza-di-rigetto",
+      "tipo": "contrasta",
+      "etichetta": "si distingue, senza merito, dalla"
+    },
+    {
+      "da": "illegittimita-consequenziale",
+      "a": "corrispondenza-tra-chiesto-e-pronunciato",
+      "tipo": "contrasta",
+      "etichetta": "deroga alla"
+    },
+    {
+      "da": "illegittimita-consequenziale",
+      "a": "sentenza-di-accoglimento",
+      "tipo": "parte-di",
+      "etichetta": "è contenuta nella"
+    },
+    {
+      "da": "sentenza-di-accoglimento",
+      "a": "sentenza-di-rigetto",
+      "tipo": "contrasta",
+      "etichetta": "si contrappone alla"
+    },
+    {
+      "da": "sentenza-di-accoglimento",
+      "a": "annullamento",
+      "tipo": "causa",
+      "etichetta": "produce l’"
+    },
+    {
+      "da": "sentenza-di-accoglimento",
+      "a": "efficacia-erga-omnes",
+      "tipo": "crea",
+      "etichetta": "ha l’"
+    },
+    {
+      "da": "sentenza-di-rigetto",
+      "a": "efficacia-erga-omnes",
+      "tipo": "contrasta",
+      "etichetta": "è priva dell’"
+    },
+    {
+      "da": "sentenza-di-accoglimento",
+      "a": "reviviscenza",
+      "tipo": "causa",
+      "etichetta": "provoca la"
+    },
+    {
+      "da": "reviviscenza",
+      "a": "abrogazione",
+      "tipo": "contrasta",
+      "etichetta": "rimuove gli effetti dell’"
+    },
+    {
+      "da": "annullamento",
+      "a": "abrogazione",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall’"
+    },
+    {
+      "da": "sentenza-di-rigetto",
+      "a": "giudice-a-quo",
+      "tipo": "influenza",
+      "etichetta": "vincola soltanto il"
+    },
+    {
+      "da": "diritto-vivente",
+      "a": "sentenza-interpretativa",
+      "tipo": "influenza",
+      "etichetta": "pone un limite alla"
+    },
+    {
+      "da": "diritto-vivente",
+      "a": "interpretazione-giuridica",
+      "tipo": "esempio-di",
+      "etichetta": "è il risultato consolidato dell’"
+    },
+    {
+      "da": "sentenza-interpretativa",
+      "a": "sentenza-di-rigetto",
+      "tipo": "esempio-di",
+      "etichetta": "può essere una forma di"
+    },
+    {
+      "da": "sentenza-interpretativa",
+      "a": "sentenza-di-accoglimento",
+      "tipo": "esempio-di",
+      "etichetta": "può essere anche una forma di"
+    },
+    {
+      "da": "giuseppe-branca",
+      "a": "sentenza-interpretativa",
+      "tipo": "interpreta",
+      "etichetta": "giustifica con l’horror vacui la"
+    },
+    {
+      "da": "giuseppe-branca",
+      "a": "corte-costituzionale",
+      "tipo": "parte-di",
+      "etichetta": "è stato Presidente della"
+    },
+    {
+      "da": "sentenza-manipolativa",
+      "a": "sentenza-di-accoglimento",
+      "tipo": "parte-di",
+      "etichetta": "è un tipo di"
+    },
+    {
+      "da": "sentenza-additiva",
+      "a": "sentenza-manipolativa",
+      "tipo": "parte-di",
+      "etichetta": "è un tipo di"
+    },
+    {
+      "da": "sentenza-monito",
+      "a": "sentenza-additiva",
+      "tipo": "contrasta",
+      "etichetta": "non immette norme, come invece la"
+    },
+    {
+      "da": "sentenza-monito",
+      "a": "parlamento",
+      "tipo": "influenza",
+      "etichetta": "indica i criteri da seguire al"
+    }
+  ],
  "eventi": [
   {
    "id": "ev-sentenza-88-1966",
@@ -1001,160 +1037,337 @@
   }
  ],
  "mappa": {
-  "testo": "Giudizi e sentenze della Corte",
-  "concetto": "corte-costituzionale",
-  "figli": [
-   {
-    "testo": "Via incidentale",
-    "concetto": "giudizio-incidentale",
+    "testo": "Giudizi e sentenze della Corte",
+    "concetto": "corte-costituzionale",
     "figli": [
-     {
-      "testo": "Parti o giudice d’ufficio",
-      "nota": "nel corso di un processo"
-     },
-     {
-      "testo": "Giudice a quo «portiere»",
-      "concetto": "giudice-a-quo",
-      "nota": "Calamandrei"
-     },
-     {
-      "testo": "Rilevanza",
-      "concetto": "rilevanza-costituzionale"
-     },
-     {
-      "testo": "Non manifesta infondatezza",
-      "concetto": "non-manifesta-infondatezza"
-     },
-     {
-      "testo": "Interpretazione conforme",
-      "concetto": "interpretazione-conforme-a-costituzione"
-     },
-     {
-      "testo": "Ordinanza di rimessione",
-      "concetto": "ordinanza-rimessione",
-      "nota": "sospende il processo"
-     }
+      {
+        "testo": "Via incidentale",
+        "nota": "Controllo successivo, concreto, indisponibile per le parti",
+        "concetto": "giudizio-incidentale",
+        "figli": [
+          {
+            "testo": "Chi solleva la questione",
+            "nota": "Una parte o il giudice d’ufficio, nel corso di un processo",
+            "figli": [
+              {
+                "testo": "Pubblico ministero",
+                "nota": "Come parte può sollecitare, ma la decisione resta del giudice",
+                "concetto": "pubblico-ministero"
+              },
+              {
+                "testo": "Altri organi giudicanti",
+                "nota": "Anche Corte dei conti, CSM, arbitri e la Corte stessa"
+              }
+            ]
+          },
+          {
+            "testo": "Giudice a quo",
+            "nota": "Da lui solo dipende l’accesso alla Corte",
+            "concetto": "giudice-a-quo",
+            "figli": [
+              {
+                "testo": "Calamandrei: il «portiere»",
+                "nota": "Il giudice è l’introduttore necessario del giudizio",
+                "concetto": "piero-calamandrei"
+              },
+              {
+                "testo": "Rilevanza",
+                "nota": "Il processo non si può definire senza risolvere la questione",
+                "concetto": "rilevanza-costituzionale"
+              },
+              {
+                "testo": "Non manifesta infondatezza",
+                "nota": "Basta il dubbio: si respinge solo la questione palesemente infondata",
+                "concetto": "non-manifesta-infondatezza"
+              },
+              {
+                "testo": "Interpretazione conforme",
+                "nota": "Va tentata prima di rimettere, entro i limiti del testo",
+                "concetto": "interpretazione-conforme-a-costituzione"
+              }
+            ]
+          },
+          {
+            "testo": "Ordinanza di rimessione",
+            "nota": "Trasmette gli atti alla Corte e sospende il giudizio",
+            "concetto": "ordinanza-rimessione",
+            "figli": [
+              {
+                "testo": "Notifica, comunicazione, pubblicazione",
+                "nota": "Parti e Governo; Presidenti delle Camere; Gazzetta Ufficiale"
+              },
+              {
+                "testo": "Istanza respinta",
+                "nota": "Con ordinanza motivata; riproponibile in ogni grado successivo"
+              }
+            ]
+          },
+          {
+            "testo": "Il giudizio davanti alla Corte",
+            "figli": [
+              {
+                "testo": "Intervento facoltativo",
+                "nota": "Entro 20 giorni: parti, Presidente del Consiglio, Presidente della Giunta"
+              },
+              {
+                "testo": "Presidente della Corte",
+                "nota": "Nomina il giudice relatore e convoca la Corte",
+                "concetto": "presidente-della-corte-costituzionale"
+              },
+              {
+                "testo": "Camera di consiglio",
+                "nota": "Se nessuno si costituisce o la questione è manifestamente infondata"
+              },
+              {
+                "testo": "Sottratto alle parti",
+                "nota": "Prosegue anche se non si costituiscono: prevale la legalità"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Parametro",
+        "nota": "Norma costituzionale violata; l’istanza indica anche l’oggetto",
+        "concetto": "parametro-costituzionale",
+        "figli": [
+          {
+            "testo": "Norme costituzionali",
+            "nota": "Costituzione e leggi costituzionali"
+          },
+          {
+            "testo": "Norme interposte",
+            "nota": "Norme non costituzionali cui la Costituzione rinvia",
+            "concetto": "norma-interposta",
+            "figli": [
+              {
+                "testo": "Legge delega",
+                "nota": "Il decreto legislativo che la viola lede l’art. 76",
+                "concetto": "legge-delega"
+              },
+              {
+                "testo": "Principi nelle materie concorrenti",
+                "nota": "La legge regionale che li viola lede l’art. 117, terzo comma",
+                "concetto": "potesta-legislativa-concorrente"
+              },
+              {
+                "testo": "CEDU e trattati",
+                "nota": "Fonti interposte ex art. 117, primo comma (sentt. 348 e 349/2007)",
+                "concetto": "cedu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Via principale",
+        "nota": "Art. 127 (l. cost. 3/2001): controllo astratto e successivo",
+        "concetto": "giudizio-in-via-principale",
+        "figli": [
+          {
+            "testo": "Ricorso del Governo",
+            "nota": "Contro le leggi regionali, per qualsiasi vizio (sent. 274/2003)",
+            "concetto": "governo"
+          },
+          {
+            "testo": "Ricorso della Regione",
+            "nota": "Contro leggi statali o di altre Regioni, solo per lesione di competenza",
+            "concetto": "regioni"
+          },
+          {
+            "testo": "Termine: 60 giorni",
+            "nota": "Dalla pubblicazione della legge; la Corte non agisce d’ufficio"
+          },
+          {
+            "testo": "Statuti regionali: 30 giorni",
+            "nota": "Impugnabili dal Governo (art. 123)",
+            "concetto": "statuto-regionale"
+          },
+          {
+            "testo": "Sospensione della legge",
+            "nota": "Ammessa dalla l. 131/2003; prima volta nel 2021 (ord. 4)"
+          }
+        ]
+      },
+      {
+        "testo": "Le decisioni",
+        "figli": [
+          {
+            "testo": "Sentenza o ordinanza",
+            "nota": "Con sentenza decide in via definitiva; il resto con ordinanza (art. 18)"
+          },
+          {
+            "testo": "Chiesto e pronunciato",
+            "nota": "La Corte non può ampliare il thema decidendum",
+            "concetto": "corrispondenza-tra-chiesto-e-pronunciato"
+          },
+          {
+            "testo": "Inammissibilità",
+            "nota": "Manca un presupposto: la Corte non esamina il merito",
+            "concetto": "inammissibilita-della-questione",
+            "figli": [
+              {
+                "testo": "Casi tipici",
+                "nota": "Non viene da un giudice, atto fuori dall’art. 134, rilevanza non motivata"
+              },
+              {
+                "testo": "Restituzione degli atti",
+                "nota": "Se la norma cambia dopo l’ordinanza (ius superveniens)"
+              }
+            ]
+          },
+          {
+            "testo": "Giurisprudenza mutevole",
+            "nota": "La composizione si rinnova: una questione respinta può essere accolta"
+          },
+          {
+            "testo": "Non impugnabili",
+            "nota": "Art. 137: definitive; solo correzione degli errori materiali"
+          }
+        ]
+      },
+      {
+        "testo": "Accoglimento",
+        "nota": "Dichiara l’illegittimità costituzionale (art. 136)",
+        "concetto": "sentenza-di-accoglimento",
+        "figli": [
+          {
+            "testo": "Efficacia erga omnes",
+            "nota": "Dal giorno dopo la pubblicazione nessuno può applicare la norma",
+            "concetto": "efficacia-erga-omnes"
+          },
+          {
+            "testo": "Annullamento",
+            "nota": "A differenza dell’abrogazione, colpisce anche i fatti anteriori",
+            "concetto": "annullamento"
+          },
+          {
+            "testo": "Fin dove retroagisce",
+            "figli": [
+              {
+                "testo": "Rapporti pendenti",
+                "nota": "La sentenza si applica"
+              },
+              {
+                "testo": "Rapporti esauriti",
+                "nota": "Restano fermi: giudicato, atti definitivi, prescrizione, decadenza"
+              },
+              {
+                "testo": "Eccezione penale",
+                "nota": "Cessano esecuzione ed effetti della condanna (art. 30 l. 87/1953)"
+              }
+            ]
+          },
+          {
+            "testo": "Vincolo per il legislatore",
+            "nota": "Non può prolungare la norma né riprodurne gli effetti (sent. 88/1966)"
+          },
+          {
+            "testo": "Illegittimità consequenziale",
+            "nota": "Estesa ad altre norme collegate (art. 27 l. 87/1953)",
+            "concetto": "illegittimita-consequenziale"
+          },
+          {
+            "testo": "Reviviscenza",
+            "nota": "Tornano le norme abrogate da quella annullata",
+            "concetto": "reviviscenza"
+          },
+          {
+            "testo": "Seguito parlamentare",
+            "nota": "Comunicata entro due giorni alle Camere per colmare il vuoto"
+          }
+        ]
+      },
+      {
+        "testo": "Rigetto",
+        "nota": "Dichiara infondata la questione: non certifica la costituzionalità",
+        "concetto": "sentenza-di-rigetto",
+        "figli": [
+          {
+            "testo": "Vale solo per il giudice a quo",
+            "nota": "Che deve applicare la legge; nessun effetto di giudicato"
+          },
+          {
+            "testo": "Questione riproponibile",
+            "nota": "Da altri giudici o per vizi diversi"
+          },
+          {
+            "testo": "Manifesta infondatezza",
+            "nota": "Questione riproposta negli stessi termini: ordinanza in camera di consiglio"
+          }
+        ]
+      },
+      {
+        "testo": "Tecniche decisorie",
+        "figli": [
+          {
+            "testo": "Sentenze interpretative",
+            "nota": "La Corte ricava dal testo una norma diversa da quella denunciata",
+            "concetto": "sentenza-interpretativa",
+            "figli": [
+              {
+                "testo": "Interpretative di rigetto",
+                "nota": "«Non fondata nei sensi di cui in motivazione»: il testo è salvo",
+                "figli": [
+                  {
+                    "testo": "Branca: horror vacui",
+                    "nota": "Evitare «un buco nell’ordinamento»",
+                    "concetto": "giuseppe-branca"
+                  },
+                  {
+                    "testo": "Vincolo solo negativo",
+                    "nota": "Il giudice a quo non può usare il senso scartato; gli altri sono liberi"
+                  }
+                ]
+              },
+              {
+                "testo": "Interpretative di accoglimento",
+                "nota": "Illegittima «in quanto interpretata»; oggi accoglimento parziale"
+              },
+              {
+                "testo": "Limite: il diritto vivente",
+                "nota": "Interpretazione consolidata dei giudici (sent. 88/1977)",
+                "concetto": "diritto-vivente"
+              }
+            ]
+          },
+          {
+            "testo": "Sentenze manipolative",
+            "nota": "Modificano la portata normativa della disposizione",
+            "concetto": "sentenza-manipolativa",
+            "figli": [
+              {
+                "testo": "Additive",
+                "nota": "«Nella parte in cui non prevede»: di garanzia, prestazione, principio",
+                "concetto": "sentenza-additiva"
+              },
+              {
+                "testo": "Riduttive",
+                "nota": "«Nella parte in cui prevede»: dette anche ablative"
+              },
+              {
+                "testo": "Sostitutive",
+                "nota": "«Nella parte in cui prevede X anziché Y»"
+              },
+              {
+                "testo": "A rime obbligate",
+                "nota": "Solo soluzioni imposte; dal 2018 anche costituzionalmente adeguate"
+              }
+            ]
+          },
+          {
+            "testo": "Sentenze monito",
+            "nota": "Indicano al legislatore i criteri, senza immettere un principio",
+            "concetto": "sentenza-monito"
+          },
+          {
+            "testo": "Incostituzionalità prospettata",
+            "nota": "Caso Cappato: ord. 207/2018, poi sent. 242/2019"
+          }
+        ]
+      }
     ]
-   },
-   {
-    "testo": "Parametro",
-    "concetto": "parametro-costituzionale",
-    "figli": [
-     {
-      "testo": "Norme costituzionali"
-     },
-     {
-      "testo": "Norme interposte",
-      "concetto": "norma-interposta",
-      "nota": "delega, principi statali, trattati"
-     }
-    ]
-   },
-   {
-    "testo": "Via principale",
-    "concetto": "giudizio-in-via-principale",
-    "figli": [
-     {
-      "testo": "Governo ↔ Regione",
-      "nota": "art. 127"
-     },
-     {
-      "testo": "60 giorni dalla pubblicazione",
-      "nota": "statuti: 30 giorni"
-     },
-     {
-      "testo": "Asimmetria dei vizi",
-      "nota": "sent. 274/2003"
-     },
-     {
-      "testo": "Sospensione della legge",
-      "nota": "legge 131/2003"
-     }
-    ]
-   },
-   {
-    "testo": "Decisioni",
-    "figli": [
-     {
-      "testo": "Sentenza ↔ ordinanza",
-      "nota": "art. 18 legge 87/1953"
-     },
-     {
-      "testo": "Chiesto e pronunciato",
-      "concetto": "corrispondenza-tra-chiesto-e-pronunciato"
-     },
-     {
-      "testo": "Non impugnabili",
-      "nota": "art. 137"
-     }
-    ]
-   },
-   {
-    "testo": "Accoglimento",
-    "concetto": "sentenza-di-accoglimento",
-    "figli": [
-     {
-      "testo": "Erga omnes dal giorno dopo la pubblicazione",
-      "nota": "art. 136"
-     },
-     {
-      "testo": "Rapporti pendenti sì, esauriti no",
-      "nota": "eccezione: condanne penali"
-     },
-     {
-      "testo": "Illegittimità consequenziale",
-      "concetto": "illegittimita-consequenziale"
-     },
-     {
-      "testo": "Reviviscenza",
-      "concetto": "reviviscenza"
-     }
-    ]
-   },
-   {
-    "testo": "Rigetto",
-    "concetto": "sentenza-di-rigetto",
-    "figli": [
-     {
-      "testo": "Solo il giudice a quo",
-      "nota": "nessun giudicato"
-     },
-     {
-      "testo": "Questione riproponibile"
-     }
-    ]
-   },
-   {
-    "testo": "Tecniche decisorie",
-    "concetto": "sentenza-interpretativa",
-    "figli": [
-     {
-      "testo": "Interpretative",
-      "concetto": "sentenza-interpretativa",
-      "nota": "di rigetto e di accoglimento"
-     },
-     {
-      "testo": "Diritto vivente",
-      "concetto": "diritto-vivente"
-     },
-     {
-      "testo": "Manipolative",
-      "concetto": "sentenza-manipolativa",
-      "nota": "riduttive, sostitutive"
-     },
-     {
-      "testo": "Additive",
-      "concetto": "sentenza-additiva",
-      "nota": "garanzia, prestazione, principio"
-     },
-     {
-      "testo": "Monito",
-      "concetto": "sentenza-monito"
-     }
-    ]
-   }
-  ]
- },
+  },
  "domande": [
   {
    "id": "u19-q001",

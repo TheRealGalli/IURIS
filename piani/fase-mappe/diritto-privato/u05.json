@@ -1,0 +1,366 @@
+{
+  "mappa": {
+    "testo": "Gli enti",
+    "figli": [
+      {
+        "testo": "Ente e soggettività",
+        "concetto": "ente",
+        "nota": "organizzazione titolare di diritti e obblighi, anche senza personalità",
+        "figli": [
+          {
+            "testo": "Soggettività giuridica",
+            "nota": "capacità di essere titolare di diritti e obblighi: spetta a ogni ente"
+          },
+          {
+            "testo": "Personalità giuridica",
+            "concetto": "personalita-giuridica",
+            "nota": "solo per gli enti con autonomia patrimoniale perfetta",
+            "figli": [
+              {
+                "testo": "Autonomia patrimoniale",
+                "concetto": "autonomia-patrimoniale",
+                "nota": "perfetta: risponde solo l'ente; imperfetta: anche persone determinate"
+              },
+              {
+                "testo": "Registro delle persone giuridiche",
+                "concetto": "registro-delle-persone-giuridiche",
+                "nota": "prefettura o Regione; l'iscrizione è pubblicità costitutiva (d.P.R. 361/2000)"
+              }
+            ]
+          },
+          {
+            "testo": "Organi",
+            "concetto": "organo-dell-ente",
+            "nota": "persone fisiche nella struttura dell'ente: interni ed esterni"
+          },
+          {
+            "testo": "Classificazioni",
+            "figli": [
+              {
+                "testo": "Pubblici e privati",
+                "nota": "art. 11 c.c.; indici: poteri autoritativi, istituzione, controlli"
+              },
+              {
+                "testo": "Iscritti e non iscritti",
+                "nota": "registro persone giuridiche o delle imprese (art. 2200 c.c.)"
+              },
+              {
+                "testo": "Associativi e istituzionali",
+                "nota": "contratto tra più persone / volontà di un fondatore"
+              },
+              {
+                "testo": "Lucrativi e non profit",
+                "nota": "società dividono utili; associazioni, fondazioni, comitati no"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Associazioni",
+        "nota": "scopo non economico, senza lucro soggettivo; libere (art. 18 Cost.)",
+        "figli": [
+          {
+            "testo": "Associazione riconosciuta",
+            "concetto": "associazione-riconosciuta",
+            "nota": "artt. 14 ss. c.c.: atto pubblico e iscrizione nel registro",
+            "figli": [
+              {
+                "testo": "Assemblea e amministratori",
+                "nota": "l'assemblea approva il bilancio e delibera a maggioranza"
+              },
+              {
+                "testo": "Recesso ed esclusione",
+                "nota": "esclusione solo per gravi motivi; contributi non restituiti"
+              }
+            ]
+          },
+          {
+            "testo": "Associazione non riconosciuta",
+            "concetto": "associazione-non-riconosciuta",
+            "nota": "artt. 36–38 c.c.: senza forme, autonomia patrimoniale imperfetta",
+            "figli": [
+              {
+                "testo": "Fondo comune",
+                "concetto": "fondo-comune",
+                "nota": "contributi e acquisti: indivisibile finché l'associazione dura"
+              },
+              {
+                "testo": "Responsabilità di chi ha agito",
+                "nota": "art. 38 c.c.: personale e solidale, non dei semplici associati"
+              },
+              {
+                "testo": "Partiti e sindacati",
+                "nota": "non registrati (art. 39 Cost.) per evitare ingerenze dello Stato"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Fondazione",
+        "concetto": "fondazione",
+        "nota": "patrimonio destinato a uno scopo non economico; prevale il patrimonio",
+        "figli": [
+          {
+            "testo": "Atto di fondazione",
+            "concetto": "atto-di-fondazione",
+            "nota": "unilaterale: atto pubblico tra vivi o testamento"
+          },
+          {
+            "testo": "Vigilanza dell'autorità",
+            "nota": "art. 25 c.c.: annulla delibere, sostituisce amministratori"
+          },
+          {
+            "testo": "Trasformazione ed estinzione",
+            "nota": "scopo esaurito: trasformazione (art. 28 c.c.) o liquidazione"
+          },
+          {
+            "testo": "Fondazione di partecipazione",
+            "concetto": "fondazione-di-partecipazione",
+            "nota": "ente atipico: patrimonio vincolato e nuove adesioni"
+          }
+        ]
+      },
+      {
+        "testo": "Comitato",
+        "concetto": "comitato",
+        "nota": "artt. 39–42 c.c.: raccoglie fondi presso il pubblico per scopo altruistico",
+        "figli": [
+          {
+            "testo": "Oblazioni vincolate",
+            "nota": "destinate allo scopo annunciato: non sono di promotori né oblatori"
+          },
+          {
+            "testo": "Responsabilità personale",
+            "nota": "organizzatori per i fondi (art. 40); componenti per i debiti (art. 41)"
+          }
+        ]
+      },
+      {
+        "testo": "Terzo settore",
+        "concetto": "terzo-settore",
+        "nota": "enti privati non profit di interesse generale: d.lgs. 117/2017",
+        "figli": [
+          {
+            "testo": "Sussidiarietà",
+            "concetto": "sussidiarieta",
+            "nota": "art. 118 Cost.: l'orizzontale fonda il Terzo settore"
+          },
+          {
+            "testo": "Registro unico (RUNTS)",
+            "nota": "l'iscrizione dà la qualifica e può dare la personalità"
+          }
+        ]
+      },
+      {
+        "testo": "Diritti della personalità degli enti",
+        "concetto": "diritti-della-personalita",
+        "nota": "solo quelli compatibili: nome, reputazione, riservatezza, identità"
+      }
+    ]
+  },
+  "relazioni": [
+    {
+      "da": "personalita-giuridica",
+      "a": "autonomia-patrimoniale",
+      "tipo": "collegato",
+      "etichetta": "presuppone l'"
+    },
+    {
+      "da": "associazione-riconosciuta",
+      "a": "personalita-giuridica",
+      "tipo": "collegato",
+      "etichetta": "è dotata di"
+    },
+    {
+      "da": "associazione-non-riconosciuta",
+      "a": "associazione-riconosciuta",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "fondo-comune",
+      "a": "associazione-non-riconosciuta",
+      "tipo": "parte-di",
+      "etichetta": "è il patrimonio dell'"
+    },
+    {
+      "da": "registro-delle-persone-giuridiche",
+      "a": "personalita-giuridica",
+      "tipo": "crea",
+      "etichetta": "con l'iscrizione attribuisce la"
+    },
+    {
+      "da": "atto-di-fondazione",
+      "a": "fondazione",
+      "tipo": "crea",
+      "etichetta": "costituisce la"
+    },
+    {
+      "da": "fondazione",
+      "a": "associazione-riconosciuta",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "sussidiarieta",
+      "a": "terzo-settore",
+      "tipo": "causa",
+      "etichetta": "è il fondamento costituzionale del"
+    },
+    {
+      "da": "associazione-non-riconosciuta",
+      "a": "ente",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "fondazione",
+      "a": "personalita-giuridica",
+      "tipo": "collegato",
+      "etichetta": "è dotata di"
+    },
+    {
+      "da": "atto-di-fondazione",
+      "a": "negozio-unilaterale",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "atto-di-fondazione",
+      "a": "testamento",
+      "tipo": "collegato",
+      "etichetta": "può essere contenuto in un"
+    },
+    {
+      "da": "atto-di-fondazione",
+      "a": "atto-pubblico",
+      "tipo": "collegato",
+      "etichetta": "tra vivi richiede l'"
+    },
+    {
+      "da": "comitato",
+      "a": "fondazione",
+      "tipo": "evolve-in",
+      "etichetta": "riconosciuto diventa di solito una"
+    },
+    {
+      "da": "registro-delle-persone-giuridiche",
+      "a": "fondazione",
+      "tipo": "collegato",
+      "etichetta": "iscrive la"
+    },
+    {
+      "da": "registro-delle-persone-giuridiche",
+      "a": "pubblicita",
+      "tipo": "esempio-di",
+      "etichetta": "attua una forma costitutiva di"
+    },
+    {
+      "da": "organo-dell-ente",
+      "a": "capacita-di-agire",
+      "tipo": "causa",
+      "etichetta": "dà all'ente la"
+    },
+    {
+      "da": "autonomia-patrimoniale",
+      "a": "responsabilita-patrimoniale",
+      "tipo": "collegato",
+      "etichetta": "delimita la"
+    },
+    {
+      "da": "fondo-comune",
+      "a": "comunione",
+      "tipo": "contrasta",
+      "etichetta": "non è divisibile come la"
+    },
+    {
+      "da": "comitato",
+      "a": "autonomia-patrimoniale",
+      "tipo": "collegato",
+      "etichetta": "ha un'imperfetta"
+    },
+    {
+      "da": "terzo-settore",
+      "a": "personalita-giuridica",
+      "tipo": "collegato",
+      "etichetta": "con l'iscrizione al RUNTS dà la"
+    },
+    {
+      "da": "ente",
+      "a": "diritti-della-personalita",
+      "tipo": "collegato",
+      "etichetta": "è titolare dei compatibili"
+    },
+    {
+      "da": "fondazione-di-partecipazione",
+      "a": "associazione-riconosciuta",
+      "tipo": "influenza",
+      "etichetta": "riprende le adesioni dell'"
+    },
+    {
+      "da": "associazione-non-riconosciuta",
+      "a": "solidarieta",
+      "tipo": "collegato",
+      "etichetta": "fa rispondere chi ha agito in"
+    },
+    {
+      "da": "associazione-riconosciuta",
+      "a": "atto-pubblico",
+      "tipo": "collegato",
+      "etichetta": "si costituisce con"
+    },
+    {
+      "da": "fondazione-di-partecipazione",
+      "a": "fondazione",
+      "tipo": "parte-di",
+      "etichetta": "è una variante atipica della"
+    },
+    {
+      "da": "associazione-riconosciuta",
+      "a": "ente",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "fondazione",
+      "a": "ente",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "comitato",
+      "a": "ente",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "organo-dell-ente",
+      "a": "ente",
+      "tipo": "parte-di",
+      "etichetta": "è la struttura che fa agire l'"
+    },
+    {
+      "da": "registro-delle-persone-giuridiche",
+      "a": "associazione-riconosciuta",
+      "tipo": "collegato",
+      "etichetta": "iscrive l'"
+    },
+    {
+      "da": "atto-di-fondazione",
+      "a": "contratto",
+      "tipo": "contrasta",
+      "etichetta": "è unilaterale, a differenza del"
+    },
+    {
+      "da": "associazione-non-riconosciuta",
+      "a": "personalita-giuridica",
+      "tipo": "contrasta",
+      "etichetta": "è priva di"
+    }
+  ],
+  "vociTolte": [],
+  "relazioniTolte": [],
+  "note": "Aggiunti i nodi per il registro delle persone giuridiche (sotto Personalità giuridica) e per la fondazione di partecipazione (sotto Fondazione). Il nodo «Soggettività giuridica», che apriva per errore nulla, resta senza voce perché non esiste una voce propria; aggiunto il gruppo «Classificazioni» con le quattro distinzioni della sintesi. Fondo comune spostato sotto l'associazione non riconosciuta; aggiunti nodi per responsabilità (art. 38), partiti e sindacati, organi dell'associazione, trasformazione della fondazione, diritti della personalità degli enti. Collegamenti: etichette precisate (comitato → fondazione «per lo più»: la sintesi dice fondazione o, secondo altri, associazione riconosciuta), aggiunti i rapporti specie/genere con Ente e la contrapposizione con la personalità. Nessun dubbio di contenuto rilevante; nota: la voce registro-delle-persone-giuridiche dice «tenuto dalla prefettura», ma la sintesi aggiunge anche le Regioni. Revisione: associazione riconosciuta e fondazione verso personalità giuridica da «esempio-di» a «collegato» (non sono esempi di una qualità); atto di fondazione «a differenza del» contratto (prima puntava all'associazione riconosciuta, che non è un atto)."
+}

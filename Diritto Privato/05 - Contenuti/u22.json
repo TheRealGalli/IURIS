@@ -641,79 +641,133 @@
       "da": "permuta",
       "a": "compravendita",
       "tipo": "contrasta",
-      "etichetta": "Scambio di diritti o prezzo monetario"
+      "etichetta": "si distingue per il prezzo dalla"
     },
     {
       "da": "affitto",
       "a": "locazione",
       "tipo": "parte-di",
-      "etichetta": "Godimento di cosa produttiva"
+      "etichetta": "è una specie di"
     },
     {
       "da": "leasing-finanziario",
       "a": "locazione",
-      "tipo": "collegato",
-      "etichetta": "Godimento con funzione finanziaria"
+      "tipo": "contrasta",
+      "etichetta": "si distingue per la funzione dalla"
     },
     {
       "da": "appalto",
       "a": "mandato",
       "tipo": "contrasta",
-      "etichetta": "Opera o atti giuridici"
+      "etichetta": "si distingue per l'oggetto dal"
     },
     {
       "da": "commissione",
       "a": "mandato",
       "tipo": "parte-di",
-      "etichetta": "Acquisto e vendita di beni in nome proprio"
+      "etichetta": "è una specie di"
     },
     {
       "da": "agenzia",
       "a": "mediazione",
       "tipo": "contrasta",
-      "etichetta": "Promozione stabile o collegamento indipendente"
+      "etichetta": "è stabile, a differenza della"
     },
     {
       "da": "deposito",
       "a": "comodato",
       "tipo": "contrasta",
-      "etichetta": "Custodia o uso"
+      "etichetta": "dà custodia, non uso come il"
     },
     {
       "da": "mutuo",
       "a": "deposito-bancario",
       "tipo": "collegato",
-      "etichetta": "Restituzione dell’equivalente"
+      "etichetta": "trasferisce la proprietà come il"
     },
     {
       "da": "fideiussione",
       "a": "garanzia-autonoma",
       "tipo": "contrasta",
-      "etichetta": "Accessorietà o autonomia"
+      "etichetta": "è accessoria, a differenza della"
     },
     {
       "da": "affitto-di-fondo-rustico",
       "a": "affitto",
       "tipo": "parte-di",
-      "etichetta": "Fondo produttivo agricolo"
-    },
-    {
-      "da": "transazione",
-      "a": "cessione-dei-beni-ai-creditori",
-      "tipo": "contrasta",
-      "etichetta": "Concessioni o liquidazione"
+      "etichetta": "è una specie di"
     },
     {
       "da": "contratto-estimatorio",
       "a": "obbligazione-facoltativa",
-      "tipo": "collegato",
-      "etichetta": "genera un'"
+      "tipo": "crea",
+      "etichetta": "fa nascere un'"
     },
     {
       "da": "leasing-finanziario",
       "a": "vendita-con-riserva-di-proprieta",
       "tipo": "collegato",
-      "etichetta": "ha funzione simile alla"
+      "etichetta": "se traslativo, è trattato come la"
+    },
+    {
+      "da": "comodato",
+      "a": "locazione",
+      "tipo": "contrasta",
+      "etichetta": "è gratuito, a differenza della"
+    },
+    {
+      "da": "mutuo",
+      "a": "comodato",
+      "tipo": "contrasta",
+      "etichetta": "dà la proprietà, a differenza del"
+    },
+    {
+      "da": "mutuo",
+      "a": "interessi",
+      "tipo": "crea",
+      "etichetta": "si presume produttivo di"
+    },
+    {
+      "da": "deposito-bancario",
+      "a": "deposito",
+      "tipo": "parte-di",
+      "etichetta": "è una specie di"
+    },
+    {
+      "da": "deposito-bancario",
+      "a": "conto-corrente-bancario",
+      "tipo": "collegato",
+      "etichetta": "è di solito regolato in"
+    },
+    {
+      "da": "fideiussione",
+      "a": "ipoteca",
+      "tipo": "contrasta",
+      "etichetta": "è personale, a differenza dell'"
+    },
+    {
+      "da": "transazione",
+      "a": "remissione-del-debito",
+      "tipo": "contrasta",
+      "etichetta": "è bilaterale, a differenza della"
+    },
+    {
+      "da": "transazione",
+      "a": "diritti-indisponibili",
+      "tipo": "contrasta",
+      "etichetta": "non può riguardare i"
+    },
+    {
+      "da": "affitto-di-fondo-rustico",
+      "a": "prelazione-agraria",
+      "tipo": "crea",
+      "etichetta": "attribuisce all'affittuario la"
+    },
+    {
+      "da": "contratto-estimatorio",
+      "a": "compravendita",
+      "tipo": "contrasta",
+      "etichetta": "è un tipo distinto dalla"
     }
   ],
   "eventi": [
@@ -3433,27 +3487,206 @@
         "figli": [
           {
             "testo": "Permuta",
-            "concetto": "permuta"
+            "nota": "ciascuna parte trasferisce all'altra una cosa o un diritto (art. 1552)",
+            "concetto": "permuta",
+            "figli": [
+              {
+                "testo": "Principio consensualistico",
+                "nota": "i diritti passano col solo accordo, senza consegna (art. 1376)",
+                "concetto": "consenso-traslativo"
+              },
+              {
+                "testo": "Regole della vendita",
+                "nota": "si applicano alla permuta in quanto compatibili"
+              }
+            ]
+          },
+          {
+            "testo": "Borsa e riporto",
+            "nota": "Borsa Italiana s.p.a., regolamento approvato dalla CONSOB (TUF)",
+            "figli": [
+              {
+                "testo": "Contratti di borsa",
+                "nota": "a contanti, a termine, a premio; titoli passano con registrazione"
+              },
+              {
+                "testo": "Insider trading",
+                "nota": "vietato usare notizie riservate (reg. UE 596/2014; art. 184 TUF)"
+              },
+              {
+                "testo": "Riporto",
+                "nota": "titoli ceduti e ritrasferiti a scadenza contro prezzo (art. 1548)"
+              }
+            ]
           },
           {
             "testo": "Contratto estimatorio",
-            "concetto": "contratto-estimatorio"
+            "nota": "si paga il prezzo di stima o si restituiscono le cose (art. 1556)",
+            "concetto": "contratto-estimatorio",
+            "figli": [
+              {
+                "testo": "Tipo autonomo",
+                "nota": "reale, traslativo, oneroso: né vendita né deposito"
+              },
+              {
+                "testo": "Obbligazione facoltativa",
+                "nota": "dovuto è il prezzo; restituire è solo un modo di liberarsi",
+                "concetto": "obbligazione-facoltativa"
+              },
+              {
+                "testo": "Cose non pignorabili",
+                "nota": "dai creditori dell'accipiens finché il prezzo non è pagato (1558)"
+              }
+            ]
           },
           {
             "testo": "Somministrazione",
-            "concetto": "somministrazione"
+            "nota": "prestazioni periodiche o continuative di cose verso un prezzo (1559)",
+            "concetto": "somministrazione",
+            "figli": [
+              {
+                "testo": "Quantità",
+                "nota": "se non fissata, il normale fabbisogno del somministrato (art. 1560)"
+              },
+              {
+                "testo": "Risoluzione",
+                "nota": "solo per inadempimento di notevole importanza (art. 1564)"
+              },
+              {
+                "testo": "Patto di preferenza",
+                "nota": "per un nuovo contratto; al massimo cinque anni (art. 1566)"
+              },
+              {
+                "testo": "Esclusiva",
+                "nota": "il somministrato non può rifornirsi da terzi (art. 1567)"
+              },
+              {
+                "testo": "Recesso",
+                "nota": "se manca la durata, con preavviso congruo (art. 1569)"
+              }
+            ]
           },
           {
             "testo": "Locazione",
-            "concetto": "locazione"
-          },
-          {
-            "testo": "Affitto",
-            "concetto": "affitto"
+            "nota": "godere di una cosa per un tempo determinato, verso corrispettivo (1571)",
+            "concetto": "locazione",
+            "figli": [
+              {
+                "testo": "Affitto",
+                "nota": "locazione di cosa produttiva da gestire: azienda, fondo agricolo",
+                "concetto": "affitto"
+              },
+              {
+                "testo": "Regole del codice civile",
+                "figli": [
+                  {
+                    "testo": "Durata e rinnovo",
+                    "nota": "senza termine cessa con disdetta; rinnovo tacito (artt. 1596–1597)"
+                  },
+                  {
+                    "testo": "Vendita della cosa locata",
+                    "nota": "non scioglie la locazione con data certa anteriore (art. 1599)"
+                  },
+                  {
+                    "testo": "Obblighi del locatore",
+                    "nota": "consegna e mantiene la cosa; riparazioni tranne piccola manutenzione"
+                  },
+                  {
+                    "testo": "Obblighi del conduttore",
+                    "nota": "paga e usa la cosa con la diligenza del buon padre di famiglia"
+                  },
+                  {
+                    "testo": "Sublocazione",
+                    "nota": "ammessa salvo patto contrario (art. 1594)"
+                  },
+                  {
+                    "testo": "Cessione del contratto",
+                    "nota": "serve il consenso del locatore (art. 1594)",
+                    "concetto": "cessione-del-contratto"
+                  }
+                ]
+              },
+              {
+                "testo": "Abitazioni (l. 431/1998)",
+                "nota": "superato l'equo canone, due modelli",
+                "figli": [
+                  {
+                    "testo": "Canone libero",
+                    "nota": "durata 4 anni con rinnovo obbligatorio per altri 4 (4+4)"
+                  },
+                  {
+                    "testo": "Canone concordato",
+                    "nota": "accordi locali e agevolazioni fiscali; 3 anni + 2 (3+2)"
+                  },
+                  {
+                    "testo": "Locazioni brevi",
+                    "nota": "fino a trenta giorni: disciplina speciale (d.l. 50/2017)"
+                  }
+                ]
+              },
+              {
+                "testo": "Usi diversi (l. 392/1978)",
+                "nota": "attività industriali, commerciali, artigianali, professionali",
+                "figli": [
+                  {
+                    "testo": "Durata minima",
+                    "nota": "6 anni; 9 per alberghi e teatri; recesso per gravi motivi (art. 27)"
+                  },
+                  {
+                    "testo": "Cessione con l'azienda",
+                    "nota": "sublocazione o cessione senza consenso del locatore (art. 36)"
+                  },
+                  {
+                    "testo": "Aggiornamento del canone",
+                    "nota": "entro il 75% della variazione ISTAT (art. 32)"
+                  },
+                  {
+                    "testo": "Indennità di avviamento",
+                    "nota": "se cessa senza colpa, attività aperte al pubblico (art. 34)"
+                  },
+                  {
+                    "testo": "Prelazione del conduttore",
+                    "nota": "se il locatore vende l'immobile (art. 38)"
+                  }
+                ]
+              }
+            ]
           },
           {
             "testo": "Leasing finanziario",
-            "concetto": "leasing-finanziario"
+            "nota": "l. 124/2017: bene scelto dall'utilizzatore, canoni, opzione d'acquisto",
+            "concetto": "leasing-finanziario",
+            "figli": [
+              {
+                "testo": "Rischi a carico dell'utilizzatore",
+                "nota": "perimento e deterioramento del bene"
+              },
+              {
+                "testo": "Risoluzione per grave inadempimento",
+                "nota": "il concedente rivende il bene e versa il ricavato al netto"
+              },
+              {
+                "testo": "Varianti del leasing",
+                "figli": [
+                  {
+                    "testo": "Leasing operativo",
+                    "nota": "bilaterale: il produttore concede; durata breve, con assistenza"
+                  },
+                  {
+                    "testo": "Leasing di godimento",
+                    "nota": "finanzia il solo uso: a scadenza il bene vale poco"
+                  },
+                  {
+                    "testo": "Leasing traslativo",
+                    "nota": "valore residuo alto: la Cassazione applicava l'art. 1526"
+                  },
+                  {
+                    "testo": "Lease-back",
+                    "nota": "vende il bene e lo riprende in uso; non deve eludere il patto commissorio"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -3462,27 +3695,161 @@
         "figli": [
           {
             "testo": "Appalto",
-            "concetto": "appalto"
+            "nota": "opera o servizio con mezzi organizzati e a proprio rischio (art. 1655)",
+            "concetto": "appalto",
+            "figli": [
+              {
+                "testo": "Contratto d'opera",
+                "nota": "si distingue dall'appalto: lavoro personale, non rischio d'impresa"
+              },
+              {
+                "testo": "Prezzo e revisione",
+                "nota": "a corpo o a misura; revisione oltre un decimo di aumento (1664)"
+              },
+              {
+                "testo": "Subappalto",
+                "nota": "solo con autorizzazione del committente (art. 1656)"
+              },
+              {
+                "testo": "Vizi e difformità",
+                "nota": "denuncia in 60 giorni, prescrizione in 2 anni (artt. 1667–1668)"
+              },
+              {
+                "testo": "Rovina e gravi difetti di edifici",
+                "nota": "responsabilità per dieci anni dal compimento (art. 1669)"
+              },
+              {
+                "testo": "Recesso del committente",
+                "nota": "indennizzando spese, lavori e mancato guadagno (art. 1671)"
+              },
+              {
+                "testo": "Subfornitura (l. 192/1998)",
+                "nota": "scritto, pagamento in 60 giorni, nullo l'abuso di dipendenza"
+              }
+            ]
           },
           {
             "testo": "Trasporto",
-            "concetto": "trasporto"
+            "nota": "il vettore trasferisce persone o cose verso compenso (art. 1678)",
+            "concetto": "trasporto",
+            "figli": [
+              {
+                "testo": "Servizi di linea",
+                "nota": "obbligo di contrarre con chiunque e parità di trattamento (1679)"
+              },
+              {
+                "testo": "Trasporto di cose",
+                "nota": "cose affidate: risponde salvo caso fortuito (art. 1693)"
+              },
+              {
+                "testo": "Trasporto di persone",
+                "nota": "risponde se non prova le misure idonee (art. 1681)"
+              }
+            ]
           },
           {
             "testo": "Mandato",
-            "concetto": "mandato"
-          },
-          {
-            "testo": "Commissione",
-            "concetto": "commissione"
+            "nota": "compiere atti giuridici per conto del mandante (art. 1703)",
+            "concetto": "mandato",
+            "figli": [
+              {
+                "testo": "Procura",
+                "nota": "dà il potere di agire in nome altrui, che il mandato da solo non dà",
+                "concetto": "procura"
+              },
+              {
+                "testo": "Mandato con rappresentanza",
+                "nota": "effetti diretti sul mandante (art. 1704)",
+                "concetto": "rappresentanza"
+              },
+              {
+                "testo": "Mandato senza rappresentanza",
+                "nota": "il mandatario agisce in nome proprio (art. 1705)",
+                "figli": [
+                  {
+                    "testo": "Immobili e mobili registrati",
+                    "nota": "vanno ritrasferiti; altrimenti sentenza ex art. 2932"
+                  },
+                  {
+                    "testo": "Mobili non registrati",
+                    "nota": "il mandante li rivendica, salvo acquisti ex art. 1153"
+                  },
+                  {
+                    "testo": "Crediti",
+                    "nota": "il mandante li esercita sostituendosi (art. 1705, c. 2)"
+                  }
+                ]
+              },
+              {
+                "testo": "Obblighi delle parti",
+                "nota": "presunto oneroso; diligenza e rendiconto; rimborsi e compenso"
+              },
+              {
+                "testo": "Estinzione",
+                "nota": "scadenza, morte, interdizione, revoca, rinunzia (artt. 1722–1727)"
+              },
+              {
+                "testo": "Commissione",
+                "nota": "comprare o vendere beni in nome proprio per conto altrui (1731)",
+                "concetto": "commissione",
+                "figli": [
+                  {
+                    "testo": "Provvigione",
+                    "nota": "compenso del commissionario"
+                  },
+                  {
+                    "testo": "Star del credere",
+                    "nota": "garantisce il buon fine per una provvigione maggiore (1736)"
+                  }
+                ]
+              },
+              {
+                "testo": "Spedizione",
+                "nota": "lo spedizioniere conclude il trasporto in nome proprio (1737)"
+              }
+            ]
           },
           {
             "testo": "Agenzia",
-            "concetto": "agenzia"
+            "nota": "promozione stabile di contratti in una zona, a provvigione (1742)",
+            "concetto": "agenzia",
+            "figli": [
+              {
+                "testo": "Rappresentante di commercio",
+                "nota": "agente che può anche concludere i contratti (art. 1752)"
+              },
+              {
+                "testo": "Esclusiva reciproca",
+                "nota": "provvigione anche sugli affari diretti nella zona (art. 1743)"
+              },
+              {
+                "testo": "Cessazione",
+                "nota": "recesso con preavviso; può spettare un'indennità (1750–1751)"
+              }
+            ]
+          },
+          {
+            "testo": "Affiliazione commerciale",
+            "nota": "franchising, l. 129/2004: marchio e know-how contro royalties"
           },
           {
             "testo": "Mediazione",
-            "concetto": "mediazione"
+            "nota": "mette in relazione le parti senza legami con nessuna (art. 1754)",
+            "concetto": "mediazione",
+            "figli": [
+              {
+                "testo": "Provvigione del mediatore",
+                "nota": "da ciascuna parte, se l'affare si conclude per suo intervento"
+              },
+              {
+                "testo": "Iscrizione",
+                "nota": "registro delle imprese o REA; ruolo dei mediatori soppresso nel 2010"
+              }
+            ]
+          },
+          {
+            "testo": "Vendite piramidali",
+            "nota": "vietate (l. 173/2005): il guadagno viene dal reclutamento"
           }
         ]
       },
@@ -3491,27 +3858,154 @@
         "figli": [
           {
             "testo": "Deposito",
-            "concetto": "deposito"
+            "nota": "custodire una cosa mobile e restituirla in natura (art. 1766)",
+            "concetto": "deposito",
+            "figli": [
+              {
+                "testo": "Divieto d'uso",
+                "nota": "il depositario non usa la cosa senza permesso (art. 1770)"
+              },
+              {
+                "testo": "Presunzione di gratuità",
+                "nota": "salvo circostanze o professione del depositario (art. 1767)"
+              },
+              {
+                "testo": "Sequestro convenzionale",
+                "nota": "cosa contesa affidata a un terzo fino alla lite (art. 1798)"
+              },
+              {
+                "testo": "Deposito irregolare",
+                "nota": "fungibili usabili: il depositario ne diventa proprietario (1782)"
+              },
+              {
+                "testo": "Magazzini generali",
+                "nota": "rilasciano fede di deposito e nota di pegno (artt. 1787 ss.)"
+              }
+            ]
           },
           {
             "testo": "Comodato",
-            "concetto": "comodato"
+            "nota": "uso di una cosa da restituire identica (art. 1803)",
+            "concetto": "comodato",
+            "figli": [
+              {
+                "testo": "Beni consumabili esclusi",
+                "nota": "si restituisce la stessa cosa: solo beni inconsumabili",
+                "concetto": "beni-consumabili"
+              },
+              {
+                "testo": "Gratuità essenziale",
+                "nota": "con un corrispettivo sarebbe una locazione"
+              },
+              {
+                "testo": "Restituzione",
+                "nota": "a richiesta se senza termine; prima solo per urgente bisogno (1809)"
+              }
+            ]
           },
           {
             "testo": "Mutuo",
-            "concetto": "mutuo"
+            "nota": "denaro o fungibili da restituire per equivalente (art. 1813)",
+            "concetto": "mutuo",
+            "figli": [
+              {
+                "testo": "Beni fungibili",
+                "nota": "il mutuatario ne diventa proprietario",
+                "concetto": "beni-fungibili"
+              },
+              {
+                "testo": "Interessi",
+                "nota": "mutuo presunto oneroso; se non pattuiti, tasso legale (1815)",
+                "concetto": "interessi"
+              },
+              {
+                "testo": "Usura",
+                "nota": "interessi oltre la soglia: clausola nulla, nessun interesse dovuto",
+                "concetto": "usura"
+              }
+            ]
           },
           {
-            "testo": "Deposito bancario",
-            "concetto": "deposito-bancario"
+            "testo": "Banche e operazioni bancarie",
+            "nota": "raccolta del risparmio ed esercizio del credito (art. 10 TUB)",
+            "figli": [
+              {
+                "testo": "Autorizzazione",
+                "nota": "dal 2014 della BCE su proposta della Banca d'Italia"
+              },
+              {
+                "testo": "Tipi di operazioni",
+                "nota": "passive (raccolta), attive (credito), accessorie (servizi)"
+              },
+              {
+                "testo": "Trasparenza bancaria",
+                "nota": "contratti scritti a pena di nullità, con copia (art. 117 TUB)"
+              },
+              {
+                "testo": "Conto corrente bancario",
+                "nota": "il correntista dispone in ogni momento del saldo (art. 1852)",
+                "concetto": "conto-corrente-bancario",
+                "figli": [
+                  {
+                    "testo": "Conto corrente ordinario",
+                    "nota": "crediti inesigibili fino alla chiusura (art. 1823)"
+                  },
+                  {
+                    "testo": "Estratto conto",
+                    "nota": "approvato se non contestato in 60 giorni; non sana clausole nulle"
+                  }
+                ]
+              },
+              {
+                "testo": "Deposito bancario",
+                "nota": "la banca acquista il denaro e restituisce la stessa specie (1834)",
+                "concetto": "deposito-bancario",
+                "figli": [
+                  {
+                    "testo": "Operazione passiva",
+                    "nota": "la principale: la banca raccoglie e diventa debitrice"
+                  },
+                  {
+                    "testo": "Libretto di risparmio",
+                    "nota": "solo nominativo; quelli al portatore estinti entro il 2018"
+                  }
+                ]
+              },
+              {
+                "testo": "Cassette di sicurezza",
+                "nota": "la banca risponde di locali e integrità della cassetta (1839)"
+              }
+            ]
           },
           {
-            "testo": "Conto corrente bancario",
-            "concetto": "conto-corrente-bancario"
-          },
-          {
-            "testo": "Apertura di credito",
-            "concetto": "apertura-di-credito"
+            "testo": "Finanziamenti bancari",
+            "nota": "operazioni attive: la banca finanzia e diventa creditrice",
+            "figli": [
+              {
+                "testo": "Apertura di credito",
+                "nota": "somma tenuta a disposizione del cliente (art. 1842)",
+                "concetto": "apertura-di-credito"
+              },
+              {
+                "testo": "Anticipazione bancaria",
+                "nota": "finanziamento con pegno su merci o titoli (art. 1846)",
+                "figli": [
+                  {
+                    "testo": "Pegno regolare",
+                    "nota": "cose individuate: la banca non può disporne"
+                  },
+                  {
+                    "testo": "Pegno irregolare",
+                    "nota": "la banca ne diventa proprietaria, restituisce l'eccedenza (1851)",
+                    "concetto": "pegno-irregolare"
+                  }
+                ]
+              },
+              {
+                "testo": "Sconto",
+                "nota": "cessione salvo buon fine di un credito non scaduto (art. 1858)"
+              }
+            ]
           }
         ]
       },
@@ -3519,20 +4013,197 @@
         "testo": "Alea, assicurazione e garanzie personali",
         "figli": [
           {
-            "testo": "Rendita vitalizia",
-            "concetto": "rendita-vitalizia"
+            "testo": "Rendite",
+            "nota": "prestazioni periodiche di denaro o cose fungibili",
+            "figli": [
+              {
+                "testo": "Rendita perpetua",
+                "nota": "senza limiti di tempo; il debitore può riscattarla (1861–1865)"
+              },
+              {
+                "testo": "Rendita vitalizia",
+                "nota": "per la vita di una persona; aleatoria, nulla senza alea (1872)",
+                "concetto": "rendita-vitalizia"
+              }
+            ]
           },
           {
             "testo": "Assicurazione",
-            "concetto": "assicurazione"
+            "nota": "contro un premio, copre un danno o un evento della vita (art. 1882)",
+            "concetto": "assicurazione",
+            "figli": [
+              {
+                "testo": "Rischio e contratto",
+                "figli": [
+                  {
+                    "testo": "Rischio essenziale",
+                    "nota": "se non esiste: nullità (1895); se cessa: scioglimento (1896)"
+                  },
+                  {
+                    "testo": "Dichiarazioni inesatte",
+                    "nota": "dolo o colpa grave: annullamento; altrimenti recesso (1892–1893)"
+                  },
+                  {
+                    "testo": "Polizza",
+                    "nota": "prova per iscritto (art. 1888); di solito contratto per adesione"
+                  },
+                  {
+                    "testo": "Prescrizione",
+                    "nota": "1 anno per i premi, 2 anni gli altri diritti, 10 la vita (2952)"
+                  }
+                ]
+              },
+              {
+                "testo": "Assicurazione contro i danni",
+                "nota": "principio indennitario: mai oltre il danno subito (art. 1905)",
+                "figli": [
+                  {
+                    "testo": "Interesse assicurato",
+                    "nota": "necessario a pena di nullità (art. 1904)"
+                  },
+                  {
+                    "testo": "Surrogazione dell'assicuratore",
+                    "nota": "subentra verso il terzo responsabile (art. 1916)"
+                  }
+                ]
+              },
+              {
+                "testo": "Responsabilità civile",
+                "nota": "tiene indenne di quanto si deve a terzi; esclusi i danni dolosi (1917)",
+                "figli": [
+                  {
+                    "testo": "RC auto obbligatoria",
+                    "nota": "azione diretta del danneggiato (art. 144 cod. ass.)"
+                  },
+                  {
+                    "testo": "Fondo vittime della strada",
+                    "nota": "paga per veicoli non identificati o non assicurati"
+                  }
+                ]
+              },
+              {
+                "testo": "Assicurazione sulla vita",
+                "nota": "prestazione legata alla durata della vita umana",
+                "figli": [
+                  {
+                    "testo": "Vita di un terzo",
+                    "nota": "per il caso di morte serve il suo consenso scritto (art. 1919)"
+                  },
+                  {
+                    "testo": "A favore di un terzo",
+                    "nota": "il beneficiario acquista un diritto proprio (art. 1920)",
+                    "concetto": "contratto-a-favore-di-terzo"
+                  }
+                ]
+              },
+              {
+                "testo": "Riassicurazione",
+                "nota": "l'assicuratore si assicura; non è cessione del contratto (1928)"
+              }
+            ]
+          },
+          {
+            "testo": "Gioco e scommessa",
+            "nota": "aleatori per eccellenza: si punta solo a guadagnare",
+            "figli": [
+              {
+                "testo": "Gioco vietato",
+                "nota": "contratto illecito: nessun diritto, si restituisce"
+              },
+              {
+                "testo": "Gioco tollerato",
+                "nota": "nessuna azione per farsi pagare (art. 1933)",
+                "figli": [
+                  {
+                    "testo": "Obbligazione naturale",
+                    "nota": "chi ha pagato spontaneamente non può ripetere",
+                    "concetto": "obbligazione-naturale"
+                  },
+                  {
+                    "testo": "Prestiti fra giocatori",
+                    "nota": "anche questi non si possono ripetere"
+                  }
+                ]
+              },
+              {
+                "testo": "Giochi tutelati",
+                "nota": "competizioni sportive e lotterie autorizzate danno azione"
+              }
+            ]
           },
           {
             "testo": "Fideiussione",
-            "concetto": "fideiussione"
+            "nota": "garanzia personale di un debito altrui (art. 1936)",
+            "concetto": "fideiussione",
+            "figli": [
+              {
+                "testo": "Accessorietà",
+                "nota": "vale solo se l'obbligazione principale è valida (art. 1939)",
+                "concetto": "accessorieta-della-garanzia"
+              },
+              {
+                "testo": "Obbligo in solido",
+                "nota": "col debitore, salvo beneficio d'escussione (art. 1944)",
+                "concetto": "solidarieta"
+              },
+              {
+                "testo": "Surrogazione del fideiussore",
+                "nota": "chi paga subentra nei diritti e garanzie del creditore (1949)",
+                "concetto": "pagamento-con-surrogazione"
+              },
+              {
+                "testo": "Regresso",
+                "nota": "contro il debitore, anche se ignorava la fideiussione (1950)",
+                "concetto": "regresso"
+              },
+              {
+                "testo": "Liberazione del fideiussore",
+                "nota": "nuovo credito a debitore in crisi; inerzia oltre sei mesi"
+              },
+              {
+                "testo": "Fideiussione omnibus",
+                "nota": "tutti i debiti verso la banca, entro un importo massimo"
+              },
+              {
+                "testo": "Mandato di credito",
+                "nota": "chi incarica di far credito a un terzo risponde da fideiussore"
+              }
+            ]
           },
           {
             "testo": "Garanzia autonoma",
-            "concetto": "garanzia-autonoma"
+            "nota": "pagamento a prima richiesta, senza le eccezioni del rapporto garantito",
+            "concetto": "garanzia-autonoma",
+            "figli": [
+              {
+                "testo": "Exceptio doli",
+                "nota": "rifiuto solo se la richiesta è manifestamente abusiva o fraudolenta"
+              },
+              {
+                "testo": "Rivalsa sul cliente",
+                "nota": "il garante paga e poi si rivale su chi gli ha chiesto la garanzia"
+              }
+            ]
+          },
+          {
+            "testo": "Anticresi",
+            "nota": "immobile al creditore, che ne imputa i frutti (art. 1960)",
+            "figli": [
+              {
+                "testo": "Confronto con l'ipoteca",
+                "nota": "a differenza dell'anticresi non sposta il possesso",
+                "concetto": "ipoteca"
+              },
+              {
+                "testo": "Patto commissorio",
+                "nota": "vietato anche nell'anticresi (art. 1963)",
+                "concetto": "patto-commissorio"
+              },
+              {
+                "testo": "Forma e durata",
+                "nota": "scritto a pena di nullità; massimo dieci anni (art. 1962)"
+              }
+            ]
           }
         ]
       },
@@ -3541,19 +4212,125 @@
         "figli": [
           {
             "testo": "Transazione",
-            "concetto": "transazione"
+            "nota": "reciproche concessioni per finire o prevenire una lite (art. 1965)",
+            "concetto": "transazione",
+            "figli": [
+              {
+                "testo": "Remissione del debito",
+                "nota": "rinuncia di una sola parte: non è transazione",
+                "concetto": "remissione-del-debito"
+              },
+              {
+                "testo": "Diritti indisponibili",
+                "nota": "non si possono transigere (art. 1966)",
+                "concetto": "diritti-indisponibili"
+              },
+              {
+                "testo": "Forma",
+                "nota": "prova scritta; forma scritta per i rapporti dell'art. 1350"
+              },
+              {
+                "testo": "Impugnazioni escluse",
+                "nota": "non per errore di diritto né per lesione (artt. 1969–1970)"
+              },
+              {
+                "testo": "Annullabilità e nullità",
+                "nota": "annullabile se la pretesa era temeraria; nulla su contratto illecito"
+              }
+            ]
           },
           {
             "testo": "Cessione dei beni ai creditori",
-            "concetto": "cessione-dei-beni-ai-creditori"
+            "nota": "i creditori liquidano i beni e si dividono il ricavato (art. 1977)",
+            "concetto": "cessione-dei-beni-ai-creditori",
+            "figli": [
+              {
+                "testo": "Niente passaggio di proprietà",
+                "nota": "il debitore perde solo la disponibilità dei beni (art. 1980)"
+              },
+              {
+                "testo": "Liberazione pro solvendo",
+                "nota": "solo quando e nella misura in cui i creditori incassano (1984)"
+              },
+              {
+                "testo": "Recesso del debitore",
+                "nota": "offrendo capitale, interessi e spese (art. 1985)"
+              },
+              {
+                "testo": "Annullamento",
+                "nota": "se il debitore ha nascosto beni o simulato passività (1986)"
+              }
+            ]
           },
           {
-            "testo": "Affitto di fondo rustico",
-            "concetto": "affitto-di-fondo-rustico"
-          },
-          {
-            "testo": "Prelazione agraria",
-            "concetto": "prelazione-agraria"
+            "testo": "Contratti agrari",
+            "nota": "l. 203/1982: l'affitto è il contratto agrario tipico",
+            "figli": [
+              {
+                "testo": "Affitto di fondo rustico",
+                "nota": "godimento produttivo del fondo contro canone in denaro",
+                "concetto": "affitto-di-fondo-rustico",
+                "figli": [
+                  {
+                    "testo": "Durata",
+                    "nota": "minimo 15 anni; rinnovo tacito senza disdetta un anno prima"
+                  },
+                  {
+                    "testo": "Forma",
+                    "nota": "ultranovennali validi e opponibili anche se verbali (art. 41)"
+                  },
+                  {
+                    "testo": "Canone",
+                    "nota": "equo canone agrario illegittimo (C. cost. 318/2002): conta l'accordo"
+                  },
+                  {
+                    "testo": "Risoluzione",
+                    "nota": "per grave inadempimento dell'affittuario (art. 5)"
+                  },
+                  {
+                    "testo": "Morte dell'affittuario",
+                    "nota": "continua l'erede coltivatore diretto o IAP (art. 49)"
+                  },
+                  {
+                    "testo": "Coltivatore diretto",
+                    "nota": "copre con la famiglia almeno un terzo del lavoro necessario"
+                  }
+                ]
+              },
+              {
+                "testo": "Prelazione agraria",
+                "nota": "affittuario coltivatore da 2 anni o confinante (l. 590/1965)",
+                "concetto": "prelazione-agraria",
+                "figli": [
+                  {
+                    "testo": "Notifica della vendita",
+                    "nota": "con prezzo e condizioni; 30 giorni per esercitarla"
+                  },
+                  {
+                    "testo": "Riscatto",
+                    "nota": "entro un anno dalla trascrizione se la notifica manca o è falsa"
+                  }
+                ]
+              },
+              {
+                "testo": "Contratti associativi",
+                "nota": "comunione di scopo: si dividono utili e rischi (artt. 2141 ss.)",
+                "figli": [
+                  {
+                    "testo": "Mezzadria",
+                    "nota": "podere con residenza della famiglia; nuovi contratti vietati"
+                  },
+                  {
+                    "testo": "Colonia parziaria",
+                    "nota": "fondo senza podere; nuovi contratti vietati"
+                  },
+                  {
+                    "testo": "Soccida",
+                    "nota": "allevamento di bestiame (art. 2170): semplice, parziaria, con pascolo"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }

@@ -239,7 +239,14 @@ Id degli eventi: `ev-` + id del concetto principale quando c'è (`ev-lex-aebutia
 ```
 
 Etichette brevi (max ~45 caratteri), `nota` facoltativa (max ~90), `concetto` facoltativo.
-3–4 livelli, 3–7 figli per nodo. Deve far vedere la struttura logica dell'unità, non ripetere la sintesi.
+3–5 livelli, 2–7 figli per nodo. Deve far vedere la struttura logica dell'unità, non ripetere la sintesi.
+
+Precisione (rassegna di dicembre 2026, `piani/strumenti/rassegna-mappe.mjs`: `mostra`, `cerca`, `verifica`, `applica`;
+proposte in `piani/fase-mappe/`): **un nodo, una cosa** e **una voce, un nodo**. Il nodo con `concetto` si clicca e apre
+quella voce: «Romolo · Numa» con la voce di Romolo è un errore, vanno due nodi (o un gruppo senza voce con i figli).
+L'etichetta deve parlare proprio della voce che apre; le voci importanti dell'unità devono essere raggiungibili dalla
+mappa. Per i collegamenti: `etichetta` sempre presente (verbo breve: «<da> <etichetta> <a>» è una frase vera), verso
+giusto, tipo specifico (`collegato` solo come ultima risorsa), una sola relazione per coppia di voci.
 
 ### Domanda
 

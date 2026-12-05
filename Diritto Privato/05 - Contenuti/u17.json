@@ -475,44 +475,44 @@
     {
       "da": "errore-vizio",
       "a": "vizi-del-consenso",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è uno dei"
     },
     {
       "da": "dolo-determinante",
       "a": "vizi-del-consenso",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è uno dei"
     },
     {
       "da": "violenza-morale",
       "a": "vizi-del-consenso",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è uno dei"
     },
     {
       "da": "errore-ostativo",
       "a": "errore-vizio",
       "tipo": "collegato",
-      "etichetta": "segue la disciplina dell’"
+      "etichetta": "segue la stessa disciplina dell’"
     },
     {
       "da": "dolo-incidente",
       "a": "dolo-determinante",
       "tipo": "contrasta",
-      "etichetta": "incide sulle condizioni anziché sulla scelta come il"
+      "etichetta": "si distingue, per gli effetti, dal"
     },
     {
       "da": "procura",
       "a": "rappresentanza",
       "tipo": "crea",
-      "etichetta": "conferisce la"
+      "etichetta": "conferisce il potere di"
     },
     {
-      "da": "rappresentanza-senza-potere",
-      "a": "ratifica",
+      "da": "ratifica",
+      "a": "rappresentanza-senza-potere",
       "tipo": "collegato",
-      "etichetta": "può essere seguita da"
+      "etichetta": "rende efficace il contratto della"
     },
     {
       "da": "convalida",
@@ -535,8 +535,8 @@
     {
       "da": "rappresentanza-senza-potere",
       "a": "interesse-negativo",
-      "tipo": "collegato",
-      "etichetta": "obbliga a risarcire l'"
+      "tipo": "causa",
+      "etichetta": "obbliga a risarcire l’"
     },
     {
       "da": "procura",
@@ -548,7 +548,55 @@
       "da": "forma-convenzionale",
       "a": "autonomia-contrattuale",
       "tipo": "esempio-di",
-      "etichetta": "è espressione dell'"
+      "etichetta": "è espressione dell’"
+    },
+    {
+      "da": "vizi-del-consenso",
+      "a": "annullabilita",
+      "tipo": "causa",
+      "etichetta": "rendono il contratto soggetto a"
+    },
+    {
+      "da": "timore-reverenziale",
+      "a": "violenza-morale",
+      "tipo": "contrasta",
+      "etichetta": "da solo non integra la"
+    },
+    {
+      "da": "forma-ad-substantiam",
+      "a": "forma-ad-probationem",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "forma-ad-substantiam",
+      "a": "nullita",
+      "tipo": "causa",
+      "etichetta": "se manca, comporta la"
+    },
+    {
+      "da": "conflitto-di-interessi-rappresentativo",
+      "a": "rappresentanza",
+      "tipo": "collegato",
+      "etichetta": "riguarda l’esercizio del potere di"
+    },
+    {
+      "da": "contratto-per-persona-da-nominare",
+      "a": "rappresentanza",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "scrittura-privata",
+      "a": "scrittura-privata-e-atto-pubblico",
+      "tipo": "parte-di",
+      "etichetta": "è una delle forme di"
+    },
+    {
+      "da": "atto-pubblico",
+      "a": "scrittura-privata-e-atto-pubblico",
+      "tipo": "parte-di",
+      "etichetta": "è una delle forme di"
     }
   ],
   "eventi": [
@@ -2343,18 +2391,80 @@
         "figli": [
           {
             "testo": "Vizi del consenso",
-            "concetto": "vizi-del-consenso"
+            "nota": "errore, dolo e violenza turbano la formazione della volontà (art. 1427 c.c.)",
+            "concetto": "vizi-del-consenso",
+            "figli": [
+              {
+                "testo": "Rimedio: annullabilità",
+                "nota": "può chiederla solo la parte il cui consenso è viziato (art. 1441 c.c.)",
+                "concetto": "annullabilita"
+              },
+              {
+                "testo": "Prescrizione in cinque anni",
+                "nota": "dalla scoperta di errore o dolo o dalla fine della violenza (art. 1442)",
+                "concetto": "prescrizione"
+              }
+            ]
+          },
+          {
+            "testo": "Teoria dell’affidamento",
+            "nota": "prevale chi ha confidato senza colpa nella dichiarazione",
+            "figli": [
+              {
+                "testo": "Vale: negozi onerosi tra vivi",
+                "nota": "vendita, locazione, appalto: si tutela il destinatario"
+              },
+              {
+                "testo": "Prevale la volontà effettiva",
+                "nota": "testamento, negozi familiari e negozi patrimoniali gratuiti"
+              }
+            ]
           },
           {
             "testo": "Errore-vizio",
-            "concetto": "errore-vizio"
+            "nota": "falsa rappresentazione che altera la formazione della volontà",
+            "concetto": "errore-vizio",
+            "figli": [
+              {
+                "testo": "Essenzialità",
+                "nota": "importanza oggettiva dell’errore: casi dell’art. 1429 c.c.",
+                "figli": [
+                  {
+                    "testo": "Sulla natura o sull’oggetto",
+                    "nota": "n. 1: sempre essenziale (credo di comprare viti, compro chiodi)"
+                  },
+                  {
+                    "testo": "Su identità o qualità dell’oggetto",
+                    "nota": "n. 2: la qualità deve essere determinante del consenso"
+                  },
+                  {
+                    "testo": "Sulla persona dell’altro contraente",
+                    "nota": "n. 3: identità o qualità determinanti del consenso"
+                  },
+                  {
+                    "testo": "Errore di diritto",
+                    "nota": "n. 4: rileva se è stato la ragione unica o principale del contratto"
+                  }
+                ]
+              },
+              {
+                "testo": "Riconoscibilità",
+                "nota": "rilevabile da una persona di normale diligenza (art. 1431 c.c.)"
+              },
+              {
+                "testo": "Rettifica",
+                "nota": "l’altro offre di eseguire come l’errante credeva: niente annullamento (1432)"
+              }
+            ]
           },
           {
             "testo": "Errore ostativo",
+            "nota": "cade su dichiarazione o trasmissione; stessa disciplina (art. 1433)",
             "concetto": "errore-ostativo"
           },
           {
             "testo": "Errore di calcolo",
+            "nota": "solo rettifica, salvo errore determinante sulla quantità (art. 1430)",
             "concetto": "errore-di-calcolo"
           }
         ]
@@ -2363,20 +2473,66 @@
         "testo": "Dolo e violenza morale",
         "figli": [
           {
-            "testo": "Dolo determinante",
-            "concetto": "dolo-determinante"
-          },
-          {
-            "testo": "Dolo incidente",
-            "concetto": "dolo-incidente"
+            "testo": "Dolo (inganno)",
+            "nota": "raggiri riusciti dell’altro contraente; del terzo se noti a chi ne trae vantaggio",
+            "figli": [
+              {
+                "testo": "Dolo determinante",
+                "nota": "senza raggiri non avrebbe contrattato: annullabile (art. 1439)",
+                "concetto": "dolo-determinante"
+              },
+              {
+                "testo": "Dolo incidente",
+                "nota": "condizioni diverse: contratto valido, solo risarcimento (art. 1440)",
+                "concetto": "dolo-incidente"
+              },
+              {
+                "testo": "Dolo omissivo (reticenza)",
+                "nota": "rileva se la buona fede imponeva di informare (artt. 1892–1893)"
+              },
+              {
+                "testo": "Dolo e truffa",
+                "nota": "anche se c’è truffa (art. 640 c.p.) il contratto resta annullabile"
+              }
+            ]
           },
           {
             "testo": "Violenza morale",
-            "concetto": "violenza-morale"
+            "nota": "minaccia di un male ingiusto e notevole (art. 1435 c.c.): annullabile",
+            "concetto": "violenza-morale",
+            "figli": [
+              {
+                "testo": "Violenza del terzo",
+                "nota": "annulla anche se la controparte non ne sa nulla (art. 1434)"
+              },
+              {
+                "testo": "Male a coniuge, discendenti, ascendenti",
+                "nota": "vale come se fosse rivolto al contraente (art. 1436)"
+              },
+              {
+                "testo": "Timore reverenziale",
+                "nota": "soggezione verso genitore o superiore: da solo non basta (art. 1437)",
+                "concetto": "timore-reverenziale"
+              },
+              {
+                "testo": "Minaccia di far valere un diritto",
+                "nota": "annulla solo se mira a vantaggi ingiusti (art. 1438)"
+              }
+            ]
           },
           {
-            "testo": "Timore reverenziale",
-            "concetto": "timore-reverenziale"
+            "testo": "Figure da distinguere",
+            "figli": [
+              {
+                "testo": "Violenza fisica",
+                "nota": "coazione materiale: la volontà manca, contratto nullo"
+              },
+              {
+                "testo": "Stato di pericolo",
+                "nota": "pericolo oggettivo e condizioni inique: contratto rescindibile (1447)",
+                "concetto": "stato-di-pericolo-contrattuale"
+              }
+            ]
           }
         ]
       },
@@ -2384,20 +2540,96 @@
         "testo": "Libertà di forma e forme vincolate",
         "figli": [
           {
+            "testo": "Libertà di forma",
+            "nota": "senza forma imposta il contratto si conclude con qualunque mezzo",
+            "figli": [
+              {
+                "testo": "Manifestazione espressa",
+                "nota": "comportamento diretto a far conoscere la volontà"
+              },
+              {
+                "testo": "Manifestazione tacita",
+                "nota": "comportamento univoco: chi vende beni ereditari accetta (art. 476)"
+              },
+              {
+                "testo": "Occupazione (negozio di attuazione)",
+                "nota": "si realizza lo scopo: chi prende una cosa abbandonata la acquista",
+                "concetto": "occupazione"
+              },
+              {
+                "testo": "Silenzio",
+                "nota": "vale solo se lo prevedono legge, usi o rapporti tra le parti"
+              }
+            ]
+          },
+          {
             "testo": "Forma ad substantiam",
-            "concetto": "forma-ad-substantiam"
+            "nota": "richiesta per la validità: senza, nullità non sanata dall’esecuzione",
+            "concetto": "forma-ad-substantiam",
+            "figli": [
+              {
+                "testo": "Art. 1350 c.c.: atti sugli immobili",
+                "nota": "atto pubblico o scrittura privata, anche locazioni ultranovennali"
+              },
+              {
+                "testo": "Donazione: atto pubblico",
+                "nota": "forma solenne a pena di nullità (art. 782 c.c.)",
+                "concetto": "donazione"
+              },
+              {
+                "testo": "Preliminare: forma del definitivo",
+                "nota": "nullo se non ha la forma prescritta per il definitivo (art. 1351)",
+                "concetto": "contratto-preliminare"
+              },
+              {
+                "testo": "Locazioni abitative: per iscritto",
+                "nota": "art. 1, comma 4, l. 431/1998"
+              }
+            ]
           },
           {
             "testo": "Forma ad probationem",
-            "concetto": "forma-ad-probationem"
+            "nota": "contratto valido; serve a provarlo (azienda, art. 2556; transazione)",
+            "concetto": "forma-ad-probationem",
+            "figli": [
+              {
+                "testo": "Confessione",
+                "nota": "prova ammessa in mancanza del documento",
+                "concetto": "confessione"
+              },
+              {
+                "testo": "Giuramento",
+                "nota": "prova ammessa in mancanza del documento",
+                "concetto": "giuramento"
+              }
+            ]
           },
           {
             "testo": "Forma convenzionale",
+            "nota": "pattuita per iscritto: si presume voluta per la validità (art. 1352)",
             "concetto": "forma-convenzionale"
           },
           {
             "testo": "Scrittura privata e atto pubblico",
-            "concetto": "scrittura-privata-e-atto-pubblico"
+            "nota": "le due forme scritte; se la legge vuole l’atto pubblico, la scrittura non basta",
+            "concetto": "scrittura-privata-e-atto-pubblico",
+            "figli": [
+              {
+                "testo": "Scrittura privata",
+                "nota": "sottoscritta dalle parti; per trascrivere va autenticata o accertata",
+                "concetto": "scrittura-privata"
+              },
+              {
+                "testo": "Atto pubblico",
+                "nota": "redatto da notaio o altro pubblico ufficiale con le formalità di legge",
+                "concetto": "atto-pubblico"
+              }
+            ]
+          },
+          {
+            "testo": "Limiti alla prova per testimoni",
+            "nota": "regole di prova, non di forma: artt. 2721–2722 c.c.",
+            "concetto": "prova-testimoniale"
           }
         ]
       },
@@ -2406,26 +2638,125 @@
         "figli": [
           {
             "testo": "Rappresentanza",
-            "concetto": "rappresentanza"
+            "nota": "agire in nome e nell’interesse altrui con effetti diretti (art. 1388)",
+            "concetto": "rappresentanza",
+            "figli": [
+              {
+                "testo": "Contemplatio domini",
+                "nota": "spendita del nome del rappresentato: per questo gli effetti vanno a lui"
+              },
+              {
+                "testo": "Rappresentante e nuncius",
+                "nota": "il nuncius trasmette la volontà altrui; il rappresentante decide"
+              },
+              {
+                "testo": "Rappresentanza diretta",
+                "nota": "in nome e per conto del rappresentato: effetti subito su di lui"
+              },
+              {
+                "testo": "Rappresentanza indiretta",
+                "nota": "in nome proprio per conto altrui (interposizione reale): serve ritrasferire",
+                "figli": [
+                  {
+                    "testo": "Mandato senza rappresentanza",
+                    "nota": "caso tipico: il mandatario acquista e poi ritrasferisce",
+                    "concetto": "mandato"
+                  },
+                  {
+                    "testo": "Simulazione (interposizione fittizia)",
+                    "nota": "diversa: il prestanome non acquista davvero (è simulazione)",
+                    "concetto": "simulazione"
+                  }
+                ]
+              },
+              {
+                "testo": "Atti senza rappresentanza",
+                "nota": "testamento e matrimonio; donazione solo entro limiti stretti"
+              }
+            ]
           },
           {
-            "testo": "Procura",
-            "concetto": "procura"
+            "testo": "Fonti del potere",
+            "nota": "legge, volontà dell’interessato, statuto dell’ente (art. 1387)",
+            "figli": [
+              {
+                "testo": "Rappresentanza legale",
+                "nota": "genitori, tutore, curatore: sempre diretta, protegge chi non agisce"
+              },
+              {
+                "testo": "Procura",
+                "nota": "negozio unilaterale che conferisce il potere al procuratore",
+                "concetto": "procura",
+                "figli": [
+                  {
+                    "testo": "Forma della procura",
+                    "nota": "la stessa del contratto da concludere (art. 1392)"
+                  },
+                  {
+                    "testo": "Capacità",
+                    "nota": "rappresentato capace di agire; al procuratore basta intendere e volere"
+                  },
+                  {
+                    "testo": "Revoca ed estinzione",
+                    "nota": "opponibili ai terzi se portate a loro conoscenza (art. 1396)"
+                  },
+                  {
+                    "testo": "Mandato in rem propriam",
+                    "nota": "anche nell’interesse del mandatario: non si revoca liberamente (1723)"
+                  }
+                ]
+              },
+              {
+                "testo": "Rappresentanza organica",
+                "nota": "l’organo esprime all’esterno la volontà dell’ente",
+                "concetto": "organo-dell-ente"
+              }
+            ]
           },
           {
-            "testo": "Conflitto d’interessi nella rappresentanza",
-            "concetto": "conflitto-di-interessi-rappresentativo"
+            "testo": "Vizi e stati soggettivi",
+            "nota": "conta il rappresentante, salvo elementi predeterminati dal rappresentato"
+          },
+          {
+            "testo": "Conflitto d’interessi",
+            "nota": "annullabile se il conflitto era riconoscibile dal terzo (art. 1394)",
+            "concetto": "conflitto-di-interessi-rappresentativo",
+            "figli": [
+              {
+                "testo": "Contratto con sé stesso",
+                "nota": "annullabile salvo autorizzazione o contenuto predeterminato (1395)"
+              },
+              {
+                "testo": "Nella rappresentanza legale",
+                "nota": "si nomina un curatore speciale (art. 320) o agisce il protutore (360)"
+              }
+            ]
           },
           {
             "testo": "Rappresentanza senza potere",
-            "concetto": "rappresentanza-senza-potere"
+            "nota": "falsus procurator: contratto valido ma inefficace per l’interessato",
+            "concetto": "rappresentanza-senza-potere",
+            "figli": [
+              {
+                "testo": "Ratifica",
+                "nota": "retroattiva, salvi i diritti dei terzi (art. 1399)",
+                "concetto": "ratifica"
+              },
+              {
+                "testo": "Danno da interesse negativo",
+                "nota": "il falso rappresentante risarcisce il terzo senza colpa (art. 1398)",
+                "concetto": "interesse-negativo"
+              }
+            ]
           },
           {
-            "testo": "Ratifica",
-            "concetto": "ratifica"
+            "testo": "Gestione di affari altrui",
+            "nota": "gestione spontanea e consapevole di un affare altrui (art. 2028)",
+            "concetto": "gestione-di-affari-altrui"
           },
           {
             "testo": "Contratto per persona da nominare",
+            "nota": "nomina comunicata entro tre giorni, nella stessa forma (artt. 1401–1403)",
             "concetto": "contratto-per-persona-da-nominare"
           }
         ]

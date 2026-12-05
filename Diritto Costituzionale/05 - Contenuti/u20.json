@@ -268,127 +268,139 @@
   }
  ],
  "relazioni": [
-  {
-   "da": "conflitto-di-attribuzione",
-   "a": "corte-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "è deciso dalla"
-  },
-  {
-   "da": "conflitto-tra-poteri-dello-stato",
-   "a": "conflitto-di-attribuzione",
-   "tipo": "esempio-di",
-   "etichetta": "è una specie di"
-  },
-  {
-   "da": "conflitto-tra-stato-e-regioni",
-   "a": "conflitto-di-attribuzione",
-   "tipo": "esempio-di",
-   "etichetta": "è una specie di"
-  },
-  {
-   "da": "poteri-dello-stato",
-   "a": "conflitto-tra-poteri-dello-stato",
-   "tipo": "collegato",
-   "etichetta": "sono le parti del"
-  },
-  {
-   "da": "poteri-dello-stato",
-   "a": "separazione-dei-poteri",
-   "tipo": "collegato",
-   "etichetta": "sono più numerosi dei tre della"
-  },
-  {
-   "da": "conflitto-da-menomazione",
-   "a": "conflitto-di-attribuzione",
-   "tipo": "esempio-di",
-   "etichetta": "è una forma di"
-  },
-  {
-   "da": "conflitto-da-menomazione",
-   "a": "conflitto-tra-poteri-dello-stato",
-   "tipo": "collegato",
-   "etichetta": "amplia l’oggetto del"
-  },
-  {
-   "da": "conflitto-tra-stato-e-regioni",
-   "a": "giudizio-in-via-principale",
-   "tipo": "contrasta",
-   "etichetta": "riguarda atti non legislativi, a differenza del"
-  },
-  {
-   "da": "conflitto-tra-stato-e-regioni",
-   "a": "regioni",
-   "tipo": "collegato",
-   "etichetta": "oppone lo Stato alle"
-  },
-  {
-   "da": "accusa-presidente-repubblica",
-   "a": "corte-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "è deciso dalla"
-  },
-  {
-   "da": "parlamento-in-seduta-comune",
-   "a": "accusa-presidente-repubblica",
-   "tipo": "causa",
-   "etichetta": "promuove il"
-  },
-  {
-   "da": "accusa-presidente-repubblica",
-   "a": "presidente-della-repubblica",
-   "tipo": "collegato",
-   "etichetta": "riguarda il"
-  },
-  {
-   "da": "forza-politica-della-corte-costituzionale",
-   "a": "corte-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "descrive il ruolo della"
-  },
-  {
-   "da": "forza-politica-della-corte-costituzionale",
-   "a": "indirizzo-politico",
-   "tipo": "influenza",
-   "etichetta": "condiziona l’"
-  },
-  {
-   "da": "forza-politica-della-corte-costituzionale",
-   "a": "principio-di-legalita",
-   "tipo": "collegato",
-   "etichetta": "si fonda sulla garanzia del"
-  },
-  {
-   "da": "alta-corte-per-la-regione-siciliana",
-   "a": "corte-costituzionale",
-   "tipo": "contrasta",
-   "etichetta": "è incompatibile con la"
-  },
-  {
-   "da": "alta-corte-per-la-regione-siciliana",
-   "a": "statuto-speciale",
-   "tipo": "parte-di",
-   "etichetta": "è prevista dallo Statuto siciliano, uno"
-  },
-  {
-   "da": "corte-costituzionale",
-   "a": "alta-corte-per-la-regione-siciliana",
-   "tipo": "supera",
-   "etichetta": "ha assorbito le competenze dell’"
-  },
-  {
-   "da": "reati-ministeriali",
-   "a": "magistratura",
-   "tipo": "collegato",
-   "etichetta": "giurisdizione ordinaria"
-  },
-  {
-   "da": "reati-ministeriali",
-   "a": "accusa-presidente-repubblica",
-   "tipo": "contrasta",
-   "etichetta": "dal 1989 giudice diverso"
-  }
- ],
+    {
+      "da": "conflitto-di-attribuzione",
+      "a": "corte-costituzionale",
+      "tipo": "parte-di",
+      "etichetta": "rientra nelle competenze della"
+    },
+    {
+      "da": "conflitto-tra-poteri-dello-stato",
+      "a": "conflitto-di-attribuzione",
+      "tipo": "parte-di",
+      "etichetta": "è una specie di"
+    },
+    {
+      "da": "conflitto-tra-stato-e-regioni",
+      "a": "conflitto-di-attribuzione",
+      "tipo": "parte-di",
+      "etichetta": "è una specie di"
+    },
+    {
+      "da": "poteri-dello-stato",
+      "a": "conflitto-tra-poteri-dello-stato",
+      "tipo": "parte-di",
+      "etichetta": "sono le parti del"
+    },
+    {
+      "da": "poteri-dello-stato",
+      "a": "separazione-dei-poteri",
+      "tipo": "collegato",
+      "etichetta": "vanno oltre i tre della"
+    },
+    {
+      "da": "corte-dei-conti",
+      "a": "poteri-dello-stato",
+      "tipo": "esempio-di",
+      "etichetta": "è considerata uno dei"
+    },
+    {
+      "da": "ministro-della-giustizia",
+      "a": "conflitto-tra-poteri-dello-stato",
+      "tipo": "parte-di",
+      "etichetta": "può essere parte del"
+    },
+    {
+      "da": "sentenza-mancuso",
+      "a": "conflitto-tra-poteri-dello-stato",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "conflitto-da-menomazione",
+      "a": "conflitto-di-attribuzione",
+      "tipo": "parte-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "conflitto-da-menomazione",
+      "a": "conflitto-tra-poteri-dello-stato",
+      "tipo": "influenza",
+      "etichetta": "amplia l’oggetto del"
+    },
+    {
+      "da": "conflitto-tra-stato-e-regioni",
+      "a": "giudizio-in-via-principale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue, per l’atto, dal"
+    },
+    {
+      "da": "conflitto-tra-stato-e-regioni",
+      "a": "regioni",
+      "tipo": "collegato",
+      "etichetta": "oppone lo Stato alle"
+    },
+    {
+      "da": "accusa-presidente-repubblica",
+      "a": "corte-costituzionale",
+      "tipo": "parte-di",
+      "etichetta": "rientra nelle competenze della"
+    },
+    {
+      "da": "parlamento-in-seduta-comune",
+      "a": "accusa-presidente-repubblica",
+      "tipo": "crea",
+      "etichetta": "promuove il"
+    },
+    {
+      "da": "accusa-presidente-repubblica",
+      "a": "presidente-della-repubblica",
+      "tipo": "collegato",
+      "etichetta": "può colpire il"
+    },
+    {
+      "da": "reati-ministeriali",
+      "a": "magistratura",
+      "tipo": "collegato",
+      "etichetta": "dal 1989 sono giudicati dalla"
+    },
+    {
+      "da": "reati-ministeriali",
+      "a": "accusa-presidente-repubblica",
+      "tipo": "contrasta",
+      "etichetta": "dal 1989 sono esclusi dal"
+    },
+    {
+      "da": "forza-politica-della-corte-costituzionale",
+      "a": "corte-costituzionale",
+      "tipo": "parte-di",
+      "etichetta": "è un carattere della"
+    },
+    {
+      "da": "forza-politica-della-corte-costituzionale",
+      "a": "indirizzo-politico",
+      "tipo": "influenza",
+      "etichetta": "condiziona l’"
+    },
+    {
+      "da": "principio-di-legalita",
+      "a": "forza-politica-della-corte-costituzionale",
+      "tipo": "causa",
+      "etichetta": "dà fondamento unitario alla"
+    },
+    {
+      "da": "corte-costituzionale",
+      "a": "alta-corte-per-la-regione-siciliana",
+      "tipo": "supera",
+      "etichetta": "ha assorbito le competenze dell’"
+    },
+    {
+      "da": "alta-corte-per-la-regione-siciliana",
+      "a": "statuto-speciale",
+      "tipo": "parte-di",
+      "etichetta": "è prevista da uno"
+    }
+  ],
  "eventi": [
   {
    "id": "ev-alta-corte-siciliana-assorbita",
@@ -472,112 +484,247 @@
   }
  ],
  "mappa": {
-  "testo": "Conflitti, accuse e ruolo della Corte",
-  "concetto": "corte-costituzionale",
-  "figli": [
-   {
-    "testo": "Conflitti fra poteri",
-    "concetto": "conflitto-tra-poteri-dello-stato",
+    "testo": "Conflitti, accuse e ruolo della Corte",
+    "concetto": "corte-costituzionale",
     "figli": [
-     {
-      "testo": "Tre condizioni",
-      "nota": "poteri diversi, volontà definitiva, norme costituzionali"
-     },
-     {
-      "testo": "Poteri dello Stato",
-      "concetto": "poteri-dello-stato",
-      "nota": "anche Corte dei conti e promotori del referendum"
-     },
-     {
-      "testo": "Poteri-organo e organi-potere",
-      "nota": "ogni giudice; ministri solo per attribuzioni proprie"
-     },
-     {
-      "testo": "Rivendicazione ↔ menomazione",
-      "concetto": "conflitto-da-menomazione"
-     },
-     {
-      "testo": "Esclusi",
-      "nota": "conflitti di giurisdizione e di competenza"
-     }
+      {
+        "testo": "Conflitti di attribuzione",
+        "nota": "Art. 134: fra poteri dello Stato, fra Stato e Regioni, fra Regioni",
+        "concetto": "conflitto-di-attribuzione",
+        "figli": [
+          {
+            "testo": "Conflitto fra poteri dello Stato",
+            "concetto": "conflitto-tra-poteri-dello-stato",
+            "figli": [
+              {
+                "testo": "Tre condizioni",
+                "nota": "Poteri diversi, organi che decidono in via definitiva, norme costituzionali"
+              },
+              {
+                "testo": "Poteri dello Stato",
+                "nota": "Titolari di attribuzioni costituzionalmente garantite",
+                "concetto": "poteri-dello-stato",
+                "figli": [
+                  {
+                    "testo": "Corte dei conti",
+                    "nota": "Sia nella funzione giurisdizionale sia in quella di controllo",
+                    "concetto": "corte-dei-conti"
+                  },
+                  {
+                    "testo": "Promotori del referendum",
+                    "nota": "Frazione del corpo elettorale fuori dallo Stato-apparato (sent. 69/1978)",
+                    "concetto": "referendum-abrogativo"
+                  },
+                  {
+                    "testo": "Esclusi: partiti e sindacati",
+                    "nota": "Mancano funzioni pubbliche costituzionalmente garantite"
+                  }
+                ]
+              },
+              {
+                "testo": "Organi legittimati",
+                "nota": "Quelli che dichiarano in via definitiva la volontà del potere",
+                "figli": [
+                  {
+                    "testo": "Poteri-organo",
+                    "nota": "Formati da un solo organo: Presidente della Repubblica, Corte"
+                  },
+                  {
+                    "testo": "Organi-potere",
+                    "nota": "Organi minori di un potere complesso: ogni singolo giudice"
+                  },
+                  {
+                    "testo": "Commissioni d’inchiesta",
+                    "nota": "Legittimate come le singole Camere",
+                    "concetto": "inchieste-parlamentari"
+                  },
+                  {
+                    "testo": "Ministro della giustizia",
+                    "nota": "Solo per le attribuzioni che gli dà la Costituzione",
+                    "concetto": "ministro-della-giustizia"
+                  },
+                  {
+                    "testo": "Caso Mancuso",
+                    "nota": "Sent. 7/1996: conflitto ammesso contro la sfiducia individuale",
+                    "concetto": "sentenza-mancuso"
+                  }
+                ]
+              },
+              {
+                "testo": "Oggetto del conflitto",
+                "figli": [
+                  {
+                    "testo": "Per rivendicazione",
+                    "nota": "Un organo rivendica a sé la competenza a compiere l’atto"
+                  },
+                  {
+                    "testo": "Da menomazione",
+                    "nota": "Un atto o un’omissione altrui impedisce di esercitare la competenza",
+                    "concetto": "conflitto-da-menomazione"
+                  }
+                ]
+              },
+              {
+                "testo": "Conflitti esclusi",
+                "nota": "Di giurisdizione (decide la Cassazione) e di competenza nello stesso potere"
+              },
+              {
+                "testo": "Procedimento in due fasi",
+                "nota": "Ammissibilità con ordinanza, poi merito: spettanza ed eventuale annullamento"
+              }
+            ]
+          },
+          {
+            "testo": "Conflitto fra Stato e Regioni",
+            "nota": "Valgono le stesse regole per i conflitti fra Regioni",
+            "concetto": "conflitto-tra-stato-e-regioni",
+            "figli": [
+              {
+                "testo": "Solo atti non legislativi",
+                "nota": "Atti amministrativi, regolamenti, sentenze dello Stato"
+              },
+              {
+                "testo": "Contro una legge: via principale",
+                "nota": "Il conflitto non può aggirarne termini e presupposti",
+                "concetto": "giudizio-in-via-principale"
+              },
+              {
+                "testo": "Cattivo uso e rifiuto di atti",
+                "nota": "La prassi ammette menomazione e «comportamento significante»"
+              },
+              {
+                "testo": "Chi ricorre",
+                "nota": "Presidente del Consiglio; Presidente della Giunta previa delibera"
+              },
+              {
+                "testo": "Spettanza e annullamento",
+                "nota": "La Corte dichiara a chi spetta la competenza e annulla l’atto"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Giudizio d’accusa",
+        "concetto": "accusa-presidente-repubblica",
+        "figli": [
+          {
+            "testo": "Reati presidenziali (art. 90)",
+            "figli": [
+              {
+                "testo": "Alto tradimento",
+                "concetto": "alto-tradimento"
+              },
+              {
+                "testo": "Attentato alla Costituzione",
+                "concetto": "attentato-alla-costituzione"
+              }
+            ]
+          },
+          {
+            "testo": "Comitato delle Giunte",
+            "nota": "Istruisce; può dichiararsi incompetente o archiviare"
+          },
+          {
+            "testo": "Parlamento in seduta comune",
+            "nota": "Delibera la messa in stato d’accusa: maggioranza assoluta, voto segreto",
+            "concetto": "parlamento-in-seduta-comune"
+          },
+          {
+            "testo": "Commissari d’accusa",
+            "nota": "Eletti dal Parlamento, fanno da pubblico ministero"
+          },
+          {
+            "testo": "Sedici giudici aggregati",
+            "nota": "Collegio di almeno 21; a parità prevale il favore per l’accusato",
+            "concetto": "giudici-aggregati"
+          },
+          {
+            "testo": "Sentenza irrevocabile",
+            "nota": "Ammessa la revisione per fatti o prove nuove (l. 20/1962)"
+          }
+        ]
+      },
+      {
+        "testo": "Reati ministeriali",
+        "nota": "Dal 1989 al giudice ordinario (l. cost. 1/1989, nuovo art. 96)",
+        "concetto": "reati-ministeriali",
+        "figli": [
+          {
+            "testo": "Prima: la Corte integrata",
+            "nota": "Unico processo: il caso Lockheed (1977–1979)"
+          },
+          {
+            "testo": "Tribunale dei ministri",
+            "nota": "Collegio di tre magistrati che svolge le indagini"
+          },
+          {
+            "testo": "Autorizzazione della Camera",
+            "nota": "Negabile a maggioranza assoluta per un interesse dello Stato"
+          }
+        ]
+      },
+      {
+        "testo": "Ammissibilità del referendum",
+        "nota": "L. cost. 1/1953: decide in camera di consiglio, senza parti",
+        "concetto": "ammissibilita-referendum",
+        "figli": [
+          {
+            "testo": "Memorie",
+            "nota": "Promotori, delegati regionali e Governo (l. 352/1970)"
+          },
+          {
+            "testo": "Limiti ulteriori",
+            "nota": "Sent. 16/1978: niente leggi costituzionali, quesiti omogenei e chiari"
+          }
+        ]
+      },
+      {
+        "testo": "Forza politica della Corte",
+        "concetto": "forza-politica-della-corte-costituzionale",
+        "figli": [
+          {
+            "testo": "Interprete ultima della Costituzione",
+            "nota": "Annulla leggi, attribuisce competenze, giudica il Capo dello Stato"
+          },
+          {
+            "testo": "Supplenza del legislatore inerte",
+            "nota": "Ha smantellato le leggi anteriori incompatibili con la Costituzione"
+          },
+          {
+            "testo": "Arbitro fra Stato e Regioni",
+            "nota": "Con un contenzioso crescente"
+          },
+          {
+            "testo": "Nel circuito dell’indirizzo politico",
+            "nota": "Con le additive finisce per sovrapporsi alle Camere",
+            "concetto": "indirizzo-politico"
+          },
+          {
+            "testo": "Principio di legalità",
+            "nota": "Sent. 15/1969: fine unitario di tutte le sue funzioni",
+            "concetto": "principio-di-legalita"
+          }
+        ]
+      },
+      {
+        "testo": "Alta Corte siciliana",
+        "nota": "Giudice costituzionale speciale, non più operante",
+        "concetto": "alta-corte-per-la-regione-siciliana",
+        "figli": [
+          {
+            "testo": "Prevista dallo Statuto siciliano",
+            "nota": "Art. 24: membri nominati in pari numero da Stato e Regione",
+            "concetto": "statuto-speciale"
+          },
+          {
+            "testo": "Incompatibile con l’unicità",
+            "nota": "Della giurisdizione costituzionale: dal 1957 competenze alla Corte"
+          }
+        ]
+      }
     ]
-   },
-   {
-    "testo": "Conflitti fra enti",
-    "concetto": "conflitto-tra-stato-e-regioni",
-    "figli": [
-     {
-      "testo": "Atto non legislativo",
-      "nota": "con la legge: via principale"
-     },
-     {
-      "testo": "Cattivo uso e rifiuto di atti",
-      "nota": "allargamenti della prassi"
-     },
-     {
-      "testo": "Spettanza e annullamento",
-      "nota": "contenuto della sentenza"
-     }
-    ]
-   },
-   {
-    "testo": "Giudizio d’accusa",
-    "concetto": "accusa-presidente-repubblica",
-    "figli": [
-     {
-      "testo": "Comitato e Parlamento in seduta comune",
-      "nota": "maggioranza assoluta"
-     },
-     {
-      "testo": "Commissari d’accusa"
-     },
-     {
-      "testo": "Corte integrata",
-      "concetto": "giudici-aggregati",
-      "nota": "16 aggregati, collegio di 21"
-     },
-     {
-      "testo": "Sentenza irrevocabile",
-      "nota": "revisione per prove nuove"
-     }
-    ]
-   },
-   {
-    "testo": "Forza politica della Corte",
-    "concetto": "forza-politica-della-corte-costituzionale",
-    "figli": [
-     {
-      "testo": "Interprete ultima della Costituzione"
-     },
-     {
-      "testo": "Supplenza del legislatore inerte",
-      "nota": "leggi anteriori al 1948"
-     },
-     {
-      "testo": "Arbitro fra Stato e Regioni"
-     },
-     {
-      "testo": "Principio di legalità",
-      "concetto": "principio-di-legalita",
-      "nota": "sent. 15/1969"
-     }
-    ]
-   },
-   {
-    "testo": "Alta Corte siciliana",
-    "concetto": "alta-corte-per-la-regione-siciliana",
-    "figli": [
-     {
-      "testo": "Prevista dallo Statuto"
-     },
-     {
-      "testo": "Incompatibile con l’unicità",
-      "nota": "non opera più"
-     }
-    ]
-   }
-  ]
- },
+  },
  "domande": [
   {
    "id": "u20-q001",

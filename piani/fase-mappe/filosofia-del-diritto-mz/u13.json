@@ -1,0 +1,316 @@
+{
+  "mappa": {
+    "testo": "L'analogia",
+    "figli": [
+      {
+        "testo": "Che cos'è",
+        "concetto": "analogia",
+        "nota": "Il caso attuale va risolto come un caso passato simile",
+        "figli": [
+          {
+            "testo": "Caso fonte e caso obiettivo",
+            "concetto": "caso-fonte-e-caso-obiettivo",
+            "nota": "Il caso anteriore fa da modello per quello attuale"
+          },
+          {
+            "testo": "Tre passi dell'argomento",
+            "nota": "Soluzione giusta; tratto comune decisivo; stessa soluzione"
+          },
+          {
+            "testo": "Esempio: Loving v. Virginia",
+            "concetto": "loving-v-virginia",
+            "nota": "Divieto interrazziale incostituzionale → anche quello tra persone dello stesso sesso"
+          },
+          {
+            "testo": "Pervasiva, non esclusiva del diritto",
+            "nota": "Conta per la diffusione, non come tratto distintivo"
+          }
+        ]
+      },
+      {
+        "testo": "Analogia ≠ precedente",
+        "concetto": "precedente-giudiziale",
+        "nota": "La differenza decisiva è la mancanza di libertà",
+        "figli": [
+          {
+            "testo": "Analogia: scelta libera della fonte",
+            "nota": "Si cerca il caso più utile all'argomento"
+          },
+          {
+            "testo": "Precedente: nessuna libertà",
+            "nota": "Somiglianza ineludibile: si impone anche contro la tesi"
+          },
+          {
+            "testo": "Stewart in Roe v. Wade",
+            "nota": "Segue un precedente che ritiene sbagliato",
+            "figli": [
+              {
+                "testo": "Potter Stewart",
+                "concetto": "potter-stewart",
+                "nota": "Dissenziente in Griswold, concorre in Roe"
+              },
+              {
+                "testo": "Griswold v. Connecticut (1965)",
+                "concetto": "griswold-v-connecticut",
+                "nota": "Invalida la legge che vietava i contraccettivi"
+              },
+              {
+                "testo": "Roe v. Wade (1973)",
+                "concetto": "roe-v-wade",
+                "nota": "Aborto; superata nel 2022 da Dobbs v. Jackson"
+              },
+              {
+                "testo": "Giusto processo sostanziale",
+                "concetto": "giusto-processo-sostanziale",
+                "nota": "Dottrina ravvivata da Griswold, deplorata da Stewart"
+              }
+            ]
+          },
+          {
+            "testo": "Stare decisis: pesa se il precedente è sgradito",
+            "concetto": "stare-decisis",
+            "nota": "Vincolo esterno: nessun peso se si è d'accordo"
+          },
+          {
+            "testo": "Corte Suprema: 70 casi su 9.000",
+            "concetto": "corte-suprema-degli-stati-uniti",
+            "nota": "Sceglie i casi aperti: effetto selettivo estremo"
+          }
+        ]
+      },
+      {
+        "testo": "Somiglianze rilevanti",
+        "concetto": "somiglianza-rilevante",
+        "nota": "Conta la somiglianza giuridicamente rilevante",
+        "figli": [
+          {
+            "testo": "Tutto è simile e diverso da tutto",
+            "nota": "La somiglianza da sola non basta"
+          },
+          {
+            "testo": "Buoni argomenti: somiglianza giuridica",
+            "nota": "I cattivi usano somiglianze irrilevanti per il diritto"
+          },
+          {
+            "testo": "Regola generale → più vicino al precedente",
+            "nota": "Più la rilevanza è fissata, meno libertà di scelta"
+          }
+        ]
+      },
+      {
+        "testo": "La sfida scettica",
+        "concetto": "sfida-scettica-all-analogia",
+        "nota": "Non nega l'analogia, nega che vada distinta",
+        "figli": [
+          {
+            "testo": "La regola determina l'analogia",
+            "nota": "Non è l'analogia a determinare la regola"
+          },
+          {
+            "testo": "Esempio: alcolici e armerie",
+            "nota": "La regola sul primo caso dice quale somiglianza conta"
+          },
+          {
+            "testo": "Creazione del diritto dissimulata",
+            "concetto": "creazione-giudiziale-del-diritto",
+            "nota": "La corte sceglie la regola ma parla di somiglianza"
+          },
+          {
+            "testo": "Replica: dal particolare al particolare",
+            "nota": "Salto intuitivo senza generalizzazione intermedia",
+            "figli": [
+              {
+                "testo": "Accusa di riduzionismo psicologico",
+                "concetto": "riduzionismo-psicologico",
+                "nota": "Ridurre l'analogia a deduzione da una regola"
+              },
+              {
+                "testo": "Decidono anche gli scienziati cognitivi",
+                "nota": "È un dibattito su come pensano le persone"
+              }
+            ]
+          },
+          {
+            "testo": "Contesta la natura, non l'esistenza",
+            "nota": "Insegna il peso della regola sulla rilevanza"
+          }
+        ]
+      },
+      {
+        "testo": "Analogia e cambiamento",
+        "concetto": "cambiamento-incrementale",
+        "nota": "Cambiamento lento, a piccoli passi",
+        "figli": [
+          {
+            "testo": "Caso per caso, piccoli passi",
+            "nota": "Solo quando una controversia ne offre l'occasione"
+          },
+          {
+            "testo": "Non sempre è bene andare piano",
+            "nota": "I cambiamenti urgenti arrivano tardi"
+          },
+          {
+            "testo": "Il modo di crescere del common law",
+            "concetto": "common-law",
+            "nota": "Il diritto cresce caso dopo caso"
+          }
+        ]
+      }
+    ]
+  },
+  "relazioni": [
+    {
+      "da": "analogia",
+      "a": "precedente-giudiziale",
+      "tipo": "contrasta",
+      "etichetta": "lascia la libertà che manca nel"
+    },
+    {
+      "da": "caso-fonte-e-caso-obiettivo",
+      "a": "analogia",
+      "tipo": "parte-di",
+      "etichetta": "è la struttura dell'"
+    },
+    {
+      "da": "loving-v-virginia",
+      "a": "analogia",
+      "tipo": "esempio-di",
+      "etichetta": "è caso fonte di un'"
+    },
+    {
+      "da": "loving-v-virginia",
+      "a": "caso-fonte-e-caso-obiettivo",
+      "tipo": "esempio-di",
+      "etichetta": "esemplifica il"
+    },
+    {
+      "da": "somiglianza-rilevante",
+      "a": "analogia",
+      "tipo": "parte-di",
+      "etichetta": "è il nucleo dell'"
+    },
+    {
+      "da": "sfida-scettica-all-analogia",
+      "a": "analogia",
+      "tipo": "contrasta",
+      "etichetta": "ridimensiona l'"
+    },
+    {
+      "da": "sfida-scettica-all-analogia",
+      "a": "somiglianza-rilevante",
+      "tipo": "interpreta",
+      "etichetta": "fa dipendere da una regola la"
+    },
+    {
+      "da": "sfida-scettica-all-analogia",
+      "a": "regola",
+      "tipo": "collegato",
+      "etichetta": "riduce l'analogia alla"
+    },
+    {
+      "da": "potter-stewart",
+      "a": "roe-v-wade",
+      "tipo": "collegato",
+      "etichetta": "scrive un'opinione concorrente in"
+    },
+    {
+      "da": "potter-stewart",
+      "a": "stare-decisis",
+      "tipo": "esempio-di",
+      "etichetta": "applica lo"
+    },
+    {
+      "da": "griswold-v-connecticut",
+      "a": "roe-v-wade",
+      "tipo": "influenza",
+      "etichetta": "è il precedente di"
+    },
+    {
+      "da": "potter-stewart",
+      "a": "griswold-v-connecticut",
+      "tipo": "contrasta",
+      "etichetta": "dissente in"
+    },
+    {
+      "da": "roe-v-wade",
+      "a": "precedente-giudiziale",
+      "tipo": "esempio-di",
+      "etichetta": "mostra la coazione del"
+    },
+    {
+      "da": "corte-suprema-degli-stati-uniti",
+      "a": "roe-v-wade",
+      "tipo": "crea",
+      "etichetta": "decide"
+    },
+    {
+      "da": "corte-suprema-degli-stati-uniti",
+      "a": "griswold-v-connecticut",
+      "tipo": "crea",
+      "etichetta": "decide"
+    },
+    {
+      "da": "corte-suprema-degli-stati-uniti",
+      "a": "loving-v-virginia",
+      "tipo": "crea",
+      "etichetta": "decide"
+    },
+    {
+      "da": "corte-suprema-degli-stati-uniti",
+      "a": "effetto-selettivo",
+      "tipo": "esempio-di",
+      "etichetta": "è il caso estremo dell'"
+    },
+    {
+      "da": "analogia",
+      "a": "cambiamento-incrementale",
+      "tipo": "causa",
+      "etichetta": "favorisce il"
+    },
+    {
+      "da": "cambiamento-incrementale",
+      "a": "common-law",
+      "tipo": "parte-di",
+      "etichetta": "è lo stile del"
+    },
+    {
+      "da": "analogia",
+      "a": "ragionamento-giuridico",
+      "tipo": "parte-di",
+      "etichetta": "pervade il"
+    },
+    {
+      "da": "potter-stewart",
+      "a": "giusto-processo-sostanziale",
+      "tipo": "contrasta",
+      "etichetta": "deplora il"
+    },
+    {
+      "da": "griswold-v-connecticut",
+      "a": "giusto-processo-sostanziale",
+      "tipo": "influenza",
+      "etichetta": "ravviva il"
+    },
+    {
+      "da": "riduzionismo-psicologico",
+      "a": "sfida-scettica-all-analogia",
+      "tipo": "contrasta",
+      "etichetta": "è l'accusa alla"
+    },
+    {
+      "da": "sfida-scettica-all-analogia",
+      "a": "creazione-giudiziale-del-diritto",
+      "tipo": "collegato",
+      "etichetta": "vede nell'analogia una"
+    },
+    {
+      "da": "roe-v-wade",
+      "a": "overruling",
+      "tipo": "collegato",
+      "etichetta": "subisce nel 2022 l'"
+    }
+  ],
+  "vociTolte": [],
+  "relazioniTolte": [],
+  "note": "Il nodo «Stewart in Roe v. Wade» diventa un gruppo con Potter Stewart, Griswold v. Connecticut (1965), Roe v. Wade (1973) e Giusto processo sostanziale, ciascuno con la sua voce; aggiunti Stare decisis e Corte Suprema (70 casi su 9.000) sotto «Analogia ≠ precedente».\nSfida scettica: esempio di alcolici e armerie in un nodo proprio, nodo «Creazione del diritto dissimulata» collegato alla voce, riduzionismo psicologico come figlio della replica; aggiunti «Tre passi dell'argomento» e il nodo sul common law sotto il cambiamento incrementale. Note riscritte dove ripetevano l'etichetta o mancavano.\nCollegamenti: tolto il doppione cambiamento-incrementale→common-law di tipo «collegato» (resta quello «parte-di»); somiglianza-rilevante→analogia da «collegato» a «parte-di»; aggiunti sfida scettica→creazione giudiziale e Roe v. Wade→overruling (Dobbs, 2022).\nDubbi: nessun errore di fatto rilevato.\nRevisione: verificati nodi, gerarchia, fatti e collegamenti contro la sintesi: nessuna correzione necessaria."
+}

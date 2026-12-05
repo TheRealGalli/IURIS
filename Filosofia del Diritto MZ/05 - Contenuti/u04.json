@@ -793,22 +793,22 @@
   ],
   "relazioni": [
     {
-      "da": "teoria-generale-del-diritto",
-      "a": "pandettistica",
-      "tipo": "collegato",
-      "etichetta": "nasce dalla"
+      "da": "pandettistica",
+      "a": "teoria-generale-del-diritto",
+      "tipo": "causa",
+      "etichetta": "dà origine alla"
     },
     {
       "da": "savigny",
       "a": "scuola-storica",
       "tipo": "crea",
-      "etichetta": "fonda"
+      "etichetta": "fonda la"
     },
     {
       "da": "savigny",
       "a": "pandettistica",
       "tipo": "influenza",
-      "etichetta": "ispira"
+      "etichetta": "ispira la"
     },
     {
       "da": "savigny",
@@ -820,19 +820,31 @@
       "da": "savigny",
       "a": "sistema-giuridico",
       "tipo": "interpreta",
-      "etichetta": "recupera l'idea di"
+      "etichetta": "riprende l'idea di"
     },
     {
       "da": "savigny",
       "a": "teoria-generale-del-diritto",
       "tipo": "influenza",
-      "etichetta": "prefigura"
+      "etichetta": "anticipa la"
+    },
+    {
+      "da": "savigny",
+      "a": "anton-friedrich-justus-thibaut",
+      "tipo": "contrasta",
+      "etichetta": "si oppone a"
+    },
+    {
+      "da": "anton-friedrich-justus-thibaut",
+      "a": "codificazione",
+      "tipo": "influenza",
+      "etichetta": "chiede per la Germania la"
     },
     {
       "da": "scuola-storica",
       "a": "codificazione",
       "tipo": "contrasta",
-      "etichetta": "rinvia in Germania"
+      "etichetta": "fa rinviare in Germania la"
     },
     {
       "da": "scuola-storica",
@@ -847,10 +859,28 @@
       "etichetta": "è il problema centrale della"
     },
     {
+      "da": "pandettistica",
+      "a": "metodo-giuridico",
+      "tipo": "crea",
+      "etichetta": "elabora il"
+    },
+    {
+      "da": "metodo-giuridico",
+      "a": "teoria-generale-del-diritto",
+      "tipo": "causa",
+      "etichetta": "dà forma alla"
+    },
+    {
+      "da": "teoria-generale-del-diritto",
+      "a": "jurisprudence",
+      "tipo": "collegato",
+      "etichetta": "compone la teoria classica con la"
+    },
+    {
       "da": "formalismo-giuridico",
       "a": "teoria-generale-del-diritto",
       "tipo": "collegato",
-      "etichetta": "indica le tesi della"
+      "etichetta": "è il nome polemico della"
     },
     {
       "da": "formalismo-giuridico",
@@ -868,31 +898,37 @@
       "da": "rudolf-von-jhering",
       "a": "antiformalismo",
       "tipo": "crea",
-      "etichetta": "è il padre degli"
+      "etichetta": "è il capostipite dei"
     },
     {
       "da": "rudolf-von-jhering",
       "a": "pandettistica",
-      "tipo": "supera",
-      "etichetta": "abbandona il metodo della"
-    },
-    {
-      "da": "giurisprudenza-degli-interessi",
-      "a": "antiformalismo",
-      "tipo": "parte-di",
-      "etichetta": "è il secondo movimento degli"
+      "tipo": "contrasta",
+      "etichetta": "abbandona poi il metodo della"
     },
     {
       "da": "rudolf-von-jhering",
       "a": "giurisprudenza-degli-interessi",
       "tipo": "influenza",
-      "etichetta": "ispira"
+      "etichetta": "con l'idea di scopo ispira la"
+    },
+    {
+      "da": "giurisprudenza-degli-interessi",
+      "a": "antiformalismo",
+      "tipo": "parte-di",
+      "etichetta": "è il secondo dei"
+    },
+    {
+      "da": "philipp-heck",
+      "a": "giurisprudenza-degli-interessi",
+      "tipo": "crea",
+      "etichetta": "guida la"
     },
     {
       "da": "movimento-del-diritto-libero",
       "a": "antiformalismo",
       "tipo": "parte-di",
-      "etichetta": "è il terzo movimento degli"
+      "etichetta": "è il terzo dei"
     },
     {
       "da": "hermann-kantorowicz",
@@ -904,25 +940,37 @@
       "da": "eugen-ehrlich",
       "a": "antiformalismo",
       "tipo": "parte-di",
-      "etichetta": "rappresenta la sociologia del diritto fra gli"
+      "etichetta": "porta la sociologia fra i"
     },
     {
       "da": "eugen-ehrlich",
       "a": "hermann-kantorowicz",
-      "tipo": "supera",
-      "etichetta": "radicalizza la posizione di"
+      "tipo": "contrasta",
+      "etichetta": "rovescia il rapporto posto da"
     },
     {
       "da": "realismo-giuridico-scandinavo",
       "a": "antiformalismo",
       "tipo": "parte-di",
-      "etichetta": "è il quinto movimento degli"
+      "etichetta": "è il quinto dei"
     },
     {
       "da": "axel-hagerstrom",
       "a": "realismo-giuridico-scandinavo",
       "tipo": "crea",
-      "etichetta": "inizia"
+      "etichetta": "dà inizio al"
+    },
+    {
+      "da": "wilhelm-lundstedt",
+      "a": "realismo-giuridico-scandinavo",
+      "tipo": "parte-di",
+      "etichetta": "è l'esponente più radicale del"
+    },
+    {
+      "da": "wilhelm-lundstedt",
+      "a": "validita",
+      "tipo": "contrasta",
+      "etichetta": "riduce a un sentimento la"
     },
     {
       "da": "karl-olivecrona",
@@ -933,92 +981,116 @@
     {
       "da": "karl-olivecrona",
       "a": "wilhelm-lundstedt",
-      "tipo": "interpreta",
-      "etichetta": "è più misurato di"
+      "tipo": "contrasta",
+      "etichetta": "attenua la tesi di"
     },
     {
       "da": "karl-olivecrona",
       "a": "imperativismo",
       "tipo": "contrasta",
-      "etichetta": "nega che le norme siano comandi, contro lo"
+      "etichetta": "critica l'"
     },
     {
       "da": "istituzionalismo",
       "a": "antiformalismo",
       "tipo": "interpreta",
-      "etichetta": "recepisce alcune tesi degli"
+      "etichetta": "accoglie alcune tesi dei"
     },
     {
       "da": "decisionismo",
       "a": "antiformalismo",
       "tipo": "interpreta",
-      "etichetta": "recepisce alcune tesi degli"
+      "etichetta": "accoglie alcune tesi dei"
     },
     {
       "da": "maurice-hauriou",
       "a": "istituzionalismo",
       "tipo": "crea",
-      "etichetta": "introduce il concetto di istituzione dello"
-    },
-    {
-      "da": "santi-romano",
-      "a": "istituzionalismo",
-      "tipo": "parte-di",
-      "etichetta": "è il maggiore esponente dello"
-    },
-    {
-      "da": "santi-romano",
-      "a": "ordinamento-giuridico",
-      "tipo": "crea",
-      "etichetta": "teorizza"
+      "etichetta": "dà il nome all'"
     },
     {
       "da": "maurice-hauriou",
       "a": "santi-romano",
       "tipo": "influenza",
-      "etichetta": "precede"
+      "etichetta": "anticipa"
+    },
+    {
+      "da": "santi-romano",
+      "a": "istituzionalismo",
+      "tipo": "parte-di",
+      "etichetta": "è il maggiore esponente dell'"
+    },
+    {
+      "da": "santi-romano",
+      "a": "ordinamento-giuridico",
+      "tipo": "crea",
+      "etichetta": "teorizza l'"
+    },
+    {
+      "da": "santi-romano",
+      "a": "pluralita-degli-ordinamenti-giuridici",
+      "tipo": "crea",
+      "etichetta": "sostiene la"
     },
     {
       "da": "ordinamento-giuridico",
       "a": "sistema-giuridico",
       "tipo": "contrasta",
-      "etichetta": "si oppone al mero"
+      "etichetta": "è più del semplice"
     },
     {
       "da": "ordinamento-giuridico",
       "a": "pluralismo-giuridico",
       "tipo": "collegato",
-      "etichetta": "anticipa con la pluralità degli ordinamenti il"
+      "etichetta": "apre la strada al"
+    },
+    {
+      "da": "pluralita-degli-ordinamenti-giuridici",
+      "a": "pluralismo-giuridico",
+      "tipo": "esempio-di",
+      "etichetta": "è la forma italiana del"
     },
     {
       "da": "carl-schmitt",
       "a": "decisionismo",
       "tipo": "crea",
-      "etichetta": "elabora"
+      "etichetta": "elabora il"
+    },
+    {
+      "da": "carl-schmitt",
+      "a": "caso-di-eccezione",
+      "tipo": "crea",
+      "etichetta": "teorizza il"
+    },
+    {
+      "da": "caso-di-eccezione",
+      "a": "decisionismo",
+      "tipo": "parte-di",
+      "etichetta": "è il cardine del"
     },
     {
       "da": "carl-schmitt",
       "a": "istituzionalismo",
       "tipo": "interpreta",
-      "etichetta": "approda nel periodo nazista a una forma di"
+      "etichetta": "ripiega poi su una variante dell'"
     },
     {
       "da": "carl-schmitt",
       "a": "kelsen",
       "tipo": "contrasta",
-      "etichetta": "è agli antipodi di"
+      "etichetta": "oppone la decisione a"
     },
     {
       "da": "kelsen",
       "a": "dottrina-pura-del-diritto",
       "tipo": "crea",
-      "etichetta": "elabora"
+      "etichetta": "elabora la"
     },
     {
       "da": "dottrina-pura-del-diritto",
       "a": "antiformalismo",
       "tipo": "contrasta",
-      "etichetta": "rifiuta le tesi degli"
+      "etichetta": "respinge le tesi dei"
     },
     {
       "da": "dottrina-pura-del-diritto",
@@ -1030,7 +1102,7 @@
       "da": "kelsen",
       "a": "norma-giuridica",
       "tipo": "interpreta",
-      "etichetta": "la concepisce come giudizio ipotetico"
+      "etichetta": "intende come giudizio ipotetico la"
     },
     {
       "da": "kelsen",
@@ -1042,7 +1114,7 @@
       "da": "kelsen",
       "a": "grundnorm",
       "tipo": "crea",
-      "etichetta": "presuppone"
+      "etichetta": "presuppone la"
     },
     {
       "da": "grundnorm",
@@ -1054,37 +1126,37 @@
       "da": "kelsen",
       "a": "imperativismo",
       "tipo": "contrasta",
-      "etichetta": "critica in Austin lo"
+      "etichetta": "respinge in Austin l'"
     },
     {
       "da": "norma-giuridica",
       "a": "dottrina-pura-del-diritto",
       "tipo": "parte-di",
-      "etichetta": "è oggetto della prima parte della"
+      "etichetta": "è il primo tema della"
     },
     {
       "da": "kelsen",
       "a": "validita",
       "tipo": "interpreta",
-      "etichetta": "le dà tre significati"
+      "etichetta": "attribuisce tre significati alla"
     },
     {
       "da": "alf-ross",
       "a": "realismo-giuridico-scandinavo",
       "tipo": "parte-di",
-      "etichetta": "porta all'affermazione il"
+      "etichetta": "porta a maturità il"
     },
     {
       "da": "alf-ross",
       "a": "kelsen",
       "tipo": "contrasta",
-      "etichetta": "critica la teoria della validità di"
+      "etichetta": "critica la validità di"
     },
     {
       "da": "alf-ross",
       "a": "validita",
       "tipo": "interpreta",
-      "etichetta": "la riduce al vincolo sentito dai giudici"
+      "etichetta": "lega al vincolo dei giudici la"
     },
     {
       "da": "alf-ross",
@@ -1096,82 +1168,19 @@
       "da": "alf-ross",
       "a": "realismo-giuridico-americano",
       "tipo": "interpreta",
-      "etichetta": "sviluppa le tesi scettiche del"
+      "etichetta": "prosegue le tesi scettiche del"
     },
     {
       "da": "diritto-e-giustizia",
       "a": "validita",
       "tipo": "interpreta",
-      "etichetta": "espone la concezione giusrealista della"
+      "etichetta": "espone la versione realista della"
     },
     {
       "da": "alf-ross",
       "a": "teoria-mista-dell-interpretazione",
       "tipo": "contrasta",
-      "etichetta": "sostiene lo scetticismo contro la"
-    },
-    {
-      "da": "teoria-generale-del-diritto",
-      "a": "jurisprudence",
-      "tipo": "collegato",
-      "etichetta": "forma una teoria classica con la"
-    },
-    {
-      "da": "anton-friedrich-justus-thibaut",
-      "a": "codificazione",
-      "tipo": "collegato",
-      "etichetta": "propone la"
-    },
-    {
-      "da": "savigny",
-      "a": "anton-friedrich-justus-thibaut",
-      "tipo": "contrasta",
-      "etichetta": "si oppone a"
-    },
-    {
-      "da": "metodo-giuridico",
-      "a": "teoria-generale-del-diritto",
-      "tipo": "causa",
-      "etichetta": "dà origine alla"
-    },
-    {
-      "da": "pandettistica",
-      "a": "metodo-giuridico",
-      "tipo": "crea",
-      "etichetta": "elabora il"
-    },
-    {
-      "da": "philipp-heck",
-      "a": "giurisprudenza-degli-interessi",
-      "tipo": "crea",
-      "etichetta": "guida la"
-    },
-    {
-      "da": "wilhelm-lundstedt",
-      "a": "realismo-giuridico-scandinavo",
-      "tipo": "parte-di"
-    },
-    {
-      "da": "wilhelm-lundstedt",
-      "a": "validita",
-      "tipo": "contrasta",
-      "etichetta": "critica la"
-    },
-    {
-      "da": "santi-romano",
-      "a": "pluralita-degli-ordinamenti-giuridici",
-      "tipo": "crea",
-      "etichetta": "sostiene la"
-    },
-    {
-      "da": "pluralita-degli-ordinamenti-giuridici",
-      "a": "pluralismo-giuridico",
-      "tipo": "esempio-di"
-    },
-    {
-      "da": "caso-di-eccezione",
-      "a": "decisionismo",
-      "tipo": "parte-di"
+      "etichetta": "oppone lo scetticismo alla"
     }
   ],
   "eventi": [
@@ -1430,117 +1439,309 @@
     "concetto": "teoria-generale-del-diritto",
     "figli": [
       {
-        "testo": "Origini",
+        "testo": "Origini: Savigny e la pandettistica",
+        "nota": "La dottrina tedesca dell'Ottocento",
         "figli": [
           {
-            "testo": "Savigny e la Scuola storica",
+            "testo": "Friedrich Carl von Savigny",
+            "nota": "Civilista e romanista (1779–1861), contrario alla codificazione",
             "concetto": "savigny",
-            "nota": "spirito della nazione; contro Thibaut"
-          },
-          {
-            "testo": "Sistema esterno / interno",
-            "concetto": "sistema-giuridico"
+            "figli": [
+              {
+                "testo": "Thibaut: un codice per la Germania",
+                "nota": "Savigny gli risponde con «La vocazione del nostro tempo» (1814)",
+                "concetto": "anton-friedrich-justus-thibaut"
+              },
+              {
+                "testo": "Scuola storica",
+                "nota": "Il diritto nasce dallo spirito del popolo (Volksgeist)",
+                "concetto": "scuola-storica"
+              },
+              {
+                "testo": "Sistema esterno e interno",
+                "nota": "Ordine dato dal giurista o proprio del diritto stesso",
+                "concetto": "sistema-giuridico"
+              }
+            ]
           },
           {
             "testo": "Pandettistica",
+            "nota": "Sistemazione del diritto romano attuale",
             "concetto": "pandettistica",
-            "nota": "Stato come persona giuridica"
+            "figli": [
+              {
+                "testo": "Metodo giuridico",
+                "nota": "Concetti civilistici trasportati nel diritto pubblico",
+                "concetto": "metodo-giuridico"
+              },
+              {
+                "testo": "Stato persona giuridica pubblica",
+                "nota": "Facoltà esercitate dagli organi, come il negozio dai privati"
+              }
+            ]
           },
           {
-            "testo": "Formalismo: sette caratteri",
-            "concetto": "formalismo-giuridico"
+            "testo": "BGB (1900)",
+            "nota": "Codificazione rinviata di quasi un secolo; quasi un trattato"
           }
         ]
       },
       {
-        "testo": "Antiformalisti",
+        "testo": "Formalismo giuridico",
+        "nota": "Nome polemico delle tesi della teoria generale: sette caratteri",
+        "concetto": "formalismo-giuridico",
+        "figli": [
+          {
+            "testo": "Positività",
+            "nota": "Qualsiasi contenuto: conta che sia posto come legge o consuetudine"
+          },
+          {
+            "testo": "Prescrittività",
+            "nota": "Serve a orientare la condotta"
+          },
+          {
+            "testo": "Sanzionabilità",
+            "nota": "Norme munite di sanzione, imponibili con la forza"
+          },
+          {
+            "testo": "Statualità",
+            "nota": "È lo Stato a porre le norme"
+          },
+          {
+            "testo": "Sistematicità",
+            "nota": "Un tutto ordinato, unitario e completo"
+          },
+          {
+            "testo": "Determinatezza interpretativa",
+            "nota": "Una disposizione, un significato, una soluzione"
+          },
+          {
+            "testo": "Scientificità dottrinale",
+            "nota": "La dottrina è scienza, benché studi norme"
+          }
+        ]
+      },
+      {
+        "testo": "Movimenti antiformalisti",
+        "nota": "Cinque correnti, ciascuna contro uno o più caratteri",
         "concetto": "antiformalismo",
         "figli": [
           {
-            "testo": "Jhering: lo scopo",
-            "concetto": "rudolf-von-jhering"
+            "testo": "Rudolf von Jhering",
+            "nota": "Capostipite degli antiformalisti (1818–1892)",
+            "concetto": "rudolf-von-jhering",
+            "figli": [
+              {
+                "testo": "Primo Jhering: costruzione",
+                "nota": "Pandettista formalista: il giurista come un chimico"
+              },
+              {
+                "testo": "Secondo Jhering: lo scopo",
+                "nota": "Lo scopo crea il diritto, strumento di interessi"
+              }
+            ]
           },
           {
             "testo": "Giurisprudenza degli interessi",
-            "concetto": "giurisprudenza-degli-interessi"
+            "nota": "Contro la completezza del sistema",
+            "concetto": "giurisprudenza-degli-interessi",
+            "figli": [
+              {
+                "testo": "Philipp Heck",
+                "nota": "Esponente del movimento (1858–1943)",
+                "concetto": "philipp-heck"
+              },
+              {
+                "testo": "Lacune",
+                "nota": "Il giudice valuta gli interessi come il legislatore"
+              }
+            ]
           },
           {
-            "testo": "Diritto libero",
+            "testo": "Movimento del diritto libero",
+            "nota": "Contro completezza e statualità",
             "concetto": "movimento-del-diritto-libero",
-            "nota": "Kantorowicz"
+            "figli": [
+              {
+                "testo": "Hermann Kantorowicz",
+                "nota": "Manifesto «La lotta per la scienza giuridica» (1906)",
+                "concetto": "hermann-kantorowicz"
+              },
+              {
+                "testo": "Un'isola nel mare",
+                "nota": "Il diritto statale in mezzo al diritto libero della società"
+              }
+            ]
           },
           {
-            "testo": "Sociologia del diritto",
+            "testo": "Eugen Ehrlich",
+            "nota": "Sociologia del diritto: unico studio scientifico del diritto",
             "concetto": "eugen-ehrlich"
           },
           {
             "testo": "Realismo scandinavo",
+            "nota": "Concetti giuridici come finzioni; contro la validità",
             "concetto": "realismo-giuridico-scandinavo",
-            "nota": "Hägerström, Lundstedt, Olivecrona"
+            "figli": [
+              {
+                "testo": "Axel Hägerström",
+                "nota": "Filosofo: tesi della realtà; concetti di origine magico-religiosa",
+                "concetto": "axel-hagerstrom"
+              },
+              {
+                "testo": "Wilhelm Lundstedt",
+                "nota": "Concetti da eliminare; l'obbligatorietà è un sentimento",
+                "concetto": "wilhelm-lundstedt"
+              },
+              {
+                "testo": "Karl Olivecrona",
+                "nota": "Imperativi indipendenti; norme che riguardano la sanzione",
+                "concetto": "karl-olivecrona"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Recezione delle critiche",
+        "testo": "Chi accoglie le critiche",
+        "nota": "Il diritto non è soprattutto norma",
         "figli": [
           {
             "testo": "Istituzionalismo",
+            "nota": "Il diritto è anzitutto organizzazione",
             "concetto": "istituzionalismo",
             "figli": [
               {
-                "testo": "Hauriou: istituzione",
+                "testo": "Maurice Hauriou",
+                "nota": "Istituzione: idea di un'opera, potere organizzato, attività",
                 "concetto": "maurice-hauriou"
               },
               {
-                "testo": "Romano: ordinamento",
-                "concetto": "ordinamento-giuridico"
+                "testo": "Santi Romano",
+                "nota": "Dà rilievo giuridico a partiti e sindacati",
+                "concetto": "santi-romano",
+                "figli": [
+                  {
+                    "testo": "Ordinamento giuridico",
+                    "nota": "Norme più organizzazione; «L'ordinamento giuridico» (1918)",
+                    "concetto": "ordinamento-giuridico"
+                  },
+                  {
+                    "testo": "Pluralità degli ordinamenti",
+                    "nota": "Lo Stato è solo uno dei molti ordinamenti",
+                    "concetto": "pluralita-degli-ordinamenti-giuridici"
+                  }
+                ]
               }
             ]
           },
           {
             "testo": "Decisionismo",
+            "nota": "Alla base di ogni ordine c'è una decisione",
             "concetto": "decisionismo",
-            "nota": "Schmitt: caso di eccezione"
+            "figli": [
+              {
+                "testo": "Carl Schmitt",
+                "nota": "1888–1985: decisionismo, poi nazismo, poi diritto internazionale",
+                "concetto": "carl-schmitt"
+              },
+              {
+                "testo": "Caso d'eccezione",
+                "nota": "Le norme valgono per la situazione normale; qui decide il sovrano",
+                "concetto": "caso-di-eccezione"
+              },
+              {
+                "testo": "Ordinamento concreto",
+                "nota": "Variante istituzionalista scelta sotto il nazismo"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Kelsen: teoria pura",
-        "concetto": "dottrina-pura-del-diritto",
+        "testo": "Hans Kelsen",
+        "nota": "1881–1973: respinge l'antiformalismo; tre periodi",
+        "concetto": "kelsen",
         "figli": [
           {
-            "testo": "Norma = giudizio ipotetico",
-            "concetto": "norma-giuridica"
+            "testo": "Teoria pura del diritto",
+            "nota": "Solo giuridica: contro giusnaturalismo e sociologia",
+            "concetto": "dottrina-pura-del-diritto"
           },
           {
-            "testo": "Nomostatica / nomodinamica",
-            "concetto": "nomostatica-e-nomodinamica"
+            "testo": "Primo periodo (1911–1934)",
+            "nota": "Lo Stato è l'ordinamento giuridico accentrato",
+            "figli": [
+              {
+                "testo": "Norma: giudizio ipotetico",
+                "nota": "«Se x, allora y»: significato di un atto di volontà",
+                "concetto": "norma-giuridica"
+              },
+              {
+                "testo": "Nomostatica e nomodinamica",
+                "nota": "Deduzione o delega; la seconda dal 1923",
+                "concetto": "nomostatica-e-nomodinamica"
+              },
+              {
+                "testo": "Norma fondamentale",
+                "nota": "Non posta da nessuno, presupposta dalla dottrina",
+                "concetto": "grundnorm"
+              }
+            ]
           },
           {
-            "testo": "Norma fondamentale",
-            "concetto": "grundnorm",
-            "nota": "presupposta, non posta"
+            "testo": "Secondo periodo (1934–1960)",
+            "nota": "Common law; la norma come comando depsicologizzato"
           },
           {
-            "testo": "Ultimo Kelsen: diritto e logica"
+            "testo": "Terzo periodo (1960–1979)",
+            "nota": "Alle norme non si applicano inferenza e non contraddizione"
           }
         ]
       },
       {
-        "testo": "Ross",
+        "testo": "Alf Ross",
+        "nota": "Danese (1899–1979): porta a maturità il realismo scandinavo",
         "concetto": "alf-ross",
         "figli": [
           {
             "testo": "Critica della validità",
+            "nota": "Kelsen fonde tre significati: la teoria pura diventa ideologia",
             "concetto": "validita",
-            "nota": "obbligatorietà = ideologia"
+            "figli": [
+              {
+                "testo": "Appartenenza al sistema",
+                "nota": "Significato conoscitivo"
+              },
+              {
+                "testo": "Specifica esistenza",
+                "nota": "Significato conoscitivo"
+              },
+              {
+                "testo": "Obbligatorietà",
+                "nota": "Significato normativo: prescrive l'obbedienza"
+              }
+            ]
           },
           {
-            "testo": "Diritto e giustizia",
-            "concetto": "diritto-e-giustizia"
+            "testo": "Diritto e giustizia (1953)",
+            "nota": "L'opera più nota",
+            "concetto": "diritto-e-giustizia",
+            "figli": [
+              {
+                "testo": "Giustizia",
+                "nota": "Nucleo: trattare in modo uguale i casi simili"
+              },
+              {
+                "testo": "Validità come vincolo sentito",
+                "nota": "Valida è la norma che i giudici sentono vincolante"
+              }
+            ]
           },
           {
-            "testo": "Interpretazione scettica"
+            "testo": "Interpretazione scettica",
+            "nota": "Moderata: ogni disposizione esprime più norme",
+            "concetto": "scetticismo-interpretativo"
           }
         ]
       }

@@ -624,259 +624,307 @@
   }
  ],
  "relazioni": [
-  {
-   "da": "camera-dei-deputati",
-   "a": "parlamento",
-   "tipo": "parte-di",
-   "etichetta": "è parte del"
-  },
-  {
-   "da": "senato",
-   "a": "parlamento",
-   "tipo": "parte-di",
-   "etichetta": "è parte del"
-  },
-  {
-   "da": "bicameralismo-paritario",
-   "a": "parlamento",
-   "tipo": "collegato",
-   "etichetta": "caratterizza il"
-  },
-  {
-   "da": "parlamento-in-seduta-comune",
-   "a": "parlamento",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dal"
-  },
-  {
-   "da": "parlamento-in-seduta-comune",
-   "a": "presidente-della-repubblica",
-   "tipo": "crea",
-   "etichetta": "elegge il"
-  },
-  {
-   "da": "parlamento-in-seduta-comune",
-   "a": "csm",
-   "tipo": "crea",
-   "etichetta": "elegge un terzo del"
-  },
-  {
-   "da": "parlamento-in-seduta-comune",
-   "a": "corte-costituzionale",
-   "tipo": "crea",
-   "etichetta": "elegge cinque giudici della"
-  },
-  {
-   "da": "senatori-a-vita",
-   "a": "senato",
-   "tipo": "parte-di",
-   "etichetta": "siedono nel"
-  },
-  {
-   "da": "presidente-della-repubblica",
-   "a": "senatori-a-vita",
-   "tipo": "crea",
-   "etichetta": "nomina i"
-  },
-  {
-   "da": "rappresentanza-politica",
-   "a": "parlamento",
-   "tipo": "collegato",
-   "etichetta": "fonda il"
-  },
-  {
-   "da": "sistema-elettorale",
-   "a": "rappresentanza-politica",
-   "tipo": "influenza",
-   "etichetta": "condiziona la"
-  },
-  {
-   "da": "elettorato-attivo",
-   "a": "elettorato-passivo",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dall'"
-  },
-  {
-   "da": "elettorato-attivo",
-   "a": "caratteri-del-voto",
-   "tipo": "collegato",
-   "etichetta": "si esercita secondo i"
-  },
-  {
-   "da": "circoscrizione-estero",
-   "a": "elettorato-attivo",
-   "tipo": "collegato",
-   "etichetta": "rende effettivo l'"
-  },
-  {
-   "da": "circoscrizione-estero",
-   "a": "senato",
-   "tipo": "collegato",
-   "etichetta": "deroga alla base regionale del"
-  },
-  {
-   "da": "sistema-maggioritario",
-   "a": "sistema-elettorale",
-   "tipo": "esempio-di",
-   "etichetta": "è un tipo di"
-  },
-  {
-   "da": "sistema-proporzionale",
-   "a": "sistema-elettorale",
-   "tipo": "esempio-di",
-   "etichetta": "è un tipo di"
-  },
-  {
-   "da": "sistema-maggioritario",
-   "a": "sistema-proporzionale",
-   "tipo": "contrasta",
-   "etichetta": "si contrappone al"
-  },
-  {
-   "da": "premio-di-maggioranza",
-   "a": "sistema-proporzionale",
-   "tipo": "influenza",
-   "etichetta": "corregge il"
-  },
-  {
-   "da": "soglia-di-sbarramento",
-   "a": "sistema-proporzionale",
-   "tipo": "influenza",
-   "etichetta": "corregge il"
-  },
-  {
-   "da": "procedimento-elettorale",
-   "a": "sistema-elettorale",
-   "tipo": "collegato",
-   "etichetta": "applica il"
-  },
-  {
-   "da": "par-condicio",
-   "a": "procedimento-elettorale",
-   "tipo": "parte-di",
-   "etichetta": "regola la campagna nel"
-  },
-  {
-   "da": "caratteri-del-voto",
-   "a": "procedimento-elettorale",
-   "tipo": "collegato",
-   "etichetta": "vanno garantiti nel"
-  },
-  {
-   "da": "ineleggibilita",
-   "a": "elettorato-passivo",
-   "tipo": "contrasta",
-   "etichetta": "impedisce l'esercizio dell'"
-  },
-  {
-   "da": "ineleggibilita",
-   "a": "incompatibilita",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dall'"
-  },
-  {
-   "da": "incandidabilita",
-   "a": "ineleggibilita",
-   "tipo": "collegato",
-   "etichetta": "si affianca all'"
-  },
-  {
-   "da": "verifica-dei-poteri",
-   "a": "ineleggibilita",
-   "tipo": "collegato",
-   "etichetta": "accerta le cause di"
-  },
-  {
-   "da": "verifica-dei-poteri",
-   "a": "incompatibilita",
-   "tipo": "collegato",
-   "etichetta": "accerta le cause di"
-  },
-  {
-   "da": "giunta-delle-elezioni",
-   "a": "verifica-dei-poteri",
-   "tipo": "crea",
-   "etichetta": "istruisce la"
-  },
-  {
-   "da": "verifica-dei-poteri",
-   "a": "procedimento-elettorale",
-   "tipo": "parte-di",
-   "etichetta": "chiude il"
-  },
-  {
-   "da": "incandidabilita",
-   "a": "verifica-dei-poteri",
-   "tipo": "collegato",
-   "etichetta": "è accertata nella"
-  },
-  {
-   "da": "camera-dei-deputati",
-   "a": "senato",
-   "tipo": "collegato",
-   "etichetta": "ha gli stessi poteri del"
-  },
-  {
-   "da": "premio-di-maggioranza",
-   "a": "soglia-di-sbarramento",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dalla"
-  },
-  {
-   "da": "premio-di-maggioranza",
-   "a": "sistema-elettorale",
-   "tipo": "parte-di",
-   "etichetta": "è un correttivo del"
-  },
-  {
-   "da": "par-condicio",
-   "a": "sistema-elettorale",
-   "tipo": "collegato",
-   "etichetta": "completa la disciplina del"
-  },
-  {
-   "da": "giunta-delle-elezioni",
-   "a": "incompatibilita",
-   "tipo": "collegato",
-   "etichetta": "accerta le cause di"
-  },
-  {
-   "da": "soglia-di-sbarramento",
-   "a": "tutela-delle-minoranze",
-   "tipo": "contrasta",
-   "etichetta": "limita la rappresentanza delle"
-  },
-  {
-   "da": "bicameralismo-paritario",
-   "a": "senato",
-   "tipo": "collegato",
-   "etichetta": "parifica alla Camera il"
-  },
-  {
-   "da": "elettorato-attivo",
-   "a": "sistema-elettorale",
-   "tipo": "collegato",
-   "etichetta": "individua chi vota nel"
-  },
-  {
-   "da": "democrazia-diretta",
-   "a": "rappresentanza-politica",
-   "tipo": "collegato",
-   "etichetta": "integra il circuito della"
-  },
-  {
-   "da": "iniziativa-legislativa-popolare",
-   "a": "democrazia-diretta",
-   "tipo": "esempio-di",
-   "etichetta": "è uno strumento di"
-  },
-  {
-   "da": "bicameralismo-paritario",
-   "a": "navetta-parlamentare",
-   "tipo": "causa",
-   "etichetta": "impone la"
-  }
- ],
+    {
+      "da": "camera-dei-deputati",
+      "a": "parlamento",
+      "tipo": "parte-di",
+      "etichetta": "è una delle due Camere del"
+    },
+    {
+      "da": "senato",
+      "a": "parlamento",
+      "tipo": "parte-di",
+      "etichetta": "è una delle due Camere del"
+    },
+    {
+      "da": "bicameralismo-paritario",
+      "a": "parlamento",
+      "tipo": "collegato",
+      "etichetta": "caratterizza il"
+    },
+    {
+      "da": "parlamento-in-seduta-comune",
+      "a": "parlamento",
+      "tipo": "contrasta",
+      "etichetta": "è un organo diverso dal"
+    },
+    {
+      "da": "parlamento-in-seduta-comune",
+      "a": "presidente-della-repubblica",
+      "tipo": "crea",
+      "etichetta": "elegge il"
+    },
+    {
+      "da": "parlamento-in-seduta-comune",
+      "a": "csm",
+      "tipo": "crea",
+      "etichetta": "elegge un terzo del"
+    },
+    {
+      "da": "parlamento-in-seduta-comune",
+      "a": "corte-costituzionale",
+      "tipo": "crea",
+      "etichetta": "elegge cinque giudici della"
+    },
+    {
+      "da": "senatori-a-vita",
+      "a": "senato",
+      "tipo": "parte-di",
+      "etichetta": "siedono nel"
+    },
+    {
+      "da": "presidente-della-repubblica",
+      "a": "senatori-a-vita",
+      "tipo": "crea",
+      "etichetta": "nomina in parte i"
+    },
+    {
+      "da": "rappresentanza-politica",
+      "a": "parlamento",
+      "tipo": "collegato",
+      "etichetta": "è esercitata dai membri del"
+    },
+    {
+      "da": "sistema-elettorale",
+      "a": "rappresentanza-politica",
+      "tipo": "influenza",
+      "etichetta": "condiziona la"
+    },
+    {
+      "da": "elettorato-attivo",
+      "a": "elettorato-passivo",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "elettorato-attivo",
+      "a": "caratteri-del-voto",
+      "tipo": "collegato",
+      "etichetta": "si esercita secondo i"
+    },
+    {
+      "da": "circoscrizione-estero",
+      "a": "elettorato-attivo",
+      "tipo": "influenza",
+      "etichetta": "rende effettivo all'estero l'"
+    },
+    {
+      "da": "circoscrizione-estero",
+      "a": "senato",
+      "tipo": "contrasta",
+      "etichetta": "deroga alla base regionale del"
+    },
+    {
+      "da": "sistema-maggioritario",
+      "a": "sistema-elettorale",
+      "tipo": "esempio-di",
+      "etichetta": "è un tipo di"
+    },
+    {
+      "da": "sistema-proporzionale",
+      "a": "sistema-elettorale",
+      "tipo": "esempio-di",
+      "etichetta": "è un tipo di"
+    },
+    {
+      "da": "sistema-maggioritario",
+      "a": "sistema-proporzionale",
+      "tipo": "contrasta",
+      "etichetta": "si contrappone al"
+    },
+    {
+      "da": "premio-di-maggioranza",
+      "a": "sistema-proporzionale",
+      "tipo": "influenza",
+      "etichetta": "corregge il"
+    },
+    {
+      "da": "soglia-di-sbarramento",
+      "a": "sistema-proporzionale",
+      "tipo": "influenza",
+      "etichetta": "corregge il"
+    },
+    {
+      "da": "procedimento-elettorale",
+      "a": "sistema-elettorale",
+      "tipo": "collegato",
+      "etichetta": "culmina nell'applicazione del"
+    },
+    {
+      "da": "par-condicio",
+      "a": "procedimento-elettorale",
+      "tipo": "parte-di",
+      "etichetta": "regola la campagna nel"
+    },
+    {
+      "da": "caratteri-del-voto",
+      "a": "procedimento-elettorale",
+      "tipo": "collegato",
+      "etichetta": "vanno garantiti nel"
+    },
+    {
+      "da": "ineleggibilita",
+      "a": "elettorato-passivo",
+      "tipo": "contrasta",
+      "etichetta": "impedisce l'esercizio dell'"
+    },
+    {
+      "da": "ineleggibilita",
+      "a": "incompatibilita",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "incandidabilita",
+      "a": "ineleggibilita",
+      "tipo": "contrasta",
+      "etichetta": "non si rimuove come l'"
+    },
+    {
+      "da": "verifica-dei-poteri",
+      "a": "ineleggibilita",
+      "tipo": "collegato",
+      "etichetta": "accerta le cause di"
+    },
+    {
+      "da": "verifica-dei-poteri",
+      "a": "incompatibilita",
+      "tipo": "collegato",
+      "etichetta": "accerta le cause di"
+    },
+    {
+      "da": "giunta-delle-elezioni",
+      "a": "verifica-dei-poteri",
+      "tipo": "crea",
+      "etichetta": "istruisce la"
+    },
+    {
+      "da": "verifica-dei-poteri",
+      "a": "procedimento-elettorale",
+      "tipo": "influenza",
+      "etichetta": "controlla la regolarità del"
+    },
+    {
+      "da": "incandidabilita",
+      "a": "verifica-dei-poteri",
+      "tipo": "collegato",
+      "etichetta": "sopravvenuta, è decisa nella"
+    },
+    {
+      "da": "camera-dei-deputati",
+      "a": "senato",
+      "tipo": "collegato",
+      "etichetta": "ha gli stessi poteri del"
+    },
+    {
+      "da": "premio-di-maggioranza",
+      "a": "soglia-di-sbarramento",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "premio-di-maggioranza",
+      "a": "sistema-elettorale",
+      "tipo": "parte-di",
+      "etichetta": "è un correttivo del"
+    },
+    {
+      "da": "par-condicio",
+      "a": "sistema-elettorale",
+      "tipo": "parte-di",
+      "etichetta": "completa la disciplina del"
+    },
+    {
+      "da": "giunta-delle-elezioni",
+      "a": "incompatibilita",
+      "tipo": "collegato",
+      "etichetta": "accerta le cause di"
+    },
+    {
+      "da": "soglia-di-sbarramento",
+      "a": "tutela-delle-minoranze",
+      "tipo": "contrasta",
+      "etichetta": "comprime la"
+    },
+    {
+      "da": "bicameralismo-paritario",
+      "a": "senato",
+      "tipo": "influenza",
+      "etichetta": "parifica alla Camera il"
+    },
+    {
+      "da": "elettorato-attivo",
+      "a": "sistema-elettorale",
+      "tipo": "parte-di",
+      "etichetta": "è un elemento del"
+    },
+    {
+      "da": "democrazia-diretta",
+      "a": "rappresentanza-politica",
+      "tipo": "influenza",
+      "etichetta": "integra senza sostituirla la"
+    },
+    {
+      "da": "iniziativa-legislativa-popolare",
+      "a": "democrazia-diretta",
+      "tipo": "esempio-di",
+      "etichetta": "è uno strumento di"
+    },
+    {
+      "da": "bicameralismo-paritario",
+      "a": "navetta-parlamentare",
+      "tipo": "causa",
+      "etichetta": "rende necessaria la"
+    },
+    {
+      "da": "collegio-uninominale",
+      "a": "sistema-maggioritario",
+      "tipo": "parte-di",
+      "etichetta": "è tipico del"
+    },
+    {
+      "da": "sistema-maggioritario",
+      "a": "bipartitismo",
+      "tipo": "causa",
+      "etichetta": "favorisce il"
+    },
+    {
+      "da": "mattarellum",
+      "a": "collegio-uninominale",
+      "tipo": "collegato",
+      "etichetta": "usava per 3/4 dei seggi il"
+    },
+    {
+      "da": "mattarellum",
+      "a": "sistema-elettorale",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "voto-di-preferenza",
+      "a": "sistema-elettorale",
+      "tipo": "parte-di",
+      "etichetta": "è un elemento del"
+    },
+    {
+      "da": "agcom",
+      "a": "par-condicio",
+      "tipo": "collegato",
+      "etichetta": "vigila sulla"
+    },
+    {
+      "da": "petizione",
+      "a": "democrazia-diretta",
+      "tipo": "esempio-di",
+      "etichetta": "è uno strumento di"
+    },
+    {
+      "da": "divieto-di-mandato-imperativo",
+      "a": "rappresentanza-politica",
+      "tipo": "parte-di",
+      "etichetta": "è un cardine della"
+    }
+  ],
  "eventi": [
   {
    "id": "ev-legge-costituzionale-n-2-1963",
@@ -1183,146 +1231,322 @@
   }
  ],
  "mappa": {
-  "testo": "Parlamento e formazione delle Camere",
-  "concetto": "parlamento",
-  "figli": [
-   {
-    "testo": "Struttura",
-    "concetto": "bicameralismo-paritario",
+    "testo": "Parlamento e formazione delle Camere",
+    "nota": "organo complesso: Camera e Senato (art. 55)",
+    "concetto": "parlamento",
     "figli": [
-     {
-      "testo": "Camera: 400 deputati",
-      "concetto": "camera-dei-deputati"
-     },
-     {
-      "testo": "Senato: 200 + a vita",
-      "concetto": "senato",
-      "figli": [
-       {
-        "testo": "Senatori a vita",
-        "concetto": "senatori-a-vita",
-        "nota": "max 5 nominati in tutto"
-       }
-      ]
-     },
-     {
-      "testo": "Seduta comune",
-      "concetto": "parlamento-in-seduta-comune",
-      "nota": "organo collegiale, compiti tassativi"
-     }
+      {
+        "testo": "Struttura",
+        "nota": "due Camere elettive con gli stessi poteri",
+        "figli": [
+          {
+            "testo": "Camera dei deputati",
+            "nota": "400 deputati, base nazionale, eleggibili a 25 anni",
+            "concetto": "camera-dei-deputati"
+          },
+          {
+            "testo": "Senato della Repubblica",
+            "nota": "200 eletti a base regionale, eleggibili a 40 anni",
+            "concetto": "senato",
+            "figli": [
+              {
+                "testo": "Senatori a vita",
+                "nota": "ex Presidenti; nominati: mai più di cinque in carica",
+                "concetto": "senatori-a-vita"
+              },
+              {
+                "testo": "Base regionale",
+                "nota": "art. 57: almeno tre senatori per Regione (Molise 2, Valle d'Aosta 1)"
+              }
+            ]
+          },
+          {
+            "testo": "Bicameralismo perfetto",
+            "nota": "stesse funzioni: stessa legge, stessa fiducia",
+            "concetto": "bicameralismo-paritario",
+            "figli": [
+              {
+                "testo": "Navetta parlamentare",
+                "nota": "il progetto passa da una Camera all'altra fino allo stesso testo",
+                "concetto": "navetta-parlamentare"
+              },
+              {
+                "testo": "Fiducia di entrambe le Camere",
+                "nota": "la sfiducia di una sola fa cadere il Governo"
+              }
+            ]
+          },
+          {
+            "testo": "Seduta comune",
+            "nota": "organo collegiale distinto; compiti tassativi",
+            "concetto": "parlamento-in-seduta-comune",
+            "figli": [
+              {
+                "testo": "Elezioni",
+                "nota": "Presidente della Repubblica, 1/3 del CSM, 5 giudici costituzionali"
+              },
+              {
+                "testo": "Messa in stato d'accusa",
+                "nota": "del Presidente della Repubblica; qui si discute"
+              }
+            ]
+          },
+          {
+            "testo": "Critiche e riforme",
+            "nota": "riforme del 2006 e 2016 respinte; 600 parlamentari dal 2020"
+          }
+        ]
+      },
+      {
+        "testo": "Rappresentanza ed elettorato",
+        "nota": "chi rappresenta, chi vota, chi può essere eletto",
+        "figli": [
+          {
+            "testo": "Rappresentanza politica",
+            "nota": "art. 67: ogni parlamentare rappresenta la Nazione",
+            "concetto": "rappresentanza-politica",
+            "figli": [
+              {
+                "testo": "Divieto di mandato imperativo",
+                "nota": "nessuna istruzione vincolante dagli elettori",
+                "concetto": "divieto-di-mandato-imperativo"
+              },
+              {
+                "testo": "Duplice funzione del voto",
+                "nota": "sceglie il candidato e approva il programma del partito"
+              }
+            ]
+          },
+          {
+            "testo": "Istituti di democrazia diretta",
+            "nota": "integrano la rappresentanza senza sostituirla",
+            "concetto": "democrazia-diretta",
+            "figli": [
+              {
+                "testo": "Iniziativa popolare",
+                "nota": "art. 71: 50.000 elettori; non obbliga ad approvare",
+                "concetto": "iniziativa-legislativa-popolare"
+              },
+              {
+                "testo": "Petizione",
+                "nota": "art. 50: chiede provvedimenti; non vincola",
+                "concetto": "petizione"
+              }
+            ]
+          },
+          {
+            "testo": "Elettorato attivo",
+            "nota": "votare: 18 anni per entrambe le Camere",
+            "concetto": "elettorato-attivo"
+          },
+          {
+            "testo": "Elettorato passivo",
+            "nota": "essere eletti: 25 anni Camera, 40 Senato",
+            "concetto": "elettorato-passivo"
+          },
+          {
+            "testo": "Circoscrizione Estero",
+            "nota": "italiani all'estero: 8 deputati e 4 senatori",
+            "concetto": "circoscrizione-estero"
+          },
+          {
+            "testo": "Caratteri del voto",
+            "nota": "art. 48; votare è un dovere civico, non giuridico",
+            "concetto": "caratteri-del-voto",
+            "figli": [
+              {
+                "testo": "Personale",
+                "nota": "niente voto per procura"
+              },
+              {
+                "testo": "Eguale",
+                "nota": "vietati voto plurimo e voto multiplo"
+              },
+              {
+                "testo": "Libero",
+                "nota": "senza pressioni né coazioni"
+              },
+              {
+                "testo": "Segreto",
+                "nota": "schede uguali e cabine elettorali"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Sistemi elettorali",
+        "nota": "norme che ripartiscono i seggi; la Costituzione tace",
+        "concetto": "sistema-elettorale",
+        "figli": [
+          {
+            "testo": "Maggioritario",
+            "nota": "seggio a chi ha la maggioranza: stabilità",
+            "concetto": "sistema-maggioritario",
+            "figli": [
+              {
+                "testo": "Collegio uninominale",
+                "nota": "si elegge un solo rappresentante",
+                "concetto": "collegio-uninominale"
+              },
+              {
+                "testo": "Bipartitismo e bipolarismo",
+                "nota": "tendenza favorita dal maggioritario",
+                "concetto": "bipartitismo"
+              }
+            ]
+          },
+          {
+            "testo": "Proporzionale",
+            "nota": "seggi in proporzione ai voti: rappresentatività",
+            "concetto": "sistema-proporzionale",
+            "figli": [
+              {
+                "testo": "Metodo d'Hondt",
+                "nota": "voti divisi per 1, 2, 3…: vincono i quozienti più alti"
+              },
+              {
+                "testo": "Quoziente e maggiori resti",
+                "nota": "seggi residui ai resti più alti"
+              }
+            ]
+          },
+          {
+            "testo": "Correttivi",
+            "nota": "modificano il risultato proporzionale",
+            "figli": [
+              {
+                "testo": "Premio di maggioranza",
+                "nota": "seggi aggiuntivi al vincitore",
+                "concetto": "premio-di-maggioranza"
+              },
+              {
+                "testo": "Soglia di sbarramento",
+                "nota": "percentuale minima per entrare nel riparto",
+                "concetto": "soglia-di-sbarramento"
+              }
+            ]
+          },
+          {
+            "testo": "Voto di preferenza e liste bloccate",
+            "nota": "chi sceglie l'eletto: elettore o partito",
+            "concetto": "voto-di-preferenza"
+          },
+          {
+            "testo": "Leggi elettorali",
+            "nota": "dal proporzionale alla legge del 2026",
+            "figli": [
+              {
+                "testo": "Proporzionale fino al 1993",
+                "nota": "il sistema della «prima Repubblica»"
+              },
+              {
+                "testo": "Mattarellum",
+                "nota": "1993: 3/4 dei seggi in collegi uninominali, scorporo",
+                "concetto": "mattarellum"
+              },
+              {
+                "testo": "Porcellum",
+                "nota": "l. 270/2005: liste bloccate e premio; sent. 1/2014"
+              },
+              {
+                "testo": "Italicum",
+                "nota": "l. 52/2015, solo Camera; colpito dalla sent. 35/2017"
+              },
+              {
+                "testo": "Rosatellum",
+                "nota": "l. 165/2017: collegi uninominali e proporzionale"
+              },
+              {
+                "testo": "Legge n. 180/2026",
+                "nota": "vigente: proporzionale, premio solo con il 42% in entrambe"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Procedimento elettorale",
+        "nota": "fasi indipendenti dalla formula elettorale",
+        "concetto": "procedimento-elettorale",
+        "figli": [
+          {
+            "testo": "Indizione",
+            "nota": "decreto del Presidente; voto entro 70 giorni (art. 61)"
+          },
+          {
+            "testo": "Liste e contrassegni",
+            "nota": "deposito al Ministero dell'interno; firme degli elettori"
+          },
+          {
+            "testo": "Campagna elettorale",
+            "nota": "leggi n. 515/1993 e n. 28/2000",
+            "figli": [
+              {
+                "testo": "Par condicio",
+                "nota": "parità di trattamento nell'informazione",
+                "concetto": "par-condicio"
+              },
+              {
+                "testo": "AGCOM",
+                "nota": "vigila sul rispetto della par condicio",
+                "concetto": "agcom"
+              }
+            ]
+          },
+          {
+            "testo": "Votazione",
+            "nota": "nelle sezioni; Senato a base regionale"
+          },
+          {
+            "testo": "Proclamazione",
+            "nota": "da qui il pieno esercizio delle funzioni"
+          }
+        ]
+      },
+      {
+        "testo": "Limiti e controlli",
+        "nota": "chi non può essere eletto e chi controlla",
+        "figli": [
+          {
+            "testo": "Ineleggibilità",
+            "nota": "non si può essere eletti: elezione nulla",
+            "concetto": "ineleggibilita"
+          },
+          {
+            "testo": "Incompatibilità",
+            "nota": "non si possono cumulare uffici: obbligo di scelta",
+            "concetto": "incompatibilita"
+          },
+          {
+            "testo": "Incandidabilità",
+            "nota": "d.lgs. 235/2012: condannati a più di due anni",
+            "concetto": "incandidabilita"
+          },
+          {
+            "testo": "Verifica delle elezioni",
+            "nota": "controllo su requisiti e regolarità del voto",
+            "concetto": "verifica-dei-poteri",
+            "figli": [
+              {
+                "testo": "Giunta delle elezioni",
+                "nota": "organo di ciascuna Camera che istruisce",
+                "concetto": "giunta-delle-elezioni"
+              },
+              {
+                "testo": "Controllo di delibazione",
+                "nota": "necessario: la Giunta convalida"
+              },
+              {
+                "testo": "Giudizio di contestazione",
+                "nota": "eventuale: decide l'Assemblea a scrutinio segreto"
+              }
+            ]
+          }
+        ]
+      }
     ]
-   },
-   {
-    "testo": "Chi vota e chi è eletto",
-    "concetto": "rappresentanza-politica",
-    "figli": [
-     {
-      "testo": "Elettorato attivo",
-      "concetto": "elettorato-attivo",
-      "nota": "18 anni"
-     },
-     {
-      "testo": "Elettorato passivo",
-      "concetto": "elettorato-passivo",
-      "nota": "25 e 40 anni"
-     },
-     {
-      "testo": "Circoscrizione Estero",
-      "concetto": "circoscrizione-estero"
-     },
-     {
-      "testo": "Caratteri del voto",
-      "concetto": "caratteri-del-voto",
-      "nota": "personale, eguale, libero, segreto"
-     }
-    ]
-   },
-   {
-    "testo": "Sistemi elettorali",
-    "concetto": "sistema-elettorale",
-    "figli": [
-     {
-      "testo": "Maggioritario",
-      "concetto": "sistema-maggioritario",
-      "nota": "stabilità"
-     },
-     {
-      "testo": "Proporzionale",
-      "concetto": "sistema-proporzionale",
-      "nota": "rappresentatività"
-     },
-     {
-      "testo": "Correttivi",
-      "figli": [
-       {
-        "testo": "Premio",
-        "concetto": "premio-di-maggioranza"
-       },
-       {
-        "testo": "Soglie",
-        "concetto": "soglia-di-sbarramento"
-       }
-      ]
-     },
-     {
-      "testo": "Legge n. 180/2026",
-      "nota": "vigente dal 24 ottobre 2026"
-     }
-    ]
-   },
-   {
-    "testo": "Procedimento elettorale",
-    "concetto": "procedimento-elettorale",
-    "figli": [
-     {
-      "testo": "Indizione entro 70 giorni"
-     },
-     {
-      "testo": "Liste e contrassegni"
-     },
-     {
-      "testo": "Campagna",
-      "concetto": "par-condicio"
-     },
-     {
-      "testo": "Voto e proclamazione"
-     }
-    ]
-   },
-   {
-    "testo": "Limiti e controlli",
-    "figli": [
-     {
-      "testo": "Ineleggibilità",
-      "concetto": "ineleggibilita",
-      "nota": "elezione nulla"
-     },
-     {
-      "testo": "Incompatibilità",
-      "concetto": "incompatibilita",
-      "nota": "obbligo di scelta"
-     },
-     {
-      "testo": "Incandidabilità",
-      "concetto": "incandidabilita"
-     },
-     {
-      "testo": "Verifica delle elezioni",
-      "concetto": "verifica-dei-poteri",
-      "figli": [
-       {
-        "testo": "Giunta",
-        "concetto": "giunta-delle-elezioni"
-       },
-       {
-        "testo": "Delibazione → contestazione"
-       }
-      ]
-     }
-    ]
-   }
-  ]
- },
+  },
  "domande": [
   {
    "id": "u08-q001",

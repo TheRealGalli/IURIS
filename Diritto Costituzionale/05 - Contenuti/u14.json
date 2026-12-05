@@ -603,223 +603,265 @@
   }
  ],
  "relazioni": [
-  {
-   "da": "governo",
-   "a": "consiglio-dei-ministri",
-   "tipo": "parte-di",
-   "etichetta": "comprende il"
-  },
-  {
-   "da": "governo",
-   "a": "organo-complesso",
-   "tipo": "esempio-di",
-   "etichetta": "è un"
-  },
-  {
-   "da": "presidente-del-consiglio",
-   "a": "consiglio-dei-ministri",
-   "tipo": "parte-di",
-   "etichetta": "presiede il"
-  },
-  {
-   "da": "ministri",
-   "a": "consiglio-dei-ministri",
-   "tipo": "parte-di",
-   "etichetta": "compongono il"
-  },
-  {
-   "da": "ministri-senza-portafoglio",
-   "a": "ministri",
-   "tipo": "esempio-di",
-   "etichetta": "sono"
-  },
-  {
-   "da": "ministri-senza-portafoglio",
-   "a": "presidenza-del-consiglio",
-   "tipo": "collegato",
-   "etichetta": "guidano dipartimenti della"
-  },
-  {
-   "da": "consiglio-di-gabinetto",
-   "a": "presidente-del-consiglio",
-   "tipo": "collegato",
-   "etichetta": "coadiuva il"
-  },
-  {
-   "da": "consiglio-di-gabinetto",
-   "a": "consiglio-dei-ministri",
-   "tipo": "contrasta",
-   "etichetta": "rischia di svuotare il"
-  },
-  {
-   "da": "governo",
-   "a": "pubblica-amministrazione",
-   "tipo": "collegato",
-   "etichetta": "è al vertice della"
-  },
-  {
-   "da": "pubblica-amministrazione",
-   "a": "buon-andamento-e-imparzialita",
-   "tipo": "collegato",
-   "etichetta": "deve assicurare"
-  },
-  {
-   "da": "pubblica-amministrazione",
-   "a": "principio-di-legalita",
-   "tipo": "collegato",
-   "etichetta": "è soggetta al"
-  },
-  {
-   "da": "buon-andamento-e-imparzialita",
-   "a": "accesso-ai-pubblici-uffici",
-   "tipo": "collegato",
-   "etichetta": "richiede il concorso per l'"
-  },
-  {
-   "da": "spoil-system",
-   "a": "buon-andamento-e-imparzialita",
-   "tipo": "contrasta",
-   "etichetta": "è limitato da"
-  },
-  {
-   "da": "spoil-system",
-   "a": "separazione-politica-amministrazione",
-   "tipo": "contrasta",
-   "etichetta": "contraddice la"
-  },
-  {
-   "da": "formazione-del-governo",
-   "a": "governo",
-   "tipo": "crea",
-   "etichetta": "dà vita al"
-  },
-  {
-   "da": "presidente-della-repubblica",
-   "a": "formazione-del-governo",
-   "tipo": "collegato",
-   "etichetta": "guida la"
-  },
-  {
-   "da": "formazione-del-governo",
-   "a": "convenzioni-costituzionali",
-   "tipo": "collegato",
-   "etichetta": "è regolata da"
-  },
-  {
-   "da": "mandato-esplorativo",
-   "a": "formazione-del-governo",
-   "tipo": "parte-di",
-   "etichetta": "è una fase eventuale della"
-  },
-  {
-   "da": "mandato-esplorativo",
-   "a": "presidente-della-repubblica",
-   "tipo": "collegato",
-   "etichetta": "è affidato dal"
-  },
-  {
-   "da": "formazione-del-governo",
-   "a": "rapporto-di-fiducia",
-   "tipo": "evolve-in",
-   "etichetta": "si chiude con il"
-  },
-  {
-   "da": "sottosegretari-di-stato",
-   "a": "ministri",
-   "tipo": "collegato",
-   "etichetta": "coadiuvano i"
-  },
-  {
-   "da": "viceministri",
-   "a": "sottosegretari-di-stato",
-   "tipo": "evolve-in",
-   "etichetta": "sono scelti tra i"
-  },
-  {
-   "da": "viceministri",
-   "a": "consiglio-dei-ministri",
-   "tipo": "collegato",
-   "etichetta": "possono assistere senza voto al"
-  },
-  {
-   "da": "comitati-interministeriali",
-   "a": "consiglio-dei-ministri",
-   "tipo": "collegato",
-   "etichetta": "preparano il lavoro del"
-  },
-  {
-   "da": "comitati-interministeriali",
-   "a": "consiglio-supremo-di-difesa",
-   "tipo": "esempio-di",
-   "etichetta": "comprendono il"
-  },
-  {
-   "da": "consiglio-supremo-di-difesa",
-   "a": "presidente-della-repubblica",
-   "tipo": "collegato",
-   "etichetta": "è presieduto dal"
-  },
-  {
-   "da": "presidenza-del-consiglio",
-   "a": "presidente-del-consiglio",
-   "tipo": "collegato",
-   "etichetta": "sostiene il"
-  },
-  {
-   "da": "presidenza-del-consiglio",
-   "a": "governo",
-   "tipo": "parte-di",
-   "etichetta": "è la struttura di supporto del"
-  },
-  {
-   "da": "alta-amministrazione",
-   "a": "consiglio-dei-ministri",
-   "tipo": "collegato",
-   "etichetta": "è deliberata dal"
-  },
-  {
-   "da": "alta-amministrazione",
-   "a": "indirizzo-politico",
-   "tipo": "collegato",
-   "etichetta": "sta al confine con l'"
-  },
-  {
-   "da": "presidente-del-consiglio",
-   "a": "indirizzo-politico",
-   "tipo": "collegato",
-   "etichetta": "mantiene l'unità dell'"
-  },
-  {
-   "da": "separazione-politica-amministrazione",
-   "a": "pubblica-amministrazione",
-   "tipo": "parte-di",
-   "etichetta": "organizza la"
-  },
-  {
-   "da": "separazione-politica-amministrazione",
-   "a": "buon-andamento-e-imparzialita",
-   "tipo": "esempio-di",
-   "etichetta": "attua"
-  },
-  {
-   "da": "principio-di-legalita",
-   "a": "stato-di-diritto",
-   "tipo": "parte-di",
-   "etichetta": "caratterizza lo"
-  },
-  {
-   "da": "presidente-del-consiglio",
-   "a": "governo",
-   "tipo": "parte-di",
-   "etichetta": "è componente del"
-  },
-  {
-   "da": "informazione-per-la-sicurezza",
-   "a": "presidente-del-consiglio",
-   "tipo": "collegato",
-   "etichetta": "è diretta dal"
-  }
- ],
+    {
+      "da": "consiglio-dei-ministri",
+      "a": "governo",
+      "tipo": "parte-di",
+      "etichetta": "è un organo del"
+    },
+    {
+      "da": "governo",
+      "a": "organo-complesso",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "presidente-del-consiglio",
+      "a": "consiglio-dei-ministri",
+      "tipo": "parte-di",
+      "etichetta": "è componente del"
+    },
+    {
+      "da": "ministri",
+      "a": "consiglio-dei-ministri",
+      "tipo": "parte-di",
+      "etichetta": "compongono il"
+    },
+    {
+      "da": "ministri-senza-portafoglio",
+      "a": "ministri",
+      "tipo": "parte-di",
+      "etichetta": "sono una specie di"
+    },
+    {
+      "da": "ministri-senza-portafoglio",
+      "a": "presidenza-del-consiglio",
+      "tipo": "collegato",
+      "etichetta": "guidano dipartimenti della"
+    },
+    {
+      "da": "consiglio-di-gabinetto",
+      "a": "presidente-del-consiglio",
+      "tipo": "collegato",
+      "etichetta": "coadiuva il"
+    },
+    {
+      "da": "consiglio-di-gabinetto",
+      "a": "consiglio-dei-ministri",
+      "tipo": "contrasta",
+      "etichetta": "rischia di svuotare il"
+    },
+    {
+      "da": "governo",
+      "a": "pubblica-amministrazione",
+      "tipo": "collegato",
+      "etichetta": "è al vertice della"
+    },
+    {
+      "da": "buon-andamento-e-imparzialita",
+      "a": "pubblica-amministrazione",
+      "tipo": "influenza",
+      "etichetta": "guidano l'organizzazione della"
+    },
+    {
+      "da": "principio-di-legalita",
+      "a": "pubblica-amministrazione",
+      "tipo": "influenza",
+      "etichetta": "vincola l'azione della"
+    },
+    {
+      "da": "spoil-system",
+      "a": "buon-andamento-e-imparzialita",
+      "tipo": "contrasta",
+      "etichetta": "è limitato dal principio di"
+    },
+    {
+      "da": "spoil-system",
+      "a": "separazione-politica-amministrazione",
+      "tipo": "contrasta",
+      "etichetta": "è limitato dalla"
+    },
+    {
+      "da": "formazione-del-governo",
+      "a": "governo",
+      "tipo": "crea",
+      "etichetta": "dà vita al"
+    },
+    {
+      "da": "presidente-della-repubblica",
+      "a": "formazione-del-governo",
+      "tipo": "influenza",
+      "etichetta": "incide sulla"
+    },
+    {
+      "da": "convenzioni-costituzionali",
+      "a": "formazione-del-governo",
+      "tipo": "influenza",
+      "etichetta": "regolano la"
+    },
+    {
+      "da": "mandato-esplorativo",
+      "a": "formazione-del-governo",
+      "tipo": "parte-di",
+      "etichetta": "è una fase eventuale della"
+    },
+    {
+      "da": "presidente-della-repubblica",
+      "a": "mandato-esplorativo",
+      "tipo": "crea",
+      "etichetta": "affida il"
+    },
+    {
+      "da": "formazione-del-governo",
+      "a": "rapporto-di-fiducia",
+      "tipo": "evolve-in",
+      "etichetta": "si conclude con il"
+    },
+    {
+      "da": "sottosegretari-di-stato",
+      "a": "ministri",
+      "tipo": "collegato",
+      "etichetta": "coadiuvano i"
+    },
+    {
+      "da": "viceministri",
+      "a": "sottosegretari-di-stato",
+      "tipo": "parte-di",
+      "etichetta": "sono una specie di"
+    },
+    {
+      "da": "viceministri",
+      "a": "consiglio-dei-ministri",
+      "tipo": "collegato",
+      "etichetta": "possono assistere senza voto al"
+    },
+    {
+      "da": "comitati-interministeriali",
+      "a": "consiglio-dei-ministri",
+      "tipo": "collegato",
+      "etichetta": "preparano il lavoro del"
+    },
+    {
+      "da": "consiglio-supremo-di-difesa",
+      "a": "comitati-interministeriali",
+      "tipo": "esempio-di",
+      "etichetta": "è uno dei"
+    },
+    {
+      "da": "consiglio-supremo-di-difesa",
+      "a": "presidente-della-repubblica",
+      "tipo": "collegato",
+      "etichetta": "è presieduto dal"
+    },
+    {
+      "da": "presidenza-del-consiglio",
+      "a": "presidente-del-consiglio",
+      "tipo": "collegato",
+      "etichetta": "è l'apparato di supporto del"
+    },
+    {
+      "da": "presidenza-del-consiglio",
+      "a": "governo",
+      "tipo": "collegato",
+      "etichetta": "è struttura di supporto al"
+    },
+    {
+      "da": "consiglio-dei-ministri",
+      "a": "alta-amministrazione",
+      "tipo": "crea",
+      "etichetta": "delibera gli atti di"
+    },
+    {
+      "da": "alta-amministrazione",
+      "a": "indirizzo-politico",
+      "tipo": "collegato",
+      "etichetta": "sta al confine con l'"
+    },
+    {
+      "da": "presidente-del-consiglio",
+      "a": "indirizzo-politico",
+      "tipo": "influenza",
+      "etichetta": "mantiene l'unità dell'"
+    },
+    {
+      "da": "separazione-politica-amministrazione",
+      "a": "pubblica-amministrazione",
+      "tipo": "influenza",
+      "etichetta": "orienta l'organizzazione della"
+    },
+    {
+      "da": "principio-di-legalita",
+      "a": "stato-di-diritto",
+      "tipo": "parte-di",
+      "etichetta": "caratterizza lo"
+    },
+    {
+      "da": "presidente-del-consiglio",
+      "a": "governo",
+      "tipo": "parte-di",
+      "etichetta": "è componente del"
+    },
+    {
+      "da": "informazione-per-la-sicurezza",
+      "a": "presidente-del-consiglio",
+      "tipo": "collegato",
+      "etichetta": "fa capo al"
+    },
+    {
+      "da": "vicepresidente-del-consiglio",
+      "a": "ministri",
+      "tipo": "parte-di",
+      "etichetta": "è uno dei"
+    },
+    {
+      "da": "vicepresidente-del-consiglio",
+      "a": "presidente-del-consiglio",
+      "tipo": "collegato",
+      "etichetta": "fa le veci del"
+    },
+    {
+      "da": "concorso-pubblico",
+      "a": "accesso-ai-pubblici-uffici",
+      "tipo": "collegato",
+      "etichetta": "si integra con l'"
+    },
+    {
+      "da": "consultazioni",
+      "a": "formazione-del-governo",
+      "tipo": "parte-di",
+      "etichetta": "sono la prima fase della"
+    },
+    {
+      "da": "giuramento-cariche-pubbliche",
+      "a": "formazione-del-governo",
+      "tipo": "parte-di",
+      "etichetta": "precede la fiducia nella"
+    },
+    {
+      "da": "presidente-del-consiglio",
+      "a": "ministri",
+      "tipo": "influenza",
+      "etichetta": "dirige e coordina i"
+    },
+    {
+      "da": "consiglio-dei-ministri",
+      "a": "indirizzo-politico",
+      "tipo": "crea",
+      "etichetta": "determina l'"
+    },
+    {
+      "da": "sottosegretari-di-stato",
+      "a": "governo",
+      "tipo": "contrasta",
+      "etichetta": "non fanno parte del"
+    },
+    {
+      "da": "separazione-politica-amministrazione",
+      "a": "buon-andamento-e-imparzialita",
+      "tipo": "influenza",
+      "etichetta": "tutela l'imparzialità e il"
+    }
+  ],
  "eventi": [
   {
    "id": "ev-consiglio-di-gabinetto-1983",
@@ -933,113 +975,308 @@
   }
  ],
  "mappa": {
-  "testo": "Il Governo",
-  "concetto": "governo",
-  "figli": [
-   {
-    "testo": "Struttura (art. 92)",
+    "testo": "Il Governo",
+    "nota": "struttura, amministrazione e formazione",
+    "concetto": "governo",
     "figli": [
-     {
-      "testo": "Presidente del Consiglio",
-      "concetto": "presidente-del-consiglio",
-      "nota": "primus inter pares"
-     },
-     {
-      "testo": "Ministri",
-      "concetto": "ministri"
-     },
-     {
-      "testo": "Consiglio dei ministri",
-      "concetto": "consiglio-dei-ministri"
-     },
-     {
-      "testo": "Senza portafoglio",
-      "concetto": "ministri-senza-portafoglio"
-     },
-     {
-      "testo": "Consiglio di gabinetto",
-      "concetto": "consiglio-di-gabinetto",
-      "nota": "art. 6 l. 400"
-     },
-     {
-      "testo": "Sottosegretari",
-      "concetto": "sottosegretari-di-stato"
-     },
-     {
-      "testo": "Viceministri",
-      "concetto": "viceministri",
-      "nota": "l. 81/2001"
-     }
+      {
+        "testo": "Organo complesso (art. 92)",
+        "nota": "Presidente e ministri, che insieme formano il Consiglio dei ministri",
+        "concetto": "organo-complesso",
+        "figli": [
+          {
+            "testo": "Presidente del Consiglio",
+            "nota": "dirige la politica generale; primus inter pares (art. 95)",
+            "concetto": "presidente-del-consiglio"
+          },
+          {
+            "testo": "Ministri",
+            "nota": "a capo dei ministeri; responsabili collegialmente e individualmente",
+            "concetto": "ministri"
+          },
+          {
+            "testo": "Consiglio dei ministri",
+            "nota": "organo collegiale che determina la politica del Governo",
+            "concetto": "consiglio-dei-ministri"
+          },
+          {
+            "testo": "Figure non previste dall'art. 92",
+            "nota": "nate nella prassi, ora nella l. 400/1988",
+            "figli": [
+              {
+                "testo": "Vicepresidente del Consiglio",
+                "nota": "ministro con funzione vicaria (art. 8 l. 400/1988)",
+                "concetto": "vicepresidente-del-consiglio"
+              },
+              {
+                "testo": "Ministri senza portafoglio",
+                "nota": "guidano dipartimenti della Presidenza; votano in Consiglio",
+                "concetto": "ministri-senza-portafoglio"
+              },
+              {
+                "testo": "Consiglio di gabinetto",
+                "nota": "comitato di ministri (art. 6 l. 400/1988): solo sede preparatoria",
+                "concetto": "consiglio-di-gabinetto"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Presidenza del Consiglio",
+        "nota": "apparato di supporto (d.lgs. 303/1999), non un quarto organo",
+        "concetto": "presidenza-del-consiglio"
+      },
+      {
+        "testo": "Fuori dal Consiglio dei ministri",
+        "nota": "non fanno parte del Governo né votano in Consiglio",
+        "figli": [
+          {
+            "testo": "Sottosegretari",
+            "nota": "nominati con DPR; solo le attribuzioni delegate dal ministro",
+            "concetto": "sottosegretari-di-stato"
+          },
+          {
+            "testo": "Viceministri",
+            "nota": "sottosegretari con deleghe ampie, al massimo dieci (l. 81/2001)",
+            "concetto": "viceministri"
+          },
+          {
+            "testo": "Commissari straordinari",
+            "nota": "solo attività amministrativa, entro il mandato ricevuto"
+          }
+        ]
+      },
+      {
+        "testo": "Pubblica amministrazione",
+        "nota": "uffici di Stato ed enti con funzioni sostanzialmente amministrative",
+        "concetto": "pubblica-amministrazione",
+        "figli": [
+          {
+            "testo": "Tre tipi di attività",
+            "figli": [
+              {
+                "testo": "Attiva",
+                "nota": "realizza i fini che l'amministrazione persegue"
+              },
+              {
+                "testo": "Consultiva",
+                "nota": "pareri facoltativi, obbligatori o vincolanti",
+                "concetto": "parere"
+              },
+              {
+                "testo": "Di controllo",
+                "nota": "di legittimità (regole) o di merito (buona amministrazione)"
+              }
+            ]
+          },
+          {
+            "testo": "Autarchia degli enti",
+            "nota": "gli atti degli enti hanno la forza di quelli statali",
+            "concetto": "autarchia"
+          },
+          {
+            "testo": "Principi costituzionali",
+            "nota": "artt. 95, 97 e 98 Cost.",
+            "figli": [
+              {
+                "testo": "Riserva di legge sull'organizzazione",
+                "nota": "uffici, ministeri e Presidenza ordinati con legge (artt. 95 e 97)"
+              },
+              {
+                "testo": "Legalità",
+                "nota": "formale (nei limiti della legge) e sostanziale (conforme a essa)",
+                "concetto": "principio-di-legalita"
+              },
+              {
+                "testo": "Buon andamento e imparzialità",
+                "nota": "art. 97; impiegati al servizio esclusivo della Nazione (art. 98)",
+                "concetto": "buon-andamento-e-imparzialita"
+              },
+              {
+                "testo": "Equilibrio dei bilanci",
+                "nota": "dal 2012 nel primo comma dell'art. 97",
+                "concetto": "equilibrio-di-bilancio"
+              },
+              {
+                "testo": "Democraticità",
+                "nota": "controllo dei rappresentanti; autonomie e decentramento (art. 5)"
+              },
+              {
+                "testo": "Concorso pubblico",
+                "nota": "via ordinaria d'accesso agli impieghi (art. 97), con l'art. 51",
+                "concetto": "concorso-pubblico"
+              }
+            ]
+          },
+          {
+            "testo": "Spoil system",
+            "nota": "limitato agli incarichi di diretta collaborazione (sent. 103–104/2007)",
+            "concetto": "spoil-system"
+          },
+          {
+            "testo": "Responsabilità e tutela",
+            "figli": [
+              {
+                "testo": "Responsabilità dei dipendenti",
+                "nota": "diretta: penale, civile e amministrativa (art. 28)"
+              },
+              {
+                "testo": "Tutela contro gli atti",
+                "nota": "sempre ammessa per diritti e interessi legittimi (art. 113)",
+                "concetto": "tutela-giurisdizionale"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Formazione del Governo",
+        "nota": "procedimento che porta alla nomina; art. 92, c. 2",
+        "concetto": "formazione-del-governo",
+        "figli": [
+          {
+            "testo": "Regole non scritte",
+            "nota": "convenzioni mutevoli, entro la forma di governo parlamentare",
+            "concetto": "convenzioni-costituzionali"
+          },
+          {
+            "testo": "Ruolo del Capo dello Stato",
+            "nota": "nomina il Governo più probabile a ottenere la fiducia",
+            "concetto": "presidente-della-repubblica",
+            "figli": [
+              {
+                "testo": "Funzionamento fisiologico",
+                "nota": "margine ristretto sul Presidente, nessuno sui ministri"
+              },
+              {
+                "testo": "Sistemi maggioritari",
+                "nota": "incarico al leader vincente (dal 1993; l. 270/2005)"
+              },
+              {
+                "testo": "Crisi di sistema",
+                "nota": "ruolo più attivo: formula, programma, termini all'incaricato"
+              }
+            ]
+          },
+          {
+            "testo": "Tappe",
+            "figli": [
+              {
+                "testo": "Consultazioni",
+                "nota": "gruppi, Presidenti delle Camere, ex Capi dello Stato",
+                "concetto": "consultazioni"
+              },
+              {
+                "testo": "Mandato esplorativo",
+                "nota": "nei casi difficili; diverso dal preincarico",
+                "concetto": "mandato-esplorativo"
+              },
+              {
+                "testo": "Incarico con riserva",
+                "nota": "orale; l'incaricato verifica maggioranza, programma e lista"
+              },
+              {
+                "testo": "Scioglimento della riserva",
+                "nota": "presenta la lista dei ministri; se fallisce, rinuncia"
+              },
+              {
+                "testo": "Nomina con DPR",
+                "nota": "Presidente del Consiglio e, su sua proposta, i ministri"
+              },
+              {
+                "testo": "Giuramento",
+                "nota": "nelle mani del Presidente della Repubblica (art. 93)",
+                "concetto": "giuramento-cariche-pubbliche"
+              },
+              {
+                "testo": "Fiducia entro 10 giorni",
+                "nota": "presentazione alle Camere con il programma (art. 94)",
+                "concetto": "rapporto-di-fiducia"
+              }
+            ]
+          },
+          {
+            "testo": "Programma",
+            "nota": "implicito; con la fiducia diventa l'indirizzo politico dello Stato"
+          }
+        ]
+      },
+      {
+        "testo": "Funzioni e direzione politica",
+        "figli": [
+          {
+            "testo": "Direzione politica (art. 95)",
+            "nota": "il Consiglio determina, il Presidente dirige e coordina",
+            "figli": [
+              {
+                "testo": "Indirizzo politico",
+                "nota": "fini dell'azione statale, da realizzare con il programma",
+                "concetto": "indirizzo-politico"
+              },
+              {
+                "testo": "Primus inter pares",
+                "nota": "non revoca i ministri; può sospendere un atto ministeriale"
+              },
+              {
+                "testo": "Responsabilità dei ministri",
+                "nota": "collegiale per gli atti del Consiglio, individuale per il dicastero"
+              }
+            ]
+          },
+          {
+            "testo": "Duplice veste dei ministri",
+            "nota": "organi burocratici del dicastero e organi di governo"
+          },
+          {
+            "testo": "Alta amministrazione",
+            "nota": "nomine ai vertici, trattati, rapporti con le confessioni",
+            "concetto": "alta-amministrazione"
+          },
+          {
+            "testo": "Separazione politica e amministrazione",
+            "nota": "d.lgs. 165/2001: indirizzo ai politici, gestione ai dirigenti",
+            "concetto": "separazione-politica-amministrazione"
+          },
+          {
+            "testo": "Comitati interministeriali",
+            "nota": "preparano il lavoro del Consiglio; es. CIPESS, CISR",
+            "concetto": "comitati-interministeriali",
+            "figli": [
+              {
+                "testo": "Consiglio supremo di difesa",
+                "nota": "presieduto dal Presidente della Repubblica (art. 87)",
+                "concetto": "consiglio-supremo-di-difesa"
+              },
+              {
+                "testo": "Comitati di ministri",
+                "nota": "istituiti con decreto del Presidente del Consiglio (art. 5 l. 400/1988)"
+              }
+            ]
+          },
+          {
+            "testo": "Guerra e sicurezza",
+            "figli": [
+              {
+                "testo": "Guerra e missioni",
+                "nota": "deliberano le Camere (art. 78); missioni: l. 145/2016"
+              },
+              {
+                "testo": "Informazione per la sicurezza",
+                "nota": "l. 124/2007: fa capo al Presidente del Consiglio; controllo COPASIR",
+                "concetto": "informazione-per-la-sicurezza"
+              },
+              {
+                "testo": "Segreto di Stato",
+                "nota": "non può coprire fatti eversivi dell'ordine costituzionale",
+                "concetto": "segreto-di-stato"
+              }
+            ]
+          }
+        ]
+      }
     ]
-   },
-   {
-    "testo": "Pubblica amministrazione",
-    "concetto": "pubblica-amministrazione",
-    "figli": [
-     {
-      "testo": "Legalità",
-      "concetto": "principio-di-legalita"
-     },
-     {
-      "testo": "Buon andamento e imparzialità",
-      "concetto": "buon-andamento-e-imparzialita",
-      "nota": "artt. 97–98"
-     },
-     {
-      "testo": "Spoil system",
-      "concetto": "spoil-system",
-      "nota": "sent. 103–104/2007"
-     }
-    ]
-   },
-   {
-    "testo": "Formazione",
-    "concetto": "formazione-del-governo",
-    "figli": [
-     {
-      "testo": "Consultazioni"
-     },
-     {
-      "testo": "Mandato esplorativo",
-      "concetto": "mandato-esplorativo"
-     },
-     {
-      "testo": "Incarico con riserva"
-     },
-     {
-      "testo": "Nomina e giuramento",
-      "nota": "art. 93"
-     },
-     {
-      "testo": "Fiducia entro 10 giorni",
-      "concetto": "rapporto-di-fiducia"
-     }
-    ]
-   },
-   {
-    "testo": "Funzioni",
-    "figli": [
-     {
-      "testo": "Comitati interministeriali",
-      "concetto": "comitati-interministeriali"
-     },
-     {
-      "testo": "Alta amministrazione",
-      "concetto": "alta-amministrazione"
-     },
-     {
-      "testo": "Direzione politica",
-      "concetto": "presidente-del-consiglio",
-      "nota": "art. 95"
-     },
-     {
-      "testo": "Politica e gestione",
-      "concetto": "separazione-politica-amministrazione"
-     }
-    ]
-   }
-  ]
- },
+  },
  "domande": [
   {
    "id": "u14-q001",

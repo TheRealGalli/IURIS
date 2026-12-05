@@ -391,193 +391,217 @@
   }
  ],
  "relazioni": [
-  {
-   "da": "corpo-elettorale-regionale",
-   "a": "consiglio-regionale",
-   "tipo": "crea",
-   "etichetta": "elegge il"
-  },
-  {
-   "da": "corpo-elettorale-regionale",
-   "a": "referendum-regionale",
-   "tipo": "collegato",
-   "etichetta": "vota nel"
-  },
-  {
-   "da": "referendum-regionale",
-   "a": "referendum-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "sullo statuto ricalca il"
-  },
-  {
-   "da": "consiglio-regionale",
-   "a": "legge-regionale",
-   "tipo": "crea",
-   "etichetta": "approva la"
-  },
-  {
-   "da": "consiglio-regionale",
-   "a": "statuto-regionale",
-   "tipo": "crea",
-   "etichetta": "approva lo"
-  },
-  {
-   "da": "consiglio-regionale",
-   "a": "presidente-della-giunta",
-   "tipo": "contrasta",
-   "etichetta": "può sfiduciare il"
-  },
-  {
-   "da": "legge-elettorale-regionale",
-   "a": "consiglio-regionale",
-   "tipo": "collegato",
-   "etichetta": "regola l'elezione del"
-  },
-  {
-   "da": "legge-elettorale-regionale",
-   "a": "premio-di-maggioranza",
-   "tipo": "collegato",
-   "etichetta": "combina il proporzionale con il"
-  },
-  {
-   "da": "insindacabilita-dei-consiglieri-regionali",
-   "a": "insindacabilita-parlamentare",
-   "tipo": "collegato",
-   "etichetta": "ricalca l'"
-  },
-  {
-   "da": "insindacabilita-dei-consiglieri-regionali",
-   "a": "immunita-parlamentari",
-   "tipo": "contrasta",
-   "etichetta": "non comprende le"
-  },
-  {
-   "da": "consiglio-regionale",
-   "a": "divieto-di-mandato-imperativo",
-   "tipo": "collegato",
-   "etichetta": "è composto da consiglieri soggetti al"
-  },
-  {
-   "da": "giunta-regionale",
-   "a": "presidente-della-giunta",
-   "tipo": "collegato",
-   "etichetta": "è guidata dal"
-  },
-  {
-   "da": "presidente-della-giunta",
-   "a": "giunta-regionale",
-   "tipo": "crea",
-   "etichetta": "nomina e revoca gli assessori della"
-  },
-  {
-   "da": "presidente-della-giunta",
-   "a": "giudizio-in-via-principale",
-   "tipo": "collegato",
-   "etichetta": "promuove il"
-  },
-  {
-   "da": "presidente-della-giunta",
-   "a": "mozione-di-sfiducia",
-   "tipo": "collegato",
-   "etichetta": "può cadere per una"
-  },
-  {
-   "da": "forma-di-governo-regionale",
-   "a": "forma-di-governo",
-   "tipo": "esempio-di",
-   "etichetta": "è una"
-  },
-  {
-   "da": "forma-di-governo-regionale",
-   "a": "simul-stabunt-simul-cadent",
-   "tipo": "collegato",
-   "etichetta": "si fonda sul principio"
-  },
-  {
-   "da": "forma-di-governo-regionale",
-   "a": "statuto-regionale",
-   "tipo": "collegato",
-   "etichetta": "è determinata dallo"
-  },
-  {
-   "da": "forma-di-governo-regionale",
-   "a": "governo-parlamentare",
-   "tipo": "evolve-in",
-   "etichetta": "nasce come variante del"
-  },
-  {
-   "da": "simul-stabunt-simul-cadent",
-   "a": "consiglio-regionale",
-   "tipo": "collegato",
-   "etichetta": "lega la durata del"
-  },
-  {
-   "da": "regionalismo-cooperativo",
-   "a": "leale-collaborazione",
-   "tipo": "collegato",
-   "etichetta": "si regge sulla"
-  },
-  {
-   "da": "regionalismo-cooperativo",
-   "a": "stato-regionale",
-   "tipo": "collegato",
-   "etichetta": "orienta i rapporti nello"
-  },
-  {
-   "da": "sistema-delle-conferenze",
-   "a": "leale-collaborazione",
-   "tipo": "esempio-di",
-   "etichetta": "è la sede della"
-  },
-  {
-   "da": "sistema-delle-conferenze",
-   "a": "regionalismo-cooperativo",
-   "tipo": "esempio-di",
-   "etichetta": "è lo strumento del"
-  },
-  {
-   "da": "funzione-di-indirizzo-e-coordinamento",
-   "a": "regioni",
-   "tipo": "contrasta",
-   "etichetta": "limitava l'autonomia delle"
-  },
-  {
-   "da": "rappresentante-dello-stato",
-   "a": "leale-collaborazione",
-   "tipo": "collegato",
-   "etichetta": "assicura la"
-  },
-  {
-   "da": "rappresentante-dello-stato",
-   "a": "riforma-del-titolo-v",
-   "tipo": "collegato",
-   "etichetta": "sostituisce il Commissario soppresso dalla"
-  },
-  {
-   "da": "leale-collaborazione",
-   "a": "unita-e-indivisibilita-della-repubblica",
-   "tipo": "collegato",
-   "etichetta": "non supera la derivazione dalla"
-  },
-  {
-   "da": "regioni",
-   "a": "parlamento-in-seduta-comune",
-   "tipo": "collegato",
-   "etichetta": "integrano con i delegati il"
-  },
-  {
-   "da": "consiglio-regionale",
-   "a": "referendum-abrogativo",
-   "tipo": "collegato",
-   "etichetta": "in cinque può chiedere il"
-  },
-  {
-   "da": "commissione-per-le-questioni-regionali",
-   "a": "sistema-delle-conferenze",
-   "tipo": "collegato",
-   "etichetta": "raccordo parlamentare accanto al"
-  }
- ],
+    {
+      "da": "corpo-elettorale-regionale",
+      "a": "consiglio-regionale",
+      "tipo": "crea",
+      "etichetta": "elegge il"
+    },
+    {
+      "da": "corpo-elettorale-regionale",
+      "a": "referendum-regionale",
+      "tipo": "collegato",
+      "etichetta": "vota nel"
+    },
+    {
+      "da": "referendum-regionale",
+      "a": "referendum-costituzionale",
+      "tipo": "collegato",
+      "etichetta": "sullo statuto ricalca il"
+    },
+    {
+      "da": "consiglio-regionale",
+      "a": "legge-regionale",
+      "tipo": "crea",
+      "etichetta": "approva la"
+    },
+    {
+      "da": "consiglio-regionale",
+      "a": "statuto-regionale",
+      "tipo": "crea",
+      "etichetta": "approva lo"
+    },
+    {
+      "da": "consiglio-regionale",
+      "a": "presidente-della-giunta",
+      "tipo": "contrasta",
+      "etichetta": "può sfiduciare il"
+    },
+    {
+      "da": "legge-elettorale-regionale",
+      "a": "consiglio-regionale",
+      "tipo": "collegato",
+      "etichetta": "regola l'elezione del"
+    },
+    {
+      "da": "legge-elettorale-regionale",
+      "a": "premio-di-maggioranza",
+      "tipo": "collegato",
+      "etichetta": "combina il proporzionale con il"
+    },
+    {
+      "da": "legge-statutaria",
+      "a": "forma-di-governo-regionale",
+      "tipo": "crea",
+      "etichetta": "disciplina, nelle speciali, la"
+    },
+    {
+      "da": "insindacabilita-dei-consiglieri-regionali",
+      "a": "insindacabilita-parlamentare",
+      "tipo": "collegato",
+      "etichetta": "ricalca l'"
+    },
+    {
+      "da": "insindacabilita-dei-consiglieri-regionali",
+      "a": "immunita-parlamentari",
+      "tipo": "contrasta",
+      "etichetta": "non comprende le"
+    },
+    {
+      "da": "consiglio-regionale",
+      "a": "divieto-di-mandato-imperativo",
+      "tipo": "collegato",
+      "etichetta": "ha consiglieri soggetti al"
+    },
+    {
+      "da": "presidente-della-giunta",
+      "a": "giunta-regionale",
+      "tipo": "crea",
+      "etichetta": "nomina gli assessori della"
+    },
+    {
+      "da": "presidente-della-giunta",
+      "a": "giudizio-in-via-principale",
+      "tipo": "collegato",
+      "etichetta": "promuove il"
+    },
+    {
+      "da": "presidente-della-giunta",
+      "a": "conflitto-tra-stato-e-regioni",
+      "tipo": "collegato",
+      "etichetta": "solleva il"
+    },
+    {
+      "da": "presidente-della-giunta",
+      "a": "mozione-di-sfiducia",
+      "tipo": "collegato",
+      "etichetta": "può cadere per una"
+    },
+    {
+      "da": "forma-di-governo-regionale",
+      "a": "forma-di-governo",
+      "tipo": "esempio-di",
+      "etichetta": "è una"
+    },
+    {
+      "da": "forma-di-governo-regionale",
+      "a": "simul-stabunt-simul-cadent",
+      "tipo": "collegato",
+      "etichetta": "si fonda sul principio"
+    },
+    {
+      "da": "forma-di-governo-regionale",
+      "a": "statuto-regionale",
+      "tipo": "collegato",
+      "etichetta": "è determinata dallo"
+    },
+    {
+      "da": "forma-di-governo-regionale",
+      "a": "governo-parlamentare",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "forma-di-governo-regionale",
+      "a": "governo-presidenziale",
+      "tipo": "contrasta",
+      "etichetta": "non ha la separazione rigida del"
+    },
+    {
+      "da": "simul-stabunt-simul-cadent",
+      "a": "consiglio-regionale",
+      "tipo": "collegato",
+      "etichetta": "lega la durata del"
+    },
+    {
+      "da": "simul-stabunt-simul-cadent",
+      "a": "presidente-della-giunta",
+      "tipo": "collegato",
+      "etichetta": "lega le sorti del"
+    },
+    {
+      "da": "regionalismo-cooperativo",
+      "a": "leale-collaborazione",
+      "tipo": "collegato",
+      "etichetta": "si regge sulla"
+    },
+    {
+      "da": "regionalismo-cooperativo",
+      "a": "stato-regionale",
+      "tipo": "collegato",
+      "etichetta": "orienta i rapporti nello"
+    },
+    {
+      "da": "sistema-delle-conferenze",
+      "a": "leale-collaborazione",
+      "tipo": "esempio-di",
+      "etichetta": "è la sede della"
+    },
+    {
+      "da": "sistema-delle-conferenze",
+      "a": "regionalismo-cooperativo",
+      "tipo": "esempio-di",
+      "etichetta": "è lo strumento del"
+    },
+    {
+      "da": "sistema-delle-conferenze",
+      "a": "camera-delle-regioni",
+      "tipo": "collegato",
+      "etichetta": "supplisce alla mancanza della"
+    },
+    {
+      "da": "funzione-di-indirizzo-e-coordinamento",
+      "a": "regioni",
+      "tipo": "contrasta",
+      "etichetta": "limitava l'autonomia delle"
+    },
+    {
+      "da": "rappresentante-dello-stato",
+      "a": "leale-collaborazione",
+      "tipo": "collegato",
+      "etichetta": "assicura la"
+    },
+    {
+      "da": "rappresentante-dello-stato",
+      "a": "riforma-del-titolo-v",
+      "tipo": "collegato",
+      "etichetta": "è stato introdotto dopo la"
+    },
+    {
+      "da": "leale-collaborazione",
+      "a": "unita-e-indivisibilita-della-repubblica",
+      "tipo": "collegato",
+      "etichetta": "è ricavata dall'art. 5 sull'"
+    },
+    {
+      "da": "potere-sostitutivo",
+      "a": "leale-collaborazione",
+      "tipo": "collegato",
+      "etichetta": "va esercitato nel rispetto della"
+    },
+    {
+      "da": "regioni",
+      "a": "parlamento-in-seduta-comune",
+      "tipo": "collegato",
+      "etichetta": "integrano con i delegati il"
+    },
+    {
+      "da": "consiglio-regionale",
+      "a": "referendum-abrogativo",
+      "tipo": "collegato",
+      "etichetta": "con altri 4 può chiedere il"
+    }
+  ],
  "eventi": [
   {
    "id": "ev-legge-108-1968",
@@ -737,114 +761,314 @@
   }
  ],
  "mappa": {
-  "testo": "Organizzazione delle Regioni e raccordi con lo Stato",
-  "figli": [
-   {
-    "testo": "Corpo elettorale",
-    "concetto": "corpo-elettorale-regionale",
+    "testo": "Organizzazione delle Regioni e raccordi con lo Stato",
     "figli": [
-     {
-      "testo": "Elezioni",
-      "concetto": "legge-elettorale-regionale",
-      "nota": "sistema misto, principi statali"
-     },
-     {
-      "testo": "Referendum",
-      "concetto": "referendum-regionale",
-      "nota": "abrogativo, statutario, art. 132"
-     }
+      {
+        "testo": "Corpo elettorale regionale",
+        "nota": "iscritti nelle liste dei Comuni: sovranità esercitata su base locale",
+        "concetto": "corpo-elettorale-regionale",
+        "figli": [
+          {
+            "testo": "Referendum regionale",
+            "nota": "abrogativo di leggi e atti regionali; statutario",
+            "concetto": "referendum-regionale"
+          },
+          {
+            "testo": "Variazioni territoriali",
+            "nota": "referendum dell'art. 132 sulle popolazioni interessate",
+            "concetto": "variazioni-territoriali-regionali"
+          }
+        ]
+      },
+      {
+        "testo": "Consiglio regionale",
+        "nota": "massimo organo deliberativo-rappresentativo; dura 5 anni",
+        "concetto": "consiglio-regionale",
+        "figli": [
+          {
+            "testo": "Elezione (art. 122)",
+            "nota": "legge regionale nei principi statali (l. 165/2004)",
+            "figli": [
+              {
+                "testo": "Legge elettorale regionale",
+                "nota": "sistema misto: maggioranze stabili e voce alle minoranze",
+                "concetto": "legge-elettorale-regionale",
+                "figli": [
+                  {
+                    "testo": "Premio di maggioranza",
+                    "nota": "alle liste collegate al Presidente più votato",
+                    "concetto": "premio-di-maggioranza"
+                  }
+                ]
+              },
+              {
+                "testo": "Legge statutaria (Regioni speciali)",
+                "nota": "nelle speciali regola sistema elettorale e forma di governo",
+                "concetto": "legge-statutaria"
+              },
+              {
+                "testo": "Ineleggibilità",
+                "nota": "casi fissati dalla legge regionale",
+                "concetto": "ineleggibilita"
+              },
+              {
+                "testo": "Incompatibilità",
+                "nota": "costituzionali: CSM, Parlamento, altra Regione, Corte",
+                "concetto": "incompatibilita"
+              }
+            ]
+          },
+          {
+            "testo": "Prorogatio",
+            "nota": "rimessa agli statuti come forma di governo (sent. 196/2003)",
+            "concetto": "prorogatio"
+          },
+          {
+            "testo": "Funzioni",
+            "nota": "bilancio, proposte di legge alle Camere, regolamento interno",
+            "figli": [
+              {
+                "testo": "Legge regionale",
+                "nota": "il Consiglio esercita la potestà legislativa",
+                "concetto": "legge-regionale"
+              },
+              {
+                "testo": "Statuto ordinario",
+                "nota": "approvato dal Consiglio con legge rinforzata (art. 123)",
+                "concetto": "statuto-regionale"
+              }
+            ]
+          },
+          {
+            "testo": "Status dei consiglieri",
+            "nota": "garanzie simili ma non uguali a quelle dei parlamentari",
+            "figli": [
+              {
+                "testo": "Insindacabilità",
+                "nota": "art. 122 c. IV: opinioni e voti; niente immunità dell'art. 68",
+                "concetto": "insindacabilita-dei-consiglieri-regionali"
+              },
+              {
+                "testo": "Divieto di mandato imperativo",
+                "nota": "rappresentano l'intera Regione senza vincolo",
+                "concetto": "divieto-di-mandato-imperativo"
+              },
+              {
+                "testo": "Indennità",
+                "nota": "fissata con legge regionale"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Giunta regionale",
+        "nota": "organo esecutivo: Presidente e assessori (art. 121)",
+        "concetto": "giunta-regionale",
+        "figli": [
+          {
+            "testo": "Nomina e revoca degli assessori",
+            "nota": "spetta al Presidente eletto direttamente (art. 122 c. V)"
+          },
+          {
+            "testo": "Attribuzioni",
+            "nota": "negli statuti (per le speciali anche nelle norme di attuazione)"
+          }
+        ]
+      },
+      {
+        "testo": "Presidente della Regione",
+        "nota": "capo dell'ente, di regola eletto a suffragio diretto",
+        "concetto": "presidente-della-giunta",
+        "figli": [
+          {
+            "testo": "Rappresentanza e direzione",
+            "nota": "rappresenta la Regione; dirige la politica della Giunta"
+          },
+          {
+            "testo": "Regolamenti regionali",
+            "nota": "li emana; promulga anche le leggi e indice i referendum",
+            "concetto": "regolamento-regionale"
+          },
+          {
+            "testo": "Ricorsi alla Corte",
+            "nota": "previa deliberazione della Giunta",
+            "figli": [
+              {
+                "testo": "Giudizio in via principale",
+                "nota": "contro leggi statali o di altre Regioni invasive",
+                "concetto": "giudizio-in-via-principale"
+              },
+              {
+                "testo": "Conflitto fra Stato e Regioni",
+                "nota": "contro atti non legislativi",
+                "concetto": "conflitto-tra-stato-e-regioni"
+              }
+            ]
+          },
+          {
+            "testo": "Consiglio dei ministri",
+            "nota": "vi siedono i Presidenti delle speciali, con voto consultivo",
+            "concetto": "consiglio-dei-ministri"
+          },
+          {
+            "testo": "Mozione di sfiducia (art. 126)",
+            "nota": "1/5 dei consiglieri, maggioranza assoluta, dopo 3 giorni",
+            "concetto": "mozione-di-sfiducia"
+          },
+          {
+            "testo": "Scioglimento del Consiglio",
+            "nota": "sanzione con la rimozione: decreto del Capo dello Stato",
+            "concetto": "scioglimento-del-consiglio-regionale"
+          }
+        ]
+      },
+      {
+        "testo": "Forma di governo regionale",
+        "nota": "dal 1999 decisa dagli statuti (art. 123)",
+        "concetto": "forma-di-governo-regionale",
+        "figli": [
+          {
+            "testo": "Prima del 1999",
+            "nota": "parlamentare «a tendenza assembleare»"
+          },
+          {
+            "testo": "Modello neoparlamentare",
+            "nota": "Presidente eletto con il Consiglio, che può sfiduciarlo",
+            "figli": [
+              {
+                "testo": "Diverso dal governo parlamentare",
+                "nota": "il Presidente nasce dal voto, non dalla fiducia",
+                "concetto": "governo-parlamentare"
+              },
+              {
+                "testo": "Diverso dal governo presidenziale",
+                "nota": "niente separazione rigida: c'è la sfiducia",
+                "concetto": "governo-presidenziale"
+              }
+            ]
+          },
+          {
+            "testo": "Simul stabunt simul cadent",
+            "nota": "se cade il Presidente, si scioglie il Consiglio",
+            "concetto": "simul-stabunt-simul-cadent",
+            "figli": [
+              {
+                "testo": "Sent. 2/2004 (Calabria)",
+                "nota": "illegittimo il Vicepresidente che subentra al Presidente"
+              },
+              {
+                "testo": "Sent. 12/2006 (Abruzzo)",
+                "nota": "illegittima la sfiducia per programma non approvato"
+              }
+            ]
+          },
+          {
+            "testo": "Estensione alle speciali",
+            "nota": "l. cost. 2/2001, con varianti per Valle d'Aosta e Bolzano"
+          }
+        ]
+      },
+      {
+        "testo": "Raccordi Stato-Regioni",
+        "nota": "regionalismo cooperativo: collaborazione oltre la separazione",
+        "concetto": "regionalismo-cooperativo",
+        "figli": [
+          {
+            "testo": "Partecipazione delle singole Regioni",
+            "nota": "verso Parlamento e Stato",
+            "figli": [
+              {
+                "testo": "Proposte di legge alle Camere",
+                "nota": "anche costituzionali, in materie regionali (art. 121)"
+              },
+              {
+                "testo": "Petizioni alle Camere",
+                "nota": "voti e petizioni dei Consigli (art. 121 c. II)",
+                "concetto": "petizione"
+              },
+              {
+                "testo": "Parere sulle variazioni",
+                "nota": "art. 132: obbligatorio ma non vincolante"
+              },
+              {
+                "testo": "Delegati nel Parlamento in seduta comune",
+                "nota": "3 per Regione (1 la Valle d'Aosta) per eleggere il Capo dello Stato",
+                "concetto": "parlamento-in-seduta-comune"
+              }
+            ]
+          },
+          {
+            "testo": "Partecipazione collettiva",
+            "nota": "più Regioni insieme",
+            "figli": [
+              {
+                "testo": "Referendum abrogativo",
+                "nota": "lo chiedono 5 Consigli regionali (art. 75)",
+                "concetto": "referendum-abrogativo"
+              },
+              {
+                "testo": "Referendum costituzionale",
+                "nota": "anche su richiesta di 5 Consigli (art. 138)",
+                "concetto": "referendum-costituzionale"
+              },
+              {
+                "testo": "Programma economico nazionale",
+                "nota": "le Regioni concorrono a elaborarlo e attuarlo"
+              }
+            ]
+          },
+          {
+            "testo": "Conferenza Stato-Regioni",
+            "nota": "art. 12 l. 400/1988: intese, accordi, pareri non vincolanti",
+            "concetto": "sistema-delle-conferenze",
+            "figli": [
+              {
+                "testo": "Conferenza Stato-città",
+                "nota": "con le autonomie locali (d.lgs. 281/1997)"
+              },
+              {
+                "testo": "Conferenza unificata",
+                "nota": "riunisce le due Conferenze"
+              },
+              {
+                "testo": "Camera delle Regioni",
+                "nota": "in Italia manca: le Conferenze vi suppliscono",
+                "concetto": "camera-delle-regioni"
+              }
+            ]
+          },
+          {
+            "testo": "Commissione per le questioni regionali",
+            "nota": "bicamerale; mai integrata con le autonomie (l. cost. 3/2001)",
+            "concetto": "commissione-per-le-questioni-regionali"
+          },
+          {
+            "testo": "Indirizzo e coordinamento",
+            "nota": "escluso nelle materie regionali (l. 131/2003)",
+            "concetto": "funzione-di-indirizzo-e-coordinamento"
+          },
+          {
+            "testo": "Rappresentante dello Stato",
+            "nota": "prefetto del capoluogo; sostituisce il Commissario del Governo",
+            "concetto": "rappresentante-dello-stato"
+          },
+          {
+            "testo": "Leale collaborazione",
+            "nota": "dall'art. 5; intese e pareri, decisione ultima allo Stato",
+            "concetto": "leale-collaborazione",
+            "figli": [
+              {
+                "testo": "Potere sostitutivo",
+                "nota": "art. 120: lì la leale collaborazione entra nel testo",
+                "concetto": "potere-sostitutivo"
+              }
+            ]
+          }
+        ]
+      }
     ]
-   },
-   {
-    "testo": "Consiglio regionale",
-    "concetto": "consiglio-regionale",
-    "figli": [
-     {
-      "testo": "Funzioni",
-      "nota": "leggi, bilancio, proposte alle Camere"
-     },
-     {
-      "testo": "Durata e prorogatio",
-      "nota": "cinque anni; prorogatio agli statuti"
-     },
-     {
-      "testo": "Status dei consiglieri",
-      "concetto": "insindacabilita-dei-consiglieri-regionali",
-      "nota": "niente immunità dell'art. 68"
-     }
-    ]
-   },
-   {
-    "testo": "Esecutivo",
-    "figli": [
-     {
-      "testo": "Giunta",
-      "concetto": "giunta-regionale",
-      "nota": "organo esecutivo, regolamenti"
-     },
-     {
-      "testo": "Presidente",
-      "concetto": "presidente-della-giunta",
-      "nota": "eletto direttamente, capo dell'ente"
-     },
-     {
-      "testo": "Sfiducia",
-      "concetto": "mozione-di-sfiducia",
-      "nota": "art. 126: 1/5, maggioranza assoluta"
-     }
-    ]
-   },
-   {
-    "testo": "Forma di governo",
-    "concetto": "forma-di-governo-regionale",
-    "figli": [
-     {
-      "testo": "Prima del 1999",
-      "nota": "parlamentare a tendenza assembleare"
-     },
-     {
-      "testo": "Neoparlamentare",
-      "nota": "elezione contestuale, sfiducia"
-     },
-     {
-      "testo": "Simul stabunt simul cadent",
-      "concetto": "simul-stabunt-simul-cadent",
-      "nota": "sentt. 2/2004 e 12/2006"
-     }
-    ]
-   },
-   {
-    "testo": "Raccordi Stato-Regioni",
-    "concetto": "regionalismo-cooperativo",
-    "figli": [
-     {
-      "testo": "Partecipazione",
-      "nota": "proposte di legge, delegati, referendum"
-     },
-     {
-      "testo": "Conferenza Stato-Regioni",
-      "concetto": "sistema-delle-conferenze",
-      "nota": "intese, accordi, pareri"
-     },
-     {
-      "testo": "Indirizzo e coordinamento",
-      "concetto": "funzione-di-indirizzo-e-coordinamento",
-      "nota": "limitato dal 2003"
-     },
-     {
-      "testo": "Rappresentante dello Stato",
-      "concetto": "rappresentante-dello-stato",
-      "nota": "il prefetto"
-     },
-     {
-      "testo": "Leale cooperazione",
-      "concetto": "leale-collaborazione",
-      "nota": "decisione ultima allo Stato"
-     }
-    ]
-   }
-  ]
- },
+  },
  "domande": [
   {
    "id": "u27-q001",

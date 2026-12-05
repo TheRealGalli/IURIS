@@ -1,3 +1,4 @@
+import { nelProgramma } from '../lib/srs';
 import MobileSheet, { useCompact, useTelefono } from '../components/MobileSheet';
 import { inDemo } from '../lib/archivio';
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
@@ -104,7 +105,7 @@ function SezioneTesto({ doc, documento, documenti, scegli, meta, segni, bloccoFo
   const lezioniQui = studio.ids.map((id) => idx.lezioneById.get(id)).filter((l) => !!l);
   const lezione = lezioniQui[0];
   // Un solo stato: il comando segna (o toglie) «Studiata» su tutte le lezioni della sezione, come nel Percorso.
-  const segnaSezione = () => { for (const l of lezioniQui) segnaStudiata(slug, l.id, !studio.studiata, (idx.domandePerLezione.get(l.id) ?? []).map((q) => q.id)); };
+  const segnaSezione = () => { for (const l of lezioniQui) segnaStudiata(slug, l.id, !studio.studiata, nelProgramma(p, idx.domandePerLezione.get(l.id) ?? []).map((q) => q.id)); };
   const indiceBlocchi = useMemo(() => new Map(blocchi.map((b, i) => [b.id, i])), [blocchi]);
   // Segni nell'ordine di lettura delle sezioni (= Percorso), anche dove non coincide con il numero di pagina.
   const rango = useMemo(() => rangoPagine(documento.sezioni), [documento]);

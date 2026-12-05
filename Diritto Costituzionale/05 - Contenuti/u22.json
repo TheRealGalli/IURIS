@@ -522,8 +522,8 @@
     {
       "da": "liberta-negative",
       "a": "diritti-inviolabili",
-      "tipo": "esempio-di",
-      "etichetta": "sono"
+      "tipo": "parte-di",
+      "etichetta": "rientrano fra i"
     },
     {
       "da": "riserva-di-giurisdizione",
@@ -547,7 +547,7 @@
       "da": "fermo-di-polizia",
       "a": "riserva-di-giurisdizione",
       "tipo": "collegato",
-      "etichetta": "è sottoposto a convalida per la"
+      "etichetta": "va convalidato secondo la"
     },
     {
       "da": "carcerazione-preventiva",
@@ -559,7 +559,7 @@
       "da": "carcerazione-preventiva",
       "a": "riserva-di-giurisdizione",
       "tipo": "collegato",
-      "etichetta": "è disposta dal giudice per la"
+      "etichetta": "è soggetta alla"
     },
     {
       "da": "liberta-di-domicilio",
@@ -577,7 +577,7 @@
       "da": "diritto-alla-riservatezza",
       "a": "liberta-di-domicilio",
       "tipo": "collegato",
-      "etichetta": "discende dalla"
+      "etichetta": "è protetto anche dalla"
     },
     {
       "da": "garante-privacy",
@@ -589,7 +589,7 @@
       "da": "diritto-alla-riservatezza",
       "a": "liberta-di-manifestazione-del-pensiero",
       "tipo": "contrasta",
-      "etichetta": "va bilanciato con il diritto di cronaca nella"
+      "etichetta": "cede al diritto di cronaca nella"
     },
     {
       "da": "liberta-di-corrispondenza",
@@ -619,7 +619,7 @@
       "da": "riserva-di-legge-rinforzata",
       "a": "liberta-di-circolazione",
       "tipo": "collegato",
-      "etichetta": "protegge la"
+      "etichetta": "regola i limiti alla"
     },
     {
       "da": "riserva-di-legge-rinforzata",
@@ -637,7 +637,7 @@
       "da": "misure-di-prevenzione",
       "a": "riserva-di-legge-rinforzata",
       "tipo": "collegato",
-      "etichetta": "si fondano sui motivi di sicurezza della"
+      "etichetta": "poggiano sulla sicurezza della"
     },
     {
       "da": "liberta-di-espatrio",
@@ -661,7 +661,7 @@
       "da": "liberta-di-riunione",
       "a": "liberta-di-associazione",
       "tipo": "contrasta",
-      "etichetta": "si distingue per la non stabilità dalla"
+      "etichetta": "è meno stabile della"
     },
     {
       "da": "liberta-di-associazione",
@@ -709,19 +709,43 @@
       "da": "trattamento-sanitario-obbligatorio",
       "a": "liberta-personale",
       "tipo": "collegato",
-      "etichetta": "se coattivo, ne richiede le garanzie"
+      "etichetta": "se coattivo, ha le garanzie della"
     },
     {
       "da": "trattamento-sanitario-obbligatorio",
       "a": "diritto-salute",
       "tipo": "collegato",
-      "etichetta": "limite e tutela della"
+      "etichetta": "è ammesso per legge dal"
     },
     {
       "da": "liberta-di-corrispondenza",
       "a": "liberta-di-manifestazione-del-pensiero",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "associazioni-paramilitari",
+      "a": "liberta-di-associazione",
+      "tipo": "contrasta",
+      "etichetta": "sono un limite alla"
+    },
+    {
+      "da": "ordine-pubblico",
+      "a": "liberta-di-circolazione",
+      "tipo": "contrasta",
+      "etichetta": "giustifica limiti alla"
+    },
+    {
+      "da": "liberta-di-associazione",
+      "a": "formazioni-sociali",
+      "tipo": "crea",
+      "etichetta": "dà vita a"
+    },
+    {
+      "da": "presunzione-di-non-colpevolezza",
+      "a": "liberta-personale",
       "tipo": "collegato",
-      "etichetta": "comunicazione riservata o diffusione"
+      "etichetta": "rafforza le garanzie della"
     }
   ],
   "eventi": [
@@ -935,130 +959,316 @@
     "testo": "Le libertà negative (artt. 13–18)",
     "figli": [
       {
-        "testo": "Garanzie comuni",
-        "concetto": "liberta-negative",
+        "testo": "Nozione e garanzie comuni",
         "figli": [
           {
+            "testo": "Libertà negative",
+            "nota": "Diritti inviolabili; valgono anche verso le formazioni sociali",
+            "concetto": "liberta-negative"
+          },
+          {
             "testo": "Riserva di legge",
-            "nota": "casi e modi previsti dalla legge"
+            "nota": "Solo nei casi e modi previsti da un atto generale",
+            "concetto": "riserva-di-legge"
           },
           {
             "testo": "Atto motivato del giudice",
+            "nota": "Autorità giudiziaria autonoma e indipendente",
             "concetto": "riserva-di-giurisdizione"
           },
           {
+            "testo": "Motivi indicati in Costituzione",
+            "nota": "Sanità, sicurezza, incolumità pubblica"
+          },
+          {
             "testo": "Inviolabilità",
-            "nota": "limite a revisione e legislatore"
+            "nota": "Limite alla revisione e al legislatore ordinario"
           }
         ]
       },
       {
-        "testo": "Libertà personale",
+        "testo": "Libertà personale (art. 13)",
+        "nota": "Libertà da ogni coercizione fisica e morale",
         "concetto": "liberta-personale",
         "figli": [
           {
-            "testo": "Fisica e morale"
+            "testo": "Fisica e morale",
+            "nota": "Anche autodeterminazione e integrità della coscienza"
           },
           {
-            "testo": "Provvedimenti di polizia",
-            "concetto": "fermo-di-polizia",
-            "nota": "48 + 48 ore"
+            "testo": "Codice di procedura penale 1988",
+            "nota": "Sistema accusatorio: misure cautelari solo dal GIP"
+          },
+          {
+            "testo": "Fermo e arresto di polizia",
+            "nota": "Urgenza: comunicati entro 48 ore, convalida nelle 48 successive",
+            "concetto": "fermo-di-polizia"
           },
           {
             "testo": "Carcerazione preventiva",
-            "concetto": "carcerazione-preventiva",
-            "nota": "limiti massimi per legge"
+            "nota": "Limiti massimi fissati dalla legge",
+            "concetto": "carcerazione-preventiva"
           },
           {
             "testo": "Altre garanzie",
-            "nota": "artt. 25, 26, 27, 111"
+            "figli": [
+              {
+                "testo": "Divieto di violenza sui ristretti",
+                "nota": "Art. 13 c. IV; perquisizioni documentate (sent. 526/2000)"
+              },
+              {
+                "testo": "Funzione rieducativa della pena",
+                "nota": "Art. 27: pene umane, rieducazione del condannato",
+                "concetto": "funzione-rieducativa-della-pena"
+              },
+              {
+                "testo": "Misure di sicurezza",
+                "nota": "Art. 25 c. III: solo nei casi previsti dalla legge",
+                "concetto": "misure-di-sicurezza"
+              },
+              {
+                "testo": "Estradizione del cittadino",
+                "nota": "Art. 26: solo per convenzione, mai per reati politici",
+                "concetto": "estradizione"
+              },
+              {
+                "testo": "Ricorso in Cassazione",
+                "nota": "Art. 111 c. VII: sempre ammesso per violazione di legge",
+                "concetto": "corte-di-cassazione"
+              },
+              {
+                "testo": "Presunzione di non colpevolezza",
+                "nota": "Art. 27 c. II: fino alla condanna definitiva",
+                "concetto": "presunzione-di-non-colpevolezza"
+              },
+              {
+                "testo": "Divieto della pena di morte",
+                "nota": "In ogni caso dalla l. cost. n. 1/2007",
+                "concetto": "pena-di-morte"
+              }
+            ]
+          },
+          {
+            "testo": "Trattamento sanitario obbligatorio",
+            "nota": "Art. 32, l. 833/1978: convalida del giudice tutelare",
+            "concetto": "trattamento-sanitario-obbligatorio"
           }
         ]
       },
       {
-        "testo": "Domicilio e riservatezza",
+        "testo": "Libertà di domicilio (art. 14)",
+        "nota": "Sfera privata spazialmente delimitata",
         "concetto": "liberta-di-domicilio",
         "figli": [
           {
-            "testo": "Nozione ampia di domicilio"
+            "testo": "Nozione ampia di domicilio",
+            "nota": "Ogni luogo dove isolarsi; anche sedi di enti"
+          },
+          {
+            "testo": "Diritto alla casa",
+            "nota": "Abitazione idonea alla vita privata, non per forza di proprietà"
+          },
+          {
+            "testo": "Garanzie come la libertà personale",
+            "nota": "Giudice; in urgenza 48 + 48 ore (es. armi o esplosivi)"
           },
           {
             "testo": "Deroga del comma III",
-            "nota": "sanità, incolumità, fisco"
+            "nota": "Sanità, incolumità, fini economici e fiscali: leggi speciali"
           },
           {
-            "testo": "Riservatezza",
+            "testo": "Diritto alla riservatezza",
+            "nota": "Privacy; codice dei dati personali e Reg. UE 2016/679",
             "concetto": "diritto-alla-riservatezza",
-            "nota": "dati sensibili"
-          },
-          {
-            "testo": "Garante",
-            "concetto": "garante-privacy"
+            "figli": [
+              {
+                "testo": "Dati sensibili",
+                "nota": "Oggi «categorie particolari di dati»: trattamento solo nei casi elencati"
+              },
+              {
+                "testo": "Garante privacy",
+                "nota": "Autorità indipendente: 4 membri, 2 dalla Camera e 2 dal Senato",
+                "concetto": "garante-privacy"
+              },
+              {
+                "testo": "Eccezione del diritto di cronaca",
+                "nota": "Niente consenso per i giornalisti, se l'informazione è essenziale"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Corrispondenza",
+        "testo": "Corrispondenza (art. 15)",
+        "nota": "Anche e-mail e ogni altra forma di comunicazione",
         "concetto": "liberta-di-corrispondenza",
         "figli": [
           {
-            "testo": "Libertà e segretezza"
+            "testo": "Libertà e segretezza",
+            "nota": "Segretezza tutelata anche verso i privati"
+          },
+          {
+            "testo": "Diversa dalla manifestazione del pensiero",
+            "nota": "Art. 15 per destinatari determinati, art. 21 per tutti",
+            "concetto": "liberta-di-manifestazione-del-pensiero"
           },
           {
             "testo": "Sequestro e intercettazione",
-            "nota": "solo atto del giudice"
+            "nota": "Solo con decreto del giudice: niente urgenza di polizia"
+          },
+          {
+            "testo": "Limiti speciali",
+            "nota": "Detenuti, falliti; mai da privati; in guerra (art. 78)"
           }
         ]
       },
       {
-        "testo": "Circolazione",
+        "testo": "Circolazione e soggiorno (art. 16)",
+        "nota": "Circolare e dimorare ovunque nel territorio",
         "concetto": "liberta-di-circolazione",
         "figli": [
           {
-            "testo": "Riserva rinforzata",
-            "concetto": "riserva-di-legge-rinforzata",
-            "nota": "sanità e sicurezza"
+            "testo": "Riserva di legge rinforzata",
+            "nota": "Limiti generali solo per sanità e sicurezza (cordone sanitario)",
+            "concetto": "riserva-di-legge-rinforzata"
+          },
+          {
+            "testo": "Mai per ragioni politiche",
+            "nota": "XIII disp. sui Savoia esaurita (l. cost. 1/2002); art. 120"
           },
           {
             "testo": "Misure di prevenzione",
-            "concetto": "misure-di-prevenzione"
+            "nota": "L. 1423/1956, oggi codice antimafia: persone pericolose",
+            "concetto": "misure-di-prevenzione",
+            "figli": [
+              {
+                "testo": "Foglio di via obbligatorio",
+                "nota": "Questore: rinvio al luogo di residenza"
+              },
+              {
+                "testo": "Obbligo di soggiorno",
+                "nota": "Tribunale: nel Comune di residenza o dimora"
+              },
+              {
+                "testo": "Divieto di soggiorno",
+                "nota": "Tribunale: in uno o più Comuni o Province"
+              }
+            ]
           },
           {
-            "testo": "Espatrio",
+            "testo": "Libertà di espatrio",
+            "nota": "Art. 16 c. II: uscire e rientrare, salvo obblighi di legge",
             "concetto": "liberta-di-espatrio",
-            "nota": "passaporto, cittadini UE"
+            "figli": [
+              {
+                "testo": "Libertà di emigrazione",
+                "nota": "Art. 35: di regola per lavoro e tendenzialmente definitiva"
+              },
+              {
+                "testo": "Chi non ottiene il passaporto",
+                "nota": "L. 1185/1967: minori senza assenso, condannati, sottoposti a misure"
+              }
+            ]
+          },
+          {
+            "testo": "Cittadini dell'Unione",
+            "nota": "D.lgs. 30/2007: libero soggiorno fino a 3 mesi",
+            "concetto": "cittadinanza-europea",
+            "figli": [
+              {
+                "testo": "Limiti di ordine pubblico",
+                "nota": "Con sicurezza dello Stato e pubblica sicurezza",
+                "concetto": "ordine-pubblico"
+              },
+              {
+                "testo": "Soggiorno oltre 3 mesi",
+                "nota": "Lavoratori, chi ha risorse e assicurazione, studenti, familiari"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Riunione",
+        "testo": "Riunione (art. 17)",
+        "nota": "Raggruppamento né stabile né occasionale",
         "concetto": "liberta-di-riunione",
         "figli": [
           {
-            "testo": "Pacificamente e senz'armi"
+            "testo": "Pacificamente e senz'armi",
+            "nota": "Unico limite del testo; sent. n. 15/1973"
           },
           {
             "testo": "Tre luoghi",
-            "nota": "preavviso solo in luogo pubblico"
+            "figli": [
+              {
+                "testo": "Luogo privato",
+                "nota": "Solo invitati nominativamente: niente preavviso"
+              },
+              {
+                "testo": "Luogo aperto al pubblico",
+                "nota": "Cinema, teatro, stadio: niente preavviso"
+              },
+              {
+                "testo": "Luogo pubblico",
+                "nota": "Piazza, strada: preavviso al questore 3 giorni prima"
+              }
+            ]
+          },
+          {
+            "testo": "Preavviso, non autorizzazione",
+            "nota": "Sent. 90/1970; divieto solo per sicurezza o incolumità"
+          },
+          {
+            "testo": "Cortei e comizi",
+            "nota": "Corteo = riunione in movimento; comizi senza preavviso"
           }
         ]
       },
       {
-        "testo": "Associazione",
+        "testo": "Associazione (art. 18)",
+        "nota": "Senza autorizzazione, per fini non vietati dalla legge penale",
         "concetto": "liberta-di-associazione",
         "figli": [
           {
-            "testo": "Libertà positiva e negativa"
+            "testo": "Aspetto positivo e negativo",
+            "nota": "Anche non associarsi (sentt. 120/1973, 239/1984)"
           },
           {
-            "testo": "Associazioni segrete",
-            "concetto": "associazioni-segrete",
-            "nota": "legge n. 17/1982"
+            "testo": "Fonda il pluralismo",
+            "nota": "Base di una democrazia pluralista",
+            "concetto": "pluralismo"
+          },
+          {
+            "testo": "Associazioni vietate",
+            "figli": [
+              {
+                "testo": "Fini vietati dalla legge penale",
+                "nota": "Vietati anche ai singoli"
+              },
+              {
+                "testo": "Associazioni segrete",
+                "nota": "L. 17/1982; sciolta la Loggia P2",
+                "concetto": "associazioni-segrete"
+              },
+              {
+                "testo": "Associazioni di carattere militare",
+                "nota": "Scopi politici con organizzazione militare",
+                "concetto": "associazioni-paramilitari"
+              },
+              {
+                "testo": "Gruppi razzisti",
+                "nota": "L. 205/1993: incitano a discriminazione o violenza"
+              }
+            ]
           },
           {
             "testo": "Partito fascista",
-            "concetto": "divieto-partito-fascista",
-            "nota": "XII disposizione"
+            "nota": "XII disp. finale; l. 645/1952; apologia (sent. 1/1957)",
+            "concetto": "divieto-partito-fascista"
+          },
+          {
+            "testo": "Discipline speciali",
+            "nota": "Partiti (49), sindacati (39), confessioni (8 e 20)"
           }
         ]
       }

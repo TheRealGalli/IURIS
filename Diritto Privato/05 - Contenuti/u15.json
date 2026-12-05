@@ -443,8 +443,8 @@
     {
       "da": "pegno-non-possessorio",
       "a": "pegno",
-      "tipo": "evolve-in",
-      "etichetta": "è modello speciale di"
+      "tipo": "parte-di",
+      "etichetta": "è una forma speciale di"
     },
     {
       "da": "patto-marciano",
@@ -468,55 +468,55 @@
       "da": "azione-surrogatoria",
       "a": "azione-revocatoria",
       "tipo": "contrasta",
-      "etichetta": "reagisce a condotta diversa dall’"
+      "etichetta": "colpisce l'inerzia, non come l'"
     },
     {
       "da": "sequestro-conservativo",
       "a": "responsabilita-patrimoniale",
-      "tipo": "collegato",
-      "etichetta": "conserva la garanzia della"
+      "tipo": "parte-di",
+      "etichetta": "tutela la garanzia della"
     },
     {
       "da": "diritti-reali-di-garanzia",
       "a": "diritti-reali-di-godimento",
       "tipo": "contrasta",
-      "etichetta": "limitano la disposizione e non il godimento, a differenza dei"
+      "etichetta": "lasciano il godimento, non come i"
     },
     {
       "da": "diritti-reali-di-garanzia",
       "a": "privilegio",
       "tipo": "contrasta",
-      "etichetta": "nascono da un titolo e non dalla causa del credito, a differenza del"
+      "etichetta": "nascono da un titolo, non come il"
     },
     {
       "da": "terzo-datore-di-garanzia",
       "a": "fideiussione",
       "tipo": "contrasta",
-      "etichetta": "risponde con un solo bene, a differenza di chi presta"
+      "etichetta": "rischia un solo bene, non come la"
     },
     {
       "da": "terzo-datore-di-garanzia",
       "a": "regresso",
       "tipo": "collegato",
-      "etichetta": "se paga o subisce l’espropriazione ha verso il debitore il"
+      "etichetta": "se paga, esercita il"
     },
     {
       "da": "pegno",
       "a": "universalita-di-mobili",
       "tipo": "collegato",
-      "etichetta": "può avere per oggetto anche un’"
+      "etichetta": "può avere per oggetto un’"
     },
     {
       "da": "pegno-non-possessorio",
       "a": "pubblicita",
       "tipo": "collegato",
-      "etichetta": "diventa opponibile ai terzi con la"
+      "etichetta": "è opponibile ai terzi con la"
     },
     {
       "da": "patto-commissorio",
       "a": "frode-alla-legge",
       "tipo": "collegato",
-      "etichetta": "non può essere aggirato con un contratto in"
+      "etichetta": "non si aggira con un atto in"
     },
     {
       "da": "patto-commissorio",
@@ -528,49 +528,79 @@
       "da": "accessorieta-della-garanzia",
       "a": "cessione-del-credito",
       "tipo": "collegato",
-      "etichetta": "trasferisce pegno e ipoteca insieme alla"
+      "etichetta": "fa passare la garanzia con la"
     },
     {
       "da": "grado-ipotecario",
       "a": "ipoteca",
       "tipo": "parte-di",
-      "etichetta": "stabilisce l’ordine di preferenza dell’"
+      "etichetta": "ordina le preferenze dell’"
     },
     {
       "da": "iscrizione-ipotecaria",
       "a": "scrittura-privata",
       "tipo": "collegato",
-      "etichetta": "richiede la sottoscrizione autenticata se il titolo è una"
+      "etichetta": "richiede l’autenticazione della"
     },
     {
       "da": "azione-revocatoria",
       "a": "espropriazione-forzata",
       "tipo": "causa",
-      "etichetta": "apre al creditore vittorioso la via dell’"
+      "etichetta": "apre al creditore l’"
     },
     {
       "da": "azione-revocatoria",
       "a": "donazione",
       "tipo": "collegato",
-      "etichetta": "colpisce senza bisogno della malafede del terzo la"
+      "etichetta": "colpisce più facilmente la"
     },
     {
       "da": "azione-surrogatoria",
       "a": "disconoscimento-di-paternita",
       "tipo": "contrasta",
-      "etichetta": "non permette al creditore di esercitare azioni personali come il"
+      "etichetta": "non consente di esercitare il"
     },
     {
       "da": "sequestro-conservativo",
       "a": "azione-revocatoria",
       "tipo": "collegato",
-      "etichetta": "può colpire il terzo acquirente contro cui è proposta l’"
+      "etichetta": "colpisce il terzo convenuto con l’"
     },
     {
       "da": "diritto-di-ritenzione",
       "a": "pegno",
       "tipo": "collegato",
-      "etichetta": "spetta anche al creditore che ha ricevuto un"
+      "etichetta": "spetta al creditore titolare di"
+    },
+    {
+      "da": "pegno-irregolare",
+      "a": "pegno",
+      "tipo": "parte-di",
+      "etichetta": "è una figura particolare di"
+    },
+    {
+      "da": "diritto-di-ritenzione",
+      "a": "autotutela",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "iscrizione-ipotecaria",
+      "a": "grado-ipotecario",
+      "tipo": "crea",
+      "etichetta": "fissa il"
+    },
+    {
+      "da": "patto-commissorio",
+      "a": "responsabilita-patrimoniale",
+      "tipo": "contrasta",
+      "etichetta": "svuoterebbe la"
+    },
+    {
+      "da": "pegno",
+      "a": "ipoteca",
+      "tipo": "contrasta",
+      "etichetta": "richiede la consegna, non come l’"
     }
   ],
   "eventi": [
@@ -2348,86 +2378,364 @@
     "testo": "Pegno, ipoteca e conservazione della garanzia",
     "figli": [
       {
-        "testo": "Garanzie reali e pegno",
+        "testo": "Diritti reali di garanzia",
+        "nota": "vincolano un bene determinato a un credito determinato: pegno e ipoteca",
+        "concetto": "diritti-reali-di-garanzia",
         "figli": [
           {
-            "testo": "Diritti reali di garanzia",
-            "concetto": "diritti-reali-di-garanzia"
+            "testo": "Poteri del creditore",
+            "figli": [
+              {
+                "testo": "Ius distrahendi",
+                "nota": "far espropriare il bene se non è pagato"
+              },
+              {
+                "testo": "Ius praelationis",
+                "nota": "essere preferito agli altri creditori sul ricavato"
+              },
+              {
+                "testo": "Sequela",
+                "nota": "espropriare il bene anche se è passato a un terzo"
+              }
+            ]
           },
           {
-            "testo": "Pegno",
-            "concetto": "pegno"
+            "testo": "Differenza dal privilegio",
+            "nota": "prelazione data dalla legge per la causa del credito, senza titolo",
+            "concetto": "privilegio"
           },
           {
-            "testo": "Pegno irregolare",
-            "concetto": "pegno-irregolare"
-          },
-          {
-            "testo": "Terzo datore di garanzia reale",
-            "concetto": "terzo-datore-di-garanzia"
-          }
-        ]
-      },
-      {
-        "testo": "Patto commissorio, marciano e pegno d’impresa",
-        "figli": [
-          {
-            "testo": "Patto commissorio",
-            "concetto": "patto-commissorio"
-          },
-          {
-            "testo": "Patto marciano",
-            "concetto": "patto-marciano"
-          },
-          {
-            "testo": "Pegno non possessorio",
-            "concetto": "pegno-non-possessorio"
+            "testo": "Terzo datore di garanzia",
+            "nota": "vincola un proprio bene per il debito altrui, solo con quel bene",
+            "concetto": "terzo-datore-di-garanzia",
+            "figli": [
+              {
+                "testo": "Confronto con il fideiussore",
+                "nota": "a differenza del terzo datore risponde con tutto il patrimonio",
+                "concetto": "fideiussione"
+              },
+              {
+                "testo": "Niente beneficio di escussione",
+                "nota": "salvo patto, non può chiedere di colpire prima il debitore (2868)"
+              },
+              {
+                "testo": "Regresso",
+                "nota": "verso il debitore, se paga o subisce l'espropriazione (art. 2871)",
+                "concetto": "regresso"
+              }
+            ]
           },
           {
             "testo": "Accessorietà della garanzia",
-            "concetto": "accessorieta-della-garanzia"
+            "nota": "presuppone un credito, anche futuro, e ne segue le vicende",
+            "concetto": "accessorieta-della-garanzia",
+            "figli": [
+              {
+                "testo": "Segue le vicende del credito",
+                "nota": "passa con il credito ceduto e si estingue quando esso si estingue"
+              },
+              {
+                "testo": "Perimento del bene vincolato",
+                "nota": "altra garanzia o pagamento subito: decade il termine (art. 2743)"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Ipoteca e pubblicità",
+        "testo": "Pegno",
+        "nota": "garanzia reale su beni mobili costituita dal debitore o da un terzo (2784)",
+        "concetto": "pegno",
         "figli": [
           {
-            "testo": "Ipoteca",
-            "concetto": "ipoteca"
+            "testo": "Oggetto del pegno",
+            "nota": "mobili non registrati, crediti, altri diritti su mobili",
+            "figli": [
+              {
+                "testo": "Universalità di mobili",
+                "nota": "può essere data in pegno come un'unica cosa",
+                "concetto": "universalita-di-mobili"
+              },
+              {
+                "testo": "Pegno di crediti",
+                "nota": "prelazione con notifica o accettazione di data certa (art. 2800)"
+              },
+              {
+                "testo": "Pegno rotativo",
+                "nota": "beni sostituibili con altri di pari valore senza nuova costituzione"
+              }
+            ]
           },
           {
-            "testo": "Iscrizione ipotecaria",
-            "concetto": "iscrizione-ipotecaria"
+            "testo": "Spossessamento",
+            "nota": "per costituirlo la cosa va consegnata al creditore o a un terzo (2786)"
+          },
+          {
+            "testo": "Scrittura con data certa",
+            "nota": "serve per la prelazione: indica credito e cosa (art. 2787 c.c.)",
+            "concetto": "data-certa"
+          },
+          {
+            "testo": "Effetti del pegno",
+            "figli": [
+              {
+                "testo": "Custodia e tutela del possesso",
+                "nota": "reintegrazione e, se spetta al costituente, rivendicazione (2789)"
+              },
+              {
+                "testo": "Divieto d'uso e di suppegno",
+                "nota": "senza consenso non usa, non ridà in pegno la cosa (art. 2792)"
+              },
+              {
+                "testo": "Frutti",
+                "nota": "imputati a spese, interessi e poi capitale (art. 2791 c.c.)"
+              },
+              {
+                "testo": "Vendita o assegnazione",
+                "nota": "scaduto il debito, vendita o assegnazione dal giudice (2796–2798)"
+              }
+            ]
+          },
+          {
+            "testo": "Pegno irregolare",
+            "nota": "cauzione in denaro o fungibili: il creditore restituisce altrettanto",
+            "concetto": "pegno-irregolare"
+          },
+          {
+            "testo": "Pegno non possessorio",
+            "nota": "senza spossessamento, per gli imprenditori (d.l. 59/2016)",
+            "concetto": "pegno-non-possessorio",
+            "figli": [
+              {
+                "testo": "Contratto scritto",
+                "nota": "a pena di nullità, con importo massimo garantito"
+              },
+              {
+                "testo": "Pubblicità al posto della consegna",
+                "nota": "iscrizione nel registro dell'Agenzia delle entrate, dura 10 anni",
+                "concetto": "pubblicita"
+              },
+              {
+                "testo": "Beni trasformabili o vendibili",
+                "nota": "il vincolo passa al prodotto o al corrispettivo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Patto commissorio e patto marciano",
+        "nota": "che cosa succede al bene se il debito non è pagato",
+        "figli": [
+          {
+            "testo": "Patto commissorio",
+            "nota": "nullo: il bene passa al creditore senza stima (art. 2744 c.c.)",
+            "concetto": "patto-commissorio",
+            "figli": [
+              {
+                "testo": "Frode alla legge",
+                "nota": "nulla la vendita a scopo di garanzia che aggira il divieto (1344)",
+                "concetto": "frode-alla-legge"
+              },
+              {
+                "testo": "Patto commissorio autonomo",
+                "nota": "vietato anche se non accede a pegno o ipoteca"
+              },
+              {
+                "testo": "Ragioni del divieto",
+                "figli": [
+                  {
+                    "testo": "Tutela del debitore",
+                    "nota": "pressione del creditore e sproporzione; basterebbe l'annullabilità"
+                  },
+                  {
+                    "testo": "Tutela degli altri creditori",
+                    "nota": "eviterebbe una prelazione non prevista dalla legge"
+                  },
+                  {
+                    "testo": "Interesse generale",
+                    "nota": "la nullità impedisce che diventi clausola di stile (art. 2740)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Patto marciano",
+            "nota": "lecito: stima imparziale e restituzione dell'eccedenza",
+            "concetto": "patto-marciano",
+            "figli": [
+              {
+                "testo": "Finanziamento alle imprese",
+                "nota": "immobile trasferito se inadempiente (art. 48-bis TUB, 2016)"
+              },
+              {
+                "testo": "Mutui immobiliari ai consumatori",
+                "nota": "clausola analoga (art. 120-quinquiesdecies TUB, 2016)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Ipoteca",
+        "nota": "garanzia su immobili e mobili registrati, senza spossessamento (2808)",
+        "concetto": "ipoteca",
+        "figli": [
+          {
+            "testo": "Caratteri dell'ipoteca",
+            "figli": [
+              {
+                "testo": "Specialità",
+                "nota": "solo beni specificamente indicati e per una somma determinata"
+              },
+              {
+                "testo": "Indivisibilità",
+                "nota": "grava per intero su ogni bene e ogni parte (art. 2809 c.c.)"
+              }
+            ]
+          },
+          {
+            "testo": "Beni ipotecabili",
+            "nota": "immobili, mobili registrati, usufrutto, superficie; non servitù (2810)"
+          },
+          {
+            "testo": "Titoli dell'ipoteca",
+            "figli": [
+              {
+                "testo": "Ipoteca legale",
+                "nota": "all'alienante e ai condividenti; iscritta d'ufficio (art. 2817)"
+              },
+              {
+                "testo": "Ipoteca giudiziale",
+                "nota": "da sentenza di condanna, anche non definitiva (art. 2818)"
+              },
+              {
+                "testo": "Ipoteca volontaria",
+                "nota": "contratto o atto unilaterale scritto, mai testamento (art. 2821)"
+              }
+            ]
+          },
+          {
+            "testo": "Formalità ipotecarie",
+            "figli": [
+              {
+                "testo": "Iscrizione",
+                "nota": "costitutiva: senza iscrizione l'ipoteca non esiste",
+                "concetto": "iscrizione-ipotecaria"
+              },
+              {
+                "testo": "Annotazione",
+                "nota": "rende pubblico il passaggio dell'ipoteca ad altri (art. 2843)"
+              },
+              {
+                "testo": "Rinnovazione",
+                "nota": "prima dei vent'anni, altrimenti nuova iscrizione e grado nuovo",
+                "concetto": "rinnovazione-ipotecaria"
+              },
+              {
+                "testo": "Cancellazione",
+                "nota": "con consenso del creditore o ordine del giudice (artt. 2882 ss.)"
+              }
+            ]
           },
           {
             "testo": "Grado ipotecario",
-            "concetto": "grado-ipotecario"
+            "nota": "dato dal momento dell'iscrizione, non dalla data del titolo (2852)",
+            "concetto": "grado-ipotecario",
+            "figli": [
+              {
+                "testo": "Scambio di grado",
+                "nota": "ammesso senza danno per i creditori intermedi"
+              },
+              {
+                "testo": "Surrogazione del perdente",
+                "nota": "subentra nell'ipoteca del creditore anteriore (artt. 2856–2857)"
+              }
+            ]
           },
           {
-            "testo": "Rinnovazione ipotecaria",
-            "concetto": "rinnovazione-ipotecaria"
+            "testo": "Estinzione dell'ipoteca",
+            "nota": "cancellazione, mancata rinnovazione, fine del credito… (art. 2878)"
+          },
+          {
+            "testo": "Terzo acquirente",
+            "nota": "subisce la sequela; può pagare, rilasciare o purgare (art. 2858)"
           }
         ]
       },
       {
-        "testo": "Terzi e conservazione della garanzia",
+        "testo": "Conservazione della garanzia patrimoniale",
+        "nota": "tutela il patrimonio del debitore, garanzia generica (art. 2740 c.c.)",
         "figli": [
           {
             "testo": "Azione surrogatoria",
-            "concetto": "azione-surrogatoria"
+            "nota": "il creditore esercita i diritti trascurati dal debitore (art. 2900)",
+            "concetto": "azione-surrogatoria",
+            "figli": [
+              {
+                "testo": "Inerzia e pregiudizio",
+                "nota": "serve il rischio concreto che il patrimonio non basti"
+              },
+              {
+                "testo": "Solo diritti patrimoniali",
+                "nota": "non azioni personali; il risultato giova a tutti i creditori"
+              }
+            ]
           },
           {
             "testo": "Azione revocatoria",
-            "concetto": "azione-revocatoria"
+            "nota": "atti di disposizione pregiudizievoli inefficaci verso chi agisce (2901)",
+            "concetto": "azione-revocatoria",
+            "figli": [
+              {
+                "testo": "Presupposti",
+                "nota": "atto di disposizione, eventus damni, consapevolezza; del terzo se oneroso"
+              },
+              {
+                "testo": "Inefficacia relativa",
+                "nota": "l'atto resta valido; il creditore espropria presso il terzo (2902)"
+              },
+              {
+                "testo": "Prescrizione in cinque anni",
+                "nota": "dal compimento dell'atto (art. 2903 c.c.)"
+              },
+              {
+                "testo": "Esecuzione senza revocatoria",
+                "nota": "art. 2929-bis (2015): vincoli e alienazioni gratuite, entro un anno"
+              }
+            ]
           },
           {
             "testo": "Sequestro conservativo",
-            "concetto": "sequestro-conservativo"
+            "nota": "misura cautelare contro il pericolo di perdere la garanzia",
+            "concetto": "sequestro-conservativo",
+            "figli": [
+              {
+                "testo": "Fumus e periculum",
+                "nota": "credito verosimile e pericolo di dispersione (art. 671 c.p.c.)"
+              },
+              {
+                "testo": "Alienazioni inopponibili",
+                "nota": "gli atti successivi non valgono verso il sequestrante (2906)"
+              }
+            ]
           },
           {
             "testo": "Diritto di ritenzione",
-            "concetto": "diritto-di-ritenzione"
+            "nota": "rifiutare la restituzione della cosa finché il credito connesso è pagato",
+            "concetto": "diritto-di-ritenzione",
+            "figli": [
+              {
+                "testo": "Forma di autotutela",
+                "nota": "il creditore si difende da sé, solo nei casi previsti dalla legge",
+                "concetto": "autotutela"
+              },
+              {
+                "testo": "Casi di legge",
+                "nota": "usufruttuario, possessore di buona fede, creditore pignoratizio"
+              }
+            ]
           }
         ]
       }

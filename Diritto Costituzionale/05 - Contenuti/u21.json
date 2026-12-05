@@ -443,7 +443,7 @@
       "da": "liberta",
       "a": "liberta-negative",
       "tipo": "evolve-in",
-      "etichetta": "viene garantita come"
+      "etichetta": "si traduce giuridicamente nelle"
     },
     {
       "da": "liberta",
@@ -473,7 +473,7 @@
       "da": "ragionevolezza",
       "a": "principio-di-uguaglianza",
       "tipo": "interpreta",
-      "etichetta": "misura l'applicazione del"
+      "etichetta": "misura le disparità ammesse dal"
     },
     {
       "da": "corte-costituzionale",
@@ -484,14 +484,14 @@
     {
       "da": "uguaglianza-sostanziale",
       "a": "principio-di-uguaglianza",
-      "tipo": "evolve-in",
+      "tipo": "collegato",
       "etichetta": "completa il"
     },
     {
       "da": "uguaglianza-sostanziale",
       "a": "stato-sociale",
-      "tipo": "causa",
-      "etichetta": "caratterizza lo"
+      "tipo": "parte-di",
+      "etichetta": "è il principio cardine dello"
     },
     {
       "da": "stato-di-diritto",
@@ -502,8 +502,8 @@
     {
       "da": "liberta-negative",
       "a": "diritti-pubblici-soggettivi",
-      "tipo": "esempio-di",
-      "etichetta": "sono il primo tipo di"
+      "tipo": "evolve-in",
+      "etichetta": "diventano oggetto di"
     },
     {
       "da": "riserva-di-legge",
@@ -521,7 +521,7 @@
       "da": "diritto-di-difesa",
       "a": "giusto-processo",
       "tipo": "collegato",
-      "etichetta": "è reso effettivo dal"
+      "etichetta": "è precisato dai principi del"
     },
     {
       "da": "accesso-ai-pubblici-uffici",
@@ -545,7 +545,7 @@
       "da": "doveri-costituzionali",
       "a": "principio-solidaristico",
       "tipo": "esempio-di",
-      "etichetta": "attuano il"
+      "etichetta": "specificano il"
     },
     {
       "da": "dovere-di-fedelta",
@@ -562,14 +562,8 @@
     {
       "da": "obiezione-di-coscienza",
       "a": "difesa-della-patria",
-      "tipo": "collegato",
-      "etichetta": "è un modo alternativo di adempiere la"
-    },
-    {
-      "da": "obiezione-di-coscienza",
-      "a": "dovere-di-fedelta",
-      "tipo": "collegato",
-      "etichetta": "non contraddice il"
+      "tipo": "esempio-di",
+      "etichetta": "è un modo di adempiere la"
     },
     {
       "da": "capacita-contributiva",
@@ -596,12 +590,6 @@
       "etichetta": "presuppone la"
     },
     {
-      "da": "formazioni-sociali",
-      "a": "diritti-inviolabili",
-      "tipo": "collegato",
-      "etichetta": "tutela anche al loro interno"
-    },
-    {
       "da": "riserva-di-giurisdizione",
       "a": "liberta-negative",
       "tipo": "collegato",
@@ -624,6 +612,36 @@
       "a": "principio-solidaristico",
       "tipo": "collegato",
       "etichetta": "si integra con il"
+    },
+    {
+      "da": "liberta-positive",
+      "a": "diritti-pubblici-soggettivi",
+      "tipo": "esempio-di",
+      "etichetta": "sono una pretesa tra i"
+    },
+    {
+      "da": "costituzione-rigida",
+      "a": "liberta-negative",
+      "tipo": "collegato",
+      "etichetta": "rafforza la garanzia delle"
+    },
+    {
+      "da": "elettorato-attivo",
+      "a": "diritti-pubblici-soggettivi",
+      "tipo": "esempio-di",
+      "etichetta": "è uno dei"
+    },
+    {
+      "da": "insindacabilita-parlamentare",
+      "a": "principio-di-uguaglianza",
+      "tipo": "contrasta",
+      "etichetta": "è una deroga al"
+    },
+    {
+      "da": "funzionario-pubblico",
+      "a": "diritti-inviolabili",
+      "tipo": "collegato",
+      "etichetta": "risponde degli atti che violano i"
     }
   ],
   "eventi": [
@@ -713,146 +731,272 @@
     "figli": [
       {
         "testo": "Libertà e autonomia",
+        "nota": "Scegliere i propri interessi al riparo da interferenze esterne",
         "concetto": "liberta",
         "figli": [
           {
             "testo": "Concetti di relazione",
-            "nota": "misura e limiti fissati dall'ordinamento"
+            "nota": "Misura e limiti fissati dall'ordinamento; limite: la libertà altrui"
           },
           {
-            "testo": "Aspetto formale e sostanziale"
+            "testo": "Aspetto formale e sostanziale",
+            "nota": "Garantite da norme / rese operanti dalle condizioni economiche"
           },
           {
-            "testo": "Degli antichi e dei moderni"
+            "testo": "Libertà degli antichi e dei moderni",
+            "nota": "Sovranità esercitata insieme / autonomia dai pubblici poteri"
+          },
+          {
+            "testo": "Riconosciute dallo Stato di diritto",
+            "nota": "Contro lo Stato assoluto, costituzioni di fine XVIII sec. d.C.",
+            "concetto": "stato-di-diritto"
           }
         ]
       },
       {
         "testo": "Eguaglianza formale",
+        "nota": "Art. 3 c. I: tutti eguali davanti alla legge",
         "concetto": "principio-di-uguaglianza",
         "figli": [
           {
             "testo": "Pari dignità sociale",
+            "nota": "Non contano titolo, grado o classe",
             "concetto": "pari-dignita-sociale"
           },
           {
-            "testo": "Sette divieti di distinzione",
+            "testo": "Divieto di discriminazione",
+            "nota": "Sette fattori dell'art. 3; leggi 903/1977 e 205/1993",
             "concetto": "divieto-di-discriminazione",
-            "nota": "discriminazione diretta e indiretta"
+            "figli": [
+              {
+                "testo": "Discriminazione diretta",
+                "nota": "Trattamento meno favorevole per razza o origine etnica"
+              },
+              {
+                "testo": "Discriminazione indiretta",
+                "nota": "Criterio apparentemente neutro che svantaggia un gruppo"
+              }
+            ]
           },
           {
-            "testo": "Deroghe",
-            "nota": "artt. 29, 68, 90, 98, 122"
+            "testo": "Destinatari: anche gli stranieri",
+            "nota": "Pur dicendo «cittadini», vale per molte situazioni anche per stranieri",
+            "concetto": "cittadinanza"
+          },
+          {
+            "testo": "Deroghe costituzionali",
+            "nota": "Prevale un altro valore costituzionale",
+            "figli": [
+              {
+                "testo": "Eguaglianza dei coniugi limitata",
+                "nota": "Art. 29: a garanzia dell'unità familiare"
+              },
+              {
+                "testo": "Insindacabilità di eletti",
+                "nota": "Artt. 68 e 122: opinioni e voti non perseguibili",
+                "concetto": "insindacabilita-parlamentare"
+              },
+              {
+                "testo": "Presidente della Repubblica",
+                "nota": "Art. 90: sottratto alla giurisdizione ordinaria per reati presidenziali"
+              },
+              {
+                "testo": "Limiti all'iscrizione ai partiti",
+                "nota": "Art. 98: la legge può limitarla per alcune categorie"
+              }
+            ]
           },
           {
             "testo": "Ragionevolezza",
-            "concetto": "ragionevolezza",
-            "nota": "sent. n. 200/1972"
+            "nota": "Situazioni uguali trattate ugualmente; sent. n. 200/1972",
+            "concetto": "ragionevolezza"
           }
         ]
       },
       {
         "testo": "Eguaglianza sostanziale",
+        "nota": "Art. 3 c. II: rimuovere gli ostacoli di fatto",
         "concetto": "uguaglianza-sostanziale",
         "figli": [
           {
-            "testo": "Rimuovere gli ostacoli",
-            "nota": "art. 3 comma II"
+            "testo": "Compito della Repubblica",
+            "nota": "Legislatore e tutti i pubblici poteri, anche le Regioni"
           },
           {
-            "testo": "Stato sociale",
+            "testo": "Segna lo Stato sociale",
+            "nota": "Passaggio dallo Stato di diritto allo Stato sociale",
             "concetto": "stato-sociale"
           },
           {
-            "testo": "Specificazioni",
-            "nota": "artt. 4, 24, 34, 36, 38"
+            "testo": "Norme che la specificano",
+            "nota": "Artt. 4, 24, 34, 36, 38; anche 37, 48, 51"
+          },
+          {
+            "testo": "Diritti sociali",
+            "nota": "Pari opportunità, non risultati identici",
+            "concetto": "diritti-sociali"
           }
         ]
       },
       {
         "testo": "Diritti pubblici soggettivi",
+        "nota": "Interessi protetti in via diretta e immediata",
         "concetto": "diritti-pubblici-soggettivi",
         "figli": [
           {
             "testo": "Libertà dallo Stato",
-            "concetto": "liberta-negative",
-            "nota": "comportamento omissivo"
+            "nota": "Pretesa a un comportamento omissivo dei pubblici poteri",
+            "concetto": "liberta-negative"
           },
           {
             "testo": "Libertà nello Stato",
-            "nota": "intervento attivo"
+            "nota": "Pretesa a un intervento attivo e alla partecipazione",
+            "concetto": "liberta-positive"
           },
           {
-            "testo": "Difesa",
-            "concetto": "diritto-di-difesa",
-            "nota": "art. 24 e giusto processo"
+            "testo": "Garanzie rafforzate",
+            "nota": "Oltre la riserva di legge: norme puntuali, rigidità, sindacato",
+            "figli": [
+              {
+                "testo": "Costituzione rigida",
+                "nota": "Il legislatore ordinario non può comprimere le libertà",
+                "concetto": "costituzione-rigida"
+              },
+              {
+                "testo": "Sindacato di costituzionalità",
+                "nota": "La Corte annulla le leggi che violano le libertà"
+              }
+            ]
           },
           {
-            "testo": "Voto e petizione",
-            "concetto": "petizione",
-            "nota": "artt. 48 e 50"
-          },
-          {
-            "testo": "Uffici e cariche",
-            "concetto": "accesso-ai-pubblici-uffici",
-            "nota": "art. 51"
+            "testo": "Diritti che non sono libertà",
+            "figli": [
+              {
+                "testo": "Diritto di difesa",
+                "nota": "Art. 24 c. II: inviolabile in ogni stato e grado",
+                "concetto": "diritto-di-difesa",
+                "figli": [
+                  {
+                    "testo": "Mezzi per i non abbienti",
+                    "nota": "Assicurati davanti a ogni giurisdizione"
+                  },
+                  {
+                    "testo": "Giusto processo",
+                    "nota": "Art. 111, inserito dalla l. cost. n. 2/1999",
+                    "concetto": "giusto-processo"
+                  }
+                ]
+              },
+              {
+                "testo": "Diritto di voto",
+                "nota": "Art. 48: elezioni e referendum",
+                "concetto": "elettorato-attivo"
+              },
+              {
+                "testo": "Petizione",
+                "nota": "Art. 50: richiesta alle Camere; incidenza quasi nulla",
+                "concetto": "petizione"
+              },
+              {
+                "testo": "Accesso a uffici e cariche",
+                "nota": "Art. 51; pari opportunità dalla l. cost. n. 1/2003",
+                "concetto": "accesso-ai-pubblici-uffici"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Doveri",
+        "testo": "Doveri costituzionali",
+        "nota": "Prestazioni imposte per necessità e rilevanza sociale",
         "concetto": "doveri-costituzionali",
         "figli": [
           {
-            "testo": "Fedeltà",
-            "concetto": "dovere-di-fedelta",
-            "nota": "art. 54"
+            "testo": "Fondamento: solidarietà",
+            "nota": "Art. 2: doveri inderogabili di solidarietà",
+            "concetto": "principio-solidaristico"
+          },
+          {
+            "testo": "Fedeltà alla Repubblica",
+            "nota": "Art. 54: fedeltà ai principi repubblicani",
+            "concetto": "dovere-di-fedelta"
           },
           {
             "testo": "Difesa della Patria",
+            "nota": "Art. 52: «sacro dovere» del cittadino",
             "concetto": "difesa-della-patria",
-            "nota": "art. 52, leva sospesa"
+            "figli": [
+              {
+                "testo": "Obiezione di coscienza",
+                "nota": "Leva adempiuta con il servizio civile",
+                "concetto": "obiezione-di-coscienza"
+              },
+              {
+                "testo": "Leva sospesa dal 1° gennaio 2005",
+                "nota": "Obbligo solo per stato di guerra o grave crisi internazionale"
+              }
+            ]
           },
           {
-            "testo": "Obiezione di coscienza",
-            "concetto": "obiezione-di-coscienza"
+            "testo": "Dovere del lavoro",
+            "nota": "Art. 4 c. II: attività che concorra al progresso della società"
           },
           {
-            "testo": "Lavoro",
-            "nota": "art. 4 comma II"
+            "testo": "Prestazioni patrimoniali",
+            "nota": "Artt. 23 e 53: concorso alle spese pubbliche",
+            "figli": [
+              {
+                "testo": "Capacità contributiva",
+                "nota": "Art. 53: si paga secondo la forza economica",
+                "concetto": "capacita-contributiva"
+              },
+              {
+                "testo": "Progressività tributaria",
+                "nota": "Aliquote crescenti col reddito, non proporzionali",
+                "concetto": "progressivita-tributaria"
+              }
+            ]
           },
           {
-            "testo": "Tributi",
-            "concetto": "capacita-contributiva",
-            "nota": "progressività, artt. 23 e 53"
-          },
-          {
-            "testo": "Voto",
-            "nota": "dovere civico"
+            "testo": "Voto come dovere civico",
+            "nota": "Art. 48 c. II: senza sanzioni giuridiche efficaci",
+            "concetto": "caratteri-del-voto"
           }
         ]
       },
       {
-        "testo": "Art. 2 e garanzie",
+        "testo": "Art. 2 e garanzie delle libertà",
         "figli": [
           {
             "testo": "Diritti inviolabili",
+            "nota": "Riconosciuti, non concessi dallo Stato; elenco aperto",
             "concetto": "diritti-inviolabili",
-            "nota": "riconosciuti, non illimitabili"
+            "figli": [
+              {
+                "testo": "Inviolabile non vuol dire illimitabile",
+                "nota": "Il nucleo non si sopprime, nemmeno con la revisione"
+              },
+              {
+                "testo": "Tutela dentro le formazioni sociali",
+                "nota": "L'autonomia del gruppo non cancella i diritti dei membri",
+                "concetto": "formazioni-sociali"
+              }
+            ]
           },
           {
             "testo": "Riserva di legge",
-            "concetto": "riserva-di-legge",
-            "nota": "casi e modi"
+            "nota": "Regola generale su casi e modi, decisa dal Parlamento",
+            "concetto": "riserva-di-legge"
           },
           {
             "testo": "Riserva di giurisdizione",
-            "concetto": "riserva-di-giurisdizione",
-            "nota": "atto motivato del giudice"
+            "nota": "Provvedimento concreto: atto motivato del giudice",
+            "concetto": "riserva-di-giurisdizione"
           },
           {
-            "testo": "Art. 28",
-            "nota": "responsabilità dei pubblici dipendenti"
+            "testo": "Responsabilità dei funzionari",
+            "nota": "Art. 28: rispondono direttamente; impiegati statali per dolo o colpa grave",
+            "concetto": "funzionario-pubblico"
           }
         ]
       }

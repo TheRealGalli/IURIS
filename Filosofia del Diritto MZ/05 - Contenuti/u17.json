@@ -213,7 +213,7 @@
     {
       "da": "motivazione-della-sentenza",
       "a": "common-law",
-      "tipo": "parte-di",
+      "tipo": "collegato",
       "etichetta": "è al centro del"
     },
     {
@@ -232,7 +232,7 @@
       "da": "onesta-delle-motivazioni",
       "a": "motivazione-della-sentenza",
       "tipo": "collegato",
-      "etichetta": "è un problema della"
+      "etichetta": "è una questione sulla"
     },
     {
       "da": "realismo-giuridico-americano",
@@ -250,13 +250,13 @@
       "da": "karl-llewellyn",
       "a": "motivazione-della-sentenza",
       "tipo": "interpreta",
-      "etichetta": "vede una convenzione dietro la"
+      "etichetta": "ritiene dovuta per convenzione la"
     },
     {
       "da": "generalita-delle-ragioni",
       "a": "motivazione-della-sentenza",
       "tipo": "parte-di",
-      "etichetta": "è l'effetto della"
+      "etichetta": "è un carattere della"
     },
     {
       "da": "generalita-delle-ragioni",
@@ -267,7 +267,7 @@
     {
       "da": "generalita-delle-ragioni",
       "a": "obiter-dictum",
-      "tipo": "contrasta",
+      "tipo": "collegato",
       "etichetta": "rende incerto il confine dell'"
     },
     {
@@ -303,8 +303,50 @@
     {
       "da": "obiter-dictum",
       "a": "onere-della-prova",
-      "tipo": "collegato",
+      "tipo": "causa",
       "etichetta": "inverte l'"
+    },
+    {
+      "da": "obiter-dictum",
+      "a": "ratio-decidendi",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "realismo-giuridico-americano",
+      "a": "giustificazione-ex-post",
+      "tipo": "crea",
+      "etichetta": "sostiene la tesi della"
+    },
+    {
+      "da": "karl-llewellyn",
+      "a": "realismo-giuridico-americano",
+      "tipo": "parte-di",
+      "etichetta": "è un esponente del"
+    },
+    {
+      "da": "generalita-delle-ragioni",
+      "a": "onere-della-prova",
+      "tipo": "causa",
+      "etichetta": "sposta l'"
+    },
+    {
+      "da": "regole-di-non-citazione",
+      "a": "precedente-giudiziale",
+      "tipo": "contrasta",
+      "etichetta": "negano il valore di"
+    },
+    {
+      "da": "effetto-selettivo",
+      "a": "casi-difficili",
+      "tipo": "causa",
+      "etichetta": "porta in appello soprattutto"
+    },
+    {
+      "da": "realismo-giuridico-americano",
+      "a": "ratio-decidendi",
+      "tipo": "interpreta",
+      "etichetta": "riduce a scelta del giudice la"
     }
   ],
   "eventi": [
@@ -332,82 +374,173 @@
     "figli": [
       {
         "testo": "Che cos'è e quanto conta",
+        "nota": "Spiegazione scritta delle ragioni: al centro della scena nel common law",
         "concetto": "motivazione-della-sentenza",
         "figli": [
           {
             "testo": "Poche decisioni motivate, ma decisive",
-            "nota": "strutturano il diritto"
+            "nota": "Una porzione limitata delle decisioni, ma dicono che cos'è il diritto",
+            "figli": [
+              {
+                "testo": "Corte Suprema degli Stati Uniti",
+                "nota": "Motiva distesamente solo una minima parte dei casi",
+                "concetto": "corte-suprema-degli-stati-uniti"
+              },
+              {
+                "testo": "Motivazioni e precedenti",
+                "nota": "Ciò che la corte scrive servirà a decidere i casi futuri",
+                "concetto": "precedente-giudiziale"
+              }
+            ]
           },
           {
-            "testo": "USA: motivazione della corte",
-            "concetto": "motivazione-della-corte"
+            "testo": "Stati Uniti e Gran Bretagna",
+            "nota": "Chi scrive la motivazione in un collegio",
+            "figli": [
+              {
+                "testo": "USA: motivazione della corte",
+                "nota": "Un'unica motivazione, condivisa dalla maggioranza",
+                "concetto": "motivazione-della-corte"
+              },
+              {
+                "testo": "GB: ogni giudice motiva",
+                "nota": "Avvocati e giudici futuri devono ricomporre la ratio decidendi"
+              }
+            ]
           },
           {
-            "testo": "GB: ogni giudice motiva",
-            "nota": "ratio da ricomporre"
-          },
-          {
-            "testo": "Schema: fatti, processo, diritto, esito"
+            "testo": "Schema di una motivazione",
+            "nota": "Nessuna forma standard; di solito cinque parti",
+            "figli": [
+              {
+                "testo": "1. Fatti: servono a distinguere",
+                "nota": "Quanto basta a capire il contesto e a distinguere il caso da altri",
+                "concetto": "distinguishing"
+              },
+              {
+                "testo": "2. Situazione processuale",
+                "nota": "Che cosa è successo nei gradi precedenti"
+              },
+              {
+                "testo": "3. Diritto rilevante",
+                "nota": "Come la corte lo intende: è ciò che diventerà precedente"
+              },
+              {
+                "testo": "4. Applicazione ai fatti",
+                "nota": "Il diritto applicato ai fatti particolari del caso"
+              },
+              {
+                "testo": "5. Conclusione",
+                "nota": "Decide la lite tra le parti"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Onestà",
+        "testo": "Le motivazioni sono oneste?",
+        "nota": "Per Schauer molte non sono del tutto oneste",
         "concetto": "onesta-delle-motivazioni",
         "figli": [
           {
-            "testo": "Realisti: soluzione intuita, poi giustificata",
+            "testo": "Realisti: motivi reali e motivi dichiarati",
+            "nota": "Le vere ragioni differiscono da come il giudice spiega la decisione",
+            "concetto": "realismo-giuridico-americano"
+          },
+          {
+            "testo": "Soluzione intuita, poi giustificata",
+            "nota": "Scelta intuitiva e olistica, poi la ricerca di un sostegno giuridico",
             "concetto": "giustificazione-ex-post"
           },
           {
-            "testo": "Llewellyn: convenzione di giustificare"
+            "testo": "Llewellyn: obbligo di giustificare",
+            "nota": "Per convenzione il giudice deve fondarsi sulle regole giuridiche",
+            "concetto": "karl-llewellyn"
           },
           {
-            "testo": "Scopo: sostenere, non raccontare"
+            "testo": "Ricostruzione dominante, non radicale",
+            "nota": "Anche giudici non realisti parlano di giudizi che «non possono essere sostenuti»"
+          },
+          {
+            "testo": "Resoconto o giustificazione?",
+            "nota": "Per Schauer la motivazione sostiene la decisione, non ne racconta la genesi"
           }
         ]
       },
       {
         "testo": "Offrire ragioni",
-        "concetto": "generalita-delle-ragioni",
+        "nota": "Meno comune di quanto si dica; tipico dei giudizi d'appello",
         "figli": [
           {
-            "testo": "Ragione più generale della decisione"
+            "testo": "Generalità delle ragioni",
+            "nota": "La ragione è più generale della decisione: è già una regola",
+            "concetto": "generalita-delle-ragioni"
           },
           {
-            "testo": "Impegno per il futuro: come una promessa"
+            "testo": "Impegno per il futuro: come una promessa",
+            "nota": "Genera affidamento e un impegno prima facie sui casi successivi"
           },
           {
-            "testo": "Costo: meno libertà su casi ignoti"
+            "testo": "Costo: meno libertà su casi ignoti",
+            "nota": "Più ampia è la ragione, più la corte si vincola"
           }
         ]
       },
       {
         "testo": "Ratio e dicta rivisitati",
-        "concetto": "obiter-dictum",
+        "nota": "La distinzione tradizionale corretta sul piano pratico e teorico",
         "figli": [
           {
-            "testo": "Anche i dicta invertono l'onere della prova"
+            "testo": "Ratio decidendi",
+            "nota": "Ciò che è necessario a sostenere il risultato: vincola",
+            "concetto": "ratio-decidendi"
           },
           {
-            "testo": "Ratio = ciò che il giudice vuole seguire"
+            "testo": "Obiter dictum",
+            "nota": "Tutto il resto: più facile da scartare in seguito",
+            "concetto": "obiter-dictum"
+          },
+          {
+            "testo": "Anche i dicta spostano l'onere della prova",
+            "nota": "Effetto pratico più forte di quanto dica la concezione tradizionale",
+            "concetto": "onere-della-prova"
+          },
+          {
+            "testo": "Distinzione incerta: lettura realista",
+            "nota": "Il giudice chiama ratio ciò che vuole seguire e dicta il resto"
           }
         ]
       },
       {
         "testo": "Declino delle decisioni motivate",
-        "concetto": "decisioni-sommarie",
+        "nota": "Corti d'appello sovraccariche rinunciano a motivare per esteso",
         "figli": [
           {
-            "testo": "1986–2008: appelli +100%, giudici +15%"
+            "testo": "1986–2008: appelli +100%, giudici +15%",
+            "nota": "Il carico per giudice d'appello è quasi raddoppiato"
           },
           {
-            "testo": "Eccezione all'effetto selettivo: detenuti",
+            "testo": "Effetto selettivo",
+            "nota": "In appello arrivano soprattutto casi difficili",
             "concetto": "effetto-selettivo"
           },
           {
-            "testo": "Motivazioni brevi, solo tra le parti",
+            "testo": "Eccezione: appelli dei detenuti",
+            "nota": "Qui arrivano in appello anche molti casi facili"
+          },
+          {
+            "testo": "Decisioni sommarie",
+            "nota": "Dagli anni '70: decisione subito dopo l'udienza o con ordine scritto",
+            "concetto": "decisioni-sommarie"
+          },
+          {
+            "testo": "Regole di non citazione",
+            "nota": "La breve motivazione non deve avere valore di precedente",
             "concetto": "regole-di-non-citazione"
+          },
+          {
+            "testo": "Ragioni solo tra le parti",
+            "nota": "Le parti sanno perché, la corte non si vincola per il futuro"
           }
         ]
       }

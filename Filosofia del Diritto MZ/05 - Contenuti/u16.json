@@ -423,7 +423,7 @@
       "da": "stato-regolatore",
       "a": "interpretazione-della-legge",
       "tipo": "causa",
-      "etichetta": "moltiplica l'"
+      "etichetta": "moltiplica i casi di"
     },
     {
       "da": "jeremy-bentham",
@@ -440,13 +440,13 @@
     {
       "da": "hart",
       "a": "dibattito-hart-fuller",
-      "tipo": "parte-di",
+      "tipo": "collegato",
       "etichetta": "difende il nucleo chiaro nel"
     },
     {
       "da": "lon-fuller",
       "a": "dibattito-hart-fuller",
-      "tipo": "parte-di",
+      "tipo": "collegato",
       "etichetta": "nega il nucleo chiaro nel"
     },
     {
@@ -464,20 +464,20 @@
     {
       "da": "lon-fuller",
       "a": "scopo-della-norma",
-      "tipo": "interpreta",
-      "etichetta": "mette sempre al centro lo"
+      "tipo": "collegato",
+      "etichetta": "fa dipendere il nucleo dallo"
     },
     {
       "da": "dibattito-hart-fuller",
       "a": "veicoli-nel-parco",
       "tipo": "collegato",
-      "etichetta": "nasce dall'esempio dei"
+      "etichetta": "ruota attorno all'esempio dei"
     },
     {
       "da": "dibattito-hart-fuller",
       "a": "interpretazione-della-legge",
-      "tipo": "parte-di",
-      "etichetta": "riguarda il ruolo del testo nell'"
+      "tipo": "collegato",
+      "etichetta": "discute il ruolo del testo nell'"
     },
     {
       "da": "vaghezza",
@@ -495,7 +495,7 @@
       "da": "trama-aperta",
       "a": "nucleo-e-penombra",
       "tipo": "collegato",
-      "etichetta": "corrisponde alla penombra:"
+      "etichetta": "affiora nei casi di penombra:"
     },
     {
       "da": "lavori-preparatori",
@@ -519,25 +519,19 @@
       "da": "intenzione-del-legislatore",
       "a": "scopo-della-norma",
       "tipo": "contrasta",
-      "etichetta": "non va confusa con lo"
+      "etichetta": "si distingue dallo"
     },
     {
       "da": "scopo-della-norma",
       "a": "interpretazione-della-legge",
       "tipo": "parte-di",
-      "etichetta": "è criterio dell'"
-    },
-    {
-      "da": "karl-llewellyn",
-      "a": "scopo-della-norma",
-      "tipo": "interpreta",
-      "etichetta": "chiama ragione declamata lo"
+      "etichetta": "è un criterio dell'"
     },
     {
       "da": "golden-rule",
       "a": "interpretazione-della-legge",
       "tipo": "parte-di",
-      "etichetta": "è regola inglese dell'"
+      "etichetta": "è una regola inglese dell'"
     },
     {
       "da": "golden-rule",
@@ -549,7 +543,7 @@
       "da": "defettibilita",
       "a": "interpretazione-della-legge",
       "tipo": "collegato",
-      "etichetta": "caratterizza la lettura letterale nell'"
+      "etichetta": "rende superabile la lettera nell'"
     },
     {
       "da": "canoni-interpretativi",
@@ -567,13 +561,13 @@
       "da": "stato-di-diritto",
       "a": "testualismo",
       "tipo": "influenza",
-      "etichetta": "sostiene il"
+      "etichetta": "è un argomento a favore del"
     },
     {
       "da": "presunzione",
       "a": "interpretazione-della-legge",
       "tipo": "collegato",
-      "etichetta": "descrive il primato del testo nell'"
+      "etichetta": "esprime il primato del testo nell'"
     },
     {
       "da": "karl-llewellyn",
@@ -586,6 +580,60 @@
       "a": "scopo-della-norma",
       "tipo": "collegato",
       "etichetta": "dichiara apertamente lo"
+    },
+    {
+      "da": "casi-facili",
+      "a": "casi-difficili",
+      "tipo": "parte-di",
+      "etichetta": "sono una delle due classi di"
+    },
+    {
+      "da": "trama-aperta",
+      "a": "casi-difficili",
+      "tipo": "causa",
+      "etichetta": "genera"
+    },
+    {
+      "da": "hart",
+      "a": "trama-aperta",
+      "tipo": "crea",
+      "etichetta": "introduce l'espressione"
+    },
+    {
+      "da": "hart",
+      "a": "veicoli-nel-parco",
+      "tipo": "crea",
+      "etichetta": "propone l'esempio dei"
+    },
+    {
+      "da": "frederick-schauer",
+      "a": "lon-fuller",
+      "tipo": "contrasta",
+      "etichetta": "critica la tesi contestuale di"
+    },
+    {
+      "da": "vaghezza",
+      "a": "discrezionalita",
+      "tipo": "causa",
+      "etichetta": "richiede la"
+    },
+    {
+      "da": "stato-di-diritto",
+      "a": "discrezionalita",
+      "tipo": "contrasta",
+      "etichetta": "diffida della"
+    },
+    {
+      "da": "defettibilita",
+      "a": "presunzione",
+      "tipo": "collegato",
+      "etichetta": "esprime la stessa idea della"
+    },
+    {
+      "da": "presunzione",
+      "a": "onere-della-prova",
+      "tipo": "collegato",
+      "etichetta": "inverte l'"
     }
   ],
   "eventi": [],
@@ -594,95 +642,180 @@
     "figli": [
       {
         "testo": "Perché se ne fa tanta",
+        "nota": "Le leggi dettagliate hanno accresciuto, non ridotto, l'intervento dei giudici",
         "concetto": "stato-regolatore",
         "figli": [
           {
-            "testo": "Bentham: regole precise, niente giudici"
+            "testo": "Bentham: leggi precise, niente interpreti",
+            "nota": "Fautore della codificazione; temeva i giudici creativi",
+            "concetto": "jeremy-bentham"
           },
           {
-            "testo": "Stato regolatore: più leggi, più liti"
+            "testo": "Più leggi, più interpretazione",
+            "nota": "Leggi scritte male, scelte rinviate ai giudici, vita troppo complessa"
           }
         ]
       },
       {
         "testo": "Il ruolo del testo",
+        "nota": "L'interpretazione comincia di solito dalle parole della legge",
         "concetto": "interpretazione-della-legge",
         "figli": [
           {
-            "testo": "Hart: nucleo e penombra (continuum)",
-            "concetto": "nucleo-e-penombra"
+            "testo": "Dibattito Hart–Fuller",
+            "nota": "Esiste un nucleo di significato chiaro indipendente dallo scopo?",
+            "concetto": "dibattito-hart-fuller",
+            "figli": [
+              {
+                "testo": "Veicoli nel parco",
+                "nota": "Esempio di Hart (1958): l'auto è chiara, bici e pattini sono dubbi",
+                "concetto": "veicoli-nel-parco"
+              },
+              {
+                "testo": "Nucleo e penombra (Hart)",
+                "nota": "Un continuum; nella penombra il giudice decide come un legislatore",
+                "concetto": "nucleo-e-penombra"
+              },
+              {
+                "testo": "Fuller: nessun nucleo senza scopo",
+                "nota": "Autocarro-monumento: è un veicolo, ma vietarlo non ha senso",
+                "concetto": "lon-fuller"
+              },
+              {
+                "testo": "Schauer: le parole hanno un significato",
+                "nota": "Le convenzioni linguistiche danno significato anche fuori contesto",
+                "concetto": "frederick-schauer"
+              }
+            ]
           },
           {
-            "testo": "Fuller: nessun nucleo senza scopo",
-            "concetto": "lon-fuller"
-          },
-          {
-            "testo": "Schauer: le parole hanno un significato",
-            "nota": "convenzioni linguistiche"
-          },
+            "testo": "Il testo è diritto, non prova",
+            "nota": "Conta per ciò che è, non come indizio della volontà del Parlamento"
+          }
+        ]
+      },
+      {
+        "testo": "Casi facili e casi difficili",
+        "nota": "Tre tipi: testo chiaro, testo muto, testo chiaro ma inaccettabile",
+        "concetto": "casi-difficili",
+        "figli": [
           {
             "testo": "Casi facili: il testo decide",
-            "concetto": "casi-difficili"
-          }
-        ]
-      },
-      {
-        "testo": "Il testo non dà soluzione",
-        "figli": [
-          {
-            "testo": "Vaghezza assoluta",
-            "concetto": "vaghezza",
-            "nota": "«ragionevole», «eccessivo»"
+            "nota": "Linguaggio chiaro e soluzione sensata: di norma decisiva",
+            "concetto": "casi-facili"
           },
           {
-            "testo": "Trama aperta",
-            "concetto": "trama-aperta",
-            "nota": "vaghezza latente, caso insolito"
+            "testo": "Il testo non dà soluzione",
+            "nota": "Indeterminatezza linguistica: il giudice guarda oltre le parole",
+            "figli": [
+              {
+                "testo": "Vaghezza assoluta",
+                "nota": "«Ragionevole», «eccessivo»: ogni applicazione richiede un giudizio",
+                "concetto": "vaghezza"
+              },
+              {
+                "testo": "Trama aperta",
+                "nota": "Vaghezza latente di parole precise, che affiora davanti al caso insolito",
+                "concetto": "trama-aperta"
+              },
+              {
+                "testo": "Discrezionalità del giudice",
+                "nota": "Per Hart il giudice agisce come un legislatore",
+                "concetto": "discrezionalita"
+              },
+              {
+                "testo": "Lavori preparatori",
+                "nota": "Commissioni, audizioni, dibattiti: ammessi dai favorevoli, non dai testualisti",
+                "concetto": "lavori-preparatori"
+              },
+              {
+                "testo": "Intenzione e scopo",
+                "nota": "I legislatori hanno intenzioni, le leggi hanno scopi",
+                "figli": [
+                  {
+                    "testo": "Intenzione del legislatore",
+                    "nota": "Appartiene ai legislatori; si prova con i lavori preparatori",
+                    "concetto": "intenzione-del-legislatore"
+                  },
+                  {
+                    "testo": "Scopo della legge",
+                    "nota": "Fine della legge; spesso si ricava dal solo testo",
+                    "concetto": "scopo-della-norma"
+                  },
+                  {
+                    "testo": "Ragione declamata (Llewellyn)",
+                    "nota": "La legge che proclama apertamente il proprio scopo",
+                    "concetto": "ragione-declamata"
+                  }
+                ]
+              }
+            ]
           },
           {
-            "testo": "Lavori preparatori?",
-            "concetto": "lavori-preparatori",
-            "nota": "favorevoli contro testualisti"
-          },
-          {
-            "testo": "Intenzione ≠ scopo",
-            "concetto": "scopo-della-norma",
-            "nota": "ragione declamata (Llewellyn)"
-          }
-        ]
-      },
-      {
-        "testo": "Il testo dà una soluzione inaccettabile",
-        "figli": [
-          {
-            "testo": "Golden rule",
-            "concetto": "golden-rule",
-            "nota": "salvo risultati assurdi"
-          },
-          {
-            "testo": "Per il testo: democrazia",
-            "concetto": "testualismo"
-          },
-          {
-            "testo": "Contro: ragione, intenzione, scopo"
-          },
-          {
-            "testo": "Lettera defettibile: presunzione",
-            "concetto": "defettibilita",
-            "nota": "punto di partenza, non di arrivo"
+            "testo": "Il testo dà una soluzione inaccettabile",
+            "nota": "Le parole rispondono, ma l'esito pare assurdo o contrario allo scopo",
+            "figli": [
+              {
+                "testo": "Golden rule",
+                "nota": "Diritto inglese: vale il significato ordinario, salvo risultati assurdi",
+                "concetto": "golden-rule"
+              },
+              {
+                "testo": "Per il primato del testo",
+                "nota": "Che cosa sia assurdo dipende da chi guarda",
+                "concetto": "testualismo",
+                "figli": [
+                  {
+                    "testo": "Stato di diritto",
+                    "nota": "Diffida della discrezionalità dei singoli decisori",
+                    "concetto": "stato-di-diritto"
+                  },
+                  {
+                    "testo": "Argomento democratico",
+                    "nota": "Il Parlamento vota parole, non scopi o giustificazioni di fondo"
+                  }
+                ]
+              },
+              {
+                "testo": "Contro: ragione, intenzione, scopo",
+                "nota": "Il giudice deve dare un senso alla legge, non seguirla fino al ridicolo"
+              },
+              {
+                "testo": "La scelta dipende dal contesto",
+                "nota": "Da quanto ci si fida del giudizio dei giudici in quel settore"
+              },
+              {
+                "testo": "Lettera defettibile",
+                "nota": "Criterio principale, superabile se assurdo o contrario a intenzione e scopo",
+                "concetto": "defettibilita"
+              },
+              {
+                "testo": "Presunzione a favore del testo",
+                "nota": "Si presume che la legge significhi ciò che dice il testo",
+                "concetto": "presunzione"
+              },
+              {
+                "testo": "Onere della prova",
+                "nota": "La presunzione lo inverte: grava su chi vuole discostarsi dal testo",
+                "concetto": "onere-della-prova"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Canoni interpretativi",
+        "nota": "Regole di metodo per leggere insieme disposizioni chiare",
         "concetto": "canoni-interpretativi",
         "figli": [
           {
             "testo": "Expressio unius est exclusio alterius",
+            "nota": "Le omissioni valgono come esclusioni",
             "concetto": "expressio-unius"
           },
           {
-            "testo": "Lettura congiunta e coerente"
+            "testo": "Lettura congiunta e coerente",
+            "nota": "Disposizioni lette insieme in uno schema senza contraddizioni"
           }
         ]
       }

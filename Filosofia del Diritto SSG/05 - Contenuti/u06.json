@@ -344,103 +344,152 @@
     {
       "da": "john-l-austin",
       "a": "come-fare-cose-con-parole",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "scrive"
     },
     {
       "da": "john-l-austin",
       "a": "enunciato-performativo",
       "tipo": "crea",
-      "etichetta": "scopre"
+      "etichetta": "scopre l'"
     },
     {
       "da": "enunciato-performativo",
       "a": "enunciazioni-retiche-e-tetiche",
       "tipo": "collegato",
-      "etichetta": "si distingue in"
+      "etichetta": "si divide in"
     },
     {
-      "da": "enunciato-performativo",
-      "a": "promessa",
-      "tipo": "collegato",
-      "etichetta": "es."
+      "da": "promessa",
+      "a": "enunciato-performativo",
+      "tipo": "esempio-di",
+      "etichetta": "è un esempio di"
     },
     {
       "da": "gaetano-carcaterra",
       "a": "norma-costitutiva",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "teorizza la"
     },
     {
       "da": "enunciato-performativo",
       "a": "norma-costitutiva",
-      "tipo": "causa",
-      "etichetta": "fonda"
+      "tipo": "collegato",
+      "etichetta": "è il linguaggio della"
     },
     {
       "da": "norma-costitutiva",
       "a": "norme-secondarie-kelsen",
-      "tipo": "supera",
-      "etichetta": "non sono frammenti"
+      "tipo": "contrasta",
+      "etichetta": "contesta i frammenti delle"
     },
     {
       "da": "norma-costitutiva",
       "a": "norma-giuridica",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è un tipo di"
     },
     {
       "da": "norma-abrogativa",
       "a": "norma-costitutiva",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "è l'esempio classico di"
     },
     {
       "da": "legge-194",
       "a": "norma-costitutiva",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "è un esempio di"
     },
     {
       "da": "stefano-rodota",
       "a": "norma-costitutiva",
       "tipo": "interpreta",
-      "etichetta": "ne mostra l'ideologia"
+      "etichetta": "svela l'ideologia della"
     },
     {
       "da": "norma-costitutiva",
       "a": "funzione-del-diritto",
-      "tipo": "causa",
-      "etichetta": "ridefinisce"
+      "tipo": "influenza",
+      "etichetta": "ridefinisce la"
     },
     {
       "da": "funzione-del-diritto",
       "a": "tecnica-di-regolazione-sociale",
-      "tipo": "supera"
+      "tipo": "supera",
+      "etichetta": "va oltre la"
     },
     {
       "da": "john-searle",
       "a": "funzione-del-diritto",
       "tipo": "interpreta",
-      "etichetta": "costruisce la realtà sociale"
+      "etichetta": "spiega la nuova"
     },
     {
       "da": "gaetano-carcaterra",
       "a": "kelsen",
       "tipo": "contrasta",
-      "etichetta": "tutto è costitutivo"
+      "etichetta": "rovescia la tesi di"
     },
     {
       "da": "thomas-hobbes",
       "a": "leviatano",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "scrive"
     },
     {
-      "da": "john-searle",
-      "a": "john-l-austin",
-      "tipo": "collegato",
-      "etichetta": "prosegue la teoria degli atti linguistici di"
+      "da": "john-l-austin",
+      "a": "john-searle",
+      "tipo": "influenza",
+      "etichetta": "apre la strada a"
     },
     {
       "da": "legge-194",
       "a": "funzione-del-diritto",
       "tipo": "esempio-di",
-      "etichetta": "mostra che il diritto decide che cosa è vita"
+      "etichetta": "mostra la portata della"
+    },
+    {
+      "da": "come-fare-cose-con-parole",
+      "a": "enunciato-performativo",
+      "tipo": "crea",
+      "etichetta": "introduce l'"
+    },
+    {
+      "da": "enunciato-performativo",
+      "a": "proposizione-descrittiva",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "enunciato-performativo",
+      "a": "proposizione-prescrittiva",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "tommaso-d-aquino",
+      "a": "verita",
+      "tipo": "crea",
+      "etichetta": "definisce come corrispondenza la"
+    },
+    {
+      "da": "norma-costitutiva",
+      "a": "illecito",
+      "tipo": "crea",
+      "etichetta": "introduce il concetto di"
+    },
+    {
+      "da": "john-l-austin",
+      "a": "enunciazioni-retiche-e-tetiche",
+      "tipo": "crea",
+      "etichetta": "distingue word e world nelle"
+    },
+    {
+      "da": "costituzione",
+      "a": "norma-costitutiva",
+      "tipo": "esempio-di",
+      "etichetta": "contiene all'art. 1 una"
     }
   ],
   "eventi": [
@@ -529,62 +578,222 @@
     "testo": "Performativi e norme costitutive",
     "figli": [
       {
-        "testo": "Austin: fare cose con le parole",
+        "testo": "Il problema: solo paura della sanzione?",
+        "nota": "Seconda critica a Kelsen: il diritto è più di un comando",
+        "figli": [
+          {
+            "testo": "Hans Kelsen",
+            "nota": "Norme vere solo quelle munite di sanzione",
+            "concetto": "kelsen",
+            "figli": [
+              {
+                "testo": "Tecnica di regolazione sociale",
+                "nota": "Ordine sociale costruito con il timore della sanzione",
+                "concetto": "tecnica-di-regolazione-sociale"
+              },
+              {
+                "testo": "Norme secondarie (Kelsen)",
+                "nota": "Declassate a «frammenti di norma», anche le costituzionali",
+                "concetto": "norme-secondarie-kelsen"
+              }
+            ]
+          },
+          {
+            "testo": "Thomas Hobbes",
+            "nota": "Diritto come sola paura: saremmo «fermi a Hobbes»",
+            "concetto": "thomas-hobbes"
+          },
+          {
+            "testo": "Leviatano",
+            "nota": "Opera di Hobbes: lo Stato ottiene obbedienza con la paura",
+            "concetto": "leviatano"
+          },
+          {
+            "testo": "Costituzione, art. 1",
+            "nota": "«L'Italia è una Repubblica…»: essere, eppure sempre vera",
+            "concetto": "costituzione"
+          }
+        ]
+      },
+      {
+        "testo": "John L. Austin",
+        "nota": "Filosofo del linguaggio ordinario, Oxford (1911–1960)",
         "concetto": "john-l-austin",
         "figli": [
           {
-            "testo": "Terza funzione: performativa",
-            "concetto": "enunciato-performativo",
-            "nota": "compie l'azione che dice"
+            "testo": "Come fare cose con le parole",
+            "nota": "1962, postumo: azioni possibili solo dicendole",
+            "concetto": "come-fare-cose-con-parole"
           },
           {
-            "testo": "Sempre vere",
-            "nota": "lo stato di fatto è prodotto dal linguaggio; Tonga"
+            "testo": "Le tre funzioni del linguaggio",
+            "nota": "Raramente descriviamo o prescriviamo",
+            "figli": [
+              {
+                "testo": "Descrittiva",
+                "nota": "Rappresenta uno stato di cose: «oggi è una bella giornata»",
+                "concetto": "proposizione-descrittiva"
+              },
+              {
+                "testo": "Prescrittiva",
+                "nota": "Comanda, vieta, permette: «è vietato fumare»",
+                "concetto": "proposizione-prescrittiva"
+              },
+              {
+                "testo": "Performativa",
+                "nota": "Compie l'azione che dice di compiere: «ti prometto»",
+                "concetto": "enunciato-performativo"
+              }
+            ]
           },
           {
-            "testo": "Word / world",
+            "testo": "Perché il performativo è sempre vero",
+            "nota": "Lo stato di cose è prodotto dal linguaggio stesso",
+            "figli": [
+              {
+                "testo": "Verità come corrispondenza",
+                "nota": "Confronto tra ciò che dico e uno stato di cose esterno",
+                "concetto": "verita"
+              },
+              {
+                "testo": "Tommaso d'Aquino",
+                "nota": "Sua la formula della verità come corrispondenza",
+                "concetto": "tommaso-d-aquino"
+              },
+              {
+                "testo": "Promessa",
+                "nota": "Nasce appena detta, anche se poi non è mantenuta",
+                "concetto": "promessa"
+              },
+              {
+                "testo": "La prova di Tonga",
+                "nota": "Senza la parola «promettere» nessuno prometteva"
+              }
+            ]
+          },
+          {
+            "testo": "Word e world: retiche e tetiche",
+            "nota": "Austin dice word/world, i semiotici retiche/tetiche",
             "concetto": "enunciazioni-retiche-e-tetiche",
-            "nota": "retiche: basta il dire; tetiche: legittimazione"
+            "figli": [
+              {
+                "testo": "Retiche (word)",
+                "nota": "Mero dire: il linguaggio basta (ringraziare, pregare)"
+              },
+              {
+                "testo": "Tetiche (world)",
+                "nota": "Cambiano la realtà: serve la legittimazione di chi parla"
+              },
+              {
+                "testo": "Verità e validità si separano",
+                "nota": "«Vi dichiaro marito e moglie» in aula: vero, senza effetti",
+                "concetto": "validita"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Carcaterra: norme costitutive",
-        "concetto": "norma-costitutiva",
+        "testo": "Gaetano Carcaterra",
+        "nota": "Le norme costitutive; La forza costitutiva delle norme (anni '70)",
+        "concetto": "gaetano-carcaterra",
         "figli": [
           {
-            "testo": "Si dispone che D appartenga a S",
-            "nota": "verbo performativo del legislatore"
+            "testo": "Norma costitutiva",
+            "nota": "Istituisce un oggetto giuridico nel sistema",
+            "concetto": "norma-costitutiva",
+            "figli": [
+              {
+                "testo": "«Si dispone che D appartenga a S»",
+                "nota": "Seconda definizione di norma, accanto a «se A, deve essere B»"
+              },
+              {
+                "testo": "Il sistema S: l'ordinamento",
+                "nota": "Il legislatore vi introduce la determinazione D",
+                "concetto": "ordinamento-giuridico"
+              },
+              {
+                "testo": "Destinatario: il sistema",
+                "nota": "Valide appena poste, senza atti di adempimento",
+                "concetto": "destinatario-della-norma"
+              },
+              {
+                "testo": "Prima l'illecito, poi la sanzione",
+                "nota": "Una norma costitutiva introduce il concetto di illecito",
+                "concetto": "illecito"
+              },
+              {
+                "testo": "Norma abrogativa",
+                "nota": "Toglie validità a una norma: operativa subito",
+                "concetto": "norma-abrogativa"
+              }
+            ]
           },
           {
-            "testo": "Destinatario: il sistema",
-            "nota": "immediatamente valide"
+            "testo": "Le radici romanistiche",
+            "nota": "Il padre Antonio Carcaterra: a Roma atti fatti di parole"
           },
           {
-            "testo": "Sovraordinate alle prescrittive",
-            "nota": "prima il contratto, poi la nullità"
-          },
-          {
-            "testo": "Norma abrogativa",
-            "concetto": "norma-abrogativa"
+            "testo": "Tesi estrema: tutto è costitutivo",
+            "nota": "Rovescio di Kelsen: la prescrittività è una conseguenza"
           }
         ]
       },
       {
-        "testo": "Il costitutivo non è neutro",
+        "testo": "Le costitutive non sono neutre",
+        "nota": "Producono effetti prescrittivi indiretti",
+        "figli": [
+          {
+            "testo": "Le regole del gioco",
+            "nota": "Chi fissa il gioco decide come dobbiamo giocare"
+          },
+          {
+            "testo": "Esempi di effetti indiretti",
+            "nota": "Dire che cos'è un istituto è dire che cosa deve essere",
+            "figli": [
+              {
+                "testo": "La famiglia",
+                "nota": "Il sesso diverso presupposto restringe la scelta"
+              },
+              {
+                "testo": "Il contratto",
+                "nota": "Forza di legge entro i limiti: no alla libbra di carne"
+              },
+              {
+                "testo": "Stefano Rodotà",
+                "nota": "Il terribile diritto (1981): l'ideologia dietro le norme",
+                "concetto": "stefano-rodota"
+              },
+              {
+                "testo": "Legge 194 del 1978",
+                "nota": "Dice che cosa l'ordinamento considera vita protetta",
+                "concetto": "legge-194"
+              }
+            ]
+          },
+          {
+            "testo": "Abrogazione e libertà",
+            "nota": "Tolto un permesso: vuoto normativo o torna il divieto"
+          },
+          {
+            "testo": "Contro la tesi estrema",
+            "nota": "Impensabile negare portata prescrittiva al costitutivo"
+          }
+        ]
+      },
+      {
+        "testo": "La nuova funzione del diritto",
+        "nota": "Strumento con cui costruiamo la relazionalità sociale",
         "concetto": "funzione-del-diritto",
         "figli": [
           {
-            "testo": "Regole del gioco: famiglia, contratto",
-            "concetto": "stefano-rodota"
+            "testo": "Oltre la tecnica di regolazione",
+            "nota": "Non solo sanzione: contratti, famiglia, proprietà"
           },
           {
-            "testo": "Che cosa è vita: legge 194",
-            "concetto": "legge-194"
-          },
-          {
-            "testo": "Diritto = costruzione della realtà sociale",
-            "concetto": "funzione-del-diritto"
+            "testo": "John Searle",
+            "nota": "Il diritto costruisce la realtà sociale (unità 12–13)",
+            "concetto": "john-searle"
           }
         ]
       }

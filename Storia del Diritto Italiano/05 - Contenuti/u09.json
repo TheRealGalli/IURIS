@@ -611,73 +611,70 @@
   ],
   "relazioni": [
     {
-      "da": "carlo-d-angio",
-      "a": "vespri-siciliani",
-      "tipo": "collegato",
-      "etichetta": "perde la Sicilia con i"
+      "da": "vespri-siciliani",
+      "a": "carlo-d-angio",
+      "tipo": "contrasta",
+      "etichetta": "tolgono la Sicilia a"
     },
     {
       "da": "vespri-siciliani",
       "a": "parlamento-siciliano",
       "tipo": "causa",
-      "etichetta": "portano all'elezione regia da parte del"
+      "etichetta": "fanno eleggere il re dal"
     },
     {
       "da": "auxilium-et-consilium",
       "a": "parlamenti-medievali",
       "tipo": "evolve-in",
-      "etichetta": "origine dei"
+      "etichetta": "è all'origine dei"
     },
     {
       "da": "donativo",
       "a": "parlamenti-medievali",
       "tipo": "causa",
-      "etichetta": "principale motivo di convocazione dei"
+      "etichetta": "motiva la convocazione dei"
     },
     {
       "da": "auxilium-et-consilium",
       "a": "donativo",
       "tipo": "evolve-in",
-      "etichetta": "si aggiorna nel"
+      "etichetta": "si traduce nel"
     },
     {
       "da": "parlamento-siciliano",
       "a": "parlamenti-medievali",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "è uno dei più forti"
     },
     {
-      "da": "burocrazia",
-      "a": "parlamenti-medievali",
-      "tipo": "collegato",
-      "etichetta": "verso lo Stato moderno con i"
-    },
-    {
-      "da": "lectura",
-      "a": "glossatori",
+      "da": "glossatori",
+      "a": "lectura",
       "tipo": "evolve-in",
-      "etichetta": "sviluppo della glossa dei"
+      "etichetta": "sviluppano la glossa nella"
     },
     {
       "da": "odofredo",
       "a": "lectura",
       "tipo": "crea",
-      "etichetta": "scrive"
+      "etichetta": "scrive le sue"
     },
     {
       "da": "scuola-di-orleans",
       "a": "lectura",
-      "tipo": "evolve-in",
-      "etichetta": "rinnova la"
+      "tipo": "influenza",
+      "etichetta": "rinnova il metodo della"
     },
     {
       "da": "jacques-de-revigny",
       "a": "scuola-di-orleans",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è un maestro della"
     },
     {
       "da": "pierre-de-belleperche",
       "a": "scuola-di-orleans",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è un maestro della"
     },
     {
       "da": "scuola-di-orleans",
@@ -694,7 +691,8 @@
     {
       "da": "glossatori",
       "a": "commentatori",
-      "tipo": "evolve-in"
+      "tipo": "evolve-in",
+      "etichetta": "lasciano il posto ai"
     },
     {
       "da": "commentatori",
@@ -709,10 +707,10 @@
       "etichetta": "cercano la lettera, non la"
     },
     {
-      "da": "cino-da-pistoia",
-      "a": "scuola-di-orleans",
-      "tipo": "interpreta",
-      "etichetta": "porta in Italia il metodo della"
+      "da": "scuola-di-orleans",
+      "a": "cino-da-pistoia",
+      "tipo": "influenza",
+      "etichetta": "ispira il metodo di"
     },
     {
       "da": "cino-da-pistoia",
@@ -736,18 +734,19 @@
       "da": "bartolo-da-sassoferrato",
       "a": "commentatori",
       "tipo": "parte-di",
-      "etichetta": "massimo esponente dei"
+      "etichetta": "è il più celebre dei"
     },
     {
       "da": "baldo-degli-ubaldi",
       "a": "commentatori",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è uno dei"
     },
     {
       "da": "commentatori",
       "a": "mos-italicus",
       "tipo": "crea",
-      "etichetta": "il loro metodo è il"
+      "etichetta": "creano il metodo detto"
     },
     {
       "da": "commentatori",
@@ -764,7 +763,8 @@
     {
       "da": "statuti-comunali",
       "a": "ius-proprium",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "fanno parte dello"
     },
     {
       "da": "interpretatio-medievale",
@@ -776,19 +776,19 @@
       "da": "communis-opinio",
       "a": "interpretatio-medievale",
       "tipo": "collegato",
-      "etichetta": "rende vincolante l'"
+      "etichetta": "convalida le regole dell'"
     },
     {
       "da": "jacques-de-revigny",
       "a": "interpretatio-medievale",
       "tipo": "esempio-di",
-      "etichetta": "alimenti alla moglie"
+      "etichetta": "offre un esempio celebre di"
     },
     {
       "da": "interpretatio-medievale",
       "a": "ratio-legis",
-      "tipo": "collegato",
-      "etichetta": "si fonda sulla"
+      "tipo": "interpreta",
+      "etichetta": "cerca la"
     },
     {
       "da": "tribunale-camerale-imperiale",
@@ -806,19 +806,19 @@
       "da": "consilium-sapientis",
       "a": "consilium-pro-veritate",
       "tipo": "contrasta",
-      "etichetta": "chiesto dal giudice, non da una parte"
+      "etichetta": "è chiesto dal giudice, non come il"
     },
     {
       "da": "consilium-pro-veritate",
       "a": "ius-commune",
-      "tipo": "testimonia",
-      "etichetta": "ricostruisce il caso secondo lo"
+      "tipo": "collegato",
+      "etichetta": "applica al caso lo"
     },
     {
       "da": "alberto-da-gandino",
       "a": "processo-inquisitorio",
-      "tipo": "testimonia",
-      "etichetta": "studia il"
+      "tipo": "collegato",
+      "etichetta": "tratta il penale e il"
     },
     {
       "da": "alberto-da-gandino",
@@ -836,19 +836,19 @@
       "da": "notaio",
       "a": "collegio-dei-giuristi",
       "tipo": "contrasta",
-      "etichetta": "ha collegi distinti dal"
+      "etichetta": "ha una corporazione distinta dal"
     },
     {
       "da": "mos-italicus",
       "a": "ius-commune",
-      "tipo": "collegato",
-      "etichetta": "metodo dello"
+      "tipo": "crea",
+      "etichetta": "è il metodo che elabora lo"
     },
     {
       "da": "persona-giuridica",
       "a": "ius-commune",
       "tipo": "parte-di",
-      "etichetta": "figura dello"
+      "etichetta": "è una figura dello"
     },
     {
       "da": "carlo-d-angio",
@@ -865,7 +865,8 @@
     {
       "da": "odofredo",
       "a": "glossatori",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è uno dei"
     },
     {
       "da": "sillogismo",
@@ -876,31 +877,32 @@
     {
       "da": "jacques-de-revigny",
       "a": "ratio-legis",
-      "tipo": "collegato",
-      "etichetta": "usa la"
+      "tipo": "interpreta",
+      "etichetta": "cerca la"
     },
     {
       "da": "cino-da-pistoia",
       "a": "commentatori",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "avvia in Italia la scuola dei"
     },
     {
-      "da": "mos-italicus",
-      "a": "bartolo-da-sassoferrato",
-      "tipo": "collegato",
-      "etichetta": "detto anche bartolismo da"
+      "da": "bartolo-da-sassoferrato",
+      "a": "mos-italicus",
+      "tipo": "crea",
+      "etichetta": "dà il nome di bartolismo al"
     },
     {
       "da": "bartolo-da-sassoferrato",
       "a": "ius-proprium",
       "tipo": "collegato",
-      "etichetta": "afferma la sussidiarietà del diritto comune sullo"
+      "etichetta": "fa prevalere sul diritto comune lo"
     },
     {
       "da": "baldo-degli-ubaldi",
       "a": "ius-commune",
       "tipo": "collegato",
-      "etichetta": "unisce civile e canonico nello"
+      "etichetta": "estende ad altri diritti lo"
     },
     {
       "da": "interpretatio-medievale",
@@ -915,78 +917,88 @@
       "etichetta": "porta in giudizio lo"
     },
     {
-      "da": "processo-inquisitorio",
-      "a": "statuti-comunali",
-      "tipo": "collegato",
-      "etichetta": "regolato negli"
-    },
-    {
-      "da": "notaio",
-      "a": "ius-commune",
-      "tipo": "collegato",
-      "etichetta": "redige atti secondo lo"
-    },
-    {
       "da": "collegio-dei-giuristi",
       "a": "consilium-pro-veritate",
       "tipo": "crea",
       "etichetta": "redige il"
     },
     {
-      "da": "burocrazia",
-      "a": "ius-commune",
-      "tipo": "collegato",
-      "etichetta": "funzionari formati nello"
-    },
-    {
       "da": "jacques-de-revigny",
       "a": "pierre-de-belleperche",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "insegna a Orléans con"
     },
     {
       "da": "pierre-de-belleperche",
       "a": "sillogismo",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "usa il"
     },
     {
       "da": "jacques-de-revigny",
       "a": "sillogismo",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "usa il"
     },
     {
       "da": "pierre-de-belleperche",
       "a": "lectura",
-      "tipo": "collegato"
+      "tipo": "crea",
+      "etichetta": "scrive ampie"
     },
     {
       "da": "cino-da-pistoia",
       "a": "baldo-degli-ubaldi",
-      "tipo": "collegato"
+      "tipo": "influenza",
+      "etichetta": "è il maestro del maestro di"
     },
     {
       "da": "commentatori",
       "a": "sillogismo",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "usano il"
     },
     {
       "da": "cino-da-pistoia",
       "a": "mos-italicus",
-      "tipo": "collegato"
+      "tipo": "influenza",
+      "etichetta": "pone le basi del"
     },
     {
       "da": "bartolo-da-sassoferrato",
       "a": "ius-commune",
-      "tipo": "collegato"
+      "tipo": "crea",
+      "etichetta": "contribuisce a costruire lo"
     },
     {
       "da": "baldo-degli-ubaldi",
       "a": "mos-italicus",
-      "tipo": "collegato"
+      "tipo": "esempio-di",
+      "etichetta": "è un maestro del"
     },
     {
-      "da": "consilium-sapientis",
-      "a": "alberto-da-gandino",
-      "tipo": "collegato"
+      "da": "gregorio-ix",
+      "a": "scuola-di-orleans",
+      "tipo": "collegato",
+      "etichetta": "autorizza nel 1235 la"
+    },
+    {
+      "da": "azzone",
+      "a": "lectura",
+      "tipo": "crea",
+      "etichetta": "scrive sul Codice una"
+    },
+    {
+      "da": "burocrazia",
+      "a": "stato-moderno",
+      "tipo": "influenza",
+      "etichetta": "è un passo verso lo"
+    },
+    {
+      "da": "carlo-d-angio",
+      "a": "regno-di-sicilia",
+      "tipo": "collegato",
+      "etichetta": "conquista nel 1266 il"
     }
   ],
   "eventi": [
@@ -2185,99 +2197,288 @@
     "testo": "Parlamenti, commentatori, diritto comune",
     "figli": [
       {
-        "testo": "Monarchie e parlamenti",
-        "concetto": "parlamenti-medievali",
+        "testo": "Verso lo Stato moderno",
+        "nota": "Signorie e principati sviluppano linee del Comune",
         "figli": [
           {
-            "testo": "Carlo d'Angiò e Vespri",
-            "nota": "1266, 1282",
-            "concetto": "vespri-siciliani"
+            "testo": "Burocrazia",
+            "nota": "Uffici gerarchici affidati a funzionari competenti",
+            "concetto": "burocrazia"
           },
           {
-            "testo": "Auxilium et consilium",
-            "concetto": "auxilium-et-consilium"
-          },
-          {
-            "testo": "Tre ordini",
-            "nota": "nobili, clero, burgenses"
-          },
-          {
-            "testo": "Donativo e voto per stati",
-            "concetto": "donativo"
+            "testo": "Stato moderno",
+            "nota": "La burocrazia ne è un primo passo",
+            "concetto": "stato-moderno"
           }
         ]
       },
       {
-        "testo": "Scienza giuridica",
-        "concetto": "commentatori",
+        "testo": "Il Regno di Sicilia dopo il 1250",
+        "nota": "Il papa nega l'investitura a Manfredi",
+        "concetto": "regno-di-sicilia",
+        "figli": [
+          {
+            "testo": "Carlo d'Angiò",
+            "nota": "Investito dal papa: vince a Benevento nel 1266",
+            "concetto": "carlo-d-angio"
+          },
+          {
+            "testo": "Vespri siciliani",
+            "nota": "1282: il parlamento elegge re Pietro d'Aragona",
+            "concetto": "vespri-siciliani"
+          }
+        ]
+      },
+      {
+        "testo": "Parlamenti dei tre ordini",
+        "nota": "Dal XIV sec. d.C.; convocati dal re",
+        "concetto": "parlamenti-medievali",
+        "figli": [
+          {
+            "testo": "Auxilium et consilium",
+            "nota": "Dovere feudale del vassallo: origine dei parlamenti",
+            "concetto": "auxilium-et-consilium"
+          },
+          {
+            "testo": "Tre ordini",
+            "nota": "Nobili, ecclesiastici, burgenses delle città demaniali"
+          },
+          {
+            "testo": "Donativo",
+            "nota": "Contributo straordinario: causa principale della convocazione",
+            "concetto": "donativo"
+          },
+          {
+            "testo": "Voto per stati",
+            "nota": "Due ordini favorevoli vincolano il terzo"
+          },
+          {
+            "testo": "Parlamenti a confronto",
+            "nota": "Dialettica tra corona e ordini",
+            "figli": [
+              {
+                "testo": "Parlamento inglese",
+                "nota": "Efficace dal XIII sec. d.C.: limita la corona"
+              },
+              {
+                "testo": "Parlamento siciliano",
+                "nota": "Forte: elegge perfino il re",
+                "concetto": "parlamento-siciliano"
+              },
+              {
+                "testo": "Parlamento napoletano",
+                "nota": "Debole"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Dalla glossa al commento",
+        "nota": "Dalla lettera della legge alla ratio legis",
         "figli": [
           {
             "testo": "Lectura",
-            "nota": "Azzone, Odofredo",
-            "concetto": "lectura"
+            "nota": "Esame continuo di una parte dei libri legales",
+            "concetto": "lectura",
+            "figli": [
+              {
+                "testo": "Azzone",
+                "nota": "Lectura sul Codice",
+                "concetto": "azzone"
+              },
+              {
+                "testo": "Odofredo",
+                "nota": "Lecturae ricche di casi, diverse dalla Glossa",
+                "concetto": "odofredo"
+              }
+            ]
           },
           {
-            "testo": "Orléans",
-            "nota": "Révigny, Belleperche",
-            "concetto": "scuola-di-orleans"
+            "testo": "Scuola di Orléans",
+            "nota": "Ambiente ecclesiastico; diritto romano come ratio scripta",
+            "concetto": "scuola-di-orleans",
+            "figli": [
+              {
+                "testo": "Gregorio IX",
+                "nota": "1235: autorizza il diritto romano a Orléans",
+                "concetto": "gregorio-ix"
+              },
+              {
+                "testo": "Jacques de Révigny",
+                "nota": "Dal dovere di seppellire la moglie, quello di mantenerla",
+                "concetto": "jacques-de-revigny"
+              },
+              {
+                "testo": "Pierre de Belleperche",
+                "nota": "Ampie lecturae sul Corpus iuris civilis",
+                "concetto": "pierre-de-belleperche"
+              },
+              {
+                "testo": "Sillogismo",
+                "nota": "Logica aristotelica: toglie contraddizioni, colma lacune",
+                "concetto": "sillogismo"
+              }
+            ]
           },
           {
             "testo": "Glossatori e commentatori",
-            "nota": "lettera e ratio legis",
-            "concetto": "glossatori"
+            "nota": "Due metodi a confronto",
+            "figli": [
+              {
+                "testo": "Glossatori",
+                "nota": "XII–XIII sec. d.C., Bologna: glossa ed esegesi",
+                "concetto": "glossatori"
+              },
+              {
+                "testo": "Commentatori",
+                "nota": "XIV–XV sec. d.C.: commentario, consilium, trattato",
+                "concetto": "commentatori"
+              },
+              {
+                "testo": "Ratio legis",
+                "nota": "Ragione astratta della norma, cercata dai commentatori",
+                "concetto": "ratio-legis"
+              }
+            ]
           },
           {
-            "testo": "Cino, Bartolo, Baldo",
-            "concetto": "bartolo-da-sassoferrato"
-          },
-          {
-            "testo": "Mos italicus",
-            "concetto": "mos-italicus"
+            "testo": "I commentatori italiani",
+            "nota": "Il vertice della scienza giuridica medievale",
+            "figli": [
+              {
+                "testo": "Cino da Pistoia",
+                "nota": "Amico di Dante: porta in Italia il metodo orleanese",
+                "concetto": "cino-da-pistoia"
+              },
+              {
+                "testo": "Bartolo da Sassoferrato",
+                "nota": "Allievo di Cino: il più celebre commentatore",
+                "concetto": "bartolo-da-sassoferrato",
+                "figli": [
+                  {
+                    "testo": "Persona giuridica",
+                    "nota": "Ente titolare di diritti, distinto dai suoi membri",
+                    "concetto": "persona-giuridica"
+                  },
+                  {
+                    "testo": "Statuto personale e reale",
+                    "nota": "Distinzione elaborata da Bartolo"
+                  }
+                ]
+              },
+              {
+                "testo": "Baldo degli Ubaldi",
+                "nota": "Allievo di Bartolo: canonico, feudale, mercantile",
+                "concetto": "baldo-degli-ubaldi"
+              },
+              {
+                "testo": "Mos italicus",
+                "nota": "Detto anche bartolismo; poi i bartolisti",
+                "concetto": "mos-italicus"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Ius commune",
+        "nota": "Diritto romano-canonico costruito dall'interpretatio",
         "concetto": "ius-commune",
         "figli": [
           {
             "testo": "Ius proprium",
-            "nota": "statuti, consuetudini, leggi regie",
-            "concetto": "ius-proprium"
+            "nota": "Leggi regie, statuti, consuetudini, diritto feudale",
+            "concetto": "ius-proprium",
+            "figli": [
+              {
+                "testo": "Statuti comunali",
+                "nota": "Diritto cittadino, letto con categorie romane",
+                "concetto": "statuti-comunali"
+              },
+              {
+                "testo": "Ordine delle fonti",
+                "nota": "Comuni: statuto, consuetudine, poi diritto comune"
+              }
+            ]
           },
           {
-            "testo": "Interpretatio creativa",
+            "testo": "Diritto sussidiario",
+            "nota": "Colma le lacune ed è canone interpretativo"
+          },
+          {
+            "testo": "Interpretatio medievale",
+            "nota": "Parte dal testo ma può correggerlo e creare regole",
             "concetto": "interpretatio-medievale"
           },
           {
             "testo": "Communis opinio",
+            "nota": "La regola nuova vale se condivisa dai dottori",
             "concetto": "communis-opinio"
           },
           {
-            "testo": "Germania 1495",
+            "testo": "Supremo tribunale camerale",
+            "nota": "1495: lo ius commune entra in Germania",
             "concetto": "tribunale-camerale-imperiale"
           }
         ]
       },
       {
-        "testo": "Professioni",
+        "testo": "Giurista, giudice, notaio",
+        "nota": "Il diritto diventa professione",
         "figli": [
           {
-            "testo": "Giurista collegiato",
-            "concetto": "collegio-dei-giuristi"
+            "testo": "Il giurista",
+            "nota": "Pareri, arbitrato, avvocatura, cariche di giudice",
+            "figli": [
+              {
+                "testo": "Collegio dei giuristi",
+                "nota": "Iscrizione necessaria per esercitare",
+                "concetto": "collegio-dei-giuristi"
+              },
+              {
+                "testo": "Consilium sapientis",
+                "nota": "Chiesto dal giudice: di fatto giudica il giurista",
+                "concetto": "consilium-sapientis"
+              },
+              {
+                "testo": "Consilium pro veritate",
+                "nota": "Parere chiesto da una parte",
+                "concetto": "consilium-pro-veritate"
+              }
+            ]
           },
           {
-            "testo": "Consilium sapientis",
-            "concetto": "consilium-sapientis"
+            "testo": "Diritto penale",
+            "nota": "Letteratura nuova sulle questioni statutarie",
+            "figli": [
+              {
+                "testo": "Alberto da Gandino",
+                "nota": "Quaestiones statutorum, Tractatus de maleficiis",
+                "concetto": "alberto-da-gandino"
+              },
+              {
+                "testo": "Processo inquisitorio",
+                "nota": "Avviato d'ufficio dal giudice, non dalla vittima",
+                "concetto": "processo-inquisitorio"
+              }
+            ]
           },
           {
-            "testo": "Consilium pro veritate",
-            "concetto": "consilium-pro-veritate"
-          },
-          {
-            "testo": "Notaio",
-            "nota": "pubblica fede",
-            "concetto": "notaio"
+            "testo": "Notai",
+            "nota": "Corporazione propria a Bologna",
+            "figli": [
+              {
+                "testo": "Notaio",
+                "nota": "Pubblica fede: nominato da imperatore, re o papa",
+                "concetto": "notaio"
+              },
+              {
+                "testo": "Rolandino de' Passeggeri",
+                "nota": "La sua Summa forma i notai bolognesi",
+                "concetto": "rolandino-de-passeggeri"
+              }
+            ]
           }
         ]
       }

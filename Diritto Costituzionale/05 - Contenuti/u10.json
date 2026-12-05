@@ -552,247 +552,283 @@
   }
  ],
  "relazioni": [
-  {
-   "da": "regolamenti-parlamentari",
-   "a": "parlamento",
-   "tipo": "collegato",
-   "etichetta": "organizzano il"
-  },
-  {
-   "da": "regolamenti-parlamentari",
-   "a": "fonti-del-diritto",
-   "tipo": "esempio-di",
-   "etichetta": "sono"
-  },
-  {
-   "da": "corte-costituzionale",
-   "a": "regolamenti-parlamentari",
-   "tipo": "contrasta",
-   "etichetta": "non può sindacare i"
-  },
-  {
-   "da": "presidente-di-assemblea",
-   "a": "regolamenti-parlamentari",
-   "tipo": "interpreta",
-   "etichetta": "applica i"
-  },
-  {
-   "da": "principio-di-maggioranza",
-   "a": "quorum-deliberativo",
-   "tipo": "collegato",
-   "etichetta": "si esprime nel"
-  },
-  {
-   "da": "tutela-delle-minoranze",
-   "a": "principio-di-maggioranza",
-   "tipo": "contrasta",
-   "etichetta": "limita il"
-  },
-  {
-   "da": "presidente-di-assemblea",
-   "a": "tutela-delle-minoranze",
-   "tipo": "collegato",
-   "etichetta": "è garante della"
-  },
-  {
-   "da": "ostruzionismo",
-   "a": "tutela-delle-minoranze",
-   "tipo": "esempio-di",
-   "etichetta": "è la forma estrema della"
-  },
-  {
-   "da": "presidente-di-assemblea",
-   "a": "ufficio-di-presidenza",
-   "tipo": "parte-di",
-   "etichetta": "presiede l'"
-  },
-  {
-   "da": "ufficio-di-presidenza",
-   "a": "parlamento-in-seduta-comune",
-   "tipo": "collegato",
-   "etichetta": "quello della Camera presiede il"
-  },
-  {
-   "da": "gruppi-parlamentari",
-   "a": "partiti-politici",
-   "tipo": "collegato",
-   "etichetta": "proiettano nelle Camere i"
-  },
-  {
-   "da": "gruppi-parlamentari",
-   "a": "commissioni-parlamentari",
-   "tipo": "crea",
-   "etichetta": "designano i membri delle"
-  },
-  {
-   "da": "conferenza-dei-capigruppo",
-   "a": "gruppi-parlamentari",
-   "tipo": "parte-di",
-   "etichetta": "riunisce i presidenti dei"
-  },
-  {
-   "da": "conferenza-dei-capigruppo",
-   "a": "programmazione-dei-lavori",
-   "tipo": "crea",
-   "etichetta": "delibera la"
-  },
-  {
-   "da": "commissioni-parlamentari",
-   "a": "commissione-referente",
-   "tipo": "collegato",
-   "etichetta": "lavorano in"
-  },
-  {
-   "da": "commissioni-parlamentari",
-   "a": "commissione-deliberante",
-   "tipo": "collegato",
-   "etichetta": "possono riunirsi in"
-  },
-  {
-   "da": "giunte-parlamentari",
-   "a": "commissioni-parlamentari",
-   "tipo": "contrasta",
-   "etichetta": "si distinguono dalle"
-  },
-  {
-   "da": "presidente-di-assemblea",
-   "a": "giunte-parlamentari",
-   "tipo": "crea",
-   "etichetta": "nomina i membri delle"
-  },
-  {
-   "da": "commissioni-bicamerali",
-   "a": "bicameralismo-paritario",
-   "tipo": "contrasta",
-   "etichetta": "derogano al"
-  },
-  {
-   "da": "commissioni-bicamerali",
-   "a": "inchieste-parlamentari",
-   "tipo": "collegato",
-   "etichetta": "possono svolgere"
-  },
-  {
-   "da": "legislatura",
-   "a": "prorogatio",
-   "tipo": "evolve-in",
-   "etichetta": "è seguita dalla"
-  },
-  {
-   "da": "scioglimento-anticipato",
-   "a": "legislatura",
-   "tipo": "supera",
-   "etichetta": "chiude prima del termine la"
-  },
-  {
-   "da": "presidente-della-repubblica",
-   "a": "scioglimento-anticipato",
-   "tipo": "crea",
-   "etichetta": "dispone lo"
-  },
-  {
-   "da": "semestre-bianco",
-   "a": "scioglimento-anticipato",
-   "tipo": "contrasta",
-   "etichetta": "vieta lo"
-  },
-  {
-   "da": "prorogatio",
-   "a": "rinvio-presidenziale",
-   "tipo": "collegato",
-   "etichetta": "consente il riesame dopo il"
-  },
-  {
-   "da": "prorogatio",
-   "a": "decreto-legge",
-   "tipo": "collegato",
-   "etichetta": "consente la conversione del"
-  },
-  {
-   "da": "quorum-strutturale",
-   "a": "quorum-deliberativo",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dalla"
-  },
-  {
-   "da": "quorum-deliberativo",
-   "a": "principio-di-maggioranza",
-   "tipo": "esempio-di",
-   "etichetta": "applica il"
-  },
-  {
-   "da": "votazioni-parlamentari",
-   "a": "quorum-deliberativo",
-   "tipo": "collegato",
-   "etichetta": "si concludono secondo la"
-  },
-  {
-   "da": "votazioni-parlamentari",
-   "a": "rapporto-di-fiducia",
-   "tipo": "collegato",
-   "etichetta": "sono per appello nominale sul"
-  },
-  {
-   "da": "interna-corporis",
-   "a": "regolamenti-parlamentari",
-   "tipo": "collegato",
-   "etichetta": "condividono l'insindacabilità dei"
-  },
-  {
-   "da": "corte-costituzionale",
-   "a": "interna-corporis",
-   "tipo": "interpreta",
-   "etichetta": "controlla solo il procedimento legislativo negli"
-  },
-  {
-   "da": "ostruzionismo",
-   "a": "quorum-strutturale",
-   "tipo": "collegato",
-   "etichetta": "sfrutta la verifica del"
-  },
-  {
-   "da": "questione-di-fiducia",
-   "a": "ostruzionismo",
-   "tipo": "supera",
-   "etichetta": "fa cadere l'"
-  },
-  {
-   "da": "programmazione-dei-lavori",
-   "a": "ostruzionismo",
-   "tipo": "contrasta",
-   "etichetta": "argina l'"
-  },
-  {
-   "da": "ufficio-di-presidenza",
-   "a": "autonomia-contabile-camere",
-   "tipo": "collegato",
-   "etichetta": "delibera il bilancio interno, espressione dell'"
-  },
-  {
-   "da": "interrogazione-parlamentare",
-   "a": "interpellanza",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dall'"
-  },
-  {
-   "da": "inchieste-parlamentari",
-   "a": "commissioni-parlamentari",
-   "tipo": "collegato",
-   "etichetta": "sono svolte da apposite"
-  },
-  {
-   "da": "quorum-funzionale",
-   "a": "quorum-deliberativo",
-   "tipo": "collegato",
-   "etichetta": "è un altro nome del"
-  },
-  {
-   "da": "quorum-strutturale",
-   "a": "quorum-funzionale",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dal"
-  }
- ],
+    {
+      "da": "regolamenti-parlamentari",
+      "a": "parlamento",
+      "tipo": "collegato",
+      "etichetta": "disciplinano i lavori del"
+    },
+    {
+      "da": "regolamenti-parlamentari",
+      "a": "fonti-del-diritto",
+      "tipo": "esempio-di",
+      "etichetta": "rientrano tra le"
+    },
+    {
+      "da": "corte-costituzionale",
+      "a": "regolamenti-parlamentari",
+      "tipo": "contrasta",
+      "etichetta": "non può sindacare i"
+    },
+    {
+      "da": "presidente-di-assemblea",
+      "a": "regolamenti-parlamentari",
+      "tipo": "interpreta",
+      "etichetta": "applica i"
+    },
+    {
+      "da": "tutela-delle-minoranze",
+      "a": "principio-di-maggioranza",
+      "tipo": "contrasta",
+      "etichetta": "limita il"
+    },
+    {
+      "da": "presidente-di-assemblea",
+      "a": "tutela-delle-minoranze",
+      "tipo": "collegato",
+      "etichetta": "è garante della"
+    },
+    {
+      "da": "ostruzionismo",
+      "a": "tutela-delle-minoranze",
+      "tipo": "collegato",
+      "etichetta": "può essere l'ultima difesa della"
+    },
+    {
+      "da": "presidente-di-assemblea",
+      "a": "ufficio-di-presidenza",
+      "tipo": "collegato",
+      "etichetta": "presiede l'"
+    },
+    {
+      "da": "presidente-di-assemblea",
+      "a": "parlamento-in-seduta-comune",
+      "tipo": "collegato",
+      "etichetta": "della Camera presiede il"
+    },
+    {
+      "da": "gruppi-parlamentari",
+      "a": "partiti-politici",
+      "tipo": "collegato",
+      "etichetta": "proiettano nelle Camere i"
+    },
+    {
+      "da": "gruppi-parlamentari",
+      "a": "commissioni-parlamentari",
+      "tipo": "crea",
+      "etichetta": "designano i membri delle"
+    },
+    {
+      "da": "conferenza-dei-capigruppo",
+      "a": "gruppi-parlamentari",
+      "tipo": "collegato",
+      "etichetta": "riunisce i presidenti dei"
+    },
+    {
+      "da": "conferenza-dei-capigruppo",
+      "a": "programmazione-dei-lavori",
+      "tipo": "crea",
+      "etichetta": "delibera la"
+    },
+    {
+      "da": "presidente-di-assemblea",
+      "a": "programmazione-dei-lavori",
+      "tipo": "crea",
+      "etichetta": "decide, senza i 3/4, la"
+    },
+    {
+      "da": "commissioni-parlamentari",
+      "a": "commissione-referente",
+      "tipo": "collegato",
+      "etichetta": "esaminano e riferiscono nel"
+    },
+    {
+      "da": "commissioni-parlamentari",
+      "a": "commissione-deliberante",
+      "tipo": "collegato",
+      "etichetta": "approvano le leggi nel"
+    },
+    {
+      "da": "commissioni-parlamentari",
+      "a": "commissione-redigente",
+      "tipo": "collegato",
+      "etichetta": "formulano gli articoli nel"
+    },
+    {
+      "da": "comitato-per-la-legislazione",
+      "a": "camera-dei-deputati",
+      "tipo": "parte-di",
+      "etichetta": "è un organo della"
+    },
+    {
+      "da": "giunte-parlamentari",
+      "a": "commissioni-parlamentari",
+      "tipo": "contrasta",
+      "etichetta": "si distinguono dalle"
+    },
+    {
+      "da": "presidente-di-assemblea",
+      "a": "giunte-parlamentari",
+      "tipo": "crea",
+      "etichetta": "nomina i membri delle"
+    },
+    {
+      "da": "commissioni-bicamerali",
+      "a": "bicameralismo-paritario",
+      "tipo": "contrasta",
+      "etichetta": "derogano al"
+    },
+    {
+      "da": "commissioni-bicamerali",
+      "a": "inchieste-parlamentari",
+      "tipo": "collegato",
+      "etichetta": "possono svolgere"
+    },
+    {
+      "da": "commissione-per-le-questioni-regionali",
+      "a": "commissioni-bicamerali",
+      "tipo": "parte-di",
+      "etichetta": "è uno degli"
+    },
+    {
+      "da": "commissione-di-vigilanza-rai",
+      "a": "commissioni-bicamerali",
+      "tipo": "parte-di",
+      "etichetta": "è uno degli"
+    },
+    {
+      "da": "legislatura",
+      "a": "prorogatio",
+      "tipo": "evolve-in",
+      "etichetta": "alla scadenza è seguita dalla"
+    },
+    {
+      "da": "scioglimento-anticipato",
+      "a": "legislatura",
+      "tipo": "supera",
+      "etichetta": "chiude prima del termine la"
+    },
+    {
+      "da": "presidente-della-repubblica",
+      "a": "scioglimento-anticipato",
+      "tipo": "crea",
+      "etichetta": "dispone lo"
+    },
+    {
+      "da": "semestre-bianco",
+      "a": "scioglimento-anticipato",
+      "tipo": "contrasta",
+      "etichetta": "vieta lo"
+    },
+    {
+      "da": "prorogatio",
+      "a": "rinvio-presidenziale",
+      "tipo": "collegato",
+      "etichetta": "consente il riesame dopo il"
+    },
+    {
+      "da": "prorogatio",
+      "a": "decreto-legge",
+      "tipo": "collegato",
+      "etichetta": "consente la conversione del"
+    },
+    {
+      "da": "iniziativa-legislativa-popolare",
+      "a": "legislatura",
+      "tipo": "contrasta",
+      "etichetta": "non decade con la fine della"
+    },
+    {
+      "da": "quorum-strutturale",
+      "a": "quorum-deliberativo",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "quorum-deliberativo",
+      "a": "principio-di-maggioranza",
+      "tipo": "esempio-di",
+      "etichetta": "applica il"
+    },
+    {
+      "da": "votazioni-parlamentari",
+      "a": "quorum-deliberativo",
+      "tipo": "collegato",
+      "etichetta": "si concludono secondo la"
+    },
+    {
+      "da": "votazioni-parlamentari",
+      "a": "rapporto-di-fiducia",
+      "tipo": "collegato",
+      "etichetta": "hanno l'appello nominale sul"
+    },
+    {
+      "da": "interna-corporis",
+      "a": "regolamenti-parlamentari",
+      "tipo": "collegato",
+      "etichetta": "condividono l'insindacabilità dei"
+    },
+    {
+      "da": "corte-costituzionale",
+      "a": "interna-corporis",
+      "tipo": "interpreta",
+      "etichetta": "controlla solo il procedimento in"
+    },
+    {
+      "da": "ostruzionismo",
+      "a": "quorum-strutturale",
+      "tipo": "collegato",
+      "etichetta": "sfrutta la verifica del"
+    },
+    {
+      "da": "questione-di-fiducia",
+      "a": "ostruzionismo",
+      "tipo": "contrasta",
+      "etichetta": "è un rimedio contro l'"
+    },
+    {
+      "da": "programmazione-dei-lavori",
+      "a": "ostruzionismo",
+      "tipo": "contrasta",
+      "etichetta": "argina l'"
+    },
+    {
+      "da": "piero-calamandrei",
+      "a": "ostruzionismo",
+      "tipo": "interpreta",
+      "etichetta": "denunciò, nel 1953, un tipo di"
+    },
+    {
+      "da": "ufficio-di-presidenza",
+      "a": "autonomia-contabile-camere",
+      "tipo": "collegato",
+      "etichetta": "attua col bilancio interno l'"
+    },
+    {
+      "da": "interrogazione-parlamentare",
+      "a": "interpellanza",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "inchieste-parlamentari",
+      "a": "commissioni-parlamentari",
+      "tipo": "contrasta",
+      "etichetta": "spettano a organi diversi dalle"
+    },
+    {
+      "da": "quorum-funzionale",
+      "a": "quorum-deliberativo",
+      "tipo": "collegato",
+      "etichetta": "è un altro nome della"
+    },
+    {
+      "da": "quorum-strutturale",
+      "a": "quorum-funzionale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    }
+  ],
  "eventi": [
   {
    "id": "ev-calamandrei-ostruzionismo-di-maggioranza",
@@ -986,122 +1022,459 @@
   }
  ],
  "mappa": {
-  "testo": "Organizzazione e funzionamento delle Camere",
-  "concetto": "parlamento",
-  "figli": [
-   {
-    "testo": "Regole",
-    "concetto": "regolamenti-parlamentari",
+    "testo": "Organizzazione e funzionamento delle Camere",
+    "concetto": "parlamento",
     "figli": [
-     {
-      "testo": "Art. 64: maggioranza assoluta"
-     },
-     {
-      "testo": "Fonti separate e riservate"
-     },
-     {
-      "testo": "Non sindacabili dalla Corte",
-      "nota": "art. 134"
-     }
+      {
+        "testo": "Regolamenti parlamentari",
+        "nota": "Art. 64: ciascuna Camera adotta il proprio; fonti dell'autonormazione",
+        "concetto": "regolamenti-parlamentari",
+        "figli": [
+          {
+            "testo": "Art. 64: maggioranza assoluta",
+            "nota": "Coinvolge parte delle minoranze nelle regole del gioco"
+          },
+          {
+            "testo": "Fonti separate e riservate",
+            "nota": "Di primo grado, subordinate solo alla Costituzione; la legge non entra"
+          },
+          {
+            "testo": "Non sindacabili dalla Corte",
+            "nota": "Assenti dall'art. 134; i limiti si fanno valere col conflitto (sent. 120/2014)"
+          },
+          {
+            "testo": "Regolamenti del 1971",
+            "nota": "Non solo esecutivi ma attuativi della Costituzione; rivalutano il Parlamento"
+          },
+          {
+            "testo": "Regolamenti di settore",
+            "nota": "Giunta delle elezioni, personale, contabilità; dal 1989 procedimenti d'accusa"
+          },
+          {
+            "testo": "Strumenti di indirizzo e controllo",
+            "nota": "Si distinguono per ciò che chiedono al Governo",
+            "figli": [
+              {
+                "testo": "Interrogazione",
+                "nota": "Chiede se un fatto sia vero e che cosa abbia fatto il Governo",
+                "concetto": "interrogazione-parlamentare"
+              },
+              {
+                "testo": "Interpellanza",
+                "nota": "Chiede motivi e intendimenti della politica del Governo",
+                "concetto": "interpellanza"
+              },
+              {
+                "testo": "Mozione",
+                "nota": "Promuove una deliberazione su un indirizzo",
+                "concetto": "mozione-parlamentare"
+              },
+              {
+                "testo": "Risoluzione",
+                "nota": "Orientamenti su temi specifici, in commissione o in assemblea",
+                "concetto": "risoluzione-parlamentare"
+              },
+              {
+                "testo": "Ordine del giorno",
+                "nota": "Indirizzi legati all'esame di un altro atto"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Organi interni",
+        "figli": [
+          {
+            "testo": "Presidenza",
+            "nota": "Presidente e Ufficio eletti da ciascuna Camera (art. 63)",
+            "figli": [
+              {
+                "testo": "Presidente d'Assemblea",
+                "nota": "Super partes: rappresenta la Camera e applica il regolamento",
+                "concetto": "presidente-di-assemblea",
+                "figli": [
+                  {
+                    "testo": "Garante delle minoranze",
+                    "nota": "Assicura il corretto rapporto maggioranza-opposizione",
+                    "concetto": "tutela-delle-minoranze"
+                  },
+                  {
+                    "testo": "Poteri più ampi al Senato",
+                    "nota": "Il Presidente del Senato dispone l'assegnazione in sede deliberante"
+                  },
+                  {
+                    "testo": "Parlamento in seduta comune",
+                    "nota": "Lo presiede il Presidente della Camera",
+                    "concetto": "parlamento-in-seduta-comune"
+                  }
+                ]
+              },
+              {
+                "testo": "Ufficio di presidenza",
+                "nota": "Al Senato Consiglio di presidenza; delibera bilancio e rendiconto",
+                "concetto": "ufficio-di-presidenza",
+                "figli": [
+                  {
+                    "testo": "Vicepresidenti",
+                    "nota": "Quattro: sostituiscono il Presidente assente"
+                  },
+                  {
+                    "testo": "Questori",
+                    "nota": "Tre: servizi, cerimoniale e ordine"
+                  },
+                  {
+                    "testo": "Segretari",
+                    "nota": "Otto: processo verbale e scrutinio delle votazioni"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Gruppi parlamentari",
+            "nota": "Associazioni necessarie di diritto pubblico; adesione obbligatoria",
+            "concetto": "gruppi-parlamentari",
+            "figli": [
+              {
+                "testo": "Proiezione dei partiti",
+                "nota": "Legati al partito ma entità distinte: vale il libero mandato",
+                "concetto": "partiti-politici"
+              },
+              {
+                "testo": "Soglie numeriche",
+                "nota": "Camera: 14 deputati dalla XX legislatura (prima 20); Senato: 6"
+              },
+              {
+                "testo": "Gruppo misto",
+                "nota": "Per chi non aderisce; componenti politiche da 10 (o 3) deputati"
+              },
+              {
+                "testo": "Conferenza dei capigruppo",
+                "nota": "Delibera il programma dei lavori",
+                "concetto": "conferenza-dei-capigruppo"
+              }
+            ]
+          },
+          {
+            "testo": "Commissioni permanenti",
+            "nota": "14 alla Camera, 10 al Senato; rispecchiano la proporzione dei gruppi",
+            "concetto": "commissioni-parlamentari",
+            "figli": [
+              {
+                "testo": "Sedi delle commissioni",
+                "figli": [
+                  {
+                    "testo": "Sede referente",
+                    "nota": "Esamina i progetti e riferisce all'Assemblea",
+                    "concetto": "commissione-referente"
+                  },
+                  {
+                    "testo": "Sede consultiva",
+                    "nota": "Esprime pareri"
+                  },
+                  {
+                    "testo": "Sede deliberante",
+                    "nota": "Esamina e approva i progetti di legge",
+                    "concetto": "commissione-deliberante"
+                  },
+                  {
+                    "testo": "Sede redigente",
+                    "nota": "Formula gli articoli; il voto finale resta all'Assemblea",
+                    "concetto": "commissione-redigente"
+                  },
+                  {
+                    "testo": "Sede politica",
+                    "nota": "Ascolta il Governo: indirizzo, controllo, informazione"
+                  }
+                ]
+              },
+              {
+                "testo": "Comitato per la legislazione",
+                "nota": "Camera, 1997: pareri sulla qualità dei testi",
+                "concetto": "comitato-per-la-legislazione"
+              },
+              {
+                "testo": "Indagini conoscitive",
+                "nota": "Delle commissioni permanenti, senza i poteri dell'art. 82",
+                "concetto": "indagine-conoscitiva"
+              },
+              {
+                "testo": "Rischio di parcellizzazione",
+                "nota": "In sede deliberante e politica sostituiscono l'Assemblea"
+              }
+            ]
+          },
+          {
+            "testo": "Giunte",
+            "nota": "Organi permanenti; membri nominati dal Presidente in proporzione ai gruppi",
+            "concetto": "giunte-parlamentari",
+            "figli": [
+              {
+                "testo": "Giunte della Camera",
+                "nota": "Per il regolamento, delle elezioni, delle autorizzazioni (art. 68)"
+              },
+              {
+                "testo": "Giunte del Senato",
+                "nota": "Per il regolamento; delle elezioni e delle immunità"
+              }
+            ]
+          },
+          {
+            "testo": "Organi straordinari",
+            "nota": "Creati al bisogno",
+            "figli": [
+              {
+                "testo": "Commissioni d'inchiesta",
+                "nota": "Art. 82: poteri e limiti del giudice; accertano fatti, non condannano",
+                "concetto": "inchieste-parlamentari"
+              },
+              {
+                "testo": "Deputazioni",
+                "nota": "Non più previste dal regolamento della Camera"
+              }
+            ]
+          },
+          {
+            "testo": "Organi bicamerali",
+            "nota": "Paritetici; operare in comune è una deroga al bicameralismo",
+            "concetto": "commissioni-bicamerali",
+            "figli": [
+              {
+                "testo": "Commissione per le questioni regionali",
+                "nota": "L'unico previsto dalla Costituzione (art. 126)",
+                "concetto": "commissione-per-le-questioni-regionali"
+              },
+              {
+                "testo": "Vigilanza sui servizi radiotelevisivi",
+                "nota": "Commissione bicamerale permanente",
+                "concetto": "commissione-di-vigilanza-rai"
+              },
+              {
+                "testo": "Comitato per la sicurezza (COPASIR)",
+                "nota": "Comitato parlamentare per la sicurezza della Repubblica"
+              },
+              {
+                "testo": "Commissioni temporanee",
+                "nota": "Pareri sui decreti legislativi del Governo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Durata",
+        "nota": "Dalla prima riunione delle Camere allo scioglimento; oggi la XIX",
+        "concetto": "legislatura",
+        "figli": [
+          {
+            "testo": "Termini da non sommare",
+            "nota": "5 anni (art. 60); elezioni entro 70 giorni; riunione entro 20 (art. 61)"
+          },
+          {
+            "testo": "Decadenza dei progetti",
+            "nota": "Decadono quelli non approvati da entrambe le Camere",
+            "figli": [
+              {
+                "testo": "Procedura abbreviata",
+                "nota": "Per i progetti ripresentati entro sei mesi"
+              },
+              {
+                "testo": "Iniziativa popolare",
+                "nota": "I suoi progetti non vanno ripresentati",
+                "concetto": "iniziativa-legislativa-popolare"
+              }
+            ]
+          },
+          {
+            "testo": "Prorogatio (art. 61)",
+            "nota": "Poteri delle Camere scadute fino alla riunione delle nuove",
+            "concetto": "prorogatio",
+            "figli": [
+              {
+                "testo": "Atti indifferibili e urgenti",
+                "nota": "Conversione dei decreti-legge, bilancio, stato di guerra"
+              },
+              {
+                "testo": "Riesame delle leggi rinviate",
+                "nota": "Indifferibile: altrimenti il Presidente avrebbe un veto sostanziale",
+                "concetto": "rinvio-presidenziale"
+              },
+              {
+                "testo": "Caso dell'obiezione di coscienza",
+                "nota": "Legge rinviata da Cossiga nel 1992, approvata solo nel 1998",
+                "concetto": "obiezione-di-coscienza"
+              }
+            ]
+          },
+          {
+            "testo": "Proroga (art. 60)",
+            "nota": "Solo in caso di guerra, con legge"
+          },
+          {
+            "testo": "Convocazione",
+            "nota": "Se si riunisce una Camera, è convocata anche l'altra",
+            "figli": [
+              {
+                "testo": "Di diritto",
+                "nota": "Entro 20 giorni dalle elezioni; febbraio e ottobre (artt. 61, 62)"
+              },
+              {
+                "testo": "In via straordinaria",
+                "nota": "Dal suo Presidente, dal Capo dello Stato o da un terzo dei membri"
+              }
+            ]
+          },
+          {
+            "testo": "Scioglimento anticipato",
+            "nota": "Del Capo dello Stato, sentiti i Presidenti delle Camere (art. 88)",
+            "concetto": "scioglimento-anticipato",
+            "figli": [
+              {
+                "testo": "Semestre bianco",
+                "nota": "Vietato negli ultimi sei mesi del mandato presidenziale",
+                "concetto": "semestre-bianco"
+              },
+              {
+                "testo": "Eccezione al divieto",
+                "nota": "Ammesso se il semestre coincide con la fine della legislatura"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Sedute e votazioni",
+        "figli": [
+          {
+            "testo": "Pubblicità delle sedute",
+            "nota": "Regola, salvo seduta segreta deliberata dalla Camera (art. 64)"
+          },
+          {
+            "testo": "Numero legale",
+            "nota": "Maggioranza dei componenti; presunto salvo richiesta di verifica",
+            "concetto": "quorum-strutturale"
+          },
+          {
+            "testo": "Maggioranza per deliberare",
+            "nota": "Maggioranza dei presenti, salvo assoluta o qualificata",
+            "concetto": "quorum-deliberativo",
+            "figli": [
+              {
+                "testo": "Principio di maggioranza",
+                "nota": "Decide la maggioranza dell'organo collegiale",
+                "concetto": "principio-di-maggioranza"
+              },
+              {
+                "testo": "Quorum funzionale",
+                "nota": "Altro nome del quorum deliberativo: i voti per approvare",
+                "concetto": "quorum-funzionale"
+              },
+              {
+                "testo": "Gli astenuti",
+                "nota": "Alla Camera non contano; al Senato la stessa regola dal 2017"
+              }
+            ]
+          },
+          {
+            "testo": "Votazioni",
+            "nota": "Oggi il voto palese è la regola",
+            "concetto": "votazioni-parlamentari",
+            "figli": [
+              {
+                "testo": "Voto palese",
+                "nota": "Alzata di mano, divisione, procedimento elettronico"
+              },
+              {
+                "testo": "Appello nominale",
+                "nota": "Obbligatorio per accordare o revocare la fiducia (art. 94)"
+              },
+              {
+                "testo": "Voto segreto",
+                "nota": "Schede per eleggere persone; scrutinio segreto nei casi previsti"
+              }
+            ]
+          },
+          {
+            "testo": "Programmazione dei lavori",
+            "nota": "Programma e calendario predisposti dalla Conferenza dei capigruppo",
+            "concetto": "programmazione-dei-lavori",
+            "figli": [
+              {
+                "testo": "Ordine del giorno",
+                "nota": "Noto almeno un giorno prima: niente decisioni a sorpresa"
+              },
+              {
+                "testo": "Dall'unanimità ai tre quarti",
+                "nota": "Camera 1997: senza i 3/4 decide il Presidente"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Limiti e patologie",
+        "figli": [
+          {
+            "testo": "Interna corporis",
+            "nota": "Atti interni alle Camere, sottratti al sindacato esterno",
+            "concetto": "interna-corporis",
+            "figli": [
+              {
+                "testo": "Controllo sul procedimento legislativo",
+                "nota": "Sent. 9/1959: la Corte verifica il testo trasmesso tra le Camere"
+              },
+              {
+                "testo": "Autonomia sulle procedure",
+                "nota": "Sent. 78/1984: la regola sugli astenuti non si annulla"
+              },
+              {
+                "testo": "Comportamenti dei parlamentari",
+                "nota": "Sent. 379/1996: coperti se disciplinati dai regolamenti"
+              }
+            ]
+          },
+          {
+            "testo": "Ostruzionismo",
+            "nota": "Uso esasperato delle procedure per bloccare le decisioni",
+            "concetto": "ostruzionismo",
+            "figli": [
+              {
+                "testo": "Ostruzionismo tecnico",
+                "nota": "Emendamenti, verifiche, discorsi: lecito entro certi limiti"
+              },
+              {
+                "testo": "Ostruzionismo fisico",
+                "nota": "Ricorso alla violenza: illecito"
+              },
+              {
+                "testo": "Calamandrei: ostruzionismo di maggioranza",
+                "nota": "1953: la maggioranza che non attua la Costituzione",
+                "concetto": "piero-calamandrei"
+              },
+              {
+                "testo": "Rimedi",
+                "figli": [
+                  {
+                    "testo": "Contingentamento dei tempi"
+                  },
+                  {
+                    "testo": "Voto riassuntivo degli emendamenti",
+                    "nota": "O votazione per principi"
+                  },
+                  {
+                    "testo": "Questione di fiducia",
+                    "nota": "Fa decadere gli emendamenti",
+                    "concetto": "questione-di-fiducia"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     ]
-   },
-   {
-    "testo": "Organi interni",
-    "figli": [
-     {
-      "testo": "Presidente",
-      "concetto": "presidente-di-assemblea",
-      "nota": "super partes"
-     },
-     {
-      "testo": "Ufficio di presidenza",
-      "concetto": "ufficio-di-presidenza"
-     },
-     {
-      "testo": "Gruppi",
-      "concetto": "gruppi-parlamentari",
-      "figli": [
-       {
-        "testo": "Conferenza dei capigruppo",
-        "concetto": "conferenza-dei-capigruppo"
-       }
-      ]
-     },
-     {
-      "testo": "Commissioni permanenti",
-      "concetto": "commissioni-parlamentari",
-      "nota": "referente, deliberante, redigente…"
-     },
-     {
-      "testo": "Giunte",
-      "concetto": "giunte-parlamentari"
-     },
-     {
-      "testo": "Organi bicamerali",
-      "concetto": "commissioni-bicamerali"
-     }
-    ]
-   },
-   {
-    "testo": "Durata",
-    "concetto": "legislatura",
-    "figli": [
-     {
-      "testo": "Prorogatio (art. 61)",
-      "concetto": "prorogatio"
-     },
-     {
-      "testo": "Proroga (art. 60)",
-      "nota": "solo guerra, con legge"
-     },
-     {
-      "testo": "Scioglimento anticipato",
-      "concetto": "scioglimento-anticipato"
-     },
-     {
-      "testo": "Convocazione",
-      "nota": "artt. 61 e 62"
-     }
-    ]
-   },
-   {
-    "testo": "Lavori",
-    "figli": [
-     {
-      "testo": "Numero legale",
-      "concetto": "quorum-strutturale"
-     },
-     {
-      "testo": "Maggioranze",
-      "concetto": "quorum-deliberativo"
-     },
-     {
-      "testo": "Votazioni",
-      "concetto": "votazioni-parlamentari"
-     },
-     {
-      "testo": "Programmazione",
-      "concetto": "programmazione-dei-lavori"
-     }
-    ]
-   },
-   {
-    "testo": "Limiti e patologie",
-    "figli": [
-     {
-      "testo": "Interna corporis",
-      "concetto": "interna-corporis",
-      "nota": "sent. 9/1959"
-     },
-     {
-      "testo": "Ostruzionismo",
-      "concetto": "ostruzionismo",
-      "nota": "tecnico, fisico, di maggioranza"
-     }
-    ]
-   }
-  ]
- },
+  },
  "domande": [
   {
    "id": "u10-q001",

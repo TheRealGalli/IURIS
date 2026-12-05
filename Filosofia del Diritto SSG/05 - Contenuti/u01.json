@@ -646,52 +646,94 @@
   ],
   "relazioni": [
     {
-      "da": "diritto",
-      "a": "proposizione-prescrittiva",
+      "da": "proposizione-prescrittiva",
+      "a": "diritto",
       "tipo": "parte-di",
-      "etichetta": "è fatto di"
+      "etichetta": "compone il"
     },
     {
-      "da": "regolarita",
-      "a": "regola",
-      "tipo": "collegato",
-      "etichetta": "è effetto della"
+      "da": "regola",
+      "a": "diritto",
+      "tipo": "parte-di",
+      "etichetta": "compone il"
+    },
+    {
+      "da": "regola",
+      "a": "regolarita",
+      "tipo": "causa",
+      "etichetta": "produce la"
     },
     {
       "da": "regola",
       "a": "forza-deontica",
       "tipo": "crea",
-      "etichetta": "esprime"
+      "etichetta": "esprime una"
+    },
+    {
+      "da": "forza-deontica",
+      "a": "sollen",
+      "tipo": "collegato",
+      "etichetta": "è la forza del"
     },
     {
       "da": "proposizione-descrittiva",
       "a": "verita",
       "tipo": "collegato",
-      "etichetta": "è vera o falsa"
+      "etichetta": "ha come predicato la"
     },
     {
       "da": "proposizione-prescrittiva",
       "a": "validita",
       "tipo": "collegato",
-      "etichetta": "è valida o non valida"
+      "etichetta": "ha come predicato la"
     },
     {
       "da": "proposizione-prescrittiva",
       "a": "proposizione-descrittiva",
       "tipo": "contrasta",
-      "etichetta": "si distingue da"
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "proposizione-prescrittiva",
+      "a": "sollen",
+      "tipo": "crea",
+      "etichetta": "esprime il"
+    },
+    {
+      "da": "validita",
+      "a": "verita",
+      "tipo": "contrasta",
+      "etichetta": "non ha nulla in comune con la"
+    },
+    {
+      "da": "kant",
+      "a": "perche-seguire-le-regole",
+      "tipo": "interpreta",
+      "etichetta": "risponde con la ragione a"
     },
     {
       "da": "giusnaturalismo",
       "a": "perche-seguire-le-regole",
       "tipo": "interpreta",
-      "etichetta": "risponde con la natura"
+      "etichetta": "risponde con la natura a"
     },
     {
       "da": "giuspositivismo",
       "a": "perche-seguire-le-regole",
       "tipo": "interpreta",
-      "etichetta": "risponde con la forma"
+      "etichetta": "risponde con la forma a"
+    },
+    {
+      "da": "giuspositivismo",
+      "a": "giusnaturalismo",
+      "tipo": "contrasta",
+      "etichetta": "si oppone al"
+    },
+    {
+      "da": "diritto-naturale",
+      "a": "giusnaturalismo",
+      "tipo": "collegato",
+      "etichetta": "è il fondamento del"
     },
     {
       "da": "giusnaturalismo",
@@ -700,43 +742,64 @@
       "etichetta": "ragiona con un"
     },
     {
+      "da": "anselmo-d-aosta",
+      "a": "sillogismo",
+      "tipo": "collegato",
+      "etichetta": "offre la premessa di un"
+    },
+    {
+      "da": "spinoza",
+      "a": "kant",
+      "tipo": "contrasta",
+      "etichetta": "intende la natura diversamente da"
+    },
+    {
       "da": "hume",
       "a": "legge-di-hume",
-      "tipo": "crea",
+      "tipo": "influenza",
+      "etichetta": "ispira la"
+    },
+    {
+      "da": "hume",
+      "a": "george-edward-moore",
+      "tipo": "influenza",
       "etichetta": "ispira"
     },
     {
       "da": "george-edward-moore",
       "a": "fallacia-naturalistica",
       "tipo": "crea",
-      "etichetta": "formalizza"
+      "etichetta": "formalizza la"
     },
     {
       "da": "legge-di-hume",
       "a": "fallacia-naturalistica",
-      "tipo": "evolve-in"
+      "tipo": "evolve-in",
+      "etichetta": "è formalizzata nella"
     },
     {
       "da": "fallacia-naturalistica",
       "a": "giusnaturalismo",
       "tipo": "contrasta",
-      "etichetta": "confuta"
+      "etichetta": "confuta il"
     },
     {
       "da": "fallacia-naturalistica",
       "a": "giuspositivismo",
       "tipo": "causa",
-      "etichetta": "fonda"
+      "etichetta": "è la premessa del"
     },
     {
       "da": "giusnaturalismo",
       "a": "cognitivismo-etico",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "appartiene al"
     },
     {
       "da": "cognitivismo-etico",
       "a": "non-cognitivismo-etico",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "si oppone al"
     },
     {
       "da": "sein",
@@ -747,37 +810,44 @@
     {
       "da": "kelsen",
       "a": "giuspositivismo",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è il massimo teorico del"
+    },
+    {
+      "da": "kelsen",
+      "a": "norma-giuridica",
+      "tipo": "interpreta",
+      "etichetta": "definisce con la sanzione la"
     },
     {
       "da": "sanzione",
       "a": "norma-giuridica",
       "tipo": "parte-di",
-      "etichetta": "è forma tipica della"
+      "etichetta": "è la forma tipica della"
     },
     {
       "da": "norma-giuridica",
       "a": "ordinamento-giuridico",
       "tipo": "parte-di",
-      "etichetta": "esiste in e per"
+      "etichetta": "esiste in e per l'"
     },
     {
       "da": "validita",
       "a": "ordinamento-giuridico",
       "tipo": "collegato",
-      "etichetta": "appartenenza all'"
+      "etichetta": "è l'esistenza nell'"
     },
     {
       "da": "john-locke",
       "a": "diritto-naturale",
       "tipo": "interpreta",
-      "etichetta": "lo usa contro il sovrano"
+      "etichetta": "invoca contro il sovrano il"
     },
     {
       "da": "jurgen-habermas",
       "a": "ipernormazione",
       "tipo": "interpreta",
-      "etichetta": "colonizzazione del mondo della vita"
+      "etichetta": "descrive come colonizzazione l'"
     }
   ],
   "eventi": [
@@ -819,26 +889,36 @@
     "figli": [
       {
         "testo": "Come sappiamo che il diritto esiste",
+        "nota": "Domanda metafisica; risposta: un insieme di regole prescrittive",
         "concetto": "diritto",
         "figli": [
           {
             "testo": "Ordine e non caos",
-            "nota": "percepito con la vista: strisce, semaforo"
+            "nota": "Lo percepiamo con la vista: strisce, semaforo"
           },
           {
-            "testo": "Regolarità → effetto della regola",
+            "testo": "Interpretare i segnali",
+            "nota": "Il semaforo va interpretato bene per arrivare vivi dall'altra parte",
+            "concetto": "interpretazione-giuridica"
+          },
+          {
+            "testo": "Regolarità di comportamento",
+            "nota": "È un effetto della regola, non il contrario",
             "concetto": "regolarita"
           },
           {
             "testo": "Regole: oggetti astratti non neutri",
+            "nota": "A differenza dei numeri, esercitano una forza su chi vi è soggetto",
             "concetto": "regola",
             "figli": [
               {
-                "testo": "Realtà spettrale",
+                "testo": "Realtà spettrale del diritto",
+                "nota": "Revenant: regole invisibili che ripetono lo stesso messaggio",
                 "concetto": "realta-spettrale-del-diritto"
               },
               {
                 "testo": "Forza deontica",
+                "nota": "Forza del dover essere, detta anche forza normativa",
                 "concetto": "forza-deontica"
               }
             ]
@@ -847,71 +927,231 @@
       },
       {
         "testo": "Due tipi di proposizioni",
+        "nota": "Tutto si gioca su questa distinzione",
         "figli": [
           {
-            "testo": "Descrittive: vere / false",
-            "concetto": "proposizione-descrittiva"
+            "testo": "Proposizione descrittiva",
+            "nota": "Rappresenta uno stato di fatto: «oggi è una bella giornata»",
+            "concetto": "proposizione-descrittiva",
+            "figli": [
+              {
+                "testo": "Vera o falsa",
+                "nota": "Tertium non datur: corrisponde o no ai fatti",
+                "concetto": "verita"
+              },
+              {
+                "testo": "Esempio: «oggi piove»",
+                "nota": "Detto mentre non piove, descrive il tempo ma è falsa"
+              }
+            ]
           },
           {
-            "testo": "Prescrittive: valide / non valide",
+            "testo": "Proposizione prescrittiva",
+            "nota": "Obblighi, divieti, permessi: «vietato attraversare col rosso»",
             "concetto": "proposizione-prescrittiva",
-            "nota": "obblighi, divieti, permessi"
+            "figli": [
+              {
+                "testo": "Né vera né falsa",
+                "nota": "Davanti a una regola si chiede: perché? che succede se non la rispetto?"
+              },
+              {
+                "testo": "Valida o non valida",
+                "nota": "Il suo predicato è la validità, non la verità"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Perché devo seguire le regole?",
+        "nota": "«Madre di tutte le domande»: chi limita la mia libertà mi deve una ragione",
         "concetto": "perche-seguire-le-regole",
         "figli": [
           {
+            "testo": "La domanda della filosofia del diritto",
+            "nota": "Dai presocratici la disciplina ruota intorno a questa domanda",
+            "concetto": "filosofia-del-diritto"
+          },
+          {
+            "testo": "Prime risposte",
+            "figli": [
+              {
+                "testo": "Il bene comune",
+                "nota": "Seguo le regole per il bene di tutti"
+              },
+              {
+                "testo": "Kant: la ragione",
+                "nota": "La razionalità fonda una convivenza che limita i miei diritti",
+                "concetto": "kant"
+              }
+            ]
+          },
+          {
             "testo": "Mondo ipernormato",
-            "concetto": "ipernormazione"
-          },
-          {
-            "testo": "Giusnaturalismo",
-            "concetto": "giusnaturalismo",
+            "nota": "Sessualità, spazio virtuale, IA, eutanasia: tutto è regolato",
+            "concetto": "ipernormazione",
             "figli": [
               {
-                "testo": "Sillogismo: premesse descrittive",
-                "concetto": "sillogismo"
+                "testo": "Jürgen Habermas",
+                "nota": "Colonizzazione del mondo della vita da parte del diritto",
+                "concetto": "jurgen-habermas"
               },
               {
-                "testo": "Valori extragiuridici",
-                "nota": "Dio, sovrano, natura delle cose"
+                "testo": "Due giudizi opposti",
+                "nota": "Sempre meno liberi, o nuovi spazi di libertà condivisa"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Giusnaturalismo",
+        "nota": "Regola obbligatoria se conforme alla natura; prevale fino al XIX sec. d.C.",
+        "concetto": "giusnaturalismo",
+        "figli": [
+          {
+            "testo": "Diritto naturale",
+            "nota": "Regole che nascono dai bisogni e dal vivere insieme",
+            "concetto": "diritto-naturale",
+            "figli": [
+              {
+                "testo": "Spinoza: un'altra natura",
+                "nota": "La sua natura è lontanissima da quella razionale di Kant",
+                "concetto": "spinoza"
+              },
+              {
+                "testo": "Locke: l'appello al cielo",
+                "nota": "La natura usata per limitare il potere del sovrano",
+                "concetto": "john-locke"
+              },
+              {
+                "testo": "La natura divina del re",
+                "nota": "La natura usata, all'opposto, per fondare il potere"
               }
             ]
           },
           {
-            "testo": "Fallacia naturalistica",
-            "concetto": "fallacia-naturalistica",
+            "testo": "Sillogismo giusnaturalistico",
+            "nota": "Premesse descrittive, conclusione prescrittiva: «devo seguirle»",
+            "concetto": "sillogismo",
             "figli": [
               {
-                "testo": "Hume → Moore (1903)",
-                "concetto": "legge-di-hume"
+                "testo": "Anselmo d'Aosta",
+                "nota": "Dio ente perfettissimo e sommo bene come premessa maggiore",
+                "concetto": "anselmo-d-aosta"
               },
               {
-                "testo": "Tre piani",
-                "nota": "grammaticale, logico, metafisico"
+                "testo": "Esempio della porta",
+                "nota": "«x deve essere aperta o chiusa»: il «deve» non discende dalle premesse"
               }
             ]
           },
           {
-            "testo": "Positivismo giuridico",
-            "concetto": "giuspositivismo",
+            "testo": "Valori extragiuridici",
+            "nota": "Dio, sovrano, natura delle cose; per duemila anni la teologia"
+          },
+          {
+            "testo": "Cognitivismo etico",
+            "nota": "Il giusto si conosce da come stanno le cose",
+            "concetto": "cognitivismo-etico"
+          }
+        ]
+      },
+      {
+        "testo": "Fallacia naturalistica",
+        "nota": "Errore logico: ricavare il dover essere dall'essere",
+        "concetto": "fallacia-naturalistica",
+        "figli": [
+          {
+            "testo": "Legge di Hume",
+            "nota": "Dall'essere non si deduce mai il dover essere",
+            "concetto": "legge-di-hume",
             "figli": [
               {
-                "testo": "Forma, non contenuto"
+                "testo": "David Hume",
+                "nota": "Trattato sulla natura umana: nessun nesso tra «è» e «deve»",
+                "concetto": "hume"
               },
               {
-                "testo": "Sanzione (Kelsen)",
-                "concetto": "sanzione"
-              },
-              {
-                "testo": "Validità: in e per l'ordinamento",
-                "concetto": "validita",
-                "nota": "Cappuccetto Rosso"
+                "testo": "I logici tra Otto e Novecento",
+                "nota": "Rileggendo Hume ne ricavano la legge"
               }
             ]
+          },
+          {
+            "testo": "George Edward Moore",
+            "nota": "Principia Ethica (1903): formalizza la legge di Hume",
+            "concetto": "george-edward-moore"
+          },
+          {
+            "testo": "Tre piani della fallacia",
+            "figli": [
+              {
+                "testo": "Grammaticale",
+                "nota": "Non si ricava una prescrittiva da una descrittiva"
+              },
+              {
+                "testo": "Logico",
+                "nota": "Non si ricava il valido dal vero: verità e validità non hanno nulla in comune"
+              },
+              {
+                "testo": "Metafisico",
+                "nota": "Non si ricava il deontico dall'ontico",
+                "figli": [
+                  {
+                    "testo": "Essere (Sein)",
+                    "nota": "Piano dei fatti, di ciò che è",
+                    "concetto": "sein"
+                  },
+                  {
+                    "testo": "Dover essere (Sollen)",
+                    "nota": "Piano delle norme, di ciò che deve essere",
+                    "concetto": "sollen"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Non cognitivismo etico",
+            "nota": "Tra essere e dover essere nessun rapporto logico",
+            "concetto": "non-cognitivismo-etico"
+          }
+        ]
+      },
+      {
+        "testo": "Positivismo giuridico",
+        "nota": "Obbligatorietà fondata sulla forma della norma, non sul contenuto",
+        "concetto": "giuspositivismo",
+        "figli": [
+          {
+            "testo": "Forma, non contenuto",
+            "nota": "Evita la soggettività dei valori: la norma è valida?"
+          },
+          {
+            "testo": "Hans Kelsen",
+            "nota": "Giuridica è la prescrizione munita di sanzione",
+            "concetto": "kelsen"
+          },
+          {
+            "testo": "Sanzione",
+            "nota": "Forma tipica della norma: l'esempio del vigile urbano",
+            "concetto": "sanzione"
+          },
+          {
+            "testo": "Norma giuridica",
+            "nota": "Prescrizione munita di sanzione e valida",
+            "concetto": "norma-giuridica"
+          },
+          {
+            "testo": "Validità: in e per l'ordinamento",
+            "nota": "Esistenza specifica della norma; «norma invalida» è contraddizione",
+            "concetto": "validita"
+          },
+          {
+            "testo": "Ordinamento giuridico",
+            "nota": "Sistema di norme: non c'è diritto fuori di esso",
+            "concetto": "ordinamento-giuridico"
           }
         ]
       }

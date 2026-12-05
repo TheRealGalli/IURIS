@@ -103,9 +103,9 @@ const misuraTitoli = () => {
 /** Prima scheda con collegamenti interamente visibile nella finestra della mappa (la finestra non scorre: si trascina). */
 const schedaVisibile = async (p) => {
   // Si porta in vista con la rotella (dentro la mappa scorre il disegno) la prima scheda con collegamenti.
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < 40; i++) {
     const giu = await p.evaluate(() => {
-      const f = document.querySelector('.mg-finestra').getBoundingClientRect(), e = document.querySelector('.mg-scheda[data-legami]:not([data-legami="0"])');
+      const f = document.querySelector('.mg-finestra').getBoundingClientRect(), e = [...document.querySelectorAll('.mg-scheda[data-legami]:not([data-legami="0"])')].find((x) => x.getBoundingClientRect().top >= f.top + 60);
       if (!e) return null; const r = e.getBoundingClientRect();
       return r.bottom > Math.min(f.bottom, innerHeight) - 8 ? { x: f.left + f.width / 2, y: f.top + Math.min(f.height, innerHeight - f.top) / 2, d: Math.min(400, r.bottom - Math.min(f.bottom, innerHeight) + 60) } : null;
     });
@@ -185,8 +185,10 @@ try {
         verifica(m.archi === 0 && m.etichette === 0, `${dove}: collegamenti accesi senza passaggio (${m.archi} archi, ${m.etichette} etichette)`);
 
         // Passaggio (o tocco) su una scheda con collegamenti: si accendono i suoi, con etichette che non coprono le schede.
-        const box = m.collegamenti > 0 ? await schedaVisibile(p) : null;
-        if (m.collegamenti > 0) verifica(!!box, `${dove}: nessuna scheda con collegamenti in vista`);
+        // I collegamenti possono unire solo titoli: la prova del passaggio serve quando una scheda ne ha.
+        const conLegami = m.collegamenti > 0 && await p.evaluate(() => !!document.querySelector('.mg-scheda[data-legami]:not([data-legami="0"])'));
+        const box = conLegami ? await schedaVisibile(p) : null;
+        if (conLegami) verifica(!!box, `${dove}: nessuna scheda con collegamenti in vista`);
         if (box) {
           const tH = Date.now();
           if (cfg.touch) await p.touchscreen.tap(box.x + 12, box.y + 8);
@@ -316,7 +318,7 @@ try {
         await p.evaluate(() => { location.hash = '#/mappa?personale=1'; });
         await p.waitForSelector('.mg-scheda', { timeout: 30000 });
         await mappaCompleta(p);
-        const [scelta, attese] = await p.evaluate(() => { const s = document.querySelector('select[aria-label="Scegli la lezione"]'); const o = [...s.options].sort((a, b) => Number(b.textContent.split('·').pop()) - Number(a.textContent.split('·').pop()))[0]; return [o.value, Number(o.textContent.split('·').pop())]; });
+        const [scelta, attese] = await p.evaluate(() => { const s = document.querySelector('select[aria-label="Scegli la lezione"]'); const o = [...s.options].sort((a, b) => Number(b.dataset.segnati) - Number(a.dataset.segnati))[0]; return [o.value, Number(o.dataset.segnati)]; });
         await p.evaluate(() => { window.__lunghi = 0; try { new PerformanceObserver((l) => { for (const e of l.getEntries()) window.__lunghi = Math.max(window.__lunghi, e.duration); }).observe({ type: 'longtask', buffered: false }); } catch {} });
         // Si parte da un'altra lezione: si misura il disegno della lezione densa da zero.
         const altra = await p.evaluate((v) => [...document.querySelector('select[aria-label="Scegli la lezione"]').options].find((o) => o.value !== v).value, scelta);
@@ -330,8 +332,9 @@ try {
         tempi.push({ dove: `${dove}: lezione con ${m.schede} schede`, disegno });
         verifica(disegno < 1500, `${dove}: la lezione densa compare in ${disegno} ms`);
         for (const g of m.righe) if (g.n >= 2) verifica(g.perRiga >= Math.min(g.n, 3) && g.perRiga <= 4, `${dove}: schede in colonna (${g.perRiga} per riga su ${g.n})`);
-        const b = await schedaVisibile(p);
-        verifica(!!b, `${dove}: nessuna scheda con collegamenti in vista`);
+        const haLegami = await p.evaluate(() => !!document.querySelector('.mg-scheda[data-legami]:not([data-legami="0"])'));
+        const b = haLegami ? await schedaVisibile(p) : null;
+        if (haLegami) verifica(!!b, `${dove}: nessuna scheda con collegamenti in vista`);
         if (b) {
           const tH = Date.now();
           await p.mouse.move(b.x + b.width / 2, b.y + 10);

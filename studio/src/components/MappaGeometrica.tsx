@@ -9,6 +9,7 @@ import { ultimoTocco } from '../lib/util';
 import './MappaGeometrica.css';
 import MobileSheet, { useCompact } from './MobileSheet';
 import { inDemo } from '../lib/archivio';
+import { useCorso } from '../lib/data';
 
 interface Props {
   sezioni: SezioneGeo[];
@@ -436,6 +437,7 @@ function Lezione({ s, modo, chiusi, alterna, onApri, significato, piena, compatt
 
 function MappaGeometrica({ sezioni, compatta = false, sezioneIniziale, onApri, totale, nonCollegati = 0, pagina = false }: Props) {
   const compact = useCompact();
+  const idx = useCorso();
   // Sul computer la pagina Mappa personale è una finestra come Per unità e Collegamenti: comandi a icone dentro la mappa.
   const piena = pagina && !compatta && !compact;
   const [toolsOpen, setToolsOpen] = useState(false);
@@ -456,8 +458,19 @@ function MappaGeometrica({ sezioni, compatta = false, sezioneIniziale, onApri, t
   const alterna = useCallback((id: string) => setChiusi((c) => { const s = new Set(c); if (s.has(id)) s.delete(id); else s.add(id); return s; }), []);
   const parti = sezioni.reduce((n, s) => n + s.segnati, 0);
 
+  // Le lezioni sono raggruppate per unità (con il testo davanti, se i testi sono più d'uno): si capisce a colpo d'occhio di quale unità è ciascuna.
+  const gruppi = useMemo(() => {
+    const g = new Map<string, SezioneGeo[]>();
+    for (const s of sezioni) {
+      const u = idx.unitaById.get(idx.lezioneById.get(s.sezione)?.unita ?? '');
+      const nome = u ? `Unità ${u.ordine} · ${accorcia(u.titolo, 60)}` : s.docTitolo;
+      const etichetta = u && documenti.length > 1 ? `${accorcia(s.docTitolo, 28)} — ${nome}` : nome;
+      g.set(etichetta, [...(g.get(etichetta) ?? []), s]);
+    }
+    return [...g];
+  }, [sezioni, documenti, idx]);
   const chooser = <select className="select" aria-label="Scegli la lezione" value={scelta} onChange={(e) => { setScelta(e.target.value); setChiusi(new Set()); }}>
-        {documenti.map(([doc, titolo]) => <optgroup key={doc} label={titolo}>{sezioni.filter((s) => s.documento === doc).map((s) => <option key={s.chiave} value={s.chiave}>{accorcia(s.titolo, 70)} · {s.segnati}</option>)}</optgroup>)}
+        {gruppi.map(([etichetta, lezioni]) => <optgroup key={etichetta} label={etichetta}>{lezioni.map((s) => <option key={s.chiave} value={s.chiave} data-segnati={s.segnati}>{accorcia(s.titolo, 70)}</option>)}</optgroup>)}
       </select>;
   const toolbar = <div className="mg-barra">
       {chooser}

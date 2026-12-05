@@ -985,7 +985,7 @@
     {
       "da": "unicita-della-giurisdizione",
       "a": "magistratura",
-      "tipo": "collegato",
+      "tipo": "influenza",
       "etichetta": "riserva la giurisdizione alla"
     },
     {
@@ -998,13 +998,13 @@
       "da": "giudice-naturale",
       "a": "giudici-speciali",
       "tipo": "collegato",
-      "etichetta": "vieta i giudici straordinari, distinti dai"
+      "etichetta": "è compatibile con i"
     },
     {
       "da": "giudice-naturale",
       "a": "giusto-processo",
-      "tipo": "collegato",
-      "etichetta": "è presupposto del"
+      "tipo": "influenza",
+      "etichetta": "sorregge il"
     },
     {
       "da": "sezioni-specializzate",
@@ -1046,13 +1046,7 @@
       "da": "tar",
       "a": "consiglio-di-stato",
       "tipo": "collegato",
-      "etichetta": "decidono in primo grado, con appello al"
-    },
-    {
-      "da": "tar",
-      "a": "interesse-legittimo",
-      "tipo": "collegato",
-      "etichetta": "tutelano l’"
+      "etichetta": "hanno come giudice d'appello il"
     },
     {
       "da": "interesse-legittimo",
@@ -1063,8 +1057,8 @@
     {
       "da": "giurisdizione-esclusiva",
       "a": "interesse-legittimo",
-      "tipo": "supera",
-      "etichetta": "supera il riparto fondato sull’"
+      "tipo": "contrasta",
+      "etichetta": "deroga al riparto fondato sull'"
     },
     {
       "da": "giurisdizione-esclusiva",
@@ -1075,20 +1069,20 @@
     {
       "da": "giurisdizione-di-merito",
       "a": "tar",
-      "tipo": "collegato",
+      "tipo": "influenza",
       "etichetta": "amplia i poteri dei"
     },
     {
       "da": "giurisdizione-di-merito",
       "a": "giurisdizione-esclusiva",
       "tipo": "contrasta",
-      "etichetta": "non va confusa con la"
+      "etichetta": "si distingue dalla"
     },
     {
       "da": "autodichia",
       "a": "giudici-speciali",
       "tipo": "esempio-di",
-      "etichetta": "è una forma di giurisdizione dei"
+      "etichetta": "rientra fra i"
     },
     {
       "da": "autodichia",
@@ -1111,14 +1105,14 @@
     {
       "da": "consiglio-di-presidenza-della-giustizia-amministrativa",
       "a": "consiglio-di-stato",
-      "tipo": "collegato",
-      "etichetta": "garantisce l’indipendenza dei magistrati del"
+      "tipo": "influenza",
+      "etichetta": "garantisce l'indipendenza del"
     },
     {
       "da": "consiglio-di-presidenza-della-giustizia-amministrativa",
       "a": "csm",
       "tipo": "collegato",
-      "etichetta": "svolge per i giudici amministrativi il ruolo del"
+      "etichetta": "è l'analogo amministrativo del"
     },
     {
       "da": "ricorso-straordinario-al-presidente-della-repubblica",
@@ -1127,16 +1121,16 @@
       "etichetta": "è deciso con decreto del"
     },
     {
-      "da": "ricorso-straordinario-al-presidente-della-repubblica",
-      "a": "consiglio-di-stato",
-      "tipo": "collegato",
-      "etichetta": "richiede il parere del"
+      "da": "consiglio-di-stato",
+      "a": "ricorso-straordinario-al-presidente-della-repubblica",
+      "tipo": "influenza",
+      "etichetta": "dà parere obbligatorio sul"
     },
     {
       "da": "ricorso-gerarchico",
       "a": "ricorsi-amministrativi",
-      "tipo": "esempio-di",
-      "etichetta": "è il principale dei"
+      "tipo": "parte-di",
+      "etichetta": "è uno dei"
     },
     {
       "da": "ricorsi-amministrativi",
@@ -1154,12 +1148,12 @@
       "da": "interessi-diffusi",
       "a": "interesse-legittimo",
       "tipo": "collegato",
-      "etichetta": "possono assumere la forma di"
+      "etichetta": "sono tutelati come"
     },
     {
       "da": "interessi-diffusi",
       "a": "tutela-giurisdizionale",
-      "tipo": "collegato",
+      "tipo": "influenza",
       "etichetta": "ampliano la"
     },
     {
@@ -1172,31 +1166,31 @@
       "da": "corte-internazionale-di-giustizia",
       "a": "corte-europea-dei-diritti-dell-uomo",
       "tipo": "contrasta",
-      "etichetta": "a differenza della Corte EDU giudica solo fra Stati:"
+      "etichetta": "si distingue dalla"
     },
     {
       "da": "corte-europea-dei-diritti-dell-uomo",
       "a": "corte-di-giustizia-ue",
       "tipo": "contrasta",
-      "etichetta": "non va confusa con la"
+      "etichetta": "si distingue dalla"
     },
     {
       "da": "csm",
       "a": "magistratura",
-      "tipo": "collegato",
-      "etichetta": "garantisce l’autonomia della"
+      "tipo": "influenza",
+      "etichetta": "garantisce l'autonomia della"
     },
     {
       "da": "presidente-della-repubblica",
       "a": "csm",
-      "tipo": "collegato",
-      "etichetta": "presiede il"
+      "tipo": "parte-di",
+      "etichetta": "è componente e presidente del"
     },
     {
       "da": "parlamento-in-seduta-comune",
       "a": "csm",
       "tipo": "crea",
-      "etichetta": "elegge un terzo dei componenti del"
+      "etichetta": "elegge i membri laici del"
     },
     {
       "da": "ministro-della-giustizia",
@@ -1207,8 +1201,8 @@
     {
       "da": "ministro-della-giustizia",
       "a": "responsabilita-disciplinare-magistrati",
-      "tipo": "collegato",
-      "etichetta": "promuove l’azione per la"
+      "tipo": "causa",
+      "etichetta": "promuove l'azione per la"
     },
     {
       "da": "csm",
@@ -1225,20 +1219,20 @@
     {
       "da": "ministro-della-giustizia",
       "a": "pubblico-ministero",
-      "tipo": "collegato",
+      "tipo": "influenza",
       "etichetta": "vigila sul"
     },
     {
       "da": "inamovibilita",
       "a": "magistratura",
-      "tipo": "collegato",
-      "etichetta": "protegge l’indipendenza della"
+      "tipo": "influenza",
+      "etichetta": "protegge l'indipendenza della"
     },
     {
       "da": "csm",
       "a": "inamovibilita",
-      "tipo": "collegato",
-      "etichetta": "delibera i trasferimenti nel rispetto dell’"
+      "tipo": "contrasta",
+      "etichetta": "decide le eccezioni all'"
     },
     {
       "da": "ricorso-gerarchico",
@@ -1247,16 +1241,10 @@
       "etichetta": "tutela diritti soggettivi e"
     },
     {
-      "da": "corte-dei-conti",
-      "a": "consiglio-di-stato",
-      "tipo": "collegato",
-      "etichetta": "è giudice speciale conservato dall’art. 103 come il"
-    },
-    {
       "da": "tribunali-militari",
       "a": "unicita-della-giurisdizione",
       "tipo": "contrasta",
-      "etichetta": "sono una deroga all’"
+      "etichetta": "sono una deroga all'"
     },
     {
       "da": "corte-di-cassazione",
@@ -1273,32 +1261,26 @@
     {
       "da": "giusto-processo",
       "a": "funzione-giurisdizionale",
-      "tipo": "collegato",
-      "etichetta": "regola l’esercizio della"
-    },
-    {
-      "da": "estradizione",
-      "a": "responsabilita-penale-personale",
-      "tipo": "collegato",
-      "etichetta": "è garanzia penale come la"
+      "tipo": "influenza",
+      "etichetta": "regola l'esercizio della"
     },
     {
       "da": "estradizione",
       "a": "liberta-personale",
-      "tipo": "collegato",
+      "tipo": "influenza",
       "etichetta": "incide sulla"
     },
     {
       "da": "presunzione-di-non-colpevolezza",
       "a": "liberta-personale",
-      "tipo": "collegato",
-      "etichetta": "limita la custodia cautelare a tutela della"
+      "tipo": "influenza",
+      "etichetta": "limita la custodia a tutela della"
     },
     {
       "da": "presunzione-di-non-colpevolezza",
       "a": "giusto-processo",
       "tipo": "collegato",
-      "etichetta": "opera nel"
+      "etichetta": "si affianca al"
     },
     {
       "da": "funzione-rieducativa-della-pena",
@@ -1314,39 +1296,111 @@
     },
     {
       "da": "responsabilita-civile-dei-magistrati",
-      "a": "magistratura",
-      "tipo": "collegato",
-      "etichetta": "riguarda la"
-    },
-    {
-      "da": "responsabilita-civile-dei-magistrati",
       "a": "responsabilita-disciplinare-magistrati",
-      "tipo": "collegato",
-      "etichetta": "si affianca alla"
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
     },
     {
       "da": "diritto-di-difesa",
       "a": "giusto-processo",
       "tipo": "collegato",
-      "etichetta": "è garanzia del"
+      "etichetta": "si sorregge a vicenda con il"
     },
     {
       "da": "responsabilita-disciplinare-magistrati",
       "a": "corte-di-cassazione",
       "tipo": "collegato",
-      "etichetta": "ha controllo nelle Sezioni unite della"
+      "etichetta": "è impugnabile davanti alla"
     },
     {
       "da": "obbligatorieta-azione-penale",
       "a": "pubblico-ministero",
-      "tipo": "collegato",
+      "tipo": "influenza",
       "etichetta": "vincola il"
     },
     {
       "da": "obbligatorieta-azione-penale",
       "a": "magistratura",
+      "tipo": "influenza",
+      "etichetta": "garantisce l'imparzialità della"
+    },
+    {
+      "da": "giurisdizione-ordinaria",
+      "a": "diritto-soggettivo",
       "tipo": "collegato",
-      "etichetta": "rafforza l’indipendenza della"
+      "etichetta": "tutela il"
+    },
+    {
+      "da": "giurisdizione-amministrativa",
+      "a": "interesse-legittimo",
+      "tipo": "collegato",
+      "etichetta": "tutela l'"
+    },
+    {
+      "da": "giurisdizione-ordinaria",
+      "a": "giurisdizione-amministrativa",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "tar",
+      "a": "giurisdizione-amministrativa",
+      "tipo": "parte-di",
+      "etichetta": "esercitano in primo grado la"
+    },
+    {
+      "da": "consiglio-di-stato",
+      "a": "giurisdizione-amministrativa",
+      "tipo": "parte-di",
+      "etichetta": "è il giudice d'appello della"
+    },
+    {
+      "da": "giudice-di-pace",
+      "a": "giurisdizione-ordinaria",
+      "tipo": "parte-di",
+      "etichetta": "è il primo gradino della"
+    },
+    {
+      "da": "ricorso-in-cassazione",
+      "a": "giusto-processo",
+      "tipo": "parte-di",
+      "etichetta": "è una garanzia del"
+    },
+    {
+      "da": "patrocinio-dei-non-abbienti",
+      "a": "diritto-di-difesa",
+      "tipo": "influenza",
+      "etichetta": "rende effettivo il"
+    },
+    {
+      "da": "patrocinio-dei-non-abbienti",
+      "a": "uguaglianza-sostanziale",
+      "tipo": "esempio-di",
+      "etichetta": "attua l'"
+    },
+    {
+      "da": "pena-di-morte",
+      "a": "estradizione",
+      "tipo": "contrasta",
+      "etichetta": "esclude, per quei reati, l'"
+    },
+    {
+      "da": "csm",
+      "a": "organo-costituzionale",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "riserva-di-giurisdizione",
+      "a": "magistratura",
+      "tipo": "influenza",
+      "etichetta": "richiede l'intervento della"
+    },
+    {
+      "da": "interessi-diffusi",
+      "a": "diritto-soggettivo",
+      "tipo": "collegato",
+      "etichetta": "possono assumere la dignità di"
     }
   ],
   "eventi": [
@@ -1591,181 +1645,389 @@
   ],
   "mappa": {
     "testo": "Il potere giudiziario",
+    "nota": "ordine autonomo e indipendente da ogni altro potere (art. 104)",
     "concetto": "magistratura",
     "figli": [
       {
         "testo": "Funzione giurisdizionale",
+        "nota": "accerta la volontà della legge nel caso concreto",
         "concetto": "funzione-giurisdizionale",
         "figli": [
           {
-            "testo": "Civile, penale, amministrativa, costituzionale",
-            "nota": "quattro tipi di giurisdizione"
+            "testo": "Tipi di giurisdizione",
+            "nota": "civile, penale, amministrativa e, con la Costituzione, costituzionale",
+            "figli": [
+              {
+                "testo": "Ordinaria: civile e penale",
+                "nota": "dal giudice di pace alla Cassazione; tutela i diritti soggettivi",
+                "concetto": "giurisdizione-ordinaria"
+              },
+              {
+                "testo": "Amministrativa",
+                "nota": "TAR e Consiglio di Stato: tutela gli interessi legittimi",
+                "concetto": "giurisdizione-amministrativa"
+              },
+              {
+                "testo": "Costituzionale",
+                "nota": "Corte costituzionale: leggi, conflitti, ammissibilità del referendum",
+                "concetto": "corte-costituzionale"
+              }
+            ]
           },
           {
             "testo": "Unicità della giurisdizione",
-            "concetto": "unicita-della-giurisdizione",
-            "nota": "artt. 102 e 104"
+            "nota": "spetta ai magistrati ordinari (artt. 102 e 104), con deroghe",
+            "concetto": "unicita-della-giurisdizione"
           },
           {
             "testo": "Giudice naturale",
-            "concetto": "giudice-naturale",
-            "nota": "no giudici straordinari (art. 25)"
+            "nota": "precostituito per legge: vietati i giudici straordinari (art. 25)",
+            "concetto": "giudice-naturale"
+          }
+        ]
+      },
+      {
+        "testo": "Giudici ordinari",
+        "nota": "giudicanti e requirenti, collegati al CSM",
+        "figli": [
+          {
+            "testo": "Giudice di pace",
+            "nota": "primo grado per le cause civili e penali minori",
+            "concetto": "giudice-di-pace"
+          },
+          {
+            "testo": "Corte d'assise",
+            "nota": "due magistrati e sei giudici popolari: partecipazione del popolo",
+            "concetto": "corte-d-assise"
           },
           {
             "testo": "Sezioni specializzate",
+            "nota": "presso i giudici ordinari, con esperti estranei (art. 102)",
             "concetto": "sezioni-specializzate"
+          },
+          {
+            "testo": "Corte di cassazione",
+            "nota": "giudice di legittimità al vertice; Sezioni unite sul riparto",
+            "concetto": "corte-di-cassazione"
           }
         ]
       },
       {
         "testo": "Giurisdizioni speciali",
+        "nota": "deroghe all'unicità conservate dall'art. 103; nuove vietate",
         "concetto": "giudici-speciali",
         "figli": [
           {
-            "testo": "Consiglio di Stato e TAR",
-            "concetto": "consiglio-di-stato",
-            "nota": "interessi legittimi, doppio grado"
+            "testo": "TAR",
+            "nota": "giudici amministrativi statali di primo grado, attivi dal 1974",
+            "concetto": "tar"
+          },
+          {
+            "testo": "Consiglio di Stato",
+            "nota": "giudice d'appello sulle sentenze dei TAR (l. 1034/1971)",
+            "concetto": "consiglio-di-stato"
           },
           {
             "testo": "Corte dei conti",
-            "concetto": "corte-dei-conti",
-            "nota": "contabilità pubblica"
+            "nota": "contabilità pubblica, danno erariale, pensioni",
+            "concetto": "corte-dei-conti"
           },
           {
             "testo": "Tribunali militari",
+            "nota": "in pace solo reati militari delle Forze armate",
             "concetto": "tribunali-militari"
           },
           {
-            "testo": "Autodichia",
-            "concetto": "autodichia",
-            "nota": "organi costituzionali"
+            "testo": "Altri giudici speciali",
+            "nota": "acque pubbliche; Corti di giustizia tributaria"
           },
           {
-            "testo": "Indipendenza affidata alla legge",
-            "concetto": "consiglio-di-presidenza-della-giustizia-amministrativa",
-            "nota": "art. 108"
+            "testo": "Autodichia",
+            "nota": "Camere, Capo dello Stato e Corte giudicano il proprio personale",
+            "concetto": "autodichia"
+          },
+          {
+            "testo": "Consiglio di presidenza giustizia amm.",
+            "nota": "autogoverno dei giudici amministrativi (art. 108; l. 186/1982)",
+            "concetto": "consiglio-di-presidenza-della-giustizia-amministrativa"
           }
         ]
       },
       {
-        "testo": "Tutela verso l’amministrazione",
-        "concetto": "interesse-legittimo",
+        "testo": "Tutela verso l'amministrazione",
+        "nota": "sempre ammessa contro gli atti della PA (artt. 24 e 113)",
+        "concetto": "tutela-giurisdizionale",
         "figli": [
           {
-            "testo": "Diritto soggettivo ↔ interesse legittimo",
-            "nota": "giudice ordinario ↔ amministrativo"
+            "testo": "Diritti e interessi",
+            "nota": "criterio tradizionale di riparto fra i giudici",
+            "figli": [
+              {
+                "testo": "Diritto soggettivo",
+                "nota": "al giudice ordinario, che non annulla l'atto",
+                "concetto": "diritto-soggettivo"
+              },
+              {
+                "testo": "Interesse legittimo",
+                "nota": "al giudice amministrativo, che può annullare l'atto",
+                "concetto": "interesse-legittimo"
+              },
+              {
+                "testo": "Interessi diffusi",
+                "nota": "comuni a molti (ambiente, salute): tutela crescente",
+                "concetto": "interessi-diffusi"
+              }
+            ]
           },
           {
-            "testo": "Giurisdizione esclusiva",
-            "concetto": "giurisdizione-esclusiva"
-          },
-          {
-            "testo": "Giurisdizione di merito",
-            "concetto": "giurisdizione-di-merito"
-          },
-          {
-            "testo": "Ricorsi amministrativi",
-            "concetto": "ricorsi-amministrativi",
-            "nota": "opposizione, gerarchico"
+            "testo": "Riparto per materia",
+            "nota": "la distinzione fra diritti e interessi tende a cedere",
+            "figli": [
+              {
+                "testo": "Giurisdizione esclusiva",
+                "nota": "il giudice amministrativo decide anche sui diritti",
+                "concetto": "giurisdizione-esclusiva"
+              },
+              {
+                "testo": "Giurisdizione di merito",
+                "nota": "valuta anche opportunità e convenienza dell'atto",
+                "concetto": "giurisdizione-di-merito"
+              },
+              {
+                "testo": "Impiego pubblico",
+                "nota": "rapporto di lavoro dei dipendenti pubblici al giudice ordinario"
+              }
+            ]
           },
           {
             "testo": "Ricorso straordinario",
+            "nota": "al Capo dello Stato, alternativo al giudice; parere del CdS",
             "concetto": "ricorso-straordinario-al-presidente-della-repubblica"
+          },
+          {
+            "testo": "Ricorsi amministrativi",
+            "nota": "decisi dall'amministrazione stessa: non giurisdizionali",
+            "concetto": "ricorsi-amministrativi",
+            "figli": [
+              {
+                "testo": "Opposizione",
+                "nota": "alla stessa autorità che ha emanato l'atto"
+              },
+              {
+                "testo": "Ricorso gerarchico",
+                "nota": "all'autorità superiore entro 30 giorni; legittimità o merito",
+                "concetto": "ricorso-gerarchico"
+              },
+              {
+                "testo": "Gerarchico improprio",
+                "nota": "contro organi di vertice o collegiali, solo se previsto"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Giurisdizioni non statali",
-        "concetto": "arbitrato",
+        "nota": "fuori dall'organizzazione giudiziaria dello Stato",
         "figli": [
           {
-            "testo": "Arbitrato e lodo",
+            "testo": "Arbitrato",
+            "nota": "arbitri privati scelti dalle parti; lodo reso esecutivo",
             "concetto": "arbitrato"
           },
           {
-            "testo": "Corte internazionale di giustizia",
-            "concetto": "corte-internazionale-di-giustizia"
+            "testo": "Giustizia ecclesiastica e sportiva",
+            "nota": "tribunali ecclesiastici e organi della giustizia sportiva"
           },
           {
-            "testo": "Corte europea dei diritti dell’uomo",
-            "concetto": "corte-europea-dei-diritti-dell-uomo"
+            "testo": "Giurisdizioni internazionali",
+            "figli": [
+              {
+                "testo": "Corte internazionale di giustizia",
+                "nota": "organo dell'ONU all'Aja: giudica solo fra Stati",
+                "concetto": "corte-internazionale-di-giustizia"
+              },
+              {
+                "testo": "Corte di giustizia UE",
+                "nota": "Lussemburgo: violazioni dei trattati, questioni pregiudiziali",
+                "concetto": "corte-di-giustizia-ue"
+              },
+              {
+                "testo": "Corte europea dei diritti dell'uomo",
+                "nota": "istituita dalla Convenzione europea: ricorrono anche i singoli",
+                "concetto": "corte-europea-dei-diritti-dell-uomo"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Indipendenza dei magistrati",
-        "concetto": "csm",
+        "testo": "Indipendenza della magistratura",
+        "nota": "autonomia dagli altri poteri, specie dall'esecutivo",
         "figli": [
           {
-            "testo": "CSM: composizione e attribuzioni",
+            "testo": "Garanzia per i cittadini",
+            "nota": "le libertà si limitano solo con atto del giudice",
+            "concetto": "riserva-di-giurisdizione"
+          },
+          {
+            "testo": "CSM",
+            "nota": "autogoverno: assunzioni, trasferimenti, promozioni, disciplina (art. 105)",
             "concetto": "csm",
-            "nota": "artt. 104 e 105"
-          },
-          {
-            "testo": "Ministro della giustizia",
-            "concetto": "ministro-della-giustizia",
-            "nota": "art. 110"
-          },
-          {
-            "testo": "Pubblico ministero",
-            "concetto": "pubblico-ministero",
             "figli": [
               {
-                "testo": "Obbligatorietà dell’azione penale (art. 112)",
-                "concetto": "obbligatorieta-azione-penale"
+                "testo": "Composizione",
+                "nota": "Capo dello Stato, 2 membri di diritto, 20 togati e 10 laici"
+              },
+              {
+                "testo": "Natura",
+                "nota": "organo costituzionale indefettibile, non di indirizzo politico"
               }
             ]
           },
           {
-            "testo": "Inamovibilità e concorso",
-            "concetto": "inamovibilita",
-            "nota": "artt. 106 e 107"
+            "testo": "Ministro della giustizia",
+            "nota": "servizi della giustizia, azione disciplinare (art. 110)",
+            "concetto": "ministro-della-giustizia"
+          },
+          {
+            "testo": "Pubblico ministero",
+            "nota": "organo requirente, solo sotto la vigilanza del ministro",
+            "concetto": "pubblico-ministero",
+            "figli": [
+              {
+                "testo": "Obbligatorietà dell'azione penale",
+                "nota": "art. 112: niente scelte di opportunità",
+                "concetto": "obbligatorieta-azione-penale"
+              },
+              {
+                "testo": "Archiviazione",
+                "nota": "se la notizia di reato è infondata; decide il giudice"
+              }
+            ]
+          },
+          {
+            "testo": "Inamovibilità",
+            "nota": "niente trasferimenti senza consenso o delibera del CSM (art. 107)",
+            "concetto": "inamovibilita"
+          },
+          {
+            "testo": "Soggezione soltanto alla legge",
+            "nota": "art. 101; distinti solo per funzioni (art. 107)"
+          },
+          {
+            "testo": "Accesso per concorso",
+            "nota": "art. 106: seleziona i migliori, evita influenze esterne"
+          },
+          {
+            "testo": "Riforma respinta nel 2026",
+            "nota": "separazione delle carriere bocciata al referendum di marzo 2026"
           }
         ]
       },
       {
         "testo": "Processo e pena",
-        "concetto": "giusto-processo",
+        "nota": "garanzie costituzionali di chi è giudicato",
         "figli": [
           {
             "testo": "Giusto processo",
+            "nota": "art. 111 (l. cost. 2/1999): contraddittorio, parità, giudice terzo",
             "concetto": "giusto-processo",
-            "nota": "art. 111"
+            "figli": [
+              {
+                "testo": "Ricorso in Cassazione",
+                "nota": "sempre ammesso per violazione di legge (art. 111)",
+                "concetto": "ricorso-in-cassazione"
+              },
+              {
+                "testo": "Motivazione",
+                "nota": "obbligatoria per tutti i provvedimenti giurisdizionali"
+              }
+            ]
+          },
+          {
+            "testo": "Diritto di difesa",
+            "nota": "inviolabile in ogni stato e grado (art. 24)",
+            "concetto": "diritto-di-difesa",
+            "figli": [
+              {
+                "testo": "Patrocinio dei non abbienti",
+                "nota": "la Repubblica assicura i mezzi per agire e difendersi",
+                "concetto": "patrocinio-dei-non-abbienti"
+              },
+              {
+                "testo": "Riparazione degli errori giudiziari",
+                "nota": "regolata dalla legge (art. 24)"
+              }
+            ]
+          },
+          {
+            "testo": "Legalità penale (art. 25)",
+            "figli": [
+              {
+                "testo": "Irretroattività",
+                "nota": "punibili solo per leggi in vigore prima del fatto"
+              },
+              {
+                "testo": "Misure di sicurezza",
+                "nota": "solo nei casi previsti dalla legge",
+                "concetto": "misure-di-sicurezza"
+              }
+            ]
+          },
+          {
+            "testo": "Responsabilità e pena (art. 27)",
+            "figli": [
+              {
+                "testo": "Personalità della responsabilità",
+                "nota": "solo per fatto proprio, con dolo o colpa",
+                "concetto": "responsabilita-penale-personale"
+              },
+              {
+                "testo": "Non colpevolezza",
+                "nota": "fino alla condanna definitiva; limiti alla custodia cautelare",
+                "concetto": "presunzione-di-non-colpevolezza"
+              },
+              {
+                "testo": "Pena rieducativa",
+                "nota": "umana e tesa alla rieducazione del condannato",
+                "concetto": "funzione-rieducativa-della-pena"
+              },
+              {
+                "testo": "Divieto della pena di morte",
+                "nota": "esclusa in ogni caso dalla l. cost. 1/2007",
+                "concetto": "pena-di-morte"
+              }
+            ]
           },
           {
             "testo": "Estradizione",
-            "concetto": "estradizione",
-            "nota": "artt. 10 e 26"
-          },
-          {
-            "testo": "Responsabilità penale personale",
-            "concetto": "responsabilita-penale-personale"
-          },
-          {
-            "testo": "Non colpevolezza",
-            "concetto": "presunzione-di-non-colpevolezza"
-          },
-          {
-            "testo": "Pena rieducativa",
-            "concetto": "funzione-rieducativa-della-pena"
+            "nota": "vietata per reati politici (artt. 10 e 26), salvo il genocidio",
+            "concetto": "estradizione"
           }
         ]
       },
       {
         "testo": "Responsabilità dei giudici",
-        "concetto": "responsabilita-civile-dei-magistrati",
+        "nota": "penale, civile, disciplinare; politica solo diffusa",
         "figli": [
           {
-            "testo": "Civile: Stato e rivalsa",
+            "testo": "Penale",
+            "nota": "corruzione in atti giudiziari, rifiuto di atti d'ufficio"
+          },
+          {
+            "testo": "Civile",
+            "nota": "dolo o colpa grave: si agisce contro lo Stato, che si rivale",
             "concetto": "responsabilita-civile-dei-magistrati"
           },
           {
-            "testo": "Disciplinare: CSM",
+            "testo": "Disciplinare",
+            "nota": "azione del ministro o del PG; decide la sezione del CSM",
             "concetto": "responsabilita-disciplinare-magistrati"
           },
           {
             "testo": "Politica: solo diffusa",
-            "nota": "giudice super partes"
+            "nota": "verso l'opinione pubblica: il giudice è super partes"
           }
         ]
       }

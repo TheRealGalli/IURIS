@@ -377,27 +377,32 @@
     {
       "da": "michel-foucault",
       "a": "sapere-potere",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "teorizza il legame tra"
     },
     {
       "da": "panopticon",
       "a": "sapere-potere",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "è il modello di"
     },
     {
       "da": "michel-foucault",
       "a": "potere-disciplinare",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "teorizza il"
     },
     {
       "da": "potere-disciplinare",
       "a": "normalizzazione",
-      "tipo": "causa"
+      "tipo": "causa",
+      "etichetta": "produce la"
     },
     {
       "da": "potere-disciplinare",
       "a": "biopolitica",
-      "tipo": "evolve-in"
+      "tipo": "evolve-in",
+      "etichetta": "si estende nel"
     },
     {
       "da": "tecniche-del-se",
@@ -409,49 +414,115 @@
       "da": "potere-disciplinare",
       "a": "legittimita",
       "tipo": "contrasta",
-      "etichetta": "privo di"
+      "etichetta": "non trova fondamento in"
     },
     {
       "da": "potere-disciplinare",
       "a": "corpi-docili",
       "tipo": "causa",
-      "etichetta": "produce"
+      "etichetta": "produce i"
     },
     {
       "da": "potere-disciplinare",
       "a": "governance",
       "tipo": "collegato",
-      "etichetta": "annuncia la"
+      "etichetta": "anticipa la"
     },
     {
       "da": "kelsen",
       "a": "potere-disciplinare",
       "tipo": "contrasta",
-      "etichetta": "potere prescrittivo-sanzionatorio"
+      "etichetta": "da liberale, si oppone al"
     },
     {
       "da": "alf-ross",
       "a": "michel-foucault",
-      "tipo": "collegato",
-      "etichetta": "due custodi dell'osservanza"
+      "tipo": "contrasta",
+      "etichetta": "è il custode classico, opposto a"
     },
     {
       "da": "potere-prescrittivo-sanzionatorio",
       "a": "potere-disciplinare",
       "tipo": "contrasta",
-      "etichetta": "nega a valle / crea a monte"
+      "etichetta": "si oppone al"
     },
     {
       "da": "jacques-alain-miller",
       "a": "panopticon",
       "tipo": "interpreta",
-      "etichetta": "lettura psicoanalitica"
+      "etichetta": "legge in chiave psicoanalitica"
     },
     {
       "da": "legalita",
       "a": "legittimita",
+      "tipo": "parte-di",
+      "etichetta": "è uno dei due poli di"
+    },
+    {
+      "da": "michel-foucault",
+      "a": "storia-della-sessualita",
+      "tipo": "crea",
+      "etichetta": "scrive"
+    },
+    {
+      "da": "michel-foucault",
+      "a": "sorvegliare-e-punire",
+      "tipo": "crea",
+      "etichetta": "scrive"
+    },
+    {
+      "da": "michel-foucault",
+      "a": "tecniche-del-se",
+      "tipo": "crea",
+      "etichetta": "riscopre dai Greci le"
+    },
+    {
+      "da": "parrhesia",
+      "a": "tecniche-del-se",
+      "tipo": "esempio-di",
+      "etichetta": "è un esempio di"
+    },
+    {
+      "da": "pratiche-di-soggettivazione",
+      "a": "tecniche-del-se",
       "tipo": "collegato",
-      "etichetta": "limiti del potere / titolo del potere"
+      "etichetta": "è un altro nome delle"
+    },
+    {
+      "da": "tecniche-del-se",
+      "a": "estetica-dell-esistenza",
+      "tipo": "evolve-in",
+      "etichetta": "approdano all'"
+    },
+    {
+      "da": "storia-della-sessualita",
+      "a": "tecniche-del-se",
+      "tipo": "causa",
+      "etichetta": "porta a riscoprire le"
+    },
+    {
+      "da": "potere-disciplinare",
+      "a": "societa-disciplinare",
+      "tipo": "parte-di",
+      "etichetta": "è il potere tipico delle"
+    },
+    {
+      "da": "kelsen",
+      "a": "potere-prescrittivo-sanzionatorio",
+      "tipo": "crea",
+      "etichetta": "teorizza il"
+    },
+    {
+      "da": "herbert-hart",
+      "a": "alf-ross",
+      "tipo": "collegato",
+      "etichetta": "dialoga di continuo con"
+    },
+    {
+      "da": "john-searle",
+      "a": "michel-foucault",
+      "tipo": "collegato",
+      "etichetta": "si confronta con"
     }
   ],
   "eventi": [
@@ -492,76 +563,237 @@
     "testo": "Ross e Foucault: quattro differenze",
     "figli": [
       {
-        "testo": "Il sapere",
-        "concetto": "sapere-potere",
+        "testo": "Il sapere: prevedere o controllare",
+        "nota": "Prima differenza: lo scopo della conoscenza",
         "figli": [
           {
-            "testo": "Ross: prevedere le regole efficaci"
+            "testo": "Ross: conoscere le regole efficaci",
+            "nota": "Previsioni su ciò che le corti applicheranno: «vincere la partita»",
+            "concetto": "efficacia",
+            "figli": [
+              {
+                "testo": "Metafora degli scacchi",
+                "nota": "Tre livelli: osservazione, regole, strategie",
+                "concetto": "gioco-degli-scacchi"
+              }
+            ]
           },
           {
-            "testo": "Foucault: controllare e gestire",
-            "nota": "il sapere esercita potere"
+            "testo": "Foucault: sapere e potere",
+            "nota": "Abitudini, ritmi, paure: conoscere per controllare e gestire i corpi",
+            "concetto": "sapere-potere",
+            "figli": [
+              {
+                "testo": "Il Panopticon come modello",
+                "nota": "Osservazione costante, continua, capillare dei detenuti",
+                "concetto": "panopticon"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Il potere",
-        "concetto": "potere-disciplinare",
+        "testo": "Il potere: nega o crea",
+        "nota": "Seconda differenza (domanda d'esame)",
         "figli": [
           {
-            "testo": "Prescrittivo-sanzionatorio: a valle",
-            "nota": "negativo; Kelsen, Ross; liberale"
+            "testo": "Potere prescrittivo-sanzionatorio",
+            "nota": "A valle, negativo: «non devi, altrimenti ti punisco»",
+            "concetto": "potere-prescrittivo-sanzionatorio",
+            "figli": [
+              {
+                "testo": "Kelsen: nesso di imputazione",
+                "nota": "All'illecito si collega la sanzione; base liberale",
+                "concetto": "nesso-di-imputazione"
+              },
+              {
+                "testo": "Ross: la macchina del diritto",
+                "nota": "Fase fisiologica e patologica: il deviante interrompe il ronzio",
+                "concetto": "macchina-sociale"
+              }
+            ]
           },
           {
-            "testo": "Disciplinare: a monte",
-            "nota": "positivo, crea, prende in carico la vita"
+            "testo": "Potere disciplinare",
+            "nota": "A monte, positivo: «puoi, ma negli spazi che ti indico io»",
+            "concetto": "potere-disciplinare",
+            "figli": [
+              {
+                "testo": "Società disciplinare",
+                "nota": "Società della disciplina anziché del diritto",
+                "concetto": "societa-disciplinare"
+              },
+              {
+                "testo": "Normalizzazione",
+                "nota": "Non distrugge ma crea, non interdice ma agevola",
+                "concetto": "normalizzazione"
+              },
+              {
+                "testo": "Potere biopolitico",
+                "nota": "Gestisce la vita, dal biologico al sociale; produce la soggettività",
+                "concetto": "biopolitica"
+              },
+              {
+                "testo": "Storia della sessualità",
+                "nota": "Il potere non censura: fa parlare e modella la soggettività",
+                "concetto": "storia-della-sessualita"
+              }
+            ]
           },
           {
-            "testo": "Biopolitica e tecniche del sé",
-            "concetto": "biopolitica"
+            "testo": "Via d'uscita: tecniche del sé",
+            "nota": "Dal pensiero greco antico: un «fuori» dal potere",
+            "concetto": "tecniche-del-se",
+            "figli": [
+              {
+                "testo": "Pratiche di soggettivazione",
+                "nota": "Altro nome: esercizi per costruire una soggettività libera",
+                "concetto": "pratiche-di-soggettivazione"
+              },
+              {
+                "testo": "Parrhesia",
+                "nota": "Dire la verità al potere, come alcuni filosofi greci",
+                "concetto": "parrhesia"
+              },
+              {
+                "testo": "Estetica dell'esistenza",
+                "nota": "Ultimo Foucault: la propria vita come opera che resiste",
+                "concetto": "estetica-dell-esistenza"
+              },
+              {
+                "testo": "Critica: una fuga individuale",
+                "nota": "Si salva il singolo, mai una liberazione collettiva"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "La legittimazione",
+        "testo": "L'ambito: normativo in senso lato",
+        "nota": "Terza differenza: non solo norme giuridiche",
+        "figli": [
+          {
+            "testo": "Dispositivi",
+            "nota": "Producono effetti normativi accanto alle norme giuridiche",
+            "concetto": "dispositivo"
+          },
+          {
+            "testo": "Dalla sovranità alla governance",
+            "nota": "Foucault figura di transizione: intravede la crisi dell'ordinamento",
+            "concetto": "governance"
+          }
+        ]
+      },
+      {
+        "testo": "Legalità e legittimità",
+        "nota": "Che cosa giustifica i limiti del potere e il potere stesso",
         "concetto": "legittimita",
         "figli": [
           {
-            "testo": "Giuridico: legittimato democraticamente"
+            "testo": "Legalità",
+            "nota": "Il potere agisce secondo le regole che lo limitano?",
+            "concetto": "legalita"
           },
           {
-            "testo": "Disciplinare: senza fonte, contro-giuridico"
+            "testo": "Potere giuridico: legittimato",
+            "nota": "Nelle democrazie liberali nasce dal procedimento parlamentare"
+          },
+          {
+            "testo": "Potere disciplinare: senza fonte",
+            "nota": "Non legittimo e spesso contro-giuridico"
           }
         ]
       },
       {
-        "testo": "Il volto",
-        "concetto": "dispositivo",
+        "testo": "Il volto del custode",
+        "nota": "Quarta differenza: con un nome o anonimo",
         "figli": [
           {
-            "testo": "Corti: nome e volto"
+            "testo": "Corti: nome e volto",
+            "nota": "In Ross i tribunali; in Kelsen il legislatore"
           },
           {
-            "testo": "Dispositivo anonimo",
-            "nota": "Kafka, algoritmi"
-          },
+            "testo": "Custode anonimo e inclusivo",
+            "nota": "Gestisce l'ordine senza volto e cattura più soggetti possibile",
+            "figli": [
+              {
+                "testo": "Franz Kafka: Il processo",
+                "nota": "Josef K. processato da una forza senza volto",
+                "concetto": "franz-kafka"
+              },
+              {
+                "testo": "Algoritmi",
+                "nota": "Poteri nascosti che edificano ordini sociali nell'anonimato",
+                "concetto": "algoritmi"
+              },
+              {
+                "testo": "Sorvegliare e punire",
+                "nota": "1975: Foucault vi mette in luce anonimato e inclusività",
+                "concetto": "sorvegliare-e-punire"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Perché devo seguire le regole?",
+        "nota": "Ross: regole efficaci; Foucault: interiorizzazione cieca",
+        "concetto": "perche-seguire-le-regole",
+        "figli": [
           {
             "testo": "Corpi docili",
+            "nota": "Assorbimento psicologico completo dell'istanza normativa",
             "concetto": "corpi-docili"
+          },
+          {
+            "testo": "Jacques-Alain Miller",
+            "nota": "La macchina panottica di Jeremy Bentham (1973): lettura psicoanalitica",
+            "concetto": "jacques-alain-miller"
+          },
+          {
+            "testo": "Il versante psicoanalitico",
+            "nota": "Ross non lo sviluppa; Foucault lo critica e lo conosce a fondo"
           }
         ]
       },
       {
         "testo": "Schema dei punti di vista",
-        "concetto": "osservanti",
+        "nota": "Bipartizioni: oggettivo e soggettivo, custode e osservante",
+        "concetto": "punto-di-vista",
         "figli": [
           {
-            "testo": "Custodi: Ross, Foucault",
-            "concetto": "custodi-dell-osservanza"
+            "testo": "Custodi dell'osservanza",
+            "nota": "Chi assicura che la regola sia osservata",
+            "concetto": "custodi-dell-osservanza",
+            "figli": [
+              {
+                "testo": "Ross: le corti",
+                "nota": "Teoria classica, discorso giuridico prescrittivo",
+                "concetto": "alf-ross"
+              },
+              {
+                "testo": "Foucault: il dispositivo",
+                "nota": "Teoria contemporanea, potere anonimo e disciplinare",
+                "concetto": "michel-foucault"
+              }
+            ]
           },
           {
-            "testo": "Osservanti: Hart, Searle",
-            "concetto": "osservanti"
+            "testo": "Osservanti",
+            "nota": "Chi osserva per seguire la regola, come il cattolico osservante",
+            "concetto": "osservanti",
+            "figli": [
+              {
+                "testo": "Hart",
+                "nota": "Teoria classica, in dialogo costante con Ross",
+                "concetto": "herbert-hart"
+              },
+              {
+                "testo": "Searle",
+                "nota": "Lato luminoso del potere costitutivo: costruiamo la realtà sociale",
+                "concetto": "john-searle"
+              }
+            ]
           }
         ]
       }

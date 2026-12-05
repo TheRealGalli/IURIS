@@ -652,13 +652,13 @@
       "da": "famiglia",
       "a": "eguaglianza-dei-coniugi",
       "tipo": "collegato",
-      "etichetta": "è ordinata sull'"
+      "etichetta": "si fonda sull'"
     },
     {
       "da": "divorzio",
       "a": "famiglia",
       "tipo": "collegato",
-      "etichetta": "scioglie il matrimonio su cui si fonda la"
+      "etichetta": "scioglie il vincolo della"
     },
     {
       "da": "divorzio",
@@ -681,7 +681,7 @@
     {
       "da": "riforma-del-diritto-di-famiglia",
       "a": "tutela-dei-figli",
-      "tipo": "collegato",
+      "tipo": "influenza",
       "etichetta": "rafforza la"
     },
     {
@@ -724,7 +724,13 @@
       "da": "scuole-non-statali",
       "a": "liberta-di-insegnamento",
       "tipo": "collegato",
-      "etichetta": "esprimono la"
+      "etichetta": "senza oneri statali tutelano la"
+    },
+    {
+      "da": "esame-di-stato",
+      "a": "scuole-non-statali",
+      "tipo": "collegato",
+      "etichetta": "dà valore legale ai titoli delle"
     },
     {
       "da": "confessioni-religiose",
@@ -736,31 +742,43 @@
       "da": "confessioni-religiose",
       "a": "liberta-religiosa",
       "tipo": "collegato",
-      "etichetta": "sono la forma associata della"
+      "etichetta": "sono la forma di gruppo della"
     },
     {
       "da": "patti-lateranensi",
       "a": "confessioni-religiose",
       "tipo": "collegato",
-      "etichetta": "regolano la posizione della cattolica tra le"
+      "etichetta": "regolano la cattolica tra le"
     },
     {
       "da": "patti-lateranensi",
       "a": "principio-concordatario",
-      "tipo": "causa",
-      "etichetta": "sono coperti dal"
+      "tipo": "collegato",
+      "etichetta": "hanno copertura costituzionale dal"
+    },
+    {
+      "da": "patti-lateranensi",
+      "a": "legge-delle-guarentigie",
+      "tipo": "supera",
+      "etichetta": "sostituiscono la"
     },
     {
       "da": "principio-concordatario",
       "a": "revisione-costituzionale",
       "tipo": "contrasta",
-      "etichetta": "esclude per le modifiche concordate la"
+      "etichetta": "esclude, se c'è accordo, la"
+    },
+    {
+      "da": "principi-supremi",
+      "a": "patti-lateranensi",
+      "tipo": "influenza",
+      "etichetta": "sono l'unico limite alle norme dei"
     },
     {
       "da": "accordo-di-villa-madama",
       "a": "patti-lateranensi",
-      "tipo": "evolve-in",
-      "etichetta": "modifica i"
+      "tipo": "supera",
+      "etichetta": "rinnova il Concordato dei"
     },
     {
       "da": "accordo-di-villa-madama",
@@ -790,12 +808,12 @@
       "da": "liberta-sindacale",
       "a": "formazioni-sociali",
       "tipo": "collegato",
-      "etichetta": "riguarda la comunità del lavoro tra le"
+      "etichetta": "tutela i sindacati, tra le"
     },
     {
       "da": "contratto-collettivo",
       "a": "liberta-sindacale",
-      "tipo": "collegato",
+      "tipo": "parte-di",
       "etichetta": "è strumento della"
     },
     {
@@ -807,7 +825,7 @@
     {
       "da": "diritto-sciopero",
       "a": "liberta-sindacale",
-      "tipo": "collegato",
+      "tipo": "parte-di",
       "etichetta": "è strumento della"
     },
     {
@@ -847,6 +865,12 @@
       "etichetta": "sono lo strumento di una delle"
     },
     {
+      "da": "partiti-politici",
+      "a": "formazioni-sociali",
+      "tipo": "esempio-di",
+      "etichetta": "sono preminenti tra le"
+    },
+    {
       "da": "metodo-democratico",
       "a": "partiti-politici",
       "tipo": "collegato",
@@ -868,7 +892,19 @@
       "da": "finanziamento-dei-partiti",
       "a": "referendum-abrogativo",
       "tipo": "collegato",
-      "etichetta": "è stato colpito dal"
+      "etichetta": "è stato in parte abrogato dal"
+    },
+    {
+      "da": "coalizione-di-governo",
+      "a": "partiti-politici",
+      "tipo": "collegato",
+      "etichetta": "unisce più"
+    },
+    {
+      "da": "coalizione-di-governo",
+      "a": "bipartitismo",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
     },
     {
       "da": "minoranze-linguistiche",
@@ -881,6 +917,12 @@
       "a": "statuto-speciale",
       "tipo": "collegato",
       "etichetta": "sono tutelate dallo"
+    },
+    {
+      "da": "stato-democratico-pluralista",
+      "a": "formazioni-sociali",
+      "tipo": "collegato",
+      "etichetta": "dà ampio spazio alle"
     }
   ],
   "eventi": [
@@ -1187,79 +1229,195 @@
     "testo": "Le autonomie delle formazioni sociali",
     "figli": [
       {
+        "testo": "Formazioni sociali",
+        "nota": "gruppi in cui si svolge la personalità dell'uomo (art. 2)",
+        "concetto": "formazioni-sociali",
+        "figli": [
+          {
+            "testo": "Stato di democrazia pluralista",
+            "nota": "sovranità «dal basso»; supera il dualismo Stato-individuo",
+            "concetto": "stato-democratico-pluralista"
+          },
+          {
+            "testo": "Pluralismo sociale",
+            "nota": "componente necessaria della democrazia sostanziale",
+            "concetto": "pluralismo"
+          }
+        ]
+      },
+      {
         "testo": "Famiglia",
+        "nota": "società naturale fondata sul matrimonio (artt. 29-31)",
         "concetto": "famiglia",
         "figli": [
           {
-            "testo": "Matrimonio e divorzio",
-            "concetto": "divorzio",
-            "nota": "legge del 1970, referendum 1974"
+            "testo": "Matrimonio civile",
+            "nota": "vincolo legalmente costituito; tutelata anche la famiglia di fatto",
+            "figli": [
+              {
+                "testo": "Divorzio",
+                "nota": "legge 1° dicembre 1970; confermato dal referendum del 1974",
+                "concetto": "divorzio"
+              },
+              {
+                "testo": "Famiglia di fatto",
+                "nota": "convivenza more uxorio: tutela soprattutto economica"
+              }
+            ]
           },
           {
             "testo": "Eguaglianza dei coniugi",
+            "nota": "art. 29 c. II: eguaglianza morale e giuridica, salva l'unità familiare",
             "concetto": "eguaglianza-dei-coniugi",
             "figli": [
               {
-                "testo": "Riforma del 1975",
+                "testo": "Riforma del 1975 (eguaglianza giuridica)",
+                "nota": "l. 151/1975: potestà a entrambi, comunione dei beni",
                 "concetto": "riforma-del-diritto-di-famiglia"
               },
               {
+                "testo": "Eguaglianza morale",
+                "nota": "pari dignità: niente umiliazione di un coniuge dall'altro"
+              },
+              {
                 "testo": "Azioni positive",
+                "nota": "parità uomo-donna nel lavoro (l. 125/1991, l. 215/1992)",
                 "concetto": "azioni-positive"
               }
             ]
           },
           {
-            "testo": "Figli",
-            "concetto": "tutela-dei-figli",
-            "nota": "art. 30"
+            "testo": "Tutela dei figli",
+            "nota": "art. 30: mantenere, istruire, educare, anche i nati fuori del matrimonio",
+            "concetto": "tutela-dei-figli"
+          },
+          {
+            "testo": "Sostegno alla famiglia",
+            "nota": "art. 31: misure economiche, tutela di maternità e infanzia"
           }
         ]
       },
       {
         "testo": "Scuola",
+        "nota": "intermedia fra famiglia e lavoro: funzione sociale",
         "figli": [
           {
-            "testo": "Istruzione",
+            "testo": "Diritto all'istruzione",
+            "nota": "art. 34: «la scuola è aperta a tutti»",
             "concetto": "diritto-istruzione",
-            "nota": "art. 34, capaci e meritevoli"
+            "figli": [
+              {
+                "testo": "Istruzione obbligatoria",
+                "nota": "almeno otto anni, gratuita; oggi dieci (l. 296/2006)"
+              },
+              {
+                "testo": "Capaci e meritevoli",
+                "nota": "anche privi di mezzi: borse di studio, assegni",
+                "figli": [
+                  {
+                    "testo": "Cumulo di capacità e merito",
+                    "nota": "capacità (intelletto) e merito (spirito): nessuna basta da sola"
+                  },
+                  {
+                    "testo": "Eguaglianza sostanziale",
+                    "nota": "aiutare i privi di mezzi specifica l'eguaglianza",
+                    "concetto": "uguaglianza-sostanziale"
+                  }
+                ]
+              }
+            ]
           },
           {
             "testo": "Scuole non statali",
+            "nota": "art. 33: enti e privati, «senza oneri per lo Stato»",
             "concetto": "scuole-non-statali",
-            "nota": "senza oneri per lo Stato"
+            "figli": [
+              {
+                "testo": "Scuole paritarie",
+                "nota": "l. 62/2000: nel sistema nazionale, con alcuni contributi"
+              },
+              {
+                "testo": "Esame di Stato",
+                "nota": "art. 33 c. V: ammissione, conclusione, abilitazione",
+                "concetto": "esame-di-stato"
+              }
+            ]
+          },
+          {
+            "testo": "Libertà di insegnamento",
+            "nota": "insegnare secondo le proprie convinzioni, nei programmi",
+            "concetto": "liberta-di-insegnamento"
+          },
+          {
+            "testo": "Autonomia universitaria",
+            "nota": "art. 33 ult. c.: ordinamenti autonomi nei limiti di legge",
+            "concetto": "autonomia-universitaria"
           }
         ]
       },
       {
         "testo": "Confessioni religiose",
+        "nota": "art. 8: tutte egualmente libere davanti alla legge",
         "concetto": "confessioni-religiose",
         "figli": [
           {
-            "testo": "Chiesa cattolica",
-            "nota": "art. 7",
+            "testo": "Libertà religiosa (art. 19)",
+            "nota": "libertà dell'uomo; l'art. 8 tutela il gruppo",
+            "concetto": "liberta-religiosa"
+          },
+          {
+            "testo": "Chiesa cattolica (art. 7)",
+            "nota": "Stato e Chiesa indipendenti e sovrani, ciascuno nel suo ordine",
             "figli": [
               {
+                "testo": "Questione romana",
+                "nota": "aperta dall'occupazione di Roma",
+                "concetto": "questione-romana"
+              },
+              {
+                "testo": "Legge delle guarentigie",
+                "nota": "1871: disciplina unilaterale; il Papa risponde col non expedit",
+                "concetto": "legge-delle-guarentigie"
+              },
+              {
                 "testo": "Patti lateranensi",
-                "concetto": "patti-lateranensi",
-                "nota": "1929"
+                "nota": "11 febbraio 1929: Trattato, Convenzione finanziaria, Concordato",
+                "concetto": "patti-lateranensi"
               },
               {
                 "testo": "Principio concordatario",
-                "concetto": "principio-concordatario"
+                "nota": "rapporti regolati bilateralmente; modifiche senza art. 138",
+                "concetto": "principio-concordatario",
+                "figli": [
+                  {
+                    "testo": "Norma sulla produzione giuridica",
+                    "nota": "l'art. 7 non costituzionalizza le singole norme pattizie"
+                  },
+                  {
+                    "testo": "Principi supremi",
+                    "nota": "unico limite al sindacato della Corte sulle norme pattizie",
+                    "concetto": "principi-supremi"
+                  }
+                ]
               },
               {
                 "testo": "Accordo del 1984",
+                "nota": "18 febbraio 1984: di fatto un nuovo Concordato",
                 "concetto": "accordo-di-villa-madama"
               }
             ]
           },
           {
-            "testo": "Altre confessioni",
-            "nota": "art. 8",
+            "testo": "Altre confessioni (art. 8)",
+            "nota": "propri statuti, se non contrari all'ordinamento",
             "figli": [
               {
+                "testo": "Dalla tolleranza all'ammissione",
+                "nota": "Statuto: culti tollerati; legge 24 giugno 1929: ammessi"
+              },
+              {
                 "testo": "Intese",
+                "nota": "base della legge che regola i rapporti con lo Stato",
                 "concetto": "intese-con-le-confessioni"
               }
             ]
@@ -1268,48 +1426,92 @@
       },
       {
         "testo": "Comunità del lavoro",
-        "concetto": "liberta-sindacale",
+        "nota": "sindacati: tutela degli interessi collettivi",
         "figli": [
           {
+            "testo": "Libertà sindacale",
+            "nota": "art. 39 c. I: l'organizzazione sindacale è libera",
+            "concetto": "liberta-sindacale",
+            "figli": [
+              {
+                "testo": "Pluralismo sindacale",
+                "nota": "più sindacati per categoria; libertà di aderire o recedere"
+              },
+              {
+                "testo": "Registrazione dei sindacati",
+                "nota": "personalità giuridica e contratti erga omnes: mai attuata"
+              }
+            ]
+          },
+          {
             "testo": "Contratto collettivo",
-            "concetto": "contratto-collettivo",
-            "nota": "di diritto comune"
+            "nota": "di diritto comune: vincola solo gli iscritti",
+            "concetto": "contratto-collettivo"
           },
           {
             "testo": "Sciopero",
+            "nota": "art. 40: diritto soggettivo; la legge ne regola le modalità",
             "concetto": "diritto-sciopero",
-            "nota": "art. 40, legge n. 146/1990"
+            "figli": [
+              {
+                "testo": "Servizi pubblici essenziali",
+                "nota": "l. 146/1990: preavviso di 10 giorni, Commissione di garanzia"
+              },
+              {
+                "testo": "Sciopero politico",
+                "nota": "legittimo (1974), salvo fini eversivi"
+              }
+            ]
           },
           {
             "testo": "Serrata",
+            "nota": "sospensione del lavoro decisa dal datore: penalmente lecita",
             "concetto": "serrata"
           },
           {
             "testo": "Statuto dei lavoratori",
+            "nota": "l. 300/1970: vieta i sindacati «gialli»",
             "concetto": "statuto-dei-lavoratori"
           }
         ]
       },
       {
-        "testo": "Partiti",
+        "testo": "Partiti politici",
+        "nota": "art. 49: concorrono a determinare la politica nazionale",
         "concetto": "partiti-politici",
         "figli": [
           {
             "testo": "Metodo democratico",
-            "concetto": "metodo-democratico",
-            "nota": "esterno e interno"
+            "nota": "portata esterna (attività) e interna (organizzazione)",
+            "concetto": "metodo-democratico"
           },
           {
-            "testo": "Finanziamento",
-            "concetto": "finanziamento-dei-partiti",
-            "nota": "1974, 1993, 1999"
+            "testo": "Finanziamento pubblico",
+            "nota": "legge 1974, referendum 1993, rimborsi poi aboliti",
+            "concetto": "finanziamento-dei-partiti"
+          },
+          {
+            "testo": "Sistemi di partito",
+            "nota": "democrazie: più partiti; Stati autoritari: partito unico",
+            "figli": [
+              {
+                "testo": "Bipartitismo",
+                "nota": "Gran Bretagna, USA: alternanza (swing of pendulum)",
+                "concetto": "bipartitismo"
+              },
+              {
+                "testo": "Coalizione di governo",
+                "nota": "tipica del pluripartitismo; meno stabile (correntismo)",
+                "concetto": "coalizione-di-governo"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Minoranze linguistiche",
-        "concetto": "minoranze-linguistiche",
-        "nota": "art. 6 e Statuti speciali"
+        "nota": "art. 6; Statuti speciali e l. 482/1999",
+        "concetto": "minoranze-linguistiche"
       }
     ]
   },

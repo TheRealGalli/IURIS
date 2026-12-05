@@ -483,13 +483,13 @@
       "da": "persona-giuridica",
       "a": "soggettivita-giuridica",
       "tipo": "esempio-di",
-      "etichetta": "riceve per creazione del diritto la"
+      "etichetta": "ha, per creazione del diritto, la"
     },
     {
       "da": "ente-pubblico",
       "a": "persona-giuridica",
-      "tipo": "esempio-di",
-      "etichetta": "è una"
+      "tipo": "parte-di",
+      "etichetta": "è una specie di"
     },
     {
       "da": "enti-senza-soggettivita",
@@ -534,10 +534,10 @@
       "etichetta": "non garantisce da sola il"
     },
     {
-      "da": "soggettivita-giuridica",
-      "a": "situazioni-giuridiche-soggettive",
-      "tipo": "collegato",
-      "etichetta": "è il complesso delle"
+      "da": "situazioni-giuridiche-soggettive",
+      "a": "soggettivita-giuridica",
+      "tipo": "parte-di",
+      "etichetta": "formano, nel complesso, la"
     },
     {
       "da": "potere-giuridico",
@@ -588,15 +588,15 @@
       "etichetta": "presuppone un"
     },
     {
-      "da": "rapporto-giuridico",
-      "a": "obbligo",
-      "tipo": "collegato",
-      "etichetta": "lega il diritto all'"
+      "da": "obbligo",
+      "a": "rapporto-giuridico",
+      "tipo": "parte-di",
+      "etichetta": "è il lato passivo del"
     },
     {
       "da": "diritto-soggettivo",
       "a": "obbligo",
-      "tipo": "contrasta",
+      "tipo": "collegato",
       "etichetta": "ha per controparte l'"
     },
     {
@@ -609,13 +609,13 @@
       "da": "interesse-legittimo",
       "a": "diritto-soggettivo",
       "tipo": "contrasta",
-      "etichetta": "è tutelato solo di riflesso, a differenza del"
+      "etichetta": "si tutela di riflesso, non come il"
     },
     {
       "da": "interesse-legittimo",
       "a": "buon-andamento-e-imparzialita",
       "tipo": "collegato",
-      "etichetta": "esige il rispetto di"
+      "etichetta": "esige il rispetto del"
     },
     {
       "da": "accesso-ai-pubblici-uffici",
@@ -632,14 +632,14 @@
     {
       "da": "diritto-affievolito",
       "a": "diritto-soggettivo",
-      "tipo": "esempio-di",
-      "etichetta": "è un"
+      "tipo": "parte-di",
+      "etichetta": "è una specie di"
     },
     {
       "da": "espropriazione",
       "a": "diritto-affievolito",
       "tipo": "esempio-di",
-      "etichetta": "affievolisce la proprietà in un"
+      "etichetta": "è un esempio di"
     },
     {
       "da": "tutela-giurisdizionale",
@@ -672,22 +672,22 @@
       "etichetta": "promuove le"
     },
     {
-      "da": "effettivita-dei-diritti",
-      "a": "uguaglianza-sostanziale",
-      "tipo": "collegato",
-      "etichetta": "si persegue con l'"
+      "da": "uguaglianza-sostanziale",
+      "a": "effettivita-dei-diritti",
+      "tipo": "causa",
+      "etichetta": "rende possibile l'"
     },
     {
-      "da": "effettivita-dei-diritti",
-      "a": "diritto-al-lavoro",
+      "da": "diritto-al-lavoro",
+      "a": "effettivita-dei-diritti",
       "tipo": "esempio-di",
-      "etichetta": "manca, per esempio, nel"
+      "etichetta": "è un banco di prova dell'"
     },
     {
-      "da": "effettivita-dei-diritti",
-      "a": "stato-sociale",
+      "da": "stato-sociale",
+      "a": "effettivita-dei-diritti",
       "tipo": "collegato",
-      "etichetta": "è il compito dello"
+      "etichetta": "persegue l'"
     },
     {
       "da": "dovere-giuridico",
@@ -712,6 +712,54 @@
       "a": "autonomia-privata",
       "tipo": "contrasta",
       "etichetta": "si distingue dal regime di"
+    },
+    {
+      "da": "persona-fisica",
+      "a": "persona-giuridica",
+      "tipo": "contrasta",
+      "etichetta": "esiste in natura, non come la"
+    },
+    {
+      "da": "persona-fisica",
+      "a": "capacita-giuridica",
+      "tipo": "collegato",
+      "etichetta": "acquista alla nascita la"
+    },
+    {
+      "da": "capacita-giuridica",
+      "a": "apolide",
+      "tipo": "collegato",
+      "etichetta": "pone dubbi sui diritti dell'"
+    },
+    {
+      "da": "potesta-pubblica",
+      "a": "potere-giuridico",
+      "tipo": "parte-di",
+      "etichetta": "è la forma pubblica del"
+    },
+    {
+      "da": "stato-sociale",
+      "a": "uguaglianza-sostanziale",
+      "tipo": "crea",
+      "etichetta": "promuove l'"
+    },
+    {
+      "da": "liberta-negative",
+      "a": "liberta-positive",
+      "tipo": "contrasta",
+      "etichetta": "si distinguono dalle"
+    },
+    {
+      "da": "diritto-salute",
+      "a": "effettivita-dei-diritti",
+      "tipo": "esempio-di",
+      "etichetta": "è un esempio di"
+    },
+    {
+      "da": "difesa-della-patria",
+      "a": "doveri-costituzionali",
+      "tipo": "parte-di",
+      "etichetta": "è uno dei"
     }
   ],
   "eventi": [
@@ -752,112 +800,270 @@
     "figli": [
       {
         "testo": "Soggettività giuridica",
+        "nota": "insieme di situazioni attive e passive: fa il soggetto di diritto",
         "concetto": "soggettivita-giuridica",
         "figli": [
           {
-            "testo": "Capacità giuridica",
-            "concetto": "capacita-giuridica",
-            "nota": "dalla nascita (art. 1 c.c.); concepito"
+            "testo": "Capacità",
+            "nota": "essere destinatari di norme ≠ agire direttamente",
+            "figli": [
+              {
+                "testo": "Capacità giuridica",
+                "nota": "dalla nascita (art. 1 c.c.); diritti al concepito",
+                "concetto": "capacita-giuridica",
+                "figli": [
+                  {
+                    "testo": "Straniero",
+                    "nota": "ha i diritti che la Costituzione riserva ai cittadini?",
+                    "concetto": "straniero"
+                  },
+                  {
+                    "testo": "Apolide",
+                    "nota": "stesso dubbio posto per lo straniero",
+                    "concetto": "apolide"
+                  },
+                  {
+                    "testo": "Diritto al lavoro",
+                    "nota": "art. 4: riconosciuto, ma la piena occupazione manca",
+                    "concetto": "diritto-al-lavoro"
+                  }
+                ]
+              },
+              {
+                "testo": "Capacità di agire",
+                "nota": "a diciotto anni (art. 2 c.c.)",
+                "concetto": "capacita-di-agire"
+              }
+            ]
           },
           {
-            "testo": "Capacità di agire",
-            "concetto": "capacita-di-agire",
-            "nota": "a 18 anni (art. 2 c.c.)"
+            "testo": "Persona fisica",
+            "nota": "l'essere umano come soggetto di diritto",
+            "concetto": "persona-fisica"
           },
           {
             "testo": "Persone giuridiche",
+            "nota": "entità collettive: creazione del diritto",
             "concetto": "persona-giuridica",
             "figli": [
               {
-                "testo": "Associazioni ↔ fondazioni",
-                "nota": "persone ↔ struttura organizzativa"
+                "testo": "Associazioni",
+                "nota": "unione di persone per un interesse comune"
               },
               {
-                "testo": "Pubbliche ↔ private",
-                "concetto": "ente-pubblico",
-                "nota": "secondo i fini"
+                "testo": "Fondazioni",
+                "nota": "struttura organizzativa per interessi di persone determinate"
+              },
+              {
+                "testo": "Ente pubblico",
+                "nota": "persona giuridica pubblica: lo dice la natura dei fini",
+                "concetto": "ente-pubblico"
               }
             ]
           },
           {
             "testo": "Entità senza soggettività",
+            "nota": "situazioni, tutela e legittimazione processuale senza personalità",
             "concetto": "enti-senza-soggettivita",
-            "nota": "condominio, popolo, partiti…"
+            "figli": [
+              {
+                "testo": "Nel diritto privato",
+                "nota": "associazioni non riconosciute, condominio, eredità giacente"
+              },
+              {
+                "testo": "Formazioni sociali",
+                "nota": "art. 2: sedi in cui si svolge la personalità",
+                "concetto": "formazioni-sociali"
+              },
+              {
+                "testo": "Popolo",
+                "nota": "destinatario di norme costituzionali, non soggetto",
+                "concetto": "popolo"
+              },
+              {
+                "testo": "Famiglia",
+                "nota": "fondata sul matrimonio: entità non soggettivizzata",
+                "concetto": "famiglia"
+              },
+              {
+                "testo": "Partiti politici",
+                "nota": "associazioni non riconosciute",
+                "concetto": "partiti-politici"
+              },
+              {
+                "testo": "Sindacati non registrati",
+                "nota": "l'art. 39 non è stato attuato"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Situazioni attive",
+        "testo": "Situazioni giuridiche soggettive",
+        "nota": "a ogni posizione attiva corrisponde di regola una passiva",
         "concetto": "situazioni-giuridiche-soggettive",
         "figli": [
           {
             "testo": "Potere giuridico",
+            "nota": "attivo: astratto e potenziale, per interesse proprio o altrui",
             "concetto": "potere-giuridico",
-            "nota": "astratto, potenziale"
+            "figli": [
+              {
+                "testo": "Potestà pubblica",
+                "nota": "effetti anche senza il consenso del destinatario",
+                "concetto": "potesta-pubblica"
+              },
+              {
+                "testo": "Autonomia privata",
+                "nota": "i privati regolano da sé i propri interessi",
+                "concetto": "autonomia-privata"
+              }
+            ]
           },
           {
             "testo": "Diritto soggettivo",
+            "nota": "attivo: concreto e attuale, verso altri soggetti",
             "concetto": "diritto-soggettivo",
-            "nota": "concreto, attuale",
             "figli": [
               {
+                "testo": "Elettorato attivo",
+                "nota": "dalla potestà di eleggere al diritto di voto",
+                "concetto": "elettorato-attivo"
+              },
+              {
                 "testo": "Rapporto giuridico",
-                "concetto": "rapporto-giuridico",
-                "nota": "pubblico ↔ privato"
+                "nota": "di diritto pubblico o di diritto privato",
+                "concetto": "rapporto-giuridico"
               },
               {
                 "testo": "Diritto affievolito",
+                "nota": "cede quando l'interesse pubblico diventa attuale",
                 "concetto": "diritto-affievolito",
-                "nota": "cede all'interesse pubblico"
+                "figli": [
+                  {
+                    "testo": "Espropriazione",
+                    "nota": "la proprietà viene meno; sorge il diritto all'indennizzo",
+                    "concetto": "espropriazione"
+                  },
+                  {
+                    "testo": "Soppressione di un ufficio",
+                    "nota": "il diritto al mantenimento viene meno senza pretese"
+                  }
+                ]
               }
             ]
           },
           {
             "testo": "Interesse legittimo",
+            "nota": "tutelato di riflesso, perché connesso all'interesse pubblico",
             "concetto": "interesse-legittimo",
-            "nota": "tutela di riflesso; concorso pubblico",
             "figli": [
               {
+                "testo": "Accesso ai pubblici uffici",
+                "nota": "esempio del concorso (art. 51): potere, diritti e interesse legittimo insieme",
+                "concetto": "accesso-ai-pubblici-uffici"
+              },
+              {
+                "testo": "TAR",
+                "nota": "giudice amministrativo davanti a cui si ricorre",
+                "concetto": "tar"
+              },
+              {
                 "testo": "Buon andamento e imparzialità",
-                "concetto": "buon-andamento-e-imparzialita",
-                "nota": "artt. 97 e 98"
+                "nota": "artt. 97 e 98: canoni dell'attività amministrativa",
+                "concetto": "buon-andamento-e-imparzialita"
               }
             ]
+          },
+          {
+            "testo": "Dovere",
+            "nota": "passivo: di una generalità di soggetti, verso nessuno",
+            "concetto": "dovere-giuridico",
+            "figli": [
+              {
+                "testo": "Doveri costituzionali",
+                "nota": "concorrere al progresso (art. 4), educare i figli (art. 30)",
+                "concetto": "doveri-costituzionali"
+              },
+              {
+                "testo": "Difesa della Patria",
+                "nota": "dovere sacro del cittadino (art. 52)",
+                "concetto": "difesa-della-patria"
+              }
+            ]
+          },
+          {
+            "testo": "Obbligo",
+            "nota": "passivo: di un soggetto determinato verso il titolare di un diritto",
+            "concetto": "obbligo"
+          },
+          {
+            "testo": "Tutela giurisdizionale",
+            "nota": "art. 24: per diritti soggettivi e interessi legittimi",
+            "concetto": "tutela-giurisdizionale"
           }
         ]
       },
       {
         "testo": "Effettività dei diritti",
+        "nota": "dal riconoscimento formale all'effettivo esercizio",
         "concetto": "effettivita-dei-diritti",
         "figli": [
           {
-            "testo": "Libertà dallo Stato",
-            "concetto": "liberta-negative",
-            "nota": "Stato liberale, eguaglianza formale"
+            "testo": "Forze politiche dominanti",
+            "nota": "decidono il riconoscimento delle situazioni soggettive"
           },
           {
-            "testo": "Libertà nello Stato",
-            "concetto": "liberta-positive",
-            "nota": "Stato sociale, pari opportunità"
+            "testo": "Stato liberale",
+            "nota": "democrazie liberali: eguaglianza formale",
+            "concetto": "stato-liberale",
+            "figli": [
+              {
+                "testo": "Libertà dallo Stato",
+                "nota": "libertà negativa: autonomia verso i pubblici poteri",
+                "concetto": "liberta-negative"
+              },
+              {
+                "testo": "Eguaglianza formale",
+                "nota": "pari trattamento davanti alla legge"
+              }
+            ]
           },
           {
-            "testo": "Artt. 4, 24, 32",
-            "nota": "dal piano formale all'effettivo esercizio"
-          }
-        ]
-      },
-      {
-        "testo": "Situazioni passive",
-        "figli": [
-          {
-            "testo": "Dovere",
-            "concetto": "dovere-giuridico",
-            "nota": "generalità di soggetti"
+            "testo": "Stato sociale",
+            "nota": "eguaglianza sostanziale: canoni di giustizia",
+            "concetto": "stato-sociale",
+            "figli": [
+              {
+                "testo": "Libertà nello Stato",
+                "nota": "libertà positiva: pari opportunità di partecipare",
+                "concetto": "liberta-positive"
+              },
+              {
+                "testo": "Uguaglianza sostanziale",
+                "nota": "la Repubblica rimuove gli ostacoli all'esercizio",
+                "concetto": "uguaglianza-sostanziale"
+              }
+            ]
           },
           {
-            "testo": "Obbligo",
-            "concetto": "obbligo",
-            "nota": "soggetto determinato verso un titolare"
+            "testo": "Diritti da rendere effettivi",
+            "nota": "esempi di passaggio dal formale all'effettivo",
+            "figli": [
+              {
+                "testo": "Lavoro (art. 4)",
+                "nota": "ostacoli economico-sociali alla piena occupazione"
+              },
+              {
+                "testo": "Difesa in giudizio (art. 24)",
+                "nota": "la tutela in giudizio va resa effettiva"
+              },
+              {
+                "testo": "Salute (art. 32)",
+                "nota": "diritto fondamentale da rendere effettivo",
+                "concetto": "diritto-salute"
+              }
+            ]
           }
         ]
       }

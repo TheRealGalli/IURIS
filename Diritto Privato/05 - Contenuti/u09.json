@@ -377,52 +377,28 @@
       "etichetta": "è uno dei"
     },
     {
+      "da": "uso-e-abitazione",
+      "a": "diritti-reali-di-godimento",
+      "tipo": "esempio-di",
+      "etichetta": "sono tra i"
+    },
+    {
+      "da": "diritti-reali-di-godimento",
+      "a": "diritti-reali",
+      "tipo": "parte-di",
+      "etichetta": "sono una specie dei"
+    },
+    {
+      "da": "diritti-reali-di-godimento",
+      "a": "proprieta",
+      "tipo": "collegato",
+      "etichetta": "comprimono la"
+    },
+    {
       "da": "affrancazione",
       "a": "enfiteusi",
       "tipo": "parte-di",
       "etichetta": "è un potere proprio dell'"
-    },
-    {
-      "da": "nuda-proprieta",
-      "a": "usufrutto",
-      "tipo": "collegato",
-      "etichetta": "convive con l'"
-    },
-    {
-      "da": "quasi-usufrutto",
-      "a": "usufrutto",
-      "tipo": "esempio-di",
-      "etichetta": "è un caso particolare di"
-    },
-    {
-      "da": "uso-e-abitazione",
-      "a": "usufrutto",
-      "tipo": "collegato",
-      "etichetta": "sono figure ridotte dell'"
-    },
-    {
-      "da": "servitu-coattive",
-      "a": "servitu",
-      "tipo": "esempio-di",
-      "etichetta": "sono un tipo di"
-    },
-    {
-      "da": "destinazione-del-padre-di-famiglia",
-      "a": "servitu-apparenti",
-      "tipo": "crea",
-      "etichetta": "costituisce le"
-    },
-    {
-      "da": "azione-confessoria",
-      "a": "servitu",
-      "tipo": "collegato",
-      "etichetta": "tutela la"
-    },
-    {
-      "da": "servitu-coattive",
-      "a": "diritto-potestativo",
-      "tipo": "esempio-di",
-      "etichetta": "nascono da un"
     },
     {
       "da": "affrancazione",
@@ -431,16 +407,112 @@
       "etichetta": "è un"
     },
     {
+      "da": "affrancazione",
+      "a": "proprieta",
+      "tipo": "crea",
+      "etichetta": "fa acquistare la piena"
+    },
+    {
+      "da": "enfiteusi",
+      "a": "usufrutto",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "superficie",
+      "a": "accessione",
+      "tipo": "contrasta",
+      "etichetta": "deroga all'"
+    },
+    {
+      "da": "superficie",
+      "a": "condominio",
+      "tipo": "collegato",
+      "etichetta": "trova applicazione nel"
+    },
+    {
+      "da": "nuda-proprieta",
+      "a": "usufrutto",
+      "tipo": "collegato",
+      "etichetta": "è compressa dall'"
+    },
+    {
+      "da": "quasi-usufrutto",
+      "a": "usufrutto",
+      "tipo": "esempio-di",
+      "etichetta": "è la variante sui consumabili di"
+    },
+    {
+      "da": "uso-e-abitazione",
+      "a": "usufrutto",
+      "tipo": "collegato",
+      "etichetta": "sono forme ridotte dell'"
+    },
+    {
+      "da": "fondo-dominante-e-servente",
+      "a": "servitu",
+      "tipo": "parte-di",
+      "etichetta": "sono i due termini della"
+    },
+    {
+      "da": "servitu-coattive",
+      "a": "servitu",
+      "tipo": "esempio-di",
+      "etichetta": "sono un tipo di"
+    },
+    {
+      "da": "servitu-apparenti",
+      "a": "servitu",
+      "tipo": "esempio-di",
+      "etichetta": "sono una categoria di"
+    },
+    {
+      "da": "diritto-potestativo",
+      "a": "servitu-coattive",
+      "tipo": "crea",
+      "etichetta": "fa costituire le"
+    },
+    {
+      "da": "destinazione-del-padre-di-famiglia",
+      "a": "servitu-apparenti",
+      "tipo": "crea",
+      "etichetta": "costituisce le"
+    },
+    {
+      "da": "destinazione-del-padre-di-famiglia",
+      "a": "acquisto-a-titolo-originario",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "usucapione",
+      "a": "servitu-apparenti",
+      "tipo": "crea",
+      "etichetta": "fa acquistare solo le"
+    },
+    {
+      "da": "servitu",
+      "a": "numerus-clausus",
+      "tipo": "collegato",
+      "etichetta": "atipiche sono ammesse entro il"
+    },
+    {
+      "da": "azione-confessoria",
+      "a": "servitu",
+      "tipo": "collegato",
+      "etichetta": "tutela la"
+    },
+    {
       "da": "azione-confessoria",
       "a": "azioni-possessorie",
       "tipo": "collegato",
       "etichetta": "si affianca alle"
     },
     {
-      "da": "superficie",
-      "a": "condominio",
-      "tipo": "collegato",
-      "etichetta": "si applica nel"
+      "da": "azione-confessoria",
+      "a": "azione-negatoria",
+      "tipo": "contrasta",
+      "etichetta": "è il rovescio dell'"
     }
   ],
   "eventi": [
@@ -1577,78 +1649,281 @@
   ],
   "mappa": {
     "testo": "I diritti reali di godimento",
+    "nota": "diritti su cosa altrui che comprimono la proprietà; sei, in numero chiuso",
     "concetto": "diritti-reali-di-godimento",
     "figli": [
       {
         "testo": "Superficie",
-        "nota": "deroga all'accessione",
-        "concetto": "superficie"
+        "nota": "costruzione e suolo a proprietari diversi (artt. 952-956)",
+        "concetto": "superficie",
+        "figli": [
+          {
+            "testo": "Deroga all'accessione",
+            "nota": "di regola ciò che è nel suolo è del proprietario del suolo (art. 934)",
+            "concetto": "accessione"
+          },
+          {
+            "testo": "Diritto di costruire",
+            "nota": "sul suolo altrui; si prescrive per non uso ventennale"
+          },
+          {
+            "testo": "Proprietà superficiaria",
+            "nota": "proprietà dell'edificio costruito; non si estingue per non uso"
+          },
+          {
+            "testo": "Scadenza del termine",
+            "nota": "la costruzione passa al proprietario del suolo (art. 953)"
+          }
+        ]
       },
       {
         "testo": "Enfiteusi",
+        "nota": "godimento pieno di un fondo altrui (artt. 957 ss.)",
         "concetto": "enfiteusi",
         "figli": [
           {
-            "testo": "Miglioramento e canone"
+            "testo": "Miglioramento e canone",
+            "nota": "obblighi dell'enfiteuta verso il concedente (art. 960)"
+          },
+          {
+            "testo": "Durata",
+            "nota": "perpetua o a tempo, non meno di vent'anni (art. 958)"
           },
           {
             "testo": "Affrancazione",
+            "nota": "l'enfiteuta diventa proprietario pagando il canone capitalizzato",
             "concetto": "affrancazione"
           },
           {
-            "testo": "Devoluzione"
+            "testo": "Devoluzione",
+            "nota": "il concedente libera il fondo: deterioramento o mora di due canoni"
           }
         ]
       },
       {
         "testo": "Usufrutto",
+        "nota": "godere della cosa altrui rispettandone la destinazione (art. 981)",
         "concetto": "usufrutto",
         "figli": [
           {
             "testo": "Nuda proprietà",
+            "nota": "ciò che resta al proprietario: torna piena all'estinzione",
             "concetto": "nuda-proprieta"
           },
           {
             "testo": "Durata",
-            "nota": "vita o trent'anni"
+            "nota": "sempre temporaneo: vita della persona fisica, max 30 anni per gli enti"
           },
           {
-            "testo": "Quasi-usufrutto",
-            "concetto": "quasi-usufrutto"
+            "testo": "Oggetto",
+            "nota": "ogni bene, salvo i consumabili",
+            "figli": [
+              {
+                "testo": "Quasi-usufrutto",
+                "nota": "su beni consumabili: se ne diventa proprietari (art. 995)",
+                "concetto": "quasi-usufrutto"
+              },
+              {
+                "testo": "Beni deteriorabili",
+                "nota": "si restituiscono con l'usura normale (art. 996)"
+              }
+            ]
+          },
+          {
+            "testo": "Modi di acquisto",
+            "figli": [
+              {
+                "testo": "Legge",
+                "nota": "usufrutto legale dei genitori sui beni del figlio (art. 324)"
+              },
+              {
+                "testo": "Volontà",
+                "nota": "contratto o testamento; forma scritta e trascrizione se immobili"
+              },
+              {
+                "testo": "Provvedimento del giudice",
+                "nota": "nella divisione della comunione legale (art. 194)"
+              }
+            ]
+          },
+          {
+            "testo": "Diritti e obblighi",
+            "figli": [
+              {
+                "testo": "Frutti",
+                "nota": "naturali alla separazione, civili giorno per giorno",
+                "concetto": "frutti"
+              },
+              {
+                "testo": "Cessione",
+                "nota": "possibile, ma finisce alla morte del primo usufruttuario"
+              },
+              {
+                "testo": "Spese",
+                "nota": "ordinarie all'usufruttuario, straordinarie al nudo proprietario"
+              },
+              {
+                "testo": "Miglioramenti e addizioni",
+                "nota": "indennità pari alla minor somma tra spesa e valore"
+              }
+            ]
           },
           {
             "testo": "Estinzione",
-            "nota": "morte, non uso, consolidazione"
+            "nota": "termine o morte, non uso ventennale, consolidazione, perimento, abuso"
           }
         ]
       },
       {
         "testo": "Uso e abitazione",
-        "concetto": "uso-e-abitazione"
+        "nota": "usufrutto ridotto ai bisogni del titolare; non cedibili",
+        "concetto": "uso-e-abitazione",
+        "figli": [
+          {
+            "testo": "Uso",
+            "nota": "servirsi del bene e dei frutti per sé e la famiglia (art. 1021)"
+          },
+          {
+            "testo": "Abitazione",
+            "nota": "abitare una casa nei limiti dei bisogni (art. 1022)"
+          }
+        ]
       },
       {
-        "testo": "Servitù",
+        "testo": "Servitù prediali",
+        "nota": "peso su un fondo per l'utilità di un altro fondo (art. 1027)",
         "concetto": "servitu",
         "figli": [
           {
-            "testo": "Fondi",
+            "testo": "Fondo dominante e fondo servente",
+            "nota": "chi trae l'utilità e chi sopporta il peso; proprietari diversi",
             "concetto": "fondo-dominante-e-servente"
           },
           {
-            "testo": "Coattive",
-            "concetto": "servitu-coattive"
+            "testo": "Principi",
+            "figli": [
+              {
+                "testo": "Contenuto negativo",
+                "nota": "solo pati o non facere, mai un obbligo di fare (art. 1030)"
+              },
+              {
+                "testo": "Nemini res sua servit",
+                "nota": "nessuno ha una servitù sulla cosa propria"
+              },
+              {
+                "testo": "Vicinitas",
+                "nota": "i fondi devono potersi giovare, anche non confinanti"
+              }
+            ]
           },
           {
-            "testo": "Apparenti",
-            "concetto": "servitu-apparenti"
+            "testo": "Non sono servitù prediali",
+            "figli": [
+              {
+                "testo": "Servitù aziendali",
+                "nota": "servono all'impresa, non al fondo"
+              },
+              {
+                "testo": "Servitù irregolari",
+                "nota": "il fondo serve a una persona: manca la predialità"
+              },
+              {
+                "testo": "Numerus clausus",
+                "nota": "i privati non possono creare nuovi diritti reali",
+                "concetto": "numerus-clausus"
+              }
+            ]
           },
           {
-            "testo": "Destinazione del padre di famiglia",
-            "concetto": "destinazione-del-padre-di-famiglia"
+            "testo": "Costituzione",
+            "nota": "art. 1031 c.c.",
+            "figli": [
+              {
+                "testo": "Servitù coattive",
+                "nota": "imposte per legge, con contratto o sentenza e indennità",
+                "concetto": "servitu-coattive",
+                "figli": [
+                  {
+                    "testo": "Diritto potestativo",
+                    "nota": "potere del proprietario di ottenere la servitù",
+                    "concetto": "diritto-potestativo"
+                  },
+                  {
+                    "testo": "Acquedotto coattivo",
+                    "nota": "passaggio delle acque (artt. 1033 ss.)"
+                  },
+                  {
+                    "testo": "Elettrodotto coattivo",
+                    "nota": "passaggio di linee elettriche (art. 1056)"
+                  },
+                  {
+                    "testo": "Passaggio coattivo",
+                    "nota": "per il fondo intercluso; esenti case e giardini (art. 1051)"
+                  }
+                ]
+              },
+              {
+                "testo": "Servitù volontarie",
+                "nota": "contratto scritto e trascritto, o testamento"
+              },
+              {
+                "testo": "Usucapione",
+                "nota": "solo servitù apparenti, possesso ventennale (art. 1061)",
+                "concetto": "usucapione"
+              },
+              {
+                "testo": "Destinazione del padre di famiglia",
+                "nota": "nasce alla separazione di due fondi dello stesso proprietario",
+                "concetto": "destinazione-del-padre-di-famiglia"
+              }
+            ]
           },
           {
-            "testo": "Azione confessoria",
-            "concetto": "azione-confessoria"
+            "testo": "Apparenti e non apparenti",
+            "figli": [
+              {
+                "testo": "Servitù apparenti",
+                "nota": "con opere visibili e permanenti (ponte, strada)",
+                "concetto": "servitu-apparenti"
+              },
+              {
+                "testo": "Servitù non apparenti",
+                "nota": "senza opere visibili (pascolo, negative): solo contratto o testamento"
+              }
+            ]
+          },
+          {
+            "testo": "Esercizio ed estinzione",
+            "figli": [
+              {
+                "testo": "Minimo mezzo",
+                "nota": "non aggravare né diminuire l'esercizio (artt. 1065, 1067)"
+              },
+              {
+                "testo": "Non uso ventennale",
+                "nota": "estingue la servitù; decorrenza diversa per tipo (art. 1073)",
+                "concetto": "prescrizione"
+              },
+              {
+                "testo": "Rinuncia, scadenza, confusione",
+                "nota": "altri modi di estinzione"
+              }
+            ]
+          },
+          {
+            "testo": "Tutela",
+            "figli": [
+              {
+                "testo": "Azione confessoria",
+                "nota": "accerta la servitù e fa cessare le turbative (art. 1079)",
+                "concetto": "azione-confessoria"
+              },
+              {
+                "testo": "Azioni possessorie",
+                "nota": "per chi esercita di fatto la servitù (artt. 1168, 1170)",
+                "concetto": "azioni-possessorie"
+              }
+            ]
           }
         ]
       }

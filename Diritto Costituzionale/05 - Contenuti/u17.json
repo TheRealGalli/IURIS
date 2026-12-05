@@ -511,20 +511,26 @@
     {
       "da": "parlamento-in-seduta-comune",
       "a": "elezione-del-presidente-della-repubblica",
-      "tipo": "collegato",
-      "etichetta": "procede alla"
+      "tipo": "crea",
+      "etichetta": "svolge l’"
+    },
+    {
+      "da": "parlamento-in-seduta-comune",
+      "a": "presidente-della-repubblica",
+      "tipo": "crea",
+      "etichetta": "elegge il"
     },
     {
       "da": "elezione-del-presidente-della-repubblica",
       "a": "governo-parlamentare",
       "tipo": "collegato",
-      "etichetta": "è coerente con il"
+      "etichetta": "è il metodo adatto al"
     },
     {
       "da": "supplenza-presidenziale",
       "a": "presidente-della-repubblica",
       "tipo": "collegato",
-      "etichetta": "sostituisce temporaneamente il"
+      "etichetta": "fa le veci del"
     },
     {
       "da": "senato",
@@ -541,14 +547,14 @@
     {
       "da": "impedimento-permanente",
       "a": "presidente-della-repubblica",
-      "tipo": "collegato",
+      "tipo": "causa",
       "etichetta": "fa cessare dall’ufficio il"
     },
     {
       "da": "antonio-segni",
       "a": "impedimento-permanente",
       "tipo": "collegato",
-      "etichetta": "si dimise prima che fosse dichiarato l’"
+      "etichetta": "evitò con le dimissioni l’"
     },
     {
       "da": "antonio-segni",
@@ -559,14 +565,14 @@
     {
       "da": "irresponsabilita-presidenziale",
       "a": "presidente-della-repubblica",
-      "tipo": "collegato",
-      "etichetta": "caratterizza il"
+      "tipo": "parte-di",
+      "etichetta": "è una prerogativa del"
     },
     {
       "da": "controfirma",
       "a": "irresponsabilita-presidenziale",
-      "tipo": "collegato",
-      "etichetta": "trasferisce ai ministri la responsabilità, fondando l’"
+      "tipo": "causa",
+      "etichetta": "fonda l’"
     },
     {
       "da": "controfirma",
@@ -575,22 +581,34 @@
       "etichetta": "è requisito di validità degli"
     },
     {
+      "da": "controfirma",
+      "a": "presidente-della-repubblica",
+      "tipo": "collegato",
+      "etichetta": "rende validi gli atti del"
+    },
+    {
+      "da": "controfirma",
+      "a": "messaggi-presidenziali",
+      "tipo": "collegato",
+      "etichetta": "è richiesta anche per i"
+    },
+    {
       "da": "ministri",
       "a": "controfirma",
-      "tipo": "collegato",
+      "tipo": "crea",
       "etichetta": "appongono la"
     },
     {
       "da": "alto-tradimento",
       "a": "irresponsabilita-presidenziale",
       "tipo": "contrasta",
-      "etichetta": "è eccezione all’"
+      "etichetta": "fa eccezione all’"
     },
     {
       "da": "attentato-alla-costituzione",
       "a": "irresponsabilita-presidenziale",
       "tipo": "contrasta",
-      "etichetta": "è eccezione all’"
+      "etichetta": "fa eccezione all’"
     },
     {
       "da": "alto-tradimento",
@@ -603,6 +621,18 @@
       "a": "accusa-presidente-repubblica",
       "tipo": "causa",
       "etichetta": "dà luogo al"
+    },
+    {
+      "da": "alto-tradimento",
+      "a": "attentato-alla-costituzione",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall’"
+    },
+    {
+      "da": "parlamento-in-seduta-comune",
+      "a": "accusa-presidente-repubblica",
+      "tipo": "crea",
+      "etichetta": "delibera l’accusa che apre il"
     },
     {
       "da": "potere-neutro",
@@ -617,16 +647,22 @@
       "etichetta": "resta estraneo all’"
     },
     {
-      "da": "messaggi-presidenziali",
-      "a": "presidente-della-repubblica",
-      "tipo": "collegato",
-      "etichetta": "sono inviati alle Camere dal"
+      "da": "presidente-della-repubblica",
+      "a": "messaggi-presidenziali",
+      "tipo": "crea",
+      "etichetta": "invia alle Camere i"
     },
     {
       "da": "messaggi-presidenziali",
       "a": "atti-presidenziali",
       "tipo": "esempio-di",
-      "etichetta": "sono"
+      "etichetta": "rientrano fra gli"
+    },
+    {
+      "da": "messaggi-presidenziali",
+      "a": "rinvio-presidenziale",
+      "tipo": "collegato",
+      "etichetta": "si distinguono dal messaggio del"
     },
     {
       "da": "potere-di-esternazione",
@@ -635,10 +671,10 @@
       "etichetta": "si distingue dai"
     },
     {
-      "da": "potere-di-esternazione",
-      "a": "potere-neutro",
-      "tipo": "collegato",
-      "etichetta": "è limitato dal carattere di"
+      "da": "potere-neutro",
+      "a": "potere-di-esternazione",
+      "tipo": "influenza",
+      "etichetta": "pone limiti al"
     },
     {
       "da": "senatori-a-vita",
@@ -661,7 +697,7 @@
     {
       "da": "presidente-della-repubblica",
       "a": "scioglimento-anticipato",
-      "tipo": "collegato",
+      "tipo": "crea",
       "etichetta": "dispone lo"
     },
     {
@@ -674,19 +710,31 @@
       "da": "costantino-mortati",
       "a": "semestre-bianco",
       "tipo": "interpreta",
-      "etichetta": "spiega con il depotenziamento di rappresentatività il"
+      "etichetta": "spiega con il depotenziamento il"
+    },
+    {
+      "da": "costantino-mortati",
+      "a": "questione-di-legittimita",
+      "tipo": "interpreta",
+      "etichetta": "estenderebbe ai regolamenti la"
     },
     {
       "da": "grazia",
       "a": "atti-presidenziali",
       "tipo": "esempio-di",
-      "etichetta": "è un atto sostanzialmente presidenziale fra gli"
+      "etichetta": "rientra fra gli"
     },
     {
       "da": "presidente-della-repubblica",
       "a": "grazia",
-      "tipo": "collegato",
+      "tipo": "crea",
       "etichetta": "concede la"
+    },
+    {
+      "da": "ministro-della-giustizia",
+      "a": "grazia",
+      "tipo": "collegato",
+      "etichetta": "istruisce e controfirma la"
     },
     {
       "da": "carlo-esposito",
@@ -704,7 +752,7 @@
       "da": "meuccio-ruini",
       "a": "potere-neutro",
       "tipo": "interpreta",
-      "etichetta": "nega che sia pura decorazione il"
+      "etichetta": "non riduce a decorazione il"
     },
     {
       "da": "meuccio-ruini",
@@ -713,28 +761,22 @@
       "etichetta": "descrive il ruolo del"
     },
     {
-      "da": "costantino-mortati",
-      "a": "questione-di-legittimita",
-      "tipo": "interpreta",
-      "etichetta": "estenderebbe ai regolamenti la"
-    },
-    {
-      "da": "controfirma",
-      "a": "presidente-della-repubblica",
-      "tipo": "collegato",
-      "etichetta": "concorre alla validità degli atti del"
-    },
-    {
       "da": "rinvio-presidenziale",
       "a": "promulgazione",
-      "tipo": "collegato",
-      "etichetta": "può precedere la"
+      "tipo": "contrasta",
+      "etichetta": "sospende la"
     },
     {
-      "da": "alto-tradimento",
-      "a": "attentato-alla-costituzione",
-      "tipo": "collegato",
-      "etichetta": "è distinto dall’"
+      "da": "presidente-della-repubblica",
+      "a": "promulgazione",
+      "tipo": "crea",
+      "etichetta": "dispone la"
+    },
+    {
+      "da": "presidente-della-repubblica",
+      "a": "rinvio-presidenziale",
+      "tipo": "crea",
+      "etichetta": "può disporre il"
     },
     {
       "da": "consiglio-supremo-di-difesa",
@@ -743,16 +785,22 @@
       "etichetta": "è presieduto dal"
     },
     {
-      "da": "messaggi-presidenziali",
-      "a": "rinvio-presidenziale",
+      "da": "presidente-della-repubblica",
+      "a": "csm",
       "tipo": "collegato",
-      "etichetta": "accompagna, se motivato, il"
+      "etichetta": "presiede il"
     },
     {
-      "da": "controfirma",
-      "a": "messaggi-presidenziali",
+      "da": "presidente-della-repubblica",
+      "a": "presidente-del-consiglio",
+      "tipo": "crea",
+      "etichetta": "nomina il"
+    },
+    {
+      "da": "presidente-della-repubblica",
+      "a": "crisi-di-governo",
       "tipo": "collegato",
-      "etichetta": "è richiesta anche per il"
+      "etichetta": "guida con le consultazioni la"
     }
   ],
   "eventi": [
@@ -921,91 +969,215 @@
     "concetto": "presidente-della-repubblica",
     "figli": [
       {
-        "testo": "Elezione e mandato",
+        "testo": "Elezione",
         "concetto": "elezione-del-presidente-della-repubblica",
         "figli": [
           {
-            "testo": "Parlamento in seduta comune + delegati regionali",
-            "nota": "art. 83"
+            "testo": "Parlamento in seduta comune",
+            "nota": "Integrato da 3 delegati per Regione (1 per la Valle d’Aosta), art. 83",
+            "concetto": "parlamento-in-seduta-comune"
           },
           {
-            "testo": "2/3, poi maggioranza assoluta",
-            "nota": "scrutinio segreto"
+            "testo": "Due terzi, poi maggioranza assoluta",
+            "nota": "Scrutinio segreto; la maggioranza assoluta basta dal quarto scrutinio"
           },
           {
-            "testo": "50 anni · 7 anni · rieleggibile",
-            "nota": "artt. 84 e 85"
+            "testo": "Requisiti di eleggibilità",
+            "nota": "Cittadinanza italiana, 50 anni compiuti, diritti civili e politici"
           },
           {
             "testo": "Perché non l’elezione diretta",
-            "nota": "coerenza con il governo parlamentare"
+            "nota": "L’elezione parlamentare è coerente con il governo parlamentare",
+            "concetto": "governo-parlamentare"
           }
         ]
       },
       {
-        "testo": "Cessazione e supplenza",
-        "concetto": "supplenza-presidenziale",
+        "testo": "Mandato e cessazione",
         "figli": [
           {
-            "testo": "Presidente del Senato",
+            "testo": "Durata: sette anni",
+            "nota": "Decorre dal giuramento davanti al Parlamento (art. 91); rielezione non vietata"
+          },
+          {
+            "testo": "Incompatibilità",
+            "nota": "Con qualsiasi altra carica, anche con quella di parlamentare (art. 84)"
+          },
+          {
+            "testo": "Cause di cessazione",
+            "figli": [
+              {
+                "testo": "Impedimento permanente",
+                "nota": "Impossibilità fisica o psichica per un tempo indeterminato o molto lungo",
+                "concetto": "impedimento-permanente",
+                "figli": [
+                  {
+                    "testo": "Chi lo accerta",
+                    "nota": "L’art. 86 tace: dottrina divisa fra Governo, Camere, Corte e altri"
+                  },
+                  {
+                    "testo": "Caso Segni (1964)",
+                    "nota": "Unico precedente: malattia, supplenza, poi dimissioni",
+                    "concetto": "antonio-segni"
+                  }
+                ]
+              },
+              {
+                "testo": "Morte o dimissioni",
+                "nota": "Il Presidente della Camera indice l’elezione entro 15 giorni"
+              },
+              {
+                "testo": "Decadenza",
+                "nota": "Per esempio per perdita della cittadinanza o dei diritti politici"
+              },
+              {
+                "testo": "Destituzione",
+                "nota": "Dopo la condanna per alto tradimento o attentato alla Costituzione"
+              }
+            ]
+          },
+          {
+            "testo": "Supplenza",
+            "nota": "Funzioni al Presidente del Senato, automaticamente (art. 86)",
             "concetto": "supplenza-presidenziale",
-            "nota": "art. 86"
+            "figli": [
+              {
+                "testo": "Atti da evitare per correttezza",
+                "nota": "Scioglimento e consultazioni, salvo assoluta necessità"
+              },
+              {
+                "testo": "Viaggi all’estero",
+                "nota": "Prassi: supplenza parziale o nessuna; parte della dottrina obietta"
+              }
+            ]
           },
           {
-            "testo": "Impedimento permanente",
-            "concetto": "impedimento-permanente"
-          },
-          {
-            "testo": "Caso Segni 1964",
-            "concetto": "antonio-segni"
+            "testo": "Presidente emerito",
+            "nota": "Senatore di diritto e a vita, salvo rinuncia (art. 59)"
           }
         ]
       },
       {
-        "testo": "Responsabilità",
+        "testo": "Irresponsabilità",
         "concetto": "irresponsabilita-presidenziale",
         "figli": [
           {
             "testo": "Controfirma",
-            "concetto": "controfirma",
-            "nota": "art. 89: validità e responsabilità"
+            "nota": "Art. 89: requisito di validità; la responsabilità passa al ministro",
+            "concetto": "controfirma"
           },
           {
-            "testo": "Alto tradimento",
-            "concetto": "alto-tradimento"
+            "testo": "Reati presidenziali",
+            "nota": "Unica eccezione all’irresponsabilità per gli atti funzionali (art. 90)",
+            "figli": [
+              {
+                "testo": "Alto tradimento",
+                "nota": "Violazione dolosa del giuramento di fedeltà alla Repubblica",
+                "concetto": "alto-tradimento"
+              },
+              {
+                "testo": "Attentato alla Costituzione",
+                "nota": "Comportamento doloso diretto a sovvertire le istituzioni",
+                "concetto": "attentato-alla-costituzione"
+              },
+              {
+                "testo": "Messa in stato d’accusa",
+                "nota": "Parlamento in seduta comune a maggioranza assoluta; giudica la Corte",
+                "concetto": "accusa-presidente-repubblica"
+              }
+            ]
           },
           {
-            "testo": "Attentato alla Costituzione",
-            "concetto": "attentato-alla-costituzione"
-          },
-          {
-            "testo": "Atti da privato: a fine mandato",
-            "nota": "illegittime le leggi 140/2003 e 124/2008"
+            "testo": "Atti da privato cittadino",
+            "nota": "Responsabile; in sede penale a fine mandato. Illegittime le l. 140/2003 e 124/2008"
           }
         ]
       },
       {
         "testo": "Attribuzioni",
-        "concetto": "atti-presidenziali",
+        "nota": "Fuori dai tre poteri: non partecipa all’indirizzo politico",
         "figli": [
           {
             "testo": "Verso il legislativo",
-            "nota": "promulgazione, rinvio, scioglimento, senatori a vita"
+            "figli": [
+              {
+                "testo": "Promulgazione delle leggi",
+                "nota": "Accerta l’approvazione e ordina pubblicazione e osservanza",
+                "concetto": "promulgazione"
+              },
+              {
+                "testo": "Rinvio delle leggi",
+                "nota": "Con messaggio motivato, una sola volta: non è un veto",
+                "concetto": "rinvio-presidenziale"
+              },
+              {
+                "testo": "Messaggi alle Camere",
+                "nota": "Art. 87: segnalano necessità comuni; controfirmati",
+                "concetto": "messaggi-presidenziali"
+              },
+              {
+                "testo": "Nomina dei senatori a vita",
+                "nota": "Cittadini con altissimi meriti; gli ex Presidenti lo sono di diritto",
+                "concetto": "senatori-a-vita"
+              },
+              {
+                "testo": "Indizione dei referendum",
+                "nota": "Indice anche le elezioni e fissa la prima riunione delle Camere",
+                "concetto": "referendum-abrogativo"
+              }
+            ]
           },
           {
             "testo": "Verso l’esecutivo",
-            "nota": "nomine, trattati, Forze armate"
+            "figli": [
+              {
+                "testo": "Nomina del Presidente del Consiglio",
+                "nota": "E, su sua proposta, dei ministri",
+                "concetto": "presidente-del-consiglio"
+              },
+              {
+                "testo": "Gestione delle crisi di governo",
+                "nota": "Consultazioni, mandato esplorativo, incarico con riserva",
+                "concetto": "crisi-di-governo"
+              },
+              {
+                "testo": "Consiglio supremo di difesa",
+                "nota": "Lo presiede; ha il comando delle Forze armate",
+                "concetto": "consiglio-supremo-di-difesa"
+              },
+              {
+                "testo": "Ricorsi straordinari",
+                "nota": "Li decide con decreto",
+                "concetto": "ricorso-straordinario-al-presidente-della-repubblica"
+              },
+              {
+                "testo": "Nomine, trattati, diplomatici",
+                "nota": "Alti funzionari; ratifica dei trattati; accredita i diplomatici"
+              }
+            ]
           },
           {
             "testo": "Verso il giudiziario",
-            "nota": "CSM, grazia, 5 giudici costituzionali"
+            "figli": [
+              {
+                "testo": "Presidenza del CSM",
+                "concetto": "csm"
+              },
+              {
+                "testo": "Grazia",
+                "nota": "Atto sostanzialmente presidenziale, umanitario (sent. 200/2006)",
+                "concetto": "grazia"
+              },
+              {
+                "testo": "Nomina di cinque giudici costituzionali",
+                "nota": "Art. 135",
+                "concetto": "corte-costituzionale"
+              }
+            ]
           },
           {
-            "testo": "Messaggi",
-            "concetto": "messaggi-presidenziali"
-          },
-          {
-            "testo": "Esternazioni",
+            "testo": "Potere di esternazione",
+            "nota": "Discorsi, interviste, lettere: non controfirmati, da usare con misura",
             "concetto": "potere-di-esternazione"
           }
         ]
@@ -1015,35 +1187,55 @@
         "concetto": "scioglimento-anticipato",
         "figli": [
           {
-            "testo": "Successivo ↔ anticipato",
-            "nota": "dopo la sfiducia ↔ ragioni obiettive"
+            "testo": "Scioglimento successivo",
+            "nota": "Dopo una mozione di sfiducia: decide il corpo elettorale"
+          },
+          {
+            "testo": "Scioglimento anticipato",
+            "nota": "Camere non più rappresentative o senza maggioranza stabile"
           },
           {
             "testo": "Parere dei Presidenti delle Camere",
-            "nota": "obbligatorio, non vincolante"
+            "nota": "Obbligatorio ma non vincolante (art. 88)"
           },
           {
             "testo": "Semestre bianco",
-            "concetto": "semestre-bianco"
+            "nota": "Niente scioglimento negli ultimi sei mesi del mandato",
+            "concetto": "semestre-bianco",
+            "figli": [
+              {
+                "testo": "Eccezione della l. cost. 1/1991",
+                "nota": "Se coincide con gli ultimi sei mesi della legislatura"
+              },
+              {
+                "testo": "Tesi di Mortati",
+                "nota": "A fine mandato il Presidente perde rappresentatività",
+                "concetto": "costantino-mortati"
+              }
+            ]
+          },
+          {
+            "testo": "Scioglimento di una sola Camera",
+            "nota": "Possibile, ma senza presupposti da quando le durate sono uguali (1963)"
           }
         ]
       },
       {
         "testo": "Classificazione degli atti",
+        "nota": "Tutti decreti controfirmati; cambia chi decide il contenuto",
         "concetto": "atti-presidenziali",
         "figli": [
           {
             "testo": "Sostanzialmente governativi",
-            "nota": "decreti, regolamenti, ministri"
+            "nota": "Decreti-legge, decreti legislativi, regolamenti, nomina dei ministri"
           },
           {
             "testo": "Sostanzialmente presidenziali",
-            "concetto": "grazia",
-            "nota": "rinvio, messaggi, nomine, grazia"
+            "nota": "Rinvio, messaggi, senatori a vita, grazia: ampia discrezionalità"
           },
           {
             "testo": "Complessi",
-            "nota": "Presidente del Consiglio, scioglimento"
+            "nota": "Nomina del Presidente del Consiglio, scioglimento delle Camere"
           }
         ]
       },
@@ -1052,15 +1244,21 @@
         "concetto": "potere-neutro",
         "figli": [
           {
-            "testo": "Unità nazionale",
-            "nota": "art. 87"
+            "testo": "Rappresenta l’unità nazionale",
+            "nota": "Art. 87: sta sopra le parti, ne è il simbolo"
           },
           {
-            "testo": "Non pura decorazione",
+            "testo": "Strumenti di influenza",
+            "nota": "Controllo di costituzionalità, impulso e persuasione, scelta del premier"
+          },
+          {
+            "testo": "Ruini: non pura decorazione",
+            "nota": "Il Presidente non è «un personaggio evanescente»",
             "concetto": "meuccio-ruini"
           },
           {
-            "testo": "Da non mitizzare",
+            "testo": "Esposito: non mitizzarlo",
+            "nota": "I poteri dipendono da chi impersona l’ufficio",
             "concetto": "carlo-esposito"
           }
         ]

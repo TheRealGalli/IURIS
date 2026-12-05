@@ -301,13 +301,13 @@
       "da": "standard",
       "a": "regole-e-standard",
       "tipo": "parte-di",
-      "etichetta": "è un estremo del continuum"
+      "etichetta": "è un estremo della"
     },
     {
       "da": "regola",
       "a": "regole-e-standard",
       "tipo": "parte-di",
-      "etichetta": "è l'altro estremo del continuum"
+      "etichetta": "è l'altro estremo della"
     },
     {
       "da": "standard",
@@ -354,8 +354,8 @@
     {
       "da": "discrezionalita",
       "a": "deferenza",
-      "tipo": "collegato",
-      "etichetta": "è chiamata anche"
+      "tipo": "parte-di",
+      "etichetta": "è un tipo di"
     },
     {
       "da": "standard",
@@ -379,25 +379,25 @@
       "da": "ampiezza-e-vaghezza",
       "a": "regole-e-standard",
       "tipo": "collegato",
-      "etichetta": "distingue due aspetti di"
+      "etichetta": "affianca una seconda distinzione a"
     },
     {
       "da": "ampiezza-e-vaghezza",
       "a": "un-caso-per-volta",
       "tipo": "collegato",
-      "etichetta": "spiega l'ampiezza nel"
+      "etichetta": "chiarisce la portata di"
     },
     {
       "da": "motivazione-della-sentenza",
       "a": "regole-e-standard",
       "tipo": "collegato",
-      "etichetta": "può fissare regole o standard"
+      "etichetta": "sceglie anch'essa tra"
     },
     {
       "da": "corte-suprema-degli-stati-uniti",
       "a": "un-caso-per-volta",
       "tipo": "contrasta",
-      "etichetta": "decidendo pochi casi, non può limitarsi a"
+      "etichetta": "non può limitarsi a"
     },
     {
       "da": "margine-di-apprezzamento",
@@ -410,6 +410,60 @@
       "a": "deferenza",
       "tipo": "collegato",
       "etichetta": "è affine alla"
+    },
+    {
+      "da": "standard",
+      "a": "sottoinclusivita",
+      "tipo": "contrasta",
+      "etichetta": "evita gli errori di"
+    },
+    {
+      "da": "regola",
+      "a": "sottoinclusivita",
+      "tipo": "causa",
+      "etichetta": "rischia la"
+    },
+    {
+      "da": "regola",
+      "a": "sovrainclusivita",
+      "tipo": "causa",
+      "etichetta": "rischia la"
+    },
+    {
+      "da": "precedente-giudiziale",
+      "a": "creazione-giudiziale-del-diritto",
+      "tipo": "testimonia",
+      "etichetta": "mostra la"
+    },
+    {
+      "da": "common-law",
+      "a": "creazione-giudiziale-del-diritto",
+      "tipo": "testimonia",
+      "etichetta": "mostra la"
+    },
+    {
+      "da": "un-caso-per-volta",
+      "a": "creazione-giudiziale-del-diritto",
+      "tipo": "contrasta",
+      "etichetta": "limita la"
+    },
+    {
+      "da": "certezza-del-diritto",
+      "a": "equita",
+      "tipo": "contrasta",
+      "etichetta": "è il fine opposto all'"
+    },
+    {
+      "da": "vaghezza",
+      "a": "ampiezza-e-vaghezza",
+      "tipo": "parte-di",
+      "etichetta": "è uno dei due termini di"
+    },
+    {
+      "da": "competenza-giurisdizionale",
+      "a": "creazione-giudiziale-del-diritto",
+      "tipo": "contrasta",
+      "etichetta": "per i critici limita la"
     }
   ],
   "eventi": [],
@@ -418,80 +472,193 @@
     "figli": [
       {
         "testo": "La distinzione",
+        "nota": "Disposizioni precise e vaghe: estremi di un continuum",
         "concetto": "regole-e-standard",
         "figli": [
           {
             "testo": "Standard: ampi, vaghi, imprecisi",
+            "nota": "Il giudice li riempie caso per caso",
             "concetto": "standard",
-            "nota": "«non ragionevoli», «superiore interesse»"
+            "figli": [
+              {
+                "testo": "Quarto emendamento",
+                "nota": "Costituzione USA: vieta perquisizioni e sequestri «non ragionevoli»",
+                "concetto": "quarto-emendamento"
+              },
+              {
+                "testo": "Superiore interesse del minore",
+                "nota": "Criterio vago per l'affidamento dei figli",
+                "concetto": "superiore-interesse-del-minore"
+              }
+            ]
           },
           {
             "testo": "Regole: specifiche, determinate",
-            "concetto": "regola",
-            "nota": "tre copie, carta bianca non satinata"
+            "nota": "«Tre copie» su «carta bianca non satinata»: basta controllare",
+            "concetto": "regola"
           },
           {
-            "testo": "Differenza di grado: un continuum"
+            "testo": "Differenza di grado: un continuum",
+            "nota": "Molte disposizioni intermedie, più vicine all'uno o all'altro polo"
           }
         ]
       },
       {
-        "testo": "Discrezionalità",
+        "testo": "Gestire la discrezionalità",
+        "nota": "Più soluzioni tutte corrette, che l'organo di controllo accetta",
         "concetto": "discrezionalita",
         "figli": [
           {
             "testo": "Affidamento: madre o padre",
-            "concetto": "superiore-interesse-del-minore"
+            "nota": "Con lo standard nessuna scelta è scorretta; con una regola, niente scelta"
           },
           {
-            "testo": "Margine di manovra / di apprezzamento"
+            "testo": "Altri nomi della discrezionalità",
+            "nota": "Il controllore ammette decisioni che riterrebbe scorrette",
+            "figli": [
+              {
+                "testo": "Margine di manovra",
+                "nota": "Lo spazio lasciato a chi decide"
+              },
+              {
+                "testo": "Deferenza",
+                "nota": "Rispetto dell'organo superiore per le decisioni di quello inferiore",
+                "concetto": "deferenza"
+              },
+              {
+                "testo": "Margine di apprezzamento",
+                "nota": "Diritto europeo: libertà di giudizio degli Stati membri",
+                "concetto": "margine-di-apprezzamento"
+              }
+            ]
           },
           {
-            "testo": "Limitarla: prevedibilità, efficienza, errori"
+            "testo": "Perché limitarla con regole",
+            "nota": "Non sempre per sfiducia verso gli organi dello Stato",
+            "figli": [
+              {
+                "testo": "Prevedibilità",
+                "nota": "La discrezionalità eccessiva la riduce"
+              },
+              {
+                "testo": "Efficienza",
+                "nota": "Decisioni di routine rapide, anche a personale meno esperto"
+              },
+              {
+                "testo": "Meno errori complessivi",
+                "nota": "I giudizi caso per caso sbaglierebbero troppo spesso"
+              }
+            ]
+          },
+          {
+            "testo": "Quale errore accettare",
+            "nota": "Nessuna delle due forme elimina l'errore",
+            "figli": [
+              {
+                "testo": "Sottoinclusività (regole)",
+                "nota": "La regola esclude casi che la sua ragione coprirebbe",
+                "concetto": "sottoinclusivita"
+              },
+              {
+                "testo": "Sovrainclusività (regole)",
+                "nota": "La regola include casi che la sua ragione non copre",
+                "concetto": "sovrainclusivita"
+              },
+              {
+                "testo": "Errori di giudizio (standard)",
+                "nota": "Sbaglia il singolo decisore nel valutare il caso"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Presente e futuro",
+        "nota": "Chi formula una regola decide oggi che cosa si farà domani",
         "figli": [
           {
-            "testo": "Regole: decidere oggi, certezza",
+            "testo": "Regole: certezza",
+            "nota": "Massima certezza, ma soluzioni sbagliate nei casi imprevisti",
             "concetto": "certezza-del-diritto"
           },
           {
-            "testo": "Standard: futuro aperto, flessibilità"
+            "testo": "Standard: flessibilità",
+            "nota": "Lasciano decidere bene in futuro, ma con poca prevedibilità"
           },
           {
-            "testo": "Compromesso senza combinazione corretta"
+            "testo": "Schauer: compromesso inevitabile",
+            "nota": "Nessuna combinazione corretta valida una volta per tutte",
+            "concetto": "frederick-schauer"
           }
         ]
       },
       {
-        "testo": "Le corti",
+        "testo": "Motivazioni come regole o standard",
+        "nota": "Anche le decisioni dei giudici sono fonti di autorità",
         "concetto": "motivazione-della-sentenza",
         "figli": [
           {
-            "testo": "Critica: le regole spettano al Parlamento"
+            "testo": "Critica: le regole spettano al Parlamento",
+            "nota": "La corte che legifera eccederebbe autorità e competenza",
+            "concetto": "competenza-giurisdizionale"
           },
           {
-            "testo": "«Un caso per volta»",
+            "testo": "Replica: la Corte Suprema decide pochi casi",
+            "nota": "Le sue decisioni «a regola» orientano cittadini e giudici inferiori",
+            "concetto": "corte-suprema-degli-stati-uniti"
+          },
+          {
+            "testo": "Critica: «un caso per volta»",
+            "nota": "Decidere in modo ampio richiede di prevedere molti casi futuri",
             "concetto": "un-caso-per-volta"
           },
           {
-            "testo": "Le corti creano diritto"
+            "testo": "Quanti casi decidere",
+            "nota": "Scelta simile a quella tra regole e standard: nessuna è giusta"
           }
         ]
       },
       {
-        "testo": "Ampiezza ≠ precisione",
+        "testo": "Ampiezza e vaghezza",
+        "nota": "Due distinzioni importanti che non si equivalgono",
         "concetto": "ampiezza-e-vaghezza",
         "figli": [
           {
-            "testo": "Classe ampia può essere precisa"
+            "testo": "Ampiezza della norma",
+            "nota": "Quanti casi copre: ampia o limitata"
+          },
+          {
+            "testo": "Vaghezza del criterio",
+            "nota": "Quanto è determinato il criterio: preciso o vago",
+            "concetto": "vaghezza"
+          },
+          {
+            "testo": "Classe ampia può essere precisa",
+            "nota": "«Tutti i maggiori di 18 anni»"
           },
           {
             "testo": "Classe ristretta può essere vaga",
-            "concetto": "vaghezza"
+            "nota": "«I notai che agiscono in modo scorretto»"
+          }
+        ]
+      },
+      {
+        "testo": "Le corti creano diritto",
+        "nota": "Lo mostrano precedente e common law: merita più attenzione",
+        "concetto": "creazione-giudiziale-del-diritto",
+        "figli": [
+          {
+            "testo": "Dando ragioni generali",
+            "nota": "Ogni ragione impegna la corte per i casi futuri (unità 17)",
+            "concetto": "generalita-delle-ragioni"
+          },
+          {
+            "testo": "Scegliendo tra regole e standard",
+            "nota": "Certezza di oggi contro libertà di decidere bene domani"
+          },
+          {
+            "testo": "Decidendo in modo ampio o ristretto",
+            "nota": "Quanti casi futuri la decisione risolve già oggi"
           }
         ]
       }

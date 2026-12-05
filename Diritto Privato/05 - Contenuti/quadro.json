@@ -31,7 +31,10 @@
               "testo": "Leggi speciali"
             },
             {
-              "testo": "Decreti-legge e legislativi"
+              "testo": "Decreti-legge"
+            },
+            {
+              "testo": "Decreti legislativi"
             }
           ]
         },
@@ -109,7 +112,6 @@
           "testo": "Dovere di astensione",
           "x": 150,
           "y": 260,
-          "concetto": "obbligo",
           "sotto": "rispetto del diritto altrui"
         },
         {
@@ -133,17 +135,17 @@
         {
           "da": "ass",
           "a": "ast",
-          "testo": "corrisponde"
+          "testo": "corrisponde al"
         },
         {
           "da": "rel",
           "a": "obb",
-          "testo": "corrisponde"
+          "testo": "corrisponde all’"
         },
         {
           "da": "pot",
           "a": "sogg",
-          "testo": "corrisponde"
+          "testo": "corrisponde alla"
         }
       ],
       "elenco": [
@@ -199,7 +201,7 @@
         {
           "id": "g",
           "testo": "Godimento su cosa altrui",
-          "x": 600,
+          "x": 460,
           "y": 240,
           "concetto": "diritti-reali-di-godimento",
           "sotto": "utilità delimitata dal diritto"
@@ -207,7 +209,7 @@
         {
           "id": "z",
           "testo": "Garanzia",
-          "x": 1050,
+          "x": 980,
           "y": 240,
           "concetto": "diritti-reali-di-garanzia",
           "sotto": "prelazione e sequela"
@@ -216,25 +218,41 @@
           "id": "t",
           "testo": "Azioni petitorie",
           "x": 150,
-          "y": 440,
+          "y": 620,
           "concetto": "azioni-petitorie",
           "sotto": "difesa del diritto"
         },
         {
           "id": "u",
-          "testo": "Usufrutto e servitù",
-          "x": 600,
+          "testo": "Usufrutto",
+          "x": 330,
           "y": 440,
           "concetto": "usufrutto",
-          "sotto": "esempi di godimento"
+          "sotto": "godere rispettando la destinazione"
+        },
+        {
+          "id": "sv",
+          "testo": "Servitù",
+          "x": 590,
+          "y": 440,
+          "concetto": "servitu",
+          "sotto": "peso su un fondo per un altro"
+        },
+        {
+          "id": "pg",
+          "testo": "Pegno",
+          "x": 850,
+          "y": 440,
+          "concetto": "pegno",
+          "sotto": "mobili, crediti e altri diritti"
         },
         {
           "id": "h",
-          "testo": "Pegno e ipoteca",
-          "x": 1050,
+          "testo": "Ipoteca",
+          "x": 1110,
           "y": 440,
           "concetto": "ipoteca",
-          "sotto": "soddisfazione sul ricavato"
+          "sotto": "iscritta nei pubblici registri"
         }
       ],
       "archi": [
@@ -261,12 +279,22 @@
         {
           "da": "g",
           "a": "u",
-          "testo": "esempi"
+          "testo": "comprende"
+        },
+        {
+          "da": "g",
+          "a": "sv",
+          "testo": "comprende"
+        },
+        {
+          "da": "z",
+          "a": "pg",
+          "testo": "comprende"
         },
         {
           "da": "z",
           "a": "h",
-          "testo": "esempi"
+          "testo": "comprende"
         }
       ],
       "elenco": [
@@ -282,7 +310,7 @@
         {
           "chi": "Garanzia",
           "fa": "Pegno e ipoteca consentono espropriazione e preferenza sul ricavato; il creditore non acquista automaticamente il bene.",
-          "norma": "artt. 2744 e 2808 c.c."
+          "norma": "artt. 2744, 2784 e 2808 c.c."
         },
         {
           "chi": "Possesso",
@@ -323,7 +351,6 @@
           "testo": "Modifiche soggettive",
           "x": 150,
           "y": 420,
-          "concetto": "cessione-del-credito",
           "sotto": "cambia il creditore o il debitore"
         },
         {
@@ -344,19 +371,50 @@
         },
         {
           "id": "e",
-          "testo": "Altre estinzioni",
+          "testo": "Altri modi di estinzione",
           "x": 150,
           "y": 620,
-          "concetto": "compensazione",
-          "sotto": "compensazione · novazione · altre"
+          "sotto": "oltre l’adempimento"
         },
         {
           "id": "d",
-          "testo": "Danni e garanzia",
+          "testo": "Danno da inadempimento",
           "x": 1050,
           "y": 620,
+          "concetto": "danno-da-inadempimento",
+          "sotto": "perdita subita e mancato guadagno"
+        },
+        {
+          "id": "ec",
+          "testo": "Compensazione",
+          "x": 150,
+          "y": 800,
+          "concetto": "compensazione",
+          "sotto": "debiti reciproci si elidono"
+        },
+        {
+          "id": "en",
+          "testo": "Novazione",
+          "x": 410,
+          "y": 800,
+          "concetto": "novazione",
+          "sotto": "sostituita da una nuova"
+        },
+        {
+          "id": "er",
+          "testo": "Remissione del debito",
+          "x": 670,
+          "y": 800,
+          "concetto": "remissione-del-debito",
+          "sotto": "il creditore rinuncia al credito"
+        },
+        {
+          "id": "rp",
+          "testo": "Responsabilità patrimoniale",
+          "x": 1050,
+          "y": 800,
           "concetto": "responsabilita-patrimoniale",
-          "sotto": "risarcimento e patrimonio"
+          "sotto": "tutti i beni presenti e futuri"
         }
       ],
       "archi": [
@@ -378,17 +436,37 @@
         {
           "da": "o",
           "a": "i",
-          "testo": "può seguire"
+          "testo": "può subire"
         },
         {
           "da": "o",
           "a": "e",
-          "testo": "può estinguersi"
+          "testo": "si estingue anche con"
         },
         {
           "da": "i",
           "a": "d",
-          "testo": "può comportare"
+          "testo": "obbliga a risarcire il"
+        },
+        {
+          "da": "e",
+          "a": "ec",
+          "testo": "comprendono"
+        },
+        {
+          "da": "e",
+          "a": "en",
+          "testo": "comprendono"
+        },
+        {
+          "da": "e",
+          "a": "er",
+          "testo": "comprendono"
+        },
+        {
+          "da": "rp",
+          "a": "o",
+          "testo": "garantisce il"
         }
       ],
       "elenco": [
@@ -435,21 +513,29 @@
         {
           "id": "v",
           "testo": "Vizio dell’atto",
-          "x": 300,
+          "x": 260,
           "y": 240,
           "sotto": "validità alla conclusione"
         },
         {
           "id": "r",
-          "testo": "Squilibrio o esecuzione",
-          "x": 900,
+          "testo": "Squilibrio originario",
+          "x": 650,
           "y": 240,
-          "sotto": "rescissione e risoluzione"
+          "sotto": "sproporzione alla conclusione"
+        },
+        {
+          "id": "x",
+          "testo": "Inadempimento",
+          "x": 1000,
+          "y": 240,
+          "concetto": "inadempimento",
+          "sotto": "il rapporto non si attua"
         },
         {
           "id": "n",
           "testo": "Nullità",
-          "x": 150,
+          "x": 130,
           "y": 450,
           "concetto": "nullita",
           "sotto": "vizio originario radicale"
@@ -457,7 +543,7 @@
         {
           "id": "a",
           "testo": "Annullabilità",
-          "x": 450,
+          "x": 390,
           "y": 450,
           "concetto": "annullabilita",
           "sotto": "protezione di una parte"
@@ -465,50 +551,55 @@
         {
           "id": "s",
           "testo": "Rescissione",
-          "x": 750,
+          "x": 650,
           "y": 450,
           "concetto": "rescissione",
           "sotto": "pericolo o bisogno originari"
         },
         {
           "id": "z",
-          "testo": "Risoluzione",
-          "x": 1050,
+          "testo": "Risoluzione per inadempimento",
+          "x": 1000,
           "y": 450,
           "concetto": "risoluzione-per-inadempimento",
-          "sotto": "vicenda del rapporto"
+          "sotto": "inadempimento non lieve"
         }
       ],
       "archi": [
         {
           "da": "q",
           "a": "v",
-          "testo": "può riguardare"
+          "testo": "nasce da un"
         },
         {
           "da": "q",
           "a": "r",
-          "testo": "può riguardare"
+          "testo": "nasce da uno"
+        },
+        {
+          "da": "q",
+          "a": "x",
+          "testo": "nasce da un"
         },
         {
           "da": "v",
           "a": "n",
-          "testo": "esito"
+          "testo": "può causare la"
         },
         {
           "da": "v",
           "a": "a",
-          "testo": "esito"
+          "testo": "può causare l’"
         },
         {
           "da": "r",
           "a": "s",
-          "testo": "alla conclusione"
+          "testo": "consente la"
         },
         {
-          "da": "r",
+          "da": "x",
           "a": "z",
-          "testo": "nel rapporto"
+          "testo": "può portare alla"
         }
       ],
       "elenco": [
@@ -547,7 +638,7 @@
       "nodi": [
         {
           "id": "ap",
-          "testo": "Apertura",
+          "testo": "Apertura della successione",
           "x": 600,
           "y": 50,
           "concetto": "successione-mortis-causa",
@@ -555,7 +646,7 @@
         },
         {
           "id": "le",
-          "testo": "Chiamata legale",
+          "testo": "Successione legittima",
           "x": 150,
           "y": 230,
           "concetto": "successione-legittima",
@@ -587,16 +678,24 @@
         },
         {
           "id": "lg",
-          "testo": "Legatario",
+          "testo": "Legato",
           "x": 900,
           "y": 450,
           "concetto": "legato",
-          "sotto": "acquisto senza accettazione"
+          "sotto": "si acquista senza accettazione"
+        },
+        {
+          "id": "co",
+          "testo": "Comunione ereditaria",
+          "x": 300,
+          "y": 650,
+          "concetto": "comunione-ereditaria",
+          "sotto": "tra i coeredi, fino alla divisione"
         },
         {
           "id": "di",
-          "testo": "Comunione e divisione",
-          "x": 300,
+          "testo": "Divisione ereditaria",
+          "x": 720,
           "y": 650,
           "concetto": "divisione-ereditaria",
           "sotto": "dalla quota ai beni assegnati"
@@ -606,27 +705,27 @@
         {
           "da": "ap",
           "a": "le",
-          "testo": "si regola con"
+          "testo": "dà luogo alla"
         },
         {
           "da": "ap",
           "a": "te",
-          "testo": "si regola con"
+          "testo": "rende efficace il"
         },
         {
           "da": "le",
           "a": "de",
-          "testo": "può fondare"
+          "testo": "può fondare la"
         },
         {
           "da": "te",
           "a": "de",
-          "testo": "può fondare"
+          "testo": "può fondare la"
         },
         {
           "da": "de",
           "a": "er",
-          "testo": "con accettazione"
+          "testo": "con l’accettazione rende"
         },
         {
           "da": "te",
@@ -635,8 +734,13 @@
         },
         {
           "da": "er",
+          "a": "co",
+          "testo": "con altri eredi forma la"
+        },
+        {
+          "da": "co",
           "a": "di",
-          "testo": "con più eredi"
+          "testo": "si scioglie con la"
         }
       ],
       "elenco": [
@@ -675,14 +779,14 @@
       "nodi": [
         {
           "id": "c",
-          "testo": "Quale calcolo?",
+          "testo": "Quote nella successione",
           "x": 600,
           "y": 50,
           "sotto": "stessa famiglia, quote diverse"
         },
         {
           "id": "l",
-          "testo": "Devoluzione legale",
+          "testo": "Successione legittima",
           "x": 300,
           "y": 250,
           "concetto": "successione-legittima",
@@ -690,23 +794,23 @@
         },
         {
           "id": "n",
-          "testo": "Riserva e disponibile",
+          "testo": "Quota di legittima",
           "x": 900,
           "y": 250,
           "concetto": "quota-di-legittima",
-          "sotto": "limite a testamento e donazioni"
+          "sotto": "riserva; il resto è disponibile"
         }
       ],
       "archi": [
         {
           "da": "c",
           "a": "l",
-          "testo": "chiamata per legge"
+          "testo": "si calcolano per la"
         },
         {
           "da": "c",
           "a": "n",
-          "testo": "tutela dei legittimari"
+          "testo": "si calcolano per la"
         }
       ],
       "elenco": [
@@ -829,7 +933,7 @@
           "titolo": "Contratti e mercato",
           "barre": [
             {
-              "testo": "Equo canone",
+              "testo": "Equo canone nelle locazioni",
               "concetto": "locazione",
               "da": 1978,
               "a": 1998
@@ -852,19 +956,18 @@
           "titolo": "Proprietà e successioni",
           "barre": [
             {
+              "testo": "Patto di famiglia",
+              "da": 2006,
+              "a": 2030
+            },
+            {
               "testo": "Riforma del condominio",
               "concetto": "condominio",
               "da": 2012,
               "a": 2030
             },
             {
-              "testo": "Patto di famiglia",
-              "concetto": "legittimari",
-              "da": 2006,
-              "a": 2030
-            },
-            {
-              "testo": "Donazioni: terzi protetti",
+              "testo": "Riduzione: terzi acquirenti protetti",
               "concetto": "azione-di-riduzione",
               "da": 2025,
               "a": 2030

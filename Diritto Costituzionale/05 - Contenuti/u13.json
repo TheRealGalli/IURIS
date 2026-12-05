@@ -211,109 +211,139 @@
   }
  ],
  "relazioni": [
-  {
-   "da": "referendum-abrogativo",
-   "a": "sovranita-popolare",
-   "tipo": "esempio-di",
-   "etichetta": "rende operante la"
-  },
-  {
-   "da": "referendum-abrogativo",
-   "a": "quorum-referendario",
-   "tipo": "collegato",
-   "etichetta": "è valido solo con il"
-  },
-  {
-   "da": "ammissibilita-referendum",
-   "a": "referendum-abrogativo",
-   "tipo": "collegato",
-   "etichetta": "filtra le richieste di"
-  },
-  {
-   "da": "corte-costituzionale",
-   "a": "ammissibilita-referendum",
-   "tipo": "crea",
-   "etichetta": "decide il"
-  },
-  {
-   "da": "regolarita-referendum",
-   "a": "referendum-abrogativo",
-   "tipo": "collegato",
-   "etichetta": "verifica le richieste di"
-  },
-  {
-   "da": "regolarita-referendum",
-   "a": "ammissibilita-referendum",
-   "tipo": "collegato",
-   "etichetta": "precede il"
-  },
-  {
-   "da": "divieto-di-ripristino",
-   "a": "referendum-abrogativo",
-   "tipo": "collegato",
-   "etichetta": "protegge l'esito del"
-  },
-  {
-   "da": "divieto-di-ripristino",
-   "a": "decreto-legge",
-   "tipo": "contrasta",
-   "etichetta": "ha colpito un"
-  },
-  {
-   "da": "referendum-di-indirizzo",
-   "a": "unione-europea",
-   "tipo": "collegato",
-   "etichetta": "riguardava la nascita dell'"
-  },
-  {
-   "da": "referendum-di-indirizzo",
-   "a": "rottura-della-costituzione",
-   "tipo": "esempio-di",
-   "etichetta": "fu una temporanea"
-  },
-  {
-   "da": "referendum-di-indirizzo",
-   "a": "referendum-abrogativo",
-   "tipo": "contrasta",
-   "etichetta": "non abroga leggi come il"
-  },
-  {
-   "da": "referendum-abrogativo",
-   "a": "iniziativa-legislativa-popolare",
-   "tipo": "collegato",
-   "etichetta": "è uno strumento di democrazia diretta, come l'"
-  },
-  {
-   "da": "referendum-abrogativo",
-   "a": "referendum-costituzionale",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dal"
-  },
-  {
-   "da": "quorum-referendario",
-   "a": "partiti-politici",
-   "tipo": "collegato",
-   "etichetta": "è sfruttato con l'invito all'astensione dai"
-  },
-  {
-   "da": "presidente-della-repubblica",
-   "a": "referendum-abrogativo",
-   "tipo": "collegato",
-   "etichetta": "indice e dichiara l'esito del"
-  },
-  {
-   "da": "referendum-abrogativo",
-   "a": "abrogazione",
-   "tipo": "causa",
-   "etichetta": "produce l'"
-  },
-  {
-   "da": "quorum-referendario",
-   "a": "referendum-abrogativo",
-   "tipo": "parte-di",
-   "etichetta": "è la condizione di validità del"
-  }
- ],
+    {
+      "da": "referendum-abrogativo",
+      "a": "sovranita-popolare",
+      "tipo": "esempio-di",
+      "etichetta": "è espressione della"
+    },
+    {
+      "da": "quorum-referendario",
+      "a": "referendum-abrogativo",
+      "tipo": "parte-di",
+      "etichetta": "è condizione di validità del"
+    },
+    {
+      "da": "ammissibilita-referendum",
+      "a": "referendum-abrogativo",
+      "tipo": "parte-di",
+      "etichetta": "è una fase del"
+    },
+    {
+      "da": "corte-costituzionale",
+      "a": "ammissibilita-referendum",
+      "tipo": "crea",
+      "etichetta": "pronuncia il"
+    },
+    {
+      "da": "regolarita-referendum",
+      "a": "referendum-abrogativo",
+      "tipo": "parte-di",
+      "etichetta": "è il primo controllo del"
+    },
+    {
+      "da": "regolarita-referendum",
+      "a": "ammissibilita-referendum",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "referendum-abrogativo",
+      "a": "divieto-di-ripristino",
+      "tipo": "crea",
+      "etichetta": "fa sorgere il"
+    },
+    {
+      "da": "divieto-di-ripristino",
+      "a": "decreto-legge",
+      "tipo": "contrasta",
+      "etichetta": "ha reso illegittimo un"
+    },
+    {
+      "da": "referendum-di-indirizzo",
+      "a": "unione-europea",
+      "tipo": "collegato",
+      "etichetta": "proponeva di costituire l'"
+    },
+    {
+      "da": "referendum-di-indirizzo",
+      "a": "rottura-della-costituzione",
+      "tipo": "esempio-di",
+      "etichetta": "fu una temporanea"
+    },
+    {
+      "da": "referendum-di-indirizzo",
+      "a": "referendum-abrogativo",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "referendum-abrogativo",
+      "a": "iniziativa-legislativa-popolare",
+      "tipo": "collegato",
+      "etichetta": "affianca l'"
+    },
+    {
+      "da": "referendum-abrogativo",
+      "a": "referendum-costituzionale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "partiti-politici",
+      "a": "quorum-referendario",
+      "tipo": "influenza",
+      "etichetta": "orientano la partecipazione al"
+    },
+    {
+      "da": "presidente-della-repubblica",
+      "a": "referendum-abrogativo",
+      "tipo": "collegato",
+      "etichetta": "indice con decreto il"
+    },
+    {
+      "da": "referendum-abrogativo",
+      "a": "abrogazione",
+      "tipo": "causa",
+      "etichetta": "produce l'"
+    },
+    {
+      "da": "referendum-abrogativo",
+      "a": "democrazia-diretta",
+      "tipo": "esempio-di",
+      "etichetta": "è uno strumento di"
+    },
+    {
+      "da": "partiti-politici",
+      "a": "referendum-abrogativo",
+      "tipo": "influenza",
+      "etichetta": "orientano il voto nel"
+    },
+    {
+      "da": "referendum-di-indirizzo",
+      "a": "parlamento-europeo",
+      "tipo": "collegato",
+      "etichetta": "dava un mandato costituente al"
+    },
+    {
+      "da": "amnistia-e-indulto",
+      "a": "referendum-abrogativo",
+      "tipo": "contrasta",
+      "etichetta": "sono esclusi dal"
+    },
+    {
+      "da": "legge-di-autorizzazione-alla-ratifica",
+      "a": "referendum-abrogativo",
+      "tipo": "contrasta",
+      "etichetta": "è esclusa dal"
+    },
+    {
+      "da": "legge-costituzionale",
+      "a": "referendum-abrogativo",
+      "tipo": "contrasta",
+      "etichetta": "è esclusa dal"
+    }
+  ],
  "eventi": [
   {
    "id": "ev-referendum-di-indirizzo-1989",
@@ -426,84 +456,178 @@
   }
  ],
  "mappa": {
-  "testo": "Il popolo legislatore",
-  "concetto": "referendum-abrogativo",
-  "figli": [
-   {
-    "testo": "Tre strumenti",
+    "testo": "Il popolo legislatore",
     "figli": [
-     {
-      "testo": "Iniziativa popolare",
-      "concetto": "iniziativa-legislativa-popolare",
-      "nota": "50.000 elettori"
-     },
-     {
-      "testo": "Referendum costituzionale",
-      "concetto": "referendum-costituzionale",
-      "nota": "art. 138"
-     },
-     {
-      "testo": "Referendum abrogativo",
-      "concetto": "referendum-abrogativo",
-      "nota": "art. 75"
-     }
+      {
+        "testo": "Democrazia diretta nel procedimento",
+        "nota": "il popolo legifera anche senza i suoi rappresentanti",
+        "concetto": "democrazia-diretta",
+        "figli": [
+          {
+            "testo": "Iniziativa popolare",
+            "nota": "fase introduttiva: 50.000 elettori (art. 71)",
+            "concetto": "iniziativa-legislativa-popolare"
+          },
+          {
+            "testo": "Referendum costituzionale",
+            "nota": "fase costitutiva (art. 138): prima della promulgazione, senza quorum",
+            "concetto": "referendum-costituzionale"
+          },
+          {
+            "testo": "Referendum abrogativo",
+            "nota": "in via diretta ed esclusiva (art. 75): abroga leggi in vigore",
+            "concetto": "referendum-abrogativo"
+          },
+          {
+            "testo": "Sovranità popolare",
+            "nota": "il referendum la rende operante e concreta",
+            "concetto": "sovranita-popolare"
+          }
+        ]
+      },
+      {
+        "testo": "Disciplina dell'art. 75",
+        "nota": "art. 75 Cost. e artt. 27–40 l. 352/1970",
+        "figli": [
+          {
+            "testo": "Richiesta",
+            "nota": "500.000 elettori o cinque Consigli regionali"
+          },
+          {
+            "testo": "Oggetto: leggi e atti con forza di legge",
+            "nota": "solo dello Stato; abrogazione totale o parziale",
+            "concetto": "forza-di-legge"
+          },
+          {
+            "testo": "Limiti espressi",
+            "nota": "art. 75, c. 2: materie riservate al Parlamento",
+            "figli": [
+              {
+                "testo": "Leggi tributarie e di bilancio"
+              },
+              {
+                "testo": "Amnistia e indulto",
+                "concetto": "amnistia-e-indulto"
+              },
+              {
+                "testo": "Autorizzazione alla ratifica",
+                "nota": "leggi che autorizzano a ratificare trattati internazionali",
+                "concetto": "legge-di-autorizzazione-alla-ratifica"
+              }
+            ]
+          },
+          {
+            "testo": "Limiti impliciti",
+            "nota": "riconosciuti dalla Corte con la sent. 16/1978",
+            "figli": [
+              {
+                "testo": "Leggi costituzionali e di revisione",
+                "nota": "la revisione è riservata al Parlamento (art. 138)",
+                "concetto": "legge-costituzionale"
+              },
+              {
+                "testo": "Decreti-legge",
+                "nota": "esclusi per la brevità del termine di conversione (60 giorni)",
+                "concetto": "decreto-legge"
+              },
+              {
+                "testo": "Leggi elettorali",
+                "nota": "abrogabili solo se resta una disciplina applicabile (sent. 13/2012)",
+                "concetto": "sistema-elettorale"
+              },
+              {
+                "testo": "Quesito chiaro e omogeneo",
+                "nota": "matrice unitaria; chiarezza, semplicità e coerenza"
+              }
+            ]
+          },
+          {
+            "testo": "Indizione: Presidente della Repubblica",
+            "nota": "DPR su delibera del CdM, una domenica tra 15 aprile e 15 giugno",
+            "concetto": "presidente-della-repubblica"
+          }
+        ]
+      },
+      {
+        "testo": "Il voto",
+        "figli": [
+          {
+            "testo": "Diritto o dovere?",
+            "nota": "dovere solo nelle elezioni (Fois, Barile); sempre (Bassanini)"
+          },
+          {
+            "testo": "Doppio quorum",
+            "nota": "votano la maggioranza degli aventi diritto; vince la maggioranza dei validi",
+            "concetto": "quorum-referendario"
+          },
+          {
+            "testo": "Ruolo dei partiti",
+            "nota": "l'elettore li segue: referendum subordinato alla rappresentanza",
+            "concetto": "partiti-politici"
+          }
+        ]
+      },
+      {
+        "testo": "Controlli sulla richiesta",
+        "figli": [
+          {
+            "testo": "Regolarità: Ufficio centrale",
+            "nota": "presso la Cassazione: firme, termini, atto ancora in vigore",
+            "concetto": "regolarita-referendum"
+          },
+          {
+            "testo": "Ammissibilità: Corte costituzionale",
+            "nota": "l. cost. 1/1953: limiti espressi e impliciti",
+            "concetto": "ammissibilita-referendum"
+          },
+          {
+            "testo": "Legge abrogata prima del voto",
+            "nota": "sent. 68/1978: se resta la sostanza, il quesito si trasferisce"
+          }
+        ]
+      },
+      {
+        "testo": "Effetti del voto",
+        "figli": [
+          {
+            "testo": "Abrogazione con DPR",
+            "nota": "efficace dal giorno dopo; rinviabile fino a 60 giorni",
+            "concetto": "abrogazione"
+          },
+          {
+            "testo": "Vittoria del no",
+            "nota": "stessa richiesta non riproponibile per cinque anni"
+          },
+          {
+            "testo": "Mancato quorum",
+            "nota": "non equivale al no: nessun divieto quinquennale"
+          },
+          {
+            "testo": "Divieto di ripristino",
+            "nota": "sent. 199/2012, dopo i referendum del 12–13 giugno 2011",
+            "concetto": "divieto-di-ripristino"
+          }
+        ]
+      },
+      {
+        "testo": "Referendum d'indirizzo 1989",
+        "nota": "indetto dalla l. cost. 2/1989; votato il 18 giugno 1989",
+        "concetto": "referendum-di-indirizzo",
+        "figli": [
+          {
+            "testo": "Mandato costituente al Parlamento europeo",
+            "nota": "per trasformare le Comunità in Unione europea",
+            "concetto": "parlamento-europeo"
+          },
+          {
+            "testo": "Rottura della Costituzione",
+            "nota": "temporanea: un solo referendum consultivo, non un istituto",
+            "concetto": "rottura-della-costituzione"
+          }
+        ]
+      }
     ]
-   },
-   {
-    "testo": "Art. 75",
-    "figli": [
-     {
-      "testo": "500.000 elettori o 5 Consigli regionali"
-     },
-     {
-      "testo": "Materie escluse",
-      "nota": "tributi e bilancio, amnistia e indulto, ratifica"
-     },
-     {
-      "testo": "Doppio quorum",
-      "concetto": "quorum-referendario"
-     }
-    ]
-   },
-   {
-    "testo": "Controlli",
-    "figli": [
-     {
-      "testo": "Ufficio centrale",
-      "concetto": "regolarita-referendum",
-      "nota": "Cassazione"
-     },
-     {
-      "testo": "Corte costituzionale",
-      "concetto": "ammissibilita-referendum",
-      "nota": "sent. 16/1978"
-     }
-    ]
-   },
-   {
-    "testo": "Effetti",
-    "figli": [
-     {
-      "testo": "DPR di abrogazione",
-      "nota": "fino a 60 giorni di differimento"
-     },
-     {
-      "testo": "Divieto di ripristino",
-      "concetto": "divieto-di-ripristino",
-      "nota": "sent. 199/2012"
-     },
-     {
-      "testo": "5 anni se vince il no"
-     }
-    ]
-   },
-   {
-    "testo": "Referendum d'indirizzo 1989",
-    "concetto": "referendum-di-indirizzo",
-    "nota": "l. cost. 2/1989"
-   }
-  ]
- },
+  },
  "domande": [
   {
    "id": "u13-q001",

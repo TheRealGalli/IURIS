@@ -467,8 +467,8 @@
     {
       "da": "aldo-moro",
       "a": "valore-dello-stato",
-      "tipo": "collegato",
-      "etichetta": "sostiene"
+      "tipo": "crea",
+      "etichetta": "teorizza il"
     },
     {
       "da": "valore-dello-stato",
@@ -486,37 +486,37 @@
       "da": "valore-dello-stato",
       "a": "stato",
       "tipo": "collegato",
-      "etichetta": "è il valore dello"
+      "etichetta": "è il valore caratteristico dello"
     },
     {
       "da": "stato-etico",
       "a": "stato",
       "tipo": "interpreta",
-      "etichetta": "precisa"
+      "etichetta": "è una formula che qualifica lo"
     },
     {
       "da": "stato-etico",
       "a": "eticita",
       "tipo": "collegato",
-      "etichetta": "accoglie tutta la"
+      "etichetta": "accoglie tutta l'"
     },
     {
       "da": "idea-liberale-dello-stato",
       "a": "idea-sociale-dello-stato",
       "tipo": "collegato",
-      "etichetta": "si implicano"
+      "etichetta": "coincide nella verità con l'"
     },
     {
       "da": "idea-liberale-dello-stato",
       "a": "persona",
       "tipo": "collegato",
-      "etichetta": "serve la"
+      "etichetta": "afferma la"
     },
     {
       "da": "idea-sociale-dello-stato",
       "a": "ordine-intersoggettivo",
       "tipo": "collegato",
-      "etichetta": "sviluppa"
+      "etichetta": "si invera nell'"
     },
     {
       "da": "diritto-soggettivo",
@@ -528,19 +528,19 @@
       "da": "diritto-soggettivo",
       "a": "obbligo",
       "tipo": "collegato",
-      "etichetta": "correlativo all'"
+      "etichetta": "è correlativo all'"
     },
     {
       "da": "liberta-etica",
       "a": "liberta",
-      "tipo": "esempio-di",
-      "etichetta": "è forma di"
+      "tipo": "parte-di",
+      "etichetta": "è la forma vera della"
     },
     {
       "da": "solidarieta-sociale",
       "a": "societa",
       "tipo": "collegato",
-      "etichetta": "è ragion d'essere della"
+      "etichetta": "è la ragion d'essere della"
     },
     {
       "da": "rivoluzione-permanente",
@@ -551,44 +551,44 @@
     {
       "da": "legislazione",
       "a": "evoluzione-pacifica",
-      "tipo": "evolve-in",
-      "etichetta": "opera come"
+      "tipo": "crea",
+      "etichetta": "compie l'"
     },
     {
       "da": "evoluzione-pacifica",
       "a": "rivoluzione-violenta",
       "tipo": "evolve-in",
-      "etichetta": "se non basta, cede alla"
+      "etichetta": "se non basta, lascia posto alla"
     },
     {
       "da": "rivoluzione-violenta",
       "a": "liberta-etica",
-      "tipo": "collegato",
+      "tipo": "causa",
       "etichetta": "garantisce la"
     },
     {
       "da": "ordinamenti-giuridici-parziali",
       "a": "rivoluzione-violenta",
       "tipo": "influenza",
-      "etichetta": "offrono esperienze ordinate alla"
+      "etichetta": "danno esperienze ordinate alla"
     },
     {
       "da": "ordinamenti-giuridici-parziali",
       "a": "evoluzione-pacifica",
       "tipo": "influenza",
-      "etichetta": "offrono al legislatore l'"
+      "etichetta": "preparano l'"
     },
     {
       "da": "ordinamenti-giuridici-parziali",
       "a": "stato",
       "tipo": "collegato",
-      "etichetta": "stessa natura dello"
+      "etichetta": "hanno la stessa natura dello"
     },
     {
       "da": "statualita",
       "a": "stato",
-      "tipo": "collegato",
-      "etichetta": "è comprensività dello"
+      "tipo": "parte-di",
+      "etichetta": "è l'aspetto più comprensivo dello"
     },
     {
       "da": "pluralita-degli-stati",
@@ -606,13 +606,43 @@
       "da": "nazionalita",
       "a": "pluralita-degli-stati",
       "tipo": "collegato",
-      "etichetta": "agevola la"
+      "etichetta": "distingue ogni Stato nella"
     },
     {
       "da": "sovranita",
       "a": "comunita-umana-universale",
       "tipo": "collegato",
       "etichetta": "non interrompe la"
+    },
+    {
+      "da": "evoluzione-pacifica",
+      "a": "rivoluzione-permanente",
+      "tipo": "parte-di",
+      "etichetta": "è la forma ordinaria della"
+    },
+    {
+      "da": "legislazione",
+      "a": "sovranita",
+      "tipo": "parte-di",
+      "etichetta": "è il momento puro della"
+    },
+    {
+      "da": "pluralita-degli-stati",
+      "a": "pluralita-degli-ordinamenti",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso della"
+    },
+    {
+      "da": "obbligo",
+      "a": "ordine-intersoggettivo",
+      "tipo": "parte-di",
+      "etichetta": "è il farsi dell'"
+    },
+    {
+      "da": "sovranita",
+      "a": "riconoscimento",
+      "tipo": "collegato",
+      "etichetta": "è il criterio del"
     }
   ],
   "eventi": [],
@@ -621,38 +651,92 @@
     "figli": [
       {
         "testo": "Il valore dello Stato",
+        "nota": "Lo stesso valore della vita umana in tutte le sue determinazioni",
         "concetto": "valore-dello-stato",
         "figli": [
           {
             "testo": "Stato = vita umana nella pienezza",
-            "nota": "esperienza sociale ordinata, unità solidale"
+            "nota": "Esperienza sociale ordinata, in unità solidale"
           },
           {
             "testo": "Due valori dell'attività umana",
-            "nota": "particolare e provvisorio / universale e definitivo"
+            "nota": "Ogni attività ne ha due",
+            "figli": [
+              {
+                "testo": "Particolare e provvisorio",
+                "nota": "Scopi dell'«hic et nunc» («qui e ora»)"
+              },
+              {
+                "testo": "Universale e definitivo",
+                "nota": "Risolve l'universale problema dell'uomo"
+              }
+            ]
           },
           {
-            "testo": "Eticità = religiosità",
+            "testo": "Eticità",
+            "nota": "Legge morale: valore che si instaura nel limite",
             "concetto": "eticita",
-            "nota": "legge morale; vivere in Dio; mistero"
+            "figli": [
+              {
+                "testo": "Religiosità",
+                "nota": "Vivere in Dio nella legge di amore e di gioia",
+                "concetto": "religiosita"
+              },
+              {
+                "testo": "Mistero",
+                "nota": "Il valore supremo resta un residuo di mistero"
+              }
+            ]
           },
           {
             "testo": "Intervento collaborativo, non coercitivo",
-            "nota": "il problema di ciascuno è di tutti"
+            "nota": "Richiamo e aiuto, non pressione fisica",
+            "figli": [
+              {
+                "testo": "Funzioni amministrative e politiche",
+                "nota": "Intervengono «amorosamente», allargando l'orizzonte"
+              },
+              {
+                "testo": "Solidarietà sociale",
+                "nota": "Il problema di ciascuno è problema di tutti",
+                "concetto": "solidarieta-sociale"
+              }
+            ]
           },
           {
             "testo": "Stato «tutto etico»",
+            "nota": "Formula che contiene una verità e un equivoco",
             "concetto": "stato-etico",
             "figli": [
               {
-                "testo": "Verità: eticità e vita in Dio"
+                "testo": "Verità: eticità e vita in Dio",
+                "nota": "Lo Stato è tutta la vita nel suo significato"
               },
               {
-                "testo": "Equivoco: sovrastruttura autonoma"
+                "testo": "Equivoco: sovrastruttura autonoma",
+                "nota": "Un criterio etico diverso da quello degli uomini"
               },
               {
                 "testo": "Quattro precisazioni",
-                "nota": "accoglie i valori dei singoli; nessun mito; non ab origine"
+                "nota": "Lo Stato è gli uomini: renderlo etico è compito di ognuno",
+                "figli": [
+                  {
+                    "testo": "Accoglie i valori dei singoli",
+                    "nota": "Etico solo componendo i valori di singoli e gruppi minori"
+                  },
+                  {
+                    "testo": "Nessun mito",
+                    "nota": "Lo Stato non ha una religiosità autonoma"
+                  },
+                  {
+                    "testo": "Tutta l'eticità della vita",
+                    "nota": "Senza sovrapporle un criterio superiore"
+                  },
+                  {
+                    "testo": "Etico non «ab origine»",
+                    "nota": "Lo diventa con sforzo costante e responsabilità"
+                  }
+                ]
               }
             ]
           }
@@ -660,107 +744,214 @@
       },
       {
         "testo": "Idea liberale e idea sociale",
+        "nota": "Lo Stato è «liberale perché sociale e sociale perché liberale»",
         "figli": [
           {
-            "testo": "Liberale perché sociale e viceversa",
-            "nota": "le due idee non si escludono"
-          },
-          {
-            "testo": "Falsa idea liberale",
+            "testo": "Idea liberale dello Stato",
+            "nota": "Lo Stato come affermazione della persona",
             "concetto": "idea-liberale-dello-stato",
-            "nota": "individuo egoista, libertà fisica"
+            "figli": [
+              {
+                "testo": "Falsa: servizio dell'individuo egoista",
+                "nota": "Minima interferenza sociale; libertà solo fisica"
+              },
+              {
+                "testo": "Vera: dall'uomo vero alla società",
+                "nota": "L'uomo nella vera umanità è uomo sociale"
+              }
+            ]
           },
           {
-            "testo": "Falsa idea sociale",
+            "testo": "Idea sociale dello Stato",
+            "nota": "Lo Stato come tutto sociale",
             "concetto": "idea-sociale-dello-stato",
-            "nota": "«uomini morti», uomo dimezzato"
+            "figli": [
+              {
+                "testo": "Falsa: ente di «uomini morti»",
+                "nota": "Uomo dimezzato in un tutto inumano, che diventa mito"
+              },
+              {
+                "testo": "Vera: società sviluppo della persona",
+                "nota": "Dalla società ben intesa si giunge all'uomo"
+              }
+            ]
           },
           {
-            "testo": "Società a servizio della persona morale",
-            "nota": "solidarietà morale di uomini collaboranti"
+            "testo": "Società a servizio della persona",
+            "nota": "Solidarietà morale di uomini collaboranti nella storia",
+            "figli": [
+              {
+                "testo": "Persona morale",
+                "nota": "«Universale particolare»: fonda la socialità necessaria",
+                "concetto": "persona"
+              },
+              {
+                "testo": "Ordine intersoggettivo",
+                "nota": "Ordine vivo che si costruisce nei soggetti",
+                "concetto": "ordine-intersoggettivo"
+              }
+            ]
           },
           {
-            "testo": "Diritto e obbligo = farsi dell'ordine",
-            "concetto": "diritto-soggettivo",
-            "nota": "non «interesse protetto»"
+            "testo": "Diritto e obbligo: il farsi dell'ordine",
+            "nota": "Non «interesse protetto» e «interesse subordinato»",
+            "figli": [
+              {
+                "testo": "Diritto soggettivo",
+                "nota": "Fatto di libertà in svolgimento",
+                "concetto": "diritto-soggettivo"
+              },
+              {
+                "testo": "Obbligo",
+                "nota": "Con il diritto, forma della collaborazione etica",
+                "concetto": "obbligo"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "La rivoluzione",
+        "nota": "Lo Stato deve farsi sempre di nuovo etico e liberatore",
         "figli": [
           {
             "testo": "Rivoluzione permanente",
+            "nota": "Fatica costante con cui lo Stato si adegua alla verità",
             "concetto": "rivoluzione-permanente",
             "figli": [
               {
-                "testo": "Conquista perenne"
+                "testo": "Rinnovamento individuale",
+                "nota": "La persona ritrova sé stessa in ogni istante"
               },
               {
-                "testo": "Particolarizzazione della verità"
+                "testo": "Particolarizzazione della legge",
+                "nota": "La verità universale si adatta all'esperienza storica"
               },
               {
-                "testo": "Male, illecito, giurisdizione",
-                "nota": "ritrovamento della verità dopo lo smarrimento"
+                "testo": "Il male come prova",
+                "nota": "Dopo lo smarrimento la verità torna più salda"
+              },
+              {
+                "testo": "Illecito e giurisdizione",
+                "nota": "Ritrovamento della verità dopo lo smarrimento"
               }
             ]
           },
           {
-            "testo": "Evoluzione pacifica",
-            "concetto": "evoluzione-pacifica",
-            "nota": "legislatore fedele alle coscienze"
+            "testo": "Legislazione",
+            "nota": "Momento della sovranità pura: luogo della crisi feconda",
+            "concetto": "legislazione",
+            "figli": [
+              {
+                "testo": "Crisi feconda",
+                "nota": "Il legislatore ricompone di continuo i valori dei singoli"
+              },
+              {
+                "testo": "Evoluzione pacifica",
+                "nota": "Rivoluzione lenta e inavvertita del legislatore",
+                "concetto": "evoluzione-pacifica",
+                "figli": [
+                  {
+                    "testo": "Legislatore fedele alle coscienze",
+                    "nota": "Umile verso la verità viva nei consociati"
+                  },
+                  {
+                    "testo": "Legge «sentita» contro legge «morta»",
+                    "nota": "Il rifiuto del singolo avvia la revisione dei valori"
+                  }
+                ]
+              }
+            ]
           },
           {
             "testo": "Rivoluzione violenta",
+            "nota": "Forza di tutti contro la forza di alcuni",
             "concetto": "rivoluzione-violenta",
-            "nota": "fatto contro diritto solo apparente"
+            "figli": [
+              {
+                "testo": "Fatto contro diritto: solo in apparenza",
+                "nota": "Nella sostanza è giustizia viva e ordine sostanziale"
+              },
+              {
+                "testo": "Legittimità e adesione",
+                "nota": "Riesce solo con la libera adesione di tutti"
+              }
+            ]
           },
           {
-            "testo": "Legittimità e adesione",
-            "nota": "consenso di tutti; altrimenti fallita"
+            "testo": "Ordinamenti giuridici parziali",
+            "nota": "Es. i Sindacati: sostengono evoluzione e rivoluzione",
+            "concetto": "ordinamenti-giuridici-parziali"
           },
           {
             "testo": "Garanzia della libertà etica",
+            "nota": "Contro una giustizia mummificata e sopraffattrice",
             "concetto": "liberta-etica"
           }
         ]
       },
       {
         "testo": "La pluralità degli Stati",
+        "nota": "Molti Stati per vocazione sociale e relatività storica",
         "concetto": "pluralita-degli-stati",
         "figli": [
           {
             "testo": "Stato particolare tra i particolari",
-            "concetto": "statualita"
+            "nota": "Pluralità degli ordinamenti: lo Stato non esaurisce la società",
+            "concetto": "pluralita-degli-ordinamenti"
+          },
+          {
+            "testo": "Statualità",
+            "nota": "Esperienza sociale più comprensiva: totalità dei fini umani",
+            "concetto": "statualita",
+            "figli": [
+              {
+                "testo": "Totalità apparente",
+                "nota": "Sembra il termine ultimo, ma non esaurisce la società"
+              },
+              {
+                "testo": "Parte indissolubile del tutto",
+                "nota": "Ordina un settore della comunità umana"
+              }
+            ]
           },
           {
             "testo": "Comunità umana universale",
-            "concetto": "comunita-umana-universale",
-            "nota": "termine comune degli Stati"
+            "nota": "Termine comune che gli Stati costituiscono in relazione",
+            "concetto": "comunita-umana-universale"
           },
           {
             "testo": "Universale nel particolare",
+            "nota": "Ogni Stato è la forma in cui la comunità universale si incarna",
             "concetto": "universale-nel-particolare"
           },
           {
-            "testo": "Nazionalità (omogeneità)",
+            "testo": "Nazionalità",
+            "nota": "Omogeneità tipica di uno Stato: agevola la solidarietà interna",
             "concetto": "nazionalita"
           },
           {
             "testo": "Sovranità",
+            "nota": "Pretesa di dare norma nella propria sfera di competenza",
             "concetto": "sovranita",
             "figli": [
               {
-                "testo": "Equivoco: prepotere di fatto"
+                "testo": "Equivoco: prepotere di fatto",
+                "nota": "Sovranità empirica che nega gli altri Stati"
               },
               {
-                "testo": "Isolamento e violenza come rapporti"
+                "testo": "Isolamento e violenza come rapporti",
+                "nota": "Anche escludere è un paradossale riconoscimento"
               },
               {
                 "testo": "Criterio etico, non esclusivo",
-                "nota": "fondamento del riconoscimento"
+                "nota": "Fonda il riconoscimento e il rapporto tra Stati"
               }
             ]
+          },
+          {
+            "testo": "Distinto ma non separato",
+            "nota": "Particolare, ma universale che vive nel particolare"
           }
         ]
       }

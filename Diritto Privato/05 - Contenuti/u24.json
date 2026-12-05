@@ -540,56 +540,56 @@
     {
       "da": "imputabilita-civile",
       "a": "responsabilita-extracontrattuale",
-      "tipo": "collegato",
-      "etichetta": "Capacità naturale al fatto"
+      "tipo": "parte-di",
+      "etichetta": "è un presupposto della"
     },
     {
       "da": "nesso-causale-illecito",
       "a": "responsabilita-extracontrattuale",
-      "tipo": "collegato",
-      "etichetta": "Collegamento con evento e conseguenze"
+      "tipo": "parte-di",
+      "etichetta": "è un elemento della"
     },
     {
       "da": "legittima-difesa-civile",
       "a": "responsabilita-extracontrattuale",
-      "tipo": "collegato",
-      "etichetta": "Esclusione nei requisiti di legge"
+      "tipo": "contrasta",
+      "etichetta": "esclude la"
     },
     {
       "da": "attivita-pericolosa",
       "a": "danno-da-cosa-in-custodia",
       "tipo": "contrasta",
-      "etichetta": "Misure idonee o fortuito"
+      "etichetta": "ha prova liberatoria diversa dal"
     },
     {
       "da": "responsabilita-dei-preponenti",
       "a": "responsabilita-extracontrattuale",
-      "tipo": "collegato",
-      "etichetta": "Regime del fatto altrui"
+      "tipo": "parte-di",
+      "etichetta": "è un regime speciale della"
     },
     {
       "da": "responsabilita-circolazione-veicoli",
       "a": "responsabilita-extracontrattuale",
-      "tipo": "collegato",
-      "etichetta": "Prova e presunzioni speciali"
+      "tipo": "parte-di",
+      "etichetta": "è un regime speciale della"
     },
     {
       "da": "danno-patrimoniale",
       "a": "danno-non-patrimoniale",
       "tipo": "contrasta",
-      "etichetta": "Conseguenze economiche e personali"
+      "etichetta": "si contrappone al"
     },
     {
       "da": "danno-biologico",
       "a": "danno-non-patrimoniale",
       "tipo": "parte-di",
-      "etichetta": "Lesione psicofisica"
+      "etichetta": "è una voce del"
     },
     {
       "da": "reintegrazione-in-forma-specifica",
       "a": "responsabilita-extracontrattuale",
-      "tipo": "collegato",
-      "etichetta": "Ripristino della situazione lesa"
+      "tipo": "parte-di",
+      "etichetta": "è un rimedio della"
     },
     {
       "da": "imputabilita-civile",
@@ -601,13 +601,7 @@
       "da": "nesso-causale-illecito",
       "a": "solidarieta",
       "tipo": "collegato",
-      "etichetta": "più corresponsabili rispondono in"
-    },
-    {
-      "da": "responsabilita-dei-preponenti",
-      "a": "rappresentanza",
-      "tipo": "collegato",
-      "etichetta": "riguarda chi agisce per conto altrui, come la"
+      "etichetta": "con più autori comporta la"
     },
     {
       "da": "attivita-pericolosa",
@@ -619,109 +613,115 @@
       "da": "reintegrazione-in-forma-specifica",
       "a": "processo-esecutivo",
       "tipo": "collegato",
-      "etichetta": "si attua con il"
+      "etichetta": "si può attuare con il"
     },
     {
       "da": "danno-ingiusto",
       "a": "responsabilita-extracontrattuale",
       "tipo": "parte-di",
-      "etichetta": "requisito dell'art. 2043"
+      "etichetta": "è un elemento della"
     },
     {
       "da": "tutela-aquiliana-del-credito",
       "a": "danno-ingiusto",
       "tipo": "esempio-di",
-      "etichetta": "estende il"
+      "etichetta": "è un caso di"
     },
     {
       "da": "interesse-legittimo",
       "a": "danno-ingiusto",
-      "tipo": "collegato",
-      "etichetta": "risarcibile dal 1999"
+      "tipo": "esempio-di",
+      "etichetta": "se leso, dal 1999 può essere"
     },
     {
-      "da": "danno-conseguenza",
-      "a": "nesso-causale-illecito",
+      "da": "nesso-causale-illecito",
+      "a": "danno-conseguenza",
       "tipo": "collegato",
-      "etichetta": "causalità giuridica"
+      "etichetta": "seleziona come risarcibile il"
     },
     {
-      "da": "responsabilita-oggettiva",
-      "a": "danno-da-cosa-in-custodia",
-      "tipo": "collegato",
-      "etichetta": "caso fortuito"
+      "da": "danno-da-cosa-in-custodia",
+      "a": "responsabilita-oggettiva",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
     },
     {
-      "da": "responsabilita-oggettiva",
-      "a": "responsabilita-dei-preponenti",
-      "tipo": "collegato",
-      "etichetta": "senza prova liberatoria"
+      "da": "responsabilita-dei-preponenti",
+      "a": "responsabilita-oggettiva",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
     },
     {
       "da": "responsabilita-del-produttore",
       "a": "responsabilita-oggettiva",
       "tipo": "esempio-di",
-      "etichetta": "senza colpa"
+      "etichetta": "è un caso di"
     },
     {
       "da": "responsabilita-del-produttore",
       "a": "consumatore",
       "tipo": "collegato",
-      "etichetta": "Codice del consumo"
+      "etichetta": "sta nel Codice a tutela del"
     },
     {
       "da": "responsabilita-sanitaria",
       "a": "responsabilita-da-inadempimento",
       "tipo": "collegato",
-      "etichetta": "struttura: art. 1218"
+      "etichetta": "applica alla struttura la"
     },
     {
       "da": "responsabilita-sanitaria",
       "a": "responsabilita-extracontrattuale",
       "tipo": "collegato",
-      "etichetta": "medico: art. 2043"
+      "etichetta": "applica al medico la"
     },
     {
       "da": "perdita-di-chance",
       "a": "danno-patrimoniale",
       "tipo": "parte-di",
-      "etichetta": "possibilità perduta"
+      "etichetta": "è una voce del"
     },
     {
       "da": "danno-morale",
       "a": "danno-non-patrimoniale",
       "tipo": "parte-di",
-      "etichetta": "voce descrittiva"
+      "etichetta": "è una voce descrittiva del"
     },
     {
       "da": "danno-esistenziale",
       "a": "danno-non-patrimoniale",
       "tipo": "parte-di",
-      "etichetta": "non autonomo"
+      "etichetta": "è una voce descrittiva del"
     },
     {
       "da": "danno-da-perdita-del-rapporto-parentale",
       "a": "danno-non-patrimoniale",
       "tipo": "parte-di",
-      "etichetta": "iure proprio"
+      "etichetta": "è una forma di"
     },
     {
       "da": "danno-tanatologico",
       "a": "danno-da-perdita-del-rapporto-parentale",
       "tipo": "contrasta",
-      "etichetta": "escluso; restano i congiunti"
+      "etichetta": "è escluso, a differenza del"
     },
     {
       "da": "danno-patrimoniale",
       "a": "debito-di-valore",
       "tipo": "collegato",
-      "etichetta": "liquidato come"
+      "etichetta": "si risarcisce come"
     },
     {
       "da": "danno-biologico",
       "a": "diritto-alla-salute",
       "tipo": "collegato",
-      "etichetta": "lesione della salute"
+      "etichetta": "è la lesione del"
+    },
+    {
+      "da": "danno-conseguenza",
+      "a": "danno-ingiusto",
+      "tipo": "contrasta",
+      "etichetta": "va provato oltre la lesione del"
     }
   ],
   "eventi": [
@@ -3026,41 +3026,177 @@
     "testo": "La responsabilità per fatto illecito",
     "figli": [
       {
-        "testo": "Il fatto illecito: ingiustizia, colpa e causalità",
+        "testo": "Fatto illecito: ingiustizia, colpa, causalità",
         "figli": [
           {
             "testo": "Responsabilità extracontrattuale",
-            "concetto": "responsabilita-extracontrattuale"
-          },
-          {
-            "testo": "Imputabilità civile",
-            "concetto": "imputabilita-civile"
-          },
-          {
-            "testo": "Nesso causale nell’illecito",
-            "concetto": "nesso-causale-illecito"
-          },
-          {
-            "testo": "Legittima difesa civile",
-            "concetto": "legittima-difesa-civile"
-          },
-          {
-            "testo": "Danno ingiusto",
-            "concetto": "danno-ingiusto",
+            "nota": "art. 2043: fatto doloso o colposo che causa un danno ingiusto",
+            "concetto": "responsabilita-extracontrattuale",
             "figli": [
               {
-                "testo": "Credito: caso Meroni (1971)",
-                "concetto": "tutela-aquiliana-del-credito"
+                "testo": "Funzione riparatoria",
+                "nota": "sposta il danno su chi l'ha causato, senza arricchire la vittima"
               },
               {
-                "testo": "Interesse legittimo (1999)",
-                "concetto": "interesse-legittimo"
+                "testo": "Funzione preventiva",
+                "nota": "chi sa di dover pagare prende le cautele dovute"
+              },
+              {
+                "testo": "Funzione punitiva",
+                "nota": "eccezionale: i punitive damages richiedono una legge espressa"
               }
             ]
           },
           {
-            "testo": "Danno-evento e danno-conseguenza",
-            "concetto": "danno-conseguenza"
+            "testo": "Danno ingiusto",
+            "nota": "lesione di un interesse protetto: clausola generale, illecito atipico",
+            "concetto": "danno-ingiusto",
+            "figli": [
+              {
+                "testo": "Diritti assoluti",
+                "nota": "lettura tradizionale: solo vita, integrità fisica, proprietà",
+                "concetto": "diritti-assoluti"
+              },
+              {
+                "testo": "Credito: caso Meroni (1971)",
+                "nota": "Cass. S.U. 174/1971: risarcito il creditore di prestazione insostituibile",
+                "concetto": "tutela-aquiliana-del-credito"
+              },
+              {
+                "testo": "Interesse legittimo (1999)",
+                "nota": "Cass. S.U. 500/1999; oggi decide di regola il giudice amministrativo",
+                "concetto": "interesse-legittimo"
+              },
+              {
+                "testo": "Danno-evento e danno-conseguenza",
+                "figli": [
+                  {
+                    "testo": "Danno-evento",
+                    "nota": "la lesione in sé: la frattura, l'auto distrutta"
+                  },
+                  {
+                    "testo": "Danno-conseguenza",
+                    "nota": "le perdite derivate: le sole risarcibili, da provare",
+                    "concetto": "danno-conseguenza"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Dolo e colpa",
+            "nota": "criterio soggettivo; il risarcimento si misura sul danno, non sulla colpa",
+            "figli": [
+              {
+                "testo": "Dolo",
+                "nota": "evento lesivo rappresentato e realizzato di proposito"
+              },
+              {
+                "testo": "Colpa generica",
+                "nota": "negligenza, imprudenza, imperizia; metro oggettivo"
+              },
+              {
+                "testo": "Colpa specifica",
+                "nota": "violazione di leggi, regolamenti, ordini o discipline"
+              },
+              {
+                "testo": "Caso fortuito e forza maggiore",
+                "nota": "escludono la colpa"
+              }
+            ]
+          },
+          {
+            "testo": "Imputabilità civile",
+            "nota": "capacità d'intendere e di volere al momento del fatto (art. 2046)",
+            "concetto": "imputabilita-civile",
+            "figli": [
+              {
+                "testo": "Capacità di agire",
+                "nota": "diversa: il quattordicenne capace di discernimento risponde",
+                "concetto": "capacita-di-agire"
+              },
+              {
+                "testo": "Incapacità colpevole",
+                "nota": "chi si ubriaca volontariamente risponde"
+              },
+              {
+                "testo": "Danno cagionato dall'incapace",
+                "nota": "risponde il sorvegliante; se no, equa indennità (art. 2047)"
+              }
+            ]
+          },
+          {
+            "testo": "Nesso causale",
+            "nota": "il danno dev'essere conseguenza della condotta",
+            "concetto": "nesso-causale-illecito",
+            "figli": [
+              {
+                "testo": "Causalità materiale",
+                "nota": "condotta → evento: condicio sine qua non e regolarità (40–41 c.p.)"
+              },
+              {
+                "testo": "Causalità giuridica",
+                "nota": "evento → conseguenze immediate e dirette (art. 1223 via 2056)"
+              },
+              {
+                "testo": "Più probabile che non",
+                "nota": "regola di prova civile (Cass. S.U. 576/2008)"
+              },
+              {
+                "testo": "Interruzione del nesso",
+                "nota": "fattore eccezionale, da solo sufficiente a causare l'evento"
+              },
+              {
+                "testo": "Omissione",
+                "nota": "è causa se c'era l'obbligo giuridico di intervenire"
+              },
+              {
+                "testo": "Più responsabili (art. 2055)",
+                "figli": [
+                  {
+                    "testo": "Solidarietà",
+                    "nota": "ciascun corresponsabile è obbligato per l'intero",
+                    "concetto": "solidarieta"
+                  },
+                  {
+                    "testo": "Regresso",
+                    "nota": "secondo gravità delle colpe e conseguenze; nel dubbio uguali",
+                    "concetto": "regresso"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Cause di giustificazione",
+            "nota": "rendono lecito il fatto: non nasce l'obbligo di risarcire",
+            "figli": [
+              {
+                "testo": "Adempimento di un dovere",
+                "nota": "obbligo esercitato nei suoi limiti (art. 51 c.p.)"
+              },
+              {
+                "testo": "Esercizio di un diritto",
+                "nota": "nei limiti del diritto (art. 51 c.p.)"
+              },
+              {
+                "testo": "Consenso dell'avente diritto",
+                "nota": "vale solo per i diritti disponibili (art. 50 c.p.)"
+              },
+              {
+                "testo": "Legittima difesa",
+                "nota": "reazione necessaria e proporzionata a offesa ingiusta (2044)",
+                "concetto": "legittima-difesa-civile"
+              },
+              {
+                "testo": "Stato di necessità",
+                "nota": "pericolo attuale di danno grave alla persona: indennità (2045)"
+              },
+              {
+                "testo": "Risarcimento e indennità",
+                "nota": "illecito: tutto il danno; fatto lecito: indennità equitativa"
+              }
+            ]
           }
         ]
       },
@@ -3068,34 +3204,151 @@
         "testo": "Responsabilità speciali e prove liberatorie",
         "figli": [
           {
-            "testo": "Responsabilità dei preponenti",
-            "concetto": "responsabilita-dei-preponenti"
+            "testo": "Regimi speciali",
+            "nota": "il danneggiato prova sempre danno e nesso; cambia la prova della colpa",
+            "figli": [
+              {
+                "testo": "Responsabilità aggravata",
+                "nota": "colpa presunta: ci si libera provando la condotta dovuta"
+              },
+              {
+                "testo": "Responsabilità oggettiva",
+                "nota": "la colpa non conta: solo caso fortuito o nessuna prova",
+                "concetto": "responsabilita-oggettiva"
+              }
+            ]
           },
           {
-            "testo": "Attività pericolosa",
-            "concetto": "attivita-pericolosa"
+            "testo": "Responsabilità per fatto altrui",
+            "figli": [
+              {
+                "testo": "Sorvegliante dell'incapace",
+                "nota": "art. 2047: prova di non aver potuto impedire il fatto"
+              },
+              {
+                "testo": "Genitori, tutori e precettori",
+                "nota": "art. 2048: colpa presunta; risponde anche il minore capace"
+              },
+              {
+                "testo": "Padroni e committenti",
+                "nota": "art. 2049: illeciti dei preposti nelle incombenze; nessuna prova",
+                "concetto": "responsabilita-dei-preponenti"
+              }
+            ]
           },
           {
-            "testo": "Danno da cosa in custodia",
-            "concetto": "danno-da-cosa-in-custodia"
+            "testo": "Responsabilità per attività, cose, animali",
+            "figli": [
+              {
+                "testo": "Attività pericolosa",
+                "nota": "art. 2050: si prova di aver adottato tutte le misure idonee",
+                "concetto": "attivita-pericolosa"
+              },
+              {
+                "testo": "Danno da cosa in custodia",
+                "nota": "art. 2051: il custode si libera solo col caso fortuito",
+                "concetto": "danno-da-cosa-in-custodia"
+              },
+              {
+                "testo": "Danno da animali",
+                "nota": "art. 2052: anche se smarrito o fuggito; caso fortuito"
+              },
+              {
+                "testo": "Rovina di edificio",
+                "nota": "art. 2053: ci si libera provando che non dipende da manutenzione o costruzione"
+              }
+            ]
           },
           {
             "testo": "Responsabilità nella circolazione",
-            "concetto": "responsabilita-circolazione-veicoli"
+            "nota": "art. 2054: veicoli senza guida di rotaie",
+            "concetto": "responsabilita-circolazione-veicoli",
+            "figli": [
+              {
+                "testo": "Conducente",
+                "nota": "colpa presunta: deve provare di aver fatto tutto il possibile"
+              },
+              {
+                "testo": "Proprietario del veicolo",
+                "nota": "in solido, salvo circolazione contro la sua volontà"
+              },
+              {
+                "testo": "Scontro tra veicoli",
+                "nota": "si presume un pari concorso di colpa"
+              },
+              {
+                "testo": "Vizi del veicolo",
+                "nota": "di costruzione o manutenzione rispondono tutti"
+              }
+            ]
           },
           {
-            "testo": "Responsabilità oggettiva",
-            "concetto": "responsabilita-oggettiva"
-          },
-          {
-            "testo": "Produttore",
+            "testo": "Responsabilità del produttore",
+            "nota": "senza colpa; artt. 114–127 Codice del consumo",
             "concetto": "responsabilita-del-produttore",
-            "nota": "d.lgs. 211/2026 dal 9 dicembre 2026"
+            "figli": [
+              {
+                "testo": "Prova del danneggiato",
+                "nota": "danno, difetto e nesso; conta la sicurezza del prodotto"
+              },
+              {
+                "testo": "Danni risarcibili",
+                "nota": "morte, lesioni, cose d'uso privato oltre 387 euro"
+              },
+              {
+                "testo": "Termini",
+                "nota": "prescrizione in 3 anni; estinzione in 10 dalla messa in circolazione"
+              },
+              {
+                "testo": "Riforma 2026",
+                "nota": "d.lgs. 211/2026, prodotti dal 9 dicembre 2026: software, niente franchigia"
+              }
+            ]
+          },
+          {
+            "testo": "Contrattuale ed extracontrattuale",
+            "figli": [
+              {
+                "testo": "Responsabilità da inadempimento",
+                "nota": "il debitore prova la causa non imputabile (art. 1218)",
+                "concetto": "responsabilita-da-inadempimento"
+              },
+              {
+                "testo": "Danni imprevedibili",
+                "nota": "risarciti nell'illecito: l'art. 2056 non richiama il 1225"
+              },
+              {
+                "testo": "Prescrizione diversa",
+                "nota": "dieci anni contrattuale; cinque (due circolazione) per l'illecito"
+              },
+              {
+                "testo": "Mora automatica",
+                "nota": "nell'illecito dal giorno del fatto (art. 1219, n. 1)"
+              },
+              {
+                "testo": "Concorso delle responsabilità",
+                "nota": "si sceglie il regime più favorevole, senza doppio risarcimento"
+              }
+            ]
           },
           {
             "testo": "Responsabilità sanitaria",
+            "nota": "l. 24/2017 (Gelli-Bianco), art. 7",
             "concetto": "responsabilita-sanitaria",
-            "nota": "struttura 1218, medico 2043"
+            "figli": [
+              {
+                "testo": "Struttura sanitaria",
+                "nota": "contrattuale (artt. 1218 e 1228): prova la causa non imputabile"
+              },
+              {
+                "testo": "Medico",
+                "nota": "extracontrattuale (art. 2043), salvo contratto con il paziente"
+              },
+              {
+                "testo": "Contatto sociale",
+                "nota": "prima del 2017 era contrattuale anche il medico"
+              }
+            ]
           }
         ]
       },
@@ -3103,35 +3356,95 @@
         "testo": "Danni risarcibili, rimedi e prescrizione",
         "figli": [
           {
+            "testo": "Criteri di liquidazione",
+            "nota": "artt. 1223, 1226, 1227 richiamati dall'art. 2056",
+            "figli": [
+              {
+                "testo": "Debito di valore",
+                "nota": "calcolato al giorno della decisione, con rivalutazione e interessi",
+                "concetto": "debito-di-valore"
+              },
+              {
+                "testo": "Liquidazione equitativa",
+                "nota": "se il danno non si prova nel preciso ammontare (art. 1226)"
+              }
+            ]
+          },
+          {
             "testo": "Danno patrimoniale",
-            "concetto": "danno-patrimoniale"
+            "nota": "perdite economicamente valutabili",
+            "concetto": "danno-patrimoniale",
+            "figli": [
+              {
+                "testo": "Danno emergente",
+                "nota": "la perdita subita: spese mediche, valore dell'auto distrutta"
+              },
+              {
+                "testo": "Lucro cessante",
+                "nota": "i guadagni mancati, con equo apprezzamento (art. 2056)"
+              },
+              {
+                "testo": "Perdita di chance",
+                "nota": "possibilità seria di un risultato: risarcita in proporzione",
+                "concetto": "perdita-di-chance"
+              }
+            ]
           },
           {
             "testo": "Danno non patrimoniale",
-            "concetto": "danno-non-patrimoniale"
-          },
-          {
-            "testo": "Danno biologico",
-            "concetto": "danno-biologico"
-          },
-          {
-            "testo": "Reintegrazione in forma specifica",
-            "concetto": "reintegrazione-in-forma-specifica"
-          },
-          {
-            "testo": "Perdita di chance",
-            "concetto": "perdita-di-chance"
-          },
-          {
-            "testo": "Voci descrittive",
+            "nota": "art. 2059: casi di legge e lesione seria di diritti inviolabili",
+            "concetto": "danno-non-patrimoniale",
             "figli": [
               {
+                "testo": "Evoluzione giurisprudenziale",
+                "figli": [
+                  {
+                    "testo": "Cass. 8827 e 8828/2003",
+                    "nota": "lettura costituzionalmente orientata dell'art. 2059"
+                  },
+                  {
+                    "testo": "Corte cost. 233/2003",
+                    "nota": "conferma: non è limitato al danno da reato"
+                  },
+                  {
+                    "testo": "Cass. S.U. 26972/2008",
+                    "nota": "categoria unitaria; voci solo descrittive; niente meri fastidi"
+                  }
+                ]
+              },
+              {
+                "testo": "Danno biologico",
+                "nota": "lesione psicofisica accertata dal medico legale, indipendente dal reddito",
+                "concetto": "danno-biologico",
+                "figli": [
+                  {
+                    "testo": "Diritto alla salute",
+                    "nota": "il bene leso, tutelato dall'art. 32 Cost.",
+                    "concetto": "diritto-alla-salute"
+                  },
+                  {
+                    "testo": "Tabelle",
+                    "nota": "art. 139 cod. ass., tabella unica 2025, altrimenti Milano"
+                  },
+                  {
+                    "testo": "Personalizzazione",
+                    "nota": "aumento se si provano conseguenze particolari"
+                  }
+                ]
+              },
+              {
                 "testo": "Danno morale",
+                "nota": "la sofferenza interiore: voce descrittiva",
                 "concetto": "danno-morale"
               },
               {
                 "testo": "Danno esistenziale",
+                "nota": "peggioramento delle abitudini di vita; non autonomo",
                 "concetto": "danno-esistenziale"
+              },
+              {
+                "testo": "Danno alla vita di relazione",
+                "nota": "oggi conseguenza dinamico-relazionale del danno alla persona"
               }
             ]
           },
@@ -3140,11 +3453,76 @@
             "figli": [
               {
                 "testo": "Rapporto parentale (iure proprio)",
+                "nota": "danno proprio dei congiunti per la morte del familiare",
                 "concetto": "danno-da-perdita-del-rapporto-parentale"
               },
               {
+                "testo": "Danno biologico terminale",
+                "nota": "agli eredi, se tra lesione e morte passa un tempo apprezzabile"
+              },
+              {
+                "testo": "Danno morale catastrofale",
+                "nota": "agli eredi, se la vittima era cosciente"
+              },
+              {
                 "testo": "Danno tanatologico: escluso",
+                "nota": "morte immediata: niente agli eredi (Cass. S.U. 15350/2015)",
                 "concetto": "danno-tanatologico"
+              }
+            ]
+          },
+          {
+            "testo": "Forme del risarcimento",
+            "figli": [
+              {
+                "testo": "Per equivalente",
+                "nota": "la regola: una somma di denaro"
+              },
+              {
+                "testo": "Rendita vitalizia",
+                "nota": "per i danni permanenti alla persona (art. 2057)",
+                "concetto": "rendita-vitalizia"
+              },
+              {
+                "testo": "Reintegrazione in forma specifica",
+                "nota": "se possibile e non eccessivamente onerosa (art. 2058)",
+                "concetto": "reintegrazione-in-forma-specifica"
+              }
+            ]
+          },
+          {
+            "testo": "Concorso del danneggiato (art. 1227)",
+            "figli": [
+              {
+                "testo": "Concorso di colpa",
+                "nota": "riduce il risarcimento secondo la colpa della vittima",
+                "concetto": "concorso-di-colpa-del-creditore"
+              },
+              {
+                "testo": "Danni evitabili",
+                "nota": "non risarciti se evitabili con l'ordinaria diligenza"
+              }
+            ]
+          },
+          {
+            "testo": "Prescrizione (art. 2947)",
+            "figli": [
+              {
+                "testo": "Regola generale",
+                "nota": "cinque anni; per i lungolatenti da quando il danno è percepibile"
+              },
+              {
+                "testo": "Circolazione dei veicoli",
+                "nota": "due anni"
+              },
+              {
+                "testo": "Fatto che è anche reato",
+                "nota": "vale il termine penale, se più lungo"
+              },
+              {
+                "testo": "Interruzione della prescrizione",
+                "nota": "domanda giudiziale o messa in mora scritta (art. 2943)",
+                "concetto": "interruzione-della-prescrizione"
               }
             ]
           }

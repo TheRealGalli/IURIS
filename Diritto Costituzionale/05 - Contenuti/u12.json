@@ -607,247 +607,259 @@
   }
  ],
  "relazioni": [
-  {
-   "da": "indirizzo-politico",
-   "a": "rapporto-di-fiducia",
-   "tipo": "collegato",
-   "etichetta": "si fonda sul"
-  },
-  {
-   "da": "governo",
-   "a": "indirizzo-politico",
-   "tipo": "crea",
-   "etichetta": "determina con il Parlamento l'"
-  },
-  {
-   "da": "mozione-di-fiducia",
-   "a": "rapporto-di-fiducia",
-   "tipo": "crea",
-   "etichetta": "instaura il"
-  },
-  {
-   "da": "mozione-di-fiducia",
-   "a": "indirizzo-politico",
-   "tipo": "parte-di",
-   "etichetta": "apre la fase teleologica dell'"
-  },
-  {
-   "da": "governo-di-minoranza",
-   "a": "mozione-di-fiducia",
-   "tipo": "collegato",
-   "etichetta": "nasce dalla maggioranza semplice richiesta per la"
-  },
-  {
-   "da": "governo-di-minoranza",
-   "a": "rapporto-di-fiducia",
-   "tipo": "contrasta",
-   "etichetta": "mette in tensione il"
-  },
-  {
-   "da": "leggi-di-indirizzo-politico",
-   "a": "indirizzo-politico",
-   "tipo": "esempio-di",
-   "etichetta": "attuano l'"
-  },
-  {
-   "da": "legge-di-bilancio",
-   "a": "leggi-di-indirizzo-politico",
-   "tipo": "esempio-di",
-   "etichetta": "è la principale tra le"
-  },
-  {
-   "da": "legge-di-bilancio",
-   "a": "equilibrio-di-bilancio",
-   "tipo": "collegato",
-   "etichetta": "deve rispettare l'"
-  },
-  {
-   "da": "copertura-finanziaria",
-   "a": "equilibrio-di-bilancio",
-   "tipo": "collegato",
-   "etichetta": "completa l'"
-  },
-  {
-   "da": "esercizio-provvisorio",
-   "a": "legge-di-bilancio",
-   "tipo": "collegato",
-   "etichetta": "supplisce al ritardo della"
-  },
-  {
-   "da": "ufficio-parlamentare-di-bilancio",
-   "a": "equilibrio-di-bilancio",
-   "tipo": "collegato",
-   "etichetta": "vigila sull'"
-  },
-  {
-   "da": "ufficio-parlamentare-di-bilancio",
-   "a": "parlamento",
-   "tipo": "parte-di",
-   "etichetta": "opera presso il"
-  },
-  {
-   "da": "rendiconto-generale",
-   "a": "legge-di-bilancio",
-   "tipo": "collegato",
-   "etichetta": "verifica l'attuazione della"
-  },
-  {
-   "da": "corte-dei-conti",
-   "a": "rendiconto-generale",
-   "tipo": "interpreta",
-   "etichetta": "parifica il"
-  },
-  {
-   "da": "rinvio-presidenziale",
-   "a": "copertura-finanziaria",
-   "tipo": "collegato",
-   "etichetta": "è stato motivato spesso dalla mancata"
-  },
-  {
-   "da": "legge-di-autorizzazione-alla-ratifica",
-   "a": "leggi-di-indirizzo-politico",
-   "tipo": "esempio-di",
-   "etichetta": "è una delle"
-  },
-  {
-   "da": "presidente-della-repubblica",
-   "a": "legge-di-autorizzazione-alla-ratifica",
-   "tipo": "collegato",
-   "etichetta": "ratifica i trattati dopo la"
-  },
-  {
-   "da": "amnistia-e-indulto",
-   "a": "leggi-di-indirizzo-politico",
-   "tipo": "esempio-di",
-   "etichetta": "sono concessi con una delle"
-  },
-  {
-   "da": "amnistia-e-indulto",
-   "a": "grazia",
-   "tipo": "contrasta",
-   "etichetta": "si distinguono dalla"
-  },
-  {
-   "da": "stato-di-guerra",
-   "a": "indirizzo-politico",
-   "tipo": "esempio-di",
-   "etichetta": "è un atto di"
-  },
-  {
-   "da": "stato-di-guerra",
-   "a": "governo",
-   "tipo": "collegato",
-   "etichetta": "conferisce poteri al"
-  },
-  {
-   "da": "mozione-parlamentare",
-   "a": "risoluzione-parlamentare",
-   "tipo": "collegato",
-   "etichetta": "è direttiva parlamentare come la"
-  },
-  {
-   "da": "mozione-parlamentare",
-   "a": "rapporto-di-fiducia",
-   "tipo": "collegato",
-   "etichetta": "trae efficacia dal"
-  },
-  {
-   "da": "risoluzione-parlamentare",
-   "a": "commissioni-parlamentari",
-   "tipo": "collegato",
-   "etichetta": "può essere votata nelle"
-  },
-  {
-   "da": "interpellanza",
-   "a": "interrogazione-parlamentare",
-   "tipo": "contrasta",
-   "etichetta": "è più penetrante dell'"
-  },
-  {
-   "da": "interpellanza",
-   "a": "mozione-parlamentare",
-   "tipo": "evolve-in",
-   "etichetta": "può trasformarsi in"
-  },
-  {
-   "da": "interrogazione-parlamentare",
-   "a": "governo",
-   "tipo": "collegato",
-   "etichetta": "è rivolta al"
-  },
-  {
-   "da": "inchieste-parlamentari",
-   "a": "magistratura",
-   "tipo": "collegato",
-   "etichetta": "hanno i poteri della"
-  },
-  {
-   "da": "indagine-conoscitiva",
-   "a": "inchieste-parlamentari",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dalle"
-  },
-  {
-   "da": "indagine-conoscitiva",
-   "a": "commissioni-parlamentari",
-   "tipo": "parte-di",
-   "etichetta": "è svolta dalle"
-  },
-  {
-   "da": "mozione-di-sfiducia",
-   "a": "rapporto-di-fiducia",
-   "tipo": "supera",
-   "etichetta": "scioglie il"
-  },
-  {
-   "da": "mozione-di-sfiducia",
-   "a": "crisi-di-governo",
-   "tipo": "causa",
-   "etichetta": "apre la"
-  },
-  {
-   "da": "mozione-di-sfiducia",
-   "a": "mozione-di-fiducia",
-   "tipo": "contrasta",
-   "etichetta": "è il rovescio della"
-  },
-  {
-   "da": "questione-di-fiducia",
-   "a": "mozione-di-sfiducia",
-   "tipo": "contrasta",
-   "etichetta": "si distingue dalla"
-  },
-  {
-   "da": "questione-di-fiducia",
-   "a": "governo",
-   "tipo": "collegato",
-   "etichetta": "è posta dal"
-  },
-  {
-   "da": "inchieste-parlamentari",
-   "a": "indirizzo-politico",
-   "tipo": "collegato",
-   "etichetta": "servono al controllo sull'"
-  },
-  {
-   "da": "esercizio-provvisorio",
-   "a": "parlamento",
-   "tipo": "collegato",
-   "etichetta": "è concesso per legge dal"
-  },
-  {
-   "da": "copertura-finanziaria",
-   "a": "legge-di-bilancio",
-   "tipo": "collegato",
-   "etichetta": "vincola gli oneri della"
-  },
-  {
-   "da": "capacita-contributiva",
-   "a": "legge-di-bilancio",
-   "tipo": "collegato",
-   "etichetta": "fonda le entrate della"
-  }
- ],
+    {
+      "da": "indirizzo-politico",
+      "a": "rapporto-di-fiducia",
+      "tipo": "collegato",
+      "etichetta": "si fonda sul"
+    },
+    {
+      "da": "governo",
+      "a": "indirizzo-politico",
+      "tipo": "crea",
+      "etichetta": "determina con il Parlamento l'"
+    },
+    {
+      "da": "mozione-di-fiducia",
+      "a": "rapporto-di-fiducia",
+      "tipo": "crea",
+      "etichetta": "instaura il"
+    },
+    {
+      "da": "mozione-di-fiducia",
+      "a": "indirizzo-politico",
+      "tipo": "parte-di",
+      "etichetta": "rientra nella fase teleologica"
+    },
+    {
+      "da": "governo-di-minoranza",
+      "a": "mozione-di-fiducia",
+      "tipo": "collegato",
+      "etichetta": "è reso possibile dalla"
+    },
+    {
+      "da": "governo-di-minoranza",
+      "a": "rapporto-di-fiducia",
+      "tipo": "contrasta",
+      "etichetta": "mette in tensione il"
+    },
+    {
+      "da": "leggi-di-indirizzo-politico",
+      "a": "indirizzo-politico",
+      "tipo": "collegato",
+      "etichetta": "attuano l'"
+    },
+    {
+      "da": "legge-di-bilancio",
+      "a": "leggi-di-indirizzo-politico",
+      "tipo": "esempio-di",
+      "etichetta": "è tra le"
+    },
+    {
+      "da": "legge-di-bilancio",
+      "a": "equilibrio-di-bilancio",
+      "tipo": "collegato",
+      "etichetta": "deve rispettare l'"
+    },
+    {
+      "da": "copertura-finanziaria",
+      "a": "equilibrio-di-bilancio",
+      "tipo": "collegato",
+      "etichetta": "concorre all'"
+    },
+    {
+      "da": "esercizio-provvisorio",
+      "a": "legge-di-bilancio",
+      "tipo": "collegato",
+      "etichetta": "supplisce al ritardo della"
+    },
+    {
+      "da": "ufficio-parlamentare-di-bilancio",
+      "a": "equilibrio-di-bilancio",
+      "tipo": "collegato",
+      "etichetta": "vigila sull'"
+    },
+    {
+      "da": "ufficio-parlamentare-di-bilancio",
+      "a": "parlamento",
+      "tipo": "parte-di",
+      "etichetta": "opera presso il"
+    },
+    {
+      "da": "rendiconto-generale",
+      "a": "legge-di-bilancio",
+      "tipo": "testimonia",
+      "etichetta": "documenta l'attuazione della"
+    },
+    {
+      "da": "corte-dei-conti",
+      "a": "rendiconto-generale",
+      "tipo": "collegato",
+      "etichetta": "parifica il"
+    },
+    {
+      "da": "copertura-finanziaria",
+      "a": "rinvio-presidenziale",
+      "tipo": "causa",
+      "etichetta": "se manca, motiva spesso il"
+    },
+    {
+      "da": "legge-di-autorizzazione-alla-ratifica",
+      "a": "leggi-di-indirizzo-politico",
+      "tipo": "esempio-di",
+      "etichetta": "è una delle"
+    },
+    {
+      "da": "presidente-della-repubblica",
+      "a": "legge-di-autorizzazione-alla-ratifica",
+      "tipo": "collegato",
+      "etichetta": "ratifica i trattati dopo la"
+    },
+    {
+      "da": "ordine-di-esecuzione",
+      "a": "legge-di-autorizzazione-alla-ratifica",
+      "tipo": "collegato",
+      "etichetta": "è spesso inserito nella"
+    },
+    {
+      "da": "amnistia-e-indulto",
+      "a": "leggi-di-indirizzo-politico",
+      "tipo": "esempio-di",
+      "etichetta": "sono tra le"
+    },
+    {
+      "da": "amnistia-e-indulto",
+      "a": "grazia",
+      "tipo": "contrasta",
+      "etichetta": "si distinguono dalla"
+    },
+    {
+      "da": "stato-di-guerra",
+      "a": "indirizzo-politico",
+      "tipo": "esempio-di",
+      "etichetta": "è un atto di"
+    },
+    {
+      "da": "stato-di-guerra",
+      "a": "governo",
+      "tipo": "collegato",
+      "etichetta": "conferisce poteri al"
+    },
+    {
+      "da": "mozione-parlamentare",
+      "a": "risoluzione-parlamentare",
+      "tipo": "collegato",
+      "etichetta": "è direttiva parlamentare come la"
+    },
+    {
+      "da": "mozione-parlamentare",
+      "a": "rapporto-di-fiducia",
+      "tipo": "collegato",
+      "etichetta": "trae efficacia dal"
+    },
+    {
+      "da": "risoluzione-parlamentare",
+      "a": "commissioni-parlamentari",
+      "tipo": "collegato",
+      "etichetta": "può essere votata nelle"
+    },
+    {
+      "da": "interpellanza",
+      "a": "interrogazione-parlamentare",
+      "tipo": "contrasta",
+      "etichetta": "è più penetrante dell'"
+    },
+    {
+      "da": "interpellanza",
+      "a": "mozione-parlamentare",
+      "tipo": "evolve-in",
+      "etichetta": "può trasformarsi in"
+    },
+    {
+      "da": "interrogazione-parlamentare",
+      "a": "governo",
+      "tipo": "collegato",
+      "etichetta": "è rivolta al"
+    },
+    {
+      "da": "inchieste-parlamentari",
+      "a": "magistratura",
+      "tipo": "collegato",
+      "etichetta": "hanno poteri e limiti della"
+    },
+    {
+      "da": "inchieste-parlamentari",
+      "a": "indirizzo-politico",
+      "tipo": "collegato",
+      "etichetta": "servono al controllo sull'"
+    },
+    {
+      "da": "indagine-conoscitiva",
+      "a": "inchieste-parlamentari",
+      "tipo": "contrasta",
+      "etichetta": "non ha i poteri delle"
+    },
+    {
+      "da": "indagine-conoscitiva",
+      "a": "commissioni-parlamentari",
+      "tipo": "collegato",
+      "etichetta": "è disposta dalle"
+    },
+    {
+      "da": "mozione-di-sfiducia",
+      "a": "rapporto-di-fiducia",
+      "tipo": "supera",
+      "etichetta": "scioglie il"
+    },
+    {
+      "da": "mozione-di-sfiducia",
+      "a": "crisi-di-governo",
+      "tipo": "causa",
+      "etichetta": "apre la"
+    },
+    {
+      "da": "mozione-di-sfiducia",
+      "a": "mozione-di-fiducia",
+      "tipo": "contrasta",
+      "etichetta": "è il rovescio della"
+    },
+    {
+      "da": "sentenza-mancuso",
+      "a": "mozione-di-sfiducia",
+      "tipo": "interpreta",
+      "etichetta": "ammette contro un ministro la"
+    },
+    {
+      "da": "questione-di-fiducia",
+      "a": "mozione-di-sfiducia",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "governo",
+      "a": "questione-di-fiducia",
+      "tipo": "crea",
+      "etichetta": "pone la"
+    },
+    {
+      "da": "parlamento",
+      "a": "esercizio-provvisorio",
+      "tipo": "crea",
+      "etichetta": "concede per legge l'"
+    },
+    {
+      "da": "copertura-finanziaria",
+      "a": "legge-di-bilancio",
+      "tipo": "collegato",
+      "etichetta": "vincola gli oneri della"
+    },
+    {
+      "da": "capacita-contributiva",
+      "a": "legge-di-bilancio",
+      "tipo": "collegato",
+      "etichetta": "fonda le entrate della"
+    }
+  ],
  "eventi": [
   {
    "id": "ev-governo-andreotti-iii",
@@ -944,132 +956,437 @@
   }
  ],
  "mappa": {
-  "testo": "Indirizzo politico delle Camere",
-  "concetto": "indirizzo-politico",
-  "figli": [
-   {
-    "testo": "Nozione",
+    "testo": "Indirizzo politico delle Camere",
     "figli": [
-     {
-      "testo": "Attività, non quarta funzione"
-     },
-     {
-      "testo": "Tre fasi",
-      "nota": "teleologica, strumentale, effettuale"
-     },
-     {
-      "testo": "Parlamento e Governo",
-      "concetto": "rapporto-di-fiducia"
-     }
+      {
+        "testo": "Indirizzo politico",
+        "nota": "Impulso unitario e coordinamento: attività di fatto, non quarta funzione",
+        "concetto": "indirizzo-politico",
+        "figli": [
+          {
+            "testo": "Tre fasi",
+            "figli": [
+              {
+                "testo": "Fase teleologica",
+                "nota": "Definizione dei fini: programma, mozione di fiducia"
+              },
+              {
+                "testo": "Fase strumentale",
+                "nota": "Predisposizione dei mezzi: legge di bilancio"
+              },
+              {
+                "testo": "Fase effettuale",
+                "nota": "Atti che realizzano i fini: leggi, atti di governo"
+              }
+            ]
+          },
+          {
+            "testo": "Nozione unitaria",
+            "nota": "Nessun indirizzo di maggioranza contrario alla Costituzione"
+          },
+          {
+            "testo": "Chi lo determina",
+            "figli": [
+              {
+                "testo": "Parlamento e Governo",
+                "nota": "In stretta connessione dal momento della fiducia"
+              },
+              {
+                "testo": "Non Presidente e Corte",
+                "nota": "Hanno forza politica, ma non svolgono indirizzo"
+              },
+              {
+                "testo": "Partiti politici",
+                "nota": "Il programma nasce dagli accordi di maggioranza; premono anche i sindacati",
+                "concetto": "partiti-politici"
+              }
+            ]
+          },
+          {
+            "testo": "Natura normativa",
+            "nota": "Tesi preferibile, se l'indirizzo ha mezzi, garanzie e sanzioni"
+          }
+        ]
+      },
+      {
+        "testo": "Rapporto di fiducia",
+        "nota": "Il Governo deve avere la fiducia di entrambe le Camere",
+        "concetto": "rapporto-di-fiducia",
+        "figli": [
+          {
+            "testo": "Forma di governo parlamentare",
+            "nota": "Senza la fiducia di una Camera il Governo deve dimettersi",
+            "concetto": "governo-parlamentare"
+          },
+          {
+            "testo": "Mozione di fiducia",
+            "nota": "Entro 10 giorni dal giuramento (art. 94); basta la maggioranza dei presenti",
+            "concetto": "mozione-di-fiducia",
+            "figli": [
+              {
+                "testo": "Motivata",
+                "nota": "In prassi solo per relationem: prassi criticata"
+              },
+              {
+                "testo": "Votata per appello nominale",
+                "nota": "Ogni parlamentare se ne assume la responsabilità"
+              },
+              {
+                "testo": "Governi di minoranza",
+                "nota": "Retti da appoggio esterno o astensioni",
+                "concetto": "governo-di-minoranza",
+                "figli": [
+                  {
+                    "testo": "III governo Andreotti (1976)",
+                    "nota": "Retto dalle astensioni della maggioranza dei parlamentari"
+                  },
+                  {
+                    "testo": "Correttezza dubbia",
+                    "nota": "Solo per necessità; se manca l'accordo, scioglimento"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Mozione di sfiducia",
+            "nota": "Basta una sola Camera: obbligo giuridico di dimettersi",
+            "concetto": "mozione-di-sfiducia",
+            "figli": [
+              {
+                "testo": "Requisiti (art. 94)",
+                "nota": "Motivata, appello nominale, firmata da 1/10, discussa dopo 3 giorni"
+              },
+              {
+                "testo": "Crisi di governo",
+                "nota": "Si apre con le dimissioni; altrimenti il Presidente revoca il Governo",
+                "concetto": "crisi-di-governo"
+              },
+              {
+                "testo": "Voto contrario su una proposta",
+                "nota": "Non obbliga il Governo a dimettersi"
+              },
+              {
+                "testo": "Caso Mancuso: sfiducia al ministro",
+                "nota": "Sent. 7/1996: ammessa contro il singolo ministro (art. 95)",
+                "concetto": "sentenza-mancuso"
+              }
+            ]
+          },
+          {
+            "testo": "Questione di fiducia",
+            "nota": "Posta dal Governo su un atto essenziale: se perde, si dimette",
+            "concetto": "questione-di-fiducia",
+            "figli": [
+              {
+                "testo": "Contro i franchi tiratori",
+                "nota": "Ricompatta una maggioranza incerta"
+              },
+              {
+                "testo": "Contro l'ostruzionismo",
+                "nota": "Fa decadere gli emendamenti (fiducia tecnica)",
+                "concetto": "ostruzionismo"
+              },
+              {
+                "testo": "Limiti",
+                "nota": "Non sul funzionamento interno né sui voti segreti o per alzata di mano"
+              },
+              {
+                "testo": "Strumento eccezionale",
+                "nota": "L'uso frequente altera i rapporti maggioranza-Governo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Leggi di indirizzo politico",
+        "nota": "Il Parlamento partecipa direttamente alla scelta di fini e mezzi",
+        "concetto": "leggi-di-indirizzo-politico",
+        "figli": [
+          {
+            "testo": "Legge di bilancio",
+            "nota": "Ripartisce le risorse e autorizza a riscuotere e spendere",
+            "concetto": "legge-di-bilancio",
+            "figli": [
+              {
+                "testo": "Nuovo art. 81 (l. cost. 1/2012)",
+                "nota": "Riscritto dopo il Fiscal Compact",
+                "figli": [
+                  {
+                    "testo": "Equilibrio di bilancio",
+                    "nota": "Entrate e spese secondo il ciclo; debito solo per ciclo o eventi eccezionali",
+                    "concetto": "equilibrio-di-bilancio"
+                  },
+                  {
+                    "testo": "Copertura finanziaria",
+                    "nota": "Ogni legge con nuovi oneri indica i mezzi",
+                    "concetto": "copertura-finanziaria"
+                  },
+                  {
+                    "testo": "Esercizio provvisorio",
+                    "nota": "Solo per legge, al massimo 4 mesi, a dodicesimi",
+                    "concetto": "esercizio-provvisorio"
+                  },
+                  {
+                    "testo": "Legge n. 243/2012",
+                    "nota": "A maggioranza assoluta: contenuto del bilancio e criteri dell'equilibrio"
+                  },
+                  {
+                    "testo": "Ufficio parlamentare di bilancio",
+                    "nota": "Organismo indipendente (2012) che valuta la finanza pubblica",
+                    "concetto": "ufficio-parlamentare-di-bilancio"
+                  }
+                ]
+              },
+              {
+                "testo": "Ciclo di bilancio",
+                "nota": "Dal 2016 una sola legge in due sezioni; competenza e cassa"
+              },
+              {
+                "testo": "Programmazione oggi",
+                "nota": "DFP in primavera, DPFP in autunno; disegno di legge entro il 20 ottobre"
+              },
+              {
+                "testo": "Contenuto ormai sostanziale",
+                "nota": "Dal 2012 può stabilire nuovi tributi e nuove spese"
+              },
+              {
+                "testo": "Controllo sul bilancio",
+                "figli": [
+                  {
+                    "testo": "Rendiconto generale",
+                    "nota": "Presentato entro giugno e approvato con legge",
+                    "concetto": "rendiconto-generale"
+                  },
+                  {
+                    "testo": "Corte dei conti",
+                    "nota": "Parifica il rendiconto e svolge il controllo di gestione (art. 100)",
+                    "concetto": "corte-dei-conti"
+                  }
+                ]
+              },
+              {
+                "testo": "Principi tributari",
+                "figli": [
+                  {
+                    "testo": "Capacità contributiva",
+                    "nota": "Art. 53: il prelievo colpisce una forza economica effettiva",
+                    "concetto": "capacita-contributiva"
+                  },
+                  {
+                    "testo": "Progressività",
+                    "nota": "Riguarda il sistema tributario, non ogni imposta",
+                    "concetto": "progressivita-tributaria"
+                  },
+                  {
+                    "testo": "Riserva di legge (art. 23)",
+                    "nota": "Relativa: la legge fissa gli elementi essenziali",
+                    "concetto": "riserva-di-legge"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Programmi economici",
+            "nota": "Direttive allo sviluppo; manca una legge organica di programmazione",
+            "figli": [
+              {
+                "testo": "Piani settoriali",
+                "nota": "Sanitario, energetico, agricolo"
+              },
+              {
+                "testo": "Politica monetaria alla BCE",
+                "nota": "Dopo Maastricht e l'euro; prima la Banca d'Italia",
+                "concetto": "banca-centrale-europea"
+              }
+            ]
+          },
+          {
+            "testo": "Autorizzazione alla ratifica",
+            "nota": "Art. 80: trattati politici, arbitrati, territorio, oneri, leggi",
+            "concetto": "legge-di-autorizzazione-alla-ratifica",
+            "figli": [
+              {
+                "testo": "Fasi del trattato",
+                "nota": "Negoziazione, firma, ratifica del Presidente, scambio o deposito"
+              },
+              {
+                "testo": "Ordine di esecuzione",
+                "nota": "Di solito inserito nella stessa legge di autorizzazione",
+                "concetto": "ordine-di-esecuzione"
+              }
+            ]
+          },
+          {
+            "testo": "Amnistia e indulto",
+            "nota": "Legge a 2/3 dei componenti in ogni articolo (art. 79, dal 1992)",
+            "concetto": "amnistia-e-indulto",
+            "figli": [
+              {
+                "testo": "Amnistia",
+                "nota": "Estingue il reato"
+              },
+              {
+                "testo": "Indulto",
+                "nota": "Condona o commuta la pena, senza cancellare il reato"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Stato di guerra",
+        "nota": "Le Camere lo deliberano (art. 78), il Presidente lo dichiara (art. 87)",
+        "concetto": "stato-di-guerra",
+        "figli": [
+          {
+            "testo": "Solo guerra difensiva",
+            "nota": "L'art. 11 ripudia la guerra come strumento di offesa"
+          },
+          {
+            "testo": "Tesi di Elia",
+            "nota": "Basta un atto bicamerale non legislativo"
+          },
+          {
+            "testo": "Tesi di Biscaretti e Lavagna",
+            "nota": "Serve la legge: dà al Governo poteri che limitano i diritti"
+          }
+        ]
+      },
+      {
+        "testo": "Direttive parlamentari",
+        "nota": "Atti di una sola Camera, efficaci grazie al rapporto fiduciario",
+        "figli": [
+          {
+            "testo": "Mozione",
+            "nota": "Promuove una deliberazione; alla Camera un capogruppo o 10 deputati",
+            "concetto": "mozione-parlamentare"
+          },
+          {
+            "testo": "Risoluzione",
+            "nota": "Orientamenti su temi specifici, anche in commissione",
+            "concetto": "risoluzione-parlamentare"
+          }
+        ]
+      },
+      {
+        "testo": "Controllo e informazione",
+        "nota": "Verificano che il Governo segua l'indirizzo concordato",
+        "figli": [
+          {
+            "testo": "Interrogazione",
+            "nota": "Domanda su un fatto; l'interrogante si dice soddisfatto o no",
+            "concetto": "interrogazione-parlamentare"
+          },
+          {
+            "testo": "Interpellanza",
+            "nota": "Motivi e intendimenti del Governo; alla Camera può diventare mozione",
+            "concetto": "interpellanza"
+          },
+          {
+            "testo": "Question time",
+            "nota": "Risposta immediata: una domanda, 1 minuto, 3 per la risposta"
+          },
+          {
+            "testo": "Inchieste parlamentari",
+            "nota": "Art. 82: poteri e limiti dell'autorità giudiziaria",
+            "concetto": "inchieste-parlamentari",
+            "figli": [
+              {
+                "testo": "Inchiesta politica",
+                "nota": "Accerta situazioni e responsabilità: strumento di controllo"
+              },
+              {
+                "testo": "Inchiesta legislativa",
+                "nota": "Raccoglie dati per legiferare meglio"
+              },
+              {
+                "testo": "Segreto di Stato",
+                "nota": "La legge istitutiva può renderlo non opponibile (caso Moro)",
+                "concetto": "segreto-di-stato"
+              },
+              {
+                "testo": "Limite: decide la maggioranza",
+                "nota": "Sarebbe auspicabile l'iniziativa della minoranza"
+              }
+            ]
+          },
+          {
+            "testo": "Indagini conoscitive",
+            "nota": "Delle commissioni permanenti, senza poteri giudiziari",
+            "concetto": "indagine-conoscitiva"
+          },
+          {
+            "testo": "Commissioni di vigilanza",
+            "nota": "Natura controversa: talora includono estranei al Parlamento",
+            "concetto": "commissione-di-vigilanza-rai"
+          }
+        ]
+      },
+      {
+        "testo": "Altre funzioni delle Camere",
+        "figli": [
+          {
+            "testo": "Funzione elettorale",
+            "figli": [
+              {
+                "testo": "Elezione del Presidente della Repubblica",
+                "nota": "In seduta comune, con i delegati regionali",
+                "concetto": "elezione-del-presidente-della-repubblica"
+              },
+              {
+                "testo": "Un terzo del CSM",
+                "nota": "Oltre a cinque giudici costituzionali",
+                "concetto": "csm"
+              },
+              {
+                "testo": "Giudici aggregati",
+                "nota": "45 cittadini eletti, tra cui si sorteggiano i 16",
+                "concetto": "giudici-aggregati"
+              }
+            ]
+          },
+          {
+            "testo": "Funzione materialmente giurisdizionale",
+            "figli": [
+              {
+                "testo": "Verifica delle elezioni",
+                "nota": "Sulle elezioni contestate",
+                "concetto": "verifica-dei-poteri"
+              },
+              {
+                "testo": "Messa in stato d'accusa",
+                "nota": "Istruttoria contro il Presidente della Repubblica (art. 90)",
+                "concetto": "accusa-presidente-repubblica"
+              }
+            ]
+          },
+          {
+            "testo": "Funzioni verso il Presidente",
+            "figli": [
+              {
+                "testo": "Messaggi presidenziali",
+                "nota": "Ricevuti dalle Camere separatamente",
+                "concetto": "messaggi-presidenziali"
+              },
+              {
+                "testo": "Giuramento del Presidente",
+                "nota": "Prestato davanti alle Camere riunite",
+                "concetto": "giuramento-cariche-pubbliche"
+              },
+              {
+                "testo": "Supplenza presidenziale",
+                "nota": "Le Camere accerterebbero l'impedimento temporaneo (art. 86)",
+                "concetto": "supplenza-presidenziale"
+              }
+            ]
+          }
+        ]
+      }
     ]
-   },
-   {
-    "testo": "Fiducia",
-    "concetto": "mozione-di-fiducia",
-    "figli": [
-     {
-      "testo": "Entro 10 giorni",
-      "nota": "art. 94"
-     },
-     {
-      "testo": "Motivata, appello nominale"
-     },
-     {
-      "testo": "Governi di minoranza",
-      "concetto": "governo-di-minoranza"
-     }
-    ]
-   },
-   {
-    "testo": "Leggi di indirizzo",
-    "concetto": "leggi-di-indirizzo-politico",
-    "figli": [
-     {
-      "testo": "Bilancio",
-      "concetto": "legge-di-bilancio",
-      "figli": [
-       {
-        "testo": "Equilibrio",
-        "concetto": "equilibrio-di-bilancio"
-       },
-       {
-        "testo": "Copertura",
-        "concetto": "copertura-finanziaria"
-       },
-       {
-        "testo": "Esercizio provvisorio",
-        "concetto": "esercizio-provvisorio"
-       },
-       {
-        "testo": "Rendiconto",
-        "concetto": "rendiconto-generale"
-       }
-      ]
-     },
-     {
-      "testo": "Ratifica dei trattati",
-      "concetto": "legge-di-autorizzazione-alla-ratifica",
-      "nota": "art. 80"
-     },
-     {
-      "testo": "Amnistia e indulto",
-      "concetto": "amnistia-e-indulto",
-      "nota": "2/3"
-     }
-    ]
-   },
-   {
-    "testo": "Stato di guerra",
-    "concetto": "stato-di-guerra",
-    "nota": "artt. 78, 87, 11"
-   },
-   {
-    "testo": "Direttive e controllo",
-    "figli": [
-     {
-      "testo": "Mozione",
-      "concetto": "mozione-parlamentare"
-     },
-     {
-      "testo": "Risoluzione",
-      "concetto": "risoluzione-parlamentare"
-     },
-     {
-      "testo": "Interrogazione",
-      "concetto": "interrogazione-parlamentare"
-     },
-     {
-      "testo": "Interpellanza",
-      "concetto": "interpellanza"
-     },
-     {
-      "testo": "Inchiesta",
-      "concetto": "inchieste-parlamentari",
-      "nota": "art. 82"
-     },
-     {
-      "testo": "Indagine conoscitiva",
-      "concetto": "indagine-conoscitiva"
-     }
-    ]
-   },
-   {
-    "testo": "Fine del rapporto",
-    "figli": [
-     {
-      "testo": "Sfiducia",
-      "concetto": "mozione-di-sfiducia",
-      "nota": "1/10, 3 giorni"
-     },
-     {
-      "testo": "Questione di fiducia",
-      "concetto": "questione-di-fiducia",
-      "nota": "posta dal Governo"
-     }
-    ]
-   }
-  ]
- },
+  },
  "domande": [
   {
    "id": "u12-q001",

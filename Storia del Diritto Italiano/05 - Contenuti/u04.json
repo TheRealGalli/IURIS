@@ -1077,133 +1077,133 @@
       "da": "vassallaggio",
       "a": "feudo",
       "tipo": "parte-di",
-      "etichetta": "è elemento del"
+      "etichetta": "è l'elemento personale del"
     },
     {
       "da": "beneficio",
       "a": "feudo",
       "tipo": "parte-di",
-      "etichetta": "è elemento del"
+      "etichetta": "è l'elemento reale del"
     },
     {
       "da": "milites-limitanei",
       "a": "beneficio",
       "tipo": "influenza",
-      "etichetta": "anticipano"
+      "etichetta": "anticipano con le loro terre il"
     },
     {
       "da": "omaggio",
       "a": "vassallaggio",
       "tipo": "crea",
-      "etichetta": "costituisce"
+      "etichetta": "costituisce il"
     },
     {
       "da": "carlo-martello",
       "a": "vassallo",
       "tipo": "crea",
-      "etichetta": "si circonda di"
+      "etichetta": "si circonda di cavalieri, i"
     },
     {
-      "da": "battaglia-di-poitiers",
-      "a": "carlo-martello",
+      "da": "carlo-martello",
+      "a": "battaglia-di-poitiers",
       "tipo": "collegato",
-      "etichetta": "vittoria di"
+      "etichetta": "vince nel 732 la"
     },
     {
-      "da": "miles",
-      "a": "vassallo",
-      "tipo": "collegato",
-      "etichetta": "requisito del"
+      "da": "vassallo",
+      "a": "miles",
+      "tipo": "esempio-di",
+      "etichetta": "deve essere un"
     },
     {
       "da": "fidelitas",
       "a": "auxilium-et-consilium",
       "tipo": "causa",
-      "etichetta": "genera"
+      "etichetta": "genera gli obblighi di"
     },
     {
       "da": "fellonia",
       "a": "fidelitas",
       "tipo": "contrasta",
-      "etichetta": "viola"
+      "etichetta": "tradisce la"
     },
     {
       "da": "immunita-feudale",
       "a": "bannum",
       "tipo": "causa",
-      "etichetta": "porta al"
+      "etichetta": "dà al vasso il"
     },
     {
-      "da": "immunita-feudale",
-      "a": "feudo",
-      "tipo": "collegato",
-      "etichetta": "conseguenza del"
+      "da": "feudo",
+      "a": "immunita-feudale",
+      "tipo": "causa",
+      "etichetta": "ha come conseguenza l'"
     },
     {
       "da": "incastellamento",
       "a": "immunita-feudale",
-      "tipo": "collegato",
-      "etichetta": "esteso con l'"
+      "tipo": "causa",
+      "etichetta": "estende ai potenti l'"
     },
     {
       "da": "curtis",
       "a": "signoria-fondiaria",
-      "tipo": "causa",
-      "etichetta": "fonda la"
+      "tipo": "evolve-in",
+      "etichetta": "dà origine alla"
     },
     {
       "da": "signoria-fondiaria",
       "a": "signoria-territoriale",
       "tipo": "evolve-in",
-      "etichetta": "si allarga in"
+      "etichetta": "si allarga nella"
     },
     {
       "da": "matilde-di-canossa",
       "a": "signoria-territoriale",
       "tipo": "esempio-di",
-      "etichetta": "guida una"
+      "etichetta": "è a capo di una"
     },
     {
-      "da": "dominio-diviso",
-      "a": "dominio-utile",
+      "da": "dominio-utile",
+      "a": "dominio-diviso",
       "tipo": "parte-di",
-      "etichetta": "comprende"
+      "etichetta": "è la parte del vassallo nel"
     },
     {
-      "da": "dominio-diviso",
-      "a": "dominio-eminente",
+      "da": "dominio-eminente",
+      "a": "dominio-diviso",
       "tipo": "parte-di",
-      "etichetta": "comprende"
+      "etichetta": "è la parte del signore nel"
     },
     {
       "da": "robert-joseph-pothier",
       "a": "dominio-utile",
       "tipo": "interpreta",
-      "etichetta": "vede proprietà nel"
+      "etichetta": "vede la vera proprietà nel"
     },
     {
       "da": "codice-napoleone",
       "a": "dominio-diviso",
       "tipo": "supera",
-      "etichetta": "abolisce il"
+      "etichetta": "chiude con la proprietà piena il"
     },
     {
       "da": "carlo-il-calvo",
       "a": "capitolare-di-quierzy",
       "tipo": "crea",
-      "etichetta": "emana"
+      "etichetta": "emana nell'877 il"
     },
     {
       "da": "corrado-ii-il-salico",
       "a": "edictum-de-beneficiis",
       "tipo": "crea",
-      "etichetta": "emana"
+      "etichetta": "emana nel 1037 l'"
     },
     {
       "da": "capitolare-di-quierzy",
       "a": "edictum-de-beneficiis",
       "tipo": "evolve-in",
-      "etichetta": "esteso dall'"
+      "etichetta": "è esteso ai feudi minori dall'"
     },
     {
       "da": "edictum-de-beneficiis",
@@ -1215,37 +1215,37 @@
       "da": "feudo",
       "a": "contratto-feudale",
       "tipo": "evolve-in",
-      "etichetta": "diventa"
+      "etichetta": "diventa un"
     },
     {
       "da": "oberto-dell-orto",
       "a": "libri-feudorum",
       "tipo": "crea",
-      "etichetta": "origina i"
+      "etichetta": "con le lettere al figlio avvia i"
     },
     {
       "da": "libri-feudorum",
       "a": "consuetudine",
       "tipo": "testimonia",
-      "etichetta": "raccolgono la"
+      "etichetta": "mettono per iscritto la"
     },
     {
-      "da": "successione-feudale",
-      "a": "fedecommesso",
-      "tipo": "causa",
-      "etichetta": "ricorre al"
-    },
-    {
-      "da": "piramide-feudale",
-      "a": "valvassori",
+      "da": "fedecommesso",
+      "a": "successione-feudale",
       "tipo": "collegato",
-      "etichetta": "include"
+      "etichetta": "tiene unito il patrimonio nella"
+    },
+    {
+      "da": "valvassori",
+      "a": "piramide-feudale",
+      "tipo": "parte-di",
+      "etichetta": "sono un gradino della"
     },
     {
       "da": "subinfeudazione",
       "a": "piramide-feudale",
       "tipo": "causa",
-      "etichetta": "allunga la"
+      "etichetta": "moltiplica i gradi della"
     },
     {
       "da": "ottone-i",
@@ -1257,7 +1257,7 @@
       "da": "ottone-i",
       "a": "vescovi-conti",
       "tipo": "crea",
-      "etichetta": "istituisce i"
+      "etichetta": "affida poteri pubblici ai"
     },
     {
       "da": "vescovi-conti",
@@ -1269,19 +1269,19 @@
       "da": "abbazia-di-cluny",
       "a": "riforma-gregoriana",
       "tipo": "influenza",
-      "etichetta": "ispira la"
+      "etichetta": "è un centro decisivo della"
     },
     {
       "da": "niccolo-ii",
       "a": "riforma-gregoriana",
       "tipo": "parte-di",
-      "etichetta": "avvia la"
+      "etichetta": "è una tappa della"
     },
     {
       "da": "gregorio-vii",
       "a": "dictatus-papae",
       "tipo": "crea",
-      "etichetta": "redige il"
+      "etichetta": "afferma le sue tesi nel"
     },
     {
       "da": "dictatus-papae",
@@ -1299,13 +1299,13 @@
       "da": "gregorio-vii",
       "a": "enrico-iv",
       "tipo": "contrasta",
-      "etichetta": "scomunica"
+      "etichetta": "scomunica e depone"
     },
     {
       "da": "lotta-per-le-investiture",
       "a": "vescovi-conti",
       "tipo": "contrasta",
-      "etichetta": "mette in crisi i"
+      "etichetta": "toglie senso alla politica dei"
     },
     {
       "da": "concordato-di-worms",
@@ -1323,48 +1323,36 @@
       "da": "advocatus",
       "a": "miles",
       "tipo": "collegato",
-      "etichetta": "sostituisce il"
+      "etichetta": "presta il servizio al posto del"
     },
     {
       "da": "feudo-ligio",
       "a": "fellonia",
       "tipo": "contrasta",
-      "etichetta": "previene la"
-    },
-    {
-      "da": "sacro-romano-impero",
-      "a": "carlo-magno",
-      "tipo": "collegato",
-      "etichetta": "fondato da"
+      "etichetta": "serve a prevenire la"
     },
     {
       "da": "renovatio-imperii",
       "a": "sacro-romano-impero",
-      "tipo": "evolve-in",
-      "etichetta": "rinnova il"
+      "tipo": "crea",
+      "etichetta": "rilancia nel 962 il"
     },
     {
       "da": "consuetudine",
       "a": "feudo",
-      "tipo": "collegato",
-      "etichetta": "regola il"
-    },
-    {
-      "da": "territorialita-del-diritto",
-      "a": "consuetudine",
-      "tipo": "contrasta",
-      "etichetta": "supera il diritto per popoli e la"
+      "tipo": "crea",
+      "etichetta": "detta le regole del"
     },
     {
       "da": "beneficio",
       "a": "dominio-utile",
       "tipo": "evolve-in",
-      "etichetta": "è poi descritto come"
+      "etichetta": "è poi inquadrato come"
     },
     {
       "da": "vassallo",
       "a": "fidelitas",
-      "tipo": "collegato",
+      "tipo": "crea",
       "etichetta": "giura la"
     },
     {
@@ -1377,202 +1365,163 @@
       "da": "signoria-fondiaria",
       "a": "bannum",
       "tipo": "collegato",
-      "etichetta": "esercita poteri simili al"
+      "etichetta": "ha poteri di comando come il"
     },
     {
       "da": "oberto-dell-orto",
       "a": "dominio-utile",
       "tipo": "influenza",
-      "etichetta": "propone l'actio utilis per il"
+      "etichetta": "anticipa con l'actio utilis il"
     },
     {
-      "da": "fedecommesso",
-      "a": "dominio-diviso",
-      "tipo": "collegato",
-      "etichetta": "criticato insieme al"
-    },
-    {
-      "da": "contratto-feudale",
-      "a": "libri-feudorum",
+      "da": "libri-feudorum",
+      "a": "contratto-feudale",
       "tipo": "testimonia",
-      "etichetta": "è raccolto nei"
+      "etichetta": "raccolgono le regole del"
     },
     {
       "da": "vescovi-conti",
       "a": "sacro-romano-impero",
       "tipo": "parte-di",
-      "etichetta": "sostengono il"
+      "etichetta": "governano le città per il"
     },
     {
       "da": "niccolo-ii",
       "a": "gregorio-vii",
       "tipo": "influenza",
-      "etichetta": "prepara"
+      "etichetta": "prepara la strada a"
     },
     {
       "da": "matilde-di-canossa",
       "a": "gregorio-vii",
       "tipo": "collegato",
-      "etichetta": "alleata di"
+      "etichetta": "è alleata di"
     },
     {
       "da": "enrico-iv",
       "a": "lotta-per-le-investiture",
       "tipo": "parte-di",
-      "etichetta": "protagonista della"
+      "etichetta": "è protagonista della"
     },
     {
       "da": "doppia-investitura",
       "a": "vescovi-conti",
       "tipo": "supera",
-      "etichetta": "separa poteri e cariche dei"
+      "etichetta": "separa i due poteri dei"
     },
     {
       "da": "valvassori",
       "a": "subinfeudazione",
       "tipo": "collegato",
-      "etichetta": "ricevono feudi per"
+      "etichetta": "ricevono i loro feudi per"
     },
     {
       "da": "feudo-ligio",
       "a": "feudo",
       "tipo": "esempio-di",
-      "etichetta": "tipo di"
+      "etichetta": "è un tipo di"
     },
     {
       "da": "advocatus",
       "a": "feudo",
-      "tipo": "parte-di",
-      "etichetta": "rende possibile il"
+      "tipo": "collegato",
+      "etichetta": "permette a chierici e donne il"
     },
     {
       "da": "carlo-magno",
       "a": "sacro-romano-impero",
       "tipo": "crea",
-      "etichetta": "fonda il"
-    },
-    {
-      "da": "incastellamento",
-      "a": "signoria-territoriale",
-      "tipo": "causa",
-      "etichetta": "favorisce la"
+      "etichetta": "fonda nell'800 il"
     },
     {
       "da": "capitolare-di-quierzy",
       "a": "consuetudine",
-      "tipo": "causa",
-      "etichetta": "esteso dalla"
+      "tipo": "collegato",
+      "etichetta": "è esteso ai feudi maggiori dalla"
     },
     {
       "da": "riforma-gregoriana",
       "a": "ierocrazia",
-      "tipo": "collegato"
-    },
-    {
-      "da": "miles",
-      "a": "battaglia-di-poitiers",
-      "tipo": "collegato"
+      "tipo": "causa",
+      "etichetta": "porta alla"
     },
     {
       "da": "dominio-eminente",
       "a": "dominio-utile",
-      "tipo": "collegato"
+      "tipo": "contrasta",
+      "etichetta": "spetta al signore, non come il"
     },
     {
       "da": "vassallaggio",
       "a": "beneficio",
-      "tipo": "collegato"
+      "tipo": "contrasta",
+      "etichetta": "è personale; reale è il"
     },
     {
       "da": "enrico-iv",
       "a": "matilde-di-canossa",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "ottiene il perdono presso"
     },
     {
       "da": "vassallo",
       "a": "battaglia-di-poitiers",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "cavaliere, ferma gli Arabi nella"
     },
     {
-      "da": "curtis",
-      "a": "signoria-territoriale",
-      "tipo": "collegato"
-    },
-    {
-      "da": "miles",
-      "a": "carlo-martello",
-      "tipo": "collegato"
-    },
-    {
-      "da": "lotta-per-le-investiture",
-      "a": "gregorio-vii",
-      "tipo": "collegato"
-    },
-    {
-      "da": "incastellamento",
-      "a": "curtis",
-      "tipo": "collegato"
-    },
-    {
-      "da": "capitolare-di-quierzy",
-      "a": "corrado-ii-il-salico",
-      "tipo": "collegato"
-    },
-    {
-      "da": "carlo-il-calvo",
-      "a": "edictum-de-beneficiis",
-      "tipo": "collegato"
+      "da": "gregorio-vii",
+      "a": "lotta-per-le-investiture",
+      "tipo": "parte-di",
+      "etichetta": "rivendica alla Chiesa, nella"
     },
     {
       "da": "abbazia-di-cluny",
-      "a": "niccolo-ii",
-      "tipo": "collegato"
-    },
-    {
-      "da": "abbazia-di-cluny",
-      "a": "gregorio-vii",
-      "tipo": "collegato"
-    },
-    {
-      "da": "simonia",
-      "a": "abbazia-di-cluny",
-      "tipo": "collegato"
+      "a": "simonia",
+      "tipo": "contrasta",
+      "etichetta": "denuncia la corruzione, anche la"
     },
     {
       "da": "successione-feudale",
       "a": "feudo",
-      "tipo": "collegato"
+      "tipo": "parte-di",
+      "etichetta": "regola la trasmissione del"
     },
     {
-      "da": "auxilium-et-consilium",
-      "a": "fellonia",
-      "tipo": "collegato"
-    },
-    {
-      "da": "lotta-per-le-investiture",
-      "a": "matilde-di-canossa",
-      "tipo": "collegato"
-    },
-    {
-      "da": "miles",
-      "a": "valvassori",
-      "tipo": "collegato"
+      "da": "valvassori",
+      "a": "miles",
+      "tipo": "esempio-di",
+      "etichetta": "sono un grado dei"
     },
     {
       "da": "doppia-investitura",
       "a": "lotta-per-le-investiture",
-      "tipo": "collegato"
+      "tipo": "supera",
+      "etichetta": "risolve la"
     },
     {
       "da": "robert-joseph-pothier",
       "a": "codice-napoleone",
       "tipo": "influenza",
-      "etichetta": "ispira"
+      "etichetta": "ispira il"
     },
     {
       "da": "omaggio",
       "a": "vassallo",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "lega al signore il"
+    },
+    {
+      "da": "gregorio-vii",
+      "a": "riforma-gregoriana",
+      "tipo": "parte-di",
+      "etichetta": "fa prevalere i riformatori della"
+    },
+    {
+      "da": "decretali-pseudo-isidoriane",
+      "a": "riforma-gregoriana",
+      "tipo": "influenza",
+      "etichetta": "sono usate come arma dalla"
     }
   ],
   "eventi": [
@@ -3179,72 +3128,396 @@
   ],
   "mappa": {
     "testo": "Rapporti personali e feudali",
-    "concetto": "feudo",
     "figli": [
       {
-        "testo": "Origini",
+        "testo": "Le origini del feudo",
         "figli": [
           {
-            "testo": "Protezione e benefici tardoimperiali",
-            "concetto": "milites-limitanei"
+            "testo": "Legami personali nell'impero carolingio",
+            "nota": "accanto ai funzionari: corrodono le strutture pubbliche",
+            "figli": [
+              {
+                "testo": "Sacro Romano Impero",
+                "nota": "l'imperatore ha bisogno della consacrazione del papa",
+                "concetto": "sacro-romano-impero"
+              },
+              {
+                "testo": "Carlo Magno",
+                "nota": "incoronato da Leone III nell'800",
+                "concetto": "carlo-magno"
+              }
+            ]
           },
           {
-            "testo": "Vassi e cerimonia",
-            "nota": "in ginocchio, mani giunte, spada",
-            "concetto": "omaggio"
+            "testo": "Premesse tardoimperiali",
+            "figli": [
+              {
+                "testo": "Protezione del potente",
+                "nota": "il debole cede i beni e li riottiene in concessione"
+              },
+              {
+                "testo": "Milites limitanei",
+                "nota": "terre di confine da coltivare e difendere: già benefici",
+                "concetto": "milites-limitanei"
+              },
+              {
+                "testo": "Reddito ai ministri del culto",
+                "nota": "dato dalla Chiesa perché si dedichino al culto"
+              }
+            ]
           },
           {
-            "testo": "Poitiers 732",
-            "concetto": "battaglia-di-poitiers"
+            "testo": "Le invasioni",
+            "figli": [
+              {
+                "testo": "Guerrieri mantenuti dalla popolazione",
+                "nota": "in cambio di ordine pubblico"
+              },
+              {
+                "testo": "Seguito di compagni",
+                "nota": "fedeli al capo fino alla morte"
+              }
+            ]
+          },
+          {
+            "testo": "I vassi",
+            "figli": [
+              {
+                "testo": "Vassallo (vasso)",
+                "nota": "compagno del re o di un potente per gli incarichi delicati",
+                "concetto": "vassallo"
+              },
+              {
+                "testo": "Miles",
+                "nota": "guerriero a cavallo: requisito del vasso",
+                "concetto": "miles"
+              },
+              {
+                "testo": "Carlo Martello",
+                "nota": "VIII sec. d.C.: vassi compensati con terre",
+                "concetto": "carlo-martello"
+              },
+              {
+                "testo": "Battaglia di Poitiers (732)",
+                "nota": "i cavalieri vassi fermano gli Arabi",
+                "concetto": "battaglia-di-poitiers"
+              }
+            ]
+          },
+          {
+            "testo": "Omaggio e raccomandazione",
+            "nota": "VIII–IX sec. d.C.; poi con atti scritti",
+            "concetto": "omaggio",
+            "figli": [
+              {
+                "testo": "Raccomandazione",
+                "nota": "il vasso in ginocchio, disarmato, a mani giunte"
+              },
+              {
+                "testo": "Protezione",
+                "nota": "il signore chiude le mani del vasso fra le sue"
+              },
+              {
+                "testo": "Investitura",
+                "nota": "spada sul capo e concessione del beneficio"
+              },
+              {
+                "testo": "Chiusura",
+                "nota": "il vasso si rialza: bacio o abbraccio"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Elementi e poteri",
+        "testo": "Il feudo",
+        "nota": "vassallaggio + beneficio: bisogno militare, creazione dei Franchi",
+        "concetto": "feudo",
         "figli": [
           {
-            "testo": "Vassallaggio",
-            "nota": "vincolo personale",
-            "concetto": "vassallaggio"
+            "testo": "Gli elementi",
+            "figli": [
+              {
+                "testo": "Vassallaggio",
+                "nota": "elemento personale: vincolo di un uomo verso un altro",
+                "concetto": "vassallaggio"
+              },
+              {
+                "testo": "Beneficio",
+                "nota": "elemento reale: terre o beni in godimento",
+                "concetto": "beneficio"
+              }
+            ]
           },
           {
-            "testo": "Beneficio",
-            "nota": "concessione di terre",
-            "concetto": "beneficio"
+            "testo": "Istituto di consuetudine",
+            "nota": "regole che cambiano lentamente: il feudo si trasforma",
+            "concetto": "consuetudine"
           },
           {
-            "testo": "Immunità negativa → positiva",
-            "nota": "potere di banno",
-            "concetto": "immunita-feudale"
+            "testo": "La parola feudum",
+            "nota": "compare nel IX sec. d.C.; dura fino alla Rivoluzione francese"
           },
           {
-            "testo": "Dominio diviso",
-            "nota": "eminente al signore, utile al vassallo",
-            "concetto": "dominio-diviso"
+            "testo": "Fedeltà e obblighi reciproci",
+            "figli": [
+              {
+                "testo": "Fidelitas",
+                "nota": "giurata con l'omaggio: impegna l'onore",
+                "concetto": "fidelitas"
+              },
+              {
+                "testo": "Auxilium et consilium",
+                "nota": "obblighi di fare: servizio a cavallo e pareri",
+                "concetto": "auxilium-et-consilium"
+              },
+              {
+                "testo": "Fellonia",
+                "nota": "il tradimento: viola gli obblighi di non fare",
+                "concetto": "fellonia"
+              },
+              {
+                "testo": "Protezione e mantenimento",
+                "nota": "dovuti dal signore: presto soprattutto la terra"
+              }
+            ]
+          },
+          {
+            "testo": "Diritto reale su cosa altrui",
+            "nota": "simile all'usufrutto, ma con poteri pubblici"
           }
         ]
       },
       {
-        "testo": "Trasformazioni",
+        "testo": "I poteri signorili",
         "figli": [
           {
-            "testo": "Quierzy 877",
-            "nota": "feudi maggiori ereditari",
-            "concetto": "capitolare-di-quierzy"
+            "testo": "Immunità feudale",
+            "nota": "esenzione da introitus, exactio, districtio; conseguenza del feudo",
+            "concetto": "immunita-feudale",
+            "figli": [
+              {
+                "testo": "Immunità negativa",
+                "nota": "nessuno può entrare nelle terre del vasso"
+              },
+              {
+                "testo": "Immunità positiva",
+                "nota": "il vasso esercita lui stesso ogni potere"
+              },
+              {
+                "testo": "Bannum",
+                "nota": "potere di comando, ora del vasso",
+                "concetto": "bannum"
+              }
+            ]
           },
           {
-            "testo": "Corrado II 1037",
-            "nota": "anche i minori",
-            "concetto": "edictum-de-beneficiis"
+            "testo": "Incastellamento",
+            "nota": "potenti che si impongono da sé con i castelli",
+            "concetto": "incastellamento"
           },
+          {
+            "testo": "Curtis",
+            "nota": "pars dominica e massaricium",
+            "concetto": "curtis"
+          },
+          {
+            "testo": "Signoria fondiaria",
+            "nota": "nata dalla curtis: iurisdictio e districtio sui residenti",
+            "concetto": "signoria-fondiaria"
+          },
+          {
+            "testo": "Signoria territoriale",
+            "nota": "protegge anche i signori minori (Canossa, Nonantola)",
+            "concetto": "signoria-territoriale"
+          }
+        ]
+      },
+      {
+        "testo": "Dominio diviso",
+        "nota": "la scienza bassomedievale scompone il dominium romano",
+        "concetto": "dominio-diviso",
+        "figli": [
+          {
+            "testo": "Dominio eminente (diretto)",
+            "nota": "al signore: superiorità, omaggi e riconoscimenti",
+            "concetto": "dominio-eminente"
+          },
+          {
+            "testo": "Dominio utile",
+            "nota": "al vassallo: godimento e sfruttamento del bene",
+            "concetto": "dominio-utile"
+          },
+          {
+            "testo": "Pillio da Medicina",
+            "nota": "a lui si attribuisce l'idea",
+            "concetto": "pillio-da-medicina"
+          },
+          {
+            "testo": "Actio utilis per il vassallo",
+            "nota": "proposta prima da Oberto dell'Orto"
+          },
+          {
+            "testo": "Robert-Joseph Pothier",
+            "nota": "XVIII sec. d.C.: vera proprietà è solo il dominio utile",
+            "concetto": "robert-joseph-pothier"
+          },
+          {
+            "testo": "Code civil (1804)",
+            "nota": "proprietà piena: riunisce godere e disporre",
+            "concetto": "codice-napoleone"
+          }
+        ]
+      },
+      {
+        "testo": "Verso l'ereditarietà",
+        "nota": "il feudo diventa patrimonio: la terra prevale sul vincolo",
+        "figli": [
+          {
+            "testo": "Capitolare di Quierzy (877)",
+            "nota": "beneficio al figlio del vasso morto in guerra",
+            "concetto": "capitolare-di-quierzy",
+            "figli": [
+              {
+                "testo": "Carlo il Calvo",
+                "nota": "lo emana",
+                "concetto": "carlo-il-calvo"
+              },
+              {
+                "testo": "Feudi maggiori ereditari",
+                "nota": "la prassi lo estende a tutti i feudi maggiori"
+              }
+            ]
+          },
+          {
+            "testo": "Edictum de beneficiis (1037)",
+            "nota": "ereditari e irrevocabili anche i feudi minori",
+            "concetto": "edictum-de-beneficiis",
+            "figli": [
+              {
+                "testo": "Corrado II il Salico",
+                "nota": "imperatore che lo emana",
+                "concetto": "corrado-ii-il-salico"
+              },
+              {
+                "testo": "Perdita solo per colpa grave",
+                "nota": "giudicata dalla curia"
+              }
+            ]
+          },
+          {
+            "testo": "Successione nel feudo",
+            "concetto": "successione-feudale",
+            "figli": [
+              {
+                "testo": "More Francorum",
+                "nota": "tutto al primogenito"
+              },
+              {
+                "testo": "More Langobardorum",
+                "nota": "divisione fra i figli maschi"
+              },
+              {
+                "testo": "Fedecommesso",
+                "nota": "la nobiltà tiene unito il patrimonio",
+                "concetto": "fedecommesso"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Contratto e ordinamento feudale",
+        "figli": [
           {
             "testo": "Contratto feudale",
-            "nota": "Libri feudorum",
-            "concetto": "contratto-feudale"
+            "nota": "dal piano fiduciario a quello patrimoniale e giuridico",
+            "concetto": "contratto-feudale",
+            "figli": [
+              {
+                "testo": "Ausilio e consiglio",
+                "nota": "obblighi del vassallo"
+              },
+              {
+                "testo": "Perdita solo dopo sentenza della curia"
+              },
+              {
+                "testo": "Alienazione",
+                "nota": "con investitura e somma di ricognizione, se ammessa"
+              },
+              {
+                "testo": "Forma scritta",
+                "nota": "dal X sec. d.C."
+              }
+            ]
           },
           {
-            "testo": "Feudo ligio",
-            "concetto": "feudo-ligio"
+            "testo": "Libri feudorum",
+            "nota": "consuetudini feudali, inserite nel Corpus iuris civilis",
+            "concetto": "libri-feudorum",
+            "figli": [
+              {
+                "testo": "Oberto dell'Orto",
+                "nota": "le sue lettere al figlio ne sono l'origine",
+                "concetto": "oberto-dell-orto"
+              },
+              {
+                "testo": "44 tipi di feudo",
+                "nota": "presupposto: il servizio militare"
+              }
+            ]
+          },
+          {
+            "testo": "La società intorno al Mille",
+            "nota": "comandano di fatto i milites",
+            "figli": [
+              {
+                "testo": "Principes e seniores",
+                "nota": "vertice; poi capitani, valvassori, signorotti"
+              },
+              {
+                "testo": "Valvassori e valvassini",
+                "nota": "vassalli di grado inferiore",
+                "concetto": "valvassori"
+              },
+              {
+                "testo": "Subinfeudazione",
+                "nota": "i rapporti si polverizzano, il sistema si paralizza",
+                "concetto": "subinfeudazione"
+              },
+              {
+                "testo": "Piramide feudale",
+                "nota": "immagine troppo rigida: era una rete di rapporti",
+                "concetto": "piramide-feudale"
+              }
+            ]
+          },
+          {
+            "testo": "Varianti del feudo",
+            "figli": [
+              {
+                "testo": "Advocatus",
+                "nota": "serve al posto di ecclesiastici e donne",
+                "concetto": "advocatus"
+              },
+              {
+                "testo": "Feudo ligio",
+                "nota": "fedeltà esclusiva a un solo signore",
+                "concetto": "feudo-ligio"
+              },
+              {
+                "testo": "Italia settentrionale",
+                "nota": "divisibile fra i figli; alienabile senza figli"
+              },
+              {
+                "testo": "Oltralpe e Sud normanno",
+                "nota": "indivisibile, al solo primogenito maschio"
+              }
+            ]
+          },
+          {
+            "testo": "Conti e marchesi autonomi",
+            "nota": "il feudo doveva rafforzare il centro"
           }
         ]
       },
@@ -3252,24 +3525,160 @@
         "testo": "Impero e Chiesa",
         "figli": [
           {
-            "testo": "Vescovi-conti",
-            "nota": "Ottone I, 962",
-            "concetto": "vescovi-conti"
+            "testo": "Crisi dell'impero carolingio",
+            "nota": "regno come patrimonio (Verdun, 843); signorie autonome"
+          },
+          {
+            "testo": "Ottone I (962)",
+            "nota": "dinastia di Sassonia; incoronato da Giovanni XII",
+            "concetto": "ottone-i",
+            "figli": [
+              {
+                "testo": "Renovatio imperii",
+                "nota": "il rilancio dell'impero",
+                "concetto": "renovatio-imperii"
+              },
+              {
+                "testo": "Vescovi-conti",
+                "nota": "poteri pubblici ai vescovi nelle città",
+                "concetto": "vescovi-conti",
+                "figli": [
+                  {
+                    "testo": "Niente eredi",
+                    "nota": "l'imperatore influisce sul successore"
+                  },
+                  {
+                    "testo": "Scelta di uomini fedeli"
+                  },
+                  {
+                    "testo": "Prestigio religioso",
+                    "nota": "rafforza l'autorità politica"
+                  }
+                ]
+              },
+              {
+                "testo": "Simonia",
+                "nota": "compravendita delle cariche; con il concubinato dei chierici",
+                "concetto": "simonia"
+              }
+            ]
           },
           {
             "testo": "Riforma gregoriana",
-            "nota": "Niccolò II 1059, Dictatus 1075",
-            "concetto": "riforma-gregoriana"
+            "nota": "dalla libertà alla supremazia della Chiesa",
+            "concetto": "riforma-gregoriana",
+            "figli": [
+              {
+                "testo": "Abbazia di Cluny",
+                "nota": "Chiesa libera dal potere laico",
+                "concetto": "abbazia-di-cluny"
+              },
+              {
+                "testo": "Niccolò II (1059)",
+                "nota": "papa eletto dai soli cardinali",
+                "concetto": "niccolo-ii"
+              },
+              {
+                "testo": "Gregorio VII (1073–1085)",
+                "nota": "fa prevalere i riformatori",
+                "concetto": "gregorio-vii",
+                "figli": [
+                  {
+                    "testo": "Dictatus papae (1075)",
+                    "nota": "primato, nomina dei vescovi, giudizio sui laici",
+                    "concetto": "dictatus-papae"
+                  },
+                  {
+                    "testo": "Nomina dei vescovi alla sola Chiesa",
+                    "nota": "la politica dei vescovi-conti perde senso"
+                  }
+                ]
+              },
+              {
+                "testo": "Ierocrazia",
+                "nota": "preminenza politica della Chiesa sull'impero",
+                "concetto": "ierocrazia"
+              },
+              {
+                "testo": "Decretali pseudo-isidoriane",
+                "nota": "raccolte canoniche usate nello scontro, con Burcardo e Ivo",
+                "concetto": "decretali-pseudo-isidoriane"
+              }
+            ]
           },
           {
             "testo": "Lotta per le investiture",
-            "nota": "Canossa 1077",
-            "concetto": "lotta-per-le-investiture"
+            "nota": "chi nomina vescovi e abati? oltre mezzo secolo",
+            "concetto": "lotta-per-le-investiture",
+            "figli": [
+              {
+                "testo": "Enrico IV",
+                "nota": "1076: scomunicato e deposto da Gregorio VII",
+                "concetto": "enrico-iv"
+              },
+              {
+                "testo": "Canossa (1077)",
+                "nota": "presso Matilde Enrico ottiene il perdono",
+                "concetto": "matilde-di-canossa"
+              },
+              {
+                "testo": "Roma presa (1084)",
+                "nota": "Enrico insedia un antipapa, Gregorio fugge"
+              },
+              {
+                "testo": "Due partiti",
+                "nota": "feudalità filopapale e filoimperiale"
+              }
+            ]
           },
           {
-            "testo": "Worms 1122",
-            "nota": "doppia investitura",
-            "concetto": "concordato-di-worms"
+            "testo": "Concordato di Worms (1122)",
+            "nota": "Enrico V e Callisto II: vince la Chiesa",
+            "concetto": "concordato-di-worms",
+            "figli": [
+              {
+                "testo": "Doppia investitura",
+                "concetto": "doppia-investitura",
+                "figli": [
+                  {
+                    "testo": "Spirituale",
+                    "nota": "alla Chiesa, con elezione canonica: anello e pastorale"
+                  },
+                  {
+                    "testo": "Temporale",
+                    "nota": "all'imperatore: beni e poteri feudali"
+                  }
+                ]
+              },
+              {
+                "testo": "Aree d'influenza",
+                "nota": "Germania imperiale, Italia pontificia"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il nuovo millennio",
+        "nota": "rinascita demografica, agricola, commerciale e cittadina",
+        "figli": [
+          {
+            "testo": "Università (studium)",
+            "nota": "nascono dal giurista: liti decise con norme, non con la forza",
+            "concetto": "studium"
+          },
+          {
+            "testo": "I Comuni",
+            "concetto": "comune-medievale"
+          },
+          {
+            "testo": "Territorialità del diritto",
+            "nota": "al posto della personalità; esigenza di certezza",
+            "concetto": "territorialita-del-diritto"
+          },
+          {
+            "testo": "Ritorno del diritto scritto",
+            "nota": "premessa della rinascita giuridica bolognese"
           }
         ]
       }

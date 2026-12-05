@@ -428,62 +428,62 @@
     {
       "da": "promessa-di-pagamento",
       "a": "promessa-unilaterale",
-      "tipo": "collegato",
-      "etichetta": "Effetti probatori tipizzati"
+      "tipo": "esempio-di",
+      "etichetta": "è un caso tipico di"
     },
     {
       "da": "promessa-al-pubblico",
       "a": "promessa-unilaterale",
       "tipo": "esempio-di",
-      "etichetta": "Vincolo dalla pubblicità"
+      "etichetta": "è un caso tipico di"
     },
     {
       "da": "cambiale",
       "a": "titolo-di-credito",
       "tipo": "esempio-di",
-      "etichetta": "Titolo formale all’ordine"
+      "etichetta": "è un"
     },
     {
       "da": "accettazione-cambiaria",
       "a": "cambiale",
-      "tipo": "collegato",
-      "etichetta": "Obbligo del trattario"
+      "tipo": "parte-di",
+      "etichetta": "obbliga il trattario della"
     },
     {
       "da": "girata-cambiaria",
       "a": "cambiale",
-      "tipo": "collegato",
-      "etichetta": "Circolazione e garanzia"
+      "tipo": "parte-di",
+      "etichetta": "trasferisce la"
     },
     {
       "da": "avallo",
       "a": "fideiussione",
       "tipo": "contrasta",
-      "etichetta": "Autonomia cartolare o accessorietà"
+      "etichetta": "è autonomo, a differenza della"
     },
     {
       "da": "assegno-bancario",
       "a": "assegno-circolare",
       "tipo": "contrasta",
-      "etichetta": "Ordine o promessa bancaria"
+      "etichetta": "è un ordine, a differenza dell'"
     },
     {
       "da": "non-trasferibilita-assegno",
       "a": "assegno-bancario",
-      "tipo": "collegato",
-      "etichetta": "Limite alla circolazione"
+      "tipo": "parte-di",
+      "etichetta": "limita la circolazione dell'"
     },
     {
       "da": "pagamento-dell-indebito",
       "a": "arricchimento-senza-causa",
-      "tipo": "collegato",
-      "etichetta": "Rimedio specifico e residuale"
+      "tipo": "contrasta",
+      "etichetta": "se esperibile, esclude l'"
     },
     {
       "da": "sussidiarieta-arricchimento",
       "a": "arricchimento-senza-causa",
       "tipo": "parte-di",
-      "etichetta": "Limite di proponibilità"
+      "etichetta": "è un limite all'azione di"
     },
     {
       "da": "promessa-di-pagamento",
@@ -508,6 +508,60 @@
       "a": "possesso-vale-titolo",
       "tipo": "collegato",
       "etichetta": "circola con una tutela simile al"
+    },
+    {
+      "da": "cambiale",
+      "a": "assegno-bancario",
+      "tipo": "influenza",
+      "etichetta": "con la tratta fa da modello all'"
+    },
+    {
+      "da": "cambiale",
+      "a": "assegno-circolare",
+      "tipo": "influenza",
+      "etichetta": "col pagherò fa da modello all'"
+    },
+    {
+      "da": "centrale-allarme-interbancaria",
+      "a": "assegno-bancario",
+      "tipo": "collegato",
+      "etichetta": "registra gli abusi dell'"
+    },
+    {
+      "da": "avallo",
+      "a": "cambiale",
+      "tipo": "parte-di",
+      "etichetta": "garantisce un obbligato della"
+    },
+    {
+      "da": "gestione-di-affari-altrui",
+      "a": "mandato",
+      "tipo": "collegato",
+      "etichetta": "dà al gestore gli obblighi del"
+    },
+    {
+      "da": "ratifica",
+      "a": "gestione-di-affari-altrui",
+      "tipo": "collegato",
+      "etichetta": "dà effetti di mandato alla"
+    },
+    {
+      "da": "obbligazione-naturale",
+      "a": "pagamento-dell-indebito",
+      "tipo": "contrasta",
+      "etichetta": "esclude la ripetizione dell'"
+    },
+    {
+      "da": "titolo-di-credito",
+      "a": "legittimazione",
+      "tipo": "crea",
+      "etichetta": "attribuisce al possessore la"
+    },
+    {
+      "da": "assegno-bancario",
+      "a": "titolo-di-credito",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
     }
   ],
   "eventi": [
@@ -2394,19 +2448,151 @@
         "figli": [
           {
             "testo": "Promessa unilaterale",
-            "concetto": "promessa-unilaterale"
-          },
-          {
-            "testo": "Promessa di pagamento e ricognizione",
-            "concetto": "promessa-di-pagamento"
-          },
-          {
-            "testo": "Promessa al pubblico",
-            "concetto": "promessa-al-pubblico"
+            "nota": "obbliga solo nei casi previsti dalla legge: tipicità (art. 1987)",
+            "concetto": "promessa-unilaterale",
+            "figli": [
+              {
+                "testo": "Promessa di pagamento e ricognizione",
+                "nota": "«pagherò» e «riconosco di dovere» (art. 1988)",
+                "concetto": "promessa-di-pagamento",
+                "figli": [
+                  {
+                    "testo": "Onere della prova",
+                    "nota": "invertito: il rapporto fondamentale si presume fino a prova contraria",
+                    "concetto": "onere-della-prova"
+                  },
+                  {
+                    "testo": "Astrazione processuale",
+                    "nota": "il debito non nasce dalla dichiarazione: si può provare che non c'è"
+                  },
+                  {
+                    "testo": "Dichiarazione titolata",
+                    "nota": "indica la causa: si discute proprio quel rapporto"
+                  },
+                  {
+                    "testo": "Dichiarazione astratta",
+                    "nota": "senza causa: il debitore deve escludere ogni fonte del debito"
+                  }
+                ]
+              },
+              {
+                "testo": "Promessa al pubblico",
+                "nota": "a chi è in una situazione o compie un'azione (art. 1989)",
+                "concetto": "promessa-al-pubblico",
+                "figli": [
+                  {
+                    "testo": "Vincolo dalla pubblicità",
+                    "nota": "senza accettazione; senza termine cessa dopo un anno"
+                  },
+                  {
+                    "testo": "Revoca",
+                    "nota": "solo per giusta causa, con la stessa pubblicità (art. 1990)"
+                  },
+                  {
+                    "testo": "Offerta al pubblico",
+                    "nota": "da non confondere: è una proposta di contratto"
+                  }
+                ]
+              }
+            ]
           },
           {
             "testo": "Titolo di credito",
-            "concetto": "titolo-di-credito"
+            "nota": "documento necessario per esercitare il diritto: incorporazione",
+            "concetto": "titolo-di-credito",
+            "figli": [
+              {
+                "testo": "Legittimazione",
+                "nota": "chi possiede il titolo nelle forme di legge ha diritto alla prestazione",
+                "concetto": "legittimazione"
+              },
+              {
+                "testo": "Non sono titoli di credito",
+                "nota": "il diritto non è incorporato (art. 2002)",
+                "figli": [
+                  {
+                    "testo": "Documenti di legittimazione",
+                    "nota": "individuano l'avente diritto: lo scontrino del guardaroba"
+                  },
+                  {
+                    "testo": "Titoli impropri",
+                    "nota": "trasferiscono il diritto senza cessione: il biglietto di viaggio"
+                  }
+                ]
+              },
+              {
+                "testo": "Legge di circolazione",
+                "figli": [
+                  {
+                    "testo": "Titoli al portatore",
+                    "nota": "si trasferiscono con la consegna (art. 2003)"
+                  },
+                  {
+                    "testo": "Titoli all'ordine",
+                    "nota": "consegna e girata; legittimato con serie continua di girate (2008)"
+                  },
+                  {
+                    "testo": "Titoli nominativi",
+                    "nota": "annotazione sul titolo e nel registro dell'emittente (2021–2023)"
+                  }
+                ]
+              },
+              {
+                "testo": "Contenuto del titolo",
+                "figli": [
+                  {
+                    "testo": "Titoli di credito in senso stretto",
+                    "nota": "danno diritto a somme di denaro"
+                  },
+                  {
+                    "testo": "Titoli rappresentativi",
+                    "nota": "di merci: fede di deposito, polizza di carico"
+                  },
+                  {
+                    "testo": "Titoli di partecipazione",
+                    "nota": "azioni: anche dividendi e voto"
+                  }
+                ]
+              },
+              {
+                "testo": "Caratteri",
+                "figli": [
+                  {
+                    "testo": "Letteralità",
+                    "nota": "contenuto e misura del diritto sono quelli scritti"
+                  },
+                  {
+                    "testo": "Autonomia",
+                    "nota": "l'acquirente in buona fede non subisce i vizi precedenti (1994)"
+                  },
+                  {
+                    "testo": "Titoli causali e astratti",
+                    "nota": "menzionano o no il rapporto da cui derivano"
+                  }
+                ]
+              },
+              {
+                "testo": "Eccezioni (art. 1993)",
+                "figli": [
+                  {
+                    "testo": "Eccezioni reali",
+                    "nota": "contro ogni possessore: forma, testo, falsità della firma, incapacità"
+                  },
+                  {
+                    "testo": "Eccezioni personali",
+                    "nota": "solo verso la controparte o chi ha agito a danno del debitore"
+                  }
+                ]
+              },
+              {
+                "testo": "Dematerializzazione",
+                "nota": "titoli di massa come registrazioni contabili (artt. 83-bis ss. TUF)"
+              },
+              {
+                "testo": "Ammortamento",
+                "nota": "titoli all'ordine e nominativi perduti; mai per quelli al portatore"
+              }
+            ]
           }
         ]
       },
@@ -2415,61 +2601,341 @@
         "figli": [
           {
             "testo": "Cambiale",
-            "concetto": "cambiale"
+            "nota": "titolo all'ordine, formale e astratto (r.d. 1669/1933)",
+            "concetto": "cambiale",
+            "figli": [
+              {
+                "testo": "Tratta",
+                "nota": "il traente ordina al trattario di pagare al prenditore"
+              },
+              {
+                "testo": "Pagherò (vaglia cambiario)",
+                "nota": "l'emittente promette di pagare egli stesso al prenditore"
+              },
+              {
+                "testo": "Cambiali speciali",
+                "nota": "ipotecaria (l'ipoteca segue il titolo) e agraria"
+              },
+              {
+                "testo": "Astrattezza",
+                "nota": "verso i terzi il rapporto sottostante non conta; valida la cambiale di favore"
+              },
+              {
+                "testo": "Efficacia esecutiva",
+                "nota": "la cambiale è titolo esecutivo, se in regola col bollo (art. 63)",
+                "concetto": "processo-esecutivo"
+              },
+              {
+                "testo": "Requisiti essenziali",
+                "nota": "denominazione, ordine o promessa incondizionati, somma, nomi, data, firma"
+              },
+              {
+                "testo": "Scadenza",
+                "nota": "a vista, a giorno fisso, a certo tempo data o vista; se manca a vista"
+              },
+              {
+                "testo": "Cambiale in bianco",
+                "nota": "si completa secondo il patto di riempimento entro 3 anni (art. 14)"
+              }
+            ]
+          },
+          {
+            "testo": "Chi può firmare",
+            "figli": [
+              {
+                "testo": "Capacità di agire",
+                "nota": "necessaria; anche l'emancipato autorizzato all'impresa",
+                "concetto": "capacita-di-agire"
+              },
+              {
+                "testo": "Firma senza poteri",
+                "nota": "non vincola il rappresentato; chi firma resta obbligato (art. 8)",
+                "concetto": "rappresentanza-senza-potere"
+              }
+            ]
           },
           {
             "testo": "Accettazione cambiaria",
-            "concetto": "accettazione-cambiaria"
+            "nota": "solo accettando il trattario diventa debitore cambiario",
+            "concetto": "accettazione-cambiaria",
+            "figli": [
+              {
+                "testo": "Rapporto di provvista",
+                "nota": "fra traente e trattario: giustifica l'ordine di pagare"
+              },
+              {
+                "testo": "Forma dell'accettazione",
+                "nota": "«accettato», «visto» o sola firma; niente condizioni, anche parziale"
+              },
+              {
+                "testo": "Rifiuto dell'accettazione",
+                "nota": "il portatore agisce subito in regresso"
+              },
+              {
+                "testo": "Accettazione per intervento",
+                "nota": "di un terzo, eventualmente indicato al bisogno"
+              }
+            ]
           },
           {
             "testo": "Girata cambiaria",
-            "concetto": "girata-cambiaria"
+            "nota": "ordine scritto sul titolo di pagare al giratario",
+            "concetto": "girata-cambiaria",
+            "figli": [
+              {
+                "testo": "Girata piena",
+                "nota": "«per me pagate al signor X»"
+              },
+              {
+                "testo": "Girata in bianco",
+                "nota": "sola firma: si riempie, si rigira o si consegna il titolo"
+              },
+              {
+                "testo": "Girata per procura",
+                "nota": "per l'incasso: il giratario può solo riscuotere"
+              },
+              {
+                "testo": "Girata in garanzia",
+                "nota": "il titolo è dato in pegno"
+              },
+              {
+                "testo": "Clausola «non all'ordine»",
+                "nota": "il titolo circola solo come credito ceduto"
+              }
+            ]
           },
           {
             "testo": "Avallo",
-            "concetto": "avallo"
+            "nota": "garanzia cambiaria per un obbligato (artt. 35–37)",
+            "concetto": "avallo",
+            "figli": [
+              {
+                "testo": "Obbligazione autonoma",
+                "nota": "vale anche se quella garantita è nulla, salvo vizio di forma"
+              },
+              {
+                "testo": "Differenza dalla fideiussione",
+                "nota": "garanzia accessoria: l'avallo invece è autonomo",
+                "concetto": "fideiussione"
+              }
+            ]
+          },
+          {
+            "testo": "Pagamento e azioni",
+            "figli": [
+              {
+                "testo": "Obbligo in solido",
+                "nota": "tutti gli obbligati cambiari rispondono in solido",
+                "concetto": "solidarieta"
+              },
+              {
+                "testo": "Obbligati principali",
+                "nota": "emittente del pagherò, accettante: il pagamento estingue"
+              },
+              {
+                "testo": "Obbligati di regresso",
+                "nota": "traente e giranti: chi paga si rivale su chi lo precede"
+              },
+              {
+                "testo": "Pagamento parziale",
+                "nota": "il portatore deve accettarlo (art. 45), a differenza del 1181"
+              },
+              {
+                "testo": "Azione diretta",
+                "nota": "contro gli obbligati principali; si prescrive in 3 anni"
+              },
+              {
+                "testo": "Azione di regresso",
+                "nota": "1 anno dal protesto; 6 mesi tra giranti (art. 94)",
+                "concetto": "regresso"
+              },
+              {
+                "testo": "Protesto",
+                "nota": "atto pubblico che accerta il rifiuto e conserva il regresso"
+              },
+              {
+                "testo": "Difese nel processo",
+                "nota": "condanna con riserva (art. 65); sospensione per gravi motivi"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Assegno bancario e assegno circolare",
+        "nota": "mezzi di pagamento, non di credito: sempre pagabili a vista",
         "figli": [
           {
             "testo": "Assegno bancario",
-            "concetto": "assegno-bancario"
+            "nota": "struttura di tratta: ordine del traente alla banca (r.d. 1736/1933)",
+            "concetto": "assegno-bancario",
+            "figli": [
+              {
+                "testo": "La banca non accetta",
+                "nota": "non diventa obbligata verso il portatore (art. 4)"
+              },
+              {
+                "testo": "Convenzione di assegno",
+                "nota": "autorizzazione della banca a emettere: consegna del carnet"
+              },
+              {
+                "testo": "Provvista",
+                "nota": "fondi disponibili presso la banca al momento del pagamento"
+              },
+              {
+                "testo": "Termini di presentazione",
+                "nota": "8 giorni nello stesso comune, 15 in un altro (art. 32)"
+              },
+              {
+                "testo": "Assegno scoperto o senza autorizzazione",
+                "nota": "illecito amministrativo (l. 386/1990): penale del 10%",
+                "figli": [
+                  {
+                    "testo": "Pagamento tardivo",
+                    "nota": "entro 60 giorni evita le sanzioni per mancata provvista"
+                  },
+                  {
+                    "testo": "Centrale d'allarme interbancaria",
+                    "nota": "iscrizione e revoca di sistema per sei mesi",
+                    "concetto": "centrale-allarme-interbancaria"
+                  }
+                ]
+              }
+            ]
           },
           {
-            "testo": "Non trasferibilità dell’assegno",
-            "concetto": "non-trasferibilita-assegno"
+            "testo": "Circolazione dell'assegno",
+            "nota": "all'ordine con girata; al portatore con la consegna",
+            "figli": [
+              {
+                "testo": "Limite antiriciclaggio",
+                "nota": "da 1.000 euro: beneficiario e clausola «non trasferibile»"
+              },
+              {
+                "testo": "Non trasferibilità",
+                "nota": "pagato solo al beneficiario; girata solo a una banca (art. 43)",
+                "concetto": "non-trasferibilita-assegno"
+              }
+            ]
           },
           {
             "testo": "Assegno circolare",
-            "concetto": "assegno-circolare"
-          },
-          {
-            "testo": "Centrale d’allarme interbancaria",
-            "concetto": "centrale-allarme-interbancaria"
+            "nota": "emesso da banca autorizzata con provvista già versata",
+            "concetto": "assegno-circolare",
+            "figli": [
+              {
+                "testo": "Struttura di pagherò",
+                "nota": "è la banca emittente a promettere di pagare a vista"
+              },
+              {
+                "testo": "Sempre all'ordine",
+                "nota": "mai al portatore"
+              },
+              {
+                "testo": "Presentazione e prescrizione",
+                "nota": "30 giorni per il regresso; 3 anni contro la banca (art. 84)"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Gestione, indebito e arricchimento senza causa",
+        "testo": "Gestione, indebito e arricchimento",
         "figli": [
           {
-            "testo": "Gestione di affari altrui",
-            "concetto": "gestione-di-affari-altrui"
+            "testo": "Fonti delle obbligazioni",
+            "nota": "qui fatti che non sono né contratti né illeciti",
+            "concetto": "fonti-delle-obbligazioni"
           },
           {
-            "testo": "Pagamento dell’indebito",
-            "concetto": "pagamento-dell-indebito"
+            "testo": "Gestione di affari altrui",
+            "nota": "cura spontanea e consapevole dell'affare di chi non può (art. 2028)",
+            "concetto": "gestione-di-affari-altrui",
+            "figli": [
+              {
+                "testo": "Obblighi del gestore",
+                "nota": "continuare la gestione con gli obblighi del mandatario (2030)"
+              },
+              {
+                "testo": "Gestione utilmente iniziata",
+                "nota": "l'interessato rimborsa spese necessarie e utili, senza compenso"
+              },
+              {
+                "testo": "Divieto dell'interessato",
+                "nota": "gli atti contro il divieto non godono di queste regole"
+              },
+              {
+                "testo": "Ratifica",
+                "nota": "dà alla gestione gli effetti del mandato (art. 2032)",
+                "concetto": "ratifica"
+              }
+            ]
+          },
+          {
+            "testo": "Pagamento dell'indebito",
+            "nota": "chi paga ciò che non deve può ripeterlo",
+            "concetto": "pagamento-dell-indebito",
+            "figli": [
+              {
+                "testo": "Indebito oggettivo",
+                "nota": "il debito non esiste (art. 2033)"
+              },
+              {
+                "testo": "Indebito soggettivo",
+                "nota": "si paga il debito altrui per errore scusabile (art. 2036)"
+              },
+              {
+                "testo": "Frutti e interessi",
+                "nota": "dal pagamento se c'è mala fede, dalla domanda se buona fede"
+              },
+              {
+                "testo": "Obbligazione naturale",
+                "nota": "ciò che è dato spontaneamente non si ripete (art. 2034)",
+                "concetto": "obbligazione-naturale"
+              },
+              {
+                "testo": "Prestazione contro il buon costume",
+                "nota": "non si ripete se anche chi paga è in colpa (art. 2035)"
+              },
+              {
+                "testo": "Azione personale",
+                "nota": "non contro il terzo acquirente; chi aliena in buona fede dà il prezzo"
+              },
+              {
+                "testo": "Incapace che riceve",
+                "nota": "restituisce nei limiti del vantaggio (art. 2039)"
+              }
+            ]
           },
           {
             "testo": "Arricchimento senza causa",
-            "concetto": "arricchimento-senza-causa"
-          },
-          {
-            "testo": "Sussidiarietà dell’arricchimento",
-            "concetto": "sussidiarieta-arricchimento"
+            "nota": "indennizzo nei limiti dell'arricchimento (art. 2041)",
+            "concetto": "arricchimento-senza-causa",
+            "figli": [
+              {
+                "testo": "Elementi",
+                "nota": "arricchimento, impoverimento, nesso, nessuna giusta causa"
+              },
+              {
+                "testo": "Indennizzo, non risarcimento",
+                "nota": "si paga la minore tra arricchimento e diminuzione"
+              },
+              {
+                "testo": "Sussidiarietà dell'azione",
+                "nota": "esclusa se il danneggiato ha un'altra azione (art. 2042)",
+                "concetto": "sussidiarieta-arricchimento",
+                "figli": [
+                  {
+                    "testo": "Azione ammessa",
+                    "nota": "se l'altra è respinta perché il titolo mancava (SU 33954/2023)"
+                  },
+                  {
+                    "testo": "Azione esclusa",
+                    "nota": "se l'altra è prescritta, decaduta o respinta per difetto di prova"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }

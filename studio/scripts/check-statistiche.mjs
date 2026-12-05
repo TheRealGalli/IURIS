@@ -59,7 +59,7 @@ try {
     const idx = indicizza(JSON.parse(await readFile(new URL('../public/content/diritto-romano/corso.json', import.meta.url), 'utf8')));
     const radice = idx.corso.unita[0].mappa, domandeNodi = ml.domandeNodiMappa(radice, idx.domandePerConcetto);
     const trova = (n, testo) => n.testo.includes(testo) ? n : (n.figli ?? []).map((f) => trova(f, testo)).find(Boolean);
-    const significati = trova(radice, '5 significati'), pubblico = trova(radice, 'Pubblico'), pandettistica = trova(radice, 'pandettistica');
+    const significati = trova(radice, '5 significati'), pubblico = trova(radice, 'Pubblico'), pandettistica = trova(radice, 'Pandettistica');
     assert(significati && !significati.concetto && pubblico && pandettistica?.concetto, 'nodi di prova presenti');
     for (const n of [radice, significati, pandettistica]) assert(domandeNodi.get(n).length > 0, `${n.testo}: domande collegate`);
     const giorno = new Date(ora.getTime() + 60_000);

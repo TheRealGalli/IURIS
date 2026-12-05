@@ -1115,10 +1115,10 @@
   ],
   "relazioni": [
     {
-      "da": "diritto-positivo",
-      "a": "norma-giuridica",
-      "tipo": "collegato",
-      "etichetta": "è fatto di"
+      "da": "norma-giuridica",
+      "a": "diritto-positivo",
+      "tipo": "parte-di",
+      "etichetta": "compone il"
     },
     {
       "da": "diritto-positivo",
@@ -1130,7 +1130,7 @@
       "da": "effettivita",
       "a": "norma-giuridica",
       "tipo": "collegato",
-      "etichetta": "misura la concreta efficacia della"
+      "etichetta": "misura la positività della"
     },
     {
       "da": "coattivita",
@@ -1154,7 +1154,7 @@
       "da": "legge-provvedimento",
       "a": "legge-ordinaria",
       "tipo": "esempio-di",
-      "etichetta": "ha la forza della"
+      "etichetta": "è un tipo particolare di"
     },
     {
       "da": "legge-provvedimento",
@@ -1172,7 +1172,7 @@
       "da": "disposizione",
       "a": "norma-giuridica",
       "tipo": "contrasta",
-      "etichetta": "è il testo da cui l'interprete ricava la"
+      "etichetta": "non coincide con la"
     },
     {
       "da": "interpretazione-giuridica",
@@ -1190,19 +1190,19 @@
       "da": "fonti-di-produzione",
       "a": "fonti-del-diritto",
       "tipo": "collegato",
-      "etichetta": "coincidono con le"
+      "etichetta": "sono un altro nome delle"
     },
     {
       "da": "fonti-sulla-produzione",
       "a": "fonti-di-produzione",
       "tipo": "collegato",
-      "etichetta": "disciplinano organi e procedure delle"
+      "etichetta": "regolano organi e procedure delle"
     },
     {
-      "da": "costituzione",
-      "a": "fonti-sulla-produzione",
-      "tipo": "collegato",
-      "etichetta": "contiene di regola le"
+      "da": "fonti-sulla-produzione",
+      "a": "costituzione",
+      "tipo": "parte-di",
+      "etichetta": "stanno di regola nella"
     },
     {
       "da": "fonti-atto",
@@ -1226,13 +1226,13 @@
       "da": "corte-costituzionale",
       "a": "fonti-atto",
       "tipo": "collegato",
-      "etichetta": "giudica soltanto"
+      "etichetta": "giudica soltanto le"
     },
     {
       "da": "consuetudine",
       "a": "fonti-fatto",
       "tipo": "esempio-di",
-      "etichetta": "è la tipica"
+      "etichetta": "è la tipica fra le"
     },
     {
       "da": "necessita-fonte",
@@ -1244,19 +1244,19 @@
       "da": "necessita-fonte",
       "a": "decreto-legge",
       "tipo": "contrasta",
-      "etichetta": "non coincide con il presupposto del"
+      "etichetta": "non è il presupposto del"
     },
     {
       "da": "fonti-dirette-e-indirette",
       "a": "fonti-del-diritto",
-      "tipo": "collegato",
-      "etichetta": "classificano le"
+      "tipo": "parte-di",
+      "etichetta": "sono una partizione delle"
     },
     {
       "da": "fonti-di-cognizione",
       "a": "fonti-di-produzione",
       "tipo": "contrasta",
-      "etichetta": "fanno solo conoscere ciò che pongono le"
+      "etichetta": "non producono, a differenza delle"
     },
     {
       "da": "fonti-di-cognizione",
@@ -1267,20 +1267,20 @@
     {
       "da": "bandi-militari",
       "a": "fonti-del-diritto",
-      "tipo": "collegato",
-      "etichetta": "sono discussi come"
+      "tipo": "parte-di",
+      "etichetta": "rientrano, se ammessi, tra le"
     },
     {
       "da": "bandi-militari",
       "a": "governo",
       "tipo": "collegato",
-      "etichetta": "si fondano sui poteri di guerra del"
+      "etichetta": "derivano dai poteri di guerra del"
     },
     {
       "da": "delegificazione",
       "a": "regolamenti-governativi",
       "tipo": "collegato",
-      "etichetta": "affida la materia ai"
+      "etichetta": "trasferisce la materia ai"
     },
     {
       "da": "delegificazione",
@@ -1292,12 +1292,12 @@
       "da": "delegificazione",
       "a": "riserva-di-legge",
       "tipo": "contrasta",
-      "etichetta": "è esclusa dove c'è una assoluta"
+      "etichetta": "è esclusa dove è assoluta la"
     },
     {
       "da": "delegificazione",
       "a": "parlamento",
-      "tipo": "collegato",
+      "tipo": "influenza",
       "etichetta": "decongestiona il"
     },
     {
@@ -1310,13 +1310,13 @@
       "da": "taglia-leggi",
       "a": "abrogazione",
       "tipo": "causa",
-      "etichetta": "produce una generale"
+      "etichetta": "produce in blocco l'"
     },
     {
       "da": "taglia-leggi",
       "a": "decreto-legislativo",
       "tipo": "collegato",
-      "etichetta": "si attua con"
+      "etichetta": "si attua con il"
     },
     {
       "da": "deregulation",
@@ -1340,31 +1340,31 @@
       "da": "criterio-cronologico",
       "a": "criterio-gerarchico",
       "tipo": "collegato",
-      "etichetta": "affianca il"
+      "etichetta": "si applica solo dopo il"
     },
     {
       "da": "criterio-di-competenza",
       "a": "criterio-gerarchico",
-      "tipo": "contrasta",
-      "etichetta": "opera dove non vale il"
+      "tipo": "collegato",
+      "etichetta": "completa il"
     },
     {
       "da": "criterio-di-competenza",
       "a": "legge-regionale",
       "tipo": "collegato",
-      "etichetta": "regola i rapporti tra legge statale e"
+      "etichetta": "separa la legge statale dalla"
     },
     {
       "da": "criterio-di-competenza",
       "a": "regolamenti-parlamentari",
       "tipo": "collegato",
-      "etichetta": "regola i rapporti tra legge e"
+      "etichetta": "riserva un ambito ai"
     },
     {
       "da": "legge-costituzionale",
       "a": "criterio-gerarchico",
-      "tipo": "collegato",
-      "etichetta": "occupa il vertice secondo il"
+      "tipo": "parte-di",
+      "etichetta": "sta al vertice del"
     },
     {
       "da": "efficacia-formale-e-sostanziale",
@@ -1376,13 +1376,13 @@
       "da": "legge-provvedimento",
       "a": "efficacia-formale-e-sostanziale",
       "tipo": "esempio-di",
-      "etichetta": "ha solo quella formale:"
+      "etichetta": "ha solo la parte formale dell'"
     },
     {
       "da": "referendum-abrogativo",
       "a": "efficacia-formale-e-sostanziale",
       "tipo": "esempio-di",
-      "etichetta": "ha quella sostanziale della legge:"
+      "etichetta": "ha la parte sostanziale dell'"
     },
     {
       "da": "regolamenti-governativi",
@@ -1391,10 +1391,10 @@
       "etichetta": "sono subordinati alla"
     },
     {
-      "da": "regolamenti-governativi",
-      "a": "governo",
-      "tipo": "collegato",
-      "etichetta": "sono adottati dal"
+      "da": "governo",
+      "a": "regolamenti-governativi",
+      "tipo": "crea",
+      "etichetta": "adotta i"
     },
     {
       "da": "regolamenti-ministeriali",
@@ -1406,7 +1406,7 @@
       "da": "regolamenti-parlamentari",
       "a": "regolamenti-organi-costituzionali",
       "tipo": "esempio-di",
-      "etichetta": "sono i più importanti"
+      "etichetta": "sono il caso principale dei"
     },
     {
       "da": "regolamenti-parlamentari",
@@ -1415,28 +1415,28 @@
       "etichetta": "sono subordinati solo alla"
     },
     {
-      "da": "regolamenti-organi-costituzionali",
-      "a": "corte-costituzionale",
-      "tipo": "collegato",
-      "etichetta": "sono adottati anche dalla"
+      "da": "corte-costituzionale",
+      "a": "regolamenti-organi-costituzionali",
+      "tipo": "crea",
+      "etichetta": "adotta i propri"
     },
     {
-      "da": "regolamenti-organi-costituzionali",
-      "a": "csm",
-      "tipo": "collegato",
-      "etichetta": "sono adottati anche dal"
+      "da": "csm",
+      "a": "regolamenti-organi-costituzionali",
+      "tipo": "crea",
+      "etichetta": "adotta i propri"
     },
     {
       "da": "consuetudine",
       "a": "criterio-gerarchico",
-      "tipo": "collegato",
-      "etichetta": "occupa il terzo grado secondo il"
+      "tipo": "parte-di",
+      "etichetta": "sta al terzo grado del"
     },
     {
       "da": "desuetudine",
       "a": "consuetudine",
       "tipo": "contrasta",
-      "etichetta": "non è una (vietata) contra legem"
+      "etichetta": "non è una forma contra legem di"
     },
     {
       "da": "desuetudine",
@@ -1453,7 +1453,7 @@
     {
       "da": "consuetudine-costituzionale",
       "a": "consuetudine",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è una specie di"
     },
     {
@@ -1490,7 +1490,7 @@
       "da": "convenzioni-costituzionali",
       "a": "presidente-del-consiglio",
       "tipo": "collegato",
-      "etichetta": "regolano le consultazioni per la nomina del"
+      "etichetta": "regolano le consultazioni per il"
     },
     {
       "da": "correttezza-costituzionale",
@@ -1526,49 +1526,49 @@
       "da": "precedente",
       "a": "prassi-costituzionale",
       "tipo": "contrasta",
-      "etichetta": "è un fatto singolo, a differenza della"
+      "etichetta": "è isolato, a differenza della"
     },
     {
-      "da": "precedente",
-      "a": "supplenza-presidenziale",
-      "tipo": "collegato",
-      "etichetta": "ha guidato nel 1964 la"
+      "da": "supplenza-presidenziale",
+      "a": "precedente",
+      "tipo": "esempio-di",
+      "etichetta": "nel 1964 è un caso di"
     },
     {
       "da": "fonti-extra-ordinem",
       "a": "fonti-del-diritto",
       "tipo": "contrasta",
-      "etichetta": "restano fuori dal sistema legale delle"
+      "etichetta": "restano fuori dal sistema delle"
     },
     {
       "da": "fonti-dirette-e-indirette",
       "a": "fonti-fatto",
       "tipo": "collegato",
-      "etichetta": "le indirette, atti di ordinamenti esterni, rientrano tra le"
+      "etichetta": "(le indirette) sono tra le"
     },
     {
       "da": "taglia-leggi",
       "a": "testo-unico",
       "tipo": "collegato",
-      "etichetta": "lascia in vigore codici e ogni"
+      "etichetta": "esclude dall'abrogazione il"
     },
     {
       "da": "regolamenti-ministeriali",
       "a": "riserva-di-legge",
       "tipo": "collegato",
-      "etichetta": "possono intervenire dove c'è solo una relativa"
+      "etichetta": "entrano dove è relativa la"
     },
     {
       "da": "desuetudine",
       "a": "criterio-cronologico",
       "tipo": "contrasta",
-      "etichetta": "urta contro l'abrogazione solo per legge posteriore del"
+      "etichetta": "urta con la regola del"
     },
     {
-      "da": "regolamenti-organi-costituzionali",
-      "a": "presidente-della-repubblica",
-      "tipo": "collegato",
-      "etichetta": "sono adottati anche dal"
+      "da": "presidente-della-repubblica",
+      "a": "regolamenti-organi-costituzionali",
+      "tipo": "crea",
+      "etichetta": "adotta i propri"
     },
     {
       "da": "precedente",
@@ -1577,16 +1577,16 @@
       "etichetta": "non ha la stabilità della"
     },
     {
-      "da": "effettivita",
-      "a": "coattivita",
-      "tipo": "collegato",
-      "etichetta": "è sostenuta anche dalla"
+      "da": "coattivita",
+      "a": "effettivita",
+      "tipo": "causa",
+      "etichetta": "sostiene l'"
     },
     {
       "da": "fonti-di-cognizione",
       "a": "fonti-del-diritto",
-      "tipo": "collegato",
-      "etichetta": "permettono di conoscere le"
+      "tipo": "testimonia",
+      "etichetta": "fanno conoscere le"
     },
     {
       "da": "interpretazione-giuridica",
@@ -1598,25 +1598,109 @@
       "da": "antinomia",
       "a": "criterio-cronologico",
       "tipo": "collegato",
-      "etichetta": "può richiedere il"
+      "etichetta": "si risolve anche con il"
     },
     {
       "da": "criterio-gerarchico",
       "a": "annullamento",
-      "tipo": "collegato",
-      "etichetta": "conduce ai rimedi di"
+      "tipo": "causa",
+      "etichetta": "porta all'"
     },
     {
       "da": "criterio-di-specialita",
       "a": "deroga",
-      "tipo": "collegato",
-      "etichetta": "si collega alla"
+      "tipo": "causa",
+      "etichetta": "produce la"
     },
     {
       "da": "riserva-di-legge",
       "a": "principio-di-legalita",
-      "tipo": "collegato",
-      "etichetta": "è collegata al"
+      "tipo": "contrasta",
+      "etichetta": "è connessa ma distinta dal"
+    },
+    {
+      "da": "legge-speciale",
+      "a": "legge-eccezionale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "legge-eccezionale",
+      "a": "deroga",
+      "tipo": "crea",
+      "etichetta": "introduce una"
+    },
+    {
+      "da": "generalita-e-astrattezza",
+      "a": "certezza-del-diritto",
+      "tipo": "causa",
+      "etichetta": "sostengono la"
+    },
+    {
+      "da": "capacita-contributiva",
+      "a": "generalita-e-astrattezza",
+      "tipo": "esempio-di",
+      "etichetta": "(art. 53) è un esempio di"
+    },
+    {
+      "da": "espropriazione",
+      "a": "legge-provvedimento",
+      "tipo": "esempio-di",
+      "etichetta": "per legge (art. 43) è un caso di"
+    },
+    {
+      "da": "norme-attuazione-statuti-speciali",
+      "a": "decreto-legislativo",
+      "tipo": "contrasta",
+      "etichetta": "non si assimilano al"
+    },
+    {
+      "da": "decreto-del-presidente-della-repubblica",
+      "a": "regolamenti-governativi",
+      "tipo": "crea",
+      "etichetta": "emana i"
+    },
+    {
+      "da": "legge-delega",
+      "a": "decreto-legislativo",
+      "tipo": "crea",
+      "etichetta": "fissa tempo, oggetto, criteri del"
+    },
+    {
+      "da": "decreto-legge",
+      "a": "legge-di-conversione",
+      "tipo": "evolve-in",
+      "etichetta": "si stabilizza con la"
+    },
+    {
+      "da": "abrogazione",
+      "a": "annullamento",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "riserva-di-assemblea",
+      "a": "riserva-di-legge",
+      "tipo": "contrasta",
+      "etichetta": "riguarda la sede, diversa dalla"
+    },
+    {
+      "da": "diritto-vivente",
+      "a": "consuetudine",
+      "tipo": "contrasta",
+      "etichetta": "non è una forma di"
+    },
+    {
+      "da": "costituzione",
+      "a": "fonti-del-diritto",
+      "tipo": "crea",
+      "etichetta": "è la «fonte» delle"
+    },
+    {
+      "da": "referendum-abrogativo",
+      "a": "abrogazione",
+      "tipo": "causa",
+      "etichetta": "produce l'"
     }
   ],
   "eventi": [
@@ -1691,34 +1775,48 @@
     "figli": [
       {
         "testo": "Norma giuridica",
+        "nota": "prescrizione generale e astratta che tutela gli interessi del gruppo",
         "concetto": "norma-giuridica",
         "figli": [
           {
             "testo": "Diritto positivo",
-            "concetto": "diritto-positivo",
-            "nota": "diritto effettivamente vigente"
+            "nota": "diritto effettivamente vigente, posto dagli organi competenti",
+            "concetto": "diritto-positivo"
           },
           {
-            "testo": "Caratteri",
+            "testo": "Caratteri della norma",
+            "nota": "cinque caratteri ricorrenti",
             "figli": [
               {
-                "testo": "Positività ed effettività",
-                "concetto": "effettivita",
-                "nota": "obbedienza media"
+                "testo": "Effettività",
+                "nota": "positività: la norma ottiene un'obbedienza media",
+                "concetto": "effettivita"
               },
               {
                 "testo": "Coattività",
-                "concetto": "coattivita",
-                "nota": "sanzione; norme non coattive"
+                "nota": "esecuzione anche contro la volontà; non tutte le norme la hanno",
+                "concetto": "coattivita"
               },
               {
                 "testo": "Esteriorità",
-                "nota": "vita di relazione"
+                "nota": "disciplina la vita di relazione"
               },
               {
                 "testo": "Generalità e astrattezza",
+                "nota": "senza soggetti determinati; in via ipotetica (se A, allora B)",
                 "concetto": "generalita-e-astrattezza",
-                "nota": "art. 53; se A allora B"
+                "figli": [
+                  {
+                    "testo": "Capacità contributiva",
+                    "nota": "art. 53 Cost.: esempio di norma generale",
+                    "concetto": "capacita-contributiva"
+                  },
+                  {
+                    "testo": "Certezza del diritto",
+                    "nota": "minacciata dalle richieste di trattamenti differenziati",
+                    "concetto": "certezza-del-diritto"
+                  }
+                ]
               }
             ]
           },
@@ -1726,9 +1824,31 @@
             "testo": "Leggi speciali, eccezionali, personali",
             "figli": [
               {
+                "testo": "Legge speciale",
+                "nota": "regola una species rispetto a un genus",
+                "concetto": "legge-speciale"
+              },
+              {
+                "testo": "Legge eccezionale",
+                "nota": "deroga a una norma generale (sospensione feriale)",
+                "concetto": "legge-eccezionale"
+              },
+              {
                 "testo": "Legge-provvedimento",
+                "nota": "legge personale: forza di legge, non natura normativa",
                 "concetto": "legge-provvedimento",
-                "nota": "forza di legge, non natura normativa"
+                "figli": [
+                  {
+                    "testo": "Espropriazione per legge",
+                    "nota": "art. 43: tutela solo con la questione di legittimità",
+                    "concetto": "espropriazione"
+                  },
+                  {
+                    "testo": "Separazione dei poteri",
+                    "nota": "la legge-provvedimento vi deroga",
+                    "concetto": "separazione-dei-poteri"
+                  }
+                ]
               }
             ]
           }
@@ -1736,55 +1856,174 @@
       },
       {
         "testo": "Nozione e tipi di fonti",
+        "nota": "atti e fatti mediante i quali sono poste le norme",
         "concetto": "fonti-del-diritto",
         "figli": [
           {
             "testo": "Atto, disposizione, norma",
-            "concetto": "disposizione"
+            "nota": "tre piani distinti di ogni fonte",
+            "figli": [
+              {
+                "testo": "Disposizione",
+                "nota": "il testo dell'atto, in uno o più articoli",
+                "concetto": "disposizione"
+              },
+              {
+                "testo": "Interpretazione",
+                "nota": "l'interprete ricava la norma dalla disposizione",
+                "concetto": "interpretazione-giuridica"
+              }
+            ]
           },
           {
-            "testo": "Di produzione ↔ sulla produzione",
-            "concetto": "fonti-sulla-produzione",
-            "nota": "artt. 70 e 72"
+            "testo": "Produzione e sulla produzione",
+            "figli": [
+              {
+                "testo": "Fonti di produzione",
+                "nota": "producono il diritto oggettivo",
+                "concetto": "fonti-di-produzione"
+              },
+              {
+                "testo": "Fonti sulla produzione",
+                "nota": "fissano organi e procedure (artt. 70 e 72 Cost.)",
+                "concetto": "fonti-sulla-produzione"
+              }
+            ]
           },
           {
-            "testo": "Fonti-atto ↔ fonti-fatto",
-            "concetto": "fonti-atto",
-            "nota": "art. 134: la Corte giudica solo atti"
+            "testo": "Atto e fatto",
+            "figli": [
+              {
+                "testo": "Fonti-atto",
+                "nota": "volontà scritta di un organo; le giudica la Corte (art. 134)",
+                "concetto": "fonti-atto"
+              },
+              {
+                "testo": "Fonti-fatto",
+                "nota": "comportamenti o atti di ordinamenti esterni: non scritte",
+                "concetto": "fonti-fatto"
+              }
+            ]
           },
           {
-            "testo": "Dirette ↔ indirette",
+            "testo": "Dirette e indirette",
+            "nota": "le indirette vengono da un ordinamento esterno e vanno recepite",
             "concetto": "fonti-dirette-e-indirette"
           },
           {
             "testo": "Necessità",
-            "concetto": "necessita-fonte",
-            "nota": "discussa"
+            "nota": "fonte discussa: valutazione politica e contingente",
+            "concetto": "necessita-fonte"
           },
           {
-            "testo": "Fonti di cognizione",
-            "concetto": "fonti-di-cognizione",
-            "nota": "raccolte ufficiali"
+            "testo": "Conoscenza ed entrata in vigore",
+            "figli": [
+              {
+                "testo": "Fonti di cognizione",
+                "nota": "Gazzetta Ufficiale, raccolte degli usi: non producono diritto",
+                "concetto": "fonti-di-cognizione"
+              },
+              {
+                "testo": "Promulgazione",
+                "nota": "precede la pubblicazione della legge",
+                "concetto": "promulgazione"
+              },
+              {
+                "testo": "Vacatio legis",
+                "nota": "in vigore il quindicesimo giorno (art. 73 Cost.)",
+                "concetto": "vacatio-legis"
+              },
+              {
+                "testo": "Ignoranza della legge",
+                "nota": "sent. 364/1988: rileva l'ignoranza inevitabile (penale)",
+                "concetto": "ignoranza-della-legge"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il quadro delle fonti italiane",
+        "nota": "tutte ricondotte ad armonia dalla Costituzione",
+        "figli": [
+          {
+            "testo": "Costituzione",
+            "nota": "«fonte delle fonti»: indica le fonti sulla produzione",
+            "concetto": "costituzione"
+          },
+          {
+            "testo": "Fonti non previste in Costituzione",
+            "nota": "devono comunque trovarvi legittimazione",
+            "figli": [
+              {
+                "testo": "Bandi militari",
+                "nota": "art. 78, in guerra; ammissibilità controversa",
+                "concetto": "bandi-militari"
+              },
+              {
+                "testo": "Fonti dell'Unione europea",
+                "nota": "art. 11: limitazioni di sovranità",
+                "concetto": "unione-europea"
+              },
+              {
+                "testo": "Statuti degli enti non territoriali",
+                "nota": "art. 5: autonomia e decentramento"
+              }
+            ]
+          },
+          {
+            "testo": "Attuazione degli statuti speciali",
+            "nota": "decreti di carattere eccezionale, efficacia controversa",
+            "concetto": "norme-attuazione-statuti-speciali"
+          },
+          {
+            "testo": "Consuetudine non menzionata",
+            "nota": "la Costituzione legittima solo il diritto internazionale generale (art. 10)"
           }
         ]
       },
       {
         "testo": "Troppe leggi: i rimedi",
+        "nota": "circa 50.000 leggi: inflazione legislativa",
         "figli": [
           {
             "testo": "Delegificazione",
+            "nota": "dalla legge al regolamento (art. 17 l. 400/1988)",
             "concetto": "delegificazione",
-            "nota": "art. 17 legge 400/1988"
+            "figli": [
+              {
+                "testo": "Esclusa nelle riserve assolute",
+                "nota": "la materia non deve avere riserva assoluta di legge"
+              },
+              {
+                "testo": "Emanata con D.P.R.",
+                "nota": "delibera del CdM, parere del Consiglio di Stato e delle commissioni",
+                "concetto": "decreto-del-presidente-della-repubblica"
+              }
+            ]
           },
           {
             "testo": "Taglia-leggi",
-            "concetto": "taglia-leggi",
-            "nota": "legge 246/2005"
+            "nota": "l. 246/2005: abrogate le leggi anteriori al 1970 non salvate",
+            "concetto": "taglia-leggi"
           },
           {
             "testo": "Da non confondere",
-            "concetto": "deregulation",
-            "nota": "deregulation, privatizzazione, deburocratizzazione"
+            "figli": [
+              {
+                "testo": "Deregulation",
+                "nota": "meno intervento pubblico nell'economia",
+                "concetto": "deregulation"
+              },
+              {
+                "testo": "Privatizzazione",
+                "nota": "lo Stato affida per intero un'impresa ai privati"
+              },
+              {
+                "testo": "Deburocratizzazione",
+                "nota": "snellisce i procedimenti della pubblica amministrazione"
+              }
+            ]
           }
         ]
       },
@@ -1793,57 +2032,214 @@
         "figli": [
           {
             "testo": "Criterio gerarchico",
+            "nota": "la fonte di grado superiore prevale",
             "concetto": "criterio-gerarchico",
             "figli": [
               {
                 "testo": "Legge costituzionale",
-                "concetto": "legge-costituzionale",
-                "nota": "supremazia"
+                "nota": "supremazia, legata alla procedura aggravata",
+                "concetto": "legge-costituzionale"
               },
               {
-                "testo": "Legge e atti con forza di legge",
-                "concetto": "legge-ordinaria",
-                "nota": "fonti primarie"
+                "testo": "Legge ordinaria",
+                "nota": "fonte primaria: dallo Stato di diritto la dettano le assemblee",
+                "concetto": "legge-ordinaria"
               },
               {
-                "testo": "Regolamenti",
+                "testo": "Atti con forza di legge",
+                "nota": "la Costituzione preferisce comunque la legge",
+                "figli": [
+                  {
+                    "testo": "Decreto-legge",
+                    "nota": "efficace se convertito entro 60 giorni",
+                    "concetto": "decreto-legge"
+                  },
+                  {
+                    "testo": "Decreto legislativo",
+                    "nota": "su delega: tempo, oggetto, principi e criteri",
+                    "concetto": "decreto-legislativo"
+                  },
+                  {
+                    "testo": "Referendum abrogativo",
+                    "nota": "efficacia sostanziale pari alla legge",
+                    "concetto": "referendum-abrogativo"
+                  }
+                ]
+              },
+              {
+                "testo": "Regolamenti governativi",
+                "nota": "subordinati alla legge (art. 4 preleggi)",
                 "concetto": "regolamenti-governativi",
-                "nota": "art. 4 preleggi"
+                "figli": [
+                  {
+                    "testo": "Regolamenti ministeriali",
+                    "nota": "non contrastano con quelli del Governo",
+                    "concetto": "regolamenti-ministeriali"
+                  },
+                  {
+                    "testo": "Regolamenti autorizzati",
+                    "nota": "efficacia sostanziale pari alla legge, formale no"
+                  }
+                ]
               },
               {
-                "testo": "Consuetudine",
-                "concetto": "consuetudine",
-                "nota": "terzo grado"
+                "testo": "Usi: fonte di terzo grado",
+                "nota": "subordinati a leggi e regolamenti (art. 8 preleggi)"
               }
             ]
           },
           {
             "testo": "Criterio cronologico",
-            "concetto": "criterio-cronologico",
-            "nota": "lex posterior"
+            "nota": "lex posterior derogat priori",
+            "concetto": "criterio-cronologico"
           },
           {
             "testo": "Separazione delle competenze",
+            "nota": "ogni fonte ha la sua sfera, territoriale o materiale",
             "concetto": "criterio-di-competenza",
-            "nota": "leggi regionali, regolamenti delle Camere"
+            "figli": [
+              {
+                "testo": "Legge regionale",
+                "nota": "art. 117: principi allo Stato, dettaglio alla Regione",
+                "concetto": "legge-regionale"
+              },
+              {
+                "testo": "Contratti collettivi",
+                "nota": "fonte separata dalla legge (art. 39)"
+              },
+              {
+                "testo": "Regolamenti degli organi costituzionali",
+                "nota": "organizzazione interna, personale, esercizio delle funzioni",
+                "concetto": "regolamenti-organi-costituzionali",
+                "figli": [
+                  {
+                    "testo": "Regolamenti parlamentari",
+                    "nota": "art. 64: subordinati solo alla Costituzione",
+                    "concetto": "regolamenti-parlamentari"
+                  },
+                  {
+                    "testo": "Corte costituzionale",
+                    "nota": "regolamenti sull'esercizio delle sue funzioni",
+                    "concetto": "corte-costituzionale"
+                  },
+                  {
+                    "testo": "Presidente della Repubblica",
+                    "nota": "regolamento interno della Presidenza",
+                    "concetto": "presidente-della-repubblica"
+                  },
+                  {
+                    "testo": "CSM",
+                    "nota": "regolamento interno sul proprio funzionamento",
+                    "concetto": "csm"
+                  },
+                  {
+                    "testo": "CNEL",
+                    "nota": "propri regolamenti, approvati con D.P.R.",
+                    "concetto": "cnel"
+                  },
+                  {
+                    "testo": "Consiglio dei ministri",
+                    "nota": "regolamento interno sui lavori",
+                    "concetto": "consiglio-dei-ministri"
+                  }
+                ]
+              }
+            ]
           },
           {
             "testo": "Efficacia formale e sostanziale",
+            "nota": "sostanziale: creare norme; formale: forza dell'atto",
             "concetto": "efficacia-formale-e-sostanziale"
+          },
+          {
+            "testo": "Preferenza per la legge",
+            "nota": "sugli atti del Governo di pari efficacia",
+            "figli": [
+              {
+                "testo": "Legge delega",
+                "nota": "fissa tempo, oggetto, principi e criteri direttivi",
+                "concetto": "legge-delega"
+              },
+              {
+                "testo": "Conversione in legge",
+                "nota": "entro 60 giorni, o il decreto-legge decade",
+                "concetto": "legge-di-conversione"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Regolamenti degli organi costituzionali",
-        "concetto": "regolamenti-organi-costituzionali",
+        "testo": "Antinomie e criteri di soluzione",
         "figli": [
           {
-            "testo": "Regolamenti parlamentari",
-            "concetto": "regolamenti-parlamentari",
-            "nota": "subordinati solo alla Costituzione"
+            "testo": "Antinomia",
+            "nota": "contrasto tra norme incompatibili sullo stesso caso",
+            "concetto": "antinomia"
           },
           {
-            "testo": "Corte, Presidenza, CSM, CNEL, Governo"
+            "testo": "Abrogazione",
+            "nota": "criterio cronologico; effetto ex nunc (art. 15 preleggi)",
+            "concetto": "abrogazione"
+          },
+          {
+            "testo": "Annullamento",
+            "nota": "criterio gerarchico: rimuove un vizio; effetto ex tunc",
+            "concetto": "annullamento"
+          },
+          {
+            "testo": "Criterio di specialità",
+            "nota": "si applica la speciale, la generale resta valida",
+            "concetto": "criterio-di-specialita",
+            "figli": [
+              {
+                "testo": "Deroga",
+                "nota": "sottrae casi alla regola; se cessa, la regola si riespande",
+                "concetto": "deroga"
+              },
+              {
+                "testo": "Lex posterior generalis",
+                "nota": "la generale successiva non deroga alla speciale"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Riserve e legalità",
+        "figli": [
+          {
+            "testo": "Riserva di legge",
+            "nota": "materia affidata alla legge, sottratta all'esecutivo",
+            "concetto": "riserva-di-legge",
+            "figli": [
+              {
+                "testo": "Assoluta",
+                "nota": "alle fonti subordinate solo spazi esecutivi (art. 13)"
+              },
+              {
+                "testo": "Relativa",
+                "nota": "la legge pone basi e criteri (art. 23)"
+              },
+              {
+                "testo": "Rinforzata",
+                "nota": "per contenuto (art. 16) o per procedimento (art. 79)"
+              },
+              {
+                "testo": "Di legge formale",
+                "nota": "serve una legge del Parlamento (art. 76)"
+              },
+              {
+                "testo": "Riserva d'assemblea",
+                "nota": "art. 72: approvazione in aula, non in commissione",
+                "concetto": "riserva-di-assemblea"
+              }
+            ]
+          },
+          {
+            "testo": "Principio di legalità",
+            "nota": "ogni potere pubblico ha base legale; formale e sostanziale",
+            "concetto": "principio-di-legalita"
           }
         ]
       },
@@ -1852,93 +2248,93 @@
         "figli": [
           {
             "testo": "Consuetudine",
+            "nota": "fonte-fatto: comportamento costante dei destinatari stessi",
             "concetto": "consuetudine",
             "figli": [
               {
-                "testo": "Ripetizione + opinio iuris",
+                "testo": "Diuturnitas",
+                "nota": "ripetizione costante e uniforme"
+              },
+              {
+                "testo": "Opinio iuris",
+                "nota": "convinzione dell'obbligatorietà; critica del circolo vizioso",
                 "concetto": "opinio-iuris"
               },
               {
-                "testo": "Secundum, praeter, contra legem"
+                "testo": "Secundum, praeter, contra legem",
+                "nota": "ammesse le prime due, non la contra legem"
               },
               {
                 "testo": "Desuetudine",
-                "concetto": "desuetudine",
-                "nota": "art. 15 preleggi"
+                "nota": "inosservanza diffusa; problema con l'art. 15 preleggi",
+                "concetto": "desuetudine"
+              },
+              {
+                "testo": "Diritto vivente",
+                "nota": "prassi interpretativa, non consuetudine fonte",
+                "concetto": "diritto-vivente"
               }
             ]
           },
           {
             "testo": "Consuetudine costituzionale",
+            "nota": "tra organi costituzionali; anche contra constitutionem",
             "concetto": "consuetudine-costituzionale",
-            "nota": "anche contra constitutionem"
+            "figli": [
+              {
+                "testo": "Governo parlamentare",
+                "nota": "introdotto contro lo Statuto del 1848",
+                "concetto": "governo-parlamentare"
+              },
+              {
+                "testo": "Controfirma",
+                "nota": "del ministro competente, non proponente (art. 89)",
+                "concetto": "controfirma"
+              },
+              {
+                "testo": "Ministri senza portafoglio",
+                "nota": "nati per consuetudine; oggi nella l. 400/1988",
+                "concetto": "ministri-senza-portafoglio"
+              }
+            ]
           },
           {
             "testo": "Fonti extra ordinem",
+            "nota": "fuori dal sistema delle fonti legali",
             "concetto": "fonti-extra-ordinem",
             "figli": [
               {
                 "testo": "Convenzioni",
-                "concetto": "convenzioni-costituzionali",
-                "nota": "consultazioni"
+                "nota": "accordo tra operatori politici: le consultazioni",
+                "concetto": "convenzioni-costituzionali"
               },
               {
                 "testo": "Correttezza",
-                "concetto": "correttezza-costituzionale",
-                "nota": "generico biasimo"
+                "nota": "lealtà e cortesia: la violazione dà solo biasimo",
+                "concetto": "correttezza-costituzionale"
               },
               {
                 "testo": "Prassi",
-                "concetto": "prassi-costituzionale",
-                "nota": "senza continuità"
+                "nota": "atti indicativi, senza la continuità della consuetudine",
+                "concetto": "prassi-costituzionale"
               },
               {
                 "testo": "Precedente",
+                "nota": "atto singolo, modello non vincolante",
                 "concetto": "precedente",
-                "nota": "non vincolante; stare decisis"
+                "figli": [
+                  {
+                    "testo": "Supplenza del 1964",
+                    "nota": "impedimento del Presidente: funzioni al Presidente del Senato",
+                    "concetto": "supplenza-presidenziale"
+                  },
+                  {
+                    "testo": "Stare decisis",
+                    "nota": "nei sistemi anglosassoni il precedente vincola il giudice"
+                  }
+                ]
               }
             ]
-          }
-        ]
-      },
-      {
-        "testo": "Antinomie, competenza e riserve",
-        "figli": [
-          {
-            "testo": "Quattro criteri",
-            "concetto": "antinomia",
-            "figli": [
-              {
-                "testo": "cronologico → abrogazione",
-                "concetto": "abrogazione"
-              },
-              {
-                "testo": "gerarchico → annullamento",
-                "concetto": "annullamento"
-              },
-              {
-                "testo": "specialità → deroga",
-                "concetto": "deroga"
-              }
-            ]
-          },
-          {
-            "testo": "Riserva di legge",
-            "concetto": "riserva-di-legge",
-            "figli": [
-              {
-                "testo": "assoluta ↔ relativa",
-                "nota": "art. 13 / art. 23"
-              },
-              {
-                "testo": "rinforzata e di legge formale",
-                "nota": "artt. 16, 79, 76"
-              }
-            ]
-          },
-          {
-            "testo": "Principio di legalità",
-            "concetto": "principio-di-legalita"
           }
         ]
       }

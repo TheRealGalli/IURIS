@@ -218,7 +218,11 @@ function regolaEtichette(etichette: string[]): RegExp {
   if (!re) { re = new RegExp(`(?<![\\p{L}\\p{N}])(?:${etichette.map(esc).sort((x, y) => y.length - x.length).join('|')})(?![\\p{L}\\p{N}])`, 'iu'); regoleEtichette.set(chiave, re); }
   return re;
 }
-const PRIORITA: Record<string, number> = { 'parte-di': 0, 'esempio-di': 1, contrasta: 2, supera: 3, 'evolve-in': 3, crea: 4, interpreta: 4, causa: 4, influenza: 5, testimonia: 5, collegato: 7 };
+// Prima i rapporti che aiutano a ripassare (contrapposizioni, successioni, cause); l'appartenenza («è parte di») di
+// solito la mostra già la struttura del testo, quindi viene dopo.
+const PRIORITA: Record<string, number> = { contrasta: 0, supera: 1, 'evolve-in': 1, causa: 2, crea: 2, interpreta: 3, influenza: 3, 'parte-di': 4, 'esempio-di': 4, testimonia: 5, collegato: 7 };
+/** Quanti archi può avere lo stesso concetto: oltre, è un «centro» ovvio (tutti i re → età regia) e toglie posto agli altri. */
+const MAX_PER_CONCETTO = 2;
 export const MAX_ARCHI = 9;
 
 /**
@@ -280,16 +284,26 @@ export function semanticaGeometrica(radici: NodoGeo[], concetti: ConcettoGeo[], 
     const da = lista.find((n) => nomina.get(n.id)!.get(r.da)! <= 3 && riferimento(r.a, n.id)) ?? lista.find((n) => riferimento(r.a, n.id));
     const verso = da && riferimento(r.a, da.id);
     if (!da || !verso || verso.id === da.id) continue;
+    // Un concetto nominato in mezza lezione (l'argomento stesso della pagina) non dà collegamenti utili: è ovvio.
+    if (conConcetto(r.da).length > tetto || conConcetto(r.a).length > tetto) { scartati.relazioni++; continue; }
     candidati.push({ da: da.id, a: verso.id, tipo: 'relazione', concetto: r.da, altro: r.a, etichetta: r.etichetta, p: PRIORITA[r.tipo] ?? 6, ordine: ordine.get(da.id)! });
   }
+  // Un concetto che entra in molte relazioni della lezione è un centro: i suoi archi passano in coda.
+  const grado = new Map<string, number>();
+  for (const c of candidati) if (c.tipo === 'relazione') for (const id of [c.concetto, c.altro!]) grado.set(id, (grado.get(id) ?? 0) + 1);
+  for (const c of candidati) if (c.tipo === 'relazione' && Math.max(grado.get(c.concetto)!, grado.get(c.altro!)!) >= 3) c.p = Math.max(c.p, Math.min(5.5, c.p + 3));
   candidati.sort((x, y) => x.p - y.p || x.ordine - y.ordine);
   const archi: ArcoConcetto[] = [], viste = new Set<string>();
-  const perConcetto = new Map<string, number>();
+  const perConcetto = new Map<string, number>(), perCentro = new Map<string, number>();
   for (const { p: _p, ordine: _o, ...a } of candidati) {
     const k = coppia(a.da, a.a).join('|');
     if (viste.has(k)) continue;
     // Non più di due ripetizioni dello stesso concetto: il resto lo dicono le etichette.
     if (a.tipo === 'stesso') { const q = perConcetto.get(a.concetto) ?? 0; if (q >= 2) continue; perConcetto.set(a.concetto, q + 1); }
+    if (a.tipo === 'relazione') {
+      if ([a.concetto, a.altro!].some((id) => (perCentro.get(id) ?? 0) >= MAX_PER_CONCETTO)) continue;
+      for (const id of [a.concetto, a.altro!]) perCentro.set(id, (perCentro.get(id) ?? 0) + 1);
+    }
     viste.add(k); archi.push(a);
     if (archi.length >= max) break;
   }

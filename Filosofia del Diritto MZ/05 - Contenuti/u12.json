@@ -450,7 +450,7 @@
       "da": "fonti-facoltative",
       "a": "autorita-persuasiva",
       "tipo": "supera",
-      "etichetta": "è il nome corretto dell'"
+      "etichetta": "sostituiscono la nozione di"
     },
     {
       "da": "autorita-persuasiva",
@@ -491,20 +491,20 @@
     {
       "da": "regola-di-riconoscimento",
       "a": "fonti-del-diritto",
-      "tipo": "interpreta",
+      "tipo": "collegato",
       "etichetta": "identifica le"
     },
     {
       "da": "regola-di-riconoscimento",
       "a": "common-law",
-      "tipo": "collegato",
-      "etichetta": "è una pratica nel"
+      "tipo": "parte-di",
+      "etichetta": "è una pratica del"
     },
     {
       "da": "fonti-facoltative",
       "a": "deferenza",
       "tipo": "collegato",
-      "etichetta": "sono usate per"
+      "etichetta": "si usano per"
     },
     {
       "da": "regole-di-non-citazione",
@@ -523,6 +523,42 @@
       "a": "fonti-obbligatorie",
       "tipo": "interpreta",
       "etichetta": "spiega la forza delle"
+    },
+    {
+      "da": "fonti-vietate",
+      "a": "fonti-del-diritto",
+      "tipo": "parte-di",
+      "etichetta": "sono un gruppo di"
+    },
+    {
+      "da": "regole-di-non-citazione",
+      "a": "creazione-giudiziale-del-diritto",
+      "tipo": "collegato",
+      "etichetta": "mostrano che si può dosare la"
+    },
+    {
+      "da": "il-concetto-di-diritto",
+      "a": "regola-di-riconoscimento",
+      "tipo": "testimonia",
+      "etichetta": "espone la"
+    },
+    {
+      "da": "relativizzazione-del-vincolo",
+      "a": "stare-decisis",
+      "tipo": "interpreta",
+      "etichetta": "spiega la forza dello"
+    },
+    {
+      "da": "diritto-sovralegale",
+      "a": "dibattito-hart-fuller",
+      "tipo": "influenza",
+      "etichetta": "fa da sfondo al"
+    },
+    {
+      "da": "dibattito-hart-fuller",
+      "a": "autorita",
+      "tipo": "collegato",
+      "etichetta": "discute i limiti dell'"
     }
   ],
   "eventi": [
@@ -565,86 +601,215 @@
     "figli": [
       {
         "testo": "L'idea di autorità",
+        "nota": "Forza che viene dallo status della fonte, non dalla correttezza",
         "concetto": "autorita",
         "figli": [
           {
             "testo": "Regole e precedenti: forza dallo status",
-            "nota": "retrospettivi; contro il proprio migliore giudizio"
+            "nota": "Retrospettivi; si seguono contro il proprio migliore giudizio",
+            "figli": [
+              {
+                "testo": "Regola",
+                "nota": "Si applica senza chiedersi se è buona",
+                "concetto": "regola"
+              },
+              {
+                "testo": "Precedente",
+                "nota": "Preclude di rivalutarne la correttezza",
+                "concetto": "precedente-giudiziale"
+              }
+            ]
           },
           {
             "testo": "Indipendenza dal contenuto",
-            "concetto": "indipendenza-dal-contenuto",
-            "nota": "«perché te lo dico io!»"
+            "nota": "«Perché te lo dico io!»: conta la fonte, non ciò che dice",
+            "concetto": "indipendenza-dal-contenuto"
           },
           {
             "testo": "≠ ragioni sostanziali (primo ordine)",
+            "nota": "Valgono per il contenuto: le accettiamo se ci convincono",
             "concetto": "ragioni-di-primo-ordine"
           },
           {
-            "testo": "Difesa: Socrate non fugge",
-            "concetto": "socrate"
+            "testo": "Obiezioni e difese",
+            "nota": "Da generazioni l'autorità è sfidata e difesa",
+            "figli": [
+              {
+                "testo": "Critica: obbedire è irrazionale",
+                "nota": "Agire contro il proprio giudizio solo perché qualcuno ordina"
+              },
+              {
+                "testo": "Difesa: Socrate non fugge",
+                "nota": "Accetta la condanna ingiusta dello Stato di Atene",
+                "concetto": "socrate"
+              }
+            ]
           },
           {
             "testo": "Casi limite: ordinamenti immorali",
-            "nota": "schiavi fuggitivi, nazismo, Sudafrica"
+            "nota": "Schiavi fuggitivi, nazismo, Sudafrica: applicare leggi ingiuste?",
+            "figli": [
+              {
+                "testo": "Dibattito Hart–Fuller",
+                "nota": "Discute anche l'autorità delle leggi naziste",
+                "concetto": "dibattito-hart-fuller"
+              },
+              {
+                "testo": "Diritto sovralegale (Radbruch)",
+                "nota": "Sfondo del dibattito: sopra la legge ingiusta c'è un diritto",
+                "concetto": "diritto-sovralegale"
+              }
+            ]
+          },
+          {
+            "testo": "Al centro del ragionamento giuridico",
+            "nota": "L'avvocato persuade con il linguaggio dell'autorità",
+            "concetto": "ragionamento-giuridico"
           }
         ]
       },
       {
         "testo": "Autorità ≠ persuasione",
+        "nota": "Nozioni opposte: si obbedisce senza essere convinti",
         "figli": [
           {
-            "testo": "Lo scienziato e i sette Nobel"
+            "testo": "Lo scienziato e i sette Nobel",
+            "nota": "Lo scienziato crede per le sue ricerche, non per le fonti"
           },
           {
             "testo": "Brandenburg v. Ohio",
-            "concetto": "brandenburg-v-ohio",
-            "nota": "si segue perché deciso dalla Corte Suprema"
+            "nota": "Si segue perché deciso dalla Corte Suprema",
+            "concetto": "brandenburg-v-ohio"
           },
           {
             "testo": "«Autorità persuasiva»: nome fuorviante",
+            "nota": "Se la fonte convince, non è autorità: meglio «facoltativa»",
             "concetto": "autorita-persuasiva"
           }
         ]
       },
       {
         "testo": "Tre gruppi di fonti",
+        "nota": "Conta se chi decide è libero di usare la fonte",
         "concetto": "fonti-del-diritto",
         "figli": [
           {
-            "testo": "Vietate: regole di non citazione",
-            "concetto": "regole-di-non-citazione",
-            "nota": "la corte decide quando creare diritto"
+            "testo": "Fonti vietate",
+            "nota": "Fonti che chi decide non può usare",
+            "concetto": "fonti-vietate",
+            "figli": [
+              {
+                "testo": "Regole di non citazione",
+                "nota": "Vietano di citare molte decisioni; oggi nelle corti statali",
+                "concetto": "regole-di-non-citazione"
+              },
+              {
+                "testo": "Il divieto è strano?",
+                "nota": "Dipende da che cosa è una decisione giudiziale",
+                "figli": [
+                  {
+                    "testo": "Se è predizione: strano",
+                    "nota": "Chi è in causa predice ciò che la corte farà"
+                  },
+                  {
+                    "testo": "Se è prova del diritto: dubbio",
+                    "nota": "Toglie all'avvocato materiale per mostrare il diritto"
+                  },
+                  {
+                    "testo": "Se è diritto creato: ragionevole",
+                    "nota": "Come un Parlamento, la corte dosa quando creare diritto",
+                    "concetto": "creazione-giudiziale-del-diritto"
+                  }
+                ]
+              }
+            ]
           },
           {
-            "testo": "Facoltative",
+            "testo": "Fonti facoltative",
+            "nota": "Uso libero: corti straniere o inferiori, dottrina, altro",
             "concetto": "fonti-facoltative",
-            "nota": "deferenza: la fonte ha più probabilmente ragione"
+            "figli": [
+              {
+                "testo": "Deferenza verso la fonte",
+                "nota": "La fonte ha più probabilmente ragione del giudice",
+                "concetto": "deferenza"
+              },
+              {
+                "testo": "Giustificazione minima",
+                "nota": "Qualcuno ha già detto lo stesso: forma debole di autorità"
+              }
+            ]
           },
           {
-            "testo": "Obbligatorie",
+            "testo": "Fonti obbligatorie",
+            "nota": "Obbligo reale ma non assoluto; meglio che «vincolanti»",
             "concetto": "fonti-obbligatorie",
-            "nota": "obbligo reale ma non assoluto"
+            "figli": [
+              {
+                "testo": "Relativizzazione del vincolo",
+                "nota": "L'obbligo cede a uno più forte senza smettere di obbligare",
+                "concetto": "relativizzazione-del-vincolo"
+              },
+              {
+                "testo": "Prevale la Corte Suprema",
+                "nota": "Sul Quarto circuito, per il tribunale del Maryland",
+                "concetto": "corte-suprema-degli-stati-uniti"
+              },
+              {
+                "testo": "Stare decisis",
+                "nota": "Forza reale ma non assoluta",
+                "concetto": "stare-decisis"
+              },
+              {
+                "testo": "Overruling",
+                "nota": "Solo con una «speciale giustificazione»",
+                "concetto": "overruling"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Come nasce l'autorità di una fonte",
+        "nota": "Vietate → facoltative → obbligatorie",
         "figli": [
           {
             "testo": "Differenza di grado, processo informale",
-            "nota": "più uso e accettazione, più autorità"
+            "nota": "Più uso e accettazione, più autorità"
+          },
+          {
+            "testo": "Common law: poche norme formali",
+            "nota": "Raramente una norma dice che cosa vale come diritto",
+            "concetto": "common-law"
           },
           {
             "testo": "Regola di riconoscimento come pratica",
+            "nota": "Per Schauer convenzioni fluide, come una lingua",
             "concetto": "regola-di-riconoscimento",
-            "nota": "convenzioni fluide, come una lingua"
+            "figli": [
+              {
+                "testo": "Herbert Hart",
+                "nota": "Ha formulato la nozione di regola di riconoscimento",
+                "concetto": "hart"
+              },
+              {
+                "testo": "Il concetto di diritto (1961)",
+                "nota": "L'opera di Hart in cui la nozione compare",
+                "concetto": "il-concetto-di-diritto"
+              }
+            ]
           },
           {
-            "testo": "Nuove fonti: straniere, non giuridiche"
+            "testo": "Ogni citazione sposta i confini",
+            "nota": "Citare un tipo di fonte lo rende più legittimo"
           },
           {
-            "testo": "Il diritto parla attraverso le sue fonti"
+            "testo": "Nuove fonti: straniere, non giuridiche",
+            "nota": "Riviste, libri, giornali citati dalle corti americane"
+          },
+          {
+            "testo": "Il diritto parla attraverso le sue fonti",
+            "nota": "I limiti del diritto sono quelli dell'autorità giuridica"
           }
         ]
       }

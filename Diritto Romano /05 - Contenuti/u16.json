@@ -983,10 +983,10 @@
       "etichetta": "istituisce per la tradizione le"
     },
     {
-      "da": "tribu-gentilizie",
-      "a": "curie",
+      "da": "curie",
+      "a": "tribu-gentilizie",
       "tipo": "parte-di",
-      "etichetta": "si dividono ciascuna in 10"
+      "etichetta": "sono 10 per ciascuna delle"
     },
     {
       "da": "curie",
@@ -1039,14 +1039,14 @@
     {
       "da": "lex-curiata-de-imperio",
       "a": "imperium",
-      "tipo": "collegato",
-      "etichetta": "riconosce l'"
+      "tipo": "crea",
+      "etichetta": "conferisce l'"
     },
     {
       "da": "rex",
       "a": "rex-sacrorum",
       "tipo": "evolve-in",
-      "etichetta": "nelle funzioni religiose diventa il"
+      "etichetta": "nei riti sopravvive nel"
     },
     {
       "da": "rex",
@@ -1073,16 +1073,16 @@
       "etichetta": "distribuisce i cittadini nelle"
     },
     {
-      "da": "classi-di-censo",
-      "a": "centuria",
+      "da": "centuria",
+      "a": "classi-di-censo",
       "tipo": "parte-di",
-      "etichetta": "si dividono in"
+      "etichetta": "è una suddivisione delle"
     },
     {
       "da": "ordinamento-centuriato",
       "a": "comizi-centuriati",
       "tipo": "evolve-in",
-      "etichetta": "diventa l'assemblea dei"
+      "etichetta": "si traduce nei"
     },
     {
       "da": "esercito-oplitico",
@@ -1105,7 +1105,7 @@
     {
       "da": "iuniores-e-seniores",
       "a": "centuria",
-      "tipo": "parte-di",
+      "tipo": "collegato",
       "etichetta": "dividono per età le"
     },
     {
@@ -1118,7 +1118,7 @@
       "da": "tribu-territoriali",
       "a": "tribu-gentilizie",
       "tipo": "supera",
-      "etichetta": "sostituiscono, con la residenza, le"
+      "etichetta": "sostituiscono con la residenza le"
     },
     {
       "da": "tribu-territoriali",
@@ -1136,7 +1136,7 @@
       "da": "dionigi-di-alicarnasso",
       "a": "ordinamento-centuriato",
       "tipo": "testimonia",
-      "etichetta": "descrive con cifre diverse da Livio l'"
+      "etichetta": "descrive, con altre cifre, l'"
     },
     {
       "da": "livio",
@@ -1165,14 +1165,14 @@
     {
       "da": "tarquinio-il-superbo",
       "a": "fine-della-monarchia",
-      "tipo": "causa",
-      "etichetta": "con la sua tirannide provoca la"
+      "tipo": "collegato",
+      "etichetta": "è l'ultimo re, cacciato con la"
     },
     {
       "da": "lucio-giunio-bruto",
       "a": "fine-della-monarchia",
       "tipo": "crea",
-      "etichetta": "guida la rivolta della"
+      "etichetta": "guida la"
     },
     {
       "da": "secessione-della-plebe",
@@ -1196,31 +1196,31 @@
       "da": "lex-publilia-voleronis",
       "a": "concilia-plebis",
       "tipo": "influenza",
-      "etichetta": "fa eleggere per tribù i magistrati dei"
+      "etichetta": "fa votare per tribù i"
     },
     {
-      "da": "tribuno-della-plebe",
-      "a": "ius-auxilii",
-      "tipo": "collegato",
-      "etichetta": "esercita lo"
+      "da": "ius-auxilii",
+      "a": "tribuno-della-plebe",
+      "tipo": "parte-di",
+      "etichetta": "è un potere del"
     },
     {
       "da": "conflitto-degli-ordini",
       "a": "nobilitas",
       "tipo": "evolve-in",
-      "etichetta": "si chiude con la formazione della"
+      "etichetta": "sfocia nella"
     },
     {
-      "da": "conflitto-degli-ordini",
-      "a": "lex-hortensia",
-      "tipo": "collegato",
-      "etichetta": "si conclude con la"
+      "da": "lex-hortensia",
+      "a": "conflitto-degli-ordini",
+      "tipo": "parte-di",
+      "etichetta": "è l'ultima tappa del"
     },
     {
-      "da": "tribuni-militari-con-potesta-consolare",
-      "a": "leges-liciniae-sextiae",
-      "tipo": "collegato",
-      "etichetta": "sono aboliti con le"
+      "da": "leges-liciniae-sextiae",
+      "a": "tribuni-militari-con-potesta-consolare",
+      "tipo": "supera",
+      "etichetta": "mettono fine ai"
     },
     {
       "da": "ager-publicus",
@@ -1245,6 +1245,114 @@
       "a": "senato",
       "tipo": "influenza",
       "etichetta": "aggiunge cento membri al"
+    },
+    {
+      "da": "plebe",
+      "a": "secessione-della-plebe",
+      "tipo": "crea",
+      "etichetta": "attua la"
+    },
+    {
+      "da": "patrizi",
+      "a": "plebe",
+      "tipo": "contrasta",
+      "etichetta": "si contrappongono alla"
+    },
+    {
+      "da": "intercessio",
+      "a": "tribuno-della-plebe",
+      "tipo": "parte-di",
+      "etichetta": "è un potere del"
+    },
+    {
+      "da": "sacrosanctitas",
+      "a": "tribuno-della-plebe",
+      "tipo": "parte-di",
+      "etichetta": "è una garanzia del"
+    },
+    {
+      "da": "lex-valeria-horatia",
+      "a": "sacrosanctitas",
+      "tipo": "influenza",
+      "etichetta": "riconosce per tutta la città la"
+    },
+    {
+      "da": "lex-hortensia",
+      "a": "plebiscito",
+      "tipo": "influenza",
+      "etichetta": "rende vincolanti per tutti i"
+    },
+    {
+      "da": "lex-canuleia",
+      "a": "conflitto-degli-ordini",
+      "tipo": "parte-di",
+      "etichetta": "è una tappa del"
+    },
+    {
+      "da": "leges-liciniae-sextiae",
+      "a": "conflitto-degli-ordini",
+      "tipo": "parte-di",
+      "etichetta": "sono una tappa del"
+    },
+    {
+      "da": "plebiscito-ogulnio",
+      "a": "conflitto-degli-ordini",
+      "tipo": "parte-di",
+      "etichetta": "è una tappa del"
+    },
+    {
+      "da": "lex-poetelia-papiria",
+      "a": "nexum",
+      "tipo": "supera",
+      "etichetta": "abolisce l'asservimento del"
+    },
+    {
+      "da": "leges-liciniae-sextiae",
+      "a": "pretore",
+      "tipo": "crea",
+      "etichetta": "istituiscono il"
+    },
+    {
+      "da": "nexum",
+      "a": "conflitto-degli-ordini",
+      "tipo": "causa",
+      "etichetta": "è una delle cause del"
+    },
+    {
+      "da": "comizi-centuriati",
+      "a": "comizi-curiati",
+      "tipo": "supera",
+      "etichetta": "ereditano le funzioni dei"
+    },
+    {
+      "da": "polibio",
+      "a": "costituzione-mista",
+      "tipo": "interpreta",
+      "etichetta": "descrive la"
+    },
+    {
+      "da": "tarquinio-il-superbo",
+      "a": "senato",
+      "tipo": "contrasta",
+      "etichetta": "governa senza il"
+    },
+    {
+      "da": "lucio-giunio-bruto",
+      "a": "console",
+      "tipo": "esempio-di",
+      "etichetta": "è, con Collatino, il primo"
+    },
+    {
+      "da": "varrone",
+      "a": "tribu-gentilizie",
+      "tipo": "interpreta",
+      "etichetta": "dice etruschi i nomi delle"
+    },
+    {
+      "da": "de-re-publica",
+      "a": "eta-regia",
+      "tipo": "testimonia",
+      "etichetta": "descrive la costituzione dell'"
     }
   ],
   "eventi": [
@@ -1601,145 +1709,334 @@
     "figli": [
       {
         "testo": "Fonti e sette re",
+        "nota": "753–509 a.C. secondo la cronologia tradizionale",
         "concetto": "eta-regia",
         "figli": [
           {
-            "testo": "Livio I · Dionigi I–IV · Cicerone rep. II",
-            "concetto": "annalisti",
-            "nota": "tutte tarde: tradizione ≠ ricostruzione"
+            "testo": "Le fonti",
+            "nota": "tutte tarde: distinguere tradizione e ricostruzione",
+            "figli": [
+              {
+                "testo": "Livio, Ab urbe condita I",
+                "nota": "età augustea: racconto continuo dei sette regni",
+                "concetto": "livio"
+              },
+              {
+                "testo": "Dionigi di Alicarnasso",
+                "nota": "Antichità romane I–IV: molti particolari istituzionali",
+                "concetto": "dionigi-di-alicarnasso"
+              },
+              {
+                "testo": "Cicerone, De re publica II",
+                "nota": "54–51 a.C.: la costituzione cresciuta re dopo re",
+                "concetto": "de-re-publica"
+              },
+              {
+                "testo": "Varrone",
+                "nota": "erudito: etimologie, riti, cronologia «varroniana»",
+                "concetto": "varrone"
+              },
+              {
+                "testo": "Annalisti",
+                "nota": "fonte di tutti: 3–4 secoli dopo i fatti",
+                "concetto": "annalisti",
+                "figli": [
+                  {
+                    "testo": "Fabio Pittore",
+                    "nota": "fine III sec. a.C.: il primo storico romano, scrive in greco",
+                    "concetto": "fabio-pittore"
+                  }
+                ]
+              },
+              {
+                "testo": "Archeologia",
+                "nota": "Palatino abitato nell'VIII sec. a.C., città nel VII, Etruschi nel VI"
+              },
+              {
+                "testo": "Lapis niger: «recei»",
+                "nota": "cippo del VI sec. a.C. (scoperto nel 1899): «al re»",
+                "concetto": "lapis-niger"
+              }
+            ]
           },
           {
             "testo": "Fase latino-sabina",
+            "nota": "strutture politiche, religiose, guerra ed espansione",
             "figli": [
               {
-                "testo": "Romolo · Numa",
+                "testo": "Romolo",
+                "nota": "753–716 a.C.: 3 tribù, 30 curie, senato di 100 patres",
                 "concetto": "romolo"
               },
               {
-                "testo": "Tullo Ostilio · Anco Marcio",
+                "testo": "Numa Pompilio",
+                "nota": "715–673 a.C.: re sacerdote, calendario e collegi sacerdotali",
+                "concetto": "numa-pompilio"
+              },
+              {
+                "testo": "Tullo Ostilio",
+                "nota": "672–641 a.C.: re guerriero, Alba Longa, Curia Hostilia",
                 "concetto": "tullo-ostilio"
+              },
+              {
+                "testo": "Anco Marcio",
+                "nota": "640–617 a.C.: ius fetiale, ponte Sublicio, Ostia",
+                "concetto": "anco-marcio"
               }
             ]
           },
           {
             "testo": "Fase etrusca",
+            "nota": "la città monumentale e l'ordinamento per censo",
             "figli": [
               {
                 "testo": "Tarquinio Prisco",
+                "nota": "616–579 a.C.: primo re etrusco, +100 senatori, Circo Massimo",
                 "concetto": "tarquinio-prisco"
               },
               {
                 "testo": "Servio Tullio",
+                "nota": "578–535 a.C.: il riformatore (censo, classi, tribù territoriali)",
                 "concetto": "servio-tullio"
               },
               {
                 "testo": "Tarquinio il Superbo",
+                "nota": "534–509 a.C.: il tiranno che governa senza il senato",
                 "concetto": "tarquinio-il-superbo"
               }
             ]
           },
           {
-            "testo": "Lapis niger: «recei»",
-            "concetto": "lapis-niger",
-            "nota": "VI sec. a.C., scoperto nel 1899"
+            "testo": "Perché proprio sette re?",
+            "nota": "date convenzionali: 35 anni di media per regno sono troppi"
           }
         ]
       },
       {
-        "testo": "Ordinamento più antico",
-        "concetto": "tribu-gentilizie",
+        "testo": "L'ordinamento più antico",
         "figli": [
           {
-            "testo": "3 tribù → 30 curie",
-            "concetto": "curie",
-            "nota": "Ramnes, Tities, Luceres"
-          },
-          {
-            "testo": "Rex: guerra, culto, giustizia",
-            "concetto": "rex",
+            "testo": "Tre tribù gentilizie",
+            "nota": "Ramnes, Tities, Luceres: per stirpe, non per luogo",
+            "concetto": "tribu-gentilizie",
             "figli": [
               {
-                "testo": "Interregnum: interrex 5 giorni",
-                "concetto": "interregnum"
-              },
-              {
-                "testo": "Inauguratio + lex curiata",
-                "concetto": "inauguratio"
+                "testo": "Trenta curie",
+                "nota": "10 per tribù: unità religiose, militari e di voto",
+                "concetto": "curie"
               }
             ]
           },
           {
-            "testo": "Senato dei patres",
-            "concetto": "patres",
-            "nota": "100 → 200 → 300 (patres conscripti)"
+            "testo": "Rex: guerra, culto, giustizia",
+            "nota": "scelto, non ereditario",
+            "concetto": "rex",
+            "figli": [
+              {
+                "testo": "Auspicia",
+                "nota": "segni degli dèi; alla morte del re tornano ai patres",
+                "concetto": "auspicia"
+              },
+              {
+                "testo": "Interregnum",
+                "nota": "senatori interreges per 5 giorni a turno",
+                "concetto": "interregnum"
+              },
+              {
+                "testo": "Inauguratio",
+                "nota": "un augure chiede a Giove un segno favorevole al nuovo re",
+                "concetto": "inauguratio"
+              },
+              {
+                "testo": "Lex curiata de imperio",
+                "nota": "votata dai comizi curiati sul potere del re",
+                "concetto": "lex-curiata-de-imperio"
+              }
+            ]
+          },
+          {
+            "testo": "Senato",
+            "nota": "consiglio del re; custodisce gli auspici nell'interregno",
+            "concetto": "senato",
+            "figli": [
+              {
+                "testo": "Patres",
+                "nota": "i capi delle famiglie: 100 sotto Romolo",
+                "concetto": "patres"
+              },
+              {
+                "testo": "Patres minorum gentium",
+                "nota": "i 100 senatori aggiunti da Tarquinio Prisco"
+              },
+              {
+                "testo": "Patres conscripti",
+                "nota": "inizio Repubblica: Bruto porta il senato a 300"
+              }
+            ]
           },
           {
             "testo": "Comizi curiati",
+            "nota": "votano per 30 curie; poi solo atti formali (30 littori)",
             "concetto": "comizi-curiati",
-            "nota": "poi solo atti formali: 30 littori"
+            "figli": [
+              {
+                "testo": "Adrogatio",
+                "nota": "atto familiare compiuto davanti all'assemblea curiata",
+                "concetto": "adrogatio"
+              },
+              {
+                "testo": "Testamentum calatis comitiis",
+                "nota": "testamento davanti ai comizi convocati due volte l'anno",
+                "concetto": "testamentum-calatis-comitiis"
+              }
+            ]
+          },
+          {
+            "testo": "Germe della costituzione mista",
+            "nota": "re, consiglio dei patres, popolo che approva (Polibio)",
+            "concetto": "costituzione-mista"
           }
         ]
       },
       {
         "testo": "Riforma serviana",
+        "nota": "classi di censo e 193 centurie: base di esercito e voto",
         "concetto": "ordinamento-centuriato",
         "figli": [
           {
-            "testo": "Censo → 5 classi",
-            "concetto": "classi-di-censo",
-            "nota": "100.000 … 11.000 assi (Dionigi: 12.500)"
+            "testo": "Censo",
+            "nota": "dichiarazione giurata di famiglia e patrimonio; poi i censori",
+            "concetto": "census"
+          },
+          {
+            "testo": "Principio timocratico",
+            "nota": "chi più ha, più dà alla guerra e più pesa nel voto",
+            "concetto": "timocrazia"
+          },
+          {
+            "testo": "Cinque classi di censo",
+            "nota": "da 100.000 a 11.000 assi (Dionigi: 12.500)",
+            "concetto": "classi-di-censo"
           },
           {
             "testo": "193 centurie",
+            "nota": "unità di leva e di voto, non sempre di cento uomini",
             "concetto": "centuria",
             "figli": [
               {
-                "testo": "18 cavalieri",
+                "testo": "18 centurie di cavalieri",
+                "nota": "12 di Servio + 6 antiche (sex suffragia)",
                 "concetto": "equites"
               },
               {
-                "testo": "170 delle classi (80 la prima)"
+                "testo": "170 delle classi",
+                "nota": "80 la prima, 20 la II, III e IV, 30 la V"
               },
               {
-                "testo": "5 senza armi",
-                "concetto": "capite-censi"
+                "testo": "5 centurie senza armi",
+                "figli": [
+                  {
+                    "testo": "Fabri",
+                    "nota": "2 centurie di artigiani, aggiunte alla I classe (Livio)"
+                  },
+                  {
+                    "testo": "Suonatori",
+                    "nota": "2 centurie di cornicines e tubicines, con la V classe"
+                  },
+                  {
+                    "testo": "Capite censi",
+                    "nota": "1 centuria di nullatenenti, esenti dal servizio",
+                    "concetto": "capite-censi"
+                  }
+                ]
               }
             ]
           },
           {
-            "testo": "Iuniores / seniores",
+            "testo": "Iuniores e seniores",
+            "nota": "17–46 anni in campo, oltre i 46 a difesa della città",
             "concetto": "iuniores-e-seniores"
           },
           {
             "testo": "Modello: falange oplitica",
+            "nota": "fanteria pesante armata a proprie spese",
             "concetto": "esercito-oplitico"
+          },
+          {
+            "testo": "Le divergenze tra le fonti",
+            "nota": "Livio, Dionigi e Cicerone: cifre diverse, totale 193"
           }
         ]
       },
       {
         "testo": "Voto, tribù, Repubblica",
-        "concetto": "comizi-centuriati",
         "figli": [
           {
-            "testo": "Voto per classi: 98 > 97",
-            "nota": "ci si ferma alla maggioranza"
+            "testo": "Comizi centuriati",
+            "nota": "nel Campo Marzio: decidono cavalieri e prima classe",
+            "concetto": "comizi-centuriati",
+            "figli": [
+              {
+                "testo": "Voto per classi: 98 su 193",
+                "nota": "raggiunta la maggioranza (97) ci si ferma"
+              },
+              {
+                "testo": "Riforma del III sec. a.C.",
+                "nota": "prima classe a 70 centurie, due per tribù"
+              },
+              {
+                "testo": "Centuria praerogativa",
+                "nota": "estratta a sorte, vota per prima e orienta le altre",
+                "concetto": "centuria-praerogativa"
+              }
+            ]
           },
           {
-            "testo": "Tribù territoriali: 4 urbane + rustiche",
+            "testo": "Tribù territoriali",
+            "nota": "per residenza: 4 urbane + rustiche; 35 dal 241 a.C.",
             "concetto": "tribu-territoriali",
-            "nota": "21 (495) → 25 (387) → 35 (241)"
+            "figli": [
+              {
+                "testo": "Comizi tributi",
+                "nota": "tutto il popolo per tribù: eleggono edili curuli e questori",
+                "concetto": "comizi-tributi"
+              },
+              {
+                "testo": "Concilia plebis",
+                "nota": "la sola plebe per tribù, convocata dai tribuni",
+                "concetto": "concilia-plebis"
+              }
+            ]
           },
           {
             "testo": "509 a.C.: cacciata dei re",
+            "nota": "dopo la violenza di Sesto Tarquinio a Lucrezia",
             "concetto": "fine-della-monarchia",
             "figli": [
               {
+                "testo": "Lucio Giunio Bruto",
+                "nota": "guida la rivolta; primo console con Collatino",
+                "concetto": "lucio-giunio-bruto"
+              },
+              {
                 "testo": "2 consoli annuali",
+                "nota": "l'imperium del re diviso: annualità e collegialità",
                 "concetto": "console"
               },
               {
                 "testo": "Rex sacrorum",
+                "nota": "conserva titolo e riti del re, senza potere politico",
                 "concetto": "rex-sacrorum"
+              },
+              {
+                "testo": "Dittatore",
+                "nota": "nel pericolo un comando unico, al massimo 6 mesi",
+                "concetto": "dittatore"
+              },
+              {
+                "testo": "Lex Valeria de provocatione",
+                "nota": "la tradizione la colloca nel 509 a.C. (Publicola)",
+                "concetto": "lex-valeria-de-provocatione"
               }
             ]
           }
@@ -1747,24 +2044,146 @@
       },
       {
         "testo": "Patrizi e plebei",
+        "nota": "494–287 a.C.: debiti, terra, leggi scritte, cariche",
         "concetto": "conflitto-degli-ordini",
         "figli": [
           {
-            "testo": "494: secessione, tribuni",
-            "concetto": "secessione-della-plebe"
+            "testo": "Due ordini",
+            "nota": "origine discussa; nel V sec. a.C. il patriziato è chiuso",
+            "figli": [
+              {
+                "testo": "Patrizi",
+                "nota": "discendenti dei patres: senato, magistrature, sacerdozi, auspici",
+                "concetto": "patrizi"
+              },
+              {
+                "testo": "Plebe",
+                "nota": "tutti gli altri cittadini, non solo i poveri",
+                "concetto": "plebe"
+              }
+            ]
           },
           {
-            "testo": "Tribuni: auxilium, intercessio",
+            "testo": "Le ragioni del conflitto",
+            "figli": [
+              {
+                "testo": "Nexum: i debiti",
+                "nota": "asservimento del debitore",
+                "concetto": "nexum"
+              },
+              {
+                "testo": "Ager publicus: la terra",
+                "nota": "la terra conquistata, da distribuire",
+                "concetto": "ager-publicus"
+              },
+              {
+                "testo": "Leggi scritte e cariche",
+                "nota": "contro consuetudini gestite da magistrati e pontefici patrizi"
+              }
+            ]
+          },
+          {
+            "testo": "Prima secessione, 494 a.C.",
+            "nota": "sul Monte Sacro (o sull'Aventino)",
+            "concetto": "secessione-della-plebe",
+            "figli": [
+              {
+                "testo": "Menenio Agrippa",
+                "nota": "l'apologo delle membra e dello stomaco",
+                "concetto": "menenio-agrippa"
+              },
+              {
+                "testo": "Altre secessioni: 449 e 287 a.C.",
+                "nota": "l'ultima sul Gianicolo"
+              }
+            ]
+          },
+          {
+            "testo": "Tribuni della plebe",
+            "nota": "solo plebei; 10 dal 457 a.C.; potere solo in città",
             "concetto": "tribuno-della-plebe",
-            "nota": "sacrosanctitas da lex sacrata; 10 dal 457"
+            "figli": [
+              {
+                "testo": "Ius auxilii",
+                "nota": "aiuto al singolo plebeo contro un magistrato",
+                "concetto": "ius-auxilii"
+              },
+              {
+                "testo": "Intercessio",
+                "nota": "veto contro gli atti dei magistrati",
+                "concetto": "intercessio"
+              },
+              {
+                "testo": "Sacrosanctitas",
+                "nota": "chi fa violenza al tribuno è sacer",
+                "concetto": "sacrosanctitas"
+              },
+              {
+                "testo": "Lex sacrata",
+                "nota": "giuramento della plebe che fonda l'inviolabilità",
+                "concetto": "lex-sacrata"
+              },
+              {
+                "testo": "Lex Publilia Voleronis",
+                "nota": "471 a.C.: magistrati plebei eletti per tribù",
+                "concetto": "lex-publilia-voleronis"
+              },
+              {
+                "testo": "Edili della plebe",
+                "nota": "custodi del tempio di Cerere e dell'archivio plebeo",
+                "concetto": "edili-della-plebe"
+              }
+            ]
           },
           {
-            "testo": "Tappe 451 → 287 a.C.",
-            "concetto": "lex-hortensia",
-            "nota": "XII Tavole, Canuleia, Licinie Sestie, Ogulnio, Hortensia"
+            "testo": "Tappe del pareggiamento",
+            "nota": "dal 451 al 287 a.C.",
+            "figli": [
+              {
+                "testo": "XII Tavole",
+                "nota": "451–450 a.C.: diritto scritto, conoscibile da tutti",
+                "concetto": "xii-tavole"
+              },
+              {
+                "testo": "Leges Valeriae Horatiae",
+                "nota": "449 a.C.: provocatio, inviolabilità dei tribuni",
+                "concetto": "lex-valeria-horatia"
+              },
+              {
+                "testo": "Lex Canuleia",
+                "nota": "445 a.C.: matrimonio tra patrizi e plebei",
+                "concetto": "lex-canuleia"
+              },
+              {
+                "testo": "Tribuni militari a potestà consolare",
+                "nota": "dal 444 a.C., aperti ai plebei, fino al 367",
+                "concetto": "tribuni-militari-con-potesta-consolare"
+              },
+              {
+                "testo": "Leges Liciniae Sextiae",
+                "nota": "367 a.C.: un console plebeo; nasce il pretore",
+                "concetto": "leges-liciniae-sextiae"
+              },
+              {
+                "testo": "Lex Poetelia Papiria",
+                "nota": "≈ 326 a.C.: fine dell'asservimento per debiti",
+                "concetto": "lex-poetelia-papiria"
+              },
+              {
+                "testo": "Plebiscito Ogulnio",
+                "nota": "300 a.C.: plebei pontefici e auguri",
+                "concetto": "plebiscito-ogulnio"
+              },
+              {
+                "testo": "Lex Hortensia",
+                "nota": "287 a.C.: i plebisciti vincolano tutto il popolo",
+                "concetto": "lex-hortensia"
+              }
+            ]
           },
           {
             "testo": "Esito: nobilitas",
+            "nota": "patrizi e plebei ricchi insieme: non nasce una democrazia",
             "concetto": "nobilitas"
           }
         ]

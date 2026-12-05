@@ -654,23 +654,26 @@
     {
       "da": "john-searle",
       "a": "la-costruzione-della-realta-sociale",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "scrive"
     },
     {
       "da": "john-searle",
       "a": "fatti-bruti-e-istituzionali",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "distingue"
     },
     {
       "da": "john-searle",
       "a": "x-conta-come-y-in-c",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "formula"
     },
     {
-      "da": "x-conta-come-y-in-c",
-      "a": "funzioni-agentive-di-status",
-      "tipo": "collegato",
-      "etichetta": "Y è una"
+      "da": "funzioni-agentive-di-status",
+      "a": "x-conta-come-y-in-c",
+      "tipo": "parte-di",
+      "etichetta": "sono la Y della formula"
     },
     {
       "da": "intenzionalita-collettiva",
@@ -682,60 +685,187 @@
       "da": "enunciato-performativo",
       "a": "x-conta-come-y-in-c",
       "tipo": "parte-di",
-      "etichetta": "veicola l'assegnazione"
+      "etichetta": "veicola il «conta come» di"
     },
     {
       "da": "john-searle",
       "a": "ontologia-sociale",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "indaga l'"
     },
     {
       "da": "intenzionalita-collettiva",
       "a": "contrattualismo",
       "tipo": "collegato",
-      "etichetta": "convenzione, come in Hart"
+      "etichetta": "è un accordo, come nel"
     },
     {
       "da": "jean-francois-lyotard",
       "a": "postmoderno",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "dà nome al"
     },
     {
       "da": "critical-legal-studies",
       "a": "postmoderno",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è un'epistemologia del"
     },
     {
-      "da": "law-and-literature",
-      "a": "law-and-film",
-      "tipo": "evolve-in"
+      "da": "law-and-film",
+      "a": "law-and-literature",
+      "tipo": "parte-di",
+      "etichetta": "nasce all'interno di"
     },
     {
       "da": "law-and-film",
       "a": "spettatore",
-      "tipo": "collegato",
-      "etichetta": "teoria dello spettatore giuridico"
+      "tipo": "parte-di",
+      "etichetta": "è una delle teorie dello"
     },
     {
       "da": "alf-ross",
       "a": "visual-legal-realism",
-      "tipo": "influenza"
+      "tipo": "influenza",
+      "etichetta": "ispira il"
     },
     {
       "da": "visual-legal-realism",
       "a": "law-and-film",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è una teoria di"
     },
     {
       "da": "john-searle",
       "a": "herbert-hart",
       "tipo": "collegato",
-      "etichetta": "seconda figura di osservante"
+      "etichetta": "è l'osservante postmoderno dopo"
     },
     {
       "da": "lawrence-friedman",
       "a": "cerchio-magico-del-diritto",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "ragiona sul"
+    },
+    {
+      "da": "jean-francois-lyotard",
+      "a": "la-condizione-postmoderna",
+      "tipo": "crea",
+      "etichetta": "scrive"
+    },
+    {
+      "da": "postmoderno",
+      "a": "grandi-narrazioni",
+      "tipo": "supera",
+      "etichetta": "mette fine alle"
+    },
+    {
+      "da": "james-boyd-white",
+      "a": "law-and-literature",
+      "tipo": "crea",
+      "etichetta": "inaugura"
+    },
+    {
+      "da": "richard-sherwin",
+      "a": "visual-legal-realism",
+      "tipo": "crea",
+      "etichetta": "teorizza il"
+    },
+    {
+      "da": "diritto-ed-economia",
+      "a": "postmoderno",
+      "tipo": "parte-di",
+      "etichetta": "è un'epistemologia del"
+    },
+    {
+      "da": "femminismo-giuridico",
+      "a": "postmoderno",
+      "tipo": "parte-di",
+      "etichetta": "è un'epistemologia del"
+    },
+    {
+      "da": "law-and-literature",
+      "a": "postmoderno",
+      "tipo": "parte-di",
+      "etichetta": "è un'epistemologia del"
+    },
+    {
+      "da": "law-in-film",
+      "a": "law-and-film",
+      "tipo": "parte-di",
+      "etichetta": "è un approccio di"
+    },
+    {
+      "da": "law-as-film",
+      "a": "law-and-film",
+      "tipo": "parte-di",
+      "etichetta": "è un approccio di"
+    },
+    {
+      "da": "film-as-law",
+      "a": "law-and-film",
+      "tipo": "parte-di",
+      "etichetta": "è un approccio di"
+    },
+    {
+      "da": "epistemologia-filmica",
+      "a": "law-in-film",
+      "tipo": "parte-di",
+      "etichetta": "è una ragione d'interesse del"
+    },
+    {
+      "da": "orange-is-the-new-black",
+      "a": "epistemologia-filmica",
+      "tipo": "esempio-di",
+      "etichetta": "è un esempio di"
+    },
+    {
+      "da": "law-as-film",
+      "a": "messa-in-scena",
+      "tipo": "interpreta",
+      "etichetta": "legge il diritto come"
+    },
+    {
+      "da": "leviatano",
+      "a": "messa-in-scena",
+      "tipo": "influenza",
+      "etichetta": "anticipa, col teatro, il"
+    },
+    {
+      "da": "attrazione-fatale",
+      "a": "film-as-law",
+      "tipo": "esempio-di",
+      "etichetta": "è un esempio di"
+    },
+    {
+      "da": "poliziottesco",
+      "a": "film-as-law",
+      "tipo": "esempio-di",
+      "etichetta": "è un esempio di"
+    },
+    {
+      "da": "anni-di-piombo",
+      "a": "poliziottesco",
+      "tipo": "collegato",
+      "etichetta": "chiudono il dibattito del"
+    },
+    {
+      "da": "effetto-csi",
+      "a": "law-as-film",
+      "tipo": "esempio-di",
+      "etichetta": "è un rischio studiato dal"
+    },
+    {
+      "da": "ontologia-sociale",
+      "a": "ontologia-giuridica",
+      "tipo": "evolve-in",
+      "etichetta": "applicata al diritto diventa"
+    },
+    {
+      "da": "john-searle",
+      "a": "realta-istituzionale",
+      "tipo": "crea",
+      "etichetta": "spiega la costruzione della"
     }
   ],
   "eventi": [
@@ -827,69 +957,318 @@
     "testo": "Searle e diritto e cinema",
     "figli": [
       {
-        "testo": "L'osservante che costruisce",
-        "concetto": "john-searle",
+        "testo": "Riepilogo: la teoria di Hart",
+        "nota": "Primo osservante: partecipa usando e interpretando le norme",
+        "concetto": "herbert-hart",
         "figli": [
           {
-            "testo": "Fatti bruti / istituzionali",
-            "concetto": "fatti-bruti-e-istituzionali"
+            "testo": "Il concetto di diritto",
+            "nota": "The Concept of Law, 1961",
+            "concetto": "il-concetto-di-diritto"
           },
           {
-            "testo": "Ontologia sociale e giuridica",
-            "concetto": "ontologia-sociale"
-          },
-          {
-            "testo": "X conta come Y in C",
-            "concetto": "x-conta-come-y-in-c"
+            "testo": "Sociologia descrittiva",
+            "nota": "Nome della teoria (Kelsen: dottrina pura; Ross: realismo giuridico)",
+            "concetto": "sociologia-descrittiva"
           }
         ]
       },
       {
-        "testo": "Le funzioni",
-        "concetto": "funzioni-agentive-di-status",
+        "testo": "John Searle: l'osservante che costruisce",
+        "nota": "Filosofo americano del linguaggio: partecipare è costruire la realtà",
+        "concetto": "john-searle",
         "figli": [
           {
-            "testo": "Non agentive: il cuore"
+            "testo": "La costruzione della realtà sociale",
+            "nota": "1995; rivista fino a Creare il mondo sociale (2010)",
+            "concetto": "la-costruzione-della-realta-sociale"
           },
           {
-            "testo": "Agentive non di status: fermacarte"
+            "testo": "Fatti bruti e fatti istituzionali",
+            "nota": "Esistono o no indipendentemente dall'osservatore",
+            "concetto": "fatti-bruti-e-istituzionali",
+            "figli": [
+              {
+                "testo": "Fatti bruti",
+                "nota": "Eventi naturali non alterati: la pioggia, la valanga, il cuore"
+              },
+              {
+                "testo": "Fatti istituzionali",
+                "nota": "Li costruiamo noi: norme, promesse, saluti, giuramenti"
+              }
+            ]
           },
           {
-            "testo": "Di status: studente, euro",
+            "testo": "Realtà istituzionale",
+            "nota": "Ciò che l'osservante costruisce; il diritto ne è una parte",
+            "concetto": "realta-istituzionale"
+          },
+          {
+            "testo": "Ontologia sociale",
+            "nota": "Condizioni di esistenza di atti e oggetti sociali",
+            "concetto": "ontologia-sociale",
+            "figli": [
+              {
+                "testo": "Ontologia giuridica",
+                "nota": "Gli atti giuridici sono atti sociali: l'osservante li costruisce",
+                "concetto": "ontologia-giuridica"
+              }
+            ]
+          },
+          {
+            "testo": "Searle realista: si parte dalla fisica",
+            "nota": "Base materiale dei fatti bruti, come gli effetti in Ross e Foucault"
+          }
+        ]
+      },
+      {
+        "testo": "X conta come Y in C",
+        "nota": "Formula per passare dal fatto bruto al fatto istituzionale",
+        "concetto": "x-conta-come-y-in-c",
+        "figli": [
+          {
+            "testo": "X: il fatto bruto",
+            "nota": "La base materiale, che il diritto non modifica"
+          },
+          {
+            "testo": "«Conta come»: linguaggio performativo",
+            "nota": "Fa cose con le parole: veicola l'assegnazione della funzione",
+            "concetto": "enunciato-performativo"
+          },
+          {
+            "testo": "Y: la funzione",
+            "nota": "Tre tipi di funzione",
+            "figli": [
+              {
+                "testo": "Non agentiva: il cuore",
+                "nota": "Caratterizza i fatti naturali, non dipende dall'osservatore"
+              },
+              {
+                "testo": "Agentiva non di status: fermacarte",
+                "nota": "Modifica la materia di X: fondamento oggettivo"
+              },
+              {
+                "testo": "Funzioni agentive di status",
+                "nota": "Poteri e doveri senza modificare X: studente, agente, euro",
+                "concetto": "funzioni-agentive-di-status"
+              }
+            ]
+          },
+          {
+            "testo": "C: il contesto",
+            "nota": "Lo spazio in cui l'assegnazione vale"
+          },
+          {
+            "testo": "Intenzionalità collettiva",
+            "nota": "Accordo convenzionale di tutti: fonda la funzione di status",
             "concetto": "intenzionalita-collettiva"
+          },
+          {
+            "testo": "Esempi della formula",
+            "nota": "Semplice ma problematica (unità 13)",
+            "figli": [
+              {
+                "testo": "La moneta",
+                "nota": "Metallo (X) vale un euro (Y) nell'Unione europea (C)"
+              },
+              {
+                "testo": "Il professore",
+                "nota": "Cambia lo status, non la persona: poteri riconosciuti da tutti"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Il postmoderno",
+        "nota": "Fine delle categorie moderne; logica del frammento",
         "concetto": "postmoderno",
         "figli": [
           {
-            "testo": "Fine delle grandi narrazioni",
-            "concetto": "jean-francois-lyotard"
+            "testo": "Jean-François Lyotard",
+            "nota": "Filosofo francese che dà nome al postmoderno",
+            "concetto": "jean-francois-lyotard",
+            "figli": [
+              {
+                "testo": "La condizione postmoderna",
+                "nota": "1979; il pensiero postmoderno si afferma negli anni Ottanta",
+                "concetto": "la-condizione-postmoderna"
+              }
+            ]
           },
           {
-            "testo": "CLS, femminismo, Law and Literature",
-            "concetto": "critical-legal-studies"
+            "testo": "Fine delle grandi narrazioni",
+            "nota": "In crisi Stato, sovranità, ordinamento, cittadinanza",
+            "concetto": "grandi-narrazioni"
+          },
+          {
+            "testo": "Saperi contaminati",
+            "nota": "Il diritto si conosce insieme a un altro sapere",
+            "figli": [
+              {
+                "testo": "Diritto ed economia",
+                "nota": "Il diritto alla luce dell'analisi economica",
+                "concetto": "diritto-ed-economia"
+              },
+              {
+                "testo": "Critical Legal Studies",
+                "nota": "Dietro ogni norma un interesse, di solito economico",
+                "concetto": "critical-legal-studies"
+              },
+              {
+                "testo": "Femminismo giuridico",
+                "nota": "Decostruisce le categorie dalla differenza sessuale",
+                "concetto": "femminismo-giuridico"
+              },
+              {
+                "testo": "Law and Literature",
+                "nota": "Fine anni Settanta: il diritto come narrazione",
+                "concetto": "law-and-literature",
+                "figli": [
+                  {
+                    "testo": "James Boyd White",
+                    "nota": "Il diritto è una delle grandi storie dell'Occidente",
+                    "concetto": "james-boyd-white"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Law and Film",
+        "nota": "Fine anni Ottanta, dentro Law and Literature: diritto e cinema",
         "concetto": "law-and-film",
         "figli": [
           {
             "testo": "Law in film",
-            "nota": "empatia, critica, epistemologia filmica"
+            "nota": "Come il cinema ha rappresentato il diritto",
+            "concetto": "law-in-film",
+            "figli": [
+              {
+                "testo": "Ragione didattica",
+                "nota": "Approccio empatico-cognitivo: immedesimazione con i personaggi"
+              },
+              {
+                "testo": "Ragione critica: Stanley Kubrick",
+                "nota": "Film che criticano il sistema giuridico, poi Orson Welles",
+                "concetto": "stanley-kubrick"
+              },
+              {
+                "testo": "Epistemologia filmica",
+                "nota": "Luoghi come il carcere li conosciamo solo dal cinema",
+                "concetto": "epistemologia-filmica",
+                "figli": [
+                  {
+                    "testo": "Locandine dei prison movies",
+                    "nota": "Immagine drammatica, lontana dal carcere reale"
+                  },
+                  {
+                    "testo": "Orange Is the New Black",
+                    "nota": "Carcere femminile: rompe l'immaginario collettivo",
+                    "concetto": "orange-is-the-new-black"
+                  }
+                ]
+              },
+              {
+                "testo": "Cerchio magico del diritto",
+                "nota": "Giudici, avvocati, imputati: noi ne restiamo fuori",
+                "concetto": "cerchio-magico-del-diritto",
+                "figli": [
+                  {
+                    "testo": "Lawrence Friedman",
+                    "nota": "Tra i primi a ragionare sull'apertura del discorso giuridico",
+                    "concetto": "lawrence-friedman"
+                  }
+                ]
+              }
+            ]
           },
           {
             "testo": "Law as film",
-            "concetto": "visual-legal-realism",
-            "nota": "sceneggiature, giurie, montaggio"
+            "nota": "Il diritto come rappresentazione di una rappresentazione",
+            "concetto": "law-as-film",
+            "figli": [
+              {
+                "testo": "Diritto come messa in scena",
+                "nota": "Il processo è un insieme di storie raccontate",
+                "concetto": "messa-in-scena"
+              },
+              {
+                "testo": "Leviatano di Hobbes",
+                "nota": "Già accosta il diritto al teatro, al palcoscenico",
+                "concetto": "leviatano"
+              },
+              {
+                "testo": "Atti come sceneggiature",
+                "nota": "Avvocati che usano i manuali di Bordwell e Thompson"
+              },
+              {
+                "testo": "Giurie e consulenti cinematografici",
+                "nota": "Giurie formate da cinema e serie TV; consulenti che studiano Law & Order"
+              },
+              {
+                "testo": "Visual legal realism",
+                "nota": "La pressione viene dalla norma percepita tramite cinema e serie",
+                "concetto": "visual-legal-realism",
+                "figli": [
+                  {
+                    "testo": "Richard Sherwin",
+                    "nota": "Lo teorizza riprendendo Ross",
+                    "concetto": "richard-sherwin"
+                  }
+                ]
+              },
+              {
+                "testo": "Prova scientifica e visiva",
+                "nota": "Prove da interpretare: anche il DNA",
+                "figli": [
+                  {
+                    "testo": "Effetto CSI",
+                    "nota": "Giurie convinte a priori dalla prova scientifica delle serie",
+                    "concetto": "effetto-csi"
+                  },
+                  {
+                    "testo": "Fuoricampo",
+                    "nota": "Ciò che l'inquadratura esclude",
+                    "concetto": "fuoricampo"
+                  },
+                  {
+                    "testo": "Montaggio",
+                    "nota": "Immagini rimontate per dire l'opposto; concetto comune al diritto",
+                    "concetto": "montaggio"
+                  }
+                ]
+              }
+            ]
           },
           {
             "testo": "Film as law",
-            "nota": "Attrazione fatale, poliziottesco"
+            "nota": "Il cinema ha un potere normativo e influenza il legislatore",
+            "concetto": "film-as-law",
+            "figli": [
+              {
+                "testo": "Attrazione fatale",
+                "nota": "Spinge la prima legge USA sullo stalking (California, 1990)",
+                "concetto": "attrazione-fatale"
+              },
+              {
+                "testo": "Poliziottesco",
+                "nota": "Anni Settanta-Ottanta: sfiducia nelle istituzioni; nasce dopo la riforma del carcere (1975)",
+                "concetto": "poliziottesco"
+              },
+              {
+                "testo": "Anni di piombo",
+                "nota": "La realtà supera la finzione: leggi speciali, fine del garantismo",
+                "concetto": "anni-di-piombo"
+              }
+            ]
+          },
+          {
+            "testo": "Una teoria dello spettatore",
+            "nota": "Diritto e cinema è una delle teorie dello spettatore giuridico",
+            "concetto": "spettatore"
           }
         ]
       }

@@ -460,14 +460,14 @@
     {
       "da": "sospensione-della-prescrizione",
       "a": "prescrizione",
-      "tipo": "contrasta",
-      "etichetta": "arresta la"
+      "tipo": "collegato",
+      "etichetta": "arresta il decorso della"
     },
     {
       "da": "interruzione-della-prescrizione",
       "a": "prescrizione",
-      "tipo": "contrasta",
-      "etichetta": "azzera la"
+      "tipo": "collegato",
+      "etichetta": "fa ripartire da capo la"
     },
     {
       "da": "decadenza",
@@ -485,7 +485,7 @@
       "da": "azione",
       "a": "autotutela",
       "tipo": "contrasta",
-      "etichetta": "è la regola rispetto all'"
+      "etichetta": "è la regola, eccezione è l'"
     },
     {
       "da": "pignoramento",
@@ -496,8 +496,8 @@
     {
       "da": "espropriazione-forzata",
       "a": "processo-esecutivo",
-      "tipo": "esempio-di",
-      "etichetta": "è la forma principale del"
+      "tipo": "parte-di",
+      "etichetta": "è la forma più frequente del"
     },
     {
       "da": "atto-pubblico",
@@ -527,19 +527,13 @@
       "da": "onere-della-prova",
       "a": "presunzione",
       "tipo": "collegato",
-      "etichetta": "può essere invertito dalla"
+      "etichetta": "può essere spostato da una"
     },
     {
       "da": "prescrizione-presuntiva",
       "a": "giuramento",
       "tipo": "collegato",
-      "etichetta": "si vince con il"
-    },
-    {
-      "da": "interruzione-della-prescrizione",
-      "a": "mora-del-debitore",
-      "tipo": "collegato",
-      "etichetta": "è prodotta dalla costituzione in"
+      "etichetta": "è superata solo con il"
     },
     {
       "da": "pignoramento",
@@ -554,10 +548,106 @@
       "etichetta": "attua la"
     },
     {
-      "da": "presunzione",
-      "a": "buona-fede-possessoria",
+      "da": "buona-fede-possessoria",
+      "a": "presunzione",
+      "tipo": "collegato",
+      "etichetta": "è oggetto di una"
+    },
+    {
+      "da": "mora-del-debitore",
+      "a": "interruzione-della-prescrizione",
+      "tipo": "causa",
+      "etichetta": "se intimata, produce l'"
+    },
+    {
+      "da": "computo-dei-termini",
+      "a": "prescrizione",
+      "tipo": "collegato",
+      "etichetta": "è dettato per la"
+    },
+    {
+      "da": "prescrizione",
+      "a": "obbligazione-naturale",
+      "tipo": "causa",
+      "etichetta": "lascia del debito solo un'"
+    },
+    {
+      "da": "usucapione",
+      "a": "prescrizione",
+      "tipo": "contrasta",
+      "etichetta": "fa acquistare, a differenza della"
+    },
+    {
+      "da": "diritti-indisponibili",
+      "a": "prescrizione",
+      "tipo": "contrasta",
+      "etichetta": "non sono soggetti alla"
+    },
+    {
+      "da": "proprieta",
+      "a": "prescrizione",
+      "tipo": "contrasta",
+      "etichetta": "non si estingue per"
+    },
+    {
+      "da": "prescrizione-presuntiva",
+      "a": "prescrizione",
+      "tipo": "contrasta",
+      "etichetta": "non estingue il diritto come la"
+    },
+    {
+      "da": "prescrizione-presuntiva",
+      "a": "confessione",
+      "tipo": "collegato",
+      "etichetta": "è superata anche con la"
+    },
+    {
+      "da": "prova-testimoniale",
+      "a": "prova-legale",
+      "tipo": "contrasta",
+      "etichetta": "è valutata liberamente, non è"
+    },
+    {
+      "da": "scrittura-privata",
+      "a": "prova-legale",
       "tipo": "esempio-di",
-      "etichetta": "legale relativa è la"
+      "etichetta": "se riconosciuta è una"
+    },
+    {
+      "da": "data-certa",
+      "a": "scrittura-privata",
+      "tipo": "collegato",
+      "etichetta": "rende opponibile ai terzi la"
+    },
+    {
+      "da": "diritto-di-ritenzione",
+      "a": "autotutela",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "eccezione-di-inadempimento",
+      "a": "autotutela",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "diffida-ad-adempiere",
+      "a": "autotutela",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "legittima-difesa-civile",
+      "a": "autotutela",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "esecuzione-specifica-dell-obbligo-di-contrarre",
+      "a": "processo-esecutivo",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma specifica del"
     }
   ],
   "eventi": [
@@ -2040,53 +2130,204 @@
         "testo": "Il tempo",
         "figli": [
           {
+            "testo": "Computo dei termini",
+            "nota": "art. 2963: non si conta il giorno iniziale, si conta l'ultimo",
+            "concetto": "computo-dei-termini"
+          },
+          {
             "testo": "Prescrizione",
-            "nota": "dieci anni",
-            "concetto": "prescrizione"
+            "nota": "estingue il diritto per inerzia del titolare (art. 2934)",
+            "concetto": "prescrizione",
+            "figli": [
+              {
+                "testo": "Inderogabilità",
+                "nota": "patti sui termini nulli (2936); rinuncia solo dopo il compimento"
+              },
+              {
+                "testo": "Diritti imprescrittibili",
+                "nota": "indisponibili, proprietà, petizione d'eredità, azione di nullità"
+              },
+              {
+                "testo": "Sospensione",
+                "nota": "inerzia giustificata: il tempo trascorso si somma (artt. 2941–2942)",
+                "concetto": "sospensione-della-prescrizione"
+              },
+              {
+                "testo": "Interruzione",
+                "nota": "esercizio o riconoscimento del diritto: riparte da capo (2945)",
+                "concetto": "interruzione-della-prescrizione"
+              },
+              {
+                "testo": "Durata",
+                "nota": "ordinaria 10 anni; 20 per diritti reali altrui; brevi 5, 2, 1 anno"
+              },
+              {
+                "testo": "Debito prescritto",
+                "nota": "obbligazione naturale: se pagato non si ripete (art. 2940)",
+                "concetto": "obbligazione-naturale"
+              }
+            ]
           },
           {
-            "testo": "Sospensione",
-            "concetto": "sospensione-della-prescrizione"
-          },
-          {
-            "testo": "Interruzione",
-            "concetto": "interruzione-della-prescrizione"
-          },
-          {
-            "testo": "Presuntiva",
+            "testo": "Prescrizione presuntiva",
+            "nota": "presume il pagamento; si vince solo con confessione o giuramento",
             "concetto": "prescrizione-presuntiva"
           },
           {
             "testo": "Decadenza",
-            "nota": "termine perentorio",
-            "concetto": "decadenza"
+            "nota": "atto non compiuto entro un termine perentorio; niente interruzione",
+            "concetto": "decadenza",
+            "figli": [
+              {
+                "testo": "Decadenza legale",
+                "nota": "su diritti indisponibili rilevata d'ufficio (art. 2969)"
+              },
+              {
+                "testo": "Decadenza giudiziale",
+                "nota": "termine del giudice: es. accettare l'eredità (art. 481)"
+              },
+              {
+                "testo": "Decadenza convenzionale",
+                "nota": "nulla se rende eccessivamente difficile il diritto (2965)"
+              }
+            ]
+          },
+          {
+            "testo": "Usucapione",
+            "nota": "prescrizione acquisitiva: il tempo fa acquistare un diritto",
+            "concetto": "usucapione"
           }
         ]
       },
       {
         "testo": "La tutela",
+        "nota": "divieto di farsi giustizia da sé: si chiede al giudice (art. 2907)",
         "figli": [
           {
-            "testo": "Azione",
-            "nota": "accertamento, condanna, costitutiva",
-            "concetto": "azione"
-          },
-          {
             "testo": "Autotutela",
-            "nota": "eccezionale",
-            "concetto": "autotutela"
+            "nota": "ammessa solo in casi eccezionali e tassativi",
+            "concetto": "autotutela",
+            "figli": [
+              {
+                "testo": "Diritto di ritenzione",
+                "nota": "trattenere la cosa altrui nei casi di legge",
+                "concetto": "diritto-di-ritenzione"
+              },
+              {
+                "testo": "Eccezione di inadempimento",
+                "nota": "rifiuto la mia prestazione se l'altro non esegue (art. 1460)",
+                "concetto": "eccezione-di-inadempimento"
+              },
+              {
+                "testo": "Diffida ad adempiere",
+                "nota": "art. 1454 c.c.",
+                "concetto": "diffida-ad-adempiere"
+              },
+              {
+                "testo": "Reazione allo spoglio",
+                "nota": "del possessore, finché l'aggressione è in corso"
+              },
+              {
+                "testo": "Legittima difesa",
+                "nota": "art. 2044 c.c.",
+                "concetto": "legittima-difesa-civile"
+              }
+            ]
           },
           {
-            "testo": "Giudicato",
-            "concetto": "cosa-giudicata"
+            "testo": "Azione",
+            "nota": "diritto di agire in giudizio (art. 24 Cost.); attore e convenuto",
+            "concetto": "azione",
+            "figli": [
+              {
+                "testo": "Processo di cognizione",
+                "nota": "stabilisce quale regola si applica alla lite",
+                "figli": [
+                  {
+                    "testo": "Sentenza di mero accertamento",
+                    "nota": "dichiara se un rapporto esiste"
+                  },
+                  {
+                    "testo": "Sentenza di condanna",
+                    "nota": "ordina al soccombente di pagare, consegnare…"
+                  },
+                  {
+                    "testo": "Sentenza costitutiva",
+                    "nota": "crea, modifica o estingue un rapporto: casi di legge (2908)"
+                  }
+                ]
+              },
+              {
+                "testo": "Sequestro conservativo",
+                "nota": "misura cautelare: conserva i beni per la futura sentenza",
+                "concetto": "sequestro-conservativo"
+              },
+              {
+                "testo": "Cosa giudicata",
+                "nota": "sentenza non più impugnabile, intangibile",
+                "concetto": "cosa-giudicata",
+                "figli": [
+                  {
+                    "testo": "Giudicato formale",
+                    "nota": "impedisce altre impugnazioni della stessa sentenza"
+                  },
+                  {
+                    "testo": "Giudicato sostanziale",
+                    "nota": "fa stato tra parti, eredi e aventi causa (art. 2909)"
+                  }
+                ]
+              }
+            ]
           },
           {
-            "testo": "Esecuzione",
-            "concetto": "processo-esecutivo"
-          },
-          {
-            "testo": "Pignoramento",
-            "concetto": "pignoramento"
+            "testo": "Processo esecutivo",
+            "nota": "attua coattivamente il comando della sentenza",
+            "concetto": "processo-esecutivo",
+            "figli": [
+              {
+                "testo": "Esecuzione in forma specifica",
+                "nota": "procura proprio il risultato dovuto",
+                "figli": [
+                  {
+                    "testo": "Consegna o rilascio",
+                    "nota": "l'ufficiale giudiziario consegna o libera la cosa (2930)"
+                  },
+                  {
+                    "testo": "Obbligo di fare fungibile",
+                    "nota": "eseguito da altri a spese dell'obbligato (2931)"
+                  },
+                  {
+                    "testo": "Obbligo di fare infungibile",
+                    "nota": "risarcimento e misure coercitive (art. 614-bis c.p.c.)"
+                  },
+                  {
+                    "testo": "Obbligo di contrarre",
+                    "nota": "la sentenza produce gli effetti del contratto (2932)",
+                    "concetto": "esecuzione-specifica-dell-obbligo-di-contrarre"
+                  },
+                  {
+                    "testo": "Obbligo di non fare",
+                    "nota": "distruzione di ciò che è stato fatto (2933)"
+                  }
+                ]
+              },
+              {
+                "testo": "Espropriazione forzata",
+                "nota": "vendita dei beni del debitore che non paga (art. 2910)",
+                "concetto": "espropriazione-forzata",
+                "figli": [
+                  {
+                    "testo": "Pignoramento",
+                    "nota": "vincola il bene: alienazioni inefficaci (art. 2913)",
+                    "concetto": "pignoramento"
+                  },
+                  {
+                    "testo": "Vendita forzata",
+                    "nota": "di regola senza incanto, spesso telematica"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -2094,29 +2335,148 @@
         "testo": "Le prove",
         "figli": [
           {
-            "testo": "Onere",
-            "nota": "art. 2697 c.c.",
-            "concetto": "onere-della-prova"
+            "testo": "Onere della prova",
+            "nota": "art. 2697: chi non prova il fatto perde su quel punto",
+            "concetto": "onere-della-prova",
+            "figli": [
+              {
+                "testo": "Fatti costitutivi",
+                "nota": "li prova chi fa valere il diritto"
+              },
+              {
+                "testo": "Fatti impeditivi ed estintivi",
+                "nota": "li prova chi eccepisce (anche modificativi)"
+              }
+            ]
+          },
+          {
+            "testo": "Efficacia delle prove",
+            "figli": [
+              {
+                "testo": "Prova legale",
+                "nota": "efficacia fissata dalla legge: vincola il giudice",
+                "concetto": "prova-legale"
+              },
+              {
+                "testo": "Prove liberamente apprezzate",
+                "nota": "prudente apprezzamento del giudice (art. 116 c.p.c.)"
+              },
+              {
+                "testo": "Precostituite e costituende",
+                "nota": "formate prima del processo (documenti) o nel processo"
+              }
+            ]
           },
           {
             "testo": "Documenti",
-            "concetto": "atto-pubblico"
+            "nota": "cose che rappresentano un fatto anche a distanza di tempo",
+            "figli": [
+              {
+                "testo": "Atto pubblico",
+                "nota": "pubblico ufficiale: piena prova fino a querela di falso",
+                "concetto": "atto-pubblico"
+              },
+              {
+                "testo": "Scrittura privata",
+                "nota": "firma autografa; riconosciuta o autenticata fa piena prova",
+                "concetto": "scrittura-privata",
+                "figli": [
+                  {
+                    "testo": "Data certa",
+                    "nota": "opponibile ai terzi: autenticazione, registrazione (2704)",
+                    "concetto": "data-certa"
+                  },
+                  {
+                    "testo": "Conversione formale",
+                    "nota": "atto pubblico invalido vale come scrittura privata (2701)"
+                  }
+                ]
+              },
+              {
+                "testo": "Documenti informatici",
+                "nota": "CAD (d.lgs. 82/2005): efficacia secondo il tipo di firma"
+              }
+            ]
           },
           {
-            "testo": "Testimonianza",
-            "concetto": "prova-testimoniale"
+            "testo": "Prova testimoniale",
+            "nota": "racconto di un terzo su fatti; la legge la limita",
+            "concetto": "prova-testimoniale",
+            "figli": [
+              {
+                "testo": "Limite di valore",
+                "nota": "art. 2721: il giudice può comunque ammetterla"
+              },
+              {
+                "testo": "Patti aggiunti o contrari",
+                "nota": "art. 2722: non ammessa per patti anteriori o contestuali"
+              },
+              {
+                "testo": "Contratti in forma scritta",
+                "nota": "art. 2725: solo se il documento è perso senza colpa"
+              },
+              {
+                "testo": "Eccezioni dell'art. 2724",
+                "nota": "principio di prova scritta, impossibilità, perdita incolpevole"
+              }
+            ]
           },
           {
-            "testo": "Presunzioni",
-            "concetto": "presunzione"
+            "testo": "Presunzione",
+            "nota": "da un fatto noto si risale a un fatto ignorato (art. 2727)",
+            "concetto": "presunzione",
+            "figli": [
+              {
+                "testo": "Legale assoluta",
+                "nota": "non ammette prova contraria (art. 599)"
+              },
+              {
+                "testo": "Legale relativa",
+                "nota": "ammette prova contraria: buona fede del possessore"
+              },
+              {
+                "testo": "Semplice",
+                "nota": "del giudice: indizi gravi, precisi e concordanti (2729)"
+              }
+            ]
           },
           {
             "testo": "Confessione",
-            "concetto": "confessione"
+            "nota": "dichiarazione di scienza di fatti a sé sfavorevoli (art. 2730)",
+            "concetto": "confessione",
+            "figli": [
+              {
+                "testo": "Giudiziale",
+                "nota": "piena prova contro chi l'ha resa (art. 2733)"
+              },
+              {
+                "testo": "Stragiudiziale",
+                "nota": "alla controparte piena prova; a un terzo valutata liberamente"
+              },
+              {
+                "testo": "Qualificata",
+                "nota": "con fatti aggiunti che ne modificano gli effetti (2734)"
+              }
+            ]
           },
           {
             "testo": "Giuramento",
-            "concetto": "giuramento"
+            "nota": "dichiarazione solenne di una parte su fatti a sé favorevoli",
+            "concetto": "giuramento",
+            "figli": [
+              {
+                "testo": "Giuramento decisorio",
+                "nota": "deferito dalla parte: decide la causa, niente prova contraria"
+              },
+              {
+                "testo": "Giuramento suppletorio",
+                "nota": "deferito dal giudice; varietà: l'estimatorio"
+              },
+              {
+                "testo": "La formula",
+                "nota": "senza riferimenti religiosi: C. cost. 149/1995 e 334/1996"
+              }
+            ]
           }
         ]
       }

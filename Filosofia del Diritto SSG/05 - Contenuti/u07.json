@@ -545,23 +545,25 @@
       "da": "las-meninas",
       "a": "osservatore",
       "tipo": "esempio-di",
-      "etichetta": "il pittore"
+      "etichetta": "mostra nel pittore l'"
     },
     {
       "da": "las-meninas",
       "a": "spettatore",
       "tipo": "esempio-di",
-      "etichetta": "chi guarda il quadro"
+      "etichetta": "mostra in chi guarda lo"
     },
     {
       "da": "osservatore",
       "a": "spettatore",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "si contrappone allo"
     },
     {
       "da": "michel-foucault",
       "a": "las-meninas",
-      "tipo": "interpreta"
+      "tipo": "interpreta",
+      "etichetta": "commenta"
     },
     {
       "da": "osservatore",
@@ -572,60 +574,68 @@
     {
       "da": "punto-di-vista-esterno",
       "a": "punto-di-vista-interno",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "si oppone al"
     },
     {
       "da": "max-weber",
       "a": "punto-di-vista-esterno",
       "tipo": "influenza",
-      "etichetta": "avalutatività"
+      "etichetta": "conia l'avalutatività del"
     },
     {
       "da": "dottrina-pura-del-diritto",
       "a": "punto-di-vista-esterno",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "adotta il"
     },
     {
       "da": "peter-winch",
       "a": "punto-di-vista-interno",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "teorizza il"
     },
     {
       "da": "wittgenstein",
       "a": "peter-winch",
-      "tipo": "influenza"
+      "tipo": "influenza",
+      "etichetta": "ispira"
     },
     {
       "da": "partecipante",
       "a": "punto-di-vista-interno",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "guarda il gioco dal"
     },
     {
       "da": "osservanti",
       "a": "partecipante",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "sono un tipo di"
     },
     {
       "da": "custodi-dell-osservanza",
       "a": "partecipante",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "sono un tipo di"
     },
     {
       "da": "alf-ross",
       "a": "efficacia",
       "tipo": "crea",
-      "etichetta": "privilegia"
+      "etichetta": "pone al centro l'"
     },
     {
       "da": "alf-ross",
       "a": "custodi-dell-osservanza",
       "tipo": "collegato",
-      "etichetta": "punto di vista delle corti"
+      "etichetta": "studia le strategie dei"
     },
     {
       "da": "alf-ross",
       "a": "macchina-sociale",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "concepisce l'"
     },
     {
       "da": "efficacia",
@@ -637,56 +647,103 @@
       "da": "gioco-degli-scacchi",
       "a": "alf-ross",
       "tipo": "collegato",
-      "etichetta": "strategie delle corti"
+      "etichetta": "illustra la tesi di"
     },
     {
       "da": "franco-cordero",
       "a": "gioco-degli-scacchi",
-      "tipo": "interpreta"
+      "tipo": "interpreta",
+      "etichetta": "adotta la"
     },
     {
       "da": "spinoza",
       "a": "thomas-hobbes",
-      "tipo": "contrasta"
+      "tipo": "contrasta",
+      "etichetta": "polemizza con"
     },
     {
       "da": "alf-ross",
       "a": "kelsen",
       "tipo": "contrasta",
-      "etichetta": "ribalta"
+      "etichetta": "capovolge"
     },
     {
-      "da": "logica-della-tensione",
-      "a": "custodi-dell-osservanza",
-      "tipo": "collegato",
-      "etichetta": "nasce dalla presenza dei"
+      "da": "custodi-dell-osservanza",
+      "a": "logica-della-tensione",
+      "tipo": "causa",
+      "etichetta": "generano la"
     },
     {
       "da": "logica-della-tensione",
       "a": "nesso-di-imputazione",
       "tipo": "contrasta",
-      "etichetta": "pressione reale contro dover essere ipotetico"
+      "etichetta": "si distingue dal"
     },
     {
       "da": "sociologia-del-diritto",
       "a": "punto-di-vista-esterno",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "è un sapere del"
     },
     {
       "da": "dogmatica-giuridica",
       "a": "punto-di-vista-esterno",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "è un sapere del"
     },
     {
       "da": "dottrina-pura-del-diritto",
       "a": "dogmatica-giuridica",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "rientra nella"
     },
     {
       "da": "codice-rocco",
       "a": "efficacia",
       "tipo": "esempio-di",
-      "etichetta": "valido ma non efficace"
+      "etichetta": "mostra norme valide prive di"
+    },
+    {
+      "da": "alf-ross",
+      "a": "fatto-psicosociale",
+      "tipo": "crea",
+      "etichetta": "concepisce la norma come"
+    },
+    {
+      "da": "alf-ross",
+      "a": "schema-di-previsione",
+      "tipo": "crea",
+      "etichetta": "concepisce la norma come"
+    },
+    {
+      "da": "spinoza",
+      "a": "perche-seguire-le-regole",
+      "tipo": "interpreta",
+      "etichetta": "si pone la domanda"
+    },
+    {
+      "da": "kelsen",
+      "a": "perche-seguire-le-regole",
+      "tipo": "interpreta",
+      "etichetta": "risponde con la validità a"
+    },
+    {
+      "da": "wittgenstein",
+      "a": "punto-di-vista-interno",
+      "tipo": "influenza",
+      "etichetta": "anticipa il"
+    },
+    {
+      "da": "osservatore",
+      "a": "partecipante",
+      "tipo": "evolve-in",
+      "etichetta": "diventa"
+    },
+    {
+      "da": "logica-della-tensione",
+      "a": "perche-seguire-le-regole",
+      "tipo": "interpreta",
+      "etichetta": "risponde dai custodi a"
     }
   ],
   "eventi": [
@@ -839,82 +896,213 @@
     "testo": "Il soggetto e i punti di vista",
     "figli": [
       {
-        "testo": "Terza critica: il soggetto",
-        "concetto": "destinatario-della-norma",
+        "testo": "Terza critica a Kelsen: il soggetto",
+        "nota": "Il soggetto è solo un centro di imputazione di interessi",
         "figli": [
           {
-            "testo": "Kelsen liberale, nessuna partecipazione"
+            "testo": "Destinatario della norma",
+            "nota": "Conta solo se una norma qualifica un suo atto",
+            "concetto": "destinatario-della-norma"
           },
           {
-            "testo": "Giuridificazione del mondo della vita",
+            "testo": "Kelsen: liberale ma senza partecipazione",
+            "nota": "Garantista, ma i destinatari restano fuori dalla teoria",
+            "concetto": "kelsen"
+          },
+          {
+            "testo": "Jürgen Habermas",
+            "nota": "Giuridificazione del mondo della vita (Lebenswelt)",
             "concetto": "jurgen-habermas"
           },
           {
-            "testo": "Vedere come",
-            "concetto": "wittgenstein"
+            "testo": "Ipernormazione",
+            "nota": "Mondo «colonizzato» dal diritto: piramide rovesciata",
+            "concetto": "ipernormazione"
+          },
+          {
+            "testo": "Perché devo seguire le regole?",
+            "nota": "Per Kelsen perché valide: risposta riduttiva",
+            "concetto": "perche-seguire-le-regole"
           }
         ]
       },
       {
-        "testo": "Las Meninas",
-        "concetto": "las-meninas",
+        "testo": "Come osservare: i modi del vedere",
+        "nota": "Il vedere dipende da che tipo di soggetto guarda",
         "figli": [
           {
-            "testo": "Osservatore: attivo, realtà",
-            "concetto": "osservatore"
+            "testo": "Ludwig Wittgenstein",
+            "nota": "Ricerche filosofiche: vedere è sempre «vedere come»",
+            "concetto": "wittgenstein"
           },
           {
-            "testo": "Spettatore: passivo, rappresentazione",
-            "concetto": "spettatore"
+            "testo": "Las Meninas",
+            "nota": "Quadro di Velázquez (XVII sec. d.C.): due sguardi",
+            "concetto": "las-meninas",
+            "figli": [
+              {
+                "testo": "Michel Foucault",
+                "nota": "Ne fa l'incipit di Le parole e le cose",
+                "concetto": "michel-foucault"
+              },
+              {
+                "testo": "Osservatore",
+                "nota": "Il pittore: sguardo attivo sulla realtà; è sempre osservante",
+                "concetto": "osservatore"
+              },
+              {
+                "testo": "Spettatore",
+                "nota": "Noi, fuori campo: sguardo passivo su una rappresentazione",
+                "concetto": "spettatore"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Punti di vista",
+        "nota": "Prospettiva costruita per conoscere un oggetto",
         "concetto": "punto-di-vista",
         "figli": [
           {
             "testo": "Esterno: oggettivo",
+            "nota": "Imparziale, avalutativo, asettico: il signore col binocolo",
             "concetto": "punto-di-vista-esterno",
-            "nota": "imparziale, avalutativo (Weber), asettico; Kelsen"
+            "figli": [
+              {
+                "testo": "Max Weber",
+                "nota": "Padre delle scienze sociali: a lui si deve «avalutativo»",
+                "concetto": "max-weber"
+              },
+              {
+                "testo": "Sociologia del diritto",
+                "nota": "Studia oggettivamente i comportamenti dei destinatari",
+                "concetto": "sociologia-del-diritto"
+              },
+              {
+                "testo": "Dogmatica giuridica",
+                "nota": "Costruisce il diritto in chiave logico-formale",
+                "concetto": "dogmatica-giuridica"
+              },
+              {
+                "testo": "Dottrina pura del diritto",
+                "nota": "Kelsen: oggettività senza osservatore, logica a priori",
+                "concetto": "dottrina-pura-del-diritto"
+              }
+            ]
           },
           {
             "testo": "Interno: soggettivo",
+            "nota": "Si immedesima: condivide ragioni ed emozioni del gruppo",
             "concetto": "punto-di-vista-interno",
-            "nota": "Winch, Wittgenstein; partecipante"
+            "figli": [
+              {
+                "testo": "Peter Winch",
+                "nota": "L'idea di una scienza sociale (1958): teoria dei punti di vista",
+                "concetto": "peter-winch"
+              },
+              {
+                "testo": "Il direttore che si fa detenuto",
+                "nota": "Brubaker (1980): dall'interno scopre abusi invisibili"
+              },
+              {
+                "testo": "Baruch Spinoza",
+                "nota": "Trattato teologico-politico (1670), in polemica con Hobbes",
+                "concetto": "spinoza"
+              },
+              {
+                "testo": "Thomas Hobbes",
+                "nota": "Leviatano: il diritto poggia su un'emozione, la paura",
+                "concetto": "thomas-hobbes"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "I partecipanti al diritto",
+        "testo": "I partecipanti al gioco del diritto",
+        "nota": "Chi usa le norme; nel calcio giocatori e arbitro",
         "concetto": "partecipante",
         "figli": [
           {
             "testo": "Osservanti",
+            "nota": "Usano e seguono le norme: i giocatori",
             "concetto": "osservanti"
           },
           {
             "testo": "Custodi dell'osservanza",
+            "nota": "Le corti: l'arbitro che garantisce il gioco",
             "concetto": "custodi-dell-osservanza",
-            "nota": "corti, videocamere; logica della tensione"
+            "figli": [
+              {
+                "testo": "Logica della tensione",
+                "nota": "La sola presenza del custode spinge a seguire le regole",
+                "concetto": "logica-della-tensione"
+              },
+              {
+                "testo": "Dispositivi tecnologici",
+                "nota": "La telecamera al semaforo: controllo preventivo",
+                "concetto": "dispositivo"
+              },
+              {
+                "testo": "Le immagini vanno interpretate",
+                "nota": "Rodney King: agenti assolti (1992), poi condannati (1993)"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Ross: norme efficaci",
+        "testo": "Alf Ross: le norme efficaci",
+        "nota": "Giurista danese: si seguono le regole applicate dalle corti",
         "concetto": "alf-ross",
         "figli": [
           {
-            "testo": "Scacchi: regole e strategie",
-            "concetto": "gioco-degli-scacchi"
+            "testo": "Metafora degli scacchi",
+            "nota": "Osservare il gioco, apprenderne le regole, prevederne le strategie",
+            "concetto": "gioco-degli-scacchi",
+            "figli": [
+              {
+                "testo": "Franco Cordero",
+                "nota": "«Un gioco degli scacchi un po' più serio»",
+                "concetto": "franco-cordero"
+              },
+              {
+                "testo": "Il rosso e le strisce",
+                "nota": "Norme ugualmente valide, pressione molto diversa"
+              }
+            ]
           },
           {
-            "testo": "Efficacia > validità",
+            "testo": "Efficacia",
+            "nota": "Contano le norme che le corti applicano davvero",
             "concetto": "efficacia",
-            "nota": "codice Rocco non applicato"
+            "figli": [
+              {
+                "testo": "A confronto: la validità",
+                "nota": "Per Kelsen basta la forma tipica della legge",
+                "concetto": "validita"
+              },
+              {
+                "testo": "Codice Rocco",
+                "nota": "Codice penale del 1930: norme valide ma lettera morta",
+                "concetto": "codice-rocco"
+              }
+            ]
+          },
+          {
+            "testo": "Fatto psicosociale",
+            "nota": "La norma come pressione: empiria, non trascendentale",
+            "concetto": "fatto-psicosociale"
+          },
+          {
+            "testo": "Schema di previsione",
+            "nota": "Prevede come decideranno le corti in casi simili",
+            "concetto": "schema-di-previsione"
           },
           {
             "testo": "Ordinamento come macchina",
+            "nota": "Ronzio del motore; le corti sono i meccanici",
             "concetto": "macchina-sociale"
           }
         ]

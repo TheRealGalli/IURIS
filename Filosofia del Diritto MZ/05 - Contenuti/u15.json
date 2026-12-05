@@ -421,13 +421,13 @@
       "da": "jerome-frank",
       "a": "realismo-giuridico-americano",
       "tipo": "parte-di",
-      "etichetta": "è fondatore del"
+      "etichetta": "è tra i fondatori del"
     },
     {
       "da": "joseph-hutcheson",
       "a": "realismo-giuridico-americano",
       "tipo": "parte-di",
-      "etichetta": "è fondatore del"
+      "etichetta": "è tra i fondatori del"
     },
     {
       "da": "karl-llewellyn",
@@ -444,13 +444,13 @@
     {
       "da": "jerome-frank",
       "a": "giustificazione-ex-post",
-      "tipo": "interpreta",
+      "tipo": "crea",
       "etichetta": "teorizza la"
     },
     {
       "da": "joseph-hutcheson",
       "a": "giustificazione-ex-post",
-      "tipo": "interpreta",
+      "tipo": "crea",
       "etichetta": "teorizza la"
     },
     {
@@ -474,8 +474,8 @@
     {
       "da": "underhill-moore",
       "a": "regole-di-carta",
-      "tipo": "interpreta",
-      "etichetta": "verifica empiricamente il peso delle"
+      "tipo": "collegato",
+      "etichetta": "misura il peso reale delle"
     },
     {
       "da": "underhill-moore",
@@ -535,13 +535,7 @@
       "da": "critical-legal-studies",
       "a": "realismo-giuridico-americano",
       "tipo": "collegato",
-      "etichetta": "riprendono il"
-    },
-    {
-      "da": "critical-legal-studies",
-      "a": "indeterminatezza-del-diritto",
-      "tipo": "collegato",
-      "etichetta": "insistono sull'"
+      "etichetta": "condividono i temi del"
     },
     {
       "da": "giustificazione-ex-post",
@@ -554,6 +548,24 @@
       "a": "realismo-giuridico-americano",
       "tipo": "contrasta",
       "etichetta": "è la caricatura del"
+    },
+    {
+      "da": "effetto-selettivo",
+      "a": "casi-difficili",
+      "tipo": "causa",
+      "etichetta": "porta in giudizio soprattutto i"
+    },
+    {
+      "da": "karl-llewellyn",
+      "a": "effetto-selettivo",
+      "tipo": "collegato",
+      "etichetta": "riconosce l'"
+    },
+    {
+      "da": "casi-facili",
+      "a": "casi-difficili",
+      "tipo": "contrasta",
+      "etichetta": "si distinguono dai"
     }
   ],
   "eventi": [
@@ -666,96 +678,163 @@
     "figli": [
       {
         "testo": "Holmes, precursore",
+        "nota": "Sposta lo sguardo da ciò che la norma dice a ciò che i giudici fanno",
         "concetto": "oliver-wendell-holmes",
         "figli": [
           {
-            "testo": "Non logica ma esperienza"
+            "testo": "Non logica ma esperienza",
+            "nota": "«The Common Law» (1881)"
           },
           {
             "testo": "Bad man",
+            "nota": "Guarda solo a ciò che il diritto fa per lui e a lui (1897)",
             "concetto": "bad-man"
           },
           {
             "testo": "Diritto come predizione",
+            "nota": "Ciò che le corti probabilmente faranno in realtà",
             "concetto": "teoria-predittiva-del-diritto"
           },
           {
-            "testo": "Ma il diritto vigente decide ancora"
+            "testo": "Ma il diritto vigente decide ancora",
+            "nota": "Scelte politiche solo nei mutamenti della giurisprudenza"
           }
         ]
       },
       {
         "testo": "I realisti (anni Trenta)",
+        "nota": "Si decide per ragioni non giuridiche, poi si giustifica",
         "concetto": "realismo-giuridico-americano",
         "figli": [
           {
-            "testo": "Frank e Hutcheson",
-            "concetto": "jerome-frank",
-            "nota": "prima la decisione, poi la giustificazione"
+            "testo": "Frank e Hutcheson: prima la decisione",
+            "nota": "Poi la ricerca delle fonti che la giustificano",
+            "figli": [
+              {
+                "testo": "Jerome Frank",
+                "nota": "Fattori extragiuridici e personali, legati al caso (1930)",
+                "concetto": "jerome-frank"
+              },
+              {
+                "testo": "Joseph Hutcheson",
+                "nota": "L'intuizione, lo «hunch» («The Judgment Intuitive», 1929)",
+                "concetto": "joseph-hutcheson"
+              }
+            ]
           },
           {
-            "testo": "Llewellyn: regole reali / di carta",
-            "concetto": "regole-di-carta"
+            "testo": "Karl Llewellyn",
+            "nota": "I giudici seguono regole generali, ma non quelle dei codici",
+            "concetto": "karl-llewellyn",
+            "figli": [
+              {
+                "testo": "Regole di carta",
+                "nota": "Quelle scritte, distinte dalle regole reali",
+                "concetto": "regole-di-carta"
+              },
+              {
+                "testo": "Proposta di ricerca empirica",
+                "nota": "Per scoprire le vere regole del sistema"
+              }
+            ]
           },
           {
             "testo": "Moore: ricerca empirica",
+            "nota": "Misura quanto le norme pesino davvero sugli esiti",
             "concetto": "underhill-moore"
+          },
+          {
+            "testo": "Non è la «teoria digestiva»",
+            "nota": "Caricatura: per i realisti le decisioni sono prevedibili",
+            "concetto": "teoria-digestiva"
           }
         ]
       },
       {
         "testo": "La tesi",
+        "nota": "Ipotesi empirica in due parti",
         "figli": [
           {
             "testo": "Decisione per ragioni extragiuridiche",
-            "nota": "intuizione, parti, giustizia, politica"
+            "nota": "Intuizione, parti, giustizia, politica"
           },
           {
             "testo": "Giustificazione ex post sempre disponibile",
+            "nota": "Si trova quasi sempre una motivazione giuridica",
             "concetto": "giustificazione-ex-post"
           },
           {
             "testo": "Indeterminatezza delle fonti",
-            "concetto": "indeterminatezza-del-diritto",
-            "nota": "fonti per entrambe le parti"
+            "nota": "Fonti di peso simile per entrambe le parti",
+            "concetto": "indeterminatezza-del-diritto"
           },
           {
-            "testo": "Limite: solo casi difficili",
-            "concetto": "effetto-selettivo"
+            "testo": "Limite: vale per i casi difficili",
+            "nota": "Riconosciuto da Llewellyn",
+            "figli": [
+              {
+                "testo": "Casi chiari: raramente liti",
+                "nota": "Il diritto favorisce una parte sola",
+                "concetto": "casi-facili"
+              },
+              {
+                "testo": "Casi difficili",
+                "nota": "Giustificazioni rispettabili per molte soluzioni",
+                "concetto": "casi-difficili"
+              },
+              {
+                "testo": "Effetto selettivo",
+                "nota": "In giudizio arrivano i casi con argomenti per entrambi",
+                "concetto": "effetto-selettivo"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Verifica empirica",
+        "nota": "Il realismo si prova osservando i giudici reali",
         "figli": [
           {
             "testo": "Corte Suprema: confermato",
+            "nota": "70 casi su 9.000, temi su cui i giudici hanno opinioni forti",
             "concetto": "corte-suprema-degli-stati-uniti"
           },
           {
-            "testo": "Corti inferiori: il diritto conta di più"
+            "testo": "Corti inferiori: il diritto conta di più",
+            "nota": "Più di quanto pensassero i realisti radicali"
           },
           {
-            "testo": "Vale per le questioni ideologiche"
+            "testo": "Vale per le questioni ideologiche",
+            "nota": "Meno per le questioni tecniche"
           }
         ]
       },
       {
         "testo": "Eredità",
+        "nota": "Il realismo come programma di ricerca",
         "figli": [
           {
-            "testo": "L'avvocato: ragioni reali + norme"
+            "testo": "L'avvocato: ragioni reali + norme",
+            "nota": "Fa leva sulle basi reali e offre i riferimenti normativi"
           },
           {
             "testo": "Modello degli atteggiamenti",
+            "nota": "Scienza politica: alla Corte Suprema decide l'ideologia",
             "concetto": "modello-degli-atteggiamenti"
           },
           {
             "testo": "Critical Legal Studies",
+            "nota": "Anni '70–'80: anche loro sui fattori extragiuridici",
             "concetto": "critical-legal-studies"
           },
           {
-            "testo": "Verità relativa a un ambito"
+            "testo": "Perché oggi conta poco: 4 ipotesi",
+            "nota": "Tesi false; altri abiti; linguaggio della giustificazione; minaccioso"
+          },
+          {
+            "testo": "Verità relativa a un ambito",
+            "nota": "Cambia con corte, livello e tipo di questione"
           }
         ]
       }

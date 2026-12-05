@@ -540,40 +540,34 @@
   ],
   "relazioni": [
     {
-      "da": "odoacre",
-      "a": "teodorico",
-      "tipo": "contrasta",
-      "etichetta": "è sconfitto da"
-    },
-    {
       "da": "teodorico",
-      "a": "hospitalitas",
-      "tipo": "crea",
-      "etichetta": "applica ai Goti l'"
+      "a": "odoacre",
+      "tipo": "supera",
+      "etichetta": "sconfigge e sostituisce"
     },
     {
-      "da": "germani",
-      "a": "fara",
-      "tipo": "parte-di",
-      "etichetta": "si organizzano in"
+      "da": "hospitalitas",
+      "a": "teodorico",
+      "tipo": "influenza",
+      "etichetta": "ispira la politica di"
     },
     {
       "da": "fara",
-      "a": "exercitus",
+      "a": "germani",
       "tipo": "parte-di",
-      "etichetta": "compone l'"
+      "etichetta": "riunisce più famiglie dei"
     },
     {
-      "da": "germani",
-      "a": "exercitus",
-      "tipo": "crea",
-      "etichetta": "decidono nell'"
+      "da": "exercitus",
+      "a": "germani",
+      "tipo": "parte-di",
+      "etichetta": "è l'assemblea in armi dei"
     },
     {
-      "da": "faida",
-      "a": "guidrigildo",
-      "tipo": "evolve-in",
-      "etichetta": "si evita pagando il"
+      "da": "guidrigildo",
+      "a": "faida",
+      "tipo": "contrasta",
+      "etichetta": "serve a evitare la"
     },
     {
       "da": "germani",
@@ -591,19 +585,19 @@
       "da": "ordalia",
       "a": "faida",
       "tipo": "collegato",
-      "etichetta": "completa la giustizia privata della"
+      "etichetta": "è giustizia privata come la"
     },
     {
       "da": "exercitus",
       "a": "faida",
-      "tipo": "interpreta",
-      "etichetta": "può intervenire nelle liti della"
+      "tipo": "collegato",
+      "etichetta": "può intervenire dopo la"
     },
     {
       "da": "germani",
       "a": "personalita-del-diritto",
       "tipo": "causa",
-      "etichetta": "danno origine alla"
+      "etichetta": "con il loro arrivo causano la"
     },
     {
       "da": "personalita-del-diritto",
@@ -614,30 +608,26 @@
     {
       "da": "regni-romano-germanici",
       "a": "personalita-del-diritto",
-      "tipo": "collegato",
-      "etichetta": "applicano la"
+      "tipo": "crea",
+      "etichetta": "adottano la"
     },
     {
       "da": "volgarismo",
       "a": "leges-barbarorum",
       "tipo": "influenza",
-      "etichetta": "spinge a mettere per iscritto le"
-    },
-    {
-      "da": "leges-barbarorum",
-      "a": "codice-di-eurico",
-      "tipo": "collegato",
-      "etichetta": "comprendono il"
+      "etichetta": "passa istituti alle"
     },
     {
       "da": "codice-di-eurico",
       "a": "leges-barbarorum",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "è una delle prime"
     },
     {
       "da": "pactus-legis-salicae",
       "a": "leges-barbarorum",
-      "tipo": "esempio-di"
+      "tipo": "esempio-di",
+      "etichetta": "è una delle"
     },
     {
       "da": "pactus-legis-salicae",
@@ -655,37 +645,31 @@
       "da": "alarico-ii",
       "a": "lex-romana-visigothorum",
       "tipo": "crea",
-      "etichetta": "emana"
-    },
-    {
-      "da": "alarico-ii",
-      "a": "codice-di-eurico",
-      "tipo": "collegato",
-      "etichetta": "è figlio dell'autore del"
+      "etichetta": "emana nel 506 la"
     },
     {
       "da": "lex-romana-visigothorum",
       "a": "lex-romana-burgundionum",
       "tipo": "collegato",
-      "etichetta": "è più importante della"
+      "etichetta": "è l'equivalente visigoto della"
     },
     {
       "da": "lex-romana-visigothorum",
       "a": "personalita-del-diritto",
       "tipo": "esempio-di",
-      "etichetta": "è diritto dei Romani secondo la"
+      "etichetta": "applica ai Romani la"
     },
     {
       "da": "lex-romana-burgundionum",
       "a": "personalita-del-diritto",
       "tipo": "esempio-di",
-      "etichetta": "è diritto dei Romani secondo la"
+      "etichetta": "applica ai Romani la"
     },
     {
       "da": "lex-romana-visigothorum",
       "a": "volgarismo",
       "tipo": "testimonia",
-      "etichetta": "raccoglie il diritto romano"
+      "etichetta": "documenta il"
     },
     {
       "da": "regni-romano-germanici",
@@ -702,8 +686,8 @@
     {
       "da": "teodorico",
       "a": "regni-romano-germanici",
-      "tipo": "esempio-di",
-      "etichetta": "guida uno dei"
+      "tipo": "crea",
+      "etichetta": "fonda in Italia uno dei"
     },
     {
       "da": "guerra-gotica",
@@ -718,10 +702,10 @@
       "etichetta": "porta in Italia l'"
     },
     {
-      "da": "esarca",
-      "a": "ducato-bizantino",
-      "tipo": "collegato",
-      "etichetta": "governa attraverso i"
+      "da": "ducato-bizantino",
+      "a": "esarca",
+      "tipo": "parte-di",
+      "etichetta": "dipende dall'"
     },
     {
       "da": "benedetto-da-norcia",
@@ -733,25 +717,19 @@
       "da": "regola-benedettina",
       "a": "diritto-canonico",
       "tipo": "parte-di",
-      "etichetta": "è fonte del"
-    },
-    {
-      "da": "trattato-di-verdun",
-      "a": "regni-romano-germanici",
-      "tipo": "collegato",
-      "etichetta": "nasce dall'Europa germanica dei"
+      "etichetta": "è una fonte del"
     },
     {
       "da": "territorialita-del-diritto",
       "a": "regni-romano-germanici",
-      "tipo": "evolve-in",
-      "etichetta": "riaffiora nei tardi"
+      "tipo": "collegato",
+      "etichetta": "col tempo riaffiora nei"
     },
     {
       "da": "volgarismo",
       "a": "personalita-del-diritto",
       "tipo": "collegato",
-      "etichetta": "sopravvive per i Romani grazie alla"
+      "etichetta": "vale per i Romani grazie alla"
     },
     {
       "da": "diritto-canonico",
@@ -766,88 +744,16 @@
       "etichetta": "apre in Italia l'età dei"
     },
     {
-      "da": "ducato-bizantino",
-      "a": "exercitus",
-      "tipo": "contrasta",
-      "etichetta": "è un ufficio pubblico, diverso dall'assemblea germanica"
-    },
-    {
-      "da": "ordalia",
-      "a": "guidrigildo",
-      "tipo": "collegato",
-      "etichetta": "convive con il"
-    },
-    {
-      "da": "esarca",
-      "a": "diritto-canonico",
-      "tipo": "collegato",
-      "etichetta": "opera accanto alla Chiesa e al"
-    },
-    {
       "da": "benedetto-da-norcia",
       "a": "diritto-canonico",
       "tipo": "influenza",
-      "etichetta": "contribuisce al"
-    },
-    {
-      "da": "hospitalitas",
-      "a": "exercitus",
-      "tipo": "collegato",
-      "etichetta": "mantiene i militari come l'"
-    },
-    {
-      "da": "codice-di-eurico",
-      "a": "lex-romana-visigothorum",
-      "tipo": "collegato",
-      "etichetta": "è ripreso in parte dalla"
-    },
-    {
-      "da": "fara",
-      "a": "personalita-del-diritto",
-      "tipo": "collegato",
-      "etichetta": "lega le persone come la"
-    },
-    {
-      "da": "trattato-di-verdun",
-      "a": "ducato-bizantino",
-      "tipo": "collegato",
-      "etichetta": "segue di secoli i"
-    },
-    {
-      "da": "guerra-gotica",
-      "a": "lex-romana-visigothorum",
-      "tipo": "collegato",
-      "etichetta": "porta in Italia il diritto giustinianeo al posto del teodosiano della"
+      "etichetta": "con la sua regola arricchisce il"
     },
     {
       "da": "germani",
       "a": "leges-barbarorum",
       "tipo": "crea",
-      "etichetta": "mettono per iscritto le loro consuetudini nelle"
-    },
-    {
-      "da": "teodorico",
-      "a": "odoacre",
-      "tipo": "supera",
-      "etichetta": "prende il posto di"
-    },
-    {
-      "da": "regola-benedettina",
-      "a": "germani",
-      "tipo": "contrasta",
-      "etichetta": "risponde alla violenza dei"
-    },
-    {
-      "da": "guerra-gotica",
-      "a": "odoacre",
-      "tipo": "collegato",
-      "etichetta": "chiude l'età gota aperta dopo"
-    },
-    {
-      "da": "ordalia",
-      "a": "exercitus",
-      "tipo": "collegato",
-      "etichetta": "è un rimedio alternativo all'intervento dell'"
+      "etichetta": "fissano le consuetudini nelle"
     },
     {
       "da": "pactus-legis-salicae",
@@ -862,14 +768,76 @@
       "etichetta": "vale per i Visigoti secondo la"
     },
     {
+      "da": "lex-romana-visigothorum",
+      "a": "codex-theodosianus",
+      "tipo": "testimonia",
+      "etichetta": "porta nel medioevo il"
+    },
+    {
+      "da": "concili",
+      "a": "diritto-canonico",
+      "tipo": "crea",
+      "etichetta": "fissano con i canones il"
+    },
+    {
+      "da": "guerra-gotica",
+      "a": "sanctio-pragmatica",
+      "tipo": "causa",
+      "etichetta": "apre la strada alla"
+    },
+    {
+      "da": "carlo-il-calvo",
+      "a": "trattato-di-verdun",
+      "tipo": "collegato",
+      "etichetta": "ottiene la Francia con il"
+    },
+    {
+      "da": "carlo-martello",
+      "a": "franchi",
+      "tipo": "collegato",
+      "etichetta": "guida contro gli Arabi i"
+    },
+    {
       "da": "codice-di-eurico",
       "a": "pactus-legis-salicae",
-      "tipo": "collegato"
+      "tipo": "collegato",
+      "etichetta": "è, per i Visigoti, l'analogo del"
     },
     {
       "da": "leges-barbarorum",
       "a": "faida",
-      "tipo": "collegato"
+      "tipo": "contrasta",
+      "etichetta": "fissano composizioni contro la"
+    },
+    {
+      "da": "trattato-di-verdun",
+      "a": "regni-romano-germanici",
+      "tipo": "collegato",
+      "etichetta": "ridisegna l'Europa nata dai"
+    },
+    {
+      "da": "ducato-bizantino",
+      "a": "exercitus",
+      "tipo": "contrasta",
+      "etichetta": "è un ufficio pubblico, non come l'"
+    },
+    {
+      "da": "codice-di-eurico",
+      "a": "lex-romana-visigothorum",
+      "tipo": "contrasta",
+      "etichetta": "vale per i Visigoti, non come la"
+    },
+    {
+      "da": "fara",
+      "a": "exercitus",
+      "tipo": "collegato",
+      "etichetta": "ha capi acclamati dall'"
+    },
+    {
+      "da": "ordalia",
+      "a": "exercitus",
+      "tipo": "collegato",
+      "etichetta": "risolve le liti, come può fare l'"
     }
   ],
   "eventi": [
@@ -2087,42 +2055,110 @@
         "figli": [
           {
             "testo": "476: Odoacre",
+            "nota": "re degli Eruli: depone Romolo Augustolo, riconosce Zenone",
             "concetto": "odoacre"
           },
           {
             "testo": "Teodorico e gli Ostrogoti",
+            "nota": "inviato dall'Oriente; dominio goto di circa mezzo secolo",
             "concetto": "teodorico",
             "figli": [
               {
-                "testo": "Hospitalitas: un terzo ai Goti",
+                "testo": "Hospitalitas",
+                "nota": "ai Goti un terzo di case e terre",
                 "concetto": "hospitalitas"
+              },
+              {
+                "testo": "Fallimento della convivenza",
+                "nota": "Goti ariani, Romani cattolici; troppo potere ai militari"
               }
             ]
+          },
+          {
+            "testo": "568: arrivo dei Longobardi",
+            "nota": "Italia divisa fra Longobardi e Bizantini fino al 1861",
+            "concetto": "longobardi"
           }
         ]
       },
       {
         "testo": "Il mondo dei Germani",
+        "nota": "«barbari» per i Romani: forza e sangue al posto del diritto",
         "concetto": "germani",
         "figli": [
           {
-            "testo": "Famiglia, fara, dux, rex",
-            "concetto": "fara"
-          },
-          {
-            "testo": "Exercitus",
-            "concetto": "exercitus"
-          },
-          {
-            "testo": "Giustizia privata",
-            "concetto": "faida",
+            "testo": "Romani e Germani a confronto",
             "figli": [
               {
+                "testo": "Stanziali / nomadi",
+                "nota": "agricoltura intensiva / guerra, razzia, allevamento"
+              },
+              {
+                "testo": "Diritto / forza e sangue",
+                "nota": "fondamento della convivenza"
+              },
+              {
+                "testo": "Territorio / stirpe",
+                "nota": "legame con la terra / fra le persone"
+              },
+              {
+                "testo": "Proprietà individuale / uso di gruppo",
+                "nota": "regime dei beni"
+              },
+              {
+                "testo": "Regole scritte / consuetudini orali"
+              }
+            ]
+          },
+          {
+            "testo": "L'organizzazione del popolo",
+            "nota": "manca un ordinamento pubblico",
+            "figli": [
+              {
+                "testo": "Famiglia e pater",
+                "nota": "base della società; niente testamento"
+              },
+              {
+                "testo": "Fara",
+                "nota": "più famiglie unite; più fare con un capo, il dux",
+                "concetto": "fara"
+              },
+              {
+                "testo": "Rex",
+                "nota": "capo del popolo"
+              },
+              {
+                "testo": "Exercitus",
+                "nota": "popolo in armi dai 14 anni: acclama i capi",
+                "concetto": "exercitus"
+              },
+              {
+                "testo": "Donna sempre sotto tutela",
+                "nota": "del padre, del marito o del parente più vicino"
+              }
+            ]
+          },
+          {
+            "testo": "La giustizia privata",
+            "nota": "niente funzionari, giudici né giustizia del re",
+            "figli": [
+              {
+                "testo": "Faida",
+                "nota": "vendetta della famiglia dell'offeso",
+                "concetto": "faida"
+              },
+              {
                 "testo": "Guidrigildo",
+                "nota": "indennizzo per evitare la faida, poi in denaro",
                 "concetto": "guidrigildo"
               },
               {
+                "testo": "Guerra privata",
+                "nota": "se manca l'accordo; può intervenire l'exercitus"
+              },
+              {
                 "testo": "Ordalia",
+                "nota": "giudizio di Dio: fuoco, acqua, duello",
                 "concetto": "ordalia"
               }
             ]
@@ -2131,74 +2167,195 @@
       },
       {
         "testo": "I regni romano-germanici",
+        "nota": "V sec. d.C.: punto di non ritorno della geografia europea",
         "concetto": "regni-romano-germanici",
         "figli": [
           {
             "testo": "Personalità del diritto",
-            "nota": "limite: ordine pubblico",
+            "nota": "ognuno segue il diritto della sua stirpe; limite: ordine pubblico",
             "concetto": "personalita-del-diritto"
           },
           {
-            "testo": "Territorialità",
+            "testo": "Territorialità del diritto",
+            "nota": "un solo diritto per tutti nel territorio (Roma, Stato moderno)",
             "concetto": "territorialita-del-diritto"
           },
           {
+            "testo": "Diritto romano volgare",
+            "nota": "semplificato dalla pratica; passa istituti ai Germani",
+            "concetto": "volgarismo"
+          },
+          {
             "testo": "Leges barbarorum",
+            "nota": "consuetudini messe per iscritto dai re",
             "concetto": "leges-barbarorum",
             "figli": [
               {
+                "testo": "Effetti della scrittura",
+                "figli": [
+                  {
+                    "testo": "Certezza",
+                    "nota": "supera la fluidità orale"
+                  },
+                  {
+                    "testo": "Integrazione",
+                    "nota": "con la cultura latina"
+                  },
+                  {
+                    "testo": "Gerarchia del potere",
+                    "nota": "cresce il prestigio del re"
+                  }
+                ]
+              },
+              {
                 "testo": "Codice di Eurico",
+                "nota": "Visigoti; tra le prime",
                 "concetto": "codice-di-eurico"
               },
               {
+                "testo": "Lex Burgundionum",
+                "nota": "Burgundi"
+              },
+              {
                 "testo": "Legge salica",
-                "concetto": "pactus-legis-salicae"
+                "nota": "Franchi Salii; pactus = accordo sulla traduzione latina",
+                "concetto": "pactus-legis-salicae",
+                "figli": [
+                  {
+                    "testo": "Clodoveo",
+                    "nota": "re negli ultimi anni del quale nasce la legge",
+                    "concetto": "clodoveo"
+                  },
+                  {
+                    "testo": "Figlie escluse dalle terre",
+                    "nota": "solo successione legittima"
+                  },
+                  {
+                    "testo": "Composizioni pecuniarie",
+                    "nota": "contro la faida; chi non paga è consegnato"
+                  }
+                ]
               }
             ]
           },
           {
             "testo": "Leggi romane dei barbari",
+            "nota": "il diritto dei sudditi romani",
             "figli": [
               {
-                "testo": "Breviario alariciano 506",
-                "concetto": "lex-romana-visigothorum"
+                "testo": "Breviario alariciano (506)",
+                "nota": "Teodosiano, Paolo e Gaio con interpretatio visigota",
+                "concetto": "lex-romana-visigothorum",
+                "figli": [
+                  {
+                    "testo": "Alarico II",
+                    "nota": "re dei Visigoti che lo emana",
+                    "concetto": "alarico-ii"
+                  },
+                  {
+                    "testo": "Canale del diritto teodosiano",
+                    "nota": "attraverso il Breviario il Teodosiano arriva nel medioevo",
+                    "concetto": "codex-theodosianus"
+                  }
+                ]
               },
               {
                 "testo": "Lex Romana Burgundionum",
+                "nota": "per i Romani del regno burgundo",
                 "concetto": "lex-romana-burgundionum"
               }
             ]
+          },
+          {
+            "testo": "Verso regole per territorio",
+            "nota": "crescono consuetudini locali; i deboli cercano protezione"
           }
         ]
       },
       {
         "testo": "L'Italia bizantina",
+        "nota": "civiltà greca, centralizzata e burocratica",
         "figli": [
           {
-            "testo": "Guerra gotica 535–553",
+            "testo": "Guerra gotica (535–553)",
+            "nota": "i Bizantini tolgono l'Italia agli Ostrogoti",
             "concetto": "guerra-gotica"
           },
           {
             "testo": "Esarca a Ravenna",
+            "nota": "rappresenta l'imperatore; poteri civili e militari",
             "concetto": "esarca"
           },
           {
-            "testo": "Ducati, tribuni, vicari",
-            "concetto": "ducato-bizantino"
+            "testo": "Funzionari centrali",
+            "nota": "prefetto del pretorio, quaestor sacri palatii, cancelleria"
+          },
+          {
+            "testo": "Ducato bizantino",
+            "nota": "provincia retta da un duca, poi in parte elettivo",
+            "concetto": "ducato-bizantino",
+            "figli": [
+              {
+                "testo": "Tribuni",
+                "nota": "uno per città"
+              },
+              {
+                "testo": "Vicari o locopositi",
+                "nota": "nei centri minori"
+              }
+            ]
+          },
+          {
+            "testo": "In pratica prevalgono i militari",
+            "nota": "cariche separate solo sulla carta"
+          },
+          {
+            "testo": "Territori autonomi",
+            "nota": "Sicilia, Pentapoli, Venezia, Sud; Roma guidata dal vescovo"
           }
         ]
       },
       {
         "testo": "Chiesa e monachesimo",
+        "nota": "elemento di stabilità e ordine nell'alto medioevo",
         "figli": [
           {
             "testo": "Diritto canonico",
-            "concetto": "diritto-canonico"
+            "nota": "il diritto proprio della Chiesa",
+            "concetto": "diritto-canonico",
+            "figli": [
+              {
+                "testo": "Padri della Chiesa",
+                "nota": "interpretano la Bibbia"
+              },
+              {
+                "testo": "Canones dei concili",
+                "nota": "concili ecumenici e sinodi locali; scomunica",
+                "concetto": "concili"
+              },
+              {
+                "testo": "Regulae monastiche"
+              },
+              {
+                "testo": "Epistulae dei papi"
+              }
+            ]
           },
           {
-            "testo": "Regola benedettina",
-            "nota": "ora et labora",
-            "concetto": "regola-benedettina"
+            "testo": "Monachesimo",
+            "nota": "risposta alla violenza dei potenti",
+            "figli": [
+              {
+                "testo": "Benedetto da Norcia",
+                "nota": "monaco del VI sec. d.C.",
+                "concetto": "benedetto-da-norcia"
+              },
+              {
+                "testo": "Regola benedettina",
+                "nota": "ora et labora: gerarchia, lavoro, aiuto ai bisognosi",
+                "concetto": "regola-benedettina"
+              }
+            ]
           }
         ]
       },
@@ -2206,8 +2363,81 @@
         "testo": "Verso il periodo carolingio",
         "figli": [
           {
-            "testo": "Trattato di Verdun 843",
-            "concetto": "trattato-di-verdun"
+            "testo": "Franchi in Gallia",
+            "nota": "fine VI sec. d.C.; Visigoti in Spagna, Longobardi in Italia",
+            "concetto": "franchi"
+          },
+          {
+            "testo": "Gli Arabi",
+            "figli": [
+              {
+                "testo": "Nascita dell'Islam",
+                "nota": "622, con Maometto"
+              },
+              {
+                "testo": "In Spagna",
+                "nota": "dal 711"
+              },
+              {
+                "testo": "Poitiers (732): Carlo Martello",
+                "nota": "ferma gli Arabi in Francia",
+                "concetto": "carlo-martello"
+              }
+            ]
+          },
+          {
+            "testo": "Pipino",
+            "nota": "precede Carlo Magno sul trono franco",
+            "concetto": "pipino-il-breve"
+          },
+          {
+            "testo": "Carlo Magno",
+            "nota": "re dei Franchi, poi imperatore",
+            "concetto": "carlo-magno",
+            "figli": [
+              {
+                "testo": "Conquista del regno longobardo",
+                "nota": "domina dall'Ebro all'Elba"
+              },
+              {
+                "testo": "Sacro Romano Impero (800)",
+                "nota": "incoronazione di Leone III; «gigante dai piedi d'argilla»",
+                "concetto": "sacro-romano-impero"
+              }
+            ]
+          },
+          {
+            "testo": "Trattato di Verdun (843)",
+            "nota": "dopo Ludovico il Pio, l'impero diviso fra tre figli",
+            "concetto": "trattato-di-verdun",
+            "figli": [
+              {
+                "testo": "Lotario",
+                "nota": "titolo imperiale"
+              },
+              {
+                "testo": "Ludovico il Germanico",
+                "nota": "Germania"
+              },
+              {
+                "testo": "Carlo il Calvo",
+                "nota": "Francia",
+                "concetto": "carlo-il-calvo"
+              }
+            ]
+          },
+          {
+            "testo": "La crisi successiva",
+            "figli": [
+              {
+                "testo": "Istituzioni vassallatico-feudali",
+                "concetto": "vassallaggio"
+              },
+              {
+                "testo": "Lotta per le investiture",
+                "concetto": "lotta-per-le-investiture"
+              }
+            ]
           }
         ]
       }

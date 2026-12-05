@@ -343,13 +343,13 @@
       "da": "contratto",
       "a": "negozio-giuridico",
       "tipo": "esempio-di",
-      "etichetta": "è un"
+      "etichetta": "è il principale"
     },
     {
       "da": "autonomia-contrattuale",
       "a": "contratto",
       "tipo": "collegato",
-      "etichetta": "regola il"
+      "etichetta": "determina il contenuto del"
     },
     {
       "da": "requisiti-del-contratto",
@@ -367,13 +367,13 @@
       "da": "presunzione-di-conoscenza",
       "a": "proposta-e-accettazione",
       "tipo": "collegato",
-      "etichetta": "individua la conoscenza nella"
+      "etichetta": "si applica alle dichiarazioni di"
     },
     {
       "da": "responsabilita-precontrattuale",
       "a": "interesse-negativo",
       "tipo": "collegato",
-      "etichetta": "può tutelare l’"
+      "etichetta": "risarcisce l’"
     },
     {
       "da": "clausole-onerose-standard",
@@ -391,13 +391,67 @@
       "da": "clausole-onerose-standard",
       "a": "clausole-vessatorie-consumo",
       "tipo": "contrasta",
-      "etichetta": "controllo formale, a differenza delle"
+      "etichetta": "hanno tutela formale, non come le"
     },
     {
-      "da": "contratto-consensuale-e-reale",
-      "a": "comodato",
+      "da": "comodato",
+      "a": "contratto-consensuale-e-reale",
       "tipo": "esempio-di",
-      "etichetta": "ha come esempio di contratto reale il"
+      "etichetta": "è un contratto reale, tra i"
+    },
+    {
+      "da": "proposta-irrevocabile",
+      "a": "opzione",
+      "tipo": "contrasta",
+      "etichetta": "è unilaterale, a differenza dell’"
+    },
+    {
+      "da": "proposta-irrevocabile",
+      "a": "revoca-della-proposta",
+      "tipo": "contrasta",
+      "etichetta": "rende senza effetto la"
+    },
+    {
+      "da": "dolo-incidente",
+      "a": "responsabilita-precontrattuale",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "clausole-vessatorie-consumo",
+      "a": "nullita-di-protezione",
+      "tipo": "causa",
+      "etichetta": "sono colpite dalla"
+    },
+    {
+      "da": "interpretazione-contro-il-predisponente",
+      "a": "condizioni-generali-di-contratto",
+      "tipo": "interpreta",
+      "etichetta": "chiarisce nel dubbio le"
+    },
+    {
+      "da": "causa-del-contratto",
+      "a": "requisiti-del-contratto",
+      "tipo": "parte-di",
+      "etichetta": "è uno dei"
+    },
+    {
+      "da": "oggetto-del-contratto",
+      "a": "requisiti-del-contratto",
+      "tipo": "parte-di",
+      "etichetta": "è uno dei"
+    },
+    {
+      "da": "forma-ad-substantiam",
+      "a": "requisiti-del-contratto",
+      "tipo": "parte-di",
+      "etichetta": "se prescritta, è uno dei"
+    },
+    {
+      "da": "promessa-al-pubblico",
+      "a": "proposta-e-accettazione",
+      "tipo": "contrasta",
+      "etichetta": "obbliga da sola, senza"
     }
   ],
   "eventi": [
@@ -1834,65 +1888,385 @@
     "testo": "Il contratto: nozione, trattative e conclusione",
     "figli": [
       {
-        "testo": "Contratto, autonomia e classificazioni",
+        "testo": "Contratto",
+        "nota": "accordo di due o più parti su un rapporto giuridico patrimoniale (1321)",
+        "concetto": "contratto",
         "figli": [
           {
-            "testo": "Contratto",
-            "concetto": "contratto"
+            "testo": "Elementi della nozione",
+            "figli": [
+              {
+                "testo": "Due o più parti",
+                "nota": "contratto bilaterale o plurilaterale; una parte può essere più persone"
+              },
+              {
+                "testo": "Accordo",
+                "nota": "incontro delle volontà diretto a produrre effetti giuridici"
+              },
+              {
+                "testo": "Costituire, regolare, estinguere",
+                "nota": "le tre funzioni possibili verso un rapporto"
+              },
+              {
+                "testo": "Rapporto patrimoniale",
+                "nota": "senza contenuto patrimoniale non c'è contratto"
+              }
+            ]
           },
           {
-            "testo": "Autonomia contrattuale",
-            "concetto": "autonomia-contrattuale"
+            "testo": "Negozio giuridico",
+            "nota": "il contratto ne è il modello: art. 1324 per gli atti unilaterali",
+            "concetto": "negozio-giuridico"
+          },
+          {
+            "testo": "Accordi che non sono contratti",
+            "figli": [
+              {
+                "testo": "Matrimonio",
+                "nota": "accordo privo di contenuto patrimoniale",
+                "concetto": "matrimonio"
+              },
+              {
+                "testo": "Unione civile",
+                "nota": "anch'essa non è contratto (l. 76/2016)",
+                "concetto": "unione-civile"
+              },
+              {
+                "testo": "Convivenza di fatto",
+                "nota": "i conviventi possono però stipulare un vero contratto di convivenza",
+                "concetto": "convivenza-di-fatto"
+              },
+              {
+                "testo": "Patto",
+                "nota": "accordo parziale o accessorio, come il patto commissorio"
+              },
+              {
+                "testo": "Assenso",
+                "nota": "adesione a un atto che resta unilaterale (figlio di 14 anni, art. 250)"
+              }
+            ]
+          },
+          {
+            "testo": "Contratto, documento, rapporto",
+            "nota": "l'accordo, lo scritto che lo contiene, gli effetti prodotti",
+            "figli": [
+              {
+                "testo": "Risoluzione",
+                "nota": "scioglie il rapporto senza negare che l'accordo ci sia stato"
+              },
+              {
+                "testo": "Cessione del contratto",
+                "nota": "fa subentrare un terzo nei rapporti prodotti dal contratto",
+                "concetto": "cessione-del-contratto"
+              }
+            ]
           },
           {
             "testo": "Requisiti del contratto",
-            "concetto": "requisiti-del-contratto"
-          },
-          {
-            "testo": "Contratti consensuali e reali",
-            "concetto": "contratto-consensuale-e-reale"
+            "nota": "se ne manca uno il contratto è nullo (artt. 1325, 1418 c.c.)",
+            "concetto": "requisiti-del-contratto",
+            "figli": [
+              {
+                "testo": "Accordo delle parti",
+                "nota": "il consenso"
+              },
+              {
+                "testo": "Causa",
+                "nota": "funzione economico-sociale; non coincide con il motivo",
+                "concetto": "causa-del-contratto"
+              },
+              {
+                "testo": "Oggetto",
+                "nota": "possibile, lecito, determinato o determinabile (art. 1346)",
+                "concetto": "oggetto-del-contratto"
+              },
+              {
+                "testo": "Forma, se prescritta",
+                "nota": "solo se la legge la impone a pena di nullità (art. 1350)",
+                "concetto": "forma-ad-substantiam"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Proposta, accettazione e procedimenti di conclusione",
+        "testo": "Autonomia contrattuale",
+        "nota": "art. 1322: libertà di contenuto e di contratti atipici",
+        "concetto": "autonomia-contrattuale",
+        "figli": [
+          {
+            "testo": "Determinazione del contenuto",
+            "nota": "prezzo, prestazioni, clausole, nei limiti di legge (comma 1)"
+          },
+          {
+            "testo": "Contratti tipici",
+            "nota": "disciplinati nel titolo III del libro IV: vendita, locazione, appalto"
+          },
+          {
+            "testo": "Contratti atipici",
+            "nota": "ammessi se realizzano interessi meritevoli di tutela (comma 2)",
+            "figli": [
+              {
+                "testo": "Contratti socialmente tipici",
+                "nota": "diffusi nella prassi, come la sponsorizzazione"
+              },
+              {
+                "testo": "Disciplina applicabile",
+                "nota": "regole generali e, per analogia, quelle dei tipi più vicini"
+              }
+            ]
+          },
+          {
+            "testo": "Modelli europei",
+            "nota": "Principles of European Contract Law e DCFR, non vincolanti"
+          }
+        ]
+      },
+      {
+        "testo": "Classificazioni dei contratti",
+        "figli": [
+          {
+            "testo": "Per parti e prestazioni",
+            "figli": [
+              {
+                "testo": "Bilaterali e plurilaterali",
+                "nota": "vendita / contratto di società o associazione"
+              },
+              {
+                "testo": "A prestazioni corrispettive",
+                "nota": "legate dal sinallagma: hanno la stessa sorte (la vendita)"
+              },
+              {
+                "testo": "Con obbligazioni di una parte",
+                "nota": "deposito gratuito, fideiussione, comodato"
+              },
+              {
+                "testo": "Onerosi e gratuiti",
+                "nota": "vendita / comodato"
+              },
+              {
+                "testo": "Di scambio e associativi",
+                "nota": "vendita / società con scopo comune"
+              },
+              {
+                "testo": "Commutativi e aleatori",
+                "nota": "vendita / assicurazione: sacrificio incerto"
+              }
+            ]
+          },
+          {
+            "testo": "Per tempo, forma ed effetti",
+            "figli": [
+              {
+                "testo": "Istantanei e di durata",
+                "nota": "compravendita / lavoro subordinato"
+              },
+              {
+                "testo": "A forma libera e vincolata",
+                "nota": "vendita di un mobile / vendita di un immobile"
+              },
+              {
+                "testo": "Consensuali e reali",
+                "nota": "basta l'accordo o serve la consegna: mutuo, comodato, pegno",
+                "concetto": "contratto-consensuale-e-reale"
+              },
+              {
+                "testo": "Efficacia reale e obbligatoria",
+                "nota": "il diritto passa col consenso (art. 1376) o nascono obblighi"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Conclusione del contratto",
+        "nota": "momento e luogo decidono esistenza, capacità, legge applicabile",
         "figli": [
           {
             "testo": "Proposta e accettazione",
-            "concetto": "proposta-e-accettazione"
+            "nota": "atti prenegoziali che si fondono nell'accordo (art. 1326)",
+            "concetto": "proposta-e-accettazione",
+            "figli": [
+              {
+                "testo": "Accettazione tempestiva",
+                "nota": "nel termine fissato o d'uso; la tardiva vale solo se il proponente lo accetta"
+              },
+              {
+                "testo": "Accettazione conforme",
+                "nota": "se modifica le condizioni vale come controproposta"
+              },
+              {
+                "testo": "Forma voluta dal proponente",
+                "nota": "vincola anche se la legge non la imporrebbe"
+              }
+            ]
           },
           {
-            "testo": "Presunzione di conoscenza",
-            "concetto": "presunzione-di-conoscenza"
+            "testo": "Principio della cognizione",
+            "nota": "concluso quando e dove il proponente conosce l'accettazione",
+            "figli": [
+              {
+                "testo": "Criteri non accolti",
+                "nota": "dichiarazione, spedizione, ricezione"
+              },
+              {
+                "testo": "Presunzione di conoscenza",
+                "nota": "la dichiarazione si presume nota all'arrivo all'indirizzo (1335)",
+                "concetto": "presunzione-di-conoscenza"
+              }
+            ]
           },
           {
-            "testo": "Revoca della proposta",
-            "concetto": "revoca-della-proposta"
+            "testo": "Inizio dell'esecuzione",
+            "nota": "concluso quando comincia l'esecuzione, con avviso subito (1327)"
           },
           {
-            "testo": "Proposta irrevocabile",
-            "concetto": "proposta-irrevocabile"
+            "testo": "Obbligazioni del solo proponente",
+            "nota": "concluso se il destinatario non rifiuta: basta il silenzio (1333)"
+          },
+          {
+            "testo": "Offerta al pubblico",
+            "nota": "vale come proposta se ha gli estremi essenziali (art. 1336)",
+            "figli": [
+              {
+                "testo": "Revoca dell'offerta",
+                "nota": "nella stessa forma vale anche verso chi non l'ha conosciuta"
+              },
+              {
+                "testo": "Promessa al pubblico",
+                "nota": "diversa: fonte unilaterale di obbligazioni",
+                "concetto": "promessa-al-pubblico"
+              }
+            ]
+          },
+          {
+            "testo": "Contratto aperto",
+            "nota": "ammette nuove adesioni, rivolte all'organo o ai contraenti (1332)"
+          },
+          {
+            "testo": "Revoca e irrevocabilità",
+            "figli": [
+              {
+                "testo": "Revoca della proposta",
+                "nota": "fino alla conclusione; indennizzo a chi ha iniziato l'esecuzione",
+                "concetto": "revoca-della-proposta"
+              },
+              {
+                "testo": "Revoca dell'accettazione",
+                "nota": "deve giungere al proponente prima dell'accettazione"
+              },
+              {
+                "testo": "Morte o incapacità",
+                "nota": "fanno cadere le dichiarazioni, salvo quelle d'impresa (art. 1330)"
+              },
+              {
+                "testo": "Proposta irrevocabile",
+                "nota": "ferma per un tempo determinato: la revoca è senza effetto (1329)",
+                "concetto": "proposta-irrevocabile"
+              },
+              {
+                "testo": "Opzione",
+                "nota": "contratto con effetto analogo alla proposta irrevocabile (1331)",
+                "concetto": "opzione"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Buona fede nelle trattative e condizioni generali",
+        "testo": "Responsabilità precontrattuale",
+        "nota": "violazione della buona fede nelle trattative (art. 1337 c.c.)",
+        "concetto": "responsabilita-precontrattuale",
         "figli": [
           {
-            "testo": "Responsabilità precontrattuale",
-            "concetto": "responsabilita-precontrattuale"
+            "testo": "Comportamenti scorretti",
+            "figli": [
+              {
+                "testo": "Recesso ingiustificato",
+                "nota": "trattativa interrotta senza motivo dopo aver creato affidamento"
+              },
+              {
+                "testo": "Silenzio sull'invalidità",
+                "nota": "tacere una causa di invalidità nota o conoscibile (art. 1338)"
+              },
+              {
+                "testo": "Interferenza illecita",
+                "nota": "inganno o minaccia: contratto annullabile e risarcimento"
+              },
+              {
+                "testo": "Dolo incidente",
+                "nota": "contratto valido ma svantaggioso: solo risarcimento (art. 1440)",
+                "concetto": "dolo-incidente"
+              }
+            ]
+          },
+          {
+            "testo": "Natura della responsabilità",
+            "figli": [
+              {
+                "testo": "Tesi aquiliana",
+                "nota": "neminem laedere (art. 2043): prescrizione in cinque anni"
+              },
+              {
+                "testo": "Tesi contrattuale",
+                "nota": "contatto sociale qualificato (art. 1218): prescrizione in dieci anni"
+              },
+              {
+                "testo": "Cass. n. 14188/2016",
+                "nota": "12 luglio 2016: contrattuale da contatto sociale, nel caso di una P.A."
+              }
+            ]
           },
           {
             "testo": "Interesse negativo",
+            "nota": "spese e occasioni perdute, non l'utile del contratto mancato",
             "concetto": "interesse-negativo"
           },
           {
-            "testo": "Condizioni generali di contratto",
-            "concetto": "condizioni-generali-di-contratto"
+            "testo": "Interesse positivo",
+            "nota": "interesse alla prestazione, tutelato contro l'inadempimento"
+          }
+        ]
+      },
+      {
+        "testo": "Condizioni generali di contratto",
+        "nota": "clausole predisposte per i contratti di massa, per adesione",
+        "concetto": "condizioni-generali-di-contratto",
+        "figli": [
+          {
+            "testo": "Conoscibilità",
+            "nota": "efficaci se note o conoscibili con l'ordinaria diligenza (1341, c. 1)"
           },
           {
-            "testo": "Clausole onerose nelle condizioni generali",
+            "testo": "Clausole aggiunte",
+            "nota": "prevalgono su quelle stampate incompatibili (art. 1342 c.c.)"
+          },
+          {
+            "testo": "Interpretazione contro il predisponente",
+            "nota": "nel dubbio a favore dell'aderente (art. 1370 c.c.)",
+            "concetto": "interpretazione-contro-il-predisponente"
+          },
+          {
+            "testo": "Clausole onerose",
+            "nota": "senza specifica approvazione scritta non hanno effetto (1341, c. 2)",
             "concetto": "clausole-onerose-standard"
+          },
+          {
+            "testo": "Clausole vessatorie nel consumo",
+            "nota": "significativo squilibrio a danno del consumatore (art. 33 cod. cons.)",
+            "concetto": "clausole-vessatorie-consumo",
+            "figli": [
+              {
+                "testo": "Consumatore",
+                "nota": "chi contratta per scopi estranei alla sua professione",
+                "concetto": "consumatore"
+              },
+              {
+                "testo": "Nullità di protezione",
+                "nota": "solo a vantaggio del consumatore; il resto resta valido (art. 36)",
+                "concetto": "nullita-di-protezione"
+              }
+            ]
           }
         ]
       }

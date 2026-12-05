@@ -522,7 +522,7 @@
       "da": "norme-derogabili",
       "a": "norme-inderogabili",
       "tipo": "contrasta",
-      "etichetta": "si oppongono alle"
+      "etichetta": "si distinguono dalle"
     },
     {
       "da": "costituzione",
@@ -534,7 +534,7 @@
       "da": "consuetudine",
       "a": "fonti-del-diritto",
       "tipo": "esempio-di",
-      "etichetta": "è l'ultima delle"
+      "etichetta": "è la fonte non scritta tra le"
     },
     {
       "da": "codice-civile",
@@ -547,6 +547,60 @@
       "a": "codice-civile",
       "tipo": "collegato",
       "etichetta": "modifica il"
+    },
+    {
+      "da": "fonti-del-diritto",
+      "a": "diritto-positivo",
+      "tipo": "crea",
+      "etichetta": "pongono il"
+    },
+    {
+      "da": "fonti-di-cognizione",
+      "a": "fonti-del-diritto",
+      "tipo": "contrasta",
+      "etichetta": "si distinguono dalle"
+    },
+    {
+      "da": "gerarchia-delle-fonti",
+      "a": "fonti-del-diritto",
+      "tipo": "collegato",
+      "etichetta": "ordina per gradi le"
+    },
+    {
+      "da": "gerarchia-delle-fonti",
+      "a": "antinomia",
+      "tipo": "collegato",
+      "etichetta": "risolve l'"
+    },
+    {
+      "da": "antinomia",
+      "a": "lacuna-del-diritto",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "norma-giuridica",
+      "a": "istituto-giuridico",
+      "tipo": "parte-di",
+      "etichetta": "compone l'"
+    },
+    {
+      "da": "generalita-e-astrattezza",
+      "a": "norma-giuridica",
+      "tipo": "parte-di",
+      "etichetta": "sono caratteri della"
+    },
+    {
+      "da": "principio-di-uguaglianza",
+      "a": "costituzione",
+      "tipo": "parte-di",
+      "etichetta": "è sancito dalla"
+    },
+    {
+      "da": "norme-derogabili",
+      "a": "diritto-privato",
+      "tipo": "parte-di",
+      "etichetta": "prevalgono nel"
     }
   ],
   "eventi": [
@@ -1978,109 +2032,236 @@
     "figli": [
       {
         "testo": "L'ordinamento",
+        "nota": "complesso di norme e istituzioni che regolano la vita sociale",
         "concetto": "ordinamento-giuridico",
         "figli": [
           {
-            "testo": "Regole, organi, osservanza"
+            "testo": "Regole, organi, osservanza",
+            "nota": "le tre condizioni perché un gruppo sia organizzato"
           },
           {
-            "testo": "Pluralità degli ordinamenti"
+            "testo": "Pluralità degli ordinamenti",
+            "nota": "chiese, partiti, sindacati: prevale la società politica"
           },
           {
-            "testo": "Stato: originario e sovrano"
+            "testo": "Stato: originario e sovrano",
+            "nota": "a fini generali, indipendente: superiorem non recognoscit"
+          },
+          {
+            "testo": "Ordinamenti sovranazionali",
+            "nota": "artt. 10 e 11 Cost.: l'Italia accetta limitazioni di sovranità",
+            "figli": [
+              {
+                "testo": "Diritto internazionale",
+                "nota": "nasce da consuetudine e da accordi tra Stati (fonte pattizia)"
+              },
+              {
+                "testo": "Integrazione europea",
+                "nota": "CECA 1951, Roma 1957, Maastricht 1992, Lisbona 2007 (TFUE)"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "La norma",
+        "nota": "vincola perché posta da un atto dotato di autorità, non per il contenuto",
         "concetto": "norma-giuridica",
         "figli": [
           {
-            "testo": "Disposizione e norma"
+            "testo": "Diritto positivo e naturale",
+            "figli": [
+              {
+                "testo": "Diritto positivo",
+                "nota": "le norme poste dalle fonti di un ordinamento",
+                "concetto": "diritto-positivo"
+              },
+              {
+                "testo": "Diritto naturale",
+                "nota": "matrice, metro critico o principi eterni del diritto positivo",
+                "concetto": "diritto-naturale"
+              }
+            ]
           },
           {
-            "testo": "Fattispecie ed effetto",
-            "concetto": "fattispecie"
+            "testo": "Disposizione e norma",
+            "nota": "il testo non coincide con il precetto che l'interprete ne ricava"
+          },
+          {
+            "testo": "Struttura: se A, allora B",
+            "figli": [
+              {
+                "testo": "Fattispecie",
+                "nota": "A: fatto a cui la norma collega l'effetto; semplice o complessa",
+                "concetto": "fattispecie"
+              },
+              {
+                "testo": "Statuizione",
+                "nota": "B: effetti giuridici prodotti quando si verifica A"
+              },
+              {
+                "testo": "Antinomia",
+                "nota": "due norme danno alla stessa fattispecie effetti incompatibili",
+                "concetto": "antinomia"
+              },
+              {
+                "testo": "Lacuna",
+                "nota": "nessuna norma prevede la fattispecie",
+                "concetto": "lacuna-del-diritto"
+              },
+              {
+                "testo": "Istituto giuridico",
+                "nota": "complesso di norme sulla stessa fattispecie",
+                "concetto": "istituto-giuridico"
+              }
+            ]
           },
           {
             "testo": "Sanzione",
-            "nota": "di regola indiretta nel privato"
-          },
+            "nota": "conseguenza sfavorevole per chi trasgredisce; di regola indiretta nel privato",
+            "figli": [
+              {
+                "testo": "Sanzione diretta",
+                "nota": "ottiene proprio il risultato prescritto: esecuzione forzata"
+              },
+              {
+                "testo": "Sanzione indiretta",
+                "nota": "altri mezzi, come il risarcimento del danno"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Caratteri della legge",
+        "figli": [
           {
             "testo": "Generalità e astrattezza",
+            "nota": "destinatari indeterminati, casi ipotetici; ammesse leggi-provvedimento",
             "concetto": "generalita-e-astrattezza"
-          }
-        ]
-      },
-      {
-        "testo": "Correttivi",
-        "figli": [
+          },
           {
             "testo": "Uguaglianza",
-            "nota": "art. 3 Cost.",
-            "concetto": "principio-di-uguaglianza"
-          },
-          {
-            "testo": "Equità",
-            "nota": "art. 113 c.p.c.",
-            "concetto": "equita"
+            "nota": "art. 3 Cost.; la Corte costituzionale ne controlla la ragionevolezza",
+            "concetto": "principio-di-uguaglianza",
+            "figli": [
+              {
+                "testo": "Uguaglianza formale",
+                "nota": "art. 3, comma 1: nessuna distinzione arbitraria davanti alla legge"
+              },
+              {
+                "testo": "Uguaglianza sostanziale",
+                "nota": "art. 3, comma 2: rimuovere gli ostacoli economici e sociali"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Diritto privato",
-        "concetto": "diritto-privato",
+        "testo": "Equità",
+        "nota": "giustizia del caso singolo; prevale la certezza del diritto",
+        "concetto": "equita",
         "figli": [
           {
-            "testo": "Parità tra le parti"
+            "testo": "Criterio di decisione",
+            "nota": "solo se la legge o le parti lo consentono (artt. 113–114 c.p.c.)"
           },
           {
-            "testo": "Norme dispositive",
-            "concetto": "norme-derogabili"
+            "testo": "Equità integrativa",
+            "nota": "il giudice fissa un solo elemento, es. l'indennità dell'art. 2045 c.c."
+          }
+        ]
+      },
+      {
+        "testo": "Diritto pubblico e privato",
+        "figli": [
+          {
+            "testo": "Diritto pubblico",
+            "nota": "Stato ed enti pubblici; soggezione a un potere pubblico",
+            "concetto": "diritto-pubblico"
           },
           {
-            "testo": "Norme cogenti",
-            "concetto": "norme-inderogabili"
-          },
-          {
-            "testo": "Norme suppletive",
-            "concetto": "norme-suppletive"
+            "testo": "Diritto privato",
+            "nota": "rapporti tra singoli in parità; attuazione lasciata agli interessati",
+            "concetto": "diritto-privato",
+            "figli": [
+              {
+                "testo": "Norme dispositive",
+                "nota": "derogabili con un accordo degli interessati",
+                "concetto": "norme-derogabili"
+              },
+              {
+                "testo": "Norme cogenti",
+                "nota": "si applicano a prescindere dalla volontà (es. art. 147 c.c.)",
+                "concetto": "norme-inderogabili"
+              },
+              {
+                "testo": "Norme suppletive",
+                "nota": "operano se i privati tacciono (es. art. 1193 c.c.)",
+                "concetto": "norme-suppletive"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Le fonti",
+        "nota": "di produzione: atti e fatti idonei a produrre norme",
         "concetto": "fonti-del-diritto",
         "figli": [
           {
-            "testo": "Costituzione",
-            "concetto": "costituzione"
+            "testo": "Fonti di cognizione",
+            "nota": "documenti da cui si conosce il testo, come la Gazzetta Ufficiale",
+            "concetto": "fonti-di-cognizione"
           },
           {
-            "testo": "Unione europea"
-          },
-          {
-            "testo": "Leggi e atti con forza di legge"
-          },
-          {
-            "testo": "Regolamenti"
-          },
-          {
-            "testo": "Consuetudine",
-            "concetto": "consuetudine"
+            "testo": "Gerarchia delle fonti",
+            "nota": "indica la norma applicabile se fonti diverse sono in contrasto",
+            "concetto": "gerarchia-delle-fonti",
+            "figli": [
+              {
+                "testo": "Costituzione",
+                "nota": "rigida: sul rispetto vigila la Corte costituzionale",
+                "concetto": "costituzione"
+              },
+              {
+                "testo": "Unione europea",
+                "nota": "regolamenti, direttive, decisioni (art. 288 TFUE); primato"
+              },
+              {
+                "testo": "Leggi e atti con forza di legge",
+                "nota": "leggi ordinarie, decreti-legge e legislativi, leggi regionali"
+              },
+              {
+                "testo": "Regolamenti",
+                "nota": "fonti secondarie: non possono contraddire la legge"
+              },
+              {
+                "testo": "Consuetudine",
+                "nota": "usi normativi: nelle materie regolate solo se richiamati",
+                "concetto": "consuetudine"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Il Codice civile",
+        "nota": "r.d. 16 marzo 1942, n. 262: legge organica con rango di legge ordinaria",
         "concetto": "codice-civile",
         "figli": [
           {
-            "testo": "Sei libri"
+            "testo": "Sei libri",
+            "nota": "persone, successioni, proprietà, obbligazioni, lavoro, tutela dei diritti"
           },
           {
             "testo": "Novelle",
+            "nota": "sostituiscono il testo di un articolo o ne aggiungono (bis, ter)",
             "concetto": "novella"
+          },
+          {
+            "testo": "Codici di settore",
+            "nota": "Codice del consumo (2005), Codice della crisi d'impresa (2019)"
           }
         ]
       }

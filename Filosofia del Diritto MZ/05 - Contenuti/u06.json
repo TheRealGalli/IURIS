@@ -992,15 +992,15 @@
   ],
   "relazioni": [
     {
-      "da": "scuola-analitica-italiana",
-      "a": "filosofia-analitica",
-      "tipo": "parte-di",
-      "etichetta": "applica al diritto la"
+      "da": "filosofia-analitica",
+      "a": "scuola-analitica-italiana",
+      "tipo": "influenza",
+      "etichetta": "dà il metodo alla"
     },
     {
       "da": "scuola-analitica-italiana",
       "a": "giuspositivismo",
-      "tipo": "collegato",
+      "tipo": "parte-di",
       "etichetta": "aderisce al"
     },
     {
@@ -1030,38 +1030,50 @@
     {
       "da": "giusnaturalismo-e-positivismo-giuridico",
       "a": "giuspositivismo-ideologico",
-      "tipo": "parte-di",
-      "etichetta": "distingue il"
+      "tipo": "interpreta",
+      "etichetta": "definisce il"
     },
     {
       "da": "giusnaturalismo-e-positivismo-giuridico",
       "a": "giuspositivismo-metodologico",
-      "tipo": "parte-di",
-      "etichetta": "distingue il"
+      "tipo": "interpreta",
+      "etichetta": "definisce il"
     },
     {
       "da": "giusnaturalismo-e-positivismo-giuridico",
       "a": "giuspositivismo-teorico",
-      "tipo": "parte-di",
-      "etichetta": "distingue il"
+      "tipo": "interpreta",
+      "etichetta": "definisce il"
     },
     {
-      "da": "giuspositivismo-ideologico",
-      "a": "legalismo-etico",
-      "tipo": "collegato",
-      "etichetta": "in senso forte coincide con il"
+      "da": "legalismo-etico",
+      "a": "giuspositivismo-ideologico",
+      "tipo": "parte-di",
+      "etichetta": "è la versione forte del"
     },
     {
       "da": "dalla-struttura-alla-funzione",
       "a": "funzione-promozionale-del-diritto",
-      "tipo": "parte-di",
+      "tipo": "crea",
       "etichetta": "teorizza la"
     },
     {
       "da": "norberto-bobbio",
       "a": "sociologia-del-diritto",
       "tipo": "interpreta",
-      "etichetta": "si apre alla"
+      "etichetta": "si apre infine alla"
+    },
+    {
+      "da": "norberto-bobbio",
+      "a": "giuspositivismo-metodologico",
+      "tipo": "interpreta",
+      "etichetta": "difende il"
+    },
+    {
+      "da": "norberto-bobbio",
+      "a": "giuspositivismo-ideologico",
+      "tipo": "contrasta",
+      "etichetta": "giudica impresentabile il"
     },
     {
       "da": "uberto-scarpelli",
@@ -1085,13 +1097,19 @@
       "da": "uberto-scarpelli",
       "a": "kelsen",
       "tipo": "interpreta",
-      "etichetta": "riformula in termini linguistici la norma di"
+      "etichetta": "rilegge in chiave linguistica"
     },
     {
       "da": "uberto-scarpelli",
       "a": "giuspositivismo-ideologico",
       "tipo": "interpreta",
       "etichetta": "rivaluta il"
+    },
+    {
+      "da": "uberto-scarpelli",
+      "a": "norberto-bobbio",
+      "tipo": "contrasta",
+      "etichetta": "si separa sull'avalutatività da"
     },
     {
       "da": "giuspositivismo-metodologico",
@@ -1107,6 +1125,12 @@
     },
     {
       "da": "giovanni-tarello",
+      "a": "giuspositivismo-metodologico",
+      "tipo": "parte-di",
+      "etichetta": "aderisce al"
+    },
+    {
+      "da": "giovanni-tarello",
       "a": "scetticismo-interpretativo",
       "tipo": "crea",
       "etichetta": "elabora una forma peculiare di"
@@ -1118,16 +1142,16 @@
       "etichetta": "drammatizza la distinzione fra"
     },
     {
-      "da": "scetticismo-interpretativo",
-      "a": "alf-ross",
-      "tipo": "collegato",
-      "etichetta": "era già sostenuto da"
+      "da": "alf-ross",
+      "a": "scetticismo-interpretativo",
+      "tipo": "parte-di",
+      "etichetta": "è un esponente dello"
     },
     {
       "da": "genaro-carrio",
       "a": "scuola-di-buenos-aires",
       "tipo": "parte-di",
-      "etichetta": "rappresenta la corrente analitica della"
+      "etichetta": "guida la corrente analitica della"
     },
     {
       "da": "genaro-carrio",
@@ -1142,10 +1166,16 @@
       "etichetta": "respinge lo"
     },
     {
+      "da": "genaro-carrio",
+      "a": "casi-difficili",
+      "tipo": "interpreta",
+      "etichetta": "vede creazione di diritto nei"
+    },
+    {
       "da": "carlos-alchourron",
       "a": "eugenio-bulygin",
       "tipo": "collegato",
-      "etichetta": "scrive con"
+      "etichetta": "scrive insieme a"
     },
     {
       "da": "carlos-alchourron",
@@ -1161,15 +1191,27 @@
     },
     {
       "da": "carlos-alchourron",
+      "a": "scuola-di-buenos-aires",
+      "tipo": "parte-di",
+      "etichetta": "è nella corrente logica della"
+    },
+    {
+      "da": "eugenio-bulygin",
+      "a": "scuola-di-buenos-aires",
+      "tipo": "parte-di",
+      "etichetta": "è nella corrente logica della"
+    },
+    {
+      "da": "carlos-alchourron",
       "a": "sistema-giuridico",
       "tipo": "interpreta",
-      "etichetta": "affida alla dottrina la sistemazione del"
+      "etichetta": "affida alla dottrina il"
     },
     {
       "da": "carlos-nino",
       "a": "scuola-di-buenos-aires",
       "tipo": "parte-di",
-      "etichetta": "rappresenta la corrente etica della"
+      "etichetta": "guida la corrente etica della"
     },
     {
       "da": "carlos-nino",
@@ -1214,10 +1256,28 @@
       "etichetta": "scrive nel 2006"
     },
     {
-      "da": "i-diritti-presi-sul-serio",
+      "da": "ronald-dworkin",
       "a": "principi-giuridici",
-      "tipo": "parte-di",
+      "tipo": "crea",
       "etichetta": "oppone alle regole i"
+    },
+    {
+      "da": "ronald-dworkin",
+      "a": "diritto-come-integrita",
+      "tipo": "crea",
+      "etichetta": "sostiene il"
+    },
+    {
+      "da": "ronald-dworkin",
+      "a": "riggs-v-palmer",
+      "tipo": "interpreta",
+      "etichetta": "commenta il caso"
+    },
+    {
+      "da": "principi-giuridici",
+      "a": "i-diritti-presi-sul-serio",
+      "tipo": "parte-di",
+      "etichetta": "sono il controesempio usato in"
     },
     {
       "da": "i-diritti-presi-sul-serio",
@@ -1232,22 +1292,22 @@
       "etichetta": "è per Dworkin il caso dei"
     },
     {
-      "da": "l-impero-del-diritto",
-      "a": "diritto-come-integrita",
+      "da": "diritto-come-integrita",
+      "a": "l-impero-del-diritto",
       "tipo": "parte-di",
-      "etichetta": "sostiene il"
+      "etichetta": "è la tesi centrale de"
     },
     {
-      "da": "neocostituzionalismo",
-      "a": "stato-costituzionale",
-      "tipo": "collegato",
-      "etichetta": "nasce con lo"
+      "da": "stato-costituzionale",
+      "a": "neocostituzionalismo",
+      "tipo": "causa",
+      "etichetta": "fa nascere il"
     },
     {
       "da": "neocostituzionalismo",
       "a": "tesi-della-separabilita",
       "tipo": "contrasta",
-      "etichetta": "connette diritto e morale contro la"
+      "etichetta": "lega diritto e morale contro la"
     },
     {
       "da": "luigi-ferrajoli",
@@ -1286,10 +1346,16 @@
       "etichetta": "rivede la teoria della validità di"
     },
     {
+      "da": "luigi-ferrajoli",
+      "a": "tesi-della-separabilita",
+      "tipo": "interpreta",
+      "etichetta": "difende, in due versioni, la"
+    },
+    {
       "da": "vigenza",
       "a": "validita",
-      "tipo": "collegato",
-      "etichetta": "si distingue dalla"
+      "tipo": "interpreta",
+      "etichetta": "ridefinisce la"
     },
     {
       "da": "robert-alexy",
@@ -1320,6 +1386,12 @@
       "a": "ragionamento-giuridico",
       "tipo": "interpreta",
       "etichetta": "fa terreno comune il"
+    },
+    {
+      "da": "robert-alexy",
+      "a": "filosofia-del-diritto-in-senso-ampio",
+      "tipo": "parte-di",
+      "etichetta": "aderisce esplicitamente alla"
     },
     {
       "da": "bilanciamento",
@@ -1370,6 +1442,12 @@
       "etichetta": "è il maggiore rappresentante del"
     },
     {
+      "da": "jeremy-waldron",
+      "a": "ronald-dworkin",
+      "tipo": "contrasta",
+      "etichetta": "ha posizione opposta a"
+    },
+    {
       "da": "joseph-raz",
       "a": "giuspositivismo-esclusivo",
       "tipo": "parte-di",
@@ -1390,7 +1468,7 @@
     {
       "da": "filosofia-del-diritto-in-senso-ampio",
       "a": "ragionamento-giuridico",
-      "tipo": "collegato",
+      "tipo": "interpreta",
       "etichetta": "studia soprattutto il"
     },
     {
@@ -1402,7 +1480,8 @@
     {
       "da": "tesi-dei-diritti",
       "a": "i-diritti-presi-sul-serio",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è sostenuta in"
     },
     {
       "da": "luigi-ferrajoli",
@@ -1413,7 +1492,7 @@
     {
       "da": "diritto-e-ragione",
       "a": "garantismo",
-      "tipo": "collegato",
+      "tipo": "crea",
       "etichetta": "costruisce il"
     },
     {
@@ -1432,7 +1511,7 @@
       "da": "ragioni-escludenti",
       "a": "tesi-delle-fonti-sociali",
       "tipo": "causa",
-      "etichetta": "fondano la"
+      "etichetta": "giustificano la"
     },
     {
       "da": "hart",
@@ -1666,122 +1745,327 @@
     "figli": [
       {
         "testo": "Scuola analitica italiana",
+        "nota": "Dal dopoguerra: metodo analitico e giuspositivismo",
         "concetto": "scuola-analitica-italiana",
         "figli": [
           {
             "testo": "Bobbio",
+            "nota": "1909–2004: maggiore teorico del diritto italiano del secondo Novecento",
             "concetto": "norberto-bobbio",
             "figli": [
               {
-                "testo": "Analisi del linguaggio (1950)",
-                "concetto": "scienza-del-diritto-e-analisi-del-linguaggio",
-                "nota": "purificazione, completamento, ordinamento"
+                "testo": "Scienza del diritto e analisi del linguaggio",
+                "nota": "1950: purificazione, completamento, ordinamento",
+                "concetto": "scienza-del-diritto-e-analisi-del-linguaggio"
               },
               {
-                "testo": "Tre sensi di giuspositivismo (1965)",
+                "testo": "Giusnaturalismo e positivismo giuridico",
+                "nota": "1965: tre sensi di giuspositivismo",
                 "concetto": "giusnaturalismo-e-positivismo-giuridico",
-                "nota": "teoria, metodologia, ideologia"
+                "figli": [
+                  {
+                    "testo": "Giuspositivismo teorico",
+                    "nota": "Le tesi dei giuspositivisti: in gran parte superato",
+                    "concetto": "giuspositivismo-teorico"
+                  },
+                  {
+                    "testo": "Giuspositivismo metodologico",
+                    "nota": "Studio avalutativo del diritto: Bobbio lo difende",
+                    "concetto": "giuspositivismo-metodologico"
+                  },
+                  {
+                    "testo": "Giuspositivismo ideologico",
+                    "nota": "Legalismo etico o legalismo: per Bobbio impresentabile",
+                    "concetto": "giuspositivismo-ideologico"
+                  }
+                ]
               },
               {
-                "testo": "Funzione promozionale (1977)",
-                "concetto": "funzione-promozionale-del-diritto"
+                "testo": "Dalla struttura alla funzione",
+                "nota": "1977: da teoria formale a teoria sociologica",
+                "concetto": "dalla-struttura-alla-funzione",
+                "figli": [
+                  {
+                    "testo": "Funzione promozionale del diritto",
+                    "nota": "Lo Stato del benessere incentiva condotte, non solo reprime",
+                    "concetto": "funzione-promozionale-del-diritto"
+                  },
+                  {
+                    "testo": "Teoria strutturale ottocentesca",
+                    "nota": "Norme sanzionate, sistema deduttivo, funzione repressiva"
+                  }
+                ]
               }
             ]
           },
           {
-            "testo": "Scarpelli: frastico/neustico",
-            "concetto": "frastico-e-neustico",
-            "nota": "contro l'emotivismo"
+            "testo": "Scarpelli",
+            "nota": "1924–1993: maggiore analista italiano dell'etica",
+            "concetto": "uberto-scarpelli",
+            "figli": [
+              {
+                "testo": "Emotivismo etico (respinto)",
+                "nota": "Norme come pure reazioni emotive: Scarpelli lo ripudia",
+                "concetto": "emotivismo-etico"
+              },
+              {
+                "testo": "Frastico e neustico",
+                "nota": "Parte referenziale comune; il neustico indica la funzione",
+                "concetto": "frastico-e-neustico"
+              },
+              {
+                "testo": "Rivaluta il giuspositivismo ideologico",
+                "nota": "Si conosce il diritto dopo averlo accettato politicamente"
+              }
+            ]
           },
           {
-            "testo": "Tarello: scetticismo",
-            "concetto": "scetticismo-interpretativo",
-            "nota": "disposizioni ≠ norme"
+            "testo": "Tarello",
+            "nota": "1934–1987: maggiore esponente del giusrealismo italiano",
+            "concetto": "giovanni-tarello",
+            "figli": [
+              {
+                "testo": "Scetticismo interpretativo",
+                "nota": "Ragioni storiche, sociologiche e teoriche",
+                "concetto": "scetticismo-interpretativo"
+              },
+              {
+                "testo": "Disposizione e norma",
+                "nota": "Il legislatore fa disposizioni, gli interpreti le norme",
+                "concetto": "disposizione-e-norma"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Scuola di Buenos Aires",
+        "nota": "Argentina, fine anni Cinquanta: tre correnti",
         "concetto": "scuola-di-buenos-aires",
         "figli": [
           {
-            "testo": "Carrió: «i giudici creano diritto»",
+            "testo": "Corrente analitica: Carrió",
+            "nota": "1922–1997: «i giudici creano diritto» come equivoco verbale",
             "concetto": "genaro-carrio",
-            "nota": "casi facili / difficili"
+            "figli": [
+              {
+                "testo": "Teoria mista dell'interpretazione",
+                "nota": "Contro scetticismo e formalismo interpretativi",
+                "concetto": "teoria-mista-dell-interpretazione"
+              },
+              {
+                "testo": "Casi facili e casi difficili",
+                "nota": "Solo nei casi difficili i giudici creano diritto",
+                "concetto": "casi-difficili"
+              }
+            ]
           },
           {
-            "testo": "Alchourrón e Bulygin",
-            "concetto": "logica-deontica",
-            "nota": "casi e soluzioni; sistemazione"
+            "testo": "Corrente logica",
+            "nota": "Norma come nesso fra casi e soluzioni; sistemazione",
+            "figli": [
+              {
+                "testo": "Alchourrón",
+                "nota": "1931–1996: logico del diritto, con Bulygin",
+                "concetto": "carlos-alchourron"
+              },
+              {
+                "testo": "Bulygin",
+                "nota": "1931–2021: logico del diritto, con Alchourrón",
+                "concetto": "eugenio-bulygin"
+              },
+              {
+                "testo": "Logica deontica",
+                "nota": "Logica delle norme e dei loro rapporti",
+                "concetto": "logica-deontica"
+              }
+            ]
           },
           {
-            "testo": "Nino: corrente etica",
+            "testo": "Corrente etica: Nino",
+            "nota": "1943–1993: rapporti fra diritto, morale e politica",
             "concetto": "carlos-nino"
           }
         ]
       },
       {
         "testo": "Dworkin",
+        "nota": "1931–2013: teoria della giustizia applicata al diritto",
         "concetto": "ronald-dworkin",
         "figli": [
           {
-            "testo": "Regole e principi",
-            "concetto": "principi-giuridici",
-            "nota": "Riggs v. Palmer, 1889"
+            "testo": "I diritti presi sul serio",
+            "nota": "1977: contro Hart e l'utilitarismo",
+            "concetto": "i-diritti-presi-sul-serio",
+            "figli": [
+              {
+                "testo": "Tesi dei diritti",
+                "nota": "Diritti opponibili anche a Stato e maggioranza",
+                "concetto": "tesi-dei-diritti"
+              },
+              {
+                "testo": "Principi giuridici",
+                "nota": "Impliciti, valgono perché moralmente giusti",
+                "concetto": "principi-giuridici"
+              },
+              {
+                "testo": "Riggs v. Palmer",
+                "nota": "1889: chi uccide il testatore non eredita",
+                "concetto": "riggs-v-palmer"
+              }
+            ]
           },
           {
-            "testo": "Diritto come integrità",
-            "concetto": "diritto-come-integrita",
-            "nota": "contro la visione semantica"
+            "testo": "L'impero del diritto",
+            "nota": "1986: contro la visione semantica di Hart",
+            "concetto": "l-impero-del-diritto",
+            "figli": [
+              {
+                "testo": "Diritto come integrità",
+                "nota": "Interpretazione come ricerca dell'unica soluzione corretta",
+                "concetto": "diritto-come-integrita"
+              },
+              {
+                "testo": "Impresa interpretativa comune",
+                "nota": "I disaccordi riguardano che cosa il diritto richiede"
+              }
+            ]
           },
           {
-            "testo": "Quattro concetti di diritto",
-            "concetto": "la-giustizia-in-toga"
+            "testo": "La giustizia in toga",
+            "nota": "2006: quattro concetti di diritto",
+            "concetto": "la-giustizia-in-toga",
+            "figli": [
+              {
+                "testo": "Concetti conoscitivi",
+                "nota": "Sociologico e tassonomico: il diritto come fenomeno sociale"
+              },
+              {
+                "testo": "Concetti normativi",
+                "nota": "Dottrinale, da fondare sull'aspirazionale (legalità)"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Neocostituzionalismo",
+        "nota": "Diritto e morale connessi dai principi costituzionali",
         "concetto": "neocostituzionalismo",
         "figli": [
           {
-            "testo": "Ferrajoli: vigenza/validità",
-            "concetto": "vigenza",
-            "nota": "garantismo, Principia iuris"
+            "testo": "Stato costituzionale",
+            "nota": "Costituzioni rigide del dopoguerra al posto dello Stato legislativo",
+            "concetto": "stato-costituzionale"
           },
           {
-            "testo": "Alexy: bilanciamento",
-            "concetto": "bilanciamento",
-            "nota": "mandati di ottimizzazione"
+            "testo": "Ferrajoli",
+            "nota": "Nato nel 1940, allievo di Bobbio e Scarpelli; difende la separabilità",
+            "concetto": "luigi-ferrajoli",
+            "figli": [
+              {
+                "testo": "Diritto e ragione",
+                "nota": "1989: teoria del garantismo penale",
+                "concetto": "diritto-e-ragione"
+              },
+              {
+                "testo": "Garantismo",
+                "nota": "Diritto penale conforme alla Costituzione",
+                "concetto": "garantismo"
+              },
+              {
+                "testo": "Vigenza e validità",
+                "nota": "Legge incostituzionale: vigente ma non valida",
+                "concetto": "vigenza"
+              },
+              {
+                "testo": "Principia iuris",
+                "nota": "2007: diritto come sistema logico costruito su assiomi"
+              }
+            ]
           },
           {
-            "testo": "Alexy: pretesa di correttezza",
-            "concetto": "pretesa-di-correttezza"
+            "testo": "Alexy",
+            "nota": "1945–2026: argomentazione giuridica, caso speciale di quella morale",
+            "concetto": "robert-alexy",
+            "figli": [
+              {
+                "testo": "Bilanciamento",
+                "nota": "Principi come mandati di ottimizzazione, pesati caso per caso",
+                "concetto": "bilanciamento"
+              },
+              {
+                "testo": "Pretesa di correttezza",
+                "nota": "Il diritto intollerabilmente ingiusto non è diritto",
+                "concetto": "pretesa-di-correttezza"
+              }
+            ]
           },
           {
-            "testo": "Nino: teorema fondamentale",
-            "concetto": "teorema-fondamentale-della-filosofia-del-diritto",
-            "nota": "poi triplice connessione"
+            "testo": "Nino neocostituzionalista",
+            "nota": "Due fasi del rapporto fra diritto e morale",
+            "figli": [
+              {
+                "testo": "Teorema fondamentale",
+                "nota": "Prima fase: il diritto merita obbedienza solo se giustificato",
+                "concetto": "teorema-fondamentale-della-filosofia-del-diritto"
+              },
+              {
+                "testo": "Triplice connessione",
+                "nota": "Seconda fase: definitoria, giustificativa, interpretativa"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Postpositivismo",
+        "nota": "Giuspositivismo da difendere ma aggiornare",
         "concetto": "postpositivismo",
         "figli": [
           {
             "testo": "Normativo (etico)",
+            "nota": "Il diritto non deve incorporare la morale",
             "concetto": "giuspositivismo-normativo",
-            "nota": "Waldron contro il judicial review"
+            "figli": [
+              {
+                "testo": "Waldron",
+                "nota": "Nato nel 1953: le scelte di valore al legislatore democratico",
+                "concetto": "jeremy-waldron"
+              },
+              {
+                "testo": "Judicial review (criticato)",
+                "nota": "Controllo di costituzionalità: per Waldron antidemocratico",
+                "concetto": "judicial-review"
+              }
+            ]
           },
           {
             "testo": "Inclusivo (debole)",
+            "nota": "Connessione con la morale possibile ma contingente",
             "concetto": "giuspositivismo-inclusivo"
           },
           {
             "testo": "Esclusivo (forte)",
+            "nota": "Il diritto si identifica solo dalle sue fonti",
             "concetto": "giuspositivismo-esclusivo",
-            "nota": "Raz: fonti sociali"
+            "figli": [
+              {
+                "testo": "Raz",
+                "nota": "1939–2022: maggiore sostenitore del giuspositivismo esclusivo",
+                "concetto": "joseph-raz"
+              },
+              {
+                "testo": "Tesi delle fonti sociali",
+                "nota": "Le fonti del diritto sono solo fatti sociali",
+                "concetto": "tesi-delle-fonti-sociali"
+              },
+              {
+                "testo": "Ragioni escludenti",
+                "nota": "Le norme mettono da parte le ragioni morali",
+                "concetto": "ragioni-escludenti"
+              }
+            ]
           }
         ]
       }

@@ -653,14 +653,14 @@
     {
       "da": "giuria",
       "a": "accertamento-dei-fatti",
-      "tipo": "crea",
-      "etichetta": "svolge di regola l'"
+      "tipo": "parte-di",
+      "etichetta": "è di regola l'organo dell'"
     },
     {
       "da": "accertamento-dei-fatti",
       "a": "questioni-di-fatto-e-di-diritto",
-      "tipo": "collegato",
-      "etichetta": "risolve la questione di fatto delle"
+      "tipo": "parte-di",
+      "etichetta": "risolve il lato fattuale delle"
     },
     {
       "da": "principio-del-contraddittorio",
@@ -708,7 +708,7 @@
       "da": "stephen-breyer",
       "a": "sociologia-da-poltrona",
       "tipo": "interpreta",
-      "etichetta": "pone il problema della"
+      "etichetta": "affronta il problema della"
     },
     {
       "da": "stephen-breyer",
@@ -738,7 +738,7 @@
       "da": "william-blackstone",
       "a": "oltre-ogni-ragionevole-dubbio",
       "tipo": "interpreta",
-      "etichetta": "dà la giustificazione canonica dell'"
+      "etichetta": "giustifica lo standard"
     },
     {
       "da": "presunzione",
@@ -768,7 +768,7 @@
       "da": "presunzione",
       "a": "formalismo-giuridico",
       "tipo": "collegato",
-      "etichetta": "concilia con la giustizia del caso il"
+      "etichetta": "tempera il"
     },
     {
       "da": "deferenza",
@@ -779,14 +779,14 @@
     {
       "da": "standard-di-revisione",
       "a": "deferenza",
-      "tipo": "collegato",
-      "etichetta": "esprime la"
+      "tipo": "parte-di",
+      "etichetta": "è lo strumento della"
     },
     {
       "da": "deferenza",
       "a": "presunzione",
       "tipo": "collegato",
-      "etichetta": "descrive la stessa relazione della"
+      "etichetta": "esprime la stessa idea della"
     },
     {
       "da": "standard-di-revisione",
@@ -797,7 +797,7 @@
     {
       "da": "decisioni-subottimali",
       "a": "ragionamento-giuridico",
-      "tipo": "parte-di",
+      "tipo": "collegato",
       "etichetta": "è al cuore del"
     },
     {
@@ -833,7 +833,7 @@
     {
       "da": "onere-della-produzione",
       "a": "onere-della-persuasione",
-      "tipo": "collegato",
+      "tipo": "contrasta",
       "etichetta": "si distingue dall'"
     },
     {
@@ -847,6 +847,42 @@
       "a": "onere-della-produzione",
       "tipo": "collegato",
       "etichetta": "ripartisce l'"
+    },
+    {
+      "da": "onere-della-produzione",
+      "a": "onere-della-prova",
+      "tipo": "parte-di",
+      "etichetta": "è una specie dell'"
+    },
+    {
+      "da": "presunzione-relativa",
+      "a": "presunzione",
+      "tipo": "parte-di",
+      "etichetta": "è la forma confutabile della"
+    },
+    {
+      "da": "separazione-dei-poteri",
+      "a": "deferenza",
+      "tipo": "causa",
+      "etichetta": "è una ragione della"
+    },
+    {
+      "da": "presunzione",
+      "a": "decisioni-subottimali",
+      "tipo": "causa",
+      "etichetta": "può portare ad accettare"
+    },
+    {
+      "da": "standard-di-revisione",
+      "a": "decisioni-subottimali",
+      "tipo": "causa",
+      "etichetta": "porta a tollerare"
+    },
+    {
+      "da": "sociologia-da-poltrona",
+      "a": "creazione-giudiziale-del-diritto",
+      "tipo": "influenza",
+      "etichetta": "sostiene spesso la"
     }
   ],
   "eventi": [
@@ -873,109 +909,246 @@
     "figli": [
       {
         "testo": "Diritto e fatti",
+        "nota": "Che cosa è successo e come il diritto deve reagire",
         "concetto": "questioni-di-fatto-e-di-diritto",
         "figli": [
           {
             "testo": "Fatti ai giurati, diritto ai giudici?",
-            "concetto": "giuria",
-            "nota": "i compiti si intrecciano"
+            "nota": "Massima tradizionale: in realtà i compiti si intrecciano"
           },
           {
-            "testo": "Contraddittorio",
-            "concetto": "principio-del-contraddittorio"
+            "testo": "Chi accerta i fatti",
+            "nota": "Il «valutatore dei fatti» del primo grado",
+            "concetto": "accertamento-dei-fatti",
+            "figli": [
+              {
+                "testo": "Giuria",
+                "nota": "Di regola nel common law; il giudice in molti casi penali e civili",
+                "concetto": "giuria"
+              },
+              {
+                "testo": "Contraddittorio",
+                "nota": "Le parti portano le prove: la verità emerge dal confronto",
+                "concetto": "principio-del-contraddittorio",
+                "figli": [
+                  {
+                    "testo": "Esame incrociato",
+                    "nota": "L'avvocato della controparte interroga il testimone",
+                    "concetto": "esame-incrociato"
+                  }
+                ]
+              },
+              {
+                "testo": "Fuori dal diritto: altri metodi",
+                "nota": "Andare a cercare, esperimento, analisi di dati"
+              }
+            ]
           },
           {
-            "testo": "Regole di esclusione",
-            "concetto": "regole-di-esclusione",
-            "nota": "sentito dire, documenti originali"
+            "testo": "Diritto probatorio",
+            "nota": "Norme sulle prove, pensate per una giuria ritenuta poco affidabile",
+            "concetto": "diritto-probatorio",
+            "figli": [
+              {
+                "testo": "Regole di esclusione",
+                "nota": "Escludono in anticipo intere classi di prove",
+                "concetto": "regole-di-esclusione",
+                "figli": [
+                  {
+                    "testo": "Testimonianza per sentito dire",
+                    "nota": "Il testimone riferisce ciò che altri, non ascoltati, gli hanno detto",
+                    "concetto": "testimonianza-per-sentito-dire"
+                  },
+                  {
+                    "testo": "Documenti originali",
+                    "nota": "Si esige l'originale, non una copia"
+                  },
+                  {
+                    "testo": "Oggi: eccezioni e abolizioni",
+                    "nota": "I giudici senza giuria le applicano in modo informale"
+                  }
+                ]
+              },
+              {
+                "testo": "Bentham: prova libera",
+                "nota": "«Sistema naturale»: ammettere quasi tutte le prove e pesarle",
+                "concetto": "prova-libera"
+              }
+            ]
           },
           {
-            "testo": "Bentham: prova libera",
-            "concetto": "prova-libera"
+            "testo": "Un metodo «lievemente» diverso",
+            "nota": "Stesso scopo delle altre ricerche, ma con vincoli propri"
           }
         ]
       },
       {
         "testo": "Fatti in appello",
-        "concetto": "accertamento-dei-fatti",
+        "nota": "La corte d'appello controlla il diritto, non rifà l'accertamento",
         "figli": [
           {
-            "testo": "Fatti di primo grado «sacri»"
+            "testo": "Fatti del caso «sacri»",
+            "nota": "Quelli accertati in primo grado si considerano veri, anche se paiono sbagliati"
           },
           {
             "testo": "Sociologia da poltrona",
+            "nota": "Intuizioni dei giudici sui fatti sociali, usate senza prova",
             "concetto": "sociologia-da-poltrona"
           },
           {
             "testo": "Breyer: come accertare i fatti?",
+            "nota": "Giudice della Corte Suprema: rifà da sé gli accertamenti necessari",
             "concetto": "stephen-breyer"
-          }
-        ]
-      },
-      {
-        "testo": "Onere della prova",
-        "concetto": "onere-della-prova",
-        "figli": [
-          {
-            "testo": "Penale: oltre ogni ragionevole dubbio",
-            "concetto": "oltre-ogni-ragionevole-dubbio"
           },
           {
-            "testo": "Blackstone: dieci colpevoli, un innocente",
-            "concetto": "william-blackstone"
-          },
-          {
-            "testo": "Civile: errori equivalenti"
-          },
-          {
-            "testo": "Persuasione e produzione"
-          }
-        ]
-      },
-      {
-        "testo": "Presunzioni",
-        "concetto": "presunzione",
-        "figli": [
-          {
-            "testo": "Res ipsa loquitur",
-            "concetto": "res-ipsa-loquitur",
-            "nota": "garza nell'addome"
-          },
-          {
-            "testo": "Relative: confutabili"
-          },
-          {
-            "testo": "Assolute = regole",
-            "concetto": "presunzione-assoluta"
+            "testo": "Fatti incorporati «di nascosto»",
+            "nota": "Fonti non citate, mai sottoposte al contraddittorio"
           }
         ]
       },
       {
         "testo": "Chi decide",
-        "concetto": "competenza-giurisdizionale",
+        "nota": "Il diritto chiede chi deve decidere, non solo che cosa",
         "figli": [
           {
-            "testo": "Competenza per persona e per materia"
+            "testo": "Separazione dei poteri",
+            "nota": "Corti d'appello e primo grado, federali e statali, corti e parlamenti",
+            "concetto": "separazione-dei-poteri"
           },
           {
-            "testo": "Deferenza ≠ autorità",
-            "concetto": "deferenza"
+            "testo": "Competenza",
+            "nota": "Non basta una decisione corretta: chi decide deve averne il potere",
+            "concetto": "competenza-giurisdizionale",
+            "figli": [
+              {
+                "testo": "Competenza in base alla persona",
+                "nota": "Se la corte può giudicare quel soggetto"
+              },
+              {
+                "testo": "Competenza per materia",
+                "nota": "Se la corte può decidere casi di quel tipo"
+              }
+            ]
+          },
+          {
+            "testo": "Deferenza",
+            "nota": "Il superiore rispetta le decisioni dell'inferiore che non condivide",
+            "concetto": "deferenza",
+            "figli": [
+              {
+                "testo": "Autorità: l'opposto",
+                "nota": "Dall'alto in basso: il sottoposto obbedisce anche se in disaccordo",
+                "concetto": "autorita"
+              },
+              {
+                "testo": "Perché la si concede",
+                "nota": "Efficienza, rispetto, specializzazione, diversità, separazione dei poteri"
+              }
+            ]
           },
           {
             "testo": "Standard di revisione",
-            "concetto": "standard-di-revisione"
+            "nota": "Si annullano solo gli errori estremi o scandalosi",
+            "concetto": "standard-di-revisione",
+            "figli": [
+              {
+                "testo": "Atti amministrativi",
+                "nota": "Annullati solo se arbitrari e irragionevoli"
+              },
+              {
+                "testo": "Decisioni sulle prove",
+                "nota": "Annullate in appello solo per abuso di discrezionalità"
+              },
+              {
+                "testo": "Fatti di primo grado",
+                "nota": "Trattati come veri dalla corte d'appello"
+              }
+            ]
           }
         ]
       },
       {
-        "testo": "Errori del tipo giusto",
+        "testo": "Onere della prova",
+        "nota": "Chi sopporta le conseguenze dell'incertezza; riflette valori sostanziali",
+        "concetto": "onere-della-prova",
+        "figli": [
+          {
+            "testo": "Penale: oltre ogni ragionevole dubbio",
+            "nota": "Certezza molto alta della colpa (es. 95%), se no assoluzione",
+            "concetto": "oltre-ogni-ragionevole-dubbio"
+          },
+          {
+            "testo": "Blackstone: dieci colpevoli, un innocente",
+            "nota": "Condannare un innocente è molto peggio che assolvere un colpevole",
+            "concetto": "william-blackstone"
+          },
+          {
+            "testo": "Civile: errori equivalenti",
+            "nota": "Standard molto più basso che nel penale"
+          },
+          {
+            "testo": "Onere della persuasione",
+            "nota": "Convincere il giudice fino al grado di certezza richiesto",
+            "concetto": "onere-della-persuasione"
+          },
+          {
+            "testo": "Onere della produzione",
+            "nota": "Introdurre fatti sufficienti a sollevare la questione",
+            "concetto": "onere-della-produzione"
+          }
+        ]
+      },
+      {
+        "testo": "Presunzioni",
+        "nota": "Provato un fatto base, il diritto ne fa discendere un fatto presunto",
+        "concetto": "presunzione",
+        "figli": [
+          {
+            "testo": "Presunzione di legittimità",
+            "nota": "Il figlio si presume legittimo: prova il contrario chi contesta"
+          },
+          {
+            "testo": "Res ipsa loquitur",
+            "nota": "Garza nell'addome: la negligenza del chirurgo si presume",
+            "concetto": "res-ipsa-loquitur"
+          },
+          {
+            "testo": "Relative: confutabili",
+            "nota": "Ripartiscono gli oneri; evitano di provare ciò che di solito è vero",
+            "concetto": "presunzione-relativa"
+          },
+          {
+            "testo": "Assolute: come le regole",
+            "nota": "Inconfutabili: valgono anche quando il fatto presunto manca",
+            "concetto": "presunzione-assoluta"
+          },
+          {
+            "testo": "Il diritto formale come presunzione",
+            "nota": "Decide il diritto formale, salvo esiti gravemente ingiusti",
+            "concetto": "formalismo-giuridico"
+          }
+        ]
+      },
+      {
+        "testo": "Accettare errori",
+        "nota": "Risposte subottimali in nome di valori istituzionali di lungo periodo",
         "concetto": "decisioni-subottimali",
         "figli": [
           {
-            "testo": "Quattro modi di dire la stessa cosa"
+            "testo": "Quattro modi di dire la stessa cosa",
+            "nota": "Deferenza, presunzioni, onere della prova, criteri di revisione"
           },
           {
-            "testo": "La migliore decisione non è sempre quella giuridica"
+            "testo": "Errori «del tipo giusto»",
+            "nota": "Scelti consapevolmente: assolvere colpevoli, non condannare innocenti"
+          },
+          {
+            "testo": "Migliore decisione ≠ migliore giuridica",
+            "nota": "Il diritto differisce dalle altre istituzioni per grado, non per natura"
+          },
+          {
+            "testo": "Il filo del libro",
+            "nota": "Anche regole e precedenti accettano errori puntuali"
           }
         ]
       }

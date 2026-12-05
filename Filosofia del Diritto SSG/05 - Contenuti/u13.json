@@ -439,74 +439,158 @@
     {
       "da": "intenzionalita-collettiva",
       "a": "regola-costitutiva",
-      "tipo": "parte-di"
+      "tipo": "parte-di",
+      "etichetta": "è un elemento della"
     },
     {
       "da": "john-searle",
       "a": "regola-costitutiva",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "teorizza la"
     },
     {
       "da": "karl-marx",
       "a": "john-searle",
       "tipo": "contrasta",
-      "etichetta": "la materia non è indifferente"
+      "etichetta": "anticipa una critica a"
     },
     {
       "da": "james-gibson",
       "a": "affordance",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "elabora il concetto di"
     },
     {
       "da": "affordance",
       "a": "funzioni-agentive-di-status",
       "tipo": "contrasta",
-      "etichetta": "pone vincoli alle"
+      "etichetta": "pongono vincoli alle"
     },
     {
       "da": "indicatori-di-status",
       "a": "funzioni-agentive-di-status",
-      "tipo": "testimonia"
+      "tipo": "testimonia",
+      "etichetta": "rendono riconoscibili le"
     },
     {
       "da": "jacques-derrida",
       "a": "indicatori-di-status",
       "tipo": "interpreta",
-      "etichetta": "alcuni sono costitutivi"
+      "etichetta": "ritiene in parte costitutivi gli"
     },
     {
       "da": "maurizio-ferraris",
       "a": "documentalita",
-      "tipo": "crea"
+      "tipo": "crea",
+      "etichetta": "teorizza la"
     },
     {
       "da": "jacques-derrida",
       "a": "documentalita",
-      "tipo": "influenza"
+      "tipo": "influenza",
+      "etichetta": "ispira la"
     },
     {
       "da": "regola-costitutiva",
       "a": "governance",
       "tipo": "collegato",
-      "etichetta": "costruzione bottom-up"
+      "etichetta": "prepara il tema bottom-up della"
     },
     {
       "da": "teorie-oggettualiste",
       "a": "ordinamento-giuridico",
       "tipo": "collegato",
-      "etichetta": "polo oggettivo"
+      "etichetta": "si misurano rispetto all'"
     },
     {
       "da": "postmoderno",
       "a": "ordinamento-giuridico",
       "tipo": "contrasta",
-      "etichetta": "ne determina la crisi"
+      "etichetta": "mette in crisi l'"
     },
     {
       "da": "regola-costitutiva",
       "a": "norma-costitutiva",
       "tipo": "collegato",
-      "etichetta": "cfr. Carcaterra"
+      "etichetta": "va confrontata con la"
+    },
+    {
+      "da": "john-searle",
+      "a": "costruzionismo-sociale",
+      "tipo": "parte-di",
+      "etichetta": "è un esponente del"
+    },
+    {
+      "da": "affordance",
+      "a": "costruzionismo-sociale",
+      "tipo": "contrasta",
+      "etichetta": "pongono limiti al"
+    },
+    {
+      "da": "karl-marx",
+      "a": "materialismo-dialettico",
+      "tipo": "influenza",
+      "etichetta": "ispira il"
+    },
+    {
+      "da": "james-gibson",
+      "a": "approccio-ecologico-alla-percezione",
+      "tipo": "crea",
+      "etichetta": "elabora l'"
+    },
+    {
+      "da": "affordance",
+      "a": "approccio-ecologico-alla-percezione",
+      "tipo": "parte-di",
+      "etichetta": "sono un concetto dell'"
+    },
+    {
+      "da": "jacques-derrida",
+      "a": "decostruzionismo",
+      "tipo": "crea",
+      "etichetta": "fonda il"
+    },
+    {
+      "da": "jacques-derrida",
+      "a": "john-searle",
+      "tipo": "contrasta",
+      "etichetta": "discute gli indicatori di"
+    },
+    {
+      "da": "maurizio-ferraris",
+      "a": "john-searle",
+      "tipo": "contrasta",
+      "etichetta": "critica"
+    },
+    {
+      "da": "documentalita",
+      "a": "memoria-collettiva",
+      "tipo": "crea",
+      "etichetta": "fonda la"
+    },
+    {
+      "da": "communitas",
+      "a": "realta-istituzionale",
+      "tipo": "crea",
+      "etichetta": "costruisce la"
+    },
+    {
+      "da": "bottom-up",
+      "a": "governance",
+      "tipo": "parte-di",
+      "etichetta": "è una strategia della"
+    },
+    {
+      "da": "teorie-non-oggettualiste",
+      "a": "teorie-oggettualiste",
+      "tipo": "contrasta",
+      "etichetta": "si oppongono alle"
+    },
+    {
+      "da": "postmoderno",
+      "a": "stato-nazione",
+      "tipo": "contrasta",
+      "etichetta": "concorre alla crisi dello"
     }
   ],
   "eventi": [
@@ -583,86 +667,313 @@
     "testo": "Searle: limiti e crisi dell'ordinamento",
     "figli": [
       {
-        "testo": "Intenzionalità collettiva",
-        "concetto": "intenzionalita-collettiva",
+        "testo": "X conta come Y in C",
+        "nota": "X fatto bruto, Y funzione agentiva di status, C contesto",
+        "concetto": "x-conta-come-y-in-c",
         "figli": [
           {
-            "testo": "Osservante collettivo, dal basso"
+            "testo": "Fatto bruto e fatto istituzionale",
+            "nota": "La natura di X non cambia: cambia la funzione riconosciuta",
+            "concetto": "fatti-bruti-e-istituzionali"
           },
           {
-            "testo": "Regole costitutive / regolative",
-            "concetto": "regola-costitutiva"
+            "testo": "Linguaggio performativo",
+            "nota": "Veicola l'assegnazione: fa cose con le parole",
+            "concetto": "enunciato-performativo"
           },
           {
-            "testo": "Orchestra, sciopero, boxe"
+            "testo": "Funzione agentiva di status",
+            "nota": "Attribuisce poteri, diritti e doveri senza modificare X",
+            "concetto": "funzioni-agentive-di-status"
+          },
+          {
+            "testo": "Intenzionalità collettiva",
+            "nota": "L'accordo di tutti noi nel riconoscere la funzione: il punto decisivo",
+            "concetto": "intenzionalita-collettiva",
+            "figli": [
+              {
+                "testo": "Osservante collettivo",
+                "nota": "Soggetto comunitario, utente e costruttore; in Hart solo interpretava",
+                "concetto": "osservanti"
+              },
+              {
+                "testo": "Un termine filosoficamente carico",
+                "nota": "Searle: coordinare le attività verso un fine comune",
+                "figli": [
+                  {
+                    "testo": "Edmund Husserl",
+                    "nota": "La fenomenologia costruisce teorie sull'intenzionalità",
+                    "concetto": "edmund-husserl"
+                  },
+                  {
+                    "testo": "Martin Heidegger",
+                    "nota": "Altro fenomenologo del Novecento sull'intenzionalità",
+                    "concetto": "martin-heidegger"
+                  }
+                ]
+              },
+              {
+                "testo": "Esempi di intenzione collettiva",
+                "figli": [
+                  {
+                    "testo": "I musicisti e la sinfonia",
+                    "nota": "Ognuno il suo spartito, tutti insieme l'esecuzione"
+                  },
+                  {
+                    "testo": "Passeggiata o sciopero",
+                    "nota": "Stesso camminare; striscioni e slogan cambiano la funzione"
+                  },
+                  {
+                    "testo": "Incontro di boxe o rissa",
+                    "nota": "Stessi pugni; l'incontro segue regole condivise, la rissa no"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Regole costitutive e regolative",
+            "nota": "Distinzione già in Atti linguistici (1969)",
+            "figli": [
+              {
+                "testo": "Regola costitutiva",
+                "nota": "L'attività dipende dalla regola: scacchi, pugilato",
+                "concetto": "regola-costitutiva"
+              },
+              {
+                "testo": "Regola regolativa",
+                "nota": "L'attività esiste già: il limite di velocità regola la guida"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Critica 1: la materia di X",
-        "concetto": "affordance",
+        "nota": "Si può assegnare qualsiasi funzione a qualsiasi X?",
         "figli": [
           {
-            "testo": "Costruzionismo vs realismo"
+            "testo": "Costruzionismo contro realismo",
+            "nota": "Quanto la realtà resiste alla volontà di costruirla",
+            "figli": [
+              {
+                "testo": "Costruzionismo di Searle",
+                "nota": "Tutto è costruzione: la materia di X è irrilevante",
+                "concetto": "costruzionismo-sociale"
+              },
+              {
+                "testo": "Visione realista (Marx, Gibson)",
+                "nota": "La costruzione rispetta vincoli esterni: la materia pone limiti"
+              }
+            ]
           },
           {
-            "testo": "Grisù il drago pompiere"
+            "testo": "Grisù il drago pompiere",
+            "nota": "Fa il pompiere ma sputa fuoco: la natura resiste alla funzione"
           },
           {
-            "testo": "Marx e le tre legne",
-            "concetto": "karl-marx"
+            "testo": "Marx e il furto di legna",
+            "nota": "Rheinische Zeitung, 1842: la materia di X decide la fattispecie",
+            "concetto": "karl-marx",
+            "figli": [
+              {
+                "testo": "Legna tagliata dall'albero",
+                "nota": "Staccata intenzionalmente: furto"
+              },
+              {
+                "testo": "Legna già tagliata e ammonticchiata",
+                "nota": "Il proprietario vuole usarla: appropriazione indebita"
+              },
+              {
+                "testo": "Legna caduta da sola",
+                "nota": "Cosa di nessuno: né furto né appropriazione indebita"
+              },
+              {
+                "testo": "La fattispecie dipende da X",
+                "nota": "Il modo in cui X è fatto esclude alcune funzioni di status",
+                "concetto": "fattispecie"
+              },
+              {
+                "testo": "Materialismo dialettico",
+                "nota": "Il materialismo marxiano si vede già in questi casi",
+                "concetto": "materialismo-dialettico"
+              }
+            ]
           },
           {
-            "testo": "Gibson: affordance",
-            "concetto": "james-gibson"
+            "testo": "James J. Gibson",
+            "nota": "Psicologo americano; attualizza la fenomenologia della percezione",
+            "concetto": "james-gibson",
+            "figli": [
+              {
+                "testo": "Approccio ecologico alla percezione",
+                "nota": "Percepire è cogliere le possibilità d'azione dell'ambiente",
+                "concetto": "approccio-ecologico-alla-percezione"
+              },
+              {
+                "testo": "Affordance",
+                "nota": "I fatti bruti invitano a un certo uso e a certe funzioni",
+                "concetto": "affordance"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Critica 2: indicatori di status",
+        "nota": "Uniforme, distintivo, fede: come so che lo status è assegnato?",
         "concetto": "indicatori-di-status",
         "figli": [
           {
-            "testo": "Searle: solo cognitivi",
-            "nota": "uniforme, infiltrato, fede"
+            "testo": "Searle: indicatori solo cognitivi",
+            "nota": "Fanno conoscere lo status, non lo costituiscono",
+            "figli": [
+              {
+                "testo": "Il poliziotto in borghese",
+                "nota": "Senza distintivo in vista resta un poliziotto"
+              },
+              {
+                "testo": "L'infiltrato",
+                "nota": "Nasconde l'indicatore e non smette di essere poliziotto"
+              },
+              {
+                "testo": "La fede",
+                "nota": "Se la tolgo resto sposato; la portano anche le coppie di fatto"
+              }
+            ]
           },
           {
-            "testo": "Derrida: amnesia, sans-papiers",
-            "concetto": "jacques-derrida"
+            "testo": "Jacques Derrida",
+            "nota": "Alcuni indicatori sono costitutivi: serve una traccia scritta",
+            "concetto": "jacques-derrida",
+            "figli": [
+              {
+                "testo": "Memoria collettiva: il paradosso",
+                "nota": "Se perdessimo la memoria, solo gli archivi salverebbero le istituzioni",
+                "concetto": "memoria-collettiva"
+              },
+              {
+                "testo": "I sans-papiers",
+                "nota": "«Senza carte»: il documento è costitutivo di certi poteri"
+              },
+              {
+                "testo": "Decostruzionismo",
+                "nota": "La corrente di cui Derrida è il padre",
+                "concetto": "decostruzionismo"
+              }
+            ]
           },
           {
-            "testo": "Ferraris: documentalità",
-            "concetto": "documentalita"
+            "testo": "Maurizio Ferraris",
+            "nota": "Filosofo italiano: sviluppa la critica di Derrida a Searle",
+            "concetto": "maurizio-ferraris",
+            "figli": [
+              {
+                "testo": "Documentalità (2009)",
+                "nota": "La realtà istituzionale si forma attraverso documenti",
+                "concetto": "documentalita"
+              },
+              {
+                "testo": "Archivio come memoria collettiva",
+                "nota": "Le tracce dicono che cosa abbiamo diritto o dovere di fare"
+              }
+            ]
+          },
+          {
+            "testo": "Il corso: Searle ha ragione a metà",
+            "nota": "Fede e uniforme non costituiscono lo status, il documento sì"
           }
         ]
       },
       {
-        "testo": "Perché seguo le regole",
-        "concetto": "regola-costitutiva",
+        "testo": "Perché seguo le regole per Searle",
+        "nota": "Perché partecipo a costruirle con la regola costitutiva",
         "figli": [
           {
-            "testo": "Partecipo a costruirle (bottom-up)",
-            "concetto": "governance"
+            "testo": "Istituzione e communitas",
+            "nota": "Il discorso normativo è alimentato dalla comunità dei destinatari",
+            "concetto": "communitas"
           },
           {
-            "testo": "Cappato: la violazione riconosce la regola"
+            "testo": "Cappato: la violazione riconosce la regola",
+            "nota": "Si viola per alimentare un'intenzionalità collettiva diversa"
+          },
+          {
+            "testo": "Costruzione bottom-up",
+            "nota": "Ordine dal basso, partecipazione aperta e diffusa",
+            "concetto": "bottom-up",
+            "figli": [
+              {
+                "testo": "Ponte verso la governance",
+                "nota": "Tema delle unità 14 e 15",
+                "concetto": "governance"
+              },
+              {
+                "testo": "Contro il giurista kelseniano",
+                "nota": "Lì si segue la forma tipica, dall'alto, da osservatore esterno",
+                "concetto": "kelsen"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Due poli e la loro crisi",
-        "concetto": "teorie-oggettualiste",
+        "nota": "La teoria del Novecento ruota intorno a soggetto e ordinamento",
         "figli": [
           {
-            "testo": "Soggetto e ordinamento"
+            "testo": "Polo soggettivo: l'osservatore",
+            "nota": "Osservatore, custode dell'osservanza o osservante",
+            "concetto": "osservatore",
+            "figli": [
+              {
+                "testo": "Custodi dell'osservanza",
+                "nota": "Una delle figure del quadro completo",
+                "concetto": "custodi-dell-osservanza"
+              },
+              {
+                "testo": "Peter Winch, ripreso da Hart",
+                "nota": "Interno ed esterno rispetto alla società, cioè all'ordinamento",
+                "concetto": "peter-winch"
+              }
+            ]
           },
           {
-            "testo": "Teologico → economico",
-            "nota": "tecnocrazia"
+            "testo": "Polo oggettivo: l'ordinamento",
+            "nota": "Piramide, macchina, gioco sociale o dispositivo",
+            "concetto": "ordinamento-giuridico"
           },
           {
-            "testo": "Moderno → postmoderno",
-            "concetto": "postmoderno"
+            "testo": "Teorie oggettualiste e non",
+            "nota": "Il diritto come oggetto o come processo",
+            "concetto": "teorie-oggettualiste",
+            "figli": [
+              {
+                "testo": "Oggettualiste: il diritto è un oggetto",
+                "nota": "Punto di vista oggettivo, osservazione esterna"
+              },
+              {
+                "testo": "Non oggettualiste: è un processo",
+                "nota": "Punto di vista soggettivo: partecipiamo mentre osserviamo",
+                "concetto": "teorie-non-oggettualiste"
+              }
+            ]
+          },
+          {
+            "testo": "Crisi dello Stato-nazione (anni Ottanta)",
+            "nota": "Entrano in crisi l'ordinamento e lo Stato-nazione",
+            "concetto": "stato-nazione",
+            "figli": [
+              {
+                "testo": "Dal teologico all'economico",
+                "nota": "Il diritto incrocia il piano economico, anzi tecnocratico"
+              },
+              {
+                "testo": "Dal moderno al postmoderno",
+                "nota": "Frammento e ibrido contro la purezza dei concetti giuridici",
+                "concetto": "postmoderno"
+              }
+            ]
           }
         ]
       }

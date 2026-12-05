@@ -445,112 +445,158 @@
     {
       "da": "validita-sintattica",
       "a": "validita",
-      "tipo": "parte-di",
-      "etichetta": "lettura semiotica della"
+      "tipo": "collegato",
+      "etichetta": "è un altro modo di dire la"
     },
     {
       "da": "grundnorm",
       "a": "validita-sintattica",
       "tipo": "parte-di",
-      "etichetta": "condizione a priori"
+      "etichetta": "è la condizione a priori della"
     },
     {
       "da": "stufenbau",
       "a": "validita-sintattica",
       "tipo": "parte-di",
-      "etichetta": "condizioni a posteriori"
-    },
-    {
-      "da": "norma-di-chiusura",
-      "a": "ordinamento-giuridico",
-      "tipo": "collegato",
-      "etichetta": "lo rende sistema chiuso"
-    },
-    {
-      "da": "kant",
-      "a": "grundnorm",
-      "tipo": "influenza",
-      "etichetta": "a priori come spazio e tempo"
-    },
-    {
-      "da": "modalita-deontica",
-      "a": "norma-giuridica",
-      "tipo": "parte-di"
-    },
-    {
-      "da": "nesso-di-imputazione",
-      "a": "nesso-di-causalita",
-      "tipo": "contrasta"
-    },
-    {
-      "da": "sollen",
-      "a": "nesso-di-imputazione",
-      "tipo": "collegato",
-      "etichetta": "verbo dell'"
-    },
-    {
-      "da": "muessen",
-      "a": "nesso-di-causalita",
-      "tipo": "collegato",
-      "etichetta": "verbo della"
-    },
-    {
-      "da": "kelsen",
-      "a": "nesso-di-imputazione",
-      "tipo": "crea"
-    },
-    {
-      "da": "nesso-di-imputazione",
-      "a": "libero-arbitrio",
-      "tipo": "collegato",
-      "etichetta": "lo presuppone"
-    },
-    {
-      "da": "norme-primarie-kelsen",
-      "a": "sanzione",
-      "tipo": "collegato",
-      "etichetta": "munite di"
-    },
-    {
-      "da": "norme-secondarie-kelsen",
-      "a": "costituzione",
-      "tipo": "collegato",
-      "etichetta": "vi rientrano le norme della"
-    },
-    {
-      "da": "norme-secondarie-kelsen",
-      "a": "norme-primarie-kelsen",
-      "tipo": "collegato",
-      "etichetta": "preparano le"
-    },
-    {
-      "da": "kelsen",
-      "a": "normativismo",
-      "tipo": "crea"
-    },
-    {
-      "da": "schema-di-qualificazione",
-      "a": "analogia",
-      "tipo": "collegato",
-      "etichetta": "fatti non qualificati"
+      "etichetta": "fonda a posteriori la"
     },
     {
       "da": "sintasseonomica",
       "a": "validita-sintattica",
       "tipo": "parte-di",
-      "etichetta": "condizione a posteriori"
+      "etichetta": "è una condizione della"
     },
     {
-      "da": "logos",
-      "a": "sintasseologica",
-      "tipo": "collegato",
-      "etichetta": "dà il nome a"
+      "da": "sintasseologica",
+      "a": "validita-sintattica",
+      "tipo": "parte-di",
+      "etichetta": "è una condizione della"
+    },
+    {
+      "da": "sintasseologica",
+      "a": "sintasseonomica",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
     },
     {
       "da": "a-priori-e-a-posteriori",
       "a": "validita-sintattica",
       "tipo": "collegato",
-      "etichetta": "articola"
+      "etichetta": "distingue le condizioni della"
+    },
+    {
+      "da": "logos",
+      "a": "sintasseologica",
+      "tipo": "collegato",
+      "etichetta": "dà il nome alla"
+    },
+    {
+      "da": "nomos",
+      "a": "sintasseonomica",
+      "tipo": "collegato",
+      "etichetta": "dà il nome alla"
+    },
+    {
+      "da": "norma-di-chiusura",
+      "a": "sintasseologica",
+      "tipo": "esempio-di",
+      "etichetta": "è una condizione"
+    },
+    {
+      "da": "norma-di-chiusura",
+      "a": "ordinamento-giuridico",
+      "tipo": "collegato",
+      "etichetta": "traccia il confine dell'"
+    },
+    {
+      "da": "kant",
+      "a": "grundnorm",
+      "tipo": "influenza",
+      "etichetta": "ispira con l'a priori la"
+    },
+    {
+      "da": "modalita-deontica",
+      "a": "norma-giuridica",
+      "tipo": "parte-di",
+      "etichetta": "è un elemento della"
+    },
+    {
+      "da": "schema-di-qualificazione",
+      "a": "fattispecie",
+      "tipo": "crea",
+      "etichetta": "rende rilevante la"
+    },
+    {
+      "da": "schema-di-qualificazione",
+      "a": "analogia",
+      "tipo": "collegato",
+      "etichetta": "lascia i vuoti colmati dall'"
+    },
+    {
+      "da": "nesso-di-imputazione",
+      "a": "nesso-di-causalita",
+      "tipo": "contrasta",
+      "etichetta": "si contrappone al"
+    },
+    {
+      "da": "sollen",
+      "a": "nesso-di-imputazione",
+      "tipo": "collegato",
+      "etichetta": "è il verbo del"
+    },
+    {
+      "da": "muessen",
+      "a": "nesso-di-causalita",
+      "tipo": "collegato",
+      "etichetta": "è il verbo del"
+    },
+    {
+      "da": "muessen",
+      "a": "sollen",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "kelsen",
+      "a": "nesso-di-imputazione",
+      "tipo": "crea",
+      "etichetta": "teorizza il"
+    },
+    {
+      "da": "nesso-di-imputazione",
+      "a": "libero-arbitrio",
+      "tipo": "collegato",
+      "etichetta": "presuppone il"
+    },
+    {
+      "da": "norme-primarie-kelsen",
+      "a": "sanzione",
+      "tipo": "collegato",
+      "etichetta": "sono munite di"
+    },
+    {
+      "da": "norme-secondarie-kelsen",
+      "a": "costituzione",
+      "tipo": "collegato",
+      "etichetta": "comprendono i principi della"
+    },
+    {
+      "da": "norme-secondarie-kelsen",
+      "a": "norme-primarie-kelsen",
+      "tipo": "collegato",
+      "etichetta": "preparano l'emanazione delle"
+    },
+    {
+      "da": "kelsen",
+      "a": "normativismo",
+      "tipo": "crea",
+      "etichetta": "fonda il"
+    },
+    {
+      "da": "normativismo",
+      "a": "sanzione",
+      "tipo": "collegato",
+      "etichetta": "pone l'essenza del diritto nella"
     }
   ],
   "eventi": [],
@@ -559,80 +605,260 @@
     "figli": [
       {
         "testo": "Validità sintattica",
+        "nota": "Validità che dipende dalla struttura (sintassi) dell'ordinamento",
         "concetto": "validita-sintattica",
         "figli": [
           {
-            "testo": "Ordinamento = sintassi del diritto"
+            "testo": "La norma come segno linguistico",
+            "nota": "La semiotica legge l'ordinamento come sintassi del diritto",
+            "concetto": "semiotica"
           },
           {
-            "testo": "A posteriori: norme su norme",
-            "concetto": "stufenbau",
-            "nota": "sintasseonomiche"
+            "testo": "A priori e a posteriori",
+            "nota": "A posteriori: dall'esperienza; a priori: la rende pensabile",
+            "concetto": "a-priori-e-a-posteriori",
+            "figli": [
+              {
+                "testo": "Kant: come spazio e tempo",
+                "nota": "La Grundnorm fa per il diritto ciò che spazio e tempo per l'esperienza",
+                "concetto": "kant"
+              },
+              {
+                "testo": "Che cosa rende possibile",
+                "nota": "Il discorso giuridico, l'esperienza giuridica, il sistema delle norme"
+              }
+            ]
           },
           {
-            "testo": "A priori: norma fondamentale",
-            "concetto": "grundnorm",
-            "nota": "sintasseologiche; come spazio e tempo in Kant"
+            "testo": "Condizioni a posteriori (sintasseonomiche)",
+            "nota": "Conformità della norma ai criteri della norma superiore",
+            "concetto": "sintasseonomica",
+            "figli": [
+              {
+                "testo": "Nomos: la norma",
+                "nota": "Le condizioni a posteriori dipendono da una norma posta",
+                "concetto": "nomos"
+              },
+              {
+                "testo": "Gradi dello Stufenbau",
+                "nota": "Regolamento valido per la legge, legge per la Costituzione",
+                "concetto": "stufenbau"
+              }
+            ]
           },
           {
-            "testo": "Norma di chiusura",
-            "concetto": "norma-di-chiusura"
+            "testo": "Condizioni a priori (sintasseologiche)",
+            "nota": "Si presuppongono, non si osservano: fondano la sintassi intera",
+            "concetto": "sintasseologica",
+            "figli": [
+              {
+                "testo": "Logos: il pensiero",
+                "nota": "Qui significa pensiero, ragione; termine abusato (Eraclito, Heidegger)",
+                "concetto": "logos"
+              },
+              {
+                "testo": "Norma fondamentale",
+                "nota": "Presupposta, non posta: la si pensa, non la si legge",
+                "concetto": "grundnorm",
+                "figli": [
+                  {
+                    "testo": "Evita il regresso all'infinito",
+                    "nota": "Non è posta, quindi non rinvia a un'altra norma",
+                    "concetto": "regresso-all-infinito"
+                  },
+                  {
+                    "testo": "Evita il giusnaturalismo",
+                    "nota": "Non ha contenuto: nessun confronto con valori esterni",
+                    "concetto": "giusnaturalismo"
+                  }
+                ]
+              },
+              {
+                "testo": "Norma di chiusura",
+                "nota": "Sono norme tutte e sole le proposizioni valide nell'ordinamento",
+                "concetto": "norma-di-chiusura"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "La norma giuridica",
+        "nota": "Proposizione prescrittiva sanzionatoria valida",
         "concetto": "norma-giuridica",
         "figli": [
           {
-            "testo": "Fatto + modalità deontica + sanzione",
-            "concetto": "modalita-deontica"
+            "testo": "Struttura della norma",
+            "nota": "«Se fumi dove è vietato, ti sarà applicata una sanzione»",
+            "figli": [
+              {
+                "testo": "Fatto",
+                "nota": "La condotta che la norma descrive: fumare"
+              },
+              {
+                "testo": "Modalità deontica",
+                "nota": "Vietato, permesso, obbligatorio",
+                "concetto": "modalita-deontica"
+              },
+              {
+                "testo": "Sanzione",
+                "nota": "Conseguenza prevista: la multa per chi fuma",
+                "concetto": "sanzione"
+              }
+            ]
           },
           {
-            "testo": "Se A, deve essere B",
-            "concetto": "schema-di-qualificazione"
-          },
-          {
-            "testo": "Fatti irrilevanti senza norma",
-            "nota": "famiglie di fatto, blockchain → analogia"
+            "testo": "Schema di qualificazione: se A, deve essere B",
+            "nota": "Schema trascendentale: rende pensabile ogni atto giuridico",
+            "concetto": "schema-di-qualificazione",
+            "figli": [
+              {
+                "testo": "A = fatto illecito",
+                "nota": "L'illiceità dipende dalla qualificazione della norma",
+                "concetto": "illecito"
+              },
+              {
+                "testo": "Fattispecie",
+                "nota": "Il fatto che la norma rende giuridicamente rilevante",
+                "concetto": "fattispecie"
+              },
+              {
+                "testo": "Mondo dell'essere",
+                "nota": "Senza norma il fatto resta sociale, naturale, biologico",
+                "concetto": "sein"
+              },
+              {
+                "testo": "Fatti rilevanti ma non qualificati",
+                "nota": "Restano fuori dal diritto finché una norma non li considera",
+                "figli": [
+                  {
+                    "testo": "Famiglie di fatto",
+                    "nota": "A lungo senza tutela; oggi convivenze di fatto: l. 76/2016"
+                  },
+                  {
+                    "testo": "Finanza virtuale e blockchain",
+                    "nota": "Senza norma apposita né diritti né doveri"
+                  },
+                  {
+                    "testo": "Analogia",
+                    "nota": "Il giudice applica la norma che regola un fatto simile",
+                    "concetto": "analogia"
+                  }
+                ]
+              }
+            ]
           },
           {
             "testo": "Perplessità: e la giustizia?",
+            "nota": "Giudici ridotti a contabili? Prospettiva storicamente datata",
             "concetto": "giustizia"
           }
         ]
       },
       {
         "testo": "Causalità e imputazione",
-        "concetto": "nesso-di-imputazione",
+        "nota": "Che tipo di «dovere» lega illecito e sanzione?",
         "figli": [
           {
-            "testo": "Müssen: necessità naturale",
-            "concetto": "muessen"
+            "testo": "Quattro verbi tedeschi del dovere",
+            "figli": [
+              {
+                "testo": "Dürfen",
+                "nota": "Potere, essere permesso: escluso"
+              },
+              {
+                "testo": "Brauchen",
+                "nota": "Aver bisogno: escluso"
+              },
+              {
+                "testo": "Sollen",
+                "nota": "Dovere morale e normativo: il dover essere della norma",
+                "concetto": "sollen"
+              },
+              {
+                "testo": "Müssen",
+                "nota": "Necessità naturale: le chiavi devono cadere a terra",
+                "concetto": "muessen"
+              }
+            ]
           },
           {
-            "testo": "Sollen: dover essere possibile",
-            "concetto": "sollen"
+            "testo": "Nesso di causalità",
+            "nota": "Essere, leggi naturali: l'effetto segue necessariamente",
+            "concetto": "nesso-di-causalita"
+          },
+          {
+            "testo": "Nesso di imputazione",
+            "nota": "Dover essere: la sanzione è collegata, ma solo possibile",
+            "concetto": "nesso-di-imputazione"
           },
           {
             "testo": "Minority Report",
-            "concetto": "libero-arbitrio",
-            "nota": "senza Sollen niente diritto"
+            "nota": "Se il dovere fosse müssen, si sarebbe puniti prima di agire",
+            "figli": [
+              {
+                "testo": "Libero arbitrio",
+                "nota": "Verrebbe meno: il diritto presuppone che si possa trasgredire",
+                "concetto": "libero-arbitrio"
+              },
+              {
+                "testo": "Comportamento deviante",
+                "nota": "Al limite della regola: sarebbe represso in partenza",
+                "concetto": "comportamento-deviante"
+              }
+            ]
+          },
+          {
+            "testo": "Il rischio della provvidenza",
+            "nota": "Un legame necessario riporta il dover essere all'essere"
           }
         ]
       },
       {
         "testo": "Norme senza sanzione",
-        "concetto": "normativismo",
+        "nota": "«L'Italia è una Repubblica democratica, fondata sul lavoro»",
         "figli": [
           {
-            "testo": "Primarie = sanzionatorie",
+            "testo": "Principi costituzionali",
+            "nota": "Sono norme, ma non contengono sanzioni",
+            "concetto": "costituzione"
+          },
+          {
+            "testo": "Norme primarie",
+            "nota": "Controintuitivo: quelle munite di sanzione (penali, amministrative)",
             "concetto": "norme-primarie-kelsen"
           },
           {
-            "testo": "Secondarie = organizzative",
+            "testo": "Norme secondarie",
+            "nota": "Organizzano il sistema e preparano le primarie",
             "concetto": "norme-secondarie-kelsen",
-            "nota": "Costituzione; frammenti; principi"
+            "figli": [
+              {
+                "testo": "Primo Kelsen: frammenti di norme",
+                "nota": "Da completare con norme sanzionatorie"
+              },
+              {
+                "testo": "Ultimo Kelsen: principi generali",
+                "nota": "Non più norme"
+              }
+            ]
+          },
+          {
+            "testo": "Normativismo",
+            "nota": "L'essenza del diritto è la norma sanzionatoria",
+            "concetto": "normativismo",
+            "figli": [
+              {
+                "testo": "Hans Kelsen",
+                "nota": "La forza del diritto riposa interamente sulla sanzione",
+                "concetto": "kelsen"
+              },
+              {
+                "testo": "Perché seguo le regole?",
+                "nota": "Per Kelsen: perché sono munite di sanzione",
+                "concetto": "perche-seguire-le-regole"
+              }
+            ]
           }
         ]
       }

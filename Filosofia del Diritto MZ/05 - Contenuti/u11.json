@@ -460,10 +460,16 @@
       "etichetta": "vincola più del"
     },
     {
+      "da": "precedente-verticale",
+      "a": "autorita",
+      "tipo": "esempio-di",
+      "etichetta": "esprime come gerarchia l'"
+    },
+    {
       "da": "patrick-atiyah",
       "a": "stare-decisis",
       "tipo": "interpreta",
-      "etichetta": "definisce lo"
+      "etichetta": "descrive l'idea di fondo dello"
     },
     {
       "da": "patrick-atiyah",
@@ -492,7 +498,7 @@
     {
       "da": "louis-brandeis",
       "a": "precedente-orizzontale",
-      "tipo": "collegato",
+      "tipo": "interpreta",
       "etichetta": "giustifica il"
     },
     {
@@ -504,8 +510,8 @@
     {
       "da": "benjamin-cardozo",
       "a": "precedente-giudiziale",
-      "tipo": "collegato",
-      "etichetta": "ne mostra l'utilità pratica"
+      "tipo": "interpreta",
+      "etichetta": "mostra l'utilità pratica del"
     },
     {
       "da": "ratio-decidendi",
@@ -529,7 +535,7 @@
       "da": "arthur-goodhart",
       "a": "ratio-decidendi",
       "tipo": "interpreta",
-      "etichetta": "la ricava da fatti e soluzione"
+      "etichetta": "ricava da fatti e soluzione la"
     },
     {
       "da": "macpherson-v-buick",
@@ -541,13 +547,13 @@
       "da": "macpherson-v-buick",
       "a": "arthur-goodhart",
       "tipo": "contrasta",
-      "etichetta": "smentisce la proposta di"
+      "etichetta": "mostra i limiti della tesi di"
     },
     {
       "da": "international-shoe",
       "a": "ratio-decidendi",
       "tipo": "esempio-di",
-      "etichetta": "esemplifica la"
+      "etichetta": "è un esempio di"
     },
     {
       "da": "somiglianza-rilevante",
@@ -576,8 +582,8 @@
     {
       "da": "distinguishing",
       "a": "somiglianza-rilevante",
-      "tipo": "collegato",
-      "etichetta": "nega la"
+      "tipo": "contrasta",
+      "etichetta": "nega nel caso attuale la"
     },
     {
       "da": "overruling",
@@ -600,8 +606,8 @@
     {
       "da": "international-shoe",
       "a": "competenza-giurisdizionale",
-      "tipo": "collegato",
-      "etichetta": "riguarda la"
+      "tipo": "interpreta",
+      "etichetta": "fissa i contatti minimi per la"
     },
     {
       "da": "oliver-wendell-holmes",
@@ -618,8 +624,8 @@
     {
       "da": "fatti-rilevanti",
       "a": "ratio-decidendi",
-      "tipo": "collegato",
-      "etichetta": "con la soluzione formerebbero la"
+      "tipo": "parte-di",
+      "etichetta": "con la soluzione formano la"
     },
     {
       "da": "benjamin-cardozo",
@@ -669,105 +675,176 @@
     "figli": [
       {
         "testo": "Due direzioni",
-        "concetto": "precedente-giudiziale",
+        "nota": "L'obbligo di seguire i precedenti sorge in due modi",
         "figli": [
           {
-            "testo": "Verticale: corti superiori → inferiori",
-            "concetto": "precedente-verticale",
-            "nota": "autorità gerarchica: seguire o distinguere"
+            "testo": "Precedente verticale",
+            "nota": "Le corti inferiori seguono le superiori: autorità gerarchica",
+            "concetto": "precedente-verticale"
           },
           {
-            "testo": "Orizzontale: stare decisis",
-            "concetto": "stare-decisis",
-            "nota": "la corte segue i propri precedenti"
+            "testo": "Precedente orizzontale",
+            "nota": "La corte segue i propri precedenti (stare decisis)",
+            "concetto": "precedente-orizzontale"
           }
         ]
       },
       {
-        "testo": "Natura del vincolo",
+        "testo": "Precedente: vincolo di status",
+        "nota": "Si segue per chi l'ha decisa, non perché convince",
+        "concetto": "precedente-giudiziale",
         "figli": [
           {
-            "testo": "Imparare ≠ conformarsi",
-            "nota": "chi è persuaso non obbedisce a un precedente"
+            "testo": "Imparare o conformarsi",
+            "nota": "Chi è persuaso da un caso non obbedisce a un precedente"
           },
           {
-            "testo": "Vale lo status, non la correttezza",
-            "concetto": "patrick-atiyah",
-            "nota": "Atiyah: seguire decisioni che non si condividono"
+            "testo": "Atiyah",
+            "nota": "Il precedente impone decisioni che non si condividono",
+            "concetto": "patrick-atiyah"
+          },
+          {
+            "testo": "Il test del disaccordo",
+            "nota": "Il precedente opera davvero solo se la corte non è d'accordo"
           }
         ]
       },
       {
         "testo": "Una strana idea?",
+        "nota": "Vincolo controintuitivo, soprattutto in orizzontale",
         "figli": [
           {
-            "testo": "Contro: Holmes, Bentham",
-            "concetto": "oliver-wendell-holmes",
-            "nota": "«agire senza ragione»"
+            "testo": "Contro lo stare decisis",
+            "nota": "Obbliga a ripetere errori riconosciuti",
+            "figli": [
+              {
+                "testo": "Holmes",
+                "nota": "Ripugnante seguire regole sopravvissute solo per antichità",
+                "concetto": "oliver-wendell-holmes"
+              },
+              {
+                "testo": "Bentham",
+                "nota": "Il precedente è un «agire senza ragione»",
+                "concetto": "jeremy-bentham"
+              }
+            ]
           },
           {
-            "testo": "Pro: Brandeis",
-            "concetto": "louis-brandeis",
-            "nota": "meglio risolto che risolto bene"
-          },
-          {
-            "testo": "Pro: Cardozo, efficienza",
-            "concetto": "benjamin-cardozo"
-          },
-          {
-            "testo": "Pro: stabilità, coerenza, definitività"
+            "testo": "A favore dello stare decisis",
+            "nota": "Si sacrifica il caso singolo per l'insieme dei casi",
+            "figli": [
+              {
+                "testo": "Brandeis",
+                "nota": "Spesso conta più che il caso sia deciso che deciso bene",
+                "concetto": "louis-brandeis"
+              },
+              {
+                "testo": "Cardozo",
+                "nota": "Efficienza: senza precedenti stabili i giudici crollerebbero",
+                "concetto": "benjamin-cardozo"
+              },
+              {
+                "testo": "Stabilità, coerenza, definitività",
+                "nota": "Chi si rivolge ai giudici può pianificare"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Identificare il precedente",
-        "concetto": "somiglianza-rilevante",
+        "nota": "Nessun caso è identico: quale precedente, e che cosa impone?",
         "figli": [
           {
-            "testo": "La somiglianza non è naturale",
+            "testo": "Somiglianza rilevante",
+            "nota": "Non è un dato naturale: dipende da una regola o una ragione",
+            "concetto": "somiglianza-rilevante"
+          },
+          {
+            "testo": "Tipi naturali",
+            "nota": "Neppure loro sono «simili per natura» per il diritto",
             "concetto": "tipi-naturali"
           },
           {
-            "testo": "Goodhart: fatti + soluzione",
+            "testo": "Goodhart: fatti e soluzione",
+            "nota": "La ratio dai fatti descritti dalla corte più la soluzione",
             "concetto": "arthur-goodhart"
           },
           {
-            "testo": "MacPherson: quale livello di astrazione?",
+            "testo": "MacPherson v. Buick",
+            "nota": "Buick, automobili, ruote o beni di consumo? Fatti e soluzione non bastano",
             "concetto": "macpherson-v-buick"
           },
           {
+            "testo": "Fatti rilevanti",
+            "nota": "Rilevanti per una norma esterna: elude il problema",
+            "concetto": "fatti-rilevanti"
+          },
+          {
             "testo": "Leggere le ragioni della corte",
-            "concetto": "ratio-decidendi",
-            "nota": "il caso come esempio di una classe"
+            "nota": "La motivazione fissa il livello di generalità"
           }
         ]
       },
       {
         "testo": "Ratio decidendi e obiter dicta",
-        "concetto": "obiter-dictum",
+        "nota": "Che cosa del precedente vincola",
         "figli": [
           {
-            "testo": "Principio decisionale: vincola",
+            "testo": "Ratio decidendi",
+            "nota": "Principio decisionale: la norma che determina la soluzione",
             "concetto": "ratio-decidendi",
-            "nota": "es. International Shoe: contatti minimi"
+            "figli": [
+              {
+                "testo": "International Shoe",
+                "nota": "Regola, ragione, applicazione: i «contatti minimi»",
+                "concetto": "international-shoe"
+              },
+              {
+                "testo": "Formularla espressamente",
+                "nota": "Limita la libertà dei giudici futuri nel leggere il caso"
+              }
+            ]
           },
           {
-            "testo": "Dicta: detti di passata",
-            "nota": "ma ogni ragione eccede la soluzione"
+            "testo": "Obiter dictum",
+            "nota": "Detto di passata, non necessario alla soluzione: non vincola",
+            "concetto": "obiter-dictum"
+          },
+          {
+            "testo": "Un confine di grado",
+            "nota": "Ogni ragione eccede la soluzione: i dicta permettono di generalizzare"
           }
         ]
       },
       {
         "testo": "Forza del precedente",
+        "nota": "Vincolante, ma con margini",
         "figli": [
           {
             "testo": "Distinguishing",
+            "nota": "Mostrare una differenza rilevante: non è disobbedire",
             "concetto": "distinguishing"
           },
           {
-            "testo": "Overruling",
-            "concetto": "overruling",
-            "nota": "«speciale giustificazione»; «manifestamente erronea»"
+            "testo": "Stare decisis: forte, non assoluto",
+            "nota": "«Attenersi a quanto deciso», anche se oggi pare sbagliato",
+            "concetto": "stare-decisis",
+            "figli": [
+              {
+                "testo": "Overruling",
+                "nota": "Annullare un proprio precedente: serve un errore grave",
+                "concetto": "overruling"
+              },
+              {
+                "testo": "Stati Uniti: «speciale giustificazione»",
+                "nota": "Criterio della Corte Suprema per annullare"
+              },
+              {
+                "testo": "Inghilterra: «manifestamente erronea»",
+                "nota": "Criterio inglese per annullare un proprio precedente"
+              }
+            ]
           }
         ]
       }

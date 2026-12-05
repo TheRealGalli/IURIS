@@ -91,6 +91,23 @@ let checks = 0;
   checks++;
 }
 {
+  // Centri ovvi: se tutti i re sono «parte di» età regia, quei legami non devono togliere posto a quelli che servono.
+  const re = ['Romolo', 'Numa Pompilio', 'Tullo Ostilio', 'Anco Marcio', 'Tarquinio Prisco', 'Servio Tullio'];
+  const t = [['titolo', 3, 'I re'], ...re.map((r) => ['voce', 1, `${r} regna su Roma`]), ['titolo', 3, 'Il periodo'], ['paragrafo', 0, 'Monarchia latina e poi monarchia etrusca.'], ['voce', 1, 'Monarchia latina'], ['voce', 1, 'Monarchia etrusca']];
+  const u = t.map(([tipo, livello, testo], i) => ({ id: `r${i}#0`, blocco: `r${i}`, pagina: 2, tipo, livello, inizio: 0, fine: testo.length, testo }));
+  const segni = u.map((x, i) => ({ id: `s${i}`, tipo: 'evidenziato', colore: 'giallo', creata: `2026-12-05T10:${10 + i}:00Z`, ancore: [{ blocco: x.blocco, inizio: 0, fine: x.testo.length }] })).filter((_, i) => t[i][0] === 'voce');
+  const m = alberoGeometrico(u, segni);
+  const conc = [...re, 'Monarchia latina', 'Monarchia etrusca'].map((nome) => ({ id: nome.toLowerCase().replace(/ /g, '-'), nome, etichette: etichetteConcetto({ nome }) }));
+  const rel = [...re.map((r, i) => ({ da: conc[i].id, a: i < 4 ? 'monarchia-latina' : 'monarchia-etrusca', tipo: 'parte-di', etichetta: 'è un re della' })),
+    { da: 'monarchia-latina', a: 'monarchia-etrusca', tipo: 'evolve-in', etichetta: 'lascia il posto alla' }, { da: 'servio-tullio', a: 'tarquinio-prisco', tipo: 'supera', etichetta: 'succede a' }];
+  const s = semanticaGeometrica(m.radici, conc, rel);
+  const conta = (id) => s.archi.filter((x) => x.tipo === 'relazione' && (x.concetto === id || x.altro === id)).length;
+  assert(conta('monarchia-latina') <= 2 && conta('monarchia-etrusca') <= 2, 'un concetto-centro non occupa più di due collegamenti');
+  assert.deepEqual(s.archi.slice(0, 2).map((x) => x.etichetta), ['succede a', 'lascia il posto alla'], 'successioni e contrapposizioni prima dell’appartenenza');
+  assert(s.archi.some((x) => x.etichetta === 'succede a'));
+  checks++;
+}
+{
   // Instradamento: corsie annidate senza sovrapposizioni, una porta per arco, ordinate per non incrociarsi.
   const ordine = new Map(['a', 'b', 'c', 'd', 'e', 'f'].map((x, i) => [x, i]));
   const archi = [{ da: 'a', a: 'f' }, { da: 'b', a: 'c' }, { da: 'b', a: 'e' }, { da: 'd', a: 'e' }, { da: 'a', a: 'b' }];

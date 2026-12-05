@@ -301,133 +301,169 @@
   }
  ],
  "relazioni": [
-  {
-   "da": "corte-costituzionale",
-   "a": "giustizia-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "esercita la"
-  },
-  {
-   "da": "costituzione-rigida",
-   "a": "giustizia-costituzionale",
-   "tipo": "causa",
-   "etichetta": "rende necessaria la"
-  },
-  {
-   "da": "giudici-aggregati",
-   "a": "corte-costituzionale",
-   "tipo": "parte-di",
-   "etichetta": "integrano la"
-  },
-  {
-   "da": "giudici-aggregati",
-   "a": "accusa-presidente-repubblica",
-   "tipo": "collegato",
-   "etichetta": "partecipano al"
-  },
-  {
-   "da": "presidente-della-corte-costituzionale",
-   "a": "corte-costituzionale",
-   "tipo": "parte-di",
-   "etichetta": "rappresenta e convoca la"
-  },
-  {
-   "da": "presidente-della-corte-costituzionale",
-   "a": "giudizio-incidentale",
-   "tipo": "collegato",
-   "etichetta": "nomina il relatore e fissa l’udienza nel"
-  },
-  {
-   "da": "presidente-della-repubblica",
-   "a": "corte-costituzionale",
-   "tipo": "crea",
-   "etichetta": "nomina cinque giudici della"
-  },
-  {
-   "da": "parlamento-in-seduta-comune",
-   "a": "corte-costituzionale",
-   "tipo": "crea",
-   "etichetta": "elegge cinque giudici della"
-  },
-  {
-   "da": "corte-di-cassazione",
-   "a": "corte-costituzionale",
-   "tipo": "crea",
-   "etichetta": "elegge tre giudici della"
-  },
-  {
-   "da": "vizio-formale",
-   "a": "vizi-di-legittimita-costituzionale",
-   "tipo": "esempio-di",
-   "etichetta": "è uno dei"
-  },
-  {
-   "da": "vizio-materiale",
-   "a": "vizi-di-legittimita-costituzionale",
-   "tipo": "esempio-di",
-   "etichetta": "è uno dei"
-  },
-  {
-   "da": "vizio-formale",
-   "a": "vizio-materiale",
-   "tipo": "contrasta",
-   "etichetta": "si contrappone al"
-  },
-  {
-   "da": "eccesso-di-potere-legislativo",
-   "a": "vizio-materiale",
-   "tipo": "esempio-di",
-   "etichetta": "è una figura di"
-  },
-  {
-   "da": "self-restraint",
-   "a": "eccesso-di-potere-legislativo",
-   "tipo": "collegato",
-   "etichetta": "limita il controllo sull’"
-  },
-  {
-   "da": "self-restraint",
-   "a": "corte-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "è l’autolimitazione della"
-  },
-  {
-   "da": "eccesso-di-potere-legislativo",
-   "a": "ragionevolezza",
-   "tipo": "collegato",
-   "etichetta": "si accerta con il canone di"
-  },
-  {
-   "da": "questione-di-legittimita",
-   "a": "corte-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "è decisa dalla"
-  },
-  {
-   "da": "questione-di-legittimita",
-   "a": "vizi-di-legittimita-costituzionale",
-   "tipo": "collegato",
-   "etichetta": "denuncia i"
-  },
-  {
-   "da": "questione-di-legittimita",
-   "a": "legge-ordinaria",
-   "tipo": "collegato",
-   "etichetta": "può riguardare la"
-  },
-  {
-   "da": "questione-di-legittimita",
-   "a": "decreto-legge",
-   "tipo": "collegato",
-   "etichetta": "può riguardare, tramite la legge di conversione, il"
-  },
-  {
-   "da": "giustizia-costituzionale",
-   "a": "funzione-giurisdizionale",
-   "tipo": "esempio-di",
-   "etichetta": "è il quarto tipo di"
-  }
- ],
+    {
+      "da": "corte-costituzionale",
+      "a": "giustizia-costituzionale",
+      "tipo": "parte-di",
+      "etichetta": "è l’organo della"
+    },
+    {
+      "da": "costituzione-rigida",
+      "a": "giustizia-costituzionale",
+      "tipo": "causa",
+      "etichetta": "rende necessaria la"
+    },
+    {
+      "da": "giustizia-costituzionale",
+      "a": "funzione-giurisdizionale",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "kelsen",
+      "a": "giustizia-costituzionale",
+      "tipo": "influenza",
+      "etichetta": "ideò il modello accentrato di"
+    },
+    {
+      "da": "giudici-aggregati",
+      "a": "corte-costituzionale",
+      "tipo": "parte-di",
+      "etichetta": "integrano la"
+    },
+    {
+      "da": "giudici-aggregati",
+      "a": "accusa-presidente-repubblica",
+      "tipo": "parte-di",
+      "etichetta": "partecipano al"
+    },
+    {
+      "da": "presidente-della-corte-costituzionale",
+      "a": "corte-costituzionale",
+      "tipo": "parte-di",
+      "etichetta": "rappresenta e convoca la"
+    },
+    {
+      "da": "presidente-della-corte-costituzionale",
+      "a": "giudizio-incidentale",
+      "tipo": "collegato",
+      "etichetta": "fissa udienza e relatore nel"
+    },
+    {
+      "da": "presidente-della-repubblica",
+      "a": "corte-costituzionale",
+      "tipo": "crea",
+      "etichetta": "nomina cinque giudici della"
+    },
+    {
+      "da": "parlamento-in-seduta-comune",
+      "a": "corte-costituzionale",
+      "tipo": "crea",
+      "etichetta": "elegge cinque giudici della"
+    },
+    {
+      "da": "corte-di-cassazione",
+      "a": "corte-costituzionale",
+      "tipo": "crea",
+      "etichetta": "elegge tre giudici della"
+    },
+    {
+      "da": "consiglio-di-stato",
+      "a": "corte-costituzionale",
+      "tipo": "crea",
+      "etichetta": "elegge un giudice della"
+    },
+    {
+      "da": "corte-dei-conti",
+      "a": "corte-costituzionale",
+      "tipo": "crea",
+      "etichetta": "elegge un giudice della"
+    },
+    {
+      "da": "vizio-formale",
+      "a": "vizi-di-legittimita-costituzionale",
+      "tipo": "parte-di",
+      "etichetta": "è una specie dei"
+    },
+    {
+      "da": "vizio-materiale",
+      "a": "vizi-di-legittimita-costituzionale",
+      "tipo": "parte-di",
+      "etichetta": "è una specie dei"
+    },
+    {
+      "da": "vizio-formale",
+      "a": "vizio-materiale",
+      "tipo": "contrasta",
+      "etichetta": "si contrappone al"
+    },
+    {
+      "da": "eccesso-di-potere-legislativo",
+      "a": "vizio-materiale",
+      "tipo": "parte-di",
+      "etichetta": "è una figura del"
+    },
+    {
+      "da": "eccesso-di-potere-legislativo",
+      "a": "ragionevolezza",
+      "tipo": "collegato",
+      "etichetta": "si accerta con il canone di"
+    },
+    {
+      "da": "self-restraint",
+      "a": "eccesso-di-potere-legislativo",
+      "tipo": "influenza",
+      "etichetta": "limita il controllo sull’"
+    },
+    {
+      "da": "self-restraint",
+      "a": "corte-costituzionale",
+      "tipo": "influenza",
+      "etichetta": "tiene fuori dal merito la"
+    },
+    {
+      "da": "regolamenti-parlamentari",
+      "a": "vizio-formale",
+      "tipo": "contrasta",
+      "etichetta": "se violati non producono un"
+    },
+    {
+      "da": "questione-di-legittimita",
+      "a": "corte-costituzionale",
+      "tipo": "collegato",
+      "etichetta": "è decisa dalla"
+    },
+    {
+      "da": "questione-di-legittimita",
+      "a": "vizi-di-legittimita-costituzionale",
+      "tipo": "collegato",
+      "etichetta": "denuncia i"
+    },
+    {
+      "da": "questione-di-legittimita",
+      "a": "legge-ordinaria",
+      "tipo": "collegato",
+      "etichetta": "può riguardare la"
+    },
+    {
+      "da": "questione-di-legittimita",
+      "a": "decreto-legge",
+      "tipo": "collegato",
+      "etichetta": "investe tramite la conversione il"
+    },
+    {
+      "da": "forza-di-legge",
+      "a": "questione-di-legittimita",
+      "tipo": "influenza",
+      "etichetta": "delimita l’oggetto della"
+    },
+    {
+      "da": "costantino-mortati",
+      "a": "regolamenti-governativi",
+      "tipo": "interpreta",
+      "etichetta": "vorrebbe sindacabili i"
+    }
+  ],
  "eventi": [
   {
    "id": "ev-legge-costituzionale-1-1948",
@@ -624,134 +660,346 @@
   }
  ],
  "mappa": {
-  "testo": "La Corte costituzionale",
-  "concetto": "corte-costituzionale",
-  "figli": [
-   {
-    "testo": "Perché esiste",
-    "concetto": "giustizia-costituzionale",
+    "testo": "La Corte costituzionale",
+    "concetto": "corte-costituzionale",
     "figli": [
-     {
-      "testo": "Costituzione rigida",
-      "nota": "limiti formali e materiali alla legge"
-     },
-     {
-      "testo": "Nessun ricorso individuale",
-      "nota": "si passa da un giudice"
-     }
+      {
+        "testo": "Perché esiste",
+        "concetto": "giustizia-costituzionale",
+        "figli": [
+          {
+            "testo": "Costituzione rigida",
+            "nota": "Pone limiti formali e materiali che vanno garantiti contro la legge",
+            "concetto": "costituzione-rigida"
+          },
+          {
+            "testo": "Due modelli di controllo",
+            "figli": [
+              {
+                "testo": "Controllo diffuso",
+                "nota": "Ogni giudice disapplica la legge nel caso (Marbury v. Madison, 1803)"
+              },
+              {
+                "testo": "Controllo accentrato",
+                "nota": "Un unico tribunale annulla la legge con effetti per tutti"
+              },
+              {
+                "testo": "Hans Kelsen",
+                "nota": "Ideò il controllo accentrato per la Costituzione austriaca del 1920",
+                "concetto": "kelsen"
+              },
+              {
+                "testo": "Il sistema italiano: misto",
+                "nota": "Accentrato, ma l’accesso passa di norma per i giudici comuni"
+              }
+            ]
+          },
+          {
+            "testo": "Nessun ricorso individuale",
+            "nota": "Chi è leso deve rivolgersi a un giudice, che decide se sollevare la questione"
+          }
+        ]
+      },
+      {
+        "testo": "Competenze (art. 134)",
+        "figli": [
+          {
+            "testo": "Legittimità delle leggi",
+            "nota": "Leggi e atti con forza di legge dello Stato e delle Regioni",
+            "concetto": "questione-di-legittimita",
+            "figli": [
+              {
+                "testo": "Via incidentale",
+                "nota": "La questione nasce nel corso di un giudizio",
+                "concetto": "giudizio-incidentale"
+              },
+              {
+                "testo": "Via principale",
+                "nota": "Ricorso diretto dello Stato o della Regione",
+                "concetto": "giudizio-in-via-principale"
+              }
+            ]
+          },
+          {
+            "testo": "Conflitti di attribuzione",
+            "nota": "Fra poteri dello Stato, fra Stato e Regioni, fra Regioni",
+            "concetto": "conflitto-di-attribuzione"
+          },
+          {
+            "testo": "Accuse al Presidente della Repubblica",
+            "nota": "Giudica la Corte integrata dai giudici aggregati",
+            "concetto": "accusa-presidente-repubblica"
+          },
+          {
+            "testo": "Ammissibilità del referendum",
+            "nota": "Competenza aggiunta dalla l. cost. 1/1953",
+            "concetto": "ammissibilita-referendum"
+          }
+        ]
+      },
+      {
+        "testo": "Composizione",
+        "figli": [
+          {
+            "testo": "Quindici giudici (art. 135)",
+            "nota": "Nessun potere prevale; il giudice non rappresenta chi lo nomina",
+            "figli": [
+              {
+                "testo": "Cinque dal Presidente della Repubblica",
+                "nota": "Atto sostanzialmente presidenziale, a garanzia dell’imparzialità",
+                "concetto": "presidente-della-repubblica"
+              },
+              {
+                "testo": "Cinque dal Parlamento in seduta comune",
+                "nota": "Scrutinio segreto: 2/3 nei primi tre scrutini, poi 3/5",
+                "concetto": "parlamento-in-seduta-comune"
+              },
+              {
+                "testo": "Cinque dalle supreme magistrature",
+                "figli": [
+                  {
+                    "testo": "Tre dalla Corte di cassazione",
+                    "concetto": "corte-di-cassazione"
+                  },
+                  {
+                    "testo": "Uno dal Consiglio di Stato",
+                    "concetto": "consiglio-di-stato"
+                  },
+                  {
+                    "testo": "Uno dalla Corte dei conti",
+                    "concetto": "corte-dei-conti"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Requisiti dei giudici",
+            "nota": "Magistrati superiori, professori ordinari di diritto, avvocati con 20 anni"
+          },
+          {
+            "testo": "Nove anni, non rinnovabili",
+            "nota": "Dal giuramento; senza proroga (l. cost. 2/1967, prima dodici anni)"
+          },
+          {
+            "testo": "Sedici giudici aggregati",
+            "nota": "Sorteggiati da un elenco del Parlamento; solo nei giudizi d’accusa",
+            "concetto": "giudici-aggregati"
+          },
+          {
+            "testo": "Presidente della Corte",
+            "nota": "Eletto dalla Corte fra i suoi membri; tre anni, rieleggibile",
+            "concetto": "presidente-della-corte-costituzionale",
+            "figli": [
+              {
+                "testo": "Primus inter pares",
+                "nota": "Ma con reale preminenza: fissa il calendario e sceglie il relatore"
+              },
+              {
+                "testo": "Voto prevalente",
+                "nota": "Vota per ultimo; a parità prevale, salvo nei giudizi d’accusa"
+              },
+              {
+                "testo": "Non prolunga il mandato",
+                "nota": "Scaduti i nove anni da giudice, cessa anche la presidenza"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Funzionamento",
+        "figli": [
+          {
+            "testo": "Udienze pubbliche",
+            "nota": "Porte chiuse per sicurezza dello Stato o ordine pubblico"
+          },
+          {
+            "testo": "Almeno undici giudici",
+            "nota": "Decide in camera di consiglio a maggioranza assoluta dei votanti"
+          },
+          {
+            "testo": "Giudizi d’accusa: almeno 21",
+            "nota": "Aggregati in maggioranza; a parità prevale il favore per l’accusato"
+          }
+        ]
+      },
+      {
+        "testo": "Status dei giudici",
+        "figli": [
+          {
+            "testo": "Incompatibilità",
+            "nota": "Nessun altro ufficio, niente professione né attività di partito"
+          },
+          {
+            "testo": "Garanzie di indipendenza",
+            "figli": [
+              {
+                "testo": "Rimozione solo dalla Corte",
+                "nota": "A maggioranza di 2/3 dei presenti, per incapacità o gravi mancanze"
+              },
+              {
+                "testo": "Immunità come i parlamentari",
+                "nota": "Quella del vecchio art. 68, secondo comma, data dalla Corte",
+                "concetto": "immunita-parlamentari"
+              },
+              {
+                "testo": "Insindacabilità",
+                "nota": "Per le opinioni e i voti espressi nelle funzioni",
+                "concetto": "insindacabilita-parlamentare"
+              },
+              {
+                "testo": "Retribuzione garantita",
+                "nota": "Non inferiore a quella del più alto magistrato ordinario"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Vizi delle leggi",
+        "concetto": "vizi-di-legittimita-costituzionale",
+        "figli": [
+          {
+            "testo": "Vizio formale",
+            "nota": "Riguarda il procedimento: per esempio la violazione dell’art. 72",
+            "concetto": "vizio-formale",
+            "figli": [
+              {
+                "testo": "Non i regolamenti parlamentari",
+                "nota": "Conta solo la violazione di norme costituzionali (sent. 9/1959)",
+                "concetto": "regolamenti-parlamentari"
+              },
+              {
+                "testo": "Anche nelle leggi costituzionali",
+                "nota": "Inosservanza del procedimento dell’art. 138"
+              }
+            ]
+          },
+          {
+            "testo": "Vizio materiale",
+            "nota": "Riguarda contenuto, soggetto o fine della legge",
+            "concetto": "vizio-materiale",
+            "figli": [
+              {
+                "testo": "Violazione della Costituzione",
+                "nota": "Contrasto con una norma o un principio, anche implicito"
+              },
+              {
+                "testo": "Incompetenza",
+                "nota": "La legge statale invade la competenza regionale o viceversa"
+              },
+              {
+                "testo": "Eccesso di potere legislativo",
+                "nota": "Fine diverso da quello costituzionale, o legge irragionevole",
+                "concetto": "eccesso-di-potere-legislativo"
+              }
+            ]
+          },
+          {
+            "testo": "Il parametro",
+            "nota": "Norma costituzionale violata: va indicata con oggetto e ragione",
+            "concetto": "parametro-costituzionale"
+          },
+          {
+            "testo": "Self-restraint",
+            "nota": "Autolimitazione: alla Corte è precluso il giudizio sul merito",
+            "concetto": "self-restraint"
+          }
+        ]
+      },
+      {
+        "testo": "Atti sindacabili",
+        "nota": "Prevale l’interpretazione restrittiva, fondata sul criterio formale",
+        "figli": [
+          {
+            "testo": "Il criterio: la forza di legge",
+            "nota": "Attiva (abroga atti legislativi) e passiva (resiste alle fonti inferiori)",
+            "concetto": "forza-di-legge"
+          },
+          {
+            "testo": "Sindacabili",
+            "figli": [
+              {
+                "testo": "Leggi ordinarie dello Stato",
+                "nota": "Anche quelle anteriori alla Costituzione (sent. 1/1956)",
+                "concetto": "legge-ordinaria"
+              },
+              {
+                "testo": "Leggi regionali e provinciali",
+                "nota": "Comprese le leggi delle Province autonome di Trento e Bolzano",
+                "concetto": "legge-regionale"
+              },
+              {
+                "testo": "Leggi costituzionali",
+                "nota": "Per vizi formali; materiali se si ammettono i principi supremi",
+                "concetto": "legge-costituzionale"
+              },
+              {
+                "testo": "Decreti legislativi",
+                "concetto": "decreto-legislativo"
+              },
+              {
+                "testo": "Decreti di attuazione degli statuti speciali",
+                "nota": "Hanno l’efficacia formale della legge",
+                "concetto": "statuto-speciale"
+              },
+              {
+                "testo": "Decreti-legge",
+                "nota": "Durano al massimo 60 giorni: difficile giudicarli in tempo",
+                "concetto": "decreto-legge",
+                "figli": [
+                  {
+                    "testo": "Controllo sulla legge di conversione",
+                    "nota": "Il vizio dei presupposti passa alla conversione (sent. 29/1995)",
+                    "concetto": "legge-di-conversione"
+                  },
+                  {
+                    "testo": "Reiterazione illegittima",
+                    "nota": "Contraria di per sé all’art. 77 (sent. 360/1996)",
+                    "concetto": "reiterazione-decreti-legge"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Non sindacabili",
+            "figli": [
+              {
+                "testo": "Regolamenti governativi",
+                "nota": "Se illegittimi, li valutano i giudici comuni come violazione di legge",
+                "concetto": "regolamenti-governativi"
+              },
+              {
+                "testo": "Tesi estensiva di Mortati",
+                "nota": "Sindacabili i regolamenti che derogano alla legge: tesi respinta",
+                "concetto": "costantino-mortati"
+              },
+              {
+                "testo": "Atti dell’Unione europea",
+                "nota": "Non sono «atti dello Stato» (sentt. 183/1973 e 170/1984)",
+                "concetto": "unione-europea"
+              },
+              {
+                "testo": "Esito del referendum abrogativo",
+                "nota": "Volontà popolare diretta, già vagliata nell’ammissibilità",
+                "concetto": "referendum-abrogativo"
+              },
+              {
+                "testo": "Atti amministrativi e sentenze",
+                "nota": "Privi di forza di legge"
+              },
+              {
+                "testo": "Consuetudini",
+                "nota": "Il loro contrasto con la Costituzione lo accertano i giudici comuni"
+              }
+            ]
+          }
+        ]
+      }
     ]
-   },
-   {
-    "testo": "Competenze (art. 134)",
-    "figli": [
-     {
-      "testo": "Legittimità delle leggi",
-      "concetto": "questione-di-legittimita"
-     },
-     {
-      "testo": "Conflitti di attribuzione",
-      "concetto": "conflitto-di-attribuzione"
-     },
-     {
-      "testo": "Accuse al Presidente della Repubblica",
-      "concetto": "accusa-presidente-repubblica"
-     },
-     {
-      "testo": "Ammissibilità del referendum",
-      "concetto": "ammissibilita-referendum"
-     }
-    ]
-   },
-   {
-    "testo": "Composizione",
-    "figli": [
-     {
-      "testo": "15 giudici: 5 + 5 + 5",
-      "nota": "Presidente della Repubblica, Parlamento, magistrature"
-     },
-     {
-      "testo": "9 anni, non rinnovabili",
-      "nota": "nessuna prorogatio"
-     },
-     {
-      "testo": "16 aggregati",
-      "concetto": "giudici-aggregati",
-      "nota": "giudizi d’accusa"
-     },
-     {
-      "testo": "Presidente: 3 anni",
-      "concetto": "presidente-della-corte-costituzionale",
-      "nota": "primus inter pares, preminenza sostanziale"
-     }
-    ]
-   },
-   {
-    "testo": "Funzionamento e status",
-    "figli": [
-     {
-      "testo": "Almeno 11 giudici",
-      "nota": "maggioranza assoluta dei votanti"
-     },
-     {
-      "testo": "Incompatibilità",
-      "nota": "niente attività di partito"
-     },
-     {
-      "testo": "Garanzie",
-      "nota": "rimozione solo dalla Corte, immunità, insindacabilità"
-     }
-    ]
-   },
-   {
-    "testo": "Vizi delle leggi",
-    "concetto": "vizi-di-legittimita-costituzionale",
-    "figli": [
-     {
-      "testo": "Formali",
-      "concetto": "vizio-formale",
-      "nota": "procedimento (art. 72)"
-     },
-     {
-      "testo": "Materiali",
-      "concetto": "vizio-materiale",
-      "nota": "contenuto, incompetenza"
-     },
-     {
-      "testo": "Eccesso di potere",
-      "concetto": "eccesso-di-potere-legislativo",
-      "nota": "ragionevolezza"
-     },
-     {
-      "testo": "Self-restraint",
-      "concetto": "self-restraint",
-      "nota": "no al merito"
-     }
-    ]
-   },
-   {
-    "testo": "Atti sindacabili",
-    "concetto": "questione-di-legittimita",
-    "figli": [
-     {
-      "testo": "Leggi statali, regionali, provinciali",
-      "nota": "anche costituzionali"
-     },
-     {
-      "testo": "Decreti legislativi e decreti-legge",
-      "nota": "controllo sulla legge di conversione"
-     },
-     {
-      "testo": "Esclusi: regolamenti, atti UE",
-      "nota": "criterio formale"
-     },
-     {
-      "testo": "Escluso: esito del referendum",
-      "nota": "volontà popolare diretta"
-     }
-    ]
-   }
-  ]
- },
+  },
  "domande": [
   {
    "id": "u18-q001",

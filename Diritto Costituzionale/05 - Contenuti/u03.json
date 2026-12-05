@@ -1324,8 +1324,8 @@
     {
       "da": "giurisprudenza",
       "a": "fonti-del-diritto",
-      "tipo": "collegato",
-      "etichetta": "ha valore di fonte tra le"
+      "tipo": "parte-di",
+      "etichetta": "rientra, in parte, tra le"
     },
     {
       "da": "giurisprudenza",
@@ -1354,8 +1354,8 @@
     {
       "da": "nomofilachia",
       "a": "interpretazione-giuridica",
-      "tipo": "collegato",
-      "etichetta": "assicura l'uniformità dell'"
+      "tipo": "influenza",
+      "etichetta": "rende uniforme l'"
     },
     {
       "da": "concetti-valvola",
@@ -1371,9 +1371,15 @@
     },
     {
       "da": "equita",
+      "a": "fonti-del-diritto",
+      "tipo": "collegato",
+      "etichetta": "è accostata alle"
+    },
+    {
+      "da": "equita",
       "a": "giurisprudenza",
       "tipo": "collegato",
-      "etichetta": "è accostata alla"
+      "etichetta": "è accostata, come fonte, alla"
     },
     {
       "da": "equita",
@@ -1390,14 +1396,14 @@
     {
       "da": "contratto-collettivo",
       "a": "liberta-sindacale",
-      "tipo": "collegato",
+      "tipo": "esempio-di",
       "etichetta": "è espressione della"
     },
     {
       "da": "contratto-collettivo",
       "a": "criterio-di-competenza",
       "tipo": "collegato",
-      "etichetta": "si coordina con la legge anche secondo il"
+      "etichetta": "si colloca anche secondo il"
     },
     {
       "da": "contratto-collettivo",
@@ -1438,8 +1444,8 @@
     {
       "da": "comunita-internazionale",
       "a": "diritto-internazionale-pattizio",
-      "tipo": "collegato",
-      "etichetta": "è regolata anche dal"
+      "tipo": "crea",
+      "etichetta": "produce, per accordo, il"
     },
     {
       "da": "consuetudine",
@@ -1462,8 +1468,8 @@
     {
       "da": "principio-internazionalista",
       "a": "adattamento-automatico",
-      "tipo": "crea",
-      "etichetta": "si realizza con l'"
+      "tipo": "collegato",
+      "etichetta": "si attua con l'"
     },
     {
       "da": "diritto-internazionale-generale",
@@ -1475,7 +1481,7 @@
       "da": "costituzione-italiana",
       "a": "diritto-internazionale-generale",
       "tipo": "contrasta",
-      "etichetta": "con i suoi principi supremi pone un limite alle"
+      "etichetta": "con i principi supremi limita le"
     },
     {
       "da": "ordine-di-esecuzione",
@@ -1511,7 +1517,7 @@
       "da": "presupposizione",
       "a": "cittadinanza",
       "tipo": "collegato",
-      "etichetta": "serve ad accertare, per l'asilo, la"
+      "etichetta": "richiede di accertare la"
     },
     {
       "da": "rinvio-fisso",
@@ -1523,7 +1529,7 @@
       "da": "rinvio-mobile",
       "a": "diritto-internazionale-privato",
       "tipo": "collegato",
-      "etichetta": "è la tecnica del"
+      "etichetta": "è la tecnica tipica del"
     },
     {
       "da": "diritto-internazionale-privato",
@@ -1535,7 +1541,7 @@
       "da": "unione-europea",
       "a": "comunita-internazionale",
       "tipo": "collegato",
-      "etichetta": "è un ordinamento intermedio fra gli Stati e la"
+      "etichetta": "è intermedia fra gli Stati e la"
     },
     {
       "da": "unione-europea",
@@ -1559,13 +1565,13 @@
       "da": "direttiva-ue",
       "a": "legge-delegazione-europea",
       "tipo": "collegato",
-      "etichetta": "è recepita con la"
+      "etichetta": "è recepita tramite la"
     },
     {
       "da": "legge-delegazione-europea",
       "a": "decreto-legislativo",
-      "tipo": "collegato",
-      "etichetta": "viene attuata con"
+      "tipo": "crea",
+      "etichetta": "autorizza il"
     },
     {
       "da": "parlamento",
@@ -1574,10 +1580,10 @@
       "etichetta": "approva la"
     },
     {
-      "da": "regolamento-ue",
-      "a": "diretta-applicabilita",
-      "tipo": "collegato",
-      "etichetta": "ha"
+      "da": "diretta-applicabilita",
+      "a": "regolamento-ue",
+      "tipo": "parte-di",
+      "etichetta": "è un carattere del"
     },
     {
       "da": "regolamento-ue",
@@ -1604,10 +1610,10 @@
       "etichetta": "impone la"
     },
     {
-      "da": "primato-del-diritto-ue",
-      "a": "sovranita",
-      "tipo": "collegato",
-      "etichetta": "si fonda sulle limitazioni di"
+      "da": "sovranita",
+      "a": "primato-del-diritto-ue",
+      "tipo": "causa",
+      "etichetta": "limitata (art. 11), fonda il"
     },
     {
       "da": "controlimiti",
@@ -1637,7 +1643,7 @@
       "da": "direttiva-ue",
       "a": "corte-costituzionale",
       "tipo": "collegato",
-      "etichetta": "se violata dalla legge, porta davanti alla"
+      "etichetta": "se violata, porta la legge alla"
     },
     {
       "da": "legge-atipica",
@@ -1667,7 +1673,7 @@
       "da": "referendum-abrogativo",
       "a": "legge-atipica",
       "tipo": "esempio-di",
-      "etichetta": "è, per la forza depotenziata, una"
+      "etichetta": "è, per forza depotenziata, una"
     },
     {
       "da": "legge-rinforzata",
@@ -1679,13 +1685,13 @@
       "da": "legge-rinforzata",
       "a": "legge-ordinaria",
       "tipo": "contrasta",
-      "etichetta": "ha un procedimento più gravoso della"
+      "etichetta": "è più gravosa da approvare della"
     },
     {
       "da": "legge-rinforzata",
       "a": "regioni",
-      "tipo": "collegato",
-      "etichetta": "è richiesta per la fusione o la creazione di"
+      "tipo": "crea",
+      "etichetta": "serve per fondere o creare"
     },
     {
       "da": "interpretazione-giuridica",
@@ -1697,7 +1703,7 @@
       "da": "disposizione",
       "a": "norma-giuridica",
       "tipo": "contrasta",
-      "etichetta": "è il testo da cui l'interpretazione ricava la"
+      "etichetta": "non coincide con la"
     },
     {
       "da": "interpretazione-giuridica",
@@ -1708,19 +1714,19 @@
     {
       "da": "preleggi",
       "a": "interpretazione-giuridica",
-      "tipo": "collegato",
-      "etichetta": "regolano l'"
+      "tipo": "influenza",
+      "etichetta": "dettano i criteri dell'"
     },
     {
       "da": "preleggi",
       "a": "analogia",
-      "tipo": "collegato",
+      "tipo": "crea",
       "etichetta": "prevedono l'"
     },
     {
       "da": "preleggi",
       "a": "irretroattivita",
-      "tipo": "collegato",
+      "tipo": "crea",
       "etichetta": "pongono il principio di"
     },
     {
@@ -1768,38 +1774,38 @@
     {
       "da": "interpretazione-adeguatrice",
       "a": "interpretazione-evolutiva",
-      "tipo": "collegato",
-      "etichetta": "è lo strumento dell'"
+      "tipo": "causa",
+      "etichetta": "produce, nel tempo, l'"
     },
     {
       "da": "interpretazione-adeguatrice",
       "a": "questione-di-legittimita",
-      "tipo": "collegato",
-      "etichetta": "va tentata prima di sollevare la"
+      "tipo": "contrasta",
+      "etichetta": "se riesce, evita la"
     },
     {
       "da": "interpretazione-adeguatrice",
       "a": "costituzione-italiana",
-      "tipo": "collegato",
-      "etichetta": "conforma la legge alla"
+      "tipo": "interpreta",
+      "etichetta": "legge la norma alla luce della"
     },
     {
       "da": "interpretazione-evolutiva",
       "a": "ratio-legis",
       "tipo": "collegato",
-      "etichetta": "presuppone il carattere oggettivo della"
+      "etichetta": "presuppone l'oggettività della"
     },
     {
       "da": "interpretazione-autentica",
       "a": "interpretazione-giuridica",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è una forma di"
     },
     {
       "da": "interpretazione-autentica",
       "a": "legge-ordinaria",
       "tipo": "esempio-di",
-      "etichetta": "è fatta con una"
+      "etichetta": "è un tipo particolare di"
     },
     {
       "da": "interpretazione-autentica",
@@ -1828,13 +1834,13 @@
     {
       "da": "lacuna-normativa",
       "a": "ordinamento-giuridico",
-      "tipo": "collegato",
-      "etichetta": "mette in discussione la completezza dell'"
+      "tipo": "contrasta",
+      "etichetta": "nega la completezza dell'"
     },
     {
       "da": "interpretazione-costituzionale",
       "a": "interpretazione-giuridica",
-      "tipo": "esempio-di",
+      "tipo": "parte-di",
       "etichetta": "è una specie di"
     },
     {
@@ -1852,20 +1858,20 @@
     {
       "da": "efficacia",
       "a": "norma-giuridica",
-      "tipo": "collegato",
-      "etichetta": "è l'idoneità a produrre effetti della"
+      "tipo": "parte-di",
+      "etichetta": "è un attributo della"
     },
     {
       "da": "irretroattivita",
       "a": "efficacia",
-      "tipo": "collegato",
-      "etichetta": "regola nel tempo l'"
+      "tipo": "parte-di",
+      "etichetta": "è il limite temporale dell'"
     },
     {
       "da": "territorialita-della-legge",
       "a": "efficacia",
-      "tipo": "collegato",
-      "etichetta": "regola nello spazio l'"
+      "tipo": "parte-di",
+      "etichetta": "è il limite spaziale dell'"
     },
     {
       "da": "abrogazione",
@@ -1874,10 +1880,10 @@
       "etichetta": "pone fine all'"
     },
     {
-      "da": "abrogazione",
-      "a": "criterio-cronologico",
-      "tipo": "esempio-di",
-      "etichetta": "applica il"
+      "da": "criterio-cronologico",
+      "a": "abrogazione",
+      "tipo": "causa",
+      "etichetta": "porta all'"
     },
     {
       "da": "criterio-di-specialita",
@@ -1931,7 +1937,7 @@
       "da": "irretroattivita",
       "a": "legge-ordinaria",
       "tipo": "collegato",
-      "etichetta": "fuori dal penale può essere derogata dalla"
+      "etichetta": "fuori dal penale cede alla"
     },
     {
       "da": "territorialita-della-legge",
@@ -1940,40 +1946,40 @@
       "etichetta": "si riferisce al"
     },
     {
-      "da": "territorialita-della-legge",
-      "a": "sovranita",
-      "tipo": "collegato",
-      "etichetta": "dipende dalla"
+      "da": "sovranita",
+      "a": "territorialita-della-legge",
+      "tipo": "causa",
+      "etichetta": "fonda la"
     },
     {
       "da": "direttiva-ue",
       "a": "effetto-diretto-ue",
       "tipo": "collegato",
-      "etichetta": "può avere, a certe condizioni, l'"
+      "etichetta": "può avere, se precisa, l'"
     },
     {
       "da": "sentenza-granital",
       "a": "non-applicazione-diritto-ue",
-      "tipo": "interpreta",
+      "tipo": "crea",
       "etichetta": "ha introdotto la"
     },
     {
       "da": "rinvio-pregiudiziale-ue",
       "a": "corte-di-giustizia-ue",
       "tipo": "collegato",
-      "etichetta": "porta questioni di interpretazione e validità alla"
+      "etichetta": "chiede interpretazione alla"
     },
     {
       "da": "sussidiarieta-ue",
       "a": "unione-europea",
-      "tipo": "collegato",
-      "etichetta": "regola l'esercizio delle competenze non esclusive dell'"
+      "tipo": "contrasta",
+      "etichetta": "limita l'azione dell'"
     },
     {
       "da": "legge-europea",
       "a": "primato-del-diritto-ue",
       "tipo": "collegato",
-      "etichetta": "elimina le norme interne incompatibili, in attuazione del"
+      "etichetta": "rimuove gli ostacoli al"
     },
     {
       "da": "carta-diritti-ue",
@@ -1990,20 +1996,20 @@
     {
       "da": "stato-federale",
       "a": "stato-regionale",
-      "tipo": "collegato",
-      "etichetta": "è confrontato con lo"
+      "tipo": "contrasta",
+      "etichetta": "si distingue dallo"
     },
     {
       "da": "consiglio-ue",
       "a": "parlamento-europeo",
       "tipo": "collegato",
-      "etichetta": "condivide la funzione legislativa con il"
+      "etichetta": "legifera insieme al"
     },
     {
       "da": "commissione-europea",
       "a": "unione-europea",
       "tipo": "parte-di",
-      "etichetta": "è un’istituzione della"
+      "etichetta": "è un'istituzione della"
     },
     {
       "da": "consiglio-europeo",
@@ -2015,7 +2021,97 @@
       "da": "corte-di-giustizia-ue",
       "a": "unione-europea",
       "tipo": "parte-di",
-      "etichetta": "assicura il rispetto del diritto della"
+      "etichetta": "è l'istituzione giudiziaria dell'"
+    },
+    {
+      "da": "parlamento-europeo",
+      "a": "unione-europea",
+      "tipo": "parte-di",
+      "etichetta": "è un'istituzione della"
+    },
+    {
+      "da": "consiglio-europeo",
+      "a": "unione-europea",
+      "tipo": "parte-di",
+      "etichetta": "è un'istituzione della"
+    },
+    {
+      "da": "banca-centrale-europea",
+      "a": "unione-europea",
+      "tipo": "parte-di",
+      "etichetta": "è un'istituzione della"
+    },
+    {
+      "da": "trattati-ue",
+      "a": "unione-europea",
+      "tipo": "crea",
+      "etichetta": "fondano l'"
+    },
+    {
+      "da": "unione-europea",
+      "a": "decisione-ue",
+      "tipo": "crea",
+      "etichetta": "adotta la"
+    },
+    {
+      "da": "effetto-diretto-ue",
+      "a": "diretta-applicabilita",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "legge-europea",
+      "a": "legge-delegazione-europea",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "analogia",
+      "a": "principi-generali-dell-ordinamento",
+      "tipo": "collegato",
+      "etichetta": "ricorre, come analogia iuris, ai"
+    },
+    {
+      "da": "cosa-giudicata",
+      "a": "interpretazione-autentica",
+      "tipo": "contrasta",
+      "etichetta": "resiste all'"
+    },
+    {
+      "da": "antinomia",
+      "a": "abrogazione",
+      "tipo": "causa",
+      "etichetta": "porta, se tacita, all'"
+    },
+    {
+      "da": "disposizioni-transitorie-e-finali",
+      "a": "costituzione-italiana",
+      "tipo": "parte-di",
+      "etichetta": "sono in coda alla"
+    },
+    {
+      "da": "corte-di-giustizia-ue",
+      "a": "primato-del-diritto-ue",
+      "tipo": "crea",
+      "etichetta": "afferma (Costa c. ENEL) il"
+    },
+    {
+      "da": "unione-europea",
+      "a": "stato-federale",
+      "tipo": "contrasta",
+      "etichetta": "non è uno"
+    },
+    {
+      "da": "principi-supremi",
+      "a": "adattamento-automatico",
+      "tipo": "contrasta",
+      "etichetta": "limitano l'"
+    },
+    {
+      "da": "sussidiarieta-ue",
+      "a": "trattati-ue",
+      "tipo": "parte-di",
+      "etichetta": "è un principio dei"
     }
   ],
   "eventi": [
@@ -2331,137 +2427,315 @@
     "figli": [
       {
         "testo": "Giudici, parti sociali, studiosi",
-        "concetto": "giurisprudenza",
+        "nota": "chi concorre a formare il diritto oltre al legislatore",
         "figli": [
           {
             "testo": "Giurisprudenza",
+            "nota": "norma applicata al caso; la sentenza fa stato tra le parti",
             "concetto": "giurisprudenza",
-            "nota": "norma applicata al caso; fa stato tra le parti"
-          },
-          {
-            "testo": "Nomofilachia",
-            "concetto": "nomofilachia",
-            "nota": "Cassazione, art. 65 ord. giud."
-          },
-          {
-            "testo": "Concetti valvola",
-            "concetto": "concetti-valvola",
-            "nota": "formule polisense"
+            "figli": [
+              {
+                "testo": "Magistratura",
+                "nota": "con le sue sentenze forma in parte l'ordinamento",
+                "concetto": "magistratura"
+              },
+              {
+                "testo": "Corte di cassazione",
+                "nota": "organo supremo della giustizia (art. 65 ord. giud.)",
+                "concetto": "corte-di-cassazione"
+              },
+              {
+                "testo": "Nomofilachia",
+                "nota": "uniforme e corretta interpretazione della legge",
+                "concetto": "nomofilachia"
+              },
+              {
+                "testo": "Concetti valvola",
+                "nota": "formule dai molti significati: accrescono il ruolo del giudice",
+                "concetto": "concetti-valvola"
+              }
+            ]
           },
           {
             "testo": "Equità",
-            "concetto": "equita",
-            "nota": "eccezionale: diritti disponibili e richiesta"
+            "nota": "eccezionale: diritti disponibili e richiesta delle parti",
+            "concetto": "equita"
           },
           {
             "testo": "Contratti collettivi",
+            "nota": "per l'art. 39 fonte non statale, «non ancora operante»",
             "concetto": "contratto-collettivo",
-            "nota": "art. 39 inattuato; art. 36; ARAN"
+            "figli": [
+              {
+                "testo": "Libertà sindacale",
+                "nota": "la formazione dei contratti spetta all'autonomia sindacale",
+                "concetto": "liberta-sindacale"
+              },
+              {
+                "testo": "Art. 39 inattuato",
+                "nota": "nessun sindacato registrato: valgono solo tra le parti"
+              },
+              {
+                "testo": "Lavoro pubblico",
+                "nota": "contratti stipulati dall'ARAN: annoverabili tra le fonti"
+              }
+            ]
           },
           {
             "testo": "Dottrina",
-            "concetto": "dottrina",
-            "nota": "non è fonte"
+            "nota": "oggi non è fonte: stimolo, chiarimento e critica",
+            "concetto": "dottrina"
           }
         ]
       },
       {
-        "testo": "Ordinamenti esterni",
-        "concetto": "comunita-internazionale",
+        "testo": "Diritto internazionale",
+        "nota": "ordinamento esterno generale",
         "figli": [
           {
             "testo": "Comunità internazionale",
+            "nota": "tutti gli Stati sovrani; fra eguali dalla pace di Westfalia (1648)",
             "concetto": "comunita-internazionale",
             "figli": [
               {
-                "testo": "Norme generalmente riconosciute",
-                "concetto": "diritto-internazionale-generale",
-                "figli": [
-                  {
-                    "testo": "Adattamento automatico",
-                    "concetto": "adattamento-automatico",
-                    "nota": "art. 10"
-                  }
-                ]
+                "testo": "Pacta sunt servanda",
+                "nota": "con consuetudo est servanda regge l'osservanza"
               },
               {
-                "testo": "Diritto pattizio",
-                "concetto": "diritto-internazionale-pattizio",
-                "figli": [
-                  {
-                    "testo": "Ordine di esecuzione",
-                    "concetto": "ordine-di-esecuzione",
-                    "nota": "«piena ed intera esecuzione»"
-                  }
-                ]
+                "testo": "Principio internazionalista",
+                "nota": "norme costituzionali che assicurano il rispetto del diritto internazionale",
+                "concetto": "principio-internazionalista"
               }
             ]
           },
           {
-            "testo": "Altri Stati",
-            "concetto": "presupposizione",
+            "testo": "Norme generalmente riconosciute",
+            "nota": "libertà dei mari, immunità diplomatiche, non ingerenza",
+            "concetto": "diritto-internazionale-generale",
             "figli": [
               {
-                "testo": "Presupposizione",
-                "concetto": "presupposizione",
-                "nota": "art. 295 c.p.; asilo"
+                "testo": "Adattamento automatico",
+                "nota": "art. 10: prevalgono sulla legge, non sulla Costituzione",
+                "concetto": "adattamento-automatico"
               },
               {
-                "testo": "Rinvio formale",
-                "concetto": "rinvio-mobile",
-                "nota": "norma straniera non entra"
-              },
-              {
-                "testo": "Rinvio materiale",
-                "concetto": "rinvio-fisso",
-                "nota": "norma nazionalizzata"
-              },
-              {
-                "testo": "Diritto internazionale privato",
-                "concetto": "diritto-internazionale-privato",
-                "nota": "è diritto interno"
+                "testo": "Principi supremi",
+                "nota": "limite all'adattamento, con i diritti inviolabili",
+                "concetto": "principi-supremi"
               }
             ]
           },
           {
-            "testo": "Unione europea",
-            "concetto": "unione-europea",
+            "testo": "Diritto pattizio",
+            "nota": "nasce dall'accordo fra due o più Stati",
+            "concetto": "diritto-internazionale-pattizio",
+            "figli": [
+              {
+                "testo": "Ordine di esecuzione",
+                "nota": "«piena ed intera esecuzione è data al trattato»",
+                "concetto": "ordine-di-esecuzione"
+              },
+              {
+                "testo": "Ratifica autorizzata con legge",
+                "nota": "art. 80: le Camere autorizzano la ratifica del Presidente"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Ordinamenti stranieri",
+        "nota": "ordinamenti esterni particolari (Stati, Chiesa)",
+        "figli": [
+          {
+            "testo": "Presupposizione",
+            "nota": "la norma interna presuppone una straniera (art. 295 c.p.)",
+            "concetto": "presupposizione"
+          },
+          {
+            "testo": "Rinvio",
+            "nota": "la norma interna fa applicare una norma di un altro ordinamento",
+            "figli": [
+              {
+                "testo": "Rinvio formale (mobile)",
+                "nota": "la norma straniera non entra; se ne seguono le modifiche",
+                "concetto": "rinvio-mobile"
+              },
+              {
+                "testo": "Rinvio materiale (fisso)",
+                "nota": "il contenuto è «nazionalizzato» così com'è",
+                "concetto": "rinvio-fisso"
+              }
+            ]
+          },
+          {
+            "testo": "Diritto internazionale privato",
+            "nota": "rinvii per fatti con elementi di estraneità: è diritto interno",
+            "concetto": "diritto-internazionale-privato"
+          }
+        ]
+      },
+      {
+        "testo": "Unione europea",
+        "nota": "ordinamento sovranazionale istituito a Maastricht (1992)",
+        "concetto": "unione-europea",
+        "figli": [
+          {
+            "testo": "Trattati UE",
+            "nota": "dopo Lisbona (2009) TUE e TFUE; principio di attribuzione",
+            "concetto": "trattati-ue",
+            "figli": [
+              {
+                "testo": "Carta dei diritti",
+                "nota": "vincolante da Lisbona, stesso valore dei Trattati",
+                "concetto": "carta-diritti-ue"
+              },
+              {
+                "testo": "Sussidiarietà",
+                "nota": "l'Unione agisce solo se gli Stati non bastano",
+                "concetto": "sussidiarieta-ue"
+              }
+            ]
+          },
+          {
+            "testo": "Istituzioni",
+            "nota": "legittimazioni diverse: cittadini, Stati, interesse generale",
+            "figli": [
+              {
+                "testo": "Consiglio europeo",
+                "nota": "capi di Stato o di governo: impulso, niente leggi",
+                "concetto": "consiglio-europeo"
+              },
+              {
+                "testo": "Consiglio dell'UE",
+                "nota": "un ministro per Stato; legifera con il Parlamento",
+                "concetto": "consiglio-ue"
+              },
+              {
+                "testo": "Parlamento europeo",
+                "nota": "eletto direttamente per cinque anni; leggi e bilancio",
+                "concetto": "parlamento-europeo"
+              },
+              {
+                "testo": "Commissione europea",
+                "nota": "membri indipendenti: iniziativa legislativa e vigilanza",
+                "concetto": "commissione-europea"
+              },
+              {
+                "testo": "Corte di giustizia",
+                "nota": "assicura il rispetto del diritto nell'applicare i Trattati",
+                "concetto": "corte-di-giustizia-ue"
+              },
+              {
+                "testo": "Banca centrale europea",
+                "nota": "opera nella politica monetaria",
+                "concetto": "banca-centrale-europea"
+              }
+            ]
+          },
+          {
+            "testo": "Atti dell'Unione",
+            "nota": "art. 288 TFUE",
             "figli": [
               {
                 "testo": "Regolamento",
+                "nota": "portata generale, obbligatorio in tutti gli elementi",
                 "concetto": "regolamento-ue",
-                "nota": "generale, obbligatorio, diretto"
-              },
-              {
-                "testo": "Direttiva",
-                "concetto": "direttiva-ue",
-                "nota": "norme di scopo"
-              },
-              {
-                "testo": "Applicabilità diretta",
-                "concetto": "diretta-applicabilita"
-              },
-              {
-                "testo": "Primato",
-                "concetto": "primato-del-diritto-ue",
-                "nota": "art. 11 e art. 117, c. 1",
                 "figli": [
                   {
-                    "testo": "Non applicazione",
-                    "concetto": "non-applicazione-diritto-ue",
-                    "nota": "giudice comune"
+                    "testo": "Applicabilità diretta",
+                    "nota": "efficace per il solo fatto dell'emanazione",
+                    "concetto": "diretta-applicabilita"
                   },
                   {
-                    "testo": "Controlimiti",
-                    "concetto": "controlimiti",
-                    "nota": "principi fondamentali, diritti inalienabili"
+                    "testo": "Obbligatorietà",
+                    "nota": "in tutti gli elementi, a differenza della direttiva"
                   }
                 ]
               },
               {
+                "testo": "Direttiva",
+                "nota": "vincola lo Stato quanto al fine: «norma di scopo»",
+                "concetto": "direttiva-ue",
+                "figli": [
+                  {
+                    "testo": "Effetto diretto",
+                    "nota": "se chiara, precisa, incondizionata: solo contro lo Stato",
+                    "concetto": "effetto-diretto-ue"
+                  },
+                  {
+                    "testo": "Legge contraria a direttiva",
+                    "nota": "senza effetto diretto: questione alla Corte (artt. 11, 117)"
+                  }
+                ]
+              },
+              {
+                "testo": "Decisione",
+                "nota": "obbligatoria; se ha destinatari, vincola solo loro",
+                "concetto": "decisione-ue"
+              }
+            ]
+          },
+          {
+            "testo": "Primato",
+            "nota": "fondato sugli artt. 11 e 117, primo comma, Cost.",
+            "concetto": "primato-del-diritto-ue",
+            "figli": [
+              {
+                "testo": "Costa contro ENEL (1964)",
+                "nota": "la Corte di giustizia afferma il primato; poi Simmenthal (1978)"
+              },
+              {
+                "testo": "Sentenza Granital",
+                "nota": "n. 170/1984: il giudice comune non applica la legge",
+                "concetto": "sentenza-granital"
+              },
+              {
+                "testo": "Non applicazione",
+                "nota": "la norma interna resta: non è abrogazione né annullamento",
+                "concetto": "non-applicazione-diritto-ue"
+              },
+              {
+                "testo": "Rinvio pregiudiziale",
+                "nota": "art. 267 TFUE: il giudice interroga la Corte di giustizia",
+                "concetto": "rinvio-pregiudiziale-ue"
+              },
+              {
+                "testo": "Controlimiti",
+                "nota": "principi supremi e diritti inviolabili; caso Taricco",
+                "concetto": "controlimiti"
+              }
+            ]
+          },
+          {
+            "testo": "Attuazione",
+            "nota": "l. 234/2012 sostituisce la legge comunitaria",
+            "figli": [
+              {
                 "testo": "Legge di delegazione europea",
-                "concetto": "legge-delegazione-europea",
-                "nota": "già legge comunitaria"
+                "nota": "deleghe al Governo per recepire le direttive",
+                "concetto": "legge-delegazione-europea"
+              },
+              {
+                "testo": "Legge europea",
+                "nota": "modifiche dirette per rimuovere incompatibilità",
+                "concetto": "legge-europea"
+              }
+            ]
+          },
+          {
+            "testo": "Non è uno Stato federale",
+            "nota": "somiglianze col modello federale, ma non è uno Stato",
+            "figli": [
+              {
+                "testo": "Stato federale",
+                "nota": "la Costituzione garantisce il riparto con gli Stati membri",
+                "concetto": "stato-federale"
+              },
+              {
+                "testo": "Stato regionale",
+                "nota": "come l'Italia: enti con autonomia politica e statuti",
+                "concetto": "stato-regionale"
               }
             ]
           }
@@ -2469,161 +2743,204 @@
       },
       {
         "testo": "Fonti atipiche e rinforzate",
-        "concetto": "legge-atipica",
+        "nota": "scostamenti dal tipo della legge formale",
         "figli": [
           {
             "testo": "Fonte atipica",
+            "nota": "diversa dal tipo per organo, competenza o forza",
             "concetto": "legge-atipica",
-            "nota": "organo, competenza, forza diversi dal tipo"
+            "figli": [
+              {
+                "testo": "Organo diverso",
+                "nota": "decreti-legge e decreti legislativi del Governo"
+              },
+              {
+                "testo": "Competenza riservata",
+                "nota": "regolamenti parlamentari; leggi statali e regionali"
+              },
+              {
+                "testo": "Forza potenziata o depotenziata",
+                "nota": "leggi sottratte al referendum; il referendum stesso"
+              }
+            ]
           },
           {
             "testo": "Legge rinforzata",
+            "nota": "procedimento aggravato: conta il momento partecipativo",
             "concetto": "legge-rinforzata",
-            "nota": "artt. 132, 79, 8: momento partecipativo"
+            "figli": [
+              {
+                "testo": "Nuove Regioni",
+                "nota": "art. 132: Consigli comunali, referendum, legge costituzionale"
+              },
+              {
+                "testo": "Amnistia e indulto",
+                "nota": "art. 79: due terzi di ciascuna Camera"
+              },
+              {
+                "testo": "Intese con le confessioni",
+                "nota": "art. 8: legge sulla base di intese"
+              }
+            ]
           }
         ]
       },
       {
         "testo": "Interpretazione",
+        "nota": "dal testo si ricava la norma, coerente col sistema",
         "concetto": "interpretazione-giuridica",
         "figli": [
           {
-            "testo": "Disposizione e norma",
+            "testo": "Disposizione",
+            "nota": "l'enunciato: può esprimere più norme",
             "concetto": "disposizione"
           },
           {
-            "testo": "Preleggi, art. 12",
+            "testo": "Criteri dell'art. 12 preleggi",
+            "nota": "significato delle parole e intenzione del legislatore",
             "concetto": "preleggi",
             "figli": [
               {
                 "testo": "Letterale",
+                "nota": "significato tecnico-grammaticale e sintassi",
                 "concetto": "interpretazione-letterale"
               },
               {
                 "testo": "Ratio legis",
-                "concetto": "ratio-legis",
-                "nota": "oggettiva"
+                "nota": "intenzione oggettiva, non la volontà di chi scrisse",
+                "concetto": "ratio-legis"
               },
               {
                 "testo": "Sistematica",
+                "nota": "la norma nelle connessioni con le altre e coi principi",
                 "concetto": "interpretazione-sistematica",
                 "figli": [
                   {
                     "testo": "Estensiva e restrittiva",
+                    "nota": "la norma calata nel sistema si arricchisce o si restringe",
                     "concetto": "interpretazione-estensiva"
                   }
                 ]
+              },
+              {
+                "testo": "Teleologica",
+                "nota": "guarda alla funzione della regola"
               }
             ]
           },
           {
             "testo": "Adeguatrice",
-            "concetto": "interpretazione-adeguatrice",
-            "nota": "conforme a Costituzione"
+            "nota": "conforme a Costituzione, prima di sollevare la questione",
+            "concetto": "interpretazione-adeguatrice"
           },
           {
             "testo": "Evolutiva",
-            "concetto": "interpretazione-evolutiva",
-            "nota": "fenomeno fisiologico"
+            "nota": "distacco fisiologico dal significato originario",
+            "concetto": "interpretazione-evolutiva"
           },
           {
             "testo": "Autentica",
-            "concetto": "interpretazione-autentica",
-            "nota": "vincola, retroattiva"
+            "nota": "legge che fissa il significato: vincola ed è retroattiva",
+            "concetto": "interpretazione-autentica"
           },
           {
             "testo": "Analogia",
+            "nota": "legis, poi iuris; vietata nel penale e per le leggi eccezionali",
             "concetto": "analogia",
-            "nota": "legis, poi iuris; non nel penale",
             "figli": [
               {
+                "testo": "Principi generali",
+                "nota": "analogia iuris: eguaglianza, separazione dei poteri",
+                "concetto": "principi-generali-dell-ordinamento"
+              },
+              {
                 "testo": "Lacune",
-                "concetto": "lacuna-normativa",
-                "nota": "normative e istituzionali"
+                "nota": "normative (discusse) e istituzionali (organi non costituiti)",
+                "concetto": "lacuna-normativa"
               }
             ]
           },
           {
             "testo": "Interpretazione costituzionale",
-            "concetto": "interpretazione-costituzionale",
-            "nota": "politicità, Corte, molti interpreti"
+            "nota": "politicità, un organo apposito, molti interpreti",
+            "concetto": "interpretazione-costituzionale"
           }
         ]
       },
       {
-        "testo": "Efficacia",
+        "testo": "Efficacia delle norme",
+        "nota": "idoneità a produrre effetti, nel tempo e nello spazio",
         "concetto": "efficacia",
         "figli": [
           {
             "testo": "Nel tempo",
-            "concetto": "irretroattivita",
+            "nota": "dall'entrata in vigore alla cessazione",
             "figli": [
               {
                 "testo": "Irretroattività",
+                "nota": "art. 11 preleggi; costituzionale solo nel penale (art. 25)",
                 "concetto": "irretroattivita",
-                "nota": "art. 11 preleggi; art. 25"
+                "figli": [
+                  {
+                    "testo": "Giudicato",
+                    "nota": "rapporti esauriti: limite anche alla legge retroattiva",
+                    "concetto": "cosa-giudicata"
+                  },
+                  {
+                    "testo": "Regolamenti mai retroattivi",
+                    "nota": "non derogano a un principio posto da fonte primaria"
+                  }
+                ]
               },
               {
                 "testo": "Abrogazione",
+                "nota": "espressa o tacita (art. 15 preleggi); effetto ex nunc",
                 "concetto": "abrogazione",
-                "nota": "espressa o tacita"
+                "figli": [
+                  {
+                    "testo": "Antinomia",
+                    "nota": "l'incompatibilità tra norme porta all'abrogazione tacita",
+                    "concetto": "antinomia"
+                  },
+                  {
+                    "testo": "Criterio di specialità",
+                    "nota": "la legge generale non deroga alla speciale",
+                    "concetto": "criterio-di-specialita"
+                  }
+                ]
               },
               {
                 "testo": "Leggi a termine",
-                "concetto": "leggi-a-termine",
-                "nota": "bilancio, decreto-legge"
+                "nota": "bilancio (un anno), decreto-legge non convertito",
+                "concetto": "leggi-a-termine"
+              },
+              {
+                "testo": "Sentenza di accoglimento",
+                "nota": "art. 136: la norma cessa dal giorno dopo; ex tunc",
+                "concetto": "sentenza-di-accoglimento"
+              },
+              {
+                "testo": "Disposizioni transitorie e finali",
+                "nota": "le XVIII disposizioni sui tempi di attuazione della Costituzione",
+                "concetto": "disposizioni-transitorie-e-finali"
               }
             ]
           },
           {
-            "testo": "Nello spazio",
+            "testo": "Territorialità della legge",
+            "nota": "efficace nel territorio sovrano; segue anche chi è all'estero",
             "concetto": "territorialita-della-legge",
-            "nota": "territorio e destinatari"
-          }
-        ]
-      },
-      {
-        "testo": "Unione europea",
-        "figli": [
-          {
-            "testo": "Istituzioni",
-            "concetto": "unione-europea",
             "figli": [
               {
-                "testo": "Consiglio europeo: indirizzo",
-                "concetto": "consiglio-europeo"
+                "testo": "Territorio",
+                "nota": "ambito su cui lo Stato esercita la sovranità",
+                "concetto": "territorio"
               },
               {
-                "testo": "Consiglio UE + Parlamento: leggi",
-                "concetto": "consiglio-ue"
-              },
-              {
-                "testo": "Commissione: iniziativa e vigilanza",
-                "concetto": "commissione-europea"
+                "testo": "Livelli di applicabilità",
+                "nota": "statale, regionale e provinciale (Trento e Bolzano)"
               }
             ]
-          },
-          {
-            "testo": "Primato e giudici",
-            "concetto": "primato-del-diritto-ue",
-            "figli": [
-              {
-                "testo": "Granital: non applicazione",
-                "concetto": "sentenza-granital"
-              },
-              {
-                "testo": "Rinvio pregiudiziale (art. 267)",
-                "concetto": "rinvio-pregiudiziale-ue"
-              },
-              {
-                "testo": "Controlimiti",
-                "concetto": "controlimiti"
-              }
-            ]
-          },
-          {
-            "testo": "Attuazione: l. 234/2012",
-            "concetto": "legge-europea"
           }
         ]
       }

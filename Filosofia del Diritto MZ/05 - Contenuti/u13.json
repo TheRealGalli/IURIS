@@ -319,8 +319,8 @@
     {
       "da": "somiglianza-rilevante",
       "a": "analogia",
-      "tipo": "collegato",
-      "etichetta": "è il nodo dell'"
+      "tipo": "parte-di",
+      "etichetta": "è il nucleo dell'"
     },
     {
       "da": "sfida-scettica-all-analogia",
@@ -431,10 +431,16 @@
       "etichetta": "è l'accusa alla"
     },
     {
-      "da": "cambiamento-incrementale",
-      "a": "common-law",
+      "da": "sfida-scettica-all-analogia",
+      "a": "creazione-giudiziale-del-diritto",
       "tipo": "collegato",
-      "etichetta": "è tipico del"
+      "etichetta": "vede nell'analogia una"
+    },
+    {
+      "da": "roe-v-wade",
+      "a": "overruling",
+      "tipo": "collegato",
+      "etichetta": "subisce nel 2022 l'"
     }
   ],
   "eventi": [
@@ -510,85 +516,155 @@
     "figli": [
       {
         "testo": "Che cos'è",
+        "nota": "Il caso attuale va risolto come un caso passato simile",
         "concetto": "analogia",
         "figli": [
           {
-            "testo": "Caso fonte → caso obiettivo",
+            "testo": "Caso fonte e caso obiettivo",
+            "nota": "Il caso anteriore fa da modello per quello attuale",
             "concetto": "caso-fonte-e-caso-obiettivo"
           },
           {
-            "testo": "Esempio: Loving v. Virginia",
-            "concetto": "loving-v-virginia",
-            "nota": "matrimonio interrazziale / stesso sesso"
+            "testo": "Tre passi dell'argomento",
+            "nota": "Soluzione giusta; tratto comune decisivo; stessa soluzione"
           },
           {
-            "testo": "Pervasiva, non esclusiva del diritto"
+            "testo": "Esempio: Loving v. Virginia",
+            "nota": "Divieto interrazziale incostituzionale → anche quello tra persone dello stesso sesso",
+            "concetto": "loving-v-virginia"
+          },
+          {
+            "testo": "Pervasiva, non esclusiva del diritto",
+            "nota": "Conta per la diffusione, non come tratto distintivo"
           }
         ]
       },
       {
         "testo": "Analogia ≠ precedente",
+        "nota": "La differenza decisiva è la mancanza di libertà",
         "concetto": "precedente-giudiziale",
         "figli": [
           {
             "testo": "Analogia: scelta libera della fonte",
-            "nota": "si cerca il caso più utile"
+            "nota": "Si cerca il caso più utile all'argomento"
           },
           {
             "testo": "Precedente: nessuna libertà",
-            "nota": "somiglianza ineludibile"
+            "nota": "Somiglianza ineludibile: si impone anche contro la tesi"
           },
           {
             "testo": "Stewart in Roe v. Wade",
-            "concetto": "potter-stewart",
-            "nota": "segue Griswold pur ritenendolo sbagliato"
+            "nota": "Segue un precedente che ritiene sbagliato",
+            "figli": [
+              {
+                "testo": "Potter Stewart",
+                "nota": "Dissenziente in Griswold, concorre in Roe",
+                "concetto": "potter-stewart"
+              },
+              {
+                "testo": "Griswold v. Connecticut (1965)",
+                "nota": "Invalida la legge che vietava i contraccettivi",
+                "concetto": "griswold-v-connecticut"
+              },
+              {
+                "testo": "Roe v. Wade (1973)",
+                "nota": "Aborto; superata nel 2022 da Dobbs v. Jackson",
+                "concetto": "roe-v-wade"
+              },
+              {
+                "testo": "Giusto processo sostanziale",
+                "nota": "Dottrina ravvivata da Griswold, deplorata da Stewart",
+                "concetto": "giusto-processo-sostanziale"
+              }
+            ]
+          },
+          {
+            "testo": "Stare decisis: pesa se il precedente è sgradito",
+            "nota": "Vincolo esterno: nessun peso se si è d'accordo",
+            "concetto": "stare-decisis"
+          },
+          {
+            "testo": "Corte Suprema: 70 casi su 9.000",
+            "nota": "Sceglie i casi aperti: effetto selettivo estremo",
+            "concetto": "corte-suprema-degli-stati-uniti"
           }
         ]
       },
       {
         "testo": "Somiglianze rilevanti",
+        "nota": "Conta la somiglianza giuridicamente rilevante",
         "concetto": "somiglianza-rilevante",
         "figli": [
           {
-            "testo": "Tutto è simile e diverso da tutto"
+            "testo": "Tutto è simile e diverso da tutto",
+            "nota": "La somiglianza da sola non basta"
           },
           {
-            "testo": "Buoni argomenti: somiglianza giuridica"
+            "testo": "Buoni argomenti: somiglianza giuridica",
+            "nota": "I cattivi usano somiglianze irrilevanti per il diritto"
           },
           {
-            "testo": "Regola generale → più vicino al precedente"
+            "testo": "Regola generale → più vicino al precedente",
+            "nota": "Più la rilevanza è fissata, meno libertà di scelta"
           }
         ]
       },
       {
         "testo": "La sfida scettica",
+        "nota": "Non nega l'analogia, nega che vada distinta",
         "concetto": "sfida-scettica-all-analogia",
         "figli": [
           {
             "testo": "La regola determina l'analogia",
-            "nota": "alcolici e armerie"
+            "nota": "Non è l'analogia a determinare la regola"
           },
           {
-            "testo": "Creazione del diritto dissimulata"
+            "testo": "Esempio: alcolici e armerie",
+            "nota": "La regola sul primo caso dice quale somiglianza conta"
+          },
+          {
+            "testo": "Creazione del diritto dissimulata",
+            "nota": "La corte sceglie la regola ma parla di somiglianza",
+            "concetto": "creazione-giudiziale-del-diritto"
           },
           {
             "testo": "Replica: dal particolare al particolare",
-            "nota": "riduzionismo psicologico"
+            "nota": "Salto intuitivo senza generalizzazione intermedia",
+            "figli": [
+              {
+                "testo": "Accusa di riduzionismo psicologico",
+                "nota": "Ridurre l'analogia a deduzione da una regola",
+                "concetto": "riduzionismo-psicologico"
+              },
+              {
+                "testo": "Decidono anche gli scienziati cognitivi",
+                "nota": "È un dibattito su come pensano le persone"
+              }
+            ]
           },
           {
-            "testo": "Decidono anche gli scienziati cognitivi"
+            "testo": "Contesta la natura, non l'esistenza",
+            "nota": "Insegna il peso della regola sulla rilevanza"
           }
         ]
       },
       {
         "testo": "Analogia e cambiamento",
+        "nota": "Cambiamento lento, a piccoli passi",
         "concetto": "cambiamento-incrementale",
         "figli": [
           {
-            "testo": "Caso per caso, piccoli passi"
+            "testo": "Caso per caso, piccoli passi",
+            "nota": "Solo quando una controversia ne offre l'occasione"
           },
           {
-            "testo": "Non sempre è bene andare piano"
+            "testo": "Non sempre è bene andare piano",
+            "nota": "I cambiamenti urgenti arrivano tardi"
+          },
+          {
+            "testo": "Il modo di crescere del common law",
+            "nota": "Il diritto cresce caso dopo caso",
+            "concetto": "common-law"
           }
         ]
       }
