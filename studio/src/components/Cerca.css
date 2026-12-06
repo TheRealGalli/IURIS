@@ -99,8 +99,10 @@
   .cerca-esc { display: none; }
   .cerca-stato { padding-left: max(14px, env(safe-area-inset-left)); }
   .cerca-elenco { padding: 4px max(6px, env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) max(6px, env(safe-area-inset-left)); }
-  .cerca-voce { margin-left: 0; flex-direction: column; gap: 2px; padding: 10px; }
+  /* in colonna le righe prendono la larghezza della voce: un titolo lungo su una riga sola non allarga la pagina */
+  .cerca-voce { margin-left: 0; flex-direction: column; align-items: stretch; gap: 2px; padding: 10px; }
   .cerca-etichetta { width: auto; padding-top: 0; }
+  .cerca-corpo, .cerca-etichetta { max-width: 100%; }
   .cerca-tipo { padding-left: 10px; }
   .cerca-altri { margin-left: 0; padding: 12px 10px; }
   .cerca-piede { display: none; }
