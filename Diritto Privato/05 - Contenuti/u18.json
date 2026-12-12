@@ -1058,10 +1058,10 @@
       ],
       "tipo": "aperta",
       "domanda": "Mi parli dell'oggetto del contratto: requisiti, cose future e determinazione affidata a un terzo.",
-      "traccia": "L'oggetto deve essere possibile, lecito e determinato o determinabile. La determinabilità può derivare da criteri pattizi o dalle norme integrative del tipo contrattuale, senza rimettere un elemento essenziale a un futuro accordo ancora da raggiungere. Le cose future sono ammesse salvo divieti particolari: non esistere ancora non significa essere impossibile. La prestazione inizialmente impossibile può inoltre diventare possibile nei termini dell'art. 1347 c.c. Le parti possono affidarne la determinazione a un terzo arbitratore, distinto dall'arbitro che decide una lite. Si presume l'equo apprezzamento: mancanza, manifesta iniquità o errore permettono l'intervento del giudice. Se è pattuito mero arbitrio, si impugna per mala fede; mancando la determinazione e un sostituto concordato, il contratto è nullo. Il criterio affidato al terzo modifica dunque controllo e rimedio sostitutivo.",
+      "traccia": "**Requisiti (art. 1346 c.c.).** L'oggetto deve essere **possibile** (materialmente e giuridicamente eseguibile), **lecito** (non contrario a norme imperative, ordine pubblico o buon costume) e **determinato o determinabile**: se manca un requisito il contratto è nullo. È determinabile il prezzo «di listino della borsa merci del giorno della consegna»; non lo è quello «che decideremo più avanti», rimesso a un futuro accordo delle parti. A volte la legge fornisce criteri per completare l'oggetto (art. 1474 per la vendita, art. 1657 per l'appalto). L'impossibilità iniziale non nuoce se la prestazione diventa possibile prima dell'avverarsi della condizione sospensiva o della scadenza del termine (art. 1347). **Cose future (art. 1348).** Possono essere oggetto di contratto, salvi i divieti di legge: si vende il raccolto dell'anno prossimo; è invece nulla la donazione di beni futuri (art. 771). **Arbitraggio (art. 1349).** Le parti possono affidare la determinazione a un terzo, l'arbitratore, che completa il contratto e non decide una lite come l'arbitro. Di regola decide con **equo apprezzamento**: se la determinazione manca o è manifestamente iniqua o erronea, la fa il giudice. Se le parti si sono rimesse al suo **mero arbitrio**, la decisione si impugna solo provando la mala fede; se il terzo non decide e le parti non lo sostituiscono, il contratto è nullo.",
       "punti": [
         {
-          "testo": "L'oggetto deve essere possibile, lecito, determinato o determinabile, altrimenti il contratto è nullo",
+          "testo": "L'oggetto deve essere possibile, lecito, determinato o determinabile (art. 1346), altrimenti il contratto è nullo; non è determinabile l'oggetto rimesso a un futuro accordo delle parti",
           "chiavi": [
             "possibil",
             "lecit",
@@ -1069,18 +1069,25 @@
           ]
         },
         {
-          "testo": "Le cose future possono essere oggetto di contratto, salvi i divieti di legge",
+          "testo": "Le cose future possono essere oggetto di contratto, salvi i divieti di legge come quello di donare beni futuri (artt. 1348 e 771)",
           "chiavi": [
             "futur",
             "divieti"
           ]
         },
         {
-          "testo": "Con l'equo apprezzamento, se la determinazione manca o è manifestamente iniqua, decide il giudice",
+          "testo": "L'arbitratore completa il contratto, non decide una lite come l'arbitro (art. 1349)",
+          "chiavi": [
+            "arbitratore",
+            "1349"
+          ]
+        },
+        {
+          "testo": "Con l'equo apprezzamento, se la determinazione manca o è manifestamente iniqua o erronea, decide il giudice",
           "chiavi": [
             "equo",
             "giudice",
-            "iniquit"
+            "iniqu"
           ]
         },
         {
@@ -1173,7 +1180,7 @@
         "Si risolve per impossibilità sopravvenuta"
       ],
       "corretta": 2,
-      "spiegazione": "Il motivo è lo scopo personale che spinge a contrattare e di regola resta fuori dal contratto. Rileverebbe solo se le parti lo avessero inserito nell'accordo, per esempio come condizione."
+      "spiegazione": "Il motivo è lo scopo personale che spinge a contrattare e di regola resta fuori dal contratto: la vendita è valida. Non c'è nullità, perché la causa (lo scambio casa-prezzo) esiste; non c'è annullamento, perché l'errore sul motivo non è essenziale. Il motivo rileverebbe solo se le parti lo avessero inserito nell'accordo, per esempio come condizione."
     },
     {
       "id": "u18-q026",
@@ -1195,7 +1202,7 @@
         "Motivo illecito comune"
       ],
       "corretta": 1,
-      "spiegazione": "Il contratto in frode alla legge è voluto davvero ma serve a eludere una norma imperativa: la causa si reputa illecita (art. 1344 c.c.)."
+      "spiegazione": "È frode alla legge: il contratto è voluto davvero, ma raggiunge per una via traversa il risultato vietato dal divieto del patto commissorio (art. 2744 c.c.), quindi la causa si reputa illecita e il contratto è nullo (art. 1344 c.c.). Non è simulazione, perché le parti vogliono realmente la vendita; non è frode ai creditori, che mira a danneggiare i creditori e dà la revocatoria."
     },
     {
       "id": "u18-q027",
@@ -1261,17 +1268,17 @@
       ],
       "tipo": "aperta",
       "domanda": "Mi parli della causa del contratto: la distingua dai motivi e spieghi frode alla legge e collegamento negoziale.",
-      "traccia": "La causa esprime la giustificazione oggettiva del contratto, valutata nella funzione concreta dell'operazione. Il motivo è la ragione personale che induce una parte a stipulare e normalmente non incide sul contratto, salvo che entri nel regolamento o ricorra una disciplina speciale. Il motivo illecito comune ed esclusivo rende illecito il contratto. Mancanza e illiceità originarie della causa vanno distinte dalle sopravvenienze: il mancato pagamento non rende automaticamente nulla una vendita valida. La frode alla legge elude una norma imperativa attraverso il contratto; la frode ai creditori può invece comportare inefficacia relativa con revocatoria. Nel contratto misto più componenti tipiche si fondono in un accordo; nel collegamento più contratti restano distinti ma coordinati. L'astrazione processuale riguarda la prova del rapporto fondamentale e non rende ogni promessa fonte di un debito senza giustificazione.",
+      "traccia": "**La causa** è requisito del contratto (art. 1325 c.c.) e deve essere lecita: è la funzione obiettiva, la giustificazione dell'operazione, letta oggi come **causa concreta**, cioè la funzione che quel singolo accordo svolge. Nei contratti tipici la funzione è approvata in astratto dalla legge e resta da verificare nel caso concreto; negli atipici serve anche che lo schema realizzi interessi meritevoli di tutela (art. 1322). È illecita se contraria a norme imperative, ordine pubblico o buon costume (art. 1343): il contratto è nullo. **Il motivo** è lo scopo personale di una parte (compro casa a Bari perché vi sarò trasferito): di regola è irrilevante, salvo che sia dedotto nel contratto, per esempio come condizione. Rende nullo il contratto solo se è **illecito, comune a entrambe le parti ed esclusivo** (art. 1345); non basta che una parte conosca il motivo dell'altra. **Frode alla legge** (art. 1344): il contratto, voluto davvero, è il mezzo per eludere una norma imperativa, come la vendita a scopo di garanzia che aggira il divieto del patto commissorio; la causa si reputa illecita e il contratto è nullo. Va distinta dalla frode ai creditori, che dà la revocatoria. **Collegamento negoziale**: più contratti con cause distinte, legati da un unico disegno economico (auto comprata con un finanziamento concordato con il venditore), sicché se uno cade cadono anche gli altri; diverso è il **contratto misto**, un solo contratto la cui causa fonde più tipi, disciplinato secondo il tipo prevalente.",
       "punti": [
         {
-          "testo": "La causa è la funzione concreta che il singolo contratto svolge, la sua giustificazione oggettiva",
+          "testo": "La causa è la funzione concreta che il singolo contratto svolge, requisito dell'art. 1325 che deve essere lecito (art. 1343)",
           "chiavi": [
             "funzione",
             "concreta"
           ]
         },
         {
-          "testo": "Il motivo personale è di regola irrilevante; rende nullo il contratto solo se illecito, comune ed esclusivo",
+          "testo": "Il motivo personale è di regola irrilevante; rende nullo il contratto solo se illecito, comune ed esclusivo (art. 1345)",
           "chiavi": [
             "personale",
             "comune",
@@ -1279,14 +1286,14 @@
           ]
         },
         {
-          "testo": "Nella frode alla legge il contratto serve a eludere una norma imperativa: la causa si reputa illecita",
+          "testo": "Nella frode alla legge il contratto serve a eludere una norma imperativa: la causa si reputa illecita (art. 1344)",
           "chiavi": [
             "elude",
             "imperativa"
           ]
         },
         {
-          "testo": "Il contratto misto è un solo contratto; nel collegamento più contratti restano distinti ma legati",
+          "testo": "Nel collegamento più contratti con cause distinte sono legati da un unico disegno: se uno cade cadono gli altri; il contratto misto è invece un solo contratto",
           "chiavi": [
             "misto",
             "collegament"
@@ -1431,7 +1438,7 @@
       "tipo": "verofalso",
       "affermazione": "Per ricostruire la comune intenzione delle parti si valuta anche il loro comportamento successivo alla conclusione del contratto.",
       "vero": true,
-      "spiegazione": "L'art. 1362, comma 2, c.c. impone di valutare il comportamento complessivo delle parti, anche posteriore alla conclusione."
+      "spiegazione": "Vero. L'art. 1362, comma 2, c.c. impone di valutare il comportamento complessivo delle parti, anche posteriore alla conclusione: il modo in cui hanno eseguito il contratto mostra il significato che entrambe gli davano. Se per mesi hanno inteso «all'apertura del negozio» come la data di inaugurazione, conta quel significato."
     },
     {
       "id": "u18-q039",
@@ -1464,31 +1471,31 @@
       ],
       "tipo": "aperta",
       "domanda": "Mi parli dell'interpretazione del contratto: quali criteri si applicano e in quale ordine?",
-      "traccia": "L'interpretazione ricostruisce la comune intenzione delle parti, senza limitarsi alle parole e senza cercare la volontà segreta di una sola. Contano testo, contesto e comportamento complessivo, anche successivo. Le clausole si interpretano le une attraverso le altre e secondo buona fede, tutelando l'affidamento ragionevole. Espressioni generali ed esempi vanno rapportati all'operazione concretamente concordata. Nel dubbio la conservazione preferisce un significato efficace a uno privo di effetti, senza sanare un contratto sicuramente invalido. Possono poi rilevare usi e significato più conveniente alla natura dell'accordo. Condizioni generali e formulari si leggono contro il predisponente quando resta ambiguità. Solo in ultima istanza si usa il senso meno gravoso nei contratti gratuiti o l'equo contemperamento negli onerosi. L'integrazione è diversa: completa gli effetti, invece di ricostruire il solo significato espresso.",
+      "traccia": "Le regole sono negli **artt. 1362–1371 c.c.** e si applicano **in ordine**. **Criteri soggettivi**, sempre per primi: si ricerca la **comune intenzione** delle parti senza limitarsi al senso letterale, valutando il loro comportamento complessivo anche posteriore alla conclusione (art. 1362); le clausole si interpretano **le une per mezzo delle altre** (art. 1363); le espressioni generali comprendono solo gli oggetti su cui le parti intendevano contrattare (art. 1364); gli esempi non escludono i casi non espressi a cui il patto si estende secondo ragione (art. 1365). **Buona fede** (art. 1366): accompagna tutta l'interpretazione e tutela l'affidamento, cioè il significato che il destinatario poteva ragionevolmente attribuire. **Criteri oggettivi**, solo se il dubbio resta: **conservazione** (art. 1367), cioè il senso in cui il contratto ha qualche effetto, senza sanare un contratto nullo; **usi** del luogo di conclusione o della sede dell'impresa (art. 1368); senso più conveniente alla **natura e all'oggetto** del contratto (art. 1369); clausole di condizioni generali e moduli **contro il predisponente** (art. 1370). **Regola finale** (art. 1371): se il contratto resta oscuro, senso meno gravoso per l'obbligato se è gratuito, equo contemperamento degli interessi se è oneroso. L'interpretazione è diversa dall'integrazione, che completa gli effetti con legge, usi ed equità (art. 1374).",
       "punti": [
         {
-          "testo": "Si parte dalla comune intenzione delle parti, valutando il loro comportamento complessivo anche posteriore",
+          "testo": "Si parte dalla comune intenzione delle parti, valutando il loro comportamento complessivo anche posteriore (art. 1362)",
           "chiavi": [
             "intenzione",
             "comportamento"
           ]
         },
         {
-          "testo": "Le clausole si leggono le une per mezzo delle altre",
+          "testo": "Le clausole si leggono le une per mezzo delle altre (art. 1363)",
           "chiavi": [
             "clausole",
             "le une"
           ]
         },
         {
-          "testo": "La buona fede tutela l'affidamento ragionevole del destinatario",
+          "testo": "La buona fede tutela l'affidamento ragionevole del destinatario (art. 1366)",
           "chiavi": [
             "buona fede",
             "affidamento"
           ]
         },
         {
-          "testo": "Se il dubbio resta: conservazione, usi, senso conforme alla natura del contratto, contro il predisponente",
+          "testo": "Se il dubbio resta: conservazione, usi, senso conforme alla natura del contratto, contro il predisponente (artt. 1367–1370)",
           "chiavi": [
             "conservazione",
             "predisponente",
@@ -1496,7 +1503,7 @@
           ]
         },
         {
-          "testo": "Regola finale: senso meno gravoso nei contratti gratuiti, equo contemperamento negli onerosi",
+          "testo": "Regola finale: senso meno gravoso nei contratti gratuiti, equo contemperamento negli onerosi (art. 1371)",
           "chiavi": [
             "gratuit",
             "oneros",
@@ -2176,7 +2183,7 @@
         "Il contratto è nullo per indeterminatezza"
       ],
       "corretta": 2,
-      "spiegazione": "Art. 1371 c.c.: nei contratti a titolo gratuito si sceglie il senso meno gravoso per l'obbligato; l'equo contemperamento vale per quelli onerosi."
+      "spiegazione": "Per l'art. 1371 c.c. il contratto rimasto oscuro si intende, se è a titolo gratuito come la donazione, nel senso meno gravoso per l'obbligato: chi dona non deve essere gravato oltre il dubbio. L'equo contemperamento vale invece per i contratti a titolo oneroso, e l'oscurità non porta alla nullità."
     },
     {
       "id": "u18-q067",
@@ -2214,7 +2221,7 @@
       ],
       "affermazione": "La tutela degli acquirenti di immobili da costruire (d.lgs. 122/2005) si applica quando l'acquirente è una persona fisica e il venditore un costruttore che agisce come impresa.",
       "vero": true,
-      "spiegazione": "Il d.lgs. 122/2005 riguarda ogni contratto (preliminare, vendita di cosa futura, leasing) che faccia acquistare in modo non immediato un diritto reale su un immobile da costruire, tra una persona fisica e un costruttore-impresa."
+      "spiegazione": "Vero. Il d.lgs. 122/2005 riguarda ogni contratto (preliminare, vendita di cosa futura, leasing) che faccia acquistare in modo non immediato un diritto reale su un immobile da costruire, quando l'acquirente è una persona fisica e il venditore un costruttore che agisce come impresa. Serve a proteggere l'acquirente dalla crisi del costruttore, per esempio con la fideiussione obbligatoria sulle somme versate."
     },
     {
       "id": "u18-q069",
