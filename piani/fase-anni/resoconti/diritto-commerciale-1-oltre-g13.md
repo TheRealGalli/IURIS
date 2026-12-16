@@ -1,0 +1,3 @@
+# Diritto commerciale 1, d1 oltre g13
+oltre-13.json: 17 voci su 26 (65%), mediana 166 parole, 8 collegamenti nuovi; g13-schede-inverse.json: 19 schede (73%). Cancello VERDE (0 errori, 0 avvisi).
+Verificato in rete: artt. 117, 117-bis, 118, 119, 128-bis TUB (Normattiva); artt. 166 e 171 CCII (Normattiva); ABF (sito ABF e Disposizioni Banca d'Italia: 200.000 euro, 12 mesi, sesto anno, sette collegi, pubblicità dell'inadempimento); FITD (100.000 euro, sette giorni lavorativi); UCP 600 (ICC, 1 luglio 2007, 49 → 39 articoli, cinque giorni bancari); reg. (UE) n. 1024/2013 (autorizzazione BCE); Cass., sez. un., n. 24825/2026 (testo letto: principio di diritto, provv. Banca d'Italia n. 55/2005).

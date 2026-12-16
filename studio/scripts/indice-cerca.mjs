@@ -26,7 +26,7 @@ export function piano(md) {
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/\[([^\]]+)\]\((?:[^)]*)\)/g, '$1')
     .replace(/<sup>[^<]{0,6}<\/sup>/g, '')
-    .replace(/<[^>]+>/g, ' ')
+    .replace(/<\/?[A-Za-z][A-Za-z0-9-]*(?:\s[^<>]*)?\/?>/g, ' ') // solo tag veri: «X < Z» e «I > S» delle formule restano
     .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
     .replace(/^\s*\|?[\s:|-]*-{3,}[\s:|-]*\|?\s*$/gm, ' ')
     .replace(/^\s{0,3}#{1,6}\s+(.*?)\s*$/gm, (_, t) => (/[.:;!?]$/.test(t) ? `${t}` : `${t} ·`))
@@ -139,7 +139,21 @@ async function indiceMateria(info, catalogoLetture, originali) {
       }
     }
   }
-  return { v: 1, materia: slug, generato: corso.generatedAt, documenti, sezioni, gruppi: g };
+  return { v: 1, materia: slug, generato: corso.generatedAt, documenti, sezioni, gruppi: g,
+    ...(corso.raccolte?.length ? { raccolte: corso.raccolte.map((r) => r.id) } : {}) };
+}
+
+/** Indice di una raccolta di norme condivisa (content/_norme/<id>/): solo le norme, unite nell'app a ogni materia che
+ *  la dichiara (src/lib/cerca-motore.ts, unisciRaccolte). */
+async function indiceRaccolta(id) {
+  const dir = path.join(pub, 'content', '_norme', id);
+  const n = await leggi(path.join(dir, 'norme.json'));
+  const norme = [];
+  const articolo = (a) => norme.push([n.nome, n.unita === 'comma' ? `Art. 1, comma ${a.n} ${n.sigla}` : `Art. ${a.n} ${n.sigla}`,
+    unisci(a.tema ?? '', a.commi.length ? a.commi : [a.nota ?? '']), [a.tema, a.abrogato ? 'abrogato' : ''].filter(Boolean).join(' · '), `/norme/${id}/${a.n}`]);
+  if (n.gruppi) for (const gr of n.gruppi) for (const a of gr.articoli) articolo(a);
+  for (const lb of n.libri ?? []) for (const gr of (await leggi(path.join(dir, lb.file))).gruppi) for (const a of gr.articoli) articolo(a);
+  return { norme };
 }
 
 export async function generaIndiceCerca({ silenzioso = false } = {}) {
@@ -149,12 +163,21 @@ export async function generaIndiceCerca({ silenzioso = false } = {}) {
   await rm(outDir, { recursive: true, force: true });
   await mkdir(outDir, { recursive: true });
   const righe = [];
+  const raccolte = new Set();
   for (const m of manifest.materie.filter((x) => x.disponibile && x.file)) {
     const indice = await indiceMateria(m, catalogoLetture, Array.isArray(originali) ? originali : originali.documenti ?? []);
     const json = JSON.stringify(indice);
     await writeFile(path.join(outDir, `${m.slug}.json`), json);
     const n = Object.fromEntries(Object.entries(indice.gruppi).map(([k, v]) => [k, v.length]));
     righe.push({ slug: m.slug, kb: Math.round(json.length / 1024), gz: Math.round(gzipSync(json).length / 1024), ...n });
+    for (const id of indice.raccolte ?? []) raccolte.add(id);
+  }
+  // le raccolte dichiarate da almeno una materia pubblicata: un file ciascuna, scaricato solo da chi cerca in quelle materie
+  if (raccolte.size) await mkdir(path.join(outDir, '_norme'), { recursive: true });
+  for (const id of raccolte) {
+    const json = JSON.stringify(await indiceRaccolta(id));
+    await writeFile(path.join(outDir, '_norme', `${id}.json`), json);
+    righe.push({ slug: `_norme/${id}`, kb: Math.round(json.length / 1024), gz: Math.round(gzipSync(json).length / 1024), lezioni: 0, glossario: 0, originali: 0, domande: 0, cronologia: 0, norme: JSON.parse(json).norme.length });
   }
   if (!silenzioso) {
     console.log('Indice della ricerca (public/content/cerca):');

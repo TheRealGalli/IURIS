@@ -3,13 +3,25 @@ import { norm } from './data';
 
 export function puoParlare() { return typeof window !== 'undefined' && 'speechSynthesis' in window; }
 
+/** Lingua di una domanda: le domande di Inglese giuridico in inglese («Answer in English: …») si leggono e si dettano in
+ *  inglese; il resto in italiano. Senza la formula, prevale la lingua delle parole più comuni. */
+const PAROLE_EN = /\b(?:the|of|and|is|are|was|to|which|what|how|why|does|this|that|with|by)\b/gi;
+const PAROLE_IT = /\b(?:il|lo|la|gli|le|di|del|della|che|è|per|una?|non|con|nel|nella|sono|come|quale|perché)\b/gi;
+export function linguaDi(testo: string): 'it-IT' | 'en-GB' {
+  if (/^\s*Answer in English\b/i.test(testo)) return 'en-GB';
+  const en = testo.match(PAROLE_EN)?.length ?? 0, it = testo.match(PAROLE_IT)?.length ?? 0;
+  return en >= 3 && en > 2 * it ? 'en-GB' : 'it-IT';
+}
+
 export function leggiAdAltaVoce(testo: string, onEnd?: () => void) {
   if (!puoParlare()) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(testo);
-  u.lang = 'it-IT';
+  const lingua = linguaDi(testo);
+  u.lang = lingua;
   u.rate = 1;
-  const voce = speechSynthesis.getVoices().find((v) => v.lang.startsWith('it'));
+  const voci = speechSynthesis.getVoices(), lang = (v: SpeechSynthesisVoice) => v.lang.replace('_', '-');
+  const voce = voci.find((v) => lang(v) === lingua) ?? voci.find((v) => lang(v).startsWith(lingua.slice(0, 2)));
   if (voce) u.voice = voce;
   if (onEnd) u.onend = onEnd;
   speechSynthesis.speak(u);
@@ -23,10 +35,10 @@ const Riconoscitore: any = typeof window !== 'undefined'
 export const puoAscoltare = () => !!Riconoscitore;
 
 export interface Ascolto { stop: () => void }
-export function ascolta(onTesto: (finale: string, provvisorio: string) => void, onFine: (errore?: string) => void): Ascolto | null {
+export function ascolta(onTesto: (finale: string, provvisorio: string) => void, onFine: (errore?: string) => void, lingua: 'it-IT' | 'en-GB' = 'it-IT'): Ascolto | null {
   if (!Riconoscitore) return null;
   const r = new Riconoscitore();
-  r.lang = 'it-IT';
+  r.lang = lingua;
   r.continuous = true;
   r.interimResults = true;
   let finale = '';

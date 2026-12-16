@@ -1,0 +1,3743 @@
+{
+ "versione": 1,
+ "materia": {
+  "slug": "diritto-penale-1",
+  "cartella": "Diritto Penale 1",
+  "nome": "Diritto penale 1",
+  "anno": 3,
+  "genere": "positivo",
+  "testoIuris": "penale-1-iuris.txt"
+ },
+ "fonti": [
+  {
+   "id": "marinucci-dispense",
+   "file": "testo/marinucci-dolcini-dispense.txt",
+   "pdf": "~/Desktop/pdf /3 anno/Dispense Penale I Marinucci.pdf",
+   "descrizione": "Dispense sul manuale di Marinucci-Dolcini, Parte generale (capp. I-V, IX, XIII-XV; edizione di circa il 2011: cita il Trattato di Lisbona, ultimi fatti 2009-2010)",
+   "pagine": 119,
+   "parole": 85702,
+   "uso": "ossatura",
+   "aggiornataAl": 2011
+  },
+  {
+   "id": "marinucci-cap-xv",
+   "file": "testo/marinucci-dolcini-dispense.txt",
+   "pdf": "~/Desktop/pdf /3 anno/Dispense Penale I Marinucci.pdf",
+   "descrizione": "Cap. XV della stessa dispensa (pp. 116-119): schema dettato della responsabilità degli enti, doppione del cap. IV con molti refusi; solo confronto (extra pp. 1001-1004)",
+   "pagine": 4,
+   "parole": 1790,
+   "uso": "confronto",
+   "aggiornataAl": 2011
+  },
+  {
+   "id": "tracce-bottalico",
+   "file": "domande-esame/Bottalico, domande d'esame.pdf",
+   "pdf": "~/Desktop/pdf /3 anno/DOMANDE_DIRITTO_PENALE_I-BOTTALICO.pdf",
+   "descrizione": "26 domande d'esame di Filippo Bottalico (Diritto penale I)",
+   "pagine": 1,
+   "parole": 180,
+   "uso": "tracce",
+   "aggiornataAl": null
+  }
+ ],
+ "ossatura": {
+  "pagine": 108,
+  "parole": 84369,
+  "concordanza": [
+   {
+    "iuris": [
+     1,
+     108
+    ],
+    "fonte": "marinucci-dispense",
+    "pagine": [
+     8,
+     115
+    ]
+   }
+  ],
+  "note": "iuris = pagina del PDF meno 7 (sommario alle pp. 1-7 e cap. XV alle pp. 116-119 esclusi). Per non spezzare i temi tra unità, ai confini delle unità il testo è stato spostato tra pagine vicine: inizio del cap. II (p. 17) in coda alla p. 9; inizio della precisione (p. 25) in coda alla p. 17; inizio del cap. III (p. 34) in coda alla p. 26; inizio del cap. IV (fine p. 53) in testa alla p. 47; titolo del cap. V (fine p. 59) in testa alla p. 53; fine del cap. IX (inizio p. 70) in coda alla p. 62; commisurazione (fine p. 84) in testa alla p. 78; ordinamento penitenziario (fine p. 91) in testa alla p. 85; fine del rinvio dell'esecuzione (inizio p. 97) in coda alla p. 89; titolo del cap. XIV (fine p. 103) in testa alla p. 97; singole misure (fine p. 108) in testa alla p. 102. Pagine corte: 10, 18, 27, 63, 90 (resto delle pagine spostate). La dispensa manca di proposito dei capp. VI-VIII e X-XII del manuale (fatto, antigiuridicità, colpevolezza, forme di manifestazione): il cap. V ne dà il quadro. Errori: p. 26 «art. 14.2 legge 40/2004» va controllato; la fonte ignora tutto ciò che è successo dopo il 2011 (vedi aggiornamenti)."
+ },
+ "unita": [
+  {
+   "id": "u01",
+   "ordine": 1,
+   "titolo": "Legittimazione e compiti del diritto penale",
+   "capitolo": "cap. I",
+   "pagine": [
+    1,
+    9
+   ],
+   "blocco": "g1",
+   "lezioni": [
+    {
+     "id": "u01-l1",
+     "titolo": "Le teorie della pena e le scelte del legislatore",
+     "pagine": [
+      1,
+      3
+     ]
+    },
+    {
+     "id": "u01-l2",
+     "titolo": "La pena nel giudizio e nell'esecuzione; diritto penale e altri rami",
+     "pagine": [
+      4,
+      6
+     ]
+    },
+    {
+     "id": "u01-l3",
+     "titolo": "Prova penale, codificazione e Corte costituzionale",
+     "pagine": [
+      7,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u02",
+   "ordine": 2,
+   "titolo": "Il principio di legalità e la riserva di legge",
+   "capitolo": "cap. II, pp. 17-25",
+   "pagine": [
+    10,
+    17
+   ],
+   "blocco": "g2",
+   "lezioni": [
+    {
+     "id": "u02-l1",
+     "titolo": "Legalità e riserva di legge formale dello Stato",
+     "pagine": [
+      10,
+      11
+     ]
+    },
+    {
+     "id": "u02-l2",
+     "titolo": "Diritto dell'Unione europea, CEDU e diritto penale",
+     "pagine": [
+      12,
+      14
+     ]
+    },
+    {
+     "id": "u02-l3",
+     "titolo": "Consuetudine, Corte costituzionale e atti del potere esecutivo",
+     "pagine": [
+      15,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u03",
+   "ordine": 3,
+   "titolo": "Precisione, determinatezza, tassatività e interpretazione",
+   "capitolo": "cap. II, pp. 25-33",
+   "pagine": [
+    18,
+    26
+   ],
+   "blocco": "g3",
+   "lezioni": [
+    {
+     "id": "u03-l1",
+     "titolo": "Precisione, determinatezza e tassatività",
+     "pagine": [
+      18,
+      20
+     ]
+    },
+    {
+     "id": "u03-l2",
+     "titolo": "Divieto di analogia e legalità delle pene e delle misure di sicurezza",
+     "pagine": [
+      21,
+      23
+     ]
+    },
+    {
+     "id": "u03-l3",
+     "titolo": "L'interpretazione della legge penale",
+     "pagine": [
+      24,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u04",
+   "ordine": 4,
+   "titolo": "La legge penale nel tempo",
+   "capitolo": "cap. III, A",
+   "pagine": [
+    27,
+    35
+   ],
+   "blocco": "g4",
+   "lezioni": [
+    {
+     "id": "u04-l1",
+     "titolo": "Il principio di irretroattività",
+     "pagine": [
+      27,
+      28
+     ]
+    },
+    {
+     "id": "u04-l2",
+     "titolo": "Retroattività favorevole, abolitio criminis e norme integratrici",
+     "pagine": [
+      29,
+      31
+     ]
+    },
+    {
+     "id": "u04-l3",
+     "titolo": "Norme modificative, leggi eccezionali e tempo del commesso reato",
+     "pagine": [
+      32,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u05",
+   "ordine": 5,
+   "titolo": "La legge penale nello spazio e rispetto alle persone",
+   "capitolo": "cap. III, B-D",
+   "pagine": [
+    36,
+    46
+   ],
+   "blocco": "g5",
+   "lezioni": [
+    {
+     "id": "u05-l1",
+     "titolo": "Territorialità e reati commessi all'estero",
+     "pagine": [
+      36,
+      38
+     ]
+    },
+    {
+     "id": "u05-l2",
+     "titolo": "Giudizio, sentenze straniere ed estradizione",
+     "pagine": [
+      39,
+      41
+     ]
+    },
+    {
+     "id": "u05-l3",
+     "titolo": "Immunità e diritto penale internazionale",
+     "pagine": [
+      42,
+      46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u06",
+   "ordine": 6,
+   "titolo": "Il reato, l'illecito amministrativo e la responsabilità degli enti",
+   "capitolo": "cap. IV",
+   "pagine": [
+    47,
+    52
+   ],
+   "blocco": "g6",
+   "lezioni": [
+    {
+     "id": "u06-l1",
+     "titolo": "Reato, delitti e contravvenzioni, illecito civile e amministrativo",
+     "pagine": [
+      47,
+      48
+     ]
+    },
+    {
+     "id": "u06-l2",
+     "titolo": "La responsabilità da reato degli enti: natura e criteri di imputazione",
+     "pagine": [
+      49,
+      50
+     ]
+    },
+    {
+     "id": "u06-l3",
+     "titolo": "Dolo dell'ente, autonomia della responsabilità e sanzioni",
+     "pagine": [
+      51,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u07",
+   "ordine": 7,
+   "titolo": "Analisi e sistematica del reato",
+   "capitolo": "cap. V",
+   "pagine": [
+    53,
+    57
+   ],
+   "blocco": "g7",
+   "lezioni": [
+    {
+     "id": "u07-l1",
+     "titolo": "Oggettivismo, soggettivismo e fatto tipico",
+     "pagine": [
+      53,
+      54
+     ]
+    },
+    {
+     "id": "u07-l2",
+     "titolo": "Antigiuridicità, colpevolezza e punibilità",
+     "pagine": [
+      55,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u08",
+   "ordine": 8,
+   "titolo": "La punibilità e le cause di estinzione del reato",
+   "capitolo": "cap. IX",
+   "pagine": [
+    58,
+    62
+   ],
+   "blocco": "g7",
+   "lezioni": [
+    {
+     "id": "u08-l1",
+     "titolo": "Condizioni di punibilità e cause di non punibilità",
+     "pagine": [
+      58,
+      59
+     ]
+    },
+    {
+     "id": "u08-l2",
+     "titolo": "Le cause di estinzione del reato",
+     "pagine": [
+      60,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u09",
+   "ordine": 9,
+   "titolo": "Le pene principali",
+   "capitolo": "cap. XIII, pp. 70-77",
+   "pagine": [
+    63,
+    70
+   ],
+   "blocco": "g8",
+   "lezioni": [
+    {
+     "id": "u09-l1",
+     "titolo": "Il sistema delle pene, la pena di morte e l'ergastolo",
+     "pagine": [
+      63,
+      65
+     ]
+    },
+    {
+     "id": "u09-l2",
+     "titolo": "Reclusione, arresto, pene del giudice di pace e pene pecuniarie",
+     "pagine": [
+      66,
+      68
+     ]
+    },
+    {
+     "id": "u09-l3",
+     "titolo": "Conversione e ragguaglio delle pene pecuniarie",
+     "pagine": [
+      69,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "ordine": 10,
+   "titolo": "Pene sostitutive, pene accessorie ed effetti penali della condanna",
+   "capitolo": "cap. XIII, pp. 78-84",
+   "pagine": [
+    71,
+    77
+   ],
+   "blocco": "g9",
+   "lezioni": [
+    {
+     "id": "u10-l1",
+     "titolo": "Le pene sostitutive delle pene detentive brevi",
+     "pagine": [
+      71,
+      73
+     ]
+    },
+    {
+     "id": "u10-l2",
+     "titolo": "Le pene accessorie: funzione, applicazione e durata",
+     "pagine": [
+      74,
+      75
+     ]
+    },
+    {
+     "id": "u10-l3",
+     "titolo": "Le singole pene accessorie e gli effetti penali della condanna",
+     "pagine": [
+      76,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u11",
+   "ordine": 11,
+   "titolo": "La commisurazione della pena",
+   "capitolo": "cap. XIII, pp. 84-91",
+   "pagine": [
+    78,
+    84
+   ],
+   "blocco": "g10",
+   "lezioni": [
+    {
+     "id": "u11-l1",
+     "titolo": "Discrezionalità del giudice e criteri fattuali",
+     "pagine": [
+      78,
+      80
+     ]
+    },
+    {
+     "id": "u11-l2",
+     "titolo": "Criteri finalistici, pene pecuniarie e procedimenti speciali",
+     "pagine": [
+      81,
+      84
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u12",
+   "ordine": 12,
+   "titolo": "L'esecuzione della pena detentiva",
+   "capitolo": "cap. XIII, pp. 91-97",
+   "pagine": [
+    85,
+    89
+   ],
+   "blocco": "g10",
+   "lezioni": [
+    {
+     "id": "u12-l1",
+     "titolo": "Ordinamento penitenziario e misure alternative alla detenzione",
+     "pagine": [
+      85,
+      87
+     ]
+    },
+    {
+     "id": "u12-l2",
+     "titolo": "Criminalità organizzata e rinvio dell'esecuzione",
+     "pagine": [
+      88,
+      89
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u13",
+   "ordine": 13,
+   "titolo": "L'estinzione della pena e i benefici",
+   "capitolo": "cap. XIII, pp. 97-103",
+   "pagine": [
+    90,
+    96
+   ],
+   "blocco": "g11",
+   "lezioni": [
+    {
+     "id": "u13-l1",
+     "titolo": "Le cause di estinzione della pena",
+     "pagine": [
+      90,
+      92
+     ]
+    },
+    {
+     "id": "u13-l2",
+     "titolo": "Liberazione condizionale, sospensione condizionale e riabilitazione",
+     "pagine": [
+      93,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u14",
+   "ordine": 14,
+   "titolo": "Le misure di sicurezza: disciplina generale",
+   "capitolo": "cap. XIV, A",
+   "pagine": [
+    97,
+    101
+   ],
+   "blocco": "g12",
+   "lezioni": [
+    {
+     "id": "u14-l1",
+     "titolo": "Funzione e legittimità delle misure di sicurezza",
+     "pagine": [
+      97,
+      98
+     ]
+    },
+    {
+     "id": "u14-l2",
+     "titolo": "Pericolosità sociale e vicende delle misure",
+     "pagine": [
+      99,
+      101
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u15",
+   "ordine": 15,
+   "titolo": "Le singole misure di sicurezza e la confisca",
+   "capitolo": "cap. XIV, B-C",
+   "pagine": [
+    102,
+    108
+   ],
+   "blocco": "g12",
+   "lezioni": [
+    {
+     "id": "u15-l1",
+     "titolo": "Le misure di sicurezza detentive",
+     "pagine": [
+      102,
+      104
+     ]
+    },
+    {
+     "id": "u15-l2",
+     "titolo": "Le misure di sicurezza non detentive",
+     "pagine": [
+      105,
+      106
+     ]
+    },
+    {
+     "id": "u15-l3",
+     "titolo": "Le misure di sicurezza patrimoniali e la confisca",
+     "pagine": [
+      107,
+      108
+     ]
+    }
+   ]
+  }
+ ],
+ "blocchi": [
+  {
+   "id": "g1",
+   "pagine": [
+    1,
+    9
+   ],
+   "unita": [
+    "u01"
+   ],
+   "parole": 6943,
+   "integrare": [],
+   "note": "p. 9 lunga (fine del cap. I con l'inizio del cap. II spostato qui per non dividere i temi)"
+  },
+  {
+   "id": "g2",
+   "pagine": [
+    10,
+    17
+   ],
+   "unita": [
+    "u02"
+   ],
+   "parole": 6569,
+   "integrare": [],
+   "note": ""
+  },
+  {
+   "id": "g3",
+   "pagine": [
+    18,
+    26
+   ],
+   "unita": [
+    "u03"
+   ],
+   "parole": 7391,
+   "integrare": [],
+   "note": ""
+  },
+  {
+   "id": "g4",
+   "pagine": [
+    27,
+    35
+   ],
+   "unita": [
+    "u04"
+   ],
+   "parole": 7194,
+   "integrare": [],
+   "note": ""
+  },
+  {
+   "id": "g5",
+   "pagine": [
+    36,
+    46
+   ],
+   "unita": [
+    "u05"
+   ],
+   "parole": 8772,
+   "integrare": [],
+   "note": ""
+  },
+  {
+   "id": "g6",
+   "pagine": [
+    47,
+    52
+   ],
+   "unita": [
+    "u06"
+   ],
+   "parole": 4524,
+   "integrare": [
+    {
+     "fonte": "marinucci-cap-xv",
+     "pagine": [
+      1001,
+      1004
+     ],
+     "temi": "schema dello stesso capitolo sugli enti (cap. XV della dispensa): solo confronto, è un doppione dettato e pieno di refusi"
+    }
+   ],
+   "note": "blocco breve: è un solo capitolo (reato e responsabilità degli enti)"
+  },
+  {
+   "id": "g7",
+   "pagine": [
+    53,
+    62
+   ],
+   "unita": [
+    "u07",
+    "u08"
+   ],
+   "parole": 8048,
+   "integrare": [],
+   "note": "due capitoli brevi (cap. V e IX della fonte)"
+  },
+  {
+   "id": "g8",
+   "pagine": [
+    63,
+    70
+   ],
+   "unita": [
+    "u09"
+   ],
+   "parole": 6016,
+   "integrare": [],
+   "note": ""
+  },
+  {
+   "id": "g9",
+   "pagine": [
+    71,
+    77
+   ],
+   "unita": [
+    "u10"
+   ],
+   "parole": 5258,
+   "integrare": [],
+   "note": ""
+  },
+  {
+   "id": "g10",
+   "pagine": [
+    78,
+    89
+   ],
+   "unita": [
+    "u11",
+    "u12"
+   ],
+   "parole": 9607,
+   "integrare": [],
+   "note": "due unità sull'esecuzione e la commisurazione"
+  },
+  {
+   "id": "g11",
+   "pagine": [
+    90,
+    96
+   ],
+   "unita": [
+    "u13"
+   ],
+   "parole": 4743,
+   "integrare": [],
+   "note": "blocco breve: un solo capitolo"
+  },
+  {
+   "id": "g12",
+   "pagine": [
+    97,
+    108
+   ],
+   "unita": [
+    "u14",
+    "u15"
+   ],
+   "parole": 9304,
+   "integrare": [],
+   "note": "misure di sicurezza in due unità"
+  }
+ ],
+ "voci": [
+  {
+   "id": "teorie-della-pena",
+   "nome": "Teorie della pena",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "teoria-retributiva",
+   "nome": "Teoria retributiva della pena",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "prevenzione-generale",
+   "nome": "Prevenzione generale",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "prevenzione-speciale",
+   "nome": "Prevenzione speciale",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "secolarizzazione-del-diritto-penale",
+   "nome": "Secolarizzazione del diritto penale",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "diritto-penale-del-fatto",
+   "nome": "Diritto penale del fatto",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "scuola-positiva",
+   "nome": "Scuola positiva del diritto penale",
+   "tipo": "gruppo",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "storia-del-diritto-italiano",
+   "nota": ""
+  },
+  {
+   "id": "cesare-beccaria",
+   "nome": "Cesare Beccaria",
+   "tipo": "persona",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "storia-del-diritto-italiano",
+   "nota": ""
+  },
+  {
+   "id": "francesco-carrara",
+   "nome": "Francesco Carrara",
+   "tipo": "persona",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "franz-von-liszt",
+   "nome": "Franz von Liszt",
+   "tipo": "persona",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "bene-giuridico",
+   "nome": "Bene giuridico",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-offensivita",
+   "nome": "Principio di offensività",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-proporzione",
+   "nome": "Principio di proporzione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sussidiarieta-penale",
+   "nome": "Sussidiarietà del diritto penale (extrema ratio)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "non il principio di sussidiarietà sociale del 1° anno: è il ricorso alla pena come ultima risorsa"
+  },
+  {
+   "id": "funzione-rieducativa-della-pena",
+   "nome": "Funzione rieducativa della pena",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "rieducazione-sotto-il-limite-della-colpevolezza",
+   "nome": "Rieducazione sotto il limite della colpevolezza",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "accessorieta-del-diritto-penale",
+   "nome": "Accessorietà e autonomia del diritto penale",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "efficacia-del-giudicato-penale",
+   "nome": "Efficacia del giudicato penale nei giudizi extrapenali",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "presunzione-di-non-colpevolezza",
+   "nome": "Presunzione di non colpevolezza",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "oltre-ogni-ragionevole-dubbio",
+   "nome": "Oltre ogni ragionevole dubbio",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "filosofia-del-diritto-mz",
+   "nota": ""
+  },
+  {
+   "id": "codice-zanardelli",
+   "nome": "Codice Zanardelli",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "storia-del-diritto-italiano",
+   "nota": ""
+  },
+  {
+   "id": "codice-rocco",
+   "nome": "Codice Rocco",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "storia-del-diritto-italiano",
+   "nota": ""
+  },
+  {
+   "id": "codice-penale",
+   "nome": "Codice penale",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legislazione-penale-complementare",
+   "nome": "Legislazione penale complementare",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riforma-cartabia",
+   "nome": "Riforma Cartabia (d.lgs. n. 150/2022)",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-legalita",
+   "nome": "Principio di legalità",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "nullum-crimen-sine-lege",
+   "nome": "Nullum crimen, nulla poena sine lege",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "anselm-von-feuerbach",
+   "nome": "Paul Johann Anselm von Feuerbach",
+   "tipo": "persona",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riserva-di-legge",
+   "nome": "Riserva di legge",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "riserva-di-codice",
+   "nome": "Riserva di codice (art. 3-bis c.p.)",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "decreto-legge",
+   "nome": "Decreto-legge",
+   "tipo": "fonte",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "decreto-legislativo",
+   "nome": "Decreto legislativo",
+   "tipo": "fonte",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "legge-regionale",
+   "nome": "Legge regionale",
+   "tipo": "fonte",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "competenza-penale-dell-unione-europea",
+   "nome": "Competenza penale dell'Unione europea",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "primato-del-diritto-ue",
+   "nome": "Primato del diritto dell'Unione",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "obblighi-di-incriminazione",
+   "nome": "Obblighi di incriminazione",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "procura-europea",
+   "nome": "Procura europea",
+   "tipo": "organo",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sentenza-taricco",
+   "nome": "Sentenza Taricco (Corte di giustizia, 2015)",
+   "tipo": "evento",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "cedu",
+   "nome": "Convenzione europea dei diritti dell'uomo",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "corte-europea-dei-diritti-dell-uomo",
+   "nome": "Corte europea dei diritti dell’uomo",
+   "tipo": "magistratura",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "sentenze-gemelle-2007",
+   "nome": "Sentenze gemelle della Corte costituzionale (nn. 348 e 349 del 2007)",
+   "tipo": "evento",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "consuetudine",
+   "nome": "Consuetudine",
+   "tipo": "fonte",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "sentenze-in-malam-partem",
+   "nome": "Sentenze costituzionali in malam partem",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riserva-assoluta",
+   "nome": "Riserva assoluta di legge",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "riserva-relativa",
+   "nome": "Riserva relativa di legge",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "norme-penali-in-bianco",
+   "nome": "Norme penali in bianco",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-precisione",
+   "nome": "Principio di precisione",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-determinatezza",
+   "nome": "Principio di determinatezza",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-tassativita",
+   "nome": "Principio di tassatività",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": "filosofia-del-diritto",
+   "nota": ""
+  },
+  {
+   "id": "elementi-descrittivi-e-normativi",
+   "nome": "Elementi descrittivi e normativi della fattispecie",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sentenza-364-1988",
+   "nome": "Sentenza n. 364/1988 della Corte costituzionale",
+   "tipo": "evento",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "analogia",
+   "nome": "Analogia",
+   "tipo": "procedura",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "divieto-di-analogia-in-malam-partem",
+   "nome": "Divieto di analogia in malam partem",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "analogia-in-bonam-partem",
+   "nome": "Analogia in bonam partem",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-legalita-delle-pene",
+   "nome": "Principio di legalità delle pene",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-legalita-delle-misure-di-sicurezza",
+   "nome": "Principio di legalità delle misure di sicurezza",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "interpretazione-della-legge",
+   "nome": "Interpretazione della legge",
+   "tipo": "procedura",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": "diritto-privato",
+   "nota": ""
+  },
+  {
+   "id": "interpretazione-estensiva",
+   "nome": "Interpretazione estensiva e restrittiva",
+   "tipo": "procedura",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "interpretazione-conforme-a-costituzione",
+   "nome": "Interpretazione conforme a Costituzione",
+   "tipo": "procedura",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "interpretazione-teleologica",
+   "nome": "Interpretazione teleologica",
+   "tipo": "procedura",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": "filosofia-del-diritto",
+   "nota": ""
+  },
+  {
+   "id": "prevedibilita-della-decisione",
+   "nome": "Prevedibilità della decisione giudiziale",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sentenza-contrada",
+   "nome": "Sentenza Contrada c. Italia (Corte EDU, 2015)",
+   "tipo": "evento",
+   "blocco": "g3",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "irretroattivita",
+   "nome": "Irretroattività della legge penale",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "successione-di-leggi-penali",
+   "nome": "Successione di leggi penali nel tempo",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "tempus-regit-actum",
+   "nome": "Tempus regit actum",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "retroattivita-della-legge-favorevole",
+   "nome": "Retroattività della legge penale più favorevole",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "abolitio-criminis",
+   "nome": "Abolitio criminis",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "norme-integratrici",
+   "nome": "Successione di norme integratrici",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sentenza-scoppola",
+   "nome": "Sentenza Scoppola c. Italia (Corte EDU, 2009)",
+   "tipo": "evento",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "abrogazione-dell-abuso-d-ufficio",
+   "nome": "Abrogazione dell'abuso d'ufficio (l. n. 114/2024)",
+   "tipo": "evento",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "successione-di-norme-modificative",
+   "nome": "Successione di norme modificative della disciplina",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "leggi-eccezionali-e-temporanee",
+   "nome": "Leggi eccezionali e temporanee",
+   "tipo": "norma",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "decreto-legge-non-convertito-in-materia-penale",
+   "nome": "Decreto-legge non convertito in materia penale",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": "il decreto-legge decaduto visto dal diritto penale (art. 2 c.p.), non la decadenza costituzionale in sé"
+  },
+  {
+   "id": "illegittimita-costituzionale-della-legge-penale",
+   "nome": "Illegittimità costituzionale della legge penale",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "tempus-commissi-delicti",
+   "nome": "Tempus commissi delicti",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-territorialita",
+   "nome": "Principio di territorialità",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "territorio",
+   "nome": "Territorio",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "teoria-dell-ubiquita",
+   "nome": "Teoria dell'ubiquità",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "reati-commessi-all-estero",
+   "nome": "Reati commessi all'estero",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "giurisdizione-universale",
+   "nome": "Principio di universalità della giurisdizione penale",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-difesa",
+   "nome": "Principio di difesa (o di protezione)",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-personalita",
+   "nome": "Principio di personalità (o di nazionalità)",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "delitto-politico",
+   "nome": "Delitto politico",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "richiesta-del-ministro-della-giustizia",
+   "nome": "Richiesta del ministro della giustizia",
+   "tipo": "procedura",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "rinnovamento-del-giudizio",
+   "nome": "Rinnovamento del giudizio",
+   "tipo": "procedura",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riconoscimento-delle-sentenze-penali-straniere",
+   "nome": "Riconoscimento delle sentenze penali straniere",
+   "tipo": "procedura",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "estradizione",
+   "nome": "Estradizione",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "doppia-incriminazione",
+   "nome": "Principio della doppia incriminazione",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "mandato-d-arresto-europeo",
+   "nome": "Mandato d'arresto europeo",
+   "tipo": "procedura",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "immunita-di-diritto-pubblico-interno",
+   "nome": "Immunità di diritto pubblico interno",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "insindacabilita-parlamentare",
+   "nome": "Insindacabilità parlamentare",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "immunita-parlamentari",
+   "nome": "Immunità parlamentari",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "irresponsabilita-presidenziale",
+   "nome": "Irresponsabilità del Presidente della Repubblica",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "reati-ministeriali",
+   "nome": "Reati ministeriali",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "lodo-alfano",
+   "nome": "Lodo Alfano",
+   "tipo": "norma",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "immunita-di-diritto-internazionale",
+   "nome": "Immunità di diritto internazionale",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "diritto-penale-internazionale",
+   "nome": "Diritto penale internazionale",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "processo-di-norimberga",
+   "nome": "Processo di Norimberga",
+   "tipo": "evento",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": "filosofia-del-diritto-ssg",
+   "nota": ""
+  },
+  {
+   "id": "tribunali-penali-ad-hoc",
+   "nome": "Tribunali penali internazionali ad hoc (ex Jugoslavia e Ruanda)",
+   "tipo": "magistratura",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "corte-penale-internazionale",
+   "nome": "Corte penale internazionale",
+   "tipo": "magistratura",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "statuto-di-roma",
+   "nome": "Statuto di Roma della Corte penale internazionale",
+   "tipo": "norma",
+   "blocco": "g5",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "reato",
+   "nome": "Reato",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "delitti-e-contravvenzioni",
+   "nome": "Delitti e contravvenzioni",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "danno-da-reato",
+   "nome": "Danno da reato",
+   "tipo": "istituto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "illecito-amministrativo",
+   "nome": "Illecito amministrativo",
+   "tipo": "istituto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legge-689-1981",
+   "nome": "Legge n. 689/1981 (modifiche al sistema penale)",
+   "tipo": "norma",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "depenalizzazione",
+   "nome": "Depenalizzazione",
+   "tipo": "procedura",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "illeciti-con-sanzioni-pecuniarie-civili",
+   "nome": "Illeciti sottoposti a sanzioni pecuniarie civili",
+   "tipo": "istituto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ne-bis-in-idem",
+   "nome": "Ne bis in idem",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-da-reato-degli-enti",
+   "nome": "Responsabilità da reato degli enti",
+   "tipo": "istituto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "d-lgs-231-2001",
+   "nome": "D.lgs. n. 231/2001",
+   "tipo": "norma",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "societas-delinquere-non-potest",
+   "nome": "Societas delinquere non potest",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "reati-presupposto",
+   "nome": "Reati presupposto della responsabilità dell'ente",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "soggetti-apicali",
+   "nome": "Soggetti apicali e sottoposti",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "interesse-o-vantaggio-dell-ente",
+   "nome": "Interesse o vantaggio dell'ente",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "modelli-di-organizzazione-e-gestione",
+   "nome": "Modelli di organizzazione e gestione",
+   "tipo": "istituto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "organismo-di-vigilanza",
+   "nome": "Organismo di vigilanza",
+   "tipo": "organo",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "colpa-di-organizzazione",
+   "nome": "Colpa di organizzazione",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "dolo-dell-ente",
+   "nome": "Dolo dell'ente",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "autonomia-della-responsabilita-dell-ente",
+   "nome": "Autonomia della responsabilità dell'ente",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sanzioni-per-l-ente",
+   "nome": "Sanzioni per l'ente (pecuniarie e interdittive)",
+   "tipo": "istituto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "prescrizione-dell-illecito-dell-ente",
+   "nome": "Prescrizione dell'illecito dell'ente",
+   "tipo": "istituto",
+   "blocco": "g6",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "teoria-generale-del-reato",
+   "nome": "Parte generale e teoria del reato",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "oggettivismo-e-soggettivismo",
+   "nome": "Oggettivismo e soggettivismo nel diritto penale",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sistematica-quadripartita",
+   "nome": "Sistematica quadripartita del reato",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "fatto-tipico",
+   "nome": "Fatto tipico",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "elementi-negativi-del-fatto",
+   "nome": "Elementi negativi del fatto",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "antigiuridicita",
+   "nome": "Antigiuridicità",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "cause-di-giustificazione",
+   "nome": "Cause di giustificazione",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legittima-difesa-penale",
+   "nome": "Legittima difesa (art. 52 c.p.)",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "la scriminante penale, non la legittima difesa civile né quella internazionale"
+  },
+  {
+   "id": "colpevolezza",
+   "nome": "Colpevolezza",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-colpevolezza",
+   "nome": "Principio di colpevolezza",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "dolo",
+   "nome": "Dolo",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "colpa",
+   "nome": "Colpa",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "imputabilita",
+   "nome": "Imputabilità",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "punibilita",
+   "nome": "Punibilità",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "reati-omissivi",
+   "nome": "Reati omissivi",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "condizioni-obiettive-di-punibilita",
+   "nome": "Condizioni obiettive di punibilità",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "cause-di-non-punibilita",
+   "nome": "Cause personali di non punibilità",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "particolare-tenuita-del-fatto",
+   "nome": "Particolare tenuità del fatto",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "messa-alla-prova",
+   "nome": "Sospensione del procedimento con messa alla prova",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "estinzione-per-condotte-riparatorie",
+   "nome": "Estinzione del reato per condotte riparatorie",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "giustizia-riparativa",
+   "nome": "Giustizia riparativa",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "cause-di-estinzione-del-reato",
+   "nome": "Cause di estinzione del reato",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "morte-del-reo",
+   "nome": "Morte del reo",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "amnistia-propria",
+   "nome": "Amnistia propria",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "prescrizione-del-reato",
+   "nome": "Prescrizione del reato",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legge-ex-cirielli",
+   "nome": "Legge ex Cirielli (l. n. 251/2005)",
+   "tipo": "norma",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "improcedibilita-per-durata-del-giudizio",
+   "nome": "Improcedibilità per superamento dei termini di durata dei giudizi di impugnazione",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "oblazione",
+   "nome": "Oblazione",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "perdono-giudiziale",
+   "nome": "Perdono giudiziale",
+   "tipo": "istituto",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "querela",
+   "nome": "Querela",
+   "tipo": "procedura",
+   "blocco": "g7",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pena",
+   "nome": "Pena",
+   "tipo": "concetto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pene-principali",
+   "nome": "Pene principali",
+   "tipo": "concetto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pena-di-morte",
+   "nome": "Pena di morte",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "ergastolo",
+   "nome": "Ergastolo",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ergastolo-ostativo",
+   "nome": "Ergastolo ostativo",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "reclusione",
+   "nome": "Reclusione",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pena-dell-arresto",
+   "nome": "Arresto (pena detentiva)",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pene-del-giudice-di-pace",
+   "nome": "Pene del giudice di pace",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "permanenza-domiciliare",
+   "nome": "Permanenza domiciliare",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "lavoro-di-pubblica-utilita",
+   "nome": "Lavoro di pubblica utilità",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "multa-e-ammenda",
+   "nome": "Multa e ammenda",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "conversione-delle-pene-pecuniarie",
+   "nome": "Conversione delle pene pecuniarie",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ragguaglio-fra-pene",
+   "nome": "Ragguaglio fra pene pecuniarie e detentive",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pena-detentiva-breve",
+   "nome": "Pena detentiva breve",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pene-sostitutive",
+   "nome": "Pene sostitutive delle pene detentive brevi",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "semiliberta-sostitutiva",
+   "nome": "Semilibertà sostitutiva",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "detenzione-domiciliare-sostitutiva",
+   "nome": "Detenzione domiciliare sostitutiva",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "lavoro-di-pubblica-utilita-sostitutivo",
+   "nome": "Lavoro di pubblica utilità sostitutivo",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pena-pecuniaria-sostitutiva",
+   "nome": "Pena pecuniaria sostitutiva",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "semidetenzione-e-liberta-controllata",
+   "nome": "Semidetenzione e libertà controllata",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pene-accessorie",
+   "nome": "Pene accessorie",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "interdizione-dai-pubblici-uffici",
+   "nome": "Interdizione dai pubblici uffici",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "interdizione-legale",
+   "nome": "Interdizione legale",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "incapacita-di-contrattare-con-la-pa",
+   "nome": "Incapacità di contrattare con la pubblica amministrazione",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pubblicazione-della-sentenza-di-condanna",
+   "nome": "Pubblicazione della sentenza penale di condanna",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sentenza-222-2018",
+   "nome": "Sentenza n. 222/2018 della Corte costituzionale",
+   "tipo": "evento",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "effetti-penali-della-condanna",
+   "nome": "Effetti penali della condanna",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "commisurazione-della-pena",
+   "nome": "Commisurazione della pena",
+   "tipo": "procedura",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "discrezionalita-del-giudice-nella-commisurazione",
+   "nome": "Discrezionalità del giudice nella commisurazione",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "motivazione-sulla-pena",
+   "nome": "Motivazione sulla specie e sulla misura della pena",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "gravita-del-reato",
+   "nome": "Gravità del reato",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "capacita-a-delinquere",
+   "nome": "Capacità a delinquere",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "recidiva",
+   "nome": "Recidiva",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "abitualita-professionalita-tendenza",
+   "nome": "Abitualità, professionalità e tendenza a delinquere",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "criteri-finalistici-di-commisurazione",
+   "nome": "Criteri finalistici della commisurazione",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "commisurazione-delle-pene-pecuniarie",
+   "nome": "Commisurazione delle pene pecuniarie",
+   "tipo": "procedura",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "patteggiamento",
+   "nome": "Applicazione della pena su richiesta delle parti (patteggiamento)",
+   "tipo": "procedura",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "giudizio-abbreviato",
+   "nome": "Giudizio abbreviato",
+   "tipo": "procedura",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sentenza-40-2019",
+   "nome": "Sentenza n. 40/2019 della Corte costituzionale",
+   "tipo": "evento",
+   "blocco": "g10",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ordinamento-penitenziario",
+   "nome": "Ordinamento penitenziario (l. n. 354/1975)",
+   "tipo": "norma",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legge-gozzini",
+   "nome": "Legge Gozzini (l. n. 663/1986)",
+   "tipo": "norma",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legge-simeone-saraceni",
+   "nome": "Legge Simeone-Saraceni (l. n. 165/1998)",
+   "tipo": "norma",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "misure-alternative-alla-detenzione",
+   "nome": "Misure alternative alla detenzione",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "affidamento-in-prova-al-servizio-sociale",
+   "nome": "Affidamento in prova al servizio sociale",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "detenzione-domiciliare",
+   "nome": "Detenzione domiciliare",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "semiliberta",
+   "nome": "Semilibertà",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "liberazione-anticipata",
+   "nome": "Liberazione anticipata",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "reati-ostativi",
+   "nome": "Reati ostativi (art. 4-bis ord. penit.)",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sentenza-32-2020",
+   "nome": "Sentenza n. 32/2020 della Corte costituzionale",
+   "tipo": "evento",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "rinvio-dell-esecuzione-della-pena",
+   "nome": "Rinvio dell'esecuzione della pena",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "infermita-psichica-sopravvenuta",
+   "nome": "Infermità psichica sopravvenuta alla condanna",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "cause-di-estinzione-della-pena",
+   "nome": "Cause di estinzione della pena",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "amnistia-impropria",
+   "nome": "Amnistia impropria",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "prescrizione-della-pena",
+   "nome": "Prescrizione della pena",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "indulto",
+   "nome": "Indulto",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "grazia",
+   "nome": "Grazia",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u13",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "non-menzione-della-condanna",
+   "nome": "Non menzione della condanna nel certificato del casellario giudiziale",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "liberazione-condizionale",
+   "nome": "Liberazione condizionale",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sospensione-condizionale-della-pena",
+   "nome": "Sospensione condizionale della pena",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riabilitazione",
+   "nome": "Riabilitazione",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "misure-di-sicurezza",
+   "nome": "Misure di sicurezza",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u14",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "doppio-binario",
+   "nome": "Sistema del doppio binario",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "misure-di-sicurezza-detentive",
+   "nome": "Misure di sicurezza detentive",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "truffa-delle-etichette",
+   "nome": "Truffa delle etichette",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "quasi-reato",
+   "nome": "Quasi reato",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pericolosita-sociale",
+   "nome": "Pericolosità sociale",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "presunzioni-di-pericolosita",
+   "nome": "Presunzioni di pericolosità",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riesame-della-pericolosita",
+   "nome": "Riesame della pericolosità",
+   "tipo": "procedura",
+   "blocco": "g12",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "magistrato-di-sorveglianza",
+   "nome": "Magistrato di sorveglianza",
+   "tipo": "magistratura",
+   "blocco": "g12",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "durata-e-revoca-delle-misure-di-sicurezza",
+   "nome": "Durata e revoca delle misure di sicurezza",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "colonia-agricola-e-casa-di-lavoro",
+   "nome": "Colonia agricola e casa di lavoro",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "casa-di-cura-e-di-custodia",
+   "nome": "Casa di cura e di custodia",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ospedale-psichiatrico-giudiziario",
+   "nome": "Ospedale psichiatrico giudiziario",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "rems",
+   "nome": "Residenze per l'esecuzione delle misure di sicurezza (REMS)",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riformatorio-giudiziario",
+   "nome": "Riformatorio giudiziario",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "liberta-vigilata",
+   "nome": "Libertà vigilata",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "divieto-di-soggiorno",
+   "nome": "Divieto di soggiorno",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "divieto-di-frequentare-osterie",
+   "nome": "Divieto di frequentare osterie e spacci di bevande alcoliche",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "espulsione-dello-straniero",
+   "nome": "Espulsione dello straniero come misura di sicurezza",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "misure-di-sicurezza-patrimoniali",
+   "nome": "Misure di sicurezza patrimoniali",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "cauzione-di-buona-condotta",
+   "nome": "Cauzione di buona condotta",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "confisca-penale",
+   "nome": "Confisca penale",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": "la confisca come misura di sicurezza patrimoniale (art. 240 c.p.), non la confisca storica del 1° anno"
+  },
+  {
+   "id": "confisca-per-equivalente",
+   "nome": "Confisca per equivalente",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "confisca-allargata",
+   "nome": "Confisca in casi particolari (confisca allargata)",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "prodotto-profitto-prezzo-del-reato",
+   "nome": "Prodotto, profitto e prezzo del reato",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  }
+ ],
+ "fontiEsame": [
+  {
+   "id": "bottalico",
+   "docente": "Filippo Bottalico",
+   "corsi": [
+    "uniba-lmg-1-al"
+   ],
+   "file": "domande-esame/Bottalico, domande d'esame.pdf"
+  }
+ ],
+ "tracce": [
+  {
+   "id": "esame-bottalico-01",
+   "fonte": "bottalico",
+   "testo": "Principio di legalità",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "principio-di-legalita",
+    "riserva-di-legge",
+    "nullum-crimen-sine-lege"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-02",
+   "fonte": "bottalico",
+   "testo": "Teorie della pena",
+   "lezioni": [
+    "u01-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "teorie-della-pena",
+    "teoria-retributiva",
+    "prevenzione-generale",
+    "prevenzione-speciale"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-03",
+   "fonte": "bottalico",
+   "testo": "Misure di sicurezza",
+   "lezioni": [
+    "u14-l1"
+   ],
+   "blocco": "g12",
+   "concetti": [
+    "misure-di-sicurezza",
+    "doppio-binario",
+    "pericolosita-sociale"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-04",
+   "fonte": "bottalico",
+   "testo": "Principio di colpevolezza, proporzione e sussidiarietà",
+   "lezioni": [
+    "u01-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "principio-di-colpevolezza",
+    "principio-di-proporzione",
+    "sussidiarieta-penale"
+   ],
+   "senzaFonte": false,
+   "nota": "traccia unica su colpevolezza, proporzione e sussidiarietà: i criteri guida sono in u01-l1; la colpevolezza come elemento del reato è anche in u07-l2"
+  },
+  {
+   "id": "esame-bottalico-05",
+   "fonte": "bottalico",
+   "testo": "Principio di determinatezza, precisione e tassatività",
+   "lezioni": [
+    "u03-l1"
+   ],
+   "blocco": "g3",
+   "concetti": [
+    "principio-di-determinatezza",
+    "principio-di-precisione",
+    "principio-di-tassativita"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-06",
+   "fonte": "bottalico",
+   "testo": "Decreto legge e decreto legislativo in materia penale",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "decreto-legge",
+    "decreto-legislativo",
+    "riserva-di-legge"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-07",
+   "fonte": "bottalico",
+   "testo": "Pene accessorie",
+   "lezioni": [
+    "u10-l2"
+   ],
+   "blocco": "g9",
+   "concetti": [
+    "pene-accessorie",
+    "interdizione-dai-pubblici-uffici",
+    "interdizione-legale"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-08",
+   "fonte": "bottalico",
+   "testo": "Irretroattività, retroattività e abolitio criminis (artt. 2 c.p. – 25 Cost.)",
+   "lezioni": [
+    "u04-l1",
+    "u04-l2"
+   ],
+   "blocco": "g4",
+   "concetti": [
+    "irretroattivita",
+    "retroattivita-della-legge-favorevole",
+    "abolitio-criminis"
+   ],
+   "senzaFonte": false,
+   "nota": "la parte su retroattività favorevole e abolitio criminis è in u04-l2: una sola aperta in u04-l1 che copre tutto"
+  },
+  {
+   "id": "esame-bottalico-09",
+   "fonte": "bottalico",
+   "testo": "Divieto di analogia",
+   "lezioni": [
+    "u03-l2"
+   ],
+   "blocco": "g3",
+   "concetti": [
+    "divieto-di-analogia-in-malam-partem",
+    "analogia"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-10",
+   "fonte": "bottalico",
+   "testo": "Norme penali in bianco",
+   "lezioni": [
+    "u02-l3"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "norme-penali-in-bianco",
+    "riserva-relativa"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-11",
+   "fonte": "bottalico",
+   "testo": "Ergastolo",
+   "lezioni": [
+    "u09-l1"
+   ],
+   "blocco": "g8",
+   "concetti": [
+    "ergastolo",
+    "ergastolo-ostativo"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-12",
+   "fonte": "bottalico",
+   "testo": "Principio di tassatività",
+   "lezioni": [
+    "u03-l2"
+   ],
+   "blocco": "g3",
+   "concetti": [
+    "principio-di-tassativita",
+    "divieto-di-analogia-in-malam-partem"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-13",
+   "fonte": "bottalico",
+   "testo": "Principio di analogia in bonam partem",
+   "lezioni": [
+    "u03-l2"
+   ],
+   "blocco": "g3",
+   "concetti": [
+    "analogia-in-bonam-partem",
+    "analogia"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-14",
+   "fonte": "bottalico",
+   "testo": "Legittimazione e compiti del diritto penale",
+   "lezioni": [
+    "u01-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "funzione-rieducativa-della-pena",
+    "rieducazione-sotto-il-limite-della-colpevolezza",
+    "bene-giuridico"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-15",
+   "fonte": "bottalico",
+   "testo": "Legge penale: fonti, limiti e applicabilità",
+   "lezioni": [
+    "u05-l1"
+   ],
+   "blocco": "g5",
+   "concetti": [
+    "principio-di-territorialita",
+    "principio-di-legalita",
+    "reati-commessi-all-estero"
+   ],
+   "senzaFonte": false,
+   "nota": "traccia larga: fonti (unità 2), limiti temporali (unità 4) e spaziali (unità 5); aperta in u05-l1 con rimandi"
+  },
+  {
+   "id": "esame-bottalico-16",
+   "fonte": "bottalico",
+   "testo": "Il reato: nozione, distinzione tra delitti e contravvenzioni, analisi e sistematica del reato, la punibilità",
+   "lezioni": [
+    "u06-l1"
+   ],
+   "blocco": "g6",
+   "concetti": [
+    "reato",
+    "delitti-e-contravvenzioni",
+    "sistematica-quadripartita",
+    "punibilita"
+   ],
+   "senzaFonte": false,
+   "nota": "traccia larga: analisi e punibilità sono in u07 e u08; aperta in u06-l1 con rimandi"
+  },
+  {
+   "id": "esame-bottalico-17",
+   "fonte": "bottalico",
+   "testo": "Le pene: tipologia, commisurazione, esecuzione, estinzione",
+   "lezioni": [
+    "u09-l1"
+   ],
+   "blocco": "g8",
+   "concetti": [
+    "pena",
+    "pene-principali",
+    "commisurazione-della-pena",
+    "cause-di-estinzione-della-pena"
+   ],
+   "senzaFonte": false,
+   "nota": "traccia larga che abbraccia le unità 9-13; aperta in u09-l1 con rimandi"
+  },
+  {
+   "id": "esame-bottalico-18",
+   "fonte": "bottalico",
+   "testo": "La colpevolezza",
+   "lezioni": [
+    "u07-l2"
+   ],
+   "blocco": "g7",
+   "concetti": [
+    "colpevolezza",
+    "principio-di-colpevolezza",
+    "dolo",
+    "colpa"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-19",
+   "fonte": "bottalico",
+   "testo": "Il sistema dell’illecito amministrativo",
+   "lezioni": [
+    "u06-l1"
+   ],
+   "blocco": "g6",
+   "concetti": [
+    "illecito-amministrativo",
+    "legge-689-1981",
+    "depenalizzazione"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-20",
+   "fonte": "bottalico",
+   "testo": "La confisca",
+   "lezioni": [
+    "u15-l3"
+   ],
+   "blocco": "g12",
+   "concetti": [
+    "confisca-penale",
+    "confisca-per-equivalente",
+    "confisca-allargata"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-21",
+   "fonte": "bottalico",
+   "testo": "Pene sostitutive delle pene detentive",
+   "lezioni": [
+    "u10-l1"
+   ],
+   "blocco": "g9",
+   "concetti": [
+    "pene-sostitutive",
+    "pena-detentiva-breve"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-22",
+   "fonte": "bottalico",
+   "testo": "Successione norme integratrici",
+   "lezioni": [
+    "u04-l2"
+   ],
+   "blocco": "g4",
+   "concetti": [
+    "norme-integratrici",
+    "abolitio-criminis"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-23",
+   "fonte": "bottalico",
+   "testo": "La responsabilità da reato dell’ente (dolo dell’ente e autonomia della responsabilità dell’ente)",
+   "lezioni": [
+    "u06-l3"
+   ],
+   "blocco": "g6",
+   "concetti": [
+    "responsabilita-da-reato-degli-enti",
+    "dolo-dell-ente",
+    "autonomia-della-responsabilita-dell-ente"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-24",
+   "fonte": "bottalico",
+   "testo": "Differenza tra interesse e vantaggio per l’ente",
+   "lezioni": [
+    "u06-l2"
+   ],
+   "blocco": "g6",
+   "concetti": [
+    "interesse-o-vantaggio-dell-ente",
+    "soggetti-apicali"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-25",
+   "fonte": "bottalico",
+   "testo": "Estradizione",
+   "lezioni": [
+    "u05-l2"
+   ],
+   "blocco": "g5",
+   "concetti": [
+    "estradizione",
+    "doppia-incriminazione"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-bottalico-26",
+   "fonte": "bottalico",
+   "testo": "Quando la CEDU prevale sul diritto dello Stato",
+   "lezioni": [
+    "u02-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "cedu",
+    "sentenze-gemelle-2007",
+    "corte-europea-dei-diritti-dell-uomo"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  }
+ ],
+ "aggiornamenti": [
+  {
+   "id": "agg-01",
+   "blocco": "g1",
+   "pagine": [
+    8,
+    9
+   ],
+   "tema": "Legislazione penale dopo il 2011",
+   "prima": "la fonte si ferma alle riforme 2005-2009 (legge ex Cirielli, «pacchetti sicurezza»)",
+   "oggi": "tappe principali successive: messa alla prova e delega alla depenalizzazione (l. n. 67/2014); particolare tenuità del fatto (d.lgs. n. 28/2015); depenalizzazione e illeciti civili (d.lgs. nn. 7 e 8/2016); riforma Orlando (l. n. 103/2017); riserva di codice (d.lgs. n. 21/2018); legge «spazzacorrotti» (l. n. 3/2019); legittima difesa (l. n. 36/2019); riforma Cartabia (l. n. 134/2021 e d.lgs. n. 150/2022, in vigore dal 30 dicembre 2022: pene sostitutive, procedibilità a querela, giustizia riparativa, tenuità del fatto); abrogazione dell'abuso d'ufficio (l. n. 114/2024). Una riforma della prescrizione approvata dalla Camera nel 2024 è ancora all'esame del Senato a dicembre 2026: non è legge",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 10 ottobre 2022, n. 150 (testo vigente)",
+    "url": "https://www.normattiva.it/eli/id/2022/10/17/22G00159/CONSOLIDATED/"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-02",
+   "blocco": "g2",
+   "pagine": [
+    10,
+    11
+   ],
+   "tema": "Riserva di codice",
+   "prima": "riserva di legge (art. 25, comma 2, Cost.) senza altri vincoli sulla sede delle norme penali",
+   "oggi": "art. 3-bis c.p. (d.lgs. 1 marzo 2018, n. 21, in vigore dal 6 aprile 2018): nuove disposizioni che prevedono reati possono essere introdotte solo modificando il codice penale o in leggi che disciplinano in modo organico la materia; è un criterio rivolto al legislatore, non un limite costituzionale (una legge successiva può derogarvi). Lo stesso decreto ha trasferito nel codice reati prima previsti da leggi speciali (es. art. 240-bis c.p.)",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 1 marzo 2018, n. 21",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2018-03-01;21"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-03",
+   "blocco": "g2",
+   "pagine": [
+    12,
+    13
+   ],
+   "tema": "Procura europea",
+   "prima": "art. 86 TFUE «prefigura» una procura europea a partire da Eurojust",
+   "oggi": "la Procura europea (EPPO) è istituita dal reg. (UE) 2017/1939 (cooperazione rafforzata, Italia compresa) e ha iniziato le indagini il 1 giugno 2021 sui reati che ledono gli interessi finanziari dell'Unione (definiti dalla dir. (UE) 2017/1371, «direttiva PIF»)",
+   "fonte": {
+    "titolo": "EUR-Lex, decisione di esecuzione (UE) 2021/856 (data di avvio della Procura europea)",
+    "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/856/oj"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-04",
+   "blocco": "g2",
+   "pagine": [
+    12,
+    13
+   ],
+   "tema": "Diritto UE e prescrizione: la vicenda Taricco",
+   "prima": "la fonte (circa 2011) non conosce la vicenda",
+   "oggi": "Corte di giustizia, 8 settembre 2015, C-105/14 (Taricco): obbligo di disapplicare i termini di prescrizione che impediscono di punire frodi gravi all'IVA; Corte cost. ord. n. 24/2017 (rinvio pregiudiziale: la prescrizione è coperta dalla legalità penale, art. 25, comma 2, Cost.); Corte di giustizia, 5 dicembre 2017, C-42/17 (M.A.S.): la regola non si applica se viola determinatezza e irretroattività; Corte cost. n. 115/2018: la «regola Taricco» è inapplicabile perché contrasta con il principio di determinatezza (controlimite)",
+   "fonte": {
+    "titolo": "Corte costituzionale, sentenza n. 115/2018",
+    "url": "https://www.cortecostituzionale.it/scheda-pronuncia/2018/115"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-05",
+   "blocco": "g2",
+   "pagine": [
+    14,
+    15
+   ],
+   "tema": "CEDU nell'ordinamento italiano",
+   "prima": "la fonte parla degli obblighi internazionali e della giurisprudenza di Strasburgo senza le sentenze del 2007",
+   "oggi": "Corte cost. nn. 348 e 349 del 2007 (depositate il 24 ottobre 2007): la CEDU, come interpretata dalla Corte EDU, è «norma interposta» nel giudizio di costituzionalità ex art. 117, comma 1, Cost.; il giudice comune non disapplica la legge in contrasto, ma la interpreta in modo conforme o solleva questione di legittimità costituzionale; la CEDU resta sotto la Costituzione",
+   "fonte": {
+    "titolo": "Corte costituzionale, sentenza n. 348/2007 (massima)",
+    "url": "https://www.cortecostituzionale.it/elenco-massime/singola/15625"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-06",
+   "blocco": "g3",
+   "pagine": [
+    24,
+    26
+   ],
+   "tema": "Prevedibilità e diritto giurisprudenziale",
+   "prima": "interpretazione nel diritto penale senza la giurisprudenza europea sulla prevedibilità",
+   "oggi": "Corte EDU, Contrada c. Italia (n. 3), 14 aprile 2015, ric. 66655/13: violato l'art. 7 CEDU perché il concorso esterno in associazione mafiosa, frutto di elaborazione giurisprudenziale, non era sufficientemente chiaro e prevedibile all'epoca dei fatti; la legalità convenzionale comprende la prevedibilità della decisione",
+   "fonte": {
+    "titolo": "Camera dei deputati, Osservatorio CEDU, sentenza Contrada c. Italia (n. 3)",
+    "url": "https://internazionale.camera.it/sites/internazionale/files/osservatorio_cedu/sentenze/Contrada_n_3.pdf"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-07",
+   "blocco": "g4",
+   "pagine": [
+    29,
+    31
+   ],
+   "tema": "Abolitio criminis recente: l'abuso d'ufficio",
+   "prima": "esempi di abolizione tratti da leggi anteriori al 2011",
+   "oggi": "l. 9 agosto 2024, n. 114 ha abrogato l'abuso d'ufficio (art. 323 c.p.): per i fatti già commessi opera l'art. 2, comma 2, c.p. (cessano esecuzione ed effetti penali delle condanne); Corte cost. n. 95/2025 (deposito 3 luglio 2025) ha dichiarato non fondate le questioni sull'abrogazione (nessun obbligo di incriminare dalla Convenzione ONU di Mérida), principio ribadito dall'ord. n. 117/2026",
+   "fonte": {
+    "titolo": "Corte costituzionale, sentenza n. 95/2025",
+    "url": "https://www.cortecostituzionale.it/scheda-pronuncia/2025/95"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-08",
+   "blocco": "g4",
+   "pagine": [
+    27,
+    29
+   ],
+   "tema": "Irretroattività e norme sull'esecuzione della pena",
+   "prima": "le norme processuali e sull'esecuzione seguono tempus regit actum",
+   "oggi": "Corte cost. n. 32/2020 (decisa il 12 febbraio, depositata il 26 febbraio 2020): è illegittima l'applicazione retroattiva della l. n. 3/2019 («spazzacorrotti») che ha incluso i delitti contro la pubblica amministrazione tra i reati ostativi dell'art. 4-bis ord. penit., quando la modifica trasforma la natura della pena (da misura alternativa a carcere): anche queste norme ricadono nell'art. 25, comma 2, Cost.",
+   "fonte": {
+    "titolo": "Corte costituzionale, sentenza n. 32/2020 (massima)",
+    "url": "https://www.cortecostituzionale.it/elenco-massime/singola/4853"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-09",
+   "blocco": "g5",
+   "pagine": [
+    39,
+    41
+   ],
+   "tema": "Mandato d'arresto europeo",
+   "prima": "estradizione e cooperazione negli Stati UE descritte al tempo della l. n. 69/2005 (testo originario)",
+   "oggi": "la consegna tra Stati UE avviene con il mandato d'arresto europeo (decisione quadro 2002/584/GAI, l. n. 69/2005), riscritta dal d.lgs. 2 febbraio 2021, n. 10 (in vigore dal 20 febbraio 2021) per allinearla alla decisione quadro; l'estradizione resta per gli Stati extra UE (art. 13 c.p., artt. 10 e 26 Cost.)",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 2 febbraio 2021, n. 10",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-02-02;10"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-10",
+   "blocco": "g5",
+   "pagine": [
+    45,
+    46
+   ],
+   "tema": "Statuto di Roma e diritto italiano",
+   "prima": "«manca ancora una legge di adeguamento della legislazione interna allo Statuto»",
+   "oggi": "la cooperazione con la Corte penale internazionale è regolata dalla l. 20 dicembre 2012, n. 237; un codice dei crimini internazionali che introduca nel diritto italiano genocidio, crimini contro l'umanità e di guerra non risulta approvato a dicembre 2026 (progetti all'esame del Parlamento)",
+   "fonte": {
+    "titolo": "Normattiva, legge 20 dicembre 2012, n. 237",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2012-12-20;237"
+   },
+   "verificato": false
+  },
+  {
+   "id": "agg-11",
+   "blocco": "g6",
+   "pagine": [
+    47,
+    48
+   ],
+   "tema": "Depenalizzazione 2016 e illeciti civili",
+   "prima": "depenalizzazioni fino alla l. n. 689/1981 e al d.lgs. n. 507/1999",
+   "oggi": "d.lgs. 15 gennaio 2016, n. 8: altri reati trasformati in illeciti amministrativi; d.lgs. 15 gennaio 2016, n. 7: alcuni reati (es. ingiuria) abrogati e sostituiti da illeciti civili sottoposti a sanzioni pecuniarie civili, applicate dal giudice civile; in vigore dal 6 febbraio 2016",
+   "fonte": {
+    "titolo": "Camera dei deputati, tema «Depenalizzazione e abrogazione di reati»",
+    "url": "https://temi.camera.it/leg17/temi/depenalizzazione_e_abrogazione_di_reati.html"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-12",
+   "blocco": "g6",
+   "pagine": [
+    47,
+    48
+   ],
+   "tema": "Ne bis in idem e doppio binario sanzionatorio",
+   "prima": "sanzione penale e sanzione amministrativa possono cumularsi per lo stesso fatto",
+   "oggi": "Corte EDU, Grande Stevens c. Italia, 4 marzo 2014: le sanzioni amministrative «punitive» (criteri Engel) sono materia penale e il doppio procedimento può violare il ne bis in idem (art. 4 Prot. 7 CEDU); la Grande Camera (A e B c. Norvegia, 2016) lo ammette se i procedimenti sono strettamente connessi; Corte cost. n. 149/2022 ha dichiarato illegittimo l'art. 649 c.p.p. per il doppio binario in materia di diritto d'autore",
+   "fonte": {
+    "titolo": "Corte costituzionale, sentenza n. 149/2022",
+    "url": "https://cortecostituzionale.it/stampa-pdf-pronuncia/2022/149"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-13",
+   "blocco": "g6",
+   "pagine": [
+    49,
+    50
+   ],
+   "tema": "Reati presupposto del d.lgs. n. 231/2001",
+   "prima": "catalogo dei reati presupposto aggiornato a circa il 2010",
+   "oggi": "il catalogo si è molto esteso: tra l'altro reati ambientali (2011), autoriciclaggio (2014), reati tributari (art. 25-quinquiesdecies, d.l. n. 124/2019 conv. l. n. 157/2019, ampliati dal d.lgs. n. 75/2020); restano invariati i criteri di imputazione (interesse o vantaggio, apicali e sottoposti, modelli organizzativi)",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 8 giugno 2001, n. 231 (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-06-08;231"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-14",
+   "blocco": "g7",
+   "pagine": [
+    55,
+    57
+   ],
+   "tema": "Legittima difesa dopo il 2019",
+   "prima": "art. 52 c.p. con la presunzione di proporzione nel domicilio (l. n. 59/2006)",
+   "oggi": "l. 26 aprile 2019, n. 36 (in vigore dal 18 maggio 2019): «sempre» proporzionata la difesa nel domicilio (art. 52, comma 2, c.p.); nuovo art. 52, comma 4, c.p. (agisce sempre in legittima difesa chi respinge l'intrusione con violenza o minaccia); art. 55, comma 2, c.p.: non punibile l'eccesso di chi agisce in minorata difesa o in stato di grave turbamento derivante dal pericolo",
+   "fonte": {
+    "titolo": "Normattiva, legge 26 aprile 2019, n. 36",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-04-26;36"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-15",
+   "blocco": "g7",
+   "pagine": [
+    58,
+    59
+   ],
+   "tema": "Nuove cause di non punibilità",
+   "prima": "la fonte non conosce tenuità del fatto, messa alla prova e condotte riparatorie",
+   "oggi": "particolare tenuità del fatto (art. 131-bis c.p., d.lgs. n. 28/2015; dal 30 dicembre 2022, d.lgs. n. 150/2022, reati con pena detentiva non superiore nel minimo a due anni, e conta anche la condotta susseguente al reato); sospensione del procedimento con messa alla prova per gli adulti (artt. 168-bis ss. c.p., l. n. 67/2014; estesa dalla riforma Cartabia ai reati a citazione diretta dell'art. 550, comma 2, c.p.p.; l'esito positivo estingue il reato); estinzione del reato per condotte riparatorie nei reati a querela remissibile (art. 162-ter c.p., l. n. 103/2017)",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 10 ottobre 2022, n. 150 (testo vigente)",
+    "url": "https://www.normattiva.it/eli/id/2022/10/17/22G00159/CONSOLIDATED/"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-16",
+   "blocco": "g7",
+   "pagine": [
+    60,
+    62
+   ],
+   "tema": "Prescrizione del reato dopo il 2017, 2019 e 2021",
+   "prima": "prescrizione della legge ex Cirielli (l. n. 251/2005): termine pari al massimo edittale (minimo 6 anni per i delitti, 4 per le contravvenzioni), interruzione con aumento massimo di un quarto",
+   "oggi": "la struttura dell'art. 157 c.p. resta quella del 2005; la l. n. 103/2017 aveva previsto periodi di sospensione dopo le condanne; la l. n. 3/2019 ha bloccato il corso della prescrizione dopo la sentenza di primo grado (dal 1 gennaio 2020); la l. 27 settembre 2021, n. 134 (Cartabia) ha introdotto l'art. 161-bis c.p.: la prescrizione cessa definitivamente con la sentenza di primo grado (di condanna o di assoluzione), e nei giudizi di impugnazione opera l'improcedibilità per superamento dei termini di durata (art. 344-bis c.p.p.: di regola 2 anni per l'appello e 1 per la Cassazione). Una proposta che riporterebbe la prescrizione a istituto sostanziale (sospensione dopo le condanne) è stata approvata dalla Camera nel gennaio 2024 ma a dicembre 2026 è ancora al Senato",
+   "fonte": {
+    "titolo": "Normattiva, legge 27 settembre 2021, n. 134",
+    "url": "https://www.normattiva.it/eli/id/2021/10/04/21G00146/ORIGINAL"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-17",
+   "blocco": "g7",
+   "pagine": [
+    60,
+    62
+   ],
+   "tema": "Procedibilità a querela e giustizia riparativa",
+   "prima": "querela solo per i reati tradizionalmente a querela",
+   "oggi": "il d.lgs. n. 150/2022 ha esteso la procedibilità a querela (es. lesioni personali con malattia fino a 40 giorni, furto non aggravato in modo particolare), con correttivi successivi per i casi di criminalità organizzata; ha introdotto una disciplina organica della giustizia riparativa (programmi accessibili in ogni stato e grado; esito riparativo valutabile come attenuante, art. 62, n. 6, c.p., e come remissione tacita della querela)",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 10 ottobre 2022, n. 150 (testo vigente)",
+    "url": "https://www.normattiva.it/eli/id/2022/10/17/22G00159/CONSOLIDATED/"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-18",
+   "blocco": "g8",
+   "pagine": [
+    64,
+    65
+   ],
+   "tema": "Ergastolo ostativo",
+   "prima": "ergastolo e preclusioni dell'art. 4-bis ord. penit. per i non collaboranti",
+   "oggi": "Corte cost. n. 253/2019 (permessi premio) e ord. n. 97/2021 (liberazione condizionale incompatibile con la presunzione assoluta di pericolosità del non collaborante, rinvio al legislatore); d.l. 31 ottobre 2022, n. 162, conv. l. 30 dicembre 2022, n. 199: anche il non collaborante può accedere ai benefici, con requisiti rafforzati (allegazioni specifiche, adempimento delle obbligazioni civili, esclusione di collegamenti attuali con la criminalità organizzata); Corte cost. ord. n. 227/2022 ha restituito gli atti alla Cassazione",
+   "fonte": {
+    "titolo": "Corte costituzionale, ordinanza n. 227/2022",
+    "url": "https://www.cortecostituzionale.it/scheda-pronuncia/2022/227"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-19",
+   "blocco": "g8",
+   "pagine": [
+    69,
+    70
+   ],
+   "tema": "Conversione delle pene pecuniarie",
+   "prima": "conversione in libertà controllata o lavoro sostitutivo (artt. 102-103 l. n. 689/1981 nel testo originario)",
+   "oggi": "il d.lgs. n. 150/2022 ha riscritto la conversione (artt. 102-103 l. n. 689/1981, art. 660 c.p.p.): per l'insolvibilità la pena pecuniaria si converte in lavoro di pubblica utilità o, se il condannato si oppone, in detenzione domiciliare sostitutiva; per l'insolvenza colpevole in semilibertà o detenzione domiciliare sostitutive; la libertà controllata non esiste più; il ragguaglio dell'art. 135 c.p. resta 250 euro per un giorno (l. n. 94/2009). Corte cost. n. 54/2026 è intervenuta sulla differenza tra insolvenza colpevole e incolpevole (dispositivo da controllare)",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 10 ottobre 2022, n. 150 (testo vigente)",
+    "url": "https://www.normattiva.it/eli/id/2022/10/17/22G00159/CONSOLIDATED/"
+   },
+   "verificato": false
+  },
+  {
+   "id": "agg-20",
+   "blocco": "g9",
+   "pagine": [
+    71,
+    73
+   ],
+   "tema": "Pene sostitutive delle pene detentive brevi",
+   "prima": "semidetenzione, libertà controllata e pena pecuniaria sostitutiva per pene fino a 2 anni (l. n. 689/1981)",
+   "oggi": "dal 30 dicembre 2022 (d.lgs. n. 150/2022) l'art. 20-bis c.p. prevede quattro pene sostitutive: semilibertà sostitutiva e detenzione domiciliare sostitutiva per pene detentive fino a 4 anni; lavoro di pubblica utilità sostitutivo fino a 3 anni (art. 53 l. n. 689/1981: soglia da confermare nella verifica); pena pecuniaria sostitutiva fino a 1 anno; sono applicate dal giudice della cognizione (art. 545-bis c.p.p.) e non sono sospendibili; semidetenzione e libertà controllata sono abrogate. Corte cost. n. 28/2022 aveva dichiarato illegittimo il vecchio criterio di ragguaglio della pena pecuniaria sostitutiva",
+   "fonte": {
+    "titolo": "Ministero della giustizia, Pene sostitutive delle pene detentive brevi",
+    "url": "https://www.giustizia.it/giustizia/page/it/pene_sostitutive_delle_pene_detentive_brevi"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-21",
+   "blocco": "g9",
+   "pagine": [
+    74,
+    77
+   ],
+   "tema": "Pene accessorie: durata fissa",
+   "prima": "pene accessorie di durata fissa stabilite dalla legge",
+   "oggi": "Corte cost. n. 222/2018: illegittima la durata fissa di dieci anni delle pene accessorie per la bancarotta fraudolenta (ora «fino a dieci anni»), perché pene fisse sono in tensione con proporzionalità e individualizzazione (artt. 3 e 27 Cost.)",
+   "fonte": {
+    "titolo": "Corte costituzionale, sentenza n. 222/2018",
+    "url": "https://www.cortecostituzionale.it/actionSchedaPronuncia.do?anno=2018&numero=222"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-22",
+   "blocco": "g10",
+   "pagine": [
+    78,
+    84
+   ],
+   "tema": "Proporzionalità della pena e Corte costituzionale",
+   "prima": "commisurazione della pena dentro i limiti edittali scelti dal legislatore",
+   "oggi": "la Corte costituzionale controlla anche le cornici edittali sproporzionate e le corregge con soluzioni già presenti nell'ordinamento: Corte cost. n. 40/2019 ha ridotto da 8 a 6 anni il minimo della pena per i fatti non lievi di stupefacenti «pesanti» (art. 73, comma 1, d.P.R. n. 309/1990)",
+   "fonte": {
+    "titolo": "Gazzetta Ufficiale, Corte costituzionale sentenza n. 40/2019",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2019/03/13/T-190040/s1"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-23",
+   "blocco": "g10",
+   "pagine": [
+    85,
+    89
+   ],
+   "tema": "Esecuzione: art. 4-bis ord. penit. e misure alternative",
+   "prima": "disciplina dell'art. 4-bis e delle misure alternative al tempo della fonte",
+   "oggi": "l'elenco dei reati ostativi è stato ampliato più volte (anche dalla l. n. 3/2019 ai delitti contro la pubblica amministrazione; Corte cost. n. 32/2020 ne ha escluso l'applicazione retroattiva); dal d.l. n. 162/2022 (conv. l. n. 199/2022) la collaborazione con la giustizia non è più l'unica via per i benefici; con la riforma Cartabia molte pene brevi sono sostituite già dal giudice della cognizione",
+   "fonte": {
+    "titolo": "Normattiva, d.l. 31 ottobre 2022, n. 162 (testo vigente)",
+    "url": "https://www.normattiva.it/eli/id/2022/10/31/22G00176/CONSOLIDATED/20251231"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-24",
+   "blocco": "g11",
+   "pagine": [
+    93,
+    93
+   ],
+   "tema": "Liberazione condizionale dell'ergastolano non collaborante",
+   "prima": "liberazione condizionale preclusa ai non collaboranti per i reati dell'art. 4-bis",
+   "oggi": "dopo Corte cost. ord. n. 97/2021 e il d.l. n. 162/2022 (conv. l. n. 199/2022) l'ergastolano non collaborante può chiedere la liberazione condizionale con i requisiti rafforzati dell'art. 4-bis, comma 1-bis, ord. penit. e una soglia di pena espiata più alta (dato numerico da controllare sul testo coordinato)",
+   "fonte": {
+    "titolo": "Normattiva, d.l. 31 ottobre 2022, n. 162 (testo vigente)",
+    "url": "https://www.normattiva.it/eli/id/2022/10/31/22G00176/CONSOLIDATED/20251231"
+   },
+   "verificato": false
+  },
+  {
+   "id": "agg-25",
+   "blocco": "g12",
+   "pagine": [
+    103,
+    103
+   ],
+   "tema": "Dagli ospedali psichiatrici giudiziari alle REMS",
+   "prima": "ricovero in ospedale psichiatrico giudiziario (art. 222 c.p.)",
+   "oggi": "gli OPG sono stati chiusi (d.l. n. 211/2011, conv. l. n. 9/2012; d.l. n. 52/2014, conv. l. n. 81/2014: chiusura al 31 marzo 2015); le misure detentive per gli infermi di mente si eseguono nelle REMS (residenze sanitarie regionali), solo come extrema ratio, e non possono durare più del massimo della pena prevista per il reato; Corte cost. n. 22/2022 ha accertato, senza dichiararla, l'incostituzionalità del sistema di assegnazione alle REMS (riserva di legge e diritto alla salute) e ha chiesto una riforma",
+   "fonte": {
+    "titolo": "Gazzetta Ufficiale, Corte costituzionale sentenza n. 22/2022",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2022/02/02/T-220022/s1"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-26",
+   "blocco": "g12",
+   "pagine": [
+    107,
+    108
+   ],
+   "tema": "Confisca per equivalente e confisca allargata",
+   "prima": "confisca dell'art. 240 c.p. e confisca allargata nell'art. 12-sexies d.l. n. 306/1992",
+   "oggi": "la confisca allargata è ora l'art. 240-bis c.p. («confisca in casi particolari», d.lgs. n. 21/2018); la confisca per equivalente (es. art. 322-ter c.p.) ha natura sanzionatoria e non si applica retroattivamente; l'art. 578-bis c.p.p. consente di mantenerla anche quando il reato si estingue per prescrizione o amnistia in appello o in cassazione, dopo una condanna; per la confisca urbanistica Corte cost. n. 49/2015 e Corte EDU G.I.E.M. c. Italia (28 giugno 2018) richiedono un accertamento della responsabilità",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 1 marzo 2018, n. 21",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2018-03-01;21"
+   },
+   "verificato": "2026-12-15"
+  }
+ ],
+ "classi": {
+  "uniba-lmg-1-al": {
+   "docente": "Filippo Bottalico",
+   "inProgramma": "tutto",
+   "note": "Manuale a scelta con pagine indicate: Marinucci-Dolcini-Gatta (XIV ed. 2025, pp. 3-260, 505-559, 751-1013), Paliero (a cura di), Il sistema penale (2024) o Pulitanò (X ed. 2023). Programma: caratteri e funzioni, legge penale (legalità, tempo, spazio), responsabilità degli enti, sistema sanzionatorio e punibilità: coincide con le unità. Le tracce d'esame sono di Bottalico."
+  },
+  "uniba-lmg-1-mz": {
+   "docente": "Vincenzo Bruno Muscatiello",
+   "inProgramma": "tutto",
+   "note": "Manuale di parte generale a scelta (Pulitanò, Marinucci-Dolcini, Fiandaca-Musco, Padovani) limitato ai temi: funzioni e struttura, principi e limiti della potestà punitiva, fonti e interpretazione, ambito di applicazione, introduzione al reato, fondamenti del sistema sanzionatorio e preventivo. All'orale anche un breve caso o un passo normativo. Le misure di prevenzione non sono nella fonte. Le tracce pubblicate sono di Bottalico (altra classe)."
+  },
+  "uniba-ssg-1": {
+   "docente": "Porzia Teresa Persio",
+   "inProgramma": "tutto",
+   "note": "3° anno SSG, «Diritto penale» (6 CFU): manuale di parte generale a scelta (Fiandaca-Musco, Marinucci-Dolcini, Pulitanò, Pagliaro, Bartoli) solo sugli argomenti del programma: principi (legalità, offensività, colpevolezza), legge penale nello spazio, struttura del reato, enti, pena e sistema sanzionatorio, misure amministrative e di prevenzione. La struttura del reato è qui solo nel quadro dell'unità 7; le misure di prevenzione mancano nella fonte."
+  }
+ },
+ "colore": "#a23b3b",
+ "dubbi": [
+  "agg-10: codice dei crimini internazionali (adeguamento allo Statuto di Roma) non risulta approvato a dicembre 2026: stato da confermare",
+  "agg-19: Corte cost. n. 54/2026 sulla conversione delle pene pecuniarie: dispositivo non letto (sito della Corte non raggiungibile)",
+  "agg-24: soglia di pena espiata per la liberazione condizionale dell'ergastolano non collaborante dopo il d.l. n. 162/2022 da controllare sul testo coordinato",
+  "agg-20: soglia di 3 anni per il lavoro di pubblica utilità sostitutivo (art. 53 l. n. 689/1981) da confermare",
+  "programma: M-Z e SSG chiedono anche misure di prevenzione e (SSG) la struttura del reato per esteso, che la fonte non copre",
+  "agg-16: riforma della prescrizione approvata dalla Camera nel 2024 ancora al Senato: se diventasse legge, aggiornare u08"
+ ]
+}

@@ -1,0 +1,1508 @@
+{
+  "id": "u02",
+  "ordine": 2,
+  "titolo": "Scrivere e presentare: Writer e Impress",
+  "capitolo": "Videoscrittura e presentazioni con OpenOffice",
+  "pagine": [
+    5,
+    6
+  ],
+  "abstract": "Le operazioni pratiche di un programma di videoscrittura (Writer) e di presentazione (Impress): la pagina e i suoi elementi, selezione, copia e incolla, formattazione di carattere, paragrafo e pagina, stili, interruzioni, didascalie e modelli, poi diapositive, master, layout, transizioni, animazioni e interazioni. Sono i contenuti su cui l'esame scritto pone molti quesiti.",
+  "note": "Aggiornato: OpenOffice oggi continua come Apache OpenOffice, da cui nel 2010 è derivata LibreOffice, la suite libera più diffusa; i comandi descritti valgono anche in Microsoft Word e PowerPoint, con piccole differenze di nome nei menu.",
+  "noteRedazione": [
+    "Pagine IURIS 5–6 (testo g1), che riscrivono le pp. 5–6 della dispensa (OpenOffice Writer e Impress); integrazioni dal quiz d'esame (pp. 1001–1002): copia/incolla e taglia/incolla, incolla speciale, interlinea, giustificazione, formato pagina, stile di paragrafo, transizione e avanzamento, aggiunta di una diapositiva.",
+    "agg-01 (piano, programmi per l'ufficio): OpenOffice oggi è Apache OpenOffice; dal 2010 ne deriva LibreOffice (The Document Foundation); stessi moduli e funzioni; i comandi valgono anche per Word e PowerPoint. Fonte consultata dal piano: sito ufficiale di Apache OpenOffice e The Document Foundation. Gli anni 2010 (LibreOffice) e 2011 (donazione di OpenOffice.org ad Apache da parte di Oracle) sono da manuale e non nella dispensa.",
+    "p. 5: la dispensa indica la selezione globale nel «menu formato»; il comando di Writer è Seleziona tutto del menu Modifica (CTRL+A): corretto nel testo. «Tubolari» del righello = tabulazioni. Il quiz «Formato pagina»: la risposta riportata nel file (tipo di allineamento) è sbagliata, perché l'allineamento è formattazione di paragrafo; la risposta giusta, per la dispensa, è formato del foglio, orientamento, margini, intestazione e piè di pagina.",
+    "p. 6: la dispensa elenca come terza modalità di visualizzazione di Impress la «modalità corrente», utile a cambiare la sequenza delle diapositive: nel testo è l'ordinamento delle diapositive. «Strutturatabella» = layout con tabelle. Quiz 33: la modalità di avanzamento (al clic o dopo secondi) viene dall'uso di Impress e dal quesito, non è descritta in dettaglio nella dispensa.",
+    "Quiz del blocco coperti per questa unità: esame-quiz-24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 35, 36, 37 (vedi resoconto).",
+    "Verifica (dicembre 2026): riletti testo IURIS, sintesi, voci e domande contro le pp. 5–6 della dispensa e i quiz; corretta la storia della suite (LibreOffice deriva nel 2010 da OpenOffice.org, non da Apache OpenOffice, nato nel 2011 dalla donazione di Oracle: annunci di The Document Foundation e della Apache Software Foundation) e il layout web (mostra il documento come pagina web); u02-q022 riscritta perché univa due domande."
+  ],
+  "lezioni": [
+    {
+      "id": "u02-l1",
+      "titolo": "L'elaborazione dei testi con Writer",
+      "pagine": [
+        5,
+        5
+      ],
+      "minuti": 38,
+      "sintesi": "### La suite per l'ufficio e Writer\n[[suite-openoffice|OpenOffice]] è una suite di programmi per l'ufficio, rilasciata con licenza di software libero e gratuita. Comprende un programma di videoscrittura ([[suite-openoffice|Writer]]), uno per le presentazioni (Impress), un foglio di calcolo (Calc), un programma di grafica e un gestore di database. Nel 2010 dal progetto originario, OpenOffice.org, è derivata LibreOffice, oggi la suite libera più diffusa, con gli stessi moduli; il progetto originario prosegue dal 2011 come Apache [[suite-openoffice|OpenOffice]]. Tutto ciò che si descrive qui vale anche per Microsoft Word e PowerPoint, con piccole differenze di nome nei menu.\n\n[[suite-openoffice|Writer]] è un editor **[[wysiwyg|WYSIWYG]]** (*what you see is what you get*): mostra sullo schermo ciò che verrà stampato. L'interfaccia è simile a quella di tutti i programmi di videoscrittura: al centro l'area di inserimento, il foglio bianco con testo, immagini e oggetti; sopra, il righello, che regola tabulazioni e rientri; più in alto, la barra dei menu e la barra degli strumenti con le funzioni più usate.\n\n### La pagina e il documento\nIn [[suite-openoffice|Writer]] l'area di inserimento si chiama pagina e ha quattro parti.\n\n| Elemento | Che cos'è |\n|---|---|\n| Area di lavoro | la zona in cui si scrive |\n| Margini | definiscono l'estensione della pagina |\n| Riga di intestazione | area del margine superiore, dove si può inserire anche un'immagine |\n| Piè di pagina | area del margine inferiore |\n\nDue le modalità di visualizzazione: il layout di stampa mostra il documento come sarà stampato, il layout web lo mostra come apparirebbe in un browser, cioè come una pagina web senza divisione in pagine. I **caratteri non stampabili** svolgono una funzione di controllo: premendo Invio si produce un a capo, a cui è associato un carattere invisibile.\n\nUn documento si scompone in elementi: il documento (uno o più file), il [[paragrafo-elaborazione-testi|paragrafo]] (il testo compreso fra due caratteri di a capo), la frase, la riga (la parte di testo che occupa la larghezza del foglio), la parola e il carattere, definito da tipo di font e dimensione. Il [[paragrafo-elaborazione-testi|paragrafo]] è l'unità a cui si applicano allineamento, [[livelli-di-formattazione|interlinea]] e rientri: per questo lo si definisce come una porzione di testo delimitata da caratteri di invio a capo.\n\n### Creare, salvare e stampare\nSi crea un documento dal menu File con Nuovo documento ed è consigliabile dargli subito un nome. Una volta creato e salvato lo si può stampare: dalla barra degli strumenti, che stampa subito e non mostra l'anteprima, oppure dal menu File, che permette di vedere l'anteprima e di scegliere le opzioni.\n\n### Le operazioni di editing\nLe [[operazioni-di-editing|operazioni di editing]] sono quelle con cui si seleziona, si sposta e si cancella il testo. Le selezioni si fanno così.\n\n| Che cosa si seleziona | Come |\n|---|---|\n| Una parola | doppio clic con il tasto sinistro |\n| Una frase | triplo clic |\n| Un [[paragrafo-elaborazione-testi|paragrafo]] | quadruplo clic su una sua parola |\n| Una porzione lunga | clic all'inizio e alla fine tenendo premuto MAIUSC |\n| Più parole non vicine | selezionarle una a una con CTRL premuto |\n| Una colonna di testo | trascinare il mouse con ALT premuto |\n| Tutto il testo | comando Seleziona tutto del menu Modifica (CTRL+A) |\n\nCon **[[operazioni-di-editing|copia]]** si memorizza una parte di documento per collocarla altrove: l'originale resta e il testo si duplica. Con **[[operazioni-di-editing|taglia]]** la parte è memorizzata e insieme cancellata dalla posizione originale: il testo si sposta. In entrambi i casi si completa con **[[operazioni-di-editing|incolla]]**, dopo aver collocato il cursore nel punto voluto. L'**incolla speciale** inserisce il testo senza la [[livelli-di-formattazione|formattazione]] originale: è utile quando si copia da un'altra fonte e non si vogliono portare font e colori. Copia, taglia e incolla sono tutte operazioni di [[operazioni-di-editing|editing]], non di formattazione.\n\n### I livelli di formattazione\nLa [[livelli-di-formattazione|formattazione]] è l'aspetto che assume il testo e si applica su tre livelli.\n\n| Livello | Che cosa riguarda | Esempi |\n|---|---|---|\n| Carattere | font, dimensioni, [[stile-di-formattazione|stile]] | normale, grassetto, corsivo |\n| Paragrafo | testo dentro un paragrafo | allineamento, margini, rientri, interlinea |\n| Pagina | l'intero documento | formato del foglio, orientamento, margini, intestazione e piè di pagina |\n\nLa **[[livelli-di-formattazione|giustificazione]]** è l'allineamento del paragrafo a entrambi i margini, sinistro e destro. L'**interlinea** (singola, doppia, intermedia) si imposta dal menu Formato, voce Paragrafo, perché riguarda il paragrafo. La riga di intestazione, invece, è una caratteristica della pagina. Il comando Formato pagina cambia formato del foglio, orientamento, margini, intestazione e piè di pagina; non cambia l'allineamento del testo, che è di paragrafo. È la distinzione più chiesta all'esame.\n\n### Gli stili\nLo [[stile-di-formattazione|stile]] è un insieme di caratteristiche da applicare a una parte del documento per modificarne l'aspetto, con un solo comando. Gli [[stile-di-formattazione|stili]] sono di tre tipi: di carattere (font, colore, aspetto), di paragrafo (allineamento, interlinea, rientri), di pagina (tipo di foglio). Lo stile di paragrafo è quindi una collezione di formattazioni di carattere e di paragrafo. Per crearne uno si assegna un nome, si sceglie lo stile di paragrafo da cui partire, si indica se è realizzato da zero o derivato da un altro e si sceglie la categoria. Il vantaggio è la coerenza: cambiando lo stile cambiano tutte le parti che lo usano.\n### Dove si imposta ogni cosa\nPer l'esame conviene associare ogni funzione al suo menu.\n\n| Operazione | Dove |\n|---|---|\n| Interlinea, allineamento, rientri | menu Formato, voce Paragrafo |\n| Font, dimensione, grassetto, corsivo | menu Formato, voce Carattere |\n| Formato del foglio, orientamento, margini, intestazione | menu Formato, voce Pagina |\n| Copia, taglia, incolla, incolla speciale, Seleziona tutto | menu Modifica |\n| Interruzione manuale, immagini, didascalie | menu Inserisci |\n| Nuovo documento, salvataggio, stampa | menu File |",
+      "puntiChiave": [
+        "Writer è un editor WYSIWYG: mostra sullo schermo il documento come sarà stampato.",
+        "La pagina ha area di lavoro, margini, riga di intestazione e piè di pagina; la riga di intestazione è una caratteristica della pagina.",
+        "Il paragrafo è una porzione di testo delimitata da caratteri di invio a capo.",
+        "Selezione: doppio clic una parola, triplo clic una frase, quadruplo clic un paragrafo, ALT per le colonne, CTRL per parole non vicine.",
+        "Copia e incolla duplicano, taglia e incolla spostano; l'incolla speciale trasferisce il testo senza la formattazione originale.",
+        "Formattazione su tre livelli: carattere, paragrafo (allineamento, giustificazione, interlinea) e pagina (foglio, orientamento, margini, intestazioni).",
+        "L'interlinea doppia si imposta da Formato, Paragrafo; la giustificazione allinea il paragrafo a entrambi i margini.",
+        "Lo stile di paragrafo è una collezione di formattazioni di carattere e di paragrafo."
+      ],
+      "memoria": [
+        {
+          "voce": "WYSIWYG",
+          "dettaglio": "what you see is what you get"
+        },
+        {
+          "voce": "Paragrafo",
+          "dettaglio": "testo tra due a capo (Invio)"
+        },
+        {
+          "voce": "Doppio, triplo, quadruplo clic",
+          "dettaglio": "parola, frase, paragrafo"
+        },
+        {
+          "voce": "ALT e CTRL",
+          "dettaglio": "ALT per colonne, CTRL per parole non vicine"
+        },
+        {
+          "voce": "Incolla speciale",
+          "dettaglio": "testo senza formattazione originale"
+        },
+        {
+          "voce": "Interlinea",
+          "dettaglio": "Formato, Paragrafo"
+        },
+        {
+          "voce": "Formato pagina",
+          "dettaglio": "foglio, orientamento, margini, intestazione e piè di pagina"
+        }
+      ],
+      "concetti": [
+        "suite-openoffice",
+        "wysiwyg",
+        "paragrafo-elaborazione-testi",
+        "operazioni-di-editing",
+        "livelli-di-formattazione",
+        "stile-di-formattazione"
+      ]
+    },
+    {
+      "id": "u02-l2",
+      "titolo": "Le presentazioni multimediali con Impress",
+      "pagine": [
+        6,
+        6
+      ],
+      "minuti": 38,
+      "sintesi": "### Interruzioni, didascalie e modelli in Writer\nLe [[interruzioni-di-riga-colonna-pagina|interruzioni]] spostano il testo da un punto preciso e si inseriscono dal menu Inserisci con [[interruzioni-di-riga-colonna-pagina|Interruzione]] manuale. Servono quando si vuole controllare l'impaginazione senza riempire di invii a capo il documento.\n\n| Interruzione | Effetto | Quando serve |\n|---|---|---|\n| Di riga | forza l'a capo dal punto scelto, senza creare un nuovo paragrafo | andare a capo restando nello stesso paragrafo |\n| Di colonna | porta il testo seguente nella colonna successiva | impaginare su più colonne |\n| Di pagina | porta il testo seguente all'inizio della pagina successiva | far cominciare un capitolo su una nuova pagina |\n\nIl menu Inserisci aggiunge anche oggetti grafici (immagini, clipart, caselle di testo) e campi di testo dinamici, cioè blocchi che si aggiornano da soli, come i numeri di pagina e le didascalie. La **didascalia** è un'etichetta numerata associata a figure, disegni e tabelle, che permette di richiamarli nel testo: ha una parte iniziale fissa (la categoria, predefinita come tabella o illustrazione), un numero progressivo e un testo descrittivo, per esempio «Tabella 2 e la descrizione». Se si aggiunge una figura prima delle altre, la numerazione si aggiorna da sola.\n\nUn [[modello-di-documento|modello di documento]] è un file di riferimento con gli elementi di formattazione necessari al proprio lavoro, come intestazioni e stili di pagina e di paragrafo: si usa come base per nuovi documenti che avranno aspetto simile, senza ripetere ogni volta le impostazioni.\n\n### Impress e la presentazione multimediale\n**[[presentazione-multimediale|Impress]]** è il modulo di OpenOffice per le [[presentazione-multimediale|presentazioni multimediali]] ed è l'alternativa gratuita a Microsoft PowerPoint. L'interfaccia compare con il pulsante Crea e ha cinque zone: un'area di lavoro centrale con la [[diapositiva|diapositiva]] corrente; un riquadro delle [[diapositiva|diapositive]] a sinistra, per raggiungerle in fretta; un pannello delle attività a destra, con le categorie Pagine [[pagina-master|master]], [[layout-della-diapositiva|Layout]], Struttura tabella, [[animazione-personalizzata|Animazione]] personalizzata e Cambio diapositiva; una barra di disegno in basso con i pulsanti per gli oggetti grafici; i pulsanti per scegliere la vista. Come sempre ci sono la barra dei menu e la barra degli strumenti. Il pannello si chiude e si riapre dal menu Visualizza.\n\nUna [[presentazione-multimediale|presentazione]] è un insieme di [[diapositiva|diapositive]] (pagine o slide), semplici o complesse, formate da testi, immagini e oggetti. Si osservano in più modalità, dal menu Visualizza.\n\n| Modalità | A che cosa serve |\n|---|---|\n| Normale | elenco delle diapositive a sinistra e diapositiva corrente al centro |\n| Struttura | modificare soltanto i contenuti testuali |\n| Ordinamento | cambiare la sequenza di visualizzazione delle diapositive |\n\n### Creare e aggiungere diapositive\nSi può partire da un [[modello-di-documento|modello]] predefinito, cioè da lavori già impostati che si adattano, oppure da una presentazione vuota: in questo caso l'utente ha ampio margine di personalizzazione ma deve gestire a mano ogni elemento grafico. Per aggiungere una diapositiva si usa la voce Nuova diapositiva: dal menu Inserisci, oppure con il tasto destro del mouse nel riquadro delle diapositive.\n\n### Pagina master e layout\nLa [[pagina-master|pagina master]] è lo sfondo comune a tutte le diapositive: un'immagine grafica più un testo con formato e dimensioni stabiliti. Un master si applica con un clic a tutto l'insieme di diapositive, oppure soltanto a quelle selezionate; cambiarlo in un solo punto modifica l'aspetto di tutta la presentazione. Il [[layout-della-diapositiva|layout]] è invece la disposizione degli elementi testuali o grafici dentro la singola diapositiva; per i contenuti grafici c'è una barra con quattro pulsanti per altrettanti oggetti. In breve: il master dà l'aspetto comune alla presentazione, il layout organizza ciò che sta nella singola pagina.\n\n### Transizioni, animazioni e interazioni\nGli [[effetto-di-transizione|effetti di transizione]] riguardano il passaggio tra due diapositive consecutive e si impostano con la voce Cambio diapositiva. Il pannello regola effetti come la velocità e la modalità di avanzamento: la diapositiva successiva compare al clic del mouse oppure automaticamente dopo un numero intero di secondi. La [[effetto-di-transizione|transizione]] si applica tra la diapositiva selezionata e quella precedente.\n\nL'[[animazione-personalizzata|animazione personalizzata]] si applica a un oggetto selezionato dentro la diapositiva: gli si possono dare uno o più effetti di entrata (per esempio da destra), di uscita (per esempio in dissolvenza) o di enfasi, oppure percorsi di movimento come una rotazione. Per l'[[interazione-tra-diapositive|interazione]] si traccia un rettangolo con la barra di disegno, si fa doppio clic per scriverci dentro e si attiva il comando di [[interazione-tra-diapositive|interazione]], scegliendo il salto alla diapositiva voluta; si possono anche collegare documenti esterni, avviare musica o far eseguire programmi.\n\n| Funzione | Su che cosa agisce | Risultato |\n|---|---|---|\n| Transizione | il passaggio tra due diapositive | effetto di cambio, velocità e avanzamento |\n| Animazione personalizzata | un oggetto di una diapositiva | entrata, uscita, enfasi o percorso |\n| Interazione | un pulsante in una diapositiva | salto a un'altra diapositiva, a un file o a un'azione |\n\n### In che ordine si lavora\nIl flusso tipico è questo: si sceglie se partire da un modello o da una presentazione vuota; si imposta la pagina master per l'aspetto generale; si aggiungono le diapositive e si sceglie il layout di ciascuna; si inseriscono testi e immagini; infine si regolano transizioni, animazioni e interazioni. Impostare prima il master evita di dover correggere a mano ogni diapositiva.",
+      "puntiChiave": [
+        "Le interruzioni di riga, colonna e pagina si inseriscono da Inserisci, Interruzione manuale; quella di riga non crea un nuovo paragrafo.",
+        "La didascalia ha parte fissa (tabella o illustrazione), numero progressivo e testo descrittivo; il modello di documento serve da base per altri documenti.",
+        "Impress è il modulo di OpenOffice per le presentazioni: alternativa gratuita a Microsoft PowerPoint.",
+        "Le visualizzazioni sono normale, struttura (solo testi) e ordinamento (cambia la sequenza delle diapositive).",
+        "Una diapositiva si aggiunge dal menu Inserisci, voce Nuova diapositiva, o con il tasto destro nel riquadro delle diapositive.",
+        "La pagina master è lo sfondo comune a tutte le diapositive; il layout è la disposizione degli elementi nella singola diapositiva.",
+        "La transizione agisce tra diapositive, con avanzamento al clic o automatico dopo alcuni secondi; l'animazione agisce sugli oggetti.",
+        "L'interazione inserisce un pulsante che porta a un'altra diapositiva, a un documento esterno o a un'azione."
+      ],
+      "memoria": [
+        {
+          "voce": "Nuova diapositiva",
+          "dettaglio": "menu Inserisci, oppure tasto destro nel riquadro"
+        },
+        {
+          "voce": "Pagina master",
+          "dettaglio": "sfondo comune a tutte le diapositive"
+        },
+        {
+          "voce": "Layout",
+          "dettaglio": "disposizione degli elementi nella diapositiva"
+        },
+        {
+          "voce": "Transizione",
+          "dettaglio": "tra diapositive; clic o automatica dopo secondi"
+        },
+        {
+          "voce": "Animazione",
+          "dettaglio": "sugli oggetti: entrata, uscita, enfasi, percorsi"
+        },
+        {
+          "voce": "Interruzione di riga",
+          "dettaglio": "a capo senza nuovo paragrafo"
+        },
+        {
+          "voce": "Impress",
+          "dettaglio": "alternativa libera a PowerPoint"
+        }
+      ],
+      "concetti": [
+        "modello-di-documento",
+        "interruzioni-di-riga-colonna-pagina",
+        "presentazione-multimediale",
+        "diapositiva",
+        "pagina-master",
+        "layout-della-diapositiva",
+        "effetto-di-transizione",
+        "animazione-personalizzata",
+        "interazione-tra-diapositive"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "suite-openoffice",
+      "nome": "OpenOffice (suite per l'ufficio)",
+      "tipo": "opera",
+      "alias": [
+        "Apache OpenOffice",
+        "LibreOffice",
+        "suite per l'ufficio"
+      ],
+      "breve": "Suite di programmi per l'ufficio, libera e gratuita, con videoscrittura, presentazioni, foglio di calcolo, grafica e database.",
+      "definizione": "Suite di programmi per l'ufficio rilasciata con licenza di software libero e gratuita, che comprende un programma per l'elaborazione dei testi (Writer), uno per le presentazioni multimediali (Impress), un foglio di calcolo (Calc), un editor grafico e uno strumento per i database. Dal progetto originario, OpenOffice.org, è derivata nel 2010 LibreOffice, la suite libera oggi più diffusa, con gli stessi moduli; dal 2011 il progetto originario prosegue come Apache OpenOffice, sotto la Apache Software Foundation. Si distingue da Microsoft Office, suite proprietaria, ma le operazioni di editing e formattazione descritte per Writer e Impress valgono anche per Word e PowerPoint.",
+      "pagine": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "wysiwyg",
+      "nome": "WYSIWYG",
+      "tipo": "concetto",
+      "alias": [
+        "what you see is what you get",
+        "editor WYSIWYG"
+      ],
+      "breve": "Modalità di editing in cui lo schermo mostra fedelmente ciò che verrà stampato.",
+      "definizione": "Sigla di *what you see is what you get*, cioè «ciò che vedi è ciò che ottieni»: un editor è WYSIWYG quando mostra sullo schermo, in modo fedele, il documento così come sarà stampato, con font, margini, immagini e impaginazione. Writer è un editor WYSIWYG, come Word. Si contrappone agli editor in cui si scrive il testo con comandi di codice, e il risultato si vede solo dopo l'elaborazione. Per questo il layout di stampa di Writer coincide con ciò che apparirà su carta, mentre il layout web mostra il documento come una pagina web, senza divisione in pagine.",
+      "pagine": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "paragrafo-elaborazione-testi",
+      "nome": "Paragrafo (elaborazione dei testi)",
+      "tipo": "concetto",
+      "alias": [
+        "paragrafo",
+        "elementi del documento"
+      ],
+      "breve": "Porzione di testo compresa fra due caratteri di invio a capo, unità a cui si applicano allineamento e interlinea.",
+      "definizione": "Nell'elaborazione dei testi, il paragrafo è la porzione di testo compresa fra due caratteri di invio a capo, cioè prodotto ogni volta che si preme Invio; il carattere è non stampabile, cioè è presente ma non appare in stampa. È uno degli elementi fondamentali di un documento, insieme al documento stesso, alla frase, alla riga (che occupa tutta la larghezza del foglio), alla parola e al carattere. Il paragrafo è l'unità su cui operano la formattazione di paragrafo (allineamento, rientri, interlinea) e lo stile di paragrafo. Non coincide con la frase né con la riga.",
+      "pagine": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "operazioni-di-editing",
+      "nome": "Operazioni di editing (copia, taglia, incolla)",
+      "tipo": "concetto",
+      "alias": [
+        "editing",
+        "copia",
+        "taglia",
+        "incolla",
+        "incolla speciale"
+      ],
+      "breve": "Operazioni con cui si selezionano, si spostano e si cancellano parti di testo, tra cui copia, taglia e incolla.",
+      "definizione": "Operazioni con cui si seleziona, si sposta e si cancella il testo di un documento. Rientrano nell'editing la selezione (doppio clic per la parola, triplo per la frase, quadruplo per il paragrafo, MAIUSC per i blocchi lunghi, CTRL per parole non vicine, ALT per le colonne), la copia, che duplica una parte del testo, il taglio, che la sposta cancellandola dalla posizione originale, e l'incolla, che la inserisce nel punto scelto. L'incolla speciale trasferisce il testo senza la formattazione originale. Si distinguono dalla formattazione, che riguarda l'aspetto del testo e non il suo contenuto o la sua posizione.",
+      "pagine": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "livelli-di-formattazione",
+      "nome": "Formattazione di carattere, paragrafo e pagina",
+      "tipo": "concetto",
+      "alias": [
+        "formattazione",
+        "formato pagina",
+        "giustificazione",
+        "interlinea"
+      ],
+      "breve": "I tre livelli con cui si cambia l'aspetto del testo: carattere, paragrafo e pagina.",
+      "definizione": "Insieme delle scelte con cui si dà un aspetto al testo, su tre livelli. La formattazione di carattere riguarda font, dimensioni e stile (normale, grassetto, corsivo); quella di paragrafo riguarda allineamento (a sinistra, a destra, giustificato, cioè allineato a entrambi i margini), margini, rientri e interlinea (singola, doppia, intermedia, da Formato, Paragrafo); quella di pagina riguarda il formato del foglio, l'orientamento, i margini, l'intestazione e il piè di pagina (da Formato, Pagina). L'errore tipico è attribuire all'impostazione della pagina ciò che è del paragrafo, come l'allineamento.",
+      "pagine": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "stile-di-formattazione",
+      "nome": "Stile di formattazione",
+      "tipo": "concetto",
+      "alias": [
+        "stile",
+        "stile di paragrafo",
+        "stile di carattere",
+        "stile di pagina"
+      ],
+      "breve": "Insieme di caratteristiche di formattazione, con un nome, applicabile in un solo comando a parti del documento.",
+      "definizione": "Raccolta di caratteristiche di formattazione, con un nome, da applicare a una parte del documento per modificarne l'aspetto in un solo passaggio. Gli stili sono di carattere (font, colore, aspetto), di paragrafo (allineamento, interlinea, rientri) e di pagina (tipo di foglio): lo stile di paragrafo è quindi una collezione di formattazioni di carattere e di paragrafo. Per crearne uno occorre assegnargli un nome, scegliere lo stile di paragrafo di partenza, indicare se è nuovo o derivato e scegliere la categoria. Il vantaggio è la coerenza: se si modifica lo stile, cambiano insieme tutte le parti che lo usano, e si distingue dalla formattazione manuale, applicata a una parte alla volta.",
+      "pagine": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "interruzioni-di-riga-colonna-pagina",
+      "nome": "Interruzioni di riga, di colonna e di pagina",
+      "tipo": "concetto",
+      "alias": [
+        "interruzione manuale",
+        "interruzione di pagina"
+      ],
+      "breve": "Comandi, da Inserisci, Interruzione manuale, che spostano il testo a una nuova riga, colonna o pagina.",
+      "definizione": "Comandi che si inseriscono dal menu Inserisci con Interruzione manuale per spostare il testo dal punto in cui è collocato il cursore. L'interruzione di riga forza l'a capo senza creare un nuovo paragrafo; quella di colonna porta il testo seguente nella colonna successiva; quella di pagina lo porta all'inizio della pagina successiva. Appartengono ai caratteri di controllo, cioè non stampabili. Si distinguono dall'invio a capo ottenuto con il tasto Invio, che crea un nuovo paragrafo, mentre l'interruzione di riga va a capo restando nello stesso paragrafo.",
+      "pagine": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "modello-di-documento",
+      "nome": "Modello di documento",
+      "tipo": "concetto",
+      "alias": [
+        "modello",
+        "template",
+        "didascalia"
+      ],
+      "breve": "File di riferimento con intestazioni e stili da riutilizzare come base per altri documenti simili.",
+      "definizione": "File di riferimento che contiene tutti gli elementi di formattazione necessari al proprio lavoro, come intestazioni e stili di pagina e di paragrafo, e che si usa come base per realizzare altri documenti dall'aspetto simile. Chi lo adotta evita di impostare ogni volta gli stessi parametri e ottiene uniformità. Tra gli elementi inseribili nei documenti vi sono le didascalie, etichette numerate associate a figure, disegni e tabelle, composte da una categoria fissa (tabella o illustrazione), da un numero progressivo e da un testo descrittivo. Il modello è un punto di partenza, mentre lo stile è l'insieme di caratteristiche applicate dentro un documento.",
+      "pagine": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "presentazione-multimediale",
+      "nome": "Presentazione multimediale (Impress)",
+      "tipo": "concetto",
+      "alias": [
+        "Impress",
+        "presentazione",
+        "slide show"
+      ],
+      "breve": "Insieme di diapositive con testi, immagini e oggetti; in OpenOffice si realizza con Impress.",
+      "definizione": "Insieme di diapositive composte da testi, immagini e oggetti, che si mostrano in sequenza a un pubblico. In OpenOffice il modulo per realizzarle è Impress, alternativa gratuita a Microsoft PowerPoint. L'interfaccia comprende un'area di lavoro centrale, un riquadro delle diapositive a sinistra, un pannello delle attività a destra, una barra di disegno e i pulsanti di vista. Può nascere da un modello predefinito o da una presentazione vuota, in cui ogni elemento grafico è gestito a mano. Si distingue dal documento di videoscrittura perché si compone di pagine autonome (le diapositive) pensate per la proiezione e dotate di transizioni e animazioni.",
+      "pagine": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "diapositiva",
+      "nome": "Diapositiva",
+      "tipo": "concetto",
+      "alias": [
+        "slide",
+        "pagina di presentazione"
+      ],
+      "breve": "Unità elementare di una presentazione, semplice o complessa, con testi, immagini e oggetti.",
+      "definizione": "Unità elementare di una presentazione, detta anche pagina o *slide*, semplice o complessa, costituita da testi, immagini e oggetti. Si può osservare in più modalità dal menu Visualizza: normale (elenco a sinistra e diapositiva corrente al centro), struttura (si modificano solo i contenuti testuali) e ordinamento (utile a cambiare la sequenza). Per aggiungerne una si usa la voce Nuova diapositiva, dal menu Inserisci oppure con il tasto destro del mouse nel riquadro delle diapositive. Si distingue dalla pagina del documento di Writer perché è pensata per essere proiettata e può avere propri effetti di transizione e animazioni.",
+      "pagine": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "pagina-master",
+      "nome": "Pagina master",
+      "tipo": "concetto",
+      "alias": [
+        "master",
+        "sfondo comune"
+      ],
+      "breve": "Sfondo comune alle diapositive, con immagine grafica e testo di formato prestabilito, applicabile con un clic.",
+      "definizione": "Sfondo comune alle diapositive di una presentazione, costituito da un'immagine grafica e da un testo con caratteristiche di formato (font, dimensioni). Ogni master si applica con un clic all'intero insieme di diapositive, oppure soltanto a un ristretto numero di diapositive già selezionate. Permette di dare unità di aspetto alla presentazione senza modificare le singole pagine, e per questo si cambia in un solo punto per ottenere l'effetto su tutte. Si distingue dal layout, che riguarda invece la disposizione di testi e oggetti dentro la singola diapositiva, e dal modello, che raccoglie più master e impostazioni.",
+      "pagine": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "layout-della-diapositiva",
+      "nome": "Layout della diapositiva",
+      "tipo": "concetto",
+      "alias": [
+        "layout",
+        "struttura della diapositiva"
+      ],
+      "breve": "Disposizione degli elementi testuali o grafici dentro la diapositiva.",
+      "definizione": "Particolare disposizione degli elementi testuali o grafici all'interno della diapositiva: titolo, testo, immagini, tabelle e altri oggetti. Si sceglie dal pannello delle attività, che per i contenuti grafici offre una barra con quattro pulsanti per altrettanti oggetti. Si distingue dalla pagina master perché riguarda la singola diapositiva e non lo sfondo comune a tutte: il master determina l'aspetto generale, il layout organizza ciò che si scrive e si inserisce in quella pagina. Cambiare il layout non cambia lo sfondo, e cambiare il master non sposta gli elementi della diapositiva.",
+      "pagine": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "effetto-di-transizione",
+      "nome": "Effetto di transizione",
+      "tipo": "concetto",
+      "alias": [
+        "transizione",
+        "cambio diapositiva"
+      ],
+      "breve": "Effetto che si applica nel passaggio da una diapositiva alla successiva, con velocità e modalità di avanzamento.",
+      "definizione": "Effetto che si applica nel passaggio da una diapositiva all'altra, tra quella selezionata e quella precedente, attivando la voce Cambio diapositiva. Il relativo pannello raccoglie gli strumenti per regolare effetti come la velocità della transizione e la modalità di avanzamento: la diapositiva successiva compare al clic del mouse oppure automaticamente dopo un numero di secondi. Si distingue dall'animazione personalizzata, che agisce sugli oggetti all'interno di una singola diapositiva: la transizione riguarda sempre il passaggio tra due diapositive.",
+      "pagine": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "animazione-personalizzata",
+      "nome": "Animazione personalizzata",
+      "tipo": "concetto",
+      "alias": [
+        "animazione"
+      ],
+      "breve": "Effetti di entrata, uscita, enfasi o percorso applicati a un oggetto selezionato in una diapositiva.",
+      "definizione": "Funzione che permette, una volta selezionato un oggetto, di attivare su di esso uno o più effetti: di entrata (per esempio da destra), di uscita (per esempio in dissolvenza), di enfasi o percorsi di movimento, come una rotazione. Si gestisce dal pannello delle attività, alla voce Animazione personalizzata. Si distingue dall'effetto di transizione perché agisce sugli oggetti di una singola diapositiva e non sul passaggio da una diapositiva alla successiva, e dall'interazione, che non anima ma collega. Serve a guidare l'attenzione del pubblico e a far comparire gli elementi nell'ordine voluto.",
+      "pagine": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "interazione-tra-diapositive",
+      "nome": "Interazione tra diapositive",
+      "tipo": "concetto",
+      "alias": [
+        "interazione",
+        "pulsante di collegamento"
+      ],
+      "breve": "Funzione che crea in una diapositiva un pulsante che porta a un'altra diapositiva, a un documento esterno o a un'azione.",
+      "definizione": "Funzione con cui si inserisce in una diapositiva un pulsante che rimanda a un'altra: si traccia un rettangolo con la barra di disegno, si fa doppio clic per scrivervi un testo e si attiva il comando di interazione, che consente il salto alla diapositiva desiderata. Permette anche di collegare alla diapositiva corrente documenti esterni, di avviare musica o di far eseguire azioni e programmi. Si distingue dall'animazione e dalla transizione perché non ha effetti visivi di movimento ma crea un collegamento con cui chi presenta decide dove andare e rende la presentazione non soltanto lineare.",
+      "pagine": [
+        6,
+        6
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "suite-openoffice",
+      "a": "presentazione-multimediale",
+      "tipo": "crea",
+      "etichetta": "comprende il modulo per la"
+    },
+    {
+      "da": "suite-openoffice",
+      "a": "wysiwyg",
+      "tipo": "esempio-di",
+      "etichetta": "ha un editor"
+    },
+    {
+      "da": "paragrafo-elaborazione-testi",
+      "a": "livelli-di-formattazione",
+      "tipo": "parte-di",
+      "etichetta": "è l'unità di formattazione di"
+    },
+    {
+      "da": "operazioni-di-editing",
+      "a": "livelli-di-formattazione",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "stile-di-formattazione",
+      "a": "livelli-di-formattazione",
+      "tipo": "esempio-di",
+      "etichetta": "è un insieme salvato di"
+    },
+    {
+      "da": "stile-di-formattazione",
+      "a": "paragrafo-elaborazione-testi",
+      "tipo": "influenza",
+      "etichetta": "si applica al"
+    },
+    {
+      "da": "interruzioni-di-riga-colonna-pagina",
+      "a": "paragrafo-elaborazione-testi",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'a capo del"
+    },
+    {
+      "da": "modello-di-documento",
+      "a": "stile-di-formattazione",
+      "tipo": "parte-di",
+      "etichetta": "raccoglie gli"
+    },
+    {
+      "da": "wysiwyg",
+      "a": "presentazione-multimediale",
+      "tipo": "influenza",
+      "etichetta": "mostra già com'è la"
+    },
+    {
+      "da": "operazioni-di-editing",
+      "a": "paragrafo-elaborazione-testi",
+      "tipo": "influenza",
+      "etichetta": "opera sul"
+    },
+    {
+      "da": "livelli-di-formattazione",
+      "a": "wysiwyg",
+      "tipo": "influenza",
+      "etichetta": "si vede subito nell'editor"
+    },
+    {
+      "da": "interruzioni-di-riga-colonna-pagina",
+      "a": "modello-di-documento",
+      "tipo": "collegato",
+      "etichetta": "si inserisce anche nel"
+    },
+    {
+      "da": "suite-openoffice",
+      "a": "stile-di-formattazione",
+      "tipo": "esempio-di",
+      "etichetta": "offre gli"
+    },
+    {
+      "da": "diapositiva",
+      "a": "presentazione-multimediale",
+      "tipo": "parte-di",
+      "etichetta": "è l'unità elementare della"
+    },
+    {
+      "da": "pagina-master",
+      "a": "diapositiva",
+      "tipo": "influenza",
+      "etichetta": "dà lo sfondo a ogni"
+    },
+    {
+      "da": "layout-della-diapositiva",
+      "a": "diapositiva",
+      "tipo": "influenza",
+      "etichetta": "dispone gli elementi della"
+    },
+    {
+      "da": "pagina-master",
+      "a": "layout-della-diapositiva",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "effetto-di-transizione",
+      "a": "diapositiva",
+      "tipo": "influenza",
+      "etichetta": "scandisce il passaggio tra le"
+    },
+    {
+      "da": "animazione-personalizzata",
+      "a": "diapositiva",
+      "tipo": "influenza",
+      "etichetta": "anima gli oggetti della"
+    },
+    {
+      "da": "effetto-di-transizione",
+      "a": "animazione-personalizzata",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "interazione-tra-diapositive",
+      "a": "diapositiva",
+      "tipo": "influenza",
+      "etichetta": "collega una diapositiva a un'altra"
+    },
+    {
+      "da": "interazione-tra-diapositive",
+      "a": "animazione-personalizzata",
+      "tipo": "contrasta",
+      "etichetta": "non anima, a differenza dell'"
+    },
+    {
+      "da": "modello-di-documento",
+      "a": "presentazione-multimediale",
+      "tipo": "influenza",
+      "etichetta": "si usa anche come base di una"
+    },
+    {
+      "da": "pagina-master",
+      "a": "presentazione-multimediale",
+      "tipo": "parte-di",
+      "etichetta": "dà l'aspetto comune alla"
+    },
+    {
+      "da": "layout-della-diapositiva",
+      "a": "presentazione-multimediale",
+      "tipo": "parte-di",
+      "etichetta": "organizza le pagine della"
+    },
+    {
+      "da": "effetto-di-transizione",
+      "a": "presentazione-multimediale",
+      "tipo": "parte-di",
+      "etichetta": "scandisce il passaggio nella"
+    },
+    {
+      "da": "interazione-tra-diapositive",
+      "a": "presentazione-multimediale",
+      "tipo": "parte-di",
+      "etichetta": "rende non lineare la"
+    },
+    {
+      "da": "animazione-personalizzata",
+      "a": "presentazione-multimediale",
+      "tipo": "parte-di",
+      "etichetta": "arricchisce la"
+    },
+    {
+      "da": "modello-di-documento",
+      "a": "paragrafo-elaborazione-testi",
+      "tipo": "collegato",
+      "etichetta": "fissa gli stili del"
+    },
+    {
+      "da": "operazioni-di-editing",
+      "a": "stile-di-formattazione",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dallo"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-libreoffice",
+      "anno": 2010,
+      "data": "settembre 2010",
+      "titolo": "Nascita di LibreOffice",
+      "descrizione": "Nel 2010 la comunità di sviluppo di OpenOffice.org dà vita a The Document Foundation e a LibreOffice, una suite libera con gli stessi moduli (Writer, Impress, Calc). Oggi LibreOffice è la suite libera più diffusa, e quanto si studia su Writer e Impress vale anche per essa e per Microsoft Word e PowerPoint, con differenze solo nei nomi dei menu.",
+      "tipo": "altro",
+      "pagine": [
+        5,
+        6
+      ],
+      "concetti": [
+        "suite-openoffice"
+      ]
+    },
+    {
+      "id": "ev-apache-openoffice",
+      "anno": 2011,
+      "data": "giugno 2011",
+      "titolo": "OpenOffice passa alla Apache Software Foundation",
+      "descrizione": "Nel 2011 Oracle, che aveva ereditato OpenOffice.org, ne annuncia la donazione alla Apache Software Foundation: il progetto prosegue come Apache OpenOffice, sempre libero e gratuito. Chi usa oggi il programma incontra quindi due nomi, OpenOffice e LibreOffice, per suite che condividono la stessa origine e funzioni molto simili.",
+      "tipo": "altro",
+      "pagine": [
+        5,
+        6
+      ],
+      "concetti": [
+        "suite-openoffice"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u02-q001",
+      "lezione": "u02-l1",
+      "livello": "base",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "suite-openoffice",
+        "wysiwyg"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è OpenOffice e che cosa significa che Writer è un editor WYSIWYG?",
+      "risposta": "OpenOffice è una suite di programmi per l'ufficio rilasciata con licenza di software libero e gratuita: comprende videoscrittura (Writer), presentazioni (Impress), foglio di calcolo, grafica e database. Dal 2010 ne deriva LibreOffice, oggi la più diffusa, e dal 2011 il progetto originario continua come Apache OpenOffice. WYSIWYG significa «ciò che vedi è ciò che ottieni»: l'editor mostra sullo schermo, in modo fedele, il documento come sarà stampato, con margini, font e impaginazione."
+    },
+    {
+      "id": "u02-q002",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "stile-di-formattazione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è uno stile di formattazione e quali tipi di stile esistono in un programma di videoscrittura?",
+      "risposta": "Lo stile è un insieme di caratteristiche di formattazione, con un nome, che si applica a una parte del documento per modificarne l'aspetto con un solo comando. Gli stili sono di carattere (font, colore, aspetto), di paragrafo (allineamento, interlinea, rientri) e di pagina (tipo di foglio); quello di paragrafo è una collezione di formattazioni di carattere e di paragrafo. Per crearne uno si dà un nome, si sceglie lo stile di partenza, si indica se è nuovo o derivato e la categoria. Cambiando lo stile cambiano tutte le parti che lo usano."
+    },
+    {
+      "id": "u02-q003",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "paragrafo-elaborazione-testi"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono gli elementi fondamentali di un documento di videoscrittura e che cos'è un paragrafo?",
+      "risposta": "Gli elementi sono il documento (uno o più file), il paragrafo, la frase, la riga, la parola e il carattere, definito da tipo di font e dimensione. Il paragrafo è la porzione di testo compresa fra due caratteri di invio a capo: ogni volta che si preme Invio si produce un a capo, a cui è associato un carattere invisibile e non stampabile. Su di esso operano allineamento, rientri e interlinea."
+    },
+    {
+      "id": "u02-q004",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "operazioni-di-editing"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono le operazioni di editing e come si selezionano una parola, una frase, un paragrafo e una colonna di testo in Writer?",
+      "risposta": "L'editing comprende le operazioni con cui si seleziona, si sposta e si cancella il testo. In Writer una parola si seleziona con il doppio clic sinistro, una frase con il triplo clic, un paragrafo con il quadruplo clic su una sua parola e una colonna di testo trascinando il mouse con ALT premuto; per porzioni lunghe si usa MAIUSC e per parole non vicine CTRL. Copia, taglia e incolla sono le altre operazioni tipiche di editing."
+    },
+    {
+      "id": "u02-q005",
+      "lezione": "u02-l1",
+      "livello": "avanzato",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "livelli-di-formattazione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono i tre livelli di formattazione di un testo e quali caratteristiche appartengono a ciascuno?",
+      "risposta": "La formattazione ha tre livelli. Quella di carattere riguarda font, dimensioni e stile (normale, grassetto, corsivo). Quella di paragrafo riguarda l'allineamento, i margini, i rientri e l'interlinea (singola, doppia, intermedia). Quella di pagina riguarda l'intero documento: formato del foglio, orientamento, margini, intestazione e piè di pagina. L'errore frequente è attribuire alla pagina ciò che è del paragrafo, come l'allineamento."
+    },
+    {
+      "id": "u02-q006",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "livelli-di-formattazione"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Per impostare un'interlinea doppia in un documento di videoscrittura, a quale voce del menu occorre accedere?",
+      "opzioni": [
+        "Formato, voce Paragrafo",
+        "Inserisci, voce Interruzione manuale",
+        "File, voce Anteprima di stampa",
+        "Formato, voce Pagina"
+      ],
+      "corretta": 0,
+      "spiegazione": "L'interlinea è una caratteristica del paragrafo e si imposta dal menu Formato, voce Paragrafo. Inserisci, Interruzione manuale serve per le interruzioni; l'anteprima di stampa non cambia la formattazione; la voce Pagina agisce su foglio, margini e intestazioni, non sul testo del paragrafo."
+    },
+    {
+      "id": "u02-q007",
+      "lezione": "u02-l1",
+      "livello": "base",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "paragrafo-elaborazione-testi"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "In un programma di elaborazione testi, che cos'è un paragrafo?",
+      "opzioni": [
+        "Una porzione di testo delimitata da caratteri di invio a capo",
+        "La parte di testo che occupa tutta la larghezza del foglio",
+        "L'insieme di parole racchiuse tra due segni di punteggiatura",
+        "Il testo compreso fra due interruzioni di pagina inserite a mano"
+      ],
+      "corretta": 0,
+      "spiegazione": "Il paragrafo è la porzione di testo compresa fra due caratteri di invio a capo, non stampabili. La riga è la parte di testo che occupa la larghezza del foglio; il paragrafo non è delimitato da punteggiatura né dalle interruzioni di pagina, che sono altri comandi."
+    },
+    {
+      "id": "u02-q008",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "livelli-di-formattazione"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cosa è possibile cambiare con il comando Formato pagina di un programma di videoscrittura?",
+      "opzioni": [
+        "Il tipo di allineamento sinistro, destro o giustificato del testo nel paragrafo",
+        "Il formato del foglio, l'orientamento, i margini e l'intestazione",
+        "Il tipo di font, la dimensione e lo stile dei caratteri",
+        "L'interlinea singola, doppia o intermedia dei paragrafi"
+      ],
+      "corretta": 1,
+      "spiegazione": "La formattazione di pagina riguarda foglio, orientamento, margini, intestazione e piè di pagina. L'allineamento e l'interlinea sono formattazione di paragrafo, mentre font, dimensione e stile sono formattazione di carattere: sono i tre errori da evitare."
+    },
+    {
+      "id": "u02-q009",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "stile-di-formattazione"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "In un programma di videoscrittura, che cos'è uno stile di formattazione di paragrafo?",
+      "opzioni": [
+        "Un solo font applicato alle parole selezionate",
+        "Una collezione di formattazioni di carattere e di paragrafo",
+        "Un elenco dei margini e dell'orientamento della pagina del documento",
+        "Un file con tutte le intestazioni del documento"
+      ],
+      "corretta": 1,
+      "spiegazione": "Lo stile di paragrafo raccoglie formattazioni di carattere e di paragrafo (allineamento, interlinea, rientri) sotto un nome e le applica in un solo comando. Un solo font è formattazione manuale; margini e orientamento sono di pagina; il file con le intestazioni descrive piuttosto un modello di documento."
+    },
+    {
+      "id": "u02-q010",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "livelli-di-formattazione"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "In un documento di videoscrittura, a quale elemento appartiene la riga di intestazione?",
+      "opzioni": [
+        "Alla formattazione dei singoli caratteri",
+        "Alla formattazione dei singoli paragrafi",
+        "Alla struttura della pagina",
+        "Al comando di incolla speciale"
+      ],
+      "corretta": 2,
+      "spiegazione": "La riga di intestazione è l'area del margine superiore della pagina, dove si può inserire anche un'immagine: è una caratteristica della pagina, come i margini e il piè di pagina. Non dipende da formattazione di carattere o di paragrafo e non ha a che fare con l'incolla speciale."
+    },
+    {
+      "id": "u02-q011",
+      "lezione": "u02-l1",
+      "livello": "base",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "operazioni-di-editing"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Dato un documento di testo, l'operazione di copia e incolla di una parte di testo è un'operazione di editing e non di formattazione.",
+      "vero": true,
+      "spiegazione": "È vero: copiare, tagliare e incollare spostano o duplicano il testo senza cambiarne l'aspetto, e sono quindi operazioni di editing. La formattazione, invece, modifica font, allineamento, margini e altre caratteristiche di aspetto."
+    },
+    {
+      "id": "u02-q012",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "operazioni-di-editing"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "In un programma di elaborazione testi, con la copia e incolla si sposta il testo cancellandolo dall'origine, con il taglia e incolla lo si duplica.",
+      "vero": false,
+      "spiegazione": "È falso: le funzioni sono scambiate. Con copia e incolla si duplica il testo, che resta anche nella posizione originale; con taglia e incolla lo si sposta, perché il taglio lo cancella dalla posizione di partenza."
+    },
+    {
+      "id": "u02-q013",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "operazioni-di-editing"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "L'incolla speciale di un programma di videoscrittura trasferisce il testo copiato ma non la formattazione che aveva nel documento di origine.",
+      "vero": true,
+      "spiegazione": "È vero: l'incolla speciale permette di incollare una parte di testo senza la formattazione originale, ed è utile quando si copia da un'altra fonte e non si vogliono portare font e colori."
+    },
+    {
+      "id": "u02-q014",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "livelli-di-formattazione"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La giustificazione è un tipo di allineamento del paragrafo ai soli margini superiore e inferiore, mentre il testo resta libero sul lato destro.",
+      "vero": false,
+      "spiegazione": "È falso: la giustificazione è l'allineamento del paragrafo a entrambi i margini, destro e sinistro, in modo che le righe abbiano la stessa larghezza. È una formattazione di paragrafo, come l'interlinea."
+    },
+    {
+      "id": "u02-q015",
+      "lezione": "u02-l1",
+      "livello": "base",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "wysiwyg"
+      ],
+      "tipo": "completa",
+      "testo": "Un editor {{WYSIWYG}} come Writer mostra sullo schermo il documento fedelmente come verrà stampato, con margini, font e impaginazione.",
+      "spiegazione": "WYSIWYG è l'acronimo di *what you see is what you get*: la visualizzazione coincide con il risultato su carta, a differenza dei programmi in cui il testo si scrive con comandi e il risultato si vede dopo."
+    },
+    {
+      "id": "u02-q016",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "operazioni-di-editing",
+        "livelli-di-formattazione",
+        "paragrafo-elaborazione-testi",
+        "stile-di-formattazione"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi come lavora un programma di videoscrittura come Writer: gli elementi del documento, le operazioni di editing, i livelli di formattazione e gli stili.",
+      "traccia": "Writer, il modulo di videoscrittura di OpenOffice (oggi anche di LibreOffice), è un editor WYSIWYG, che mostra sullo schermo il documento come sarà stampato. La pagina ha area di lavoro, margini, riga di intestazione e piè di pagina; il documento si scompone in paragrafi, frasi, righe, parole e caratteri, e il paragrafo è il testo compreso fra due invii a capo.\n\nLe operazioni di editing riguardano selezione, copia, taglia e incolla: con il doppio clic si seleziona una parola, con il triplo una frase, con il quadruplo un paragrafo; con MAIUSC si selezionano porzioni lunghe, con CTRL parole non vicine, con ALT colonne di testo. La copia duplica, il taglio sposta, l'incolla speciale toglie la formattazione originale.\n\nLa formattazione ha tre livelli: carattere (font, dimensioni, stile), paragrafo (allineamento, giustificazione, interlinea, rientri) e pagina (foglio, orientamento, margini, intestazione e piè di pagina). Lo stile raccoglie queste scelte sotto un nome e le applica in un solo comando; quello di paragrafo riunisce formattazioni di carattere e di paragrafo, e per l'interlinea si usa il menu Formato, voce Paragrafo.",
+      "punti": [
+        {
+          "testo": "Writer è un editor WYSIWYG che mostra il testo come sarà stampato",
+          "chiavi": [
+            "wysiwyg",
+            "stampat"
+          ]
+        },
+        {
+          "testo": "Il paragrafo è il testo compreso fra due caratteri di invio a capo",
+          "chiavi": [
+            "paragrafo",
+            "invio"
+          ]
+        },
+        {
+          "testo": "La copia duplica, il taglio sposta e l'incolla speciale toglie la formattazione",
+          "chiavi": [
+            "copia",
+            "taglio",
+            "spostare",
+            "formattazione"
+          ]
+        },
+        {
+          "testo": "La formattazione ha tre livelli: carattere, paragrafo e pagina",
+          "chiavi": [
+            "carattere",
+            "paragrafo",
+            "pagina"
+          ]
+        },
+        {
+          "testo": "Lo stile di paragrafo raccoglie formattazioni di carattere e di paragrafo",
+          "chiavi": [
+            "stile",
+            "raccoglie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u02-q017",
+      "lezione": "u02-l1",
+      "livello": "base",
+      "pagine": [
+        5,
+        5
+      ],
+      "concetti": [
+        "livelli-di-formattazione",
+        "operazioni-di-editing"
+      ],
+      "tipo": "abbina",
+      "consegna": "In un programma di videoscrittura, abbina ogni operazione o caratteristica alla categoria a cui appartiene.",
+      "coppie": [
+        [
+          "Copia e incolla",
+          "operazione di editing"
+        ],
+        [
+          "Allineamento e interlinea",
+          "formattazione di paragrafo"
+        ],
+        [
+          "Font e grassetto",
+          "formattazione di carattere"
+        ],
+        [
+          "Orientamento e margini",
+          "formattazione di pagina"
+        ]
+      ]
+    },
+    {
+      "id": "u02-q018",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "modello-di-documento"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è un modello di documento in un programma di videoscrittura e a che cosa serve la didascalia?",
+      "risposta": "Il modello di documento è un file di riferimento che contiene gli elementi di formattazione necessari al proprio lavoro, come intestazioni e stili di pagina e di paragrafo, e si usa come base per realizzare altri documenti dall'aspetto simile senza ripetere le impostazioni. La didascalia è un'etichetta numerata associata a figure, disegni e tabelle, utile per richiamarli nel testo: ha una categoria fissa (tabella o illustrazione), un numero progressivo e un testo descrittivo."
+    },
+    {
+      "id": "u02-q019",
+      "lezione": "u02-l2",
+      "livello": "base",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "presentazione-multimediale",
+        "diapositiva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è Impress e come è composta una presentazione multimediale?",
+      "risposta": "Impress è il modulo di OpenOffice per le presentazioni multimediali, alternativa gratuita a Microsoft PowerPoint. Una presentazione è un insieme di diapositive, dette anche pagine o slide, semplici o complesse, formate da testi, immagini e oggetti. Si può partire da un modello predefinito o da una presentazione vuota, nella quale ogni elemento grafico va gestito a mano. Le diapositive si osservano in più modalità dal menu Visualizza."
+    },
+    {
+      "id": "u02-q020",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "pagina-master",
+        "layout-della-diapositiva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra la pagina master e il layout in una presentazione di Impress?",
+      "risposta": "La pagina master è lo sfondo comune a tutte le diapositive: un'immagine grafica più un testo con formato e dimensioni stabiliti, applicabile con un clic all'intero insieme o a diapositive scelte. Il layout è la particolare disposizione degli elementi testuali o grafici all'interno di una singola diapositiva. Il master dà l'aspetto uniforme a tutta la presentazione; il layout organizza ciò che sta in ciascuna pagina."
+    },
+    {
+      "id": "u02-q021",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "effetto-di-transizione",
+        "animazione-personalizzata"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra un effetto di transizione e un'animazione personalizzata in una presentazione?",
+      "risposta": "L'effetto di transizione si applica al passaggio da una diapositiva all'altra, tra quella selezionata e la precedente, e si regola con velocità e modalità di avanzamento. L'animazione personalizzata si applica invece a un oggetto selezionato all'interno di una diapositiva, con effetti di entrata, di uscita, di enfasi o con percorsi di movimento come una rotazione. La prima riguarda il passaggio tra pagine, la seconda gli oggetti di una pagina."
+    },
+    {
+      "id": "u02-q022",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "interruzioni-di-riga-colonna-pagina"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In Writer, che cosa distingue l'interruzione di riga da quelle di colonna e di pagina, e da quale menu si inseriscono?",
+      "risposta": "Le interruzioni sono caratteri di controllo che spostano il testo e si inseriscono dal menu Inserisci, voce Interruzione manuale. L'interruzione di riga forza l'a capo dal punto in cui si trova il cursore, ma il testo resta nello stesso paragrafo, che conserva la sua formattazione. L'interruzione di colonna porta il testo che segue nella colonna successiva, quella di pagina lo porta all'inizio della pagina successiva: servono a impaginare senza inserire a mano righe vuote."
+    },
+    {
+      "id": "u02-q023",
+      "lezione": "u02-l2",
+      "livello": "base",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "diapositiva"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Per aggiungere una diapositiva in una presentazione, a quale voce del menu occorre accedere?",
+      "opzioni": [
+        "Il menu Visualizza, voce Struttura, per le diapositive",
+        "Il menu Inserisci, voce Nuova diapositiva",
+        "Il menu File, voce Anteprima di stampa del lavoro",
+        "Il menu Formato, voce Carattere del testo"
+      ],
+      "corretta": 1,
+      "spiegazione": "Una nuova diapositiva si aggiunge dal menu Inserisci con la voce Nuova diapositiva. Visualizza cambia soltanto la modalità di osservazione, File riguarda la stampa e il salvataggio, Formato riguarda l'aspetto del testo e non aggiunge pagine alla presentazione."
+    },
+    {
+      "id": "u02-q024",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "effetto-di-transizione"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "In una presentazione multimediale, che cos'è un effetto di transizione?",
+      "opzioni": [
+        "Un effetto tra diapositive, applicato tra quella selezionata e la precedente",
+        "Un effetto che anima un solo oggetto dentro la singola diapositiva selezionata",
+        "Un effetto che cambia lo sfondo comune di tutte le diapositive insieme",
+        "Un effetto che collega una diapositiva a un documento esterno al file"
+      ],
+      "corretta": 0,
+      "spiegazione": "La transizione si applica al passaggio da una diapositiva all'altra: agisce tra la diapositiva selezionata e quella che la precede. Animare un oggetto è invece l'animazione personalizzata; lo sfondo comune è la pagina master; il collegamento a un documento esterno è l'interazione."
+    },
+    {
+      "id": "u02-q025",
+      "lezione": "u02-l2",
+      "livello": "base",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "diapositiva"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "In una presentazione PowerPoint o Impress, quale modo permette di aggiungere una nuova diapositiva?",
+      "opzioni": [
+        "Cliccare due volte sulla barra del titolo della finestra del programma",
+        "Premere il tasto destro nel riquadro diapositive e scegliere Nuova diapositiva",
+        "Trascinare un'immagine sul bordo dell'area di lavoro della presentazione",
+        "Selezionare Pagina master dal pannello delle attività di destra"
+      ],
+      "corretta": 1,
+      "spiegazione": "Si può aggiungere una diapositiva con il tasto destro del mouse nel riquadro delle diapositive, scegliendo Nuova diapositiva, oppure dal menu Inserisci. Le altre azioni non creano nuove diapositive: la pagina master, per esempio, definisce lo sfondo comune."
+    },
+    {
+      "id": "u02-q026",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "effetto-di-transizione",
+        "diapositiva"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nelle presentazioni di Impress o PowerPoint il passaggio da una diapositiva alla successiva può avvenire al clic del mouse o in automatico dopo un certo numero di secondi.",
+      "vero": true,
+      "spiegazione": "È vero: nel pannello della transizione si regola la modalità di avanzamento, che può essere manuale, al clic, oppure automatica dopo un numero di secondi stabilito."
+    },
+    {
+      "id": "u02-q027",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "pagina-master"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La pagina master di una presentazione si applica solo a una diapositiva alla volta e non può essere estesa all'insieme delle diapositive.",
+      "vero": false,
+      "spiegazione": "È falso: il master è lo sfondo comune alle diapositive e si applica con un clic all'intero insieme. Si può anche applicare a un numero ristretto di diapositive già selezionate, ma non è limitato a una sola."
+    },
+    {
+      "id": "u02-q028",
+      "lezione": "u02-l2",
+      "livello": "base",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "interruzioni-di-riga-colonna-pagina"
+      ],
+      "tipo": "completa",
+      "testo": "L'interruzione di {{riga}} forza l'a capo del testo dal punto scelto, ma non crea un nuovo paragrafo; si inserisce da Inserisci, Interruzione manuale.",
+      "spiegazione": "Le interruzioni sono di riga, di colonna e di pagina. Soltanto quella di riga lascia il testo nello stesso paragrafo; la colonna porta il testo nella colonna successiva, la pagina all'inizio della pagina seguente."
+    },
+    {
+      "id": "u02-q029",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "presentazione-multimediale",
+        "pagina-master",
+        "effetto-di-transizione",
+        "animazione-personalizzata"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri come si realizza una presentazione con Impress: interfaccia, diapositive, master, layout, transizioni, animazioni e interazioni.",
+      "traccia": "Impress è il modulo di OpenOffice per le presentazioni multimediali, alternativa gratuita a PowerPoint: l'interfaccia ha un'area di lavoro centrale con la diapositiva corrente, un riquadro delle diapositive a sinistra, un pannello delle attività a destra e una barra di disegno. La presentazione è un insieme di diapositive, osservabili in vista normale, struttura od ordinamento; se ne aggiunge una dal menu Inserisci con Nuova diapositiva o con il tasto destro nel riquadro.\n\nLa pagina master dà lo sfondo comune e si applica con un clic a tutto l'insieme o a diapositive selezionate; il layout dispone gli elementi dentro la singola diapositiva.\n\nL'effetto di transizione agisce tra diapositive, con velocità e avanzamento al clic o automatico dopo alcuni secondi; l'animazione personalizzata agisce sugli oggetti (entrata, uscita, enfasi, percorsi); l'interazione crea pulsanti verso altre diapositive, documenti esterni, musica o programmi. Il flusso di lavoro tipico parte dal master, poi le diapositive e il layout, infine gli effetti.",
+      "punti": [
+        {
+          "testo": "Impress è il modulo di OpenOffice per le presentazioni, alternativa a PowerPoint",
+          "chiavi": [
+            "impress",
+            "presentazion",
+            "powerpoint"
+          ]
+        },
+        {
+          "testo": "Il master è lo sfondo comune, il layout la disposizione degli elementi della diapositiva",
+          "chiavi": [
+            "master",
+            "sfondo",
+            "layout"
+          ]
+        },
+        {
+          "testo": "La transizione agisce tra diapositive con avanzamento al clic o automatico dopo alcuni secondi",
+          "chiavi": [
+            "transizione",
+            "clic",
+            "second"
+          ]
+        },
+        {
+          "testo": "L'animazione agisce sugli oggetti con effetti di entrata, uscita, enfasi e percorsi",
+          "chiavi": [
+            "animazion",
+            "entrata",
+            "uscita"
+          ]
+        },
+        {
+          "testo": "L'interazione crea un pulsante che porta a un'altra diapositiva o a un documento",
+          "chiavi": [
+            "interazion",
+            "pulsante",
+            "diapositiva"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u02-q030",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "interazione-tra-diapositive"
+      ],
+      "tipo": "ordina",
+      "consegna": "Nell'interazione tra diapositive di Impress, ordina i passaggi per creare un pulsante che porti a un'altra diapositiva.",
+      "elementi": [
+        "Tracciare un rettangolo con la barra di disegno",
+        "Fare doppio clic sul rettangolo per scriverci",
+        "Attivare il comando di interazione",
+        "Scegliere il salto alla diapositiva desiderata"
+      ],
+      "spiegazione": "Il pulsante si costruisce disegnando prima la forma, poi scrivendo il testo e infine attivando il comando e scegliendo la destinazione."
+    },
+    {
+      "id": "u02-q031",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        6,
+        6
+      ],
+      "concetti": [
+        "pagina-master",
+        "layout-della-diapositiva",
+        "effetto-di-transizione",
+        "animazione-personalizzata",
+        "interazione-tra-diapositive"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nelle presentazioni con Impress, abbina ogni funzione del programma alla descrizione del suo effetto.",
+      "coppie": [
+        [
+          "Pagina master",
+          "sfondo comune alle diapositive"
+        ],
+        [
+          "Layout",
+          "disposizione degli elementi nella diapositiva"
+        ],
+        [
+          "Transizione",
+          "effetto nel passaggio tra due diapositive"
+        ],
+        [
+          "Animazione personalizzata",
+          "effetti su un oggetto selezionato"
+        ],
+        [
+          "Interazione",
+          "pulsante che porta a un'altra diapositiva"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Scrivere e presentare: Writer e Impress",
+    "concetto": "suite-openoffice",
+    "figli": [
+      {
+        "testo": "Writer",
+        "figli": [
+          {
+            "testo": "Il documento",
+            "figli": [
+              {
+                "testo": "Editor WYSIWYG",
+                "nota": "mostra ciò che si stampa",
+                "concetto": "wysiwyg"
+              },
+              {
+                "testo": "La pagina",
+                "nota": "area di lavoro, margini"
+              },
+              {
+                "testo": "Riga di intestazione e piè di pagina"
+              },
+              {
+                "testo": "Layout di stampa e layout web"
+              },
+              {
+                "testo": "Paragrafo",
+                "nota": "testo tra due a capo",
+                "concetto": "paragrafo-elaborazione-testi"
+              },
+              {
+                "testo": "Frase, riga, parola, carattere"
+              }
+            ]
+          },
+          {
+            "testo": "Le modifiche",
+            "figli": [
+              {
+                "testo": "Editing",
+                "concetto": "operazioni-di-editing",
+                "figli": [
+                  {
+                    "testo": "Doppio, triplo e quadruplo clic"
+                  },
+                  {
+                    "testo": "Copia, taglia e incolla"
+                  },
+                  {
+                    "testo": "Incolla speciale",
+                    "nota": "senza formattazione"
+                  }
+                ]
+              },
+              {
+                "testo": "Formattazione",
+                "concetto": "livelli-di-formattazione",
+                "figli": [
+                  {
+                    "testo": "Carattere"
+                  },
+                  {
+                    "testo": "Paragrafo",
+                    "nota": "allineamento, interlinea"
+                  },
+                  {
+                    "testo": "Pagina",
+                    "nota": "foglio, margini, intestazione"
+                  }
+                ]
+              },
+              {
+                "testo": "Stili",
+                "concetto": "stile-di-formattazione",
+                "figli": [
+                  {
+                    "testo": "Stile di carattere, paragrafo e pagina"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Gli inserimenti",
+            "figli": [
+              {
+                "testo": "Interruzioni",
+                "concetto": "interruzioni-di-riga-colonna-pagina",
+                "figli": [
+                  {
+                    "testo": "Di riga"
+                  },
+                  {
+                    "testo": "Di colonna"
+                  },
+                  {
+                    "testo": "Di pagina"
+                  }
+                ]
+              },
+              {
+                "testo": "Didascalia",
+                "nota": "categoria, numero, testo"
+              },
+              {
+                "testo": "Modelli",
+                "concetto": "modello-di-documento"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Impress",
+        "figli": [
+          {
+            "testo": "Presentazione",
+            "concetto": "presentazione-multimediale",
+            "figli": [
+              {
+                "testo": "Modello o presentazione vuota"
+              },
+              {
+                "testo": "Interfaccia a cinque zone"
+              }
+            ]
+          },
+          {
+            "testo": "Diapositiva",
+            "concetto": "diapositiva",
+            "figli": [
+              {
+                "testo": "Vista normale"
+              },
+              {
+                "testo": "Vista struttura"
+              },
+              {
+                "testo": "Ordinamento"
+              },
+              {
+                "testo": "Nuova diapositiva"
+              }
+            ]
+          },
+          {
+            "testo": "L'aspetto",
+            "figli": [
+              {
+                "testo": "Pagina master",
+                "nota": "sfondo comune",
+                "concetto": "pagina-master"
+              },
+              {
+                "testo": "Layout",
+                "nota": "disposizione",
+                "concetto": "layout-della-diapositiva"
+              }
+            ]
+          },
+          {
+            "testo": "Il movimento",
+            "figli": [
+              {
+                "testo": "Transizione",
+                "nota": "tra diapositive",
+                "concetto": "effetto-di-transizione",
+                "figli": [
+                  {
+                    "testo": "Velocità e avanzamento"
+                  }
+                ]
+              },
+              {
+                "testo": "Animazione",
+                "nota": "sugli oggetti",
+                "concetto": "animazione-personalizzata",
+                "figli": [
+                  {
+                    "testo": "Entrata, uscita, enfasi, percorsi"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Interazione",
+            "concetto": "interazione-tra-diapositive",
+            "figli": [
+              {
+                "testo": "Salto a un'altra diapositiva"
+              },
+              {
+                "testo": "Documenti esterni, musica, programmi"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

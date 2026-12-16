@@ -1,0 +1,370 @@
+=== pagina 10 ===
+## Capitolo 4 · Crittografia, firma digitale e documento informatico
+
+### Dal documento di carta al documento elettronico
+
+Un documento non esiste più soltanto su carta: può nascere e circolare in forma elettronica, e il diritto ha riconosciuto a questa forma immateriale piena rilevanza giuridica. Sono validi gli atti, i dati e i documenti che le pubbliche amministrazioni e i privati formano con strumenti informatici o telematici, e sono validi anche il loro archivio e la loro trasmissione. Un documento sottoscritto con **firma digitale** vale quanto uno cartaceo firmato a mano. La firma digitale è il risultato di una procedura informatica di validazione, fondata su coppie di chiavi asimmetriche, una pubblica e una privata: chi firma usa la chiave privata, chi riceve usa quella pubblica, e così entrambi possono rendere evidente e verificare da chi proviene il documento e se è rimasto integro.
+
+### La sicurezza informatica e i suoi obiettivi
+
+Con il termine sicurezza si indica l'insieme delle misure che garantiscono a ogni utente i servizi che gli spettano. Le informazioni a cui ha diritto di accedere devono essere disponibili in qualsiasi momento e, se il sistema si guasta, deve poter ripartire rapidamente. Un sistema sicuro persegue quattro obiettivi:
+
+• **confidenzialità**: le informazioni restano riservate grazie a tecniche crittografiche;
+• **autenticazione**: gli utenti possono identificarsi in modo sicuro;
+• **integrità dei dati**: un documento che viaggia in rete non viene alterato;
+• **non ripudio**: chi ha firmato un documento non può poi negare di averlo fatto.
+
+### Crittologia, algoritmo e chiave
+
+La **crittologia** è la scienza che studia come mantenere segreti i messaggi per chi non ne è il destinatario. Si divide in **crittografia**, che si occupa di cifrare i messaggi, e **crittoanalisi**, che studia come decifrare quelli resi segreti. Ogni sistema crittografico poggia su due elementi: l'**algoritmo**, cioè il metodo che rende incomprensibile il testo a chi non possiede la chiave, e la **chiave**, il dato che permette di cifrare e decifrare.
+
+### Il cifrario di Cesare
+
+Uno dei sistemi di cifratura più antichi, che si ritiene usato da Giulio Cesare, consiste nel sostituire ogni lettera con quella che si trova tre posti più avanti nell'alfabeto. L'algoritmo è dunque lo scorrimento dell'alfabeto, mentre il numero di posti è la chiave, che bisogna conoscere per tornare al testo in chiaro. Gli esperti ritengono preferibile che l'algoritmo sia pubblico: più è diffuso, più è controllato e quindi più difficile da violare (*crack*) per via di falle nascoste. Il segreto sta tutto nella chiave, che varia da persona a persona e va custodita con cura.
+
+### La crittografia simmetrica
+
+I sistemi si dividono in simmetrici (a chiave privata) e asimmetrici (a chiave pubblica). Nella cifratura **simmetrica** una sola chiave serve sia a cifrare sia a decifrare, perciò mittente e destinatario devono conoscerla entrambi; il cifrario di Cesare è un esempio. Gli svantaggi sono tre: la maggiore velocità dei processori permette di provare tutte le chiavi possibili finché non si trova quella giusta; la chiave deve essere trasmessa, e poiché ogni canale è considerato insicuro la sua distribuzione è la principale causa di violazione; se la chiave va perduta o cade in mani non autorizzate bisogna crearne una nuova, distribuirla di nuovo e cifrare daccapo ogni messaggio.
+
+=== pagina 11 ===
+### La crittografia asimmetrica
+
+Il sistema **asimmetrico** si regge su una coppia di chiavi diverse: con l'una si cifra, con l'altra si decifra. Una delle due viene diffusa e per questo si dice pubblica; l'altra resta nelle sole mani del titolare ed è la chiave privata. Ogni utente ha la propria coppia, e le chiavi pubbliche sono raccolte in archivi che chiunque può interrogare, in modo che ciascuno possa trovare quella di chi vuole raggiungere. Dalla chiave pubblica non è possibile ricavare la privata, ed è questo che rende innocuo diffonderla. La riservatezza è assicurata quando il mittente cifra con la chiave pubblica del destinatario: solo quest'ultimo, con la propria chiave privata, potrà leggere il messaggio. Non è invece garantito chi sia davvero il mittente, perché la chiave pubblica del destinatario la conoscono tutti e chiunque potrebbe usarla per scrivergli.
+
+### Riservatezza e autenticazione insieme
+
+Per ottenere entrambi i risultati si combinano le due operazioni. Se x scrive a y, x cifra prima il messaggio con la propria chiave privata, e questo assicura l'autenticazione, perché solo x può averlo fatto; poi cifra il risultato con la chiave pubblica di y, e questo assicura la riservatezza. Y compie il percorso inverso: usa prima la propria chiave privata, poi la chiave pubblica di x. Il procedimento garantisce autenticazione, riservatezza, integrità e non ripudio, ma ha un limite pratico: con documenti molto lunghi diventa lento e inefficiente. Per questo, volendo riservatezza e autenticazione insieme, si ricorre ai sistemi ibridi.
+
+### Simmetrico, asimmetrico e ibrido a confronto
+
+• I sistemi asimmetrici sono sicuri, perché scoprire le chiavi richiederebbe anni di calcolo, ma cifrare richiede molto tempo.
+• I sistemi simmetrici sono rapidissimi, però le loro chiavi si violano con facilità, soprattutto mentre vengono distribuite.
+• I sistemi **ibridi** adoperano entrambe le tecniche e ne uniscono i pregi, velocità e sicurezza: si crea una chiave simmetrica casuale, con essa si cifra il messaggio e poi si cifra la chiave stessa con la chiave pubblica del destinatario. Costui riceve un pacchetto con due parti, il messaggio cifrato in modo simmetrico e la chiave simmetrica cifrata con la sua chiave pubblica; apre la seconda con la propria chiave privata e con la chiave così ottenuta apre la prima.
+
+### I certificati digitali
+
+Un **certificato digitale** è un documento elettronico che collega una chiave pubblica a una persona fisica o giuridica. Equivale a una carta d'identità: riporta i dati di chi l'ha chiesto e l'identificativo dell'autorità che lo ha emesso, garantisce l'identità del titolare e serve a cifrare e sottoscrivere comunicazioni digitali. Per averlo bisogna presentare domanda a un'**autorità di certificazione**: questa verifica prima chi è il richiedente e solo allora emette il certificato, che arriva all'utente per posta elettronica. Fidarsi del certificato significa fidarsi dell'autorità che lo firma, la quale fa da garante terzo del legame tra la persona e la sua chiave pubblica.
+
+Il certificato contiene la chiave pubblica del titolare, i suoi dati anagrafici, il periodo di validità, il nome dell'autorità emittente e la firma digitale di quest'ultima. A intervalli regolari ciascuna autorità rende pubblici due elenchi di certificati che hanno perso validità; chi deve controllare un certificato dovrebbe sempre guardarli:
+
+• la **CRL**, che elenca i certificati revocati per vari motivi, come lo smarrimento o la compromissione della chiave;
+• la **CSL**, che elenca i certificati sospesi per un certo tempo e che al termine della sospensione possono essere riattivati oppure revocati.
+
+### La firma digitale
+
+La firma digitale permette di verificare con certezza l'identità del mittente e l'integrità di ciò che si riceve. Estende ai documenti elettronici le prerogative legali già riconosciute agli atti della pubblica amministrazione. Un documento firmato digitalmente può anche essere pubblico, ma rispetto a ogni altro documento elettronico ha in più la garanzia di integrità, l'autenticazione dell'autore e quindi il non ripudio.
+
+=== pagina 12 ===
+### La funzione di hash e il procedimento di firma
+
+La firma digitale non cifra l'intero documento, ma una stringa di lettere e numeri che ne deriva, chiamata **hash** o impronta (*fingerprint*). Perché sia utile, l'hash deve avere tre qualità. Deve essere coerente: lo stesso messaggio produce sempre la stessa impronta. Deve sembrare casuale, così da non lasciare indovinare il contenuto. Deve essere non invertibile: dall'impronta è impossibile risalire al messaggio.
+
+L'hash garantisce che il documento non sia stato alterato durante il viaggio. Poiché è univoco, anche una modifica minima al testo ne cambia il valore. Il mittente genera l'impronta e la spedisce con il documento e con l'indicazione dell'algoritmo usato; il destinatario ne calcola una propria e la confronta con quella ricevuta.
+
+La firma digitale vera e propria è l'hash cifrato con la chiave privata del mittente. Il procedimento è questo:
+
+• dal documento in chiaro si ricava l'hash;
+• l'hash si cifra con la chiave privata del mittente, e si ottiene la firma;
+• si invia un pacchetto con documento in chiaro, firma e certificato digitale del mittente;
+• il destinatario apre il certificato e controlla l'autorità emittente e il titolare;
+• ne estrae la chiave pubblica del mittente;
+• con quella chiave decifra la firma e ottiene l'hash inviato;
+• calcola l'hash del documento ricevuto e lo confronta con il primo.
+
+=== pagina 13 ===
+### Documento informatico e firme elettroniche oggi
+
+Oggi la materia fa capo al d.lgs. n. 82/2005, il Codice dell'amministrazione digitale o CAD, ritoccato più volte, in particolare con i d.lgs. n. 179/2016 e n. 217/2017 e con il d.l. n. 76/2020. Il Codice va letto insieme al regolamento eIDAS, reg. (UE) n. 910/2014, che si applica direttamente dal 1° luglio 2016 e fissa per l'intera Unione le regole sull'identificazione elettronica e sui servizi fiduciari: firme, sigilli, marche temporali, recapito certificato, autenticazione dei siti.
+
+### I tre livelli di firma
+
+Le firme elettroniche sono di tre specie, a forza crescente. La **firma elettronica semplice** è qualsiasi dato elettronico che il firmatario associa a un documento per sottoscriverlo. La **firma elettronica avanzata** deve invece appartenere in modo univoco al firmatario, permettere di riconoscerlo, essere creata con strumenti che egli tiene sotto il suo solo controllo e legarsi al documento in modo che ogni alterazione successiva risulti evidente. La **firma elettronica qualificata** è una firma di livello avanzato, generata da un dispositivo qualificato e poggiante su un certificato qualificato, emesso da un prestatore di servizi fiduciari qualificato: produce in ogni Stato membro gli stessi effetti di quella autografa. La firma digitale prevista dal CAD è una firma qualificata che usa le chiavi asimmetriche descritte sopra.
+
+### Il valore probatorio del documento informatico
+
+Il peso del documento dipende dalla firma che porta (art. 20 d.lgs. n. 82/2005). Con firma digitale, con un'altra firma qualificata o con una firma avanzata, oppure se è stato formato dopo l'identificazione informatica dell'autore secondo un procedimento fissato dall'AgID che ne assicuri sicurezza, integrità e immodificabilità, il documento rispetta la forma scritta e ha il valore probatorio della scrittura privata (art. 2702 c.c.). Negli altri casi decide il giudice caso per caso, guardando proprio a quelle tre caratteristiche. Se risulta impiegato lo strumento di firma qualificata o digitale, si presume che lo abbia usato il suo titolare, a meno che questi provi il contrario (art. 20, comma 1-ter, d.lgs. n. 82/2005).
+
+### AgID e prestatori di servizi fiduciari
+
+Le regole di dettaglio si trovano nelle Linee guida emanate dall'AgID, l'Agenzia per l'Italia digitale, nata con il d.l. n. 83/2012 in sostituzione di DigitPA, che aveva a sua volta preso il posto del CNIPA. L'AgID tiene aggiornato l'elenco dei fornitori di servizi fiduciari qualificati e ne controlla l'attività: quelle che nella prima parte del capitolo si chiamano autorità di certificazione sono oggi questi prestatori.
+
+### Il portafoglio europeo di identità digitale
+
+Il reg. (UE) 2024/1183 dell'11 aprile 2024, in vigore dal 20 maggio 2024 e noto come eIDAS 2, ha riformato il testo del 2014 introducendo il **portafoglio europeo di identità digitale**: un'applicazione nella quale ciascuno tiene la propria identità e attestati elettronici di qualità personali, come patente, titoli di studio o certificati, decidendo caso per caso quali dati mostrare a chi li chiede. Entro la fine del 2026 ogni Stato membro deve metterne a disposizione almeno uno, e firmare con esso in modo qualificato, per usi non professionali, non costa nulla. In Italia l'art. 64-quater d.lgs. n. 82/2005, inserito nel 2024, ha creato IT-Wallet: un portafoglio pubblico, accessibile dall'app IO, accanto a soluzioni private accreditate dall'AgID, dove si possono già conservare in forma digitale tessera sanitaria, patente di guida e Carta europea della disabilità.
+
+=== pagina 14 ===
+## Capitolo 5 · Posta elettronica, PEC e identità digitale
+
+### La posta elettronica
+
+Nel 1971 l'ingegnere informatico Ray Tomlinson ideò un sistema per far viaggiare messaggi da un computer all'altro: è la data di nascita della posta elettronica. L'anno seguente adottò il simbolo della chiocciola (@) per separare le parti dell'indirizzo e scrisse il primo programma di gestione, capace di mostrare l'elenco dei messaggi, aprirli, conservarli e replicare. I costi sono minimi, la consegna è rapida e si possono accludere allegati di ogni genere. Chi vuole servirsene deve disporre di un collegamento a internet e di una casella con un proprio indirizzo personale.
+
+Le funzioni tipiche sono:
+
+• scrivere e ricevere messaggi di testo;
+• mandare lo stesso messaggio a molti destinatari nello stesso momento;
+• allegare più file;
+• tenere rubriche di indirizzi;
+• cifrare i messaggi in uscita.
+
+### Com'è fatto un indirizzo
+
+La chiocciola divide il nome scelto dall'utente dal nome del servizio presso cui si è registrato, per esempio un fornitore di posta gratuita. Dopo il nome del servizio compare un suffisso come .it o .com, che indica lo Stato o il tipo di organizzazione a cui appartiene il fornitore. Il nome dell'utente è dunque quello che identifica la persona, il nome del servizio indica dove si trova la sua casella.
+
+### Come funziona: SMTP e POP3
+
+La posta non va da un computer all'altro in modo diretto: il servizio richiede strutture che gestiscano le caselle e smistino i messaggi, e lo smistamento avviene con due protocolli, SMTP e POP3. Chi scrive consegna il messaggio al proprio fornitore, che lo passa al fornitore del destinatario secondo il protocollo SMTP. Per leggere la posta l'utente ha due strade. Con l'accesso via web non deve installare nulla e può collegarsi da qualunque luogo, ma gli serve la rete. Con un programma di posta (*client*), già installato e configurato sul computer, ha strumenti per proteggere i messaggi e per apporvi firme digitali tramite certificati, e i messaggi, scaricati sul suo PC, restano leggibili anche senza connessione; i vecchi messaggi però si vedono soltanto da quel computer. Nel caso del client, il collegamento al server per scaricare la posta avviene con il protocollo POP3.
+
+### La posta elettronica certificata
+
+La **PEC** parifica la posta elettronica a una raccomandata, così che spedire e ricevere documenti abbia valore legale e possa essere opposto ai terzi. Una ricostruzione diffusa attribuisce l'istituto alla legge n. 16 del 2003, ma è un errore: la disciplina si trova nel d.P.R. n. 68 dell'11 febbraio 2005, adottato in forza dell'art. 27 l. n. 3/2003, operativo dal 13 maggio 2005, e nell'art. 48 d.lgs. n. 82/2005. Dal 2008 le società che si costituiscono devono indicare il proprio indirizzo PEC nella domanda di iscrizione al registro delle imprese (d.l. n. 185/2008).
+
+Per la legge l'invio di una PEC è del tutto assimilato a quello di una lettera raccomandata con avviso di ricevimento. Ai fini di legge la consegna avviene nel momento in cui il messaggio diventa accessibile dalla casella del destinatario; per questo sia chi scrive sia chi riceve devono possedere e usare un indirizzo certificato. Una raccomandata tradizionale richiede il passaggio fisico del postino, mentre qui la prova è tutta nelle ricevute del sistema. Il gestore firma elettronicamente ogni messaggio per garantirne integrità e autenticità. I gestori sono iscritti in un elenco, tenuto oggi dall'AgID e un tempo da DigitPA, che ne controlla i requisiti: un capitale sociale non inferiore a un milione di euro e un'assicurazione contro i rischi dell'attività.
+
+### I soggetti e i punti del servizio
+
+Nell'invio di una PEC agiscono tre soggetti: il mittente, il destinatario e il gestore, che assicura il recapito e l'integrità del messaggio e ne dà prova con la ricevuta. I messaggi viaggiano tra due domini certificati, ciascuno su un proprio server, in cui si distinguono tre punti:
+
+• il **punto di accesso** verifica l'utente e l'assenza di virus ed emette la ricevuta di accettazione;
+• il **punto di ricezione** riceve i messaggi, controlla i virus ed emette la ricevuta di presa in carico;
+• il **punto di consegna** verifica provenienza e correttezza, deposita il messaggio nella casella del destinatario ed emette, a seconda dell'esito, la ricevuta di avvenuta consegna oppure l'avviso che la consegna non è riuscita.
+
+### Le fasi dell'invio
+
+Il messaggio passa anzitutto dal punto di accesso del server di partenza. Questo controlla l'identità del mittente e la presenza di virus: se trova problemi respinge il messaggio e avvisa il mittente della mancata accettazione; altrimenti lo racchiude in una **busta di trasporto**, che porta con sé anche i dati di certificazione: l'ora dell'invio e la firma digitale del gestore di partenza. È la busta, non il semplice messaggio, a viaggiare tra i due gestori. Il punto di ricezione verifica l'integrità della busta e, se tutto va bene, manda al mittente la ricevuta di presa in carico e inoltra la busta al punto di consegna. Quest'ultimo ne esamina il contenuto e la colloca nella casella del destinatario; nello stesso momento il gestore di partenza riceve il certificato di avvenuta consegna.
+
+### I compiti dei gestori
+
+I gestori, iscritti in un apposito elenco, devono dare al mittente la ricevuta di accettazione e quella di consegna e archiviare per non meno di trenta mesi, nel loro registro elettronico, la traccia di tutte le operazioni svolte. Al mittente arrivano dunque due ricevute: l'accettazione del messaggio da parte del suo gestore e la consegna al destinatario. Se la PEC è diretta a una casella ordinaria il messaggio parte regolarmente, ma il mittente non riceve la ricevuta di consegna.
+
+### Il profilo probatorio
+
+• Con la PEC il documento si considera inviato dal mittente quando è stato trasmesso.
+• Si considera consegnato al destinatario quando è disponibile nell'indirizzo che egli ha dichiarato.
+• Ricevute e buste sono firmate elettronicamente, così che si possano verificare provenienza, integrità e autenticità.
+
+All'utente interessa soprattutto il valore legale delle mail certificate, che le rende utilizzabili come prova in giudizio. La PEC attesta l'identità degli utenti, ma non garantisce il contenuto né l'autenticità del messaggio: per questo serve in più una firma elettronica.
+
+### Virus nel messaggio
+
+La presenza di un virus nel testo o in un allegato può essere rilevata dal sistema del mittente oppure da quello del destinatario. Se è il gestore del mittente a scoprirlo, deve fermarsi senza inoltrare il messaggio e darne avviso a chi lo ha spedito.
+
+=== pagina 15 ===
+### Virus e ritardi nella consegna
+
+Se invece il virus viene scoperto dal server del destinatario, questi non può recapitare il messaggio e deve segnalare la cosa al server del mittente con una notifica.
+
+Resta da vedere il caso del ritardo. Se entro dodici ore dall'invio manca la ricevuta di presa in carico, il gestore del mittente informa il mittente che il messaggio potrebbe non raggiungere il destinatario: è l'avviso di mancato recapito per superamento dei tempi. Se passano altre dodici ore senza che sia giunta la ricevuta di presa in carico, parte un secondo avviso dello stesso tipo, entro il limite di ventiquattro ore dall'invio.
+
+=== pagina 16 ===
+### Il valore della PEC e il domicilio digitale
+
+Lo stato della disciplina a dicembre 2026 è questo. La PEC è regolata dal d.P.R. n. 68/2005, emanato in attuazione dell'art. 27 l. n. 3/2003, e dall'art. 48 d.lgs. n. 82/2005. Mandare un documento informatico via PEC equivale, se la legge non dispone altrimenti, a una notificazione postale; data e ora dell'invio e della ricezione si possono opporre ai terzi purché siano conformi alle regole tecniche. I gestori sono iscritti nell'elenco dell'AgID, che ha preso il posto di DigitPA. Il regolamento eIDAS prevede uno strumento europeo analogo, il servizio di recapito elettronico certificato qualificato, a cui la PEC italiana si va gradualmente conformando.
+
+Il CAD ha fatto dell'indirizzo PEC il **domicilio digitale** (art. 3-bis d.lgs. n. 82/2005): l'indirizzo elettronico valido per le comunicazioni con valore legale, a cui una persona riceve atti e comunicazioni. Devono averne uno le pubbliche amministrazioni, i professionisti iscritti ad albi o elenchi e le imprese iscritte al registro delle imprese. Imprese e professionisti si trovano nell'indice INI-PEC (art. 6-bis d.lgs. n. 82/2005), le amministrazioni nell'indice IPA (art. 6-ter d.lgs. n. 82/2005). Il cittadino può scegliere, cambiare o cancellare il proprio domicilio, anche online, nell'indice nazionale INAD (art. 6-quater d.lgs. n. 82/2005): chi lo ha eletto riceve a quell'indirizzo le comunicazioni delle amministrazioni con valore legale.
+
+### L'identità digitale
+
+L'identità digitale serve ad accedere ai servizi online, pubblici e privati. Lo **SPID** (art. 64 d.lgs. n. 82/2005) consiste in credenziali fornite da gestori privati che l'AgID ha accreditato, articolate in tre livelli di sicurezza via via più alti. La **carta d'identità elettronica**, la CIE (art. 66 d.lgs. n. 82/2005), è consegnata dal Comune e prodotta dal Poligrafico e Zecca dello Stato: oltre a identificare chi la porta, ha un microchip che permette di autenticarsi in rete. A queste credenziali si aggiunge la Carta nazionale dei servizi, o CNS. Dal 28 febbraio 2021 le amministrazioni aprono i servizi in rete soltanto a chi si identifica con una di esse: SPID, CIE oppure CNS, secondo l'art. 64, comma 3-bis, d.lgs. n. 82/2005, nella versione del d.l. n. 76/2020, e l'art. 3-bis d.lgs. n. 82/2005 riconosce a chiunque il diritto di usare la propria identità digitale per accedervi.
+
+L'art. 64-bis d.lgs. n. 82/2005 prevede inoltre un punto unico di accesso ai servizi pubblici, l'app IO, mentre i pagamenti alle amministrazioni passano dalla piattaforma pagoPA (art. 5 d.lgs. n. 82/2005). SPID e CIE sono state comunicate alla Commissione europea e, grazie al riconoscimento reciproco previsto dal regolamento eIDAS, permettono l'accesso anche ai servizi pubblici degli altri Stati membri.
+
+=== pagina 17 ===
+## Capitolo 6 · Informatica giuridica, banche dati e processo telematico
+
+### Dalla giurimetria alla giuscibernetica
+
+Nel 1949 lo studioso americano Lee Loevinger lanciò una disciplina che chiamò **giurimetria** e che voleva sfruttare i computer per trattare le grandi masse di dati di cui avevano bisogno le autorità antitrust. In seguito un altro studioso riprese il termine per indicare in generale l'uso dell'informatica nel diritto e ne diede un assetto sistematico in tre settori: l'impiego del calcolatore a fini di documentazione; la traduzione in modelli logici delle norme e delle attività dei giuristi; il pronostico sull'esito delle cause future, tema sentito soprattutto negli ordinamenti di *common law*. Dal 1964 negli Stati Uniti operò un servizio di ricerca legale con un calcolatore che conteneva precedenti giurisprudenziali e si poteva interrogare a distanza, da terminali collegati con linee telefoniche.
+
+In Italia queste idee giungono alla fine degli anni sessanta con Mario Losano, che propose il nome **giuscibernetica** per indicare qualunque impiego della cibernetica nel diritto. La cibernetica si occupava di come costruire macchine capaci di agire come se avessero un cervello. Il nome che ha poi prevalso è **informatica giuridica**.
+
+### Informatica giuridica in senso stretto e in senso lato
+
+In senso stretto l'informatica giuridica è l'applicazione dell'informatica al diritto, e le sue attività sono di tre tipi:
+
+• **documentale**, che riguarda le banche dati giuridiche;
+• **metadocumentale**, che studia e realizza programmi di consulenza giuridica;
+• **giudiziaria**, che riguarda il governo per via elettronica dell'attività dei giudici.
+
+In senso lato comprende anche il **diritto dell'informatica**, cioè gli effetti giuridici dell'uso dell'informatica nel campo del diritto, per esempio la protezione legale dei programmi o i contratti stipulati con mezzi elettronici.
+
+### L'informatica giuridica documentale
+
+L'informatica giuridica documentale studia come classificare, immagazzinare e ritrovare con mezzi elettronici i documenti dei quattro ambiti che interessano il giurista: normativo, giurisprudenziale, dottrinale e bibliografico. Vi rientrano le norme, i provvedimenti dei giudici, gli scritti della dottrina (commentari e trattati) e le indicazioni bibliografiche, ordinati in appositi archivi digitali.
+
+### Che cos'è una banca dati
+
+Una **banca dati** è un insieme di dati ordinati con criteri logici, da cui si possono estrarre quelli che servono con criteri di ricerca specifici. Si distingue da un semplice archivio consultabile per cinque caratteri: la libertà di scegliere il dato; la possibilità di combinare liberamente i criteri con operatori logici; l'uso di segni convenzionali quando il dato è noto solo in parte; la possibilità di indicare a quale categoria appartiene il dato cercato; il carattere colloquiale dell'interrogazione, simile a un dialogo con la macchina.
+
+La banca dati ha due componenti. La prima è la **base di dati**, formata da uno o più gruppi di documenti divisi in archivi e caratterizzata dall'**indicizzazione totale**: nella ricerca ogni parola del documento può servire da parola chiave.
+
+=== pagina 18 ===
+### Il software di interrogazione e i tipi di banca dati
+
+La seconda componente è il programma di interrogazione, con la sua interfaccia grafica: confronta ciò che l'utente digita con il contenuto degli archivi e restituisce tutti i documenti in cui compaiono quei termini. Le banche dati giuridiche sono **testuali** quando contengono il testo integrale delle fonti, come leggi e sentenze, e **bibliografiche** quando offrono solo i riferimenti a testi reperibili in altre banche dati testuali o su siti internet. Dal punto di vista tecnico sono **online** se i dati stanno su un computer remoto raggiungibile via internet, e quindi si aggiornano di continuo, oppure **offline** se sono su supporti ottici come i DVD e si consultano anche senza connessione, ma si aggiornano meno spesso.
+
+### Due modi di cercare
+
+Le banche dati permettono due tipi di ricerca. La **ricerca per estremi** non richiede competenze particolari: si scrivono la specie dell'atto, la data e il numero, ed è la strada giusta quando quegli elementi sono già noti. La **ricerca testuale** si fa con una o più parole chiave, e serve quando gli estremi non si conoscono. I termini scritti nei campi di ricerca formano la stringa di ricerca e si combinano con criteri booleani o di prossimità.
+
+### Operatori booleani e di prossimità
+
+Con più parole chiave i risultati possono essere moltissimi e in parte fuori tema, perciò si collegano con operatori logici:
+
+• **AND** tra due o più termini pretende che compaiano tutti nel documento;
+• **OR** accetta i documenti in cui compare almeno uno dei termini;
+• **NOT**, messo prima di una parola, esclude i documenti che la contengono.
+
+L'operatore di prossimità **NEAR** seleziona i documenti in cui le parole chiave compaiono entrambe a una distanza non superiore a un massimo, che dipende dalla banca dati.
+
+### Normattiva
+
+**Normattiva** è la banca dati testuale pubblica della normativa. Raccoglie gli atti normativi numerati comparsi sulla Gazzetta Ufficiale a partire dal 1861, cioè dall'unità d'Italia, e non dal 1946 come talvolta si legge. Di ogni atto si può leggere la versione originaria, quella in vigore a un giorno a scelta o quella multivigente; il portale è realizzato e gestito dall'Istituto Poligrafico e Zecca dello Stato. Offre due modalità di ricerca. Quella **semplice** usa il titolo dell'atto e non gli estremi, e richiede la presenza di tutte le parole, cioè applica l'operatore AND: i risultati sono tanti, e per ridurli basta aggiungere anche solo uno degli estremi. Quella **avanzata** consente di trovare l'atto nella forma originaria, senza le modifiche successive, anche se non è più in vigore. La norma si può vedere nel testo iniziale o con gli aggiornamenti, ricostruendo la sua vita con la **multivigenza**. Dalla pagina iniziale c'è anche un collegamento al testo della Costituzione, raggiungibile pure dalla ricerca avanzata.
+
+### Altre banche dati gratuite
+
+Sono consultabili da tutti senza costo:
+
+• la banca dati delle pronunce della Corte costituzionale, con sentenze e ordinanze dal 1956;
+• le banche dati della giustizia amministrativa, con le pronunce del Consiglio di Stato (dal 1966, secondo la fonte originaria) e dei tribunali amministrativi regionali;
+• la banca dati della Corte dei conti, con le sentenze dal 2001 e alcune precedenti importanti;
+• EUR-Lex, che offre gratuitamente il diritto dell'Unione europea e altri documenti delle istituzioni europee.
+
+Tra i portali di consultazione libera si citavano Summa Lex, del Ministero dell'economia, con atti primari e secondari dal 1865, e Diritto&Diritti, portale giuridico nato nel 1996 con norme e sentenze: vanno ricordati come esempi storici, perché la loro attuale esistenza non è stata verificata.
+
+=== pagina 19 ===
+### L'informatica giudiziaria e il processo telematico
+
+Con il nome di informatica giudiziaria si intende il passaggio del processo in forma digitale: atti e documenti nascono, si depositano e si custodiscono come documenti informatici, raccolti in un **fascicolo informatico**. Le regole sono diverse per ogni tipo di giudizio.
+
+### Il processo civile telematico
+
+Per il processo civile telematico (PCT) il deposito in rete degli atti degli avvocati è stato imposto per gradi a partire dal 30 giugno 2014, in forza del d.l. n. 179/2012. Con la riforma Cartabia, cioè il d.lgs. 10 ottobre 2022, n. 149, la disciplina è passata alle norme che attuano il codice di rito civile. Gli artt. 196-quater e 196-quinquies disp. att. c.p.c. fissano le regole attuali: il pubblico ministero, i difensori e chi sia stato nominato o delegato dal giudice depositano atti e documenti esclusivamente per via telematica, e telematico è anche il deposito di provvedimenti e verbali d'udienza. Si torna alla carta solo in due ipotesi: quando il capo dell'ufficio lo permette perché gli apparati informatici sono fermi e il caso è urgente, oppure quando il giudice ordina di consegnare in formato cartaceo certi singoli atti. Se il magistrato scrive un atto in forma elettronica lo sottoscrive con la firma digitale e lo inserisce nel fascicolo informatico. Quanto alle notifiche, gli avvocati usano di norma la PEC.
+
+### Il processo penale telematico
+
+Nel penale è stata la riforma del 2022, il d.lgs. 10 ottobre 2022, n. 150, a imporre che gli atti da compiere per iscritto siano formati e conservati in veste di documenti informatici (art. 110 c.p.p.), che atti, documenti, richieste e memorie vengano depositati solo con strumenti telematici (art. 111-bis c.p.p.) e che i fascicoli siano elettronici (art. 111-ter c.p.p.). Fanno eccezione gli atti che parti e persona offesa presentano di persona, i quali possono essere consegnati anche senza mezzi telematici. L'obbligo si applica ufficio per ufficio, seguendo un calendario che il Ministro della giustizia fissa con decreti: il d.m. n. 217/2023 e quelli seguenti, fino al d.m. n. 206/2025 e al d.m. n. 114/2026. Per depositare i difensori si servono del portale dedicato agli atti penali, mentre i magistrati lavorano con l'applicativo APP; si prevede di coprire tutti gli uffici giudiziari entro la fine del decennio.
+
+### Gli altri processi telematici e le banche dati oggi
+
+Anche davanti ai giudici amministrativi si procede in forma telematica, e l'obbligo vale dal 1° gennaio 2017. Nel processo tributario la via telematica è la regola per i ricorsi presentati alle corti di giustizia tributaria. La giurisprudenza, del resto, si trova oggi in larga parte gratis in rete: la Cassazione rende consultabili le proprie decisioni più recenti, civili e penali, la Corte costituzionale tutte le sue decisioni dal 1956, la giustizia amministrativa i provvedimenti di Consiglio di Stato e TAR, mentre EUR-Lex contiene il diritto dell'Unione e le sentenze della Corte di giustizia. Normattiva, infine, conserva ogni atto normativo numerato apparso in Gazzetta Ufficiale dal 1861, e lo offre nel testo originario, in quello vigente alla data prescelta e in versione multivigente.
+
+=== pagina 20 ===
+## Capitolo 7 · Reati informatici e lavoro al videoterminale
+
+### I reati informatici
+
+La diffusione delle reti e la scarsa cultura della sicurezza hanno spinto il legislatore a introdurre nel codice penale figure di reato nuove, i **reati informatici**, il cui oggetto è un sistema informatico o telematico. In un senso più largo si parla di crimine informatico per ogni infrazione di norme civili o penali commessa servendosi della tecnologia informatica. Si distinguono due gruppi. I reati **tradizionali** sono quelli che si possono commettere anche senza il computer ma che la rete rende facili, come l'abuso dei diritti d'autore, le molestie e la diffamazione. I reati **nuovi** si commettono solo con l'informatica: per esempio la falsità in documenti informatici, la diffusione di programmi destinati a danneggiare un sistema, la rivelazione di documenti segreti e la frode informatica.
+
+### La frode informatica
+
+La frode informatica (art. 640-ter c.p.) è commessa da chi, manomettendo in qualsiasi modo il funzionamento di un sistema informatico o telematico, oppure agendo senza averne diritto su dati, informazioni o programmi che vi sono contenuti, ottiene per sé o per altri un profitto ingiusto a danno di qualcuno. Si rischiano la reclusione da sei mesi fino a tre anni e una multa tra 51 e 1.032 euro; il tetto di 1.000 euro che talvolta si cita è superato. La pena è più severa, da uno a cinque anni, se il fatto produce un trasferimento di denaro, di valore monetario o di valuta virtuale oppure è commesso da chi abusa della qualità di operatore del sistema, e da due a sei anni se si sfrutta l'identità digitale altrui. L'oggetto materiale dell'alterazione è il dato, ma il bene offeso è il patrimonio: il reato appartiene dunque ai delitti contro il patrimonio. Il codice prevede anche altre aggravanti, come il danno allo Stato o a un ente pubblico, il far credere alla vittima di dover eseguire un ordine dell'autorità o il fine di ottenere erogazioni pubbliche.
+
+### Il phishing
+
+Il **phishing**, letteralmente «pesca con l'amo», è un esempio di frode informatica. Il truffatore spedisce a vittime scelte a caso messaggi che imitano le pagine web delle banche e invitano a digitare i dati di accesso al conto online. Non sa chi abbia un conto in quella banca, ma conta che almeno una piccola percentuale lo abbia; ottenuti i dati, può eseguire operazioni dal conto della vittima.
+
+### Il Centro nazionale contro la pedopornografia
+
+Il Centro nazionale per il contrasto della pedopornografia online è previsto dall'art. 14-bis l. n. 269/1998, inserito dalla l. n. 38/2006, presso il servizio di polizia postale. Raccoglie le segnalazioni, anche della polizia straniera, sui siti che diffondono materiale sessuale che riguarda minori, sui loro gestori e su chi riceve i pagamenti. I siti finiscono in un elenco che viene trasmesso ai fornitori di accesso a internet, tenuti a bloccarlo entro un termine breve, a pena di sanzioni; i fornitori devono inoltre segnalare al Centro chi distribuisce o commercia questo materiale e conservarlo per un tempo minimo. I termini concreti sono quelli della disciplina del 2006, che non è stata riverificata sul testo oggi in vigore.
+
+### Social network, illeciti e privacy
+
+I social network come Facebook offrono forme eccezionali di comunicazione, ma entrando si concede al gestore una licenza d'uso illimitata nel tempo sui materiali pubblicati, e se ne perde il controllo. Un tempo si temeva che, avendo molti social la sede all'estero, la legge italiana ed europea potesse non proteggere l'utente: oggi il regolamento europeo sulla protezione dei dati vale anche per i gestori con sede fuori dall'Unione che offrono i loro servizi a chi si trova nell'Unione (art. 3 reg. (UE) 2016/679, illustrato più avanti). Gli illeciti possibili sono di due tipi: usare il social per scopi illeciti e comunicare con altri utenti in modo scorretto. Sono scopi illeciti l'invio di pubblicità non autorizzata, la raccolta e l'uso indebito di dati personali, l'uso dei contatti per spedire virus o carpire codici di accesso, la propaganda politica, l'incitamento all'odio e alla discriminazione razziale e lo scambio di immagini pedopornografiche.
+
+=== pagina 21 ===
+### Atti persecutori
+
+Con la parola inglese *stalking* si descrive la condotta di chi perseguita qualcuno per suscitargli paura e ansia; possono realizzarsi anche con la tecnologia, per esempio con messaggi ripetuti sui social. Il delitto di atti persecutori (art. 612-bis c.p.) è oggi punito con la reclusione da uno a sei anni e sei mesi (l. n. 69/2019), con pena aumentata se il fatto è commesso con strumenti informatici o telematici; le misure anteriori al 2019 erano più basse, con un minimo di sei mesi.
+
+### Ingiuria e diffamazione
+
+Le due offese si distinguono in base a ciò che colpiscono e a come avvengono: l'ingiuria ferisce l'onore di una persona presente, la diffamazione ne lede la reputazione quando l'interessato non c'è. L'ingiuria (art. 594 c.p.) non è più reato: il d.lgs. n. 7/2016 l'ha abrogata e oggi è soltanto un illecito civile, al quale si applica una sanzione pecuniaria civile. La diffamazione resta delitto (art. 595 c.p.): consiste nell'offendere la reputazione altrui comunicando con più persone; non basta un messaggio trasmesso «da almeno due persone», come talvolta si dice: la legge richiede più persone destinatarie della comunicazione. La pena aumenta se l'offesa è arrecata con un mezzo di pubblicità: la diffamazione su internet e sui social realizza proprio questa ipotesi, perché il messaggio raggiunge una pluralità di persone.
+
+### Sostituzione di persona
+
+È punito chi, per ottenere un vantaggio per sé o per altri o per nuocere a qualcuno, ne trae in inganno un altro spacciandosi per una persona diversa, assumendo un nome falso o una qualità o condizione falsa (art. 494 c.p.). La stessa disciplina colpisce chi indossa in pubblico, senza diritto, la divisa o i segni distintivi di un ufficio pubblico. La Cassazione vi ha ricondotto la creazione di un falso account di posta o di un falso profilo social, usato per scambiare messaggi fingendosi un altro, e anche l'impiego di marchi, simboli o loghi per apparire diversi da ciò che si è o per far credere agli utenti una professione che non si ha.
+
+### Offese a una confessione religiosa
+
+Si sosteneva che il vilipendio della religione di Stato si potesse commettere anche su un social, che è un luogo pubblico virtuale. Ma l'art. 402 c.p., che puniva quel reato, è stato dichiarato illegittimo dalla Corte costituzionale (sentenza n. 508/2000): oggi esiste l'art. 403 c.p., che punisce con la multa chi offende una confessione religiosa vilipendendo persone che la professano. Il luogo virtuale resta rilevante, perché l'offesa può avvenire in rete.
+
+### Il dipendente pubblico e la navigazione personale
+
+Si legge talvolta che il dipendente pubblico, se naviga in rete per fini personali durante il servizio, incorre nel peculato. L'affermazione è troppo generale: se l'uso dei mezzi dell'ufficio integri un reato dipende dal caso concreto e dalla giurisprudenza, e non ne è conseguenza automatica.
+
+### La pirateria digitale
+
+Consiste nel violare il diritto d'autore con finalità di lucro o commerciali, distribuendo o riproducendo opere protette. La forma più diffusa è la copia casalinga di programmi, musica e video con la masterizzazione; anche la violazione delle condizioni di licenza è pirateria. Le forme gravi sono la contraffazione, la riproduzione non autorizzata e il noleggio non autorizzato. Nel 2008 era stato creato presso la Presidenza del Consiglio un Comitato tecnico contro la pirateria digitale, per coordinare le azioni, studiare proposte normative e individuare iniziative non normative: è un precedente storico. Oggi la l. 14 luglio 2023, n. 93, in vigore dall'8 agosto 2023, regola la prevenzione e la repressione della diffusione illecita di contenuti protetti attraverso le reti di comunicazione elettronica, e affida all'AGCOM ordini di disabilitazione dell'accesso ai siti pirata.
+
+=== pagina 22 ===
+### La disciplina del lavoro al videoterminale
+
+Il datore di lavoro ha il dovere di assicurare ai lavoratori ambienti sicuri e salubri e di informarli dei rischi connessi alle attività che svolgono. Questo dovere si aggiorna con la tecnologia: il computer è ormai lo strumento di lavoro più comune, ed è per questo che la legge ha dettato regole speciali. Il rinvio è al «Decreto Legislativo del 2008», cioè al d.lgs. 9 aprile 2008, n. 81, testo unico sulla salute e sicurezza sul lavoro, il cui titolo VII (artt. 172-177 d.lgs. n. 81/2008) regola le attività svolte con attrezzature munite di videoterminali. Il decreto definisce tre termini: il **videoterminale** è uno schermo alfanumerico o grafico; il **posto di lavoro** è l'insieme di attrezzature con videoterminale, accessori opzionali e programmi usati, più l'ambiente circostante; il **lavoratore** è chi usa un'attrezzatura con videoterminale.
+
+### Analisi dei rischi e requisiti della postazione
+
+Il datore deve analizzare ogni posto di lavoro e stimare i pericoli per gli occhi, per la postura, per la stanchezza del corpo e della mente e per l'igiene, prendendo i provvedimenti adatti a eliminarli. Poi deve allestire la postazione secondo requisiti precisi:
+
+• lo **schermo** deve avere una buona definizione e un'immagine nitida, e stare lontano dagli occhi tra 50 e 70 cm;
+• la **tastiera** deve essere un pezzo distinto dallo schermo e regolabile, in modo che il lavoratore assuma una postura che non lo affatichi;
+• il **piano di lavoro** deve essere stabile e abbastanza grande da disporre con flessibilità schermo, tastiera, documenti e materiale;
+• il **sedile** deve lasciare libertà di movimento e una posizione comoda;
+• con un **computer portatile** vanno forniti anche mouse e tastiera esterni;
+• l'**ambiente** deve consentire cambi di posizione e movimenti, con illuminazione sufficiente e giusto contrasto tra schermo e dintorni.
+
+### Il software
+
+Anche sul programma il datore ha obblighi: deve essere adatto al compito e facile da usare, in proporzione alle conoscenze del personale; nessun dispositivo di controllo quantitativo o qualitativo può funzionare all'insaputa dei lavoratori; la struttura deve far capire come svolgere correttamente l'attività.
+
+### Pause e sorveglianza sanitaria
+
+Il lavoratore ha diritto a interrompere l'attività con pause o con un cambio di mansione: spetta una pausa di quindici minuti ogni centoventi minuti di applicazione continua al videoterminale (art. 175 d.lgs. n. 81/2008). I lavoratori sono sottoposti a sorveglianza sanitaria per i possibili danni alla vista e alla muscolatura e allo scheletro, con visite di controllo ogni due anni per chi è idoneo con prescrizioni o limitazioni e per chi ha compiuto cinquant'anni, ogni cinque per gli altri, salvo diversa periodicità decisa dal medico competente (art. 176 d.lgs. n. 81/2008). Se le visite lo rendono necessario e non bastano gli occhiali ordinari, il datore fornisce a sue spese dispositivi speciali di correzione visiva. Deve infine assicurare ai lavoratori informazione e formazione sulle misure applicabili al loro posto.
+
+=== pagina 23 ===
+## Capitolo 8 · Protezione dei dati, cybersicurezza e intelligenza artificiale
+
+### Il GDPR e il Codice privacy
+
+La disciplina qui descritta è quella vigente a dicembre 2026. Il testo di riferimento sulla protezione dei dati personali è il reg. (UE) 2016/679, abbreviato in GDPR. È entrato in vigore il 24 maggio 2016, ma i suoi obblighi si applicano soltanto dal 25 maggio 2018. L'Italia lo ha recepito sul piano interno adeguando il proprio Codice privacy, cioè il d.lgs. n. 196 del 2003, con il d.lgs. n. 101 del 2018 (operativo dal 19 settembre 2018); il Codice sopravvive per i profili che il regolamento lascia alla competenza nazionale. Il controllo è affidato a un'autorità indipendente italiana: il Garante, che tutela appunto la protezione dei dati personali.
+
+### Le nozioni di base
+
+Il **dato personale** è qualunque informazione relativa a una persona fisica che sia identificata o che si possa identificare, direttamente o indirettamente: il nome, un numero identificativo, la posizione geografica, un codice online. Si chiama **trattamento** ogni operazione eseguita sui dati, dal momento della raccolta a quello della loro cancellazione. Il **titolare del trattamento** stabilisce gli scopi e gli strumenti; il **responsabile** agisce per suo conto; la persona a cui i dati si riferiscono è l'interessato.
+
+### Principi, basi giuridiche e diritti dell'interessato
+
+L'art. 5 reg. (UE) 2016/679 enuncia i principi che governano ogni trattamento: i dati vanno usati in modo lecito, corretto e trasparente, per finalità determinate, nella misura strettamente necessaria (minimizzazione), esatti, conservati non oltre il tempo utile, e protetti con adeguata sicurezza. Al titolare spetta anche dimostrare di essersi attenuto a tutto ciò, ed è il principio di responsabilizzazione (*accountability*). Perché il trattamento sia lecito serve poi una base giuridica scelta tra quelle dell'art. 6 reg. (UE) 2016/679: tra queste il consenso dell'interessato, la necessità di eseguire un contratto, un dovere imposto dalla legge e il legittimo interesse del titolare. L'interessato può accedere ai propri dati, farli correggere o cancellare (è il cosiddetto diritto all'oblio), chiederne la limitazione, portarli presso un altro titolare e opporsi al trattamento: sono i diritti degli artt. 15-22 reg. (UE) 2016/679.
+
+### Violazioni, sanzioni e social network
+
+Se i dati subiscono una violazione (*data breach*), il titolare deve avvisare il Garante entro 72 ore. Le multe amministrative possono raggiungere venti milioni di euro, oppure, se più alto, il quattro per cento del fatturato annuo mondiale. Nulla cambia per i social network: il regolamento li vincola quando rivolgono i servizi a chi si trova nell'Unione, anche se il loro gestore è stabilito altrove (art. 3 reg. (UE) 2016/679).
+
+### La direttiva NIS 2
+
+Anche la sicurezza informatica è oggi regolata a livello europeo. La direttiva NIS 2, la dir. (UE) 2022/2555, è stata attuata in Italia dal d.lgs. n. 138 del 4 settembre 2024, operativo dal 16 ottobre 2024. Impone ai «soggetti essenziali» e «importanti» che operano in settori come energia, trasporti, credito, salute, infrastrutture digitali e amministrazione pubblica di valutare e ridurre i rischi per le proprie reti e di segnalare gli incidenti rilevanti. Il compito di autorità nazionale spetta all'Agenzia per la cybersicurezza nazionale (ACN), nata con il d.l. n. 82/2021, che funge anche da punto di contatto unico e da CSIRT Italia.
+
+### La legge n. 90 del 2024
+
+La l. n. 90 del 28 giugno 2024, applicabile dal 17 luglio 2024, ha rafforzato le difese informatiche delle amministrazioni, obbligate a comunicare gli incidenti all'ACN, e ha inasprito le sanzioni dei reati informatici. Per l'accesso abusivo (art. 615-ter c.p.) a un sistema informatico la legge prevede la reclusione fino a tre anni, che nei casi aggravati vanno da due a dieci. Un'altra novità è l'estorsione compiuta con reati informatici (art. 629, comma 3, c.p.), punita con la reclusione da sei a dodici anni.
+
+=== pagina 24 ===
+## Intelligenza artificiale e nuove tecnologie
+
+### L'AI Act
+
+Lo stato descritto è quello di dicembre 2026. Il reg. (UE) 2024/1689, noto come AI Act, vale dal 1° agosto 2024 e costituisce il primo quadro generale sull'intelligenza artificiale. Il suo criterio è proporzionare gli obblighi al rischio. Alcune applicazioni sono proibite a partire dal 2 febbraio 2025 (art. 5 reg. (UE) 2024/1689): tecniche che manipolano a livello subliminale, sfruttamento di fragilità delle persone, valutazione sociale dei cittadini e, salvo eccezioni, riconoscimento biometrico remoto in tempo reale nei luoghi pubblici per esigenze di polizia. I sistemi **ad alto rischio** sono sottoposti a obblighi di controllo dei rischi, qualità dei dati, documentazione, trasparenza e supervisione umana; fra essi l'allegato III elenca quelli pensati per assistere l'autorità giudiziaria nel ricercare e interpretare fatti e norme e nell'applicare la legge ai casi. I modelli di IA per finalità generali sono soggetti a obblighi dal 2 agosto 2025. Per i contenuti artificiali, come i *deepfake*, e per le interazioni con una macchina vige un obbligo di informazione (art. 50 reg. (UE) 2024/1689).
+
+### Le correzioni del 2026
+
+Con il reg. (UE) 2026/1744 dell'8 luglio 2026, in vigore dal 27 luglio 2026 e chiamato omnibus digitale sull'IA, l'Unione ha modificato il regolamento del 2024. L'applicazione degli obblighi per i sistemi ad alto rischio elencati nell'allegato III slitta al 2 dicembre 2027, invece del 2 agosto 2026, e per i sistemi che sono componenti di prodotti dell'allegato I al 2 agosto 2028. Il regolamento vieta ora anche i sistemi che generano raffigurazioni intime verosimili di persone riconoscibili, create senza che esse abbiano acconsentito, e quelli che producono materiale pedopornografico, pure quando è in parte artificiale.
+
+### La legge italiana n. 132 del 2025
+
+In Italia la l. n. 132 del 23 settembre 2025, applicabile dal 10 ottobre 2025, completa il quadro europeo. Nelle professioni intellettuali l'IA è ammessa soltanto come ausilio, perché il lavoro del professionista resta prevalente, ed egli deve dire al cliente quali sistemi adopera (art. 13 l. n. 132/2025). Nei giudizi è sempre il magistrato a decidere come si interpreta e si applica la norma, come si valutano fatti e prove e quali provvedimenti adottare (art. 15 l. n. 132/2025): la giustizia predittiva è un supporto, non un sostituto del giudice. L'art. 20 l. n. 132/2025 indica come autorità nazionali per l'IA l'AgID e l'ACN.
+
+In campo penale la legge ha creato un nuovo delitto, la diffusione illecita di contenuti prodotti o modificati con sistemi di IA (art. 612-quater c.p.): chi mette in circolazione senza consenso immagini, filmati o voci falsificati che possono ingannare e provocano un danno ingiusto è punito, su querela, con la reclusione da uno a cinque anni; ha aggiunto inoltre un'aggravante comune a ogni reato quando i sistemi di IA sono stati usati come mezzo insidioso o hanno reso più difficile difendersi (art. 61 c.p., numero 11-undecies).
+
+### Blockchain e smart contract
+
+La **blockchain** è un registro distribuito, cioè una banca di dati copiata su numerosi computer (nodi). Ogni blocco contiene il collegamento crittografico, tramite hash, al blocco che lo precede, e perciò ogni manomissione si vedrebbe subito. Gli *smart contract* sono programmi che danno esecuzione automatica agli accordi. La legge italiana ne parla insieme alle tecnologie a registro distribuito nell'art. 8-ter d.l. n. 135/2018, secondo cui salvare un documento in un registro di questo tipo ha gli effetti di una validazione temporale elettronica ai sensi del regolamento eIDAS.

@@ -1,0 +1,125 @@
+{
+  "documento": "economia-iuris-v1",
+  "edizione": 1,
+  "id": "u14-l1",
+  "titolo": "PIL potenziale, consumo e risparmio",
+  "da": 98,
+  "a": 99,
+  "lezione": "u14-l1",
+  "revisionata": true,
+  "blocchi": [
+    {
+      "id": "p098-b001",
+      "pagina": 98,
+      "markdown": "## Capitolo 24 · PIL e spesa aggregata",
+      "concetti": [
+        "domanda-aggregata"
+      ]
+    },
+    {
+      "id": "p098-b002",
+      "pagina": 98,
+      "markdown": "### PIL corrente e PIL potenziale",
+      "concetti": [
+        "pil-potenziale"
+      ]
+    },
+    {
+      "id": "p098-b003",
+      "pagina": 98,
+      "markdown": "Bisogna distinguere due grandezze.",
+      "concetti": []
+    },
+    {
+      "id": "p098-b004",
+      "pagina": 98,
+      "markdown": "- Il **PIL potenziale** è il massimo che un'economia potrebbe ottenere quando nessun fattore produttivo resta inutilizzato.\n- Il **[[pil-potenziale|PIL corrente]]** è il prodotto effettivo del sistema economico in quel momento. Può essere diverso da quello potenziale, e allora si crea un vuoto, o *gap*.",
+      "concetti": [
+        "pil-potenziale"
+      ]
+    },
+    {
+      "id": "p098-b005",
+      "pagina": 98,
+      "markdown": "La differenza tra prodotto corrente e prodotto potenziale è detta **output gap**. Se è negativo, l'economia produce meno di quanto potrebbe, e parte dei fattori produttivi resta inutilizzata.",
+      "concetti": [
+        "pil-potenziale"
+      ]
+    },
+    {
+      "id": "p098-b006",
+      "pagina": 98,
+      "markdown": "### Una statistica",
+      "concetti": []
+    },
+    {
+      "id": "p098-b007",
+      "pagina": 98,
+      "markdown": "Un grafico mostra l'andamento in Italia, per gli anni dal 2002 al 2017, di consumo, investimento e risparmio in percentuale del PIL. Si leggono tre linee quasi piatte: il consumo si colloca a un livello molto più alto delle altre due, indicativamente intorno ai quattro quinti del PIL, mentre investimento e risparmio si muovono vicini, intorno a un quinto. Il consumo è dunque di gran lunga la componente più grande della domanda.",
+      "concetti": []
+    },
+    {
+      "id": "p099-b001",
+      "pagina": 99,
+      "markdown": "### Il consumo",
+      "concetti": []
+    },
+    {
+      "id": "p099-b002",
+      "pagina": 99,
+      "markdown": "Il reddito delle famiglie ha due destinazioni, il **consumo** e il **risparmio**. Il **[[reddito-disponibile|reddito disponibile]]** è la somma su cui le famiglie possono fare queste scelte: nasce dal contributo dato al sistema con i fattori produttivi; a quel reddito si sommano i trasferimenti e si tolgono le imposte, secondo la formula Y + B − Td.",
+      "concetti": [
+        "reddito-disponibile"
+      ]
+    },
+    {
+      "id": "p099-b003",
+      "pagina": 99,
+      "markdown": "### Il consumo in funzione del reddito",
+      "concetti": []
+    },
+    {
+      "id": "p099-b004",
+      "pagina": 99,
+      "markdown": "La **[[funzione-del-consumo|funzione di consumo]]** lega la spesa per consumi delle famiglie al loro reddito disponibile. Per semplificare si suppone che il consumo sia una quota costante del reddito, e che esista un consumo anche quando il reddito è zero, finanziato con sussidi, trasferimenti dello Stato o aiuti familiari. La retta di consumo non parte quindi dall'origine ma da un valore positivo, il **consumo di sussistenza**, che nell'esempio vale 8. La pendenza della retta è la **[[propensione-marginale-al-consumo|propensione marginale al consumo]]**: indica quanta parte di ogni unità aggiuntiva di reddito viene consumata. Nell'esempio vale 0,7: per ogni euro in più si consumano 70 centesimi. La funzione è dunque C = 8 + 0,7·Y.",
+      "concetti": [
+        "funzione-del-consumo",
+        "propensione-marginale-al-consumo",
+        "reddito-disponibile"
+      ]
+    },
+    {
+      "id": "p099-b005",
+      "pagina": 99,
+      "markdown": "La propensione marginale al consumo è considerata costante per semplicità. Nella realtà diminuisce all'aumentare del reddito, perché chi guadagna di più consuma una percentuale minore del suo reddito, e la vera funzione di consumo ha andamento curvo.",
+      "concetti": [
+        "propensione-marginale-al-consumo",
+        "funzione-del-consumo"
+      ]
+    },
+    {
+      "id": "p099-b006",
+      "pagina": 99,
+      "markdown": "### La funzione di risparmio",
+      "concetti": []
+    },
+    {
+      "id": "p099-b007",
+      "pagina": 99,
+      "markdown": "Dalla funzione di consumo si ricava quella di risparmio. Se il consumo è C = a + b·Y, con a pari al consumo di sussistenza e b alla propensione marginale al consumo, e il risparmio è reddito meno consumo, S = Y − C, allora S = −a + (1 − b)·Y. Nell'esempio, S = −8 + 0,3·Y. Il coefficiente di Y è dunque 1 − b e non b.",
+      "concetti": [
+        "propensione-marginale-al-consumo",
+        "funzione-del-consumo"
+      ]
+    },
+    {
+      "id": "p099-b008",
+      "pagina": 99,
+      "markdown": "La funzione di risparmio è speculare a quella di consumo: poiché tutto il reddito è speso o risparmiato, ciascuna si ricava dall'altra. Con reddito nullo il risparmio è negativo: chi vive di consumi di sussistenza non risparmia e può arrivare a indebitarsi. La **[[propensione-marginale-al-risparmio|propensione marginale al risparmio]]** è ciò che manca a 1 per arrivare alla propensione marginale al consumo: 1 − b, cioè 0,3 nell'esempio.",
+      "concetti": [
+        "propensione-marginale-al-risparmio",
+        "propensione-marginale-al-consumo"
+      ]
+    }
+  ]
+}

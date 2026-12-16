@@ -47,15 +47,17 @@ export function preparaRicerca(slugs: string[]) {
   for (const s of mancanti) imposta(s, 'carico');
   const w = avviaWorker();
   if (w) { w.postMessage({ tipo: 'carica', materie: mancanti.map((slug) => ({ slug, url: urlIndice(slug) })) } satisfies Richiesta); return; }
-  // senza Worker: stesso motore nella pagina
-  for (const slug of mancanti) void (async () => {
-    try {
-      const motore = await ripiego!;
-      const r = await fetch(urlIndice(slug));
-      if (!r.ok) throw new Error(String(r.status));
-      ripiegoMaterie.set(slug, motore.preparaMateria(await r.json()));
-      imposta(slug, 'pronta');
-    } catch { imposta(slug, 'errore'); }
+  // senza Worker: stesso motore nella pagina, una materia dopo l'altra
+  void (async () => {
+    for (const slug of mancanti) {
+      try {
+        const motore = await ripiego!;
+        const r = await fetch(urlIndice(slug));
+        if (!r.ok) throw new Error(String(r.status));
+        ripiegoMaterie.set(slug, motore.preparaMateria(await motore.unisciRaccolte(await r.json(), urlIndice(slug))));
+        imposta(slug, 'pronta');
+      } catch { imposta(slug, 'errore'); }
+    }
   })();
 }
 

@@ -1,0 +1,3460 @@
+{
+ "versione": 1,
+ "materia": {
+  "slug": "abilita-informatiche-per-giuristi",
+  "cartella": "Abilita Informatiche per Giuristi",
+  "nome": "Abilità informatiche per giuristi",
+  "anno": 4,
+  "genere": "positivo",
+  "testoIuris": "informatica-iuris.txt"
+ },
+ "fonti": [
+  {
+   "id": "dispensa",
+   "file": "testo/informatica-dispensa.txt",
+   "pdf": "~/Desktop/pdf /4 anno/informatica.pdf",
+   "descrizione": "Dispensa senza autore (18 pp.): hardware e software, reti, OpenOffice Writer e Impress, software libero e licenze, crittografia e firma digitale, posta elettronica e PEC, informatica giuridica e banche dati, reati informatici, videoterminali",
+   "pagine": 18,
+   "parole": 11270,
+   "uso": "ossatura",
+   "aggiornataAl": 2008
+  },
+  {
+   "id": "aggiornamenti-ufficiali",
+   "file": "lavoro/fonte.txt (pp. 13, 16, 19, 23, 24)",
+   "pdf": null,
+   "descrizione": "Cinque pagine di aggiornamento compilate nello stadio di piano sulle fonti ufficiali (Normattiva, EUR-Lex, Parlamento europeo, Commissione europea), per le parti del programma ufficiale che la dispensa non copre: documento informatico e firme oggi, identità e domicilio digitale, processo telematico, protezione dei dati e cybersicurezza, intelligenza artificiale e blockchain",
+   "pagine": 5,
+   "parole": 2365,
+   "uso": "ossatura",
+   "aggiornataAl": 2026
+  },
+  {
+   "id": "quiz",
+   "file": "testo/informatica-quiz.txt",
+   "pdf": "~/Desktop/pdf /4 anno/Risposte Informatica.pdf",
+   "descrizione": "Quesiti a risposta chiusa con la risposta (2 pp., 66 voci per temi, alcune ripetute: 61 quesiti distinti)",
+   "pagine": 2,
+   "parole": 1266,
+   "uso": "tracce",
+   "aggiornataAl": null
+  }
+ ],
+ "ossatura": {
+  "pagine": 24,
+  "parole": 13635,
+  "concordanza": [
+   {
+    "iuris": [
+     1,
+     2
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     1,
+     2
+    ]
+   },
+   {
+    "iuris": [
+     3,
+     3
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     3,
+     3
+    ],
+    "nota": "p. 3 fino a «RETI INFORMATICHE» escluso"
+   },
+   {
+    "iuris": [
+     4,
+     4
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     3,
+     4
+    ],
+    "nota": "da «RETI INFORMATICHE» (p. 3) a «OPENOFFICE WRITER» escluso (p. 4)"
+   },
+   {
+    "iuris": [
+     5,
+     5
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     4,
+     5
+    ],
+    "nota": "da «OPENOFFICE WRITER» (fine p. 4) a tutta la p. 5"
+   },
+   {
+    "iuris": [
+     6,
+     6
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     6,
+     7
+    ],
+    "nota": "p. 6 più l'inizio di p. 7 (Interazioni), fino a «Software e Opere Libere» escluso"
+   },
+   {
+    "iuris": [
+     7,
+     8
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     7,
+     8
+    ],
+    "nota": "da «Software e Opere Libere»"
+   },
+   {
+    "iuris": [
+     9,
+     9
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     9,
+     10
+    ],
+    "nota": "p. 9 più l'inizio di p. 10 (fine delle Creative Commons), fino a «CRITTOGRAFIA E FIRMA DIGITALE» escluso"
+   },
+   {
+    "iuris": [
+     10,
+     11
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     10,
+     11
+    ],
+    "nota": "da «CRITTOGRAFIA E FIRMA DIGITALE»"
+   },
+   {
+    "iuris": [
+     12,
+     12
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     12,
+     12
+    ],
+    "nota": "p. 12 fino a «STRUMENTI INFORMATICI DI COMUNICAZIONE» escluso"
+   },
+   {
+    "iuris": [
+     13,
+     13
+    ],
+    "fonte": "aggiornamenti-ufficiali",
+    "pagine": [
+     1,
+     1
+    ]
+   },
+   {
+    "iuris": [
+     14,
+     14
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     12,
+     13
+    ],
+    "nota": "da «STRUMENTI INFORMATICI DI COMUNICAZIONE» (p. 12) a tutta la p. 13"
+   },
+   {
+    "iuris": [
+     15,
+     15
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     14,
+     14
+    ],
+    "nota": "p. 14 fino a «BANCHE DATI» escluso"
+   },
+   {
+    "iuris": [
+     16,
+     16
+    ],
+    "fonte": "aggiornamenti-ufficiali",
+    "pagine": [
+     2,
+     2
+    ]
+   },
+   {
+    "iuris": [
+     17,
+     18
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     14,
+     15
+    ],
+    "nota": "da «BANCHE DATI» (p. 14)"
+   },
+   {
+    "iuris": [
+     19,
+     19
+    ],
+    "fonte": "aggiornamenti-ufficiali",
+    "pagine": [
+     3,
+     3
+    ]
+   },
+   {
+    "iuris": [
+     20,
+     20
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     16,
+     16
+    ]
+   },
+   {
+    "iuris": [
+     21,
+     21
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     17,
+     17
+    ],
+    "nota": "p. 17 fino a «VIDEOTERMINALI E SICUREZZA» escluso"
+   },
+   {
+    "iuris": [
+     22,
+     22
+    ],
+    "fonte": "dispensa",
+    "pagine": [
+     17,
+     18
+    ],
+    "nota": "da «VIDEOTERMINALI E SICUREZZA» (p. 17) a tutta la p. 18"
+   },
+   {
+    "iuris": [
+     23,
+     24
+    ],
+    "fonte": "aggiornamenti-ufficiali",
+    "pagine": [
+     4,
+     5
+    ]
+   }
+  ],
+  "note": "Testo pulito: tolte le righe «[riquadro illeggibile]» (logo del PDF) e i numeri «N di 18»; ricostruite le lettere accentate cadute («pu» → «può», «tent» → «tentò», «ci che» → «ciò che»…) e le parole spezzate («V on Neumann», «CHIA VE»). Perché ogni argomento cominci a inizio pagina, ai confini alcuni pezzi sono stati spostati tra pagine vicine (vedi concordanza). Pagine brevi: 12 (193 parole, procedura di firma) e 15 (113 parole, fine della PEC). Pagine 13, 16, 19, 23 e 24: aggiornamenti dal diritto vigente compilati sulle fonti ufficiali (dichiarati nelle prime righe). Errori della dispensa da correggere: p. 14 «legge n. 16 del 2003» (la PEC è del d.P.R. n. 68/2005); p. 8 la GPL «contiene 12 articoli» è la versione 2; p. 21 il dipendente pubblico che naviga su internet per scopi personali «incorre nel reato di peculato» (affermazione troppo assoluta: formulazione prudente, vedi dubbi); p. 21 «per esserci diffamazione il messaggio deve essere trasmesso da almeno due persone» (art. 595 c.p.: comunicando con più persone); p. 4 «Netscape e Explorer»: browser storici."
+ },
+ "unita": [
+  {
+   "id": "u01",
+   "ordine": 1,
+   "titolo": "Il computer, il sistema operativo e le reti",
+   "capitolo": "dispensa pp. 1-4 (sistema informatico, sistema operativo, sicurezza, reti)",
+   "pagine": [
+    1,
+    4
+   ],
+   "blocco": "g1",
+   "lezioni": [
+    {
+     "id": "u01-l1",
+     "titolo": "Architettura del computer e memorie",
+     "pagine": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": "u01-l2",
+     "titolo": "Software, sistema operativo e sicurezza informatica",
+     "pagine": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": "u01-l3",
+     "titolo": "Reti di calcolatori e World Wide Web",
+     "pagine": [
+      4,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u02",
+   "ordine": 2,
+   "titolo": "Scrivere e presentare: Writer e Impress",
+   "capitolo": "dispensa pp. 4-7 (OpenOffice Writer e Impress)",
+   "pagine": [
+    5,
+    6
+   ],
+   "blocco": "g1",
+   "lezioni": [
+    {
+     "id": "u02-l1",
+     "titolo": "L'elaborazione dei testi con Writer",
+     "pagine": [
+      5,
+      5
+     ]
+    },
+    {
+     "id": "u02-l2",
+     "titolo": "Le presentazioni multimediali con Impress",
+     "pagine": [
+      6,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u03",
+   "ordine": 3,
+   "titolo": "Software libero, diritto d'autore e licenze",
+   "capitolo": "dispensa pp. 7-10 (software e opere libere)",
+   "pagine": [
+    7,
+    9
+   ],
+   "blocco": "g1",
+   "lezioni": [
+    {
+     "id": "u03-l1",
+     "titolo": "Il software nel diritto d'autore e il movimento del software libero",
+     "pagine": [
+      7,
+      7
+     ]
+    },
+    {
+     "id": "u03-l2",
+     "titolo": "Copyleft e licenze libere: GPL, LGPL, GFDL e Creative Commons",
+     "pagine": [
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u04",
+   "ordine": 4,
+   "titolo": "Crittografia, firma digitale e documento informatico",
+   "capitolo": "dispensa pp. 10-12 (crittografia e firma digitale) + pagina di aggiornamento A (p. 13)",
+   "pagine": [
+    10,
+    13
+   ],
+   "blocco": "g2",
+   "lezioni": [
+    {
+     "id": "u04-l1",
+     "titolo": "Sicurezza dei dati, cifratura e certificati digitali",
+     "pagine": [
+      10,
+      11
+     ]
+    },
+    {
+     "id": "u04-l2",
+     "titolo": "Hash, firma digitale e valore del documento informatico",
+     "pagine": [
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u05",
+   "ordine": 5,
+   "titolo": "Posta elettronica, PEC e identità digitale",
+   "capitolo": "dispensa pp. 12-14 (posta elettronica e PEC) + pagina di aggiornamento B (p. 16)",
+   "pagine": [
+    14,
+    16
+   ],
+   "blocco": "g2",
+   "lezioni": [
+    {
+     "id": "u05-l1",
+     "titolo": "Posta elettronica e funzionamento della PEC",
+     "pagine": [
+      14,
+      14
+     ]
+    },
+    {
+     "id": "u05-l2",
+     "titolo": "Valore legale della PEC, domicilio digitale e identità digitale",
+     "pagine": [
+      15,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u06",
+   "ordine": 6,
+   "titolo": "Informatica giuridica, banche dati e processo telematico",
+   "capitolo": "dispensa pp. 14-15 (banche dati) + pagina di aggiornamento C (p. 19)",
+   "pagine": [
+    17,
+    19
+   ],
+   "blocco": "g2",
+   "lezioni": [
+    {
+     "id": "u06-l1",
+     "titolo": "Informatica giuridica e banche dati",
+     "pagine": [
+      17,
+      17
+     ]
+    },
+    {
+     "id": "u06-l2",
+     "titolo": "Ricerca normativa, Normattiva e processo telematico",
+     "pagine": [
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u07",
+   "ordine": 7,
+   "titolo": "Reati informatici e lavoro al videoterminale",
+   "capitolo": "dispensa pp. 16-18 (cyber crimes, videoterminali)",
+   "pagine": [
+    20,
+    22
+   ],
+   "blocco": "g2",
+   "lezioni": [
+    {
+     "id": "u07-l1",
+     "titolo": "Reati informatici e illeciti in rete",
+     "pagine": [
+      20,
+      21
+     ]
+    },
+    {
+     "id": "u07-l2",
+     "titolo": "Il lavoro al videoterminale",
+     "pagine": [
+      22,
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u08",
+   "ordine": 8,
+   "titolo": "Protezione dei dati, cybersicurezza e intelligenza artificiale",
+   "capitolo": "pagine di aggiornamento D ed E (pp. 23-24)",
+   "pagine": [
+    23,
+    24
+   ],
+   "blocco": "g2",
+   "lezioni": [
+    {
+     "id": "u08-l1",
+     "titolo": "Protezione dei dati personali e cybersicurezza",
+     "pagine": [
+      23,
+      23
+     ]
+    },
+    {
+     "id": "u08-l2",
+     "titolo": "Intelligenza artificiale e nuove tecnologie",
+     "pagine": [
+      24,
+      24
+     ]
+    }
+   ]
+  }
+ ],
+ "blocchi": [
+  {
+   "id": "g1",
+   "pagine": [
+    1,
+    9
+   ],
+   "unita": [
+    "u01",
+    "u02",
+    "u03"
+   ],
+   "parole": 5754,
+   "integrare": [
+    {
+     "fonte": "quiz",
+     "pagine": [
+      1001,
+      1002
+     ],
+     "temi": "quiz d'esame su hardware, sistemi operativi, memoria, reti, Writer/Impress, licenze, Stallman (tracce esame-quiz del blocco)"
+    }
+   ],
+   "note": "Pagine brevi e tecniche: le sintesi spiegano anche le operazioni pratiche dei programmi (menu, comandi) perché il quiz le chiede. Ogni quiz del blocco diventa una multipla o un vero/falso con \"esame\": [\"quiz\"] nella lezione indicata dalla traccia, più una aperta d'esame per lezione."
+  },
+  {
+   "id": "g2",
+   "pagine": [
+    10,
+    24
+   ],
+   "unita": [
+    "u04",
+    "u05",
+    "u06",
+    "u07",
+    "u08"
+   ],
+   "parole": 7881,
+   "integrare": [
+    {
+     "fonte": "quiz",
+     "pagine": [
+      1001,
+      1002
+     ],
+     "temi": "quiz d'esame su cifratura, hash, firma digitale, PEC, posta elettronica, banche dati e Normattiva"
+    }
+   ],
+   "note": "Le pp. 13, 16, 19, 23 e 24 sono pagine di aggiornamento compilate sulle fonti ufficiali (non della dispensa): il testo IURIS le riscrive come le altre e le sintesi le trattano come parte del programma (moduli 1, 3 e 4 del programma ufficiale). Applicare gli aggiornamenti agg-05…agg-17 senza ricercarli di nuovo; agg-17 è da formulare con prudenza."
+  }
+ ],
+ "voci": [
+  {
+   "id": "sistema-informatico",
+   "nome": "Sistema informatico",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "architettura-di-von-neumann",
+   "nome": "Architettura di von Neumann",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "processore-cpu",
+   "nome": "Processore (CPU)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l1",
+   "riuso": null,
+   "nota": "con unità di controllo, registri e clock"
+  },
+  {
+   "id": "unita-aritmetico-logica",
+   "nome": "Unità aritmetico-logica (ALU)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "memoria-centrale",
+   "nome": "Memoria centrale (RAM e ROM)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "memoria-cache",
+   "nome": "Memoria cache",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "memoria-di-massa",
+   "nome": "Memoria di massa",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l1",
+   "riuso": null,
+   "nota": "magnetica e ottica"
+  },
+  {
+   "id": "scheda-video-e-gpu",
+   "nome": "Scheda video e GPU",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sistema-binario",
+   "nome": "Sistema binario, bit e byte",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "software-operativo-e-applicativo",
+   "nome": "Software operativo e software applicativo",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sistema-operativo",
+   "nome": "Sistema operativo",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l2",
+   "riuso": null,
+   "nota": "con la struttura a strati (macchine virtuali)"
+  },
+  {
+   "id": "kernel-e-shell",
+   "nome": "Kernel e shell",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "multitasking",
+   "nome": "Multitasking e time slice",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "processo-informatico",
+   "nome": "Processo (programma in esecuzione)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l2",
+   "riuso": null,
+   "nota": "il processo in informatica, non quello giudiziario; stati Ready, Running, Waiting"
+  },
+  {
+   "id": "file-system",
+   "nome": "File system",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "virus-informatico",
+   "nome": "Virus informatico e malware",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l2",
+   "riuso": null,
+   "nota": "worm, cavalli di Troia"
+  },
+  {
+   "id": "antivirus-e-firewall",
+   "nome": "Antivirus e firewall",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "rete-di-calcolatori",
+   "nome": "Rete di calcolatori",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l3",
+   "riuso": null,
+   "nota": "LAN, MAN, WAN"
+  },
+  {
+   "id": "topologie-di-rete",
+   "nome": "Topologie di rete (anello, bus, stella)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l3",
+   "riuso": null,
+   "nota": "con hub e switch nelle reti a stella"
+  },
+  {
+   "id": "protocolli-di-accesso",
+   "nome": "Protocolli di accesso (token ring e CSMA/CD)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l3",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "modello-client-server",
+   "nome": "Modello client/server e reti peer to peer",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l3",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "reti-a-commutazione",
+   "nome": "Reti a commutazione di circuito e di pacchetto",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l3",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "world-wide-web",
+   "nome": "World Wide Web",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l3",
+   "riuso": null,
+   "nota": "ipertesto, HTTP, browser, motori di ricerca"
+  },
+  {
+   "id": "tim-berners-lee",
+   "nome": "Tim Berners-Lee",
+   "tipo": "persona",
+   "blocco": "g1",
+   "unita": "u01",
+   "lezione": "u01-l3",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "suite-openoffice",
+   "nome": "OpenOffice (suite per l'ufficio)",
+   "tipo": "opera",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l1",
+   "riuso": null,
+   "nota": "oggi Apache OpenOffice e LibreOffice"
+  },
+  {
+   "id": "wysiwyg",
+   "nome": "WYSIWYG",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "paragrafo-elaborazione-testi",
+   "nome": "Paragrafo (elaborazione dei testi)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l1",
+   "riuso": null,
+   "nota": "elementi del documento: paragrafo, riga, carattere; caratteri non stampabili"
+  },
+  {
+   "id": "operazioni-di-editing",
+   "nome": "Operazioni di editing (copia, taglia, incolla)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l1",
+   "riuso": null,
+   "nota": "con incolla speciale"
+  },
+  {
+   "id": "livelli-di-formattazione",
+   "nome": "Formattazione di carattere, paragrafo e pagina",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l1",
+   "riuso": null,
+   "nota": "allineamento, giustificazione, interlinea, intestazione"
+  },
+  {
+   "id": "stile-di-formattazione",
+   "nome": "Stile di formattazione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "interruzioni-di-riga-colonna-pagina",
+   "nome": "Interruzioni di riga, di colonna e di pagina",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "modello-di-documento",
+   "nome": "Modello di documento",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l1",
+   "riuso": null,
+   "nota": "con didascalie e campi"
+  },
+  {
+   "id": "presentazione-multimediale",
+   "nome": "Presentazione multimediale (Impress)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "diapositiva",
+   "nome": "Diapositiva",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l2",
+   "riuso": null,
+   "nota": "modalità di visualizzazione"
+  },
+  {
+   "id": "pagina-master",
+   "nome": "Pagina master",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "layout-della-diapositiva",
+   "nome": "Layout della diapositiva",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "effetto-di-transizione",
+   "nome": "Effetto di transizione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "animazione-personalizzata",
+   "nome": "Animazione personalizzata",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "interazione-tra-diapositive",
+   "nome": "Interazione tra diapositive",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "lezione": "u02-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "programmi-per-elaboratore",
+   "nome": "Programmi per elaboratore",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto commerciale 1"
+  },
+  {
+   "id": "diritto-d-autore",
+   "nome": "Diritto d'autore",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto commerciale 1; diritti morali e patrimoniali"
+  },
+  {
+   "id": "legge-sul-diritto-d-autore",
+   "nome": "Legge sul diritto d'autore (l. n. 633/1941)",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto commerciale 1"
+  },
+  {
+   "id": "licenza-d-uso-del-software",
+   "nome": "Licenza d'uso del software",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": "licenziante e licenziatario"
+  },
+  {
+   "id": "registro-pubblico-programmi-per-elaboratore",
+   "nome": "Registro pubblico speciale per i programmi per elaboratore",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": "tenuto dalla SIAE"
+  },
+  {
+   "id": "software-libero",
+   "nome": "Software libero",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "quattro-liberta-del-software-libero",
+   "nome": "Quattro libertà del software libero",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "richard-stallman",
+   "nome": "Richard Stallman",
+   "tipo": "persona",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "progetto-gnu",
+   "nome": "Progetto GNU",
+   "tipo": "opera",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "free-software-foundation",
+   "nome": "Free Software Foundation",
+   "tipo": "gruppo",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "linus-torvalds",
+   "nome": "Linus Torvalds",
+   "tipo": "persona",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": "Linux"
+  },
+  {
+   "id": "open-source-initiative",
+   "nome": "Open Source Initiative",
+   "tipo": "gruppo",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l1",
+   "riuso": null,
+   "nota": "con la Open Source Definition; Eric Raymond"
+  },
+  {
+   "id": "copyleft",
+   "nome": "Copyleft",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l2",
+   "riuso": null,
+   "nota": "forte e debole; clausola di viralità"
+  },
+  {
+   "id": "licenza-gnu-gpl",
+   "nome": "Licenza GNU GPL",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "licenza-gnu-lgpl",
+   "nome": "Licenza GNU LGPL",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "licenze-open-source",
+   "nome": "Licenze open source (copyleft e non copyleft)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l2",
+   "riuso": null,
+   "nota": "patch"
+  },
+  {
+   "id": "licenza-gnu-fdl",
+   "nome": "Licenza GNU FDL (GFDL)",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l2",
+   "riuso": null,
+   "nota": "copia trasparente e opaca"
+  },
+  {
+   "id": "sezione-secondaria-invariante",
+   "nome": "Sezione secondaria invariante",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "opera-derivata-e-collezione",
+   "nome": "Opera derivata, collezione e aggregato",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "licenze-creative-commons",
+   "nome": "Licenze Creative Commons",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u03",
+   "lezione": "u03-l2",
+   "riuso": null,
+   "nota": "BY, ND, NC, SA; legal code, commons deed, digital code"
+  },
+  {
+   "id": "obiettivi-della-sicurezza-informatica",
+   "nome": "Obiettivi della sicurezza informatica",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l1",
+   "riuso": null,
+   "nota": "confidenzialità, autenticazione, integrità, non ripudio"
+  },
+  {
+   "id": "crittografia",
+   "nome": "Crittografia",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l1",
+   "riuso": null,
+   "nota": "crittologia e crittoanalisi; algoritmo e chiave"
+  },
+  {
+   "id": "cifrario-di-cesare",
+   "nome": "Cifrario di Cesare",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "crittografia-simmetrica",
+   "nome": "Crittografia simmetrica",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "crittografia-asimmetrica",
+   "nome": "Crittografia asimmetrica",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l1",
+   "riuso": null,
+   "nota": "chiave pubblica e privata; riservatezza e autenticazione"
+  },
+  {
+   "id": "cifratura-ibrida",
+   "nome": "Cifratura ibrida",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "certificato-digitale",
+   "nome": "Certificato digitale",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "autorita-di-certificazione",
+   "nome": "Autorità di certificazione",
+   "tipo": "organo",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l1",
+   "riuso": null,
+   "nota": "oggi prestatore di servizi fiduciari qualificato"
+  },
+  {
+   "id": "revoca-e-sospensione-dei-certificati",
+   "nome": "Revoca e sospensione dei certificati (CRL e CSL)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "funzione-di-hash",
+   "nome": "Funzione di hash (impronta)",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "firma-digitale",
+   "nome": "Firma digitale",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l2",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto amministrativo 1"
+  },
+  {
+   "id": "documento-informatico",
+   "nome": "Documento informatico",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l2",
+   "riuso": null,
+   "nota": "art. 20 CAD"
+  },
+  {
+   "id": "firme-elettroniche",
+   "nome": "Firme elettroniche (semplice, avanzata, qualificata)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "regolamento-eidas",
+   "nome": "Regolamento eIDAS (reg. (UE) n. 910/2014)",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l2",
+   "riuso": null,
+   "nota": "con la modifica del reg. (UE) 2024/1183"
+  },
+  {
+   "id": "codice-dell-amministrazione-digitale",
+   "nome": "Codice dell'amministrazione digitale (CAD)",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l2",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto amministrativo 1"
+  },
+  {
+   "id": "agenzia-per-l-italia-digitale",
+   "nome": "Agenzia per l'Italia digitale (AgID)",
+   "tipo": "organo",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l2",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto amministrativo 1; erede di CNIPA e DigitPA"
+  },
+  {
+   "id": "portafoglio-europeo-di-identita-digitale",
+   "nome": "Portafoglio europeo di identità digitale (IT-Wallet)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "scrittura-privata",
+   "nome": "Scrittura privata",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "lezione": "u04-l2",
+   "riuso": "diritto-privato",
+   "nota": "efficacia dell'art. 2702 c.c. del documento informatico firmato"
+  },
+  {
+   "id": "posta-elettronica",
+   "nome": "Posta elettronica",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l1",
+   "riuso": null,
+   "nota": "indirizzo e chiocciola; accesso web e client"
+  },
+  {
+   "id": "ray-tomlinson",
+   "nome": "Ray Tomlinson",
+   "tipo": "persona",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "protocolli-smtp-e-pop3",
+   "nome": "Protocolli SMTP e POP3",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "posta-elettronica-certificata",
+   "nome": "Posta elettronica certificata (PEC)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l1",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto amministrativo 1"
+  },
+  {
+   "id": "gestore-pec",
+   "nome": "Gestore di posta elettronica certificata",
+   "tipo": "organo",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l1",
+   "riuso": null,
+   "nota": "punto di accesso, di ricezione, di consegna"
+  },
+  {
+   "id": "ricevute-pec",
+   "nome": "Ricevute della PEC (accettazione, presa in carico, consegna)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "busta-di-trasporto",
+   "nome": "Busta di trasporto",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "mancata-consegna-pec",
+   "nome": "Mancata consegna e ritardi della PEC",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l2",
+   "riuso": null,
+   "nota": "virus nel messaggio; avvisi dopo 12 e 24 ore"
+  },
+  {
+   "id": "domicilio-digitale",
+   "nome": "Domicilio digitale",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l2",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto amministrativo 1"
+  },
+  {
+   "id": "indice-nazionale-domicili-digitali",
+   "nome": "Indici dei domicili digitali (INAD, INI-PEC, IPA)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "identita-digitale",
+   "nome": "Identità digitale",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "spid",
+   "nome": "Sistema pubblico di identità digitale (SPID)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "carta-d-identita-elettronica",
+   "nome": "Carta d'identità elettronica (CIE)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "lezione": "u05-l2",
+   "riuso": null,
+   "nota": "e CNS"
+  },
+  {
+   "id": "informatica-giuridica",
+   "nome": "Informatica giuridica",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l1",
+   "riuso": null,
+   "nota": "in senso stretto e in senso lato; documentale, metadocumentale, giudiziaria"
+  },
+  {
+   "id": "giurimetria",
+   "nome": "Giurimetria",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "lee-loevinger",
+   "nome": "Lee Loevinger",
+   "tipo": "persona",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "mario-losano",
+   "nome": "Mario G. Losano",
+   "tipo": "persona",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "giuscibernetica",
+   "nome": "Giuscibernetica",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "informatica-giuridica-documentale",
+   "nome": "Informatica giuridica documentale",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "banca-dati-giuridica",
+   "nome": "Banca dati giuridica",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l1",
+   "riuso": null,
+   "nota": "testuali e bibliografiche, online e offline; indicizzazione totale"
+  },
+  {
+   "id": "ricerca-per-estremi-e-testuale",
+   "nome": "Ricerca per estremi e ricerca testuale",
+   "tipo": "procedura",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "operatori-booleani",
+   "nome": "Operatori booleani (AND, OR, NOT)",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "operatore-di-prossimita",
+   "nome": "Operatore di prossimità (NEAR)",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "normattiva",
+   "nome": "Normattiva",
+   "tipo": "fonte",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l2",
+   "riuso": null,
+   "nota": "ricerca semplice e avanzata"
+  },
+  {
+   "id": "multivigenza",
+   "nome": "Multivigenza",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "banche-dati-pubbliche-gratuite",
+   "nome": "Banche dati giuridiche pubbliche e gratuite",
+   "tipo": "fonte",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l2",
+   "riuso": null,
+   "nota": "Corte costituzionale, Consiglio di Stato, Corte dei conti, EUR-Lex"
+  },
+  {
+   "id": "processo-civile-telematico",
+   "nome": "Processo civile telematico",
+   "tipo": "procedura",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l2",
+   "riuso": null,
+   "nota": "art. 196-quater disp. att. c.p.c."
+  },
+  {
+   "id": "processo-penale-telematico",
+   "nome": "Processo penale telematico",
+   "tipo": "procedura",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l2",
+   "riuso": null,
+   "nota": "artt. 110, 111-bis, 111-ter c.p.p."
+  },
+  {
+   "id": "fascicolo-informatico",
+   "nome": "Fascicolo informatico",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u06",
+   "lezione": "u06-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "reati-informatici",
+   "nome": "Reati informatici",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l1",
+   "riuso": null,
+   "nota": "tradizionali e nuovi"
+  },
+  {
+   "id": "frode-informatica",
+   "nome": "Frode informatica",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l1",
+   "riuso": null,
+   "nota": "art. 640-ter c.p."
+  },
+  {
+   "id": "phishing",
+   "nome": "Phishing",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "accesso-abusivo-a-un-sistema-informatico",
+   "nome": "Accesso abusivo a un sistema informatico",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l1",
+   "riuso": null,
+   "nota": "art. 615-ter c.p.; definito qui, citato in u08"
+  },
+  {
+   "id": "atti-persecutori",
+   "nome": "Atti persecutori (stalking)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l1",
+   "riuso": null,
+   "nota": "art. 612-bis c.p."
+  },
+  {
+   "id": "diffamazione-online",
+   "nome": "Diffamazione online",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l1",
+   "riuso": null,
+   "nota": "art. 595 c.p.; con l'ingiuria depenalizzata nel 2016"
+  },
+  {
+   "id": "sostituzione-di-persona",
+   "nome": "Sostituzione di persona",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l1",
+   "riuso": null,
+   "nota": "art. 494 c.p.; falsi profili"
+  },
+  {
+   "id": "vilipendio-di-confessione-religiosa",
+   "nome": "Offese a una confessione religiosa mediante vilipendio di persone",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l1",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto ecclesiastico; art. 403 c.p."
+  },
+  {
+   "id": "pirateria-digitale",
+   "nome": "Pirateria digitale",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l1",
+   "riuso": null,
+   "nota": "con la l. n. 93/2023 e i poteri dell'AGCOM"
+  },
+  {
+   "id": "centro-nazionale-contrasto-pedopornografia",
+   "nome": "Centro nazionale per il contrasto della pedopornografia online",
+   "tipo": "organo",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "testo-unico-sicurezza",
+   "nome": "Testo unico sulla salute e sicurezza sul lavoro",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l2",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto del lavoro; d.lgs. n. 81/2008, titolo VII"
+  },
+  {
+   "id": "lavoro-al-videoterminale",
+   "nome": "Lavoro al videoterminale",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l2",
+   "riuso": null,
+   "nota": "videoterminale, posto di lavoro, lavoratore"
+  },
+  {
+   "id": "requisiti-della-postazione-al-videoterminale",
+   "nome": "Requisiti della postazione al videoterminale",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l2",
+   "riuso": null,
+   "nota": "schermo, tastiera, piano, sedile, ambiente, software"
+  },
+  {
+   "id": "pause-del-videoterminalista",
+   "nome": "Pause del lavoratore al videoterminale",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sorveglianza-sanitaria-videoterminalisti",
+   "nome": "Sorveglianza sanitaria dei lavoratori al videoterminale",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u07",
+   "lezione": "u07-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "regolamento-generale-protezione-dati",
+   "nome": "Regolamento generale sulla protezione dei dati (GDPR)",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l1",
+   "riuso": null,
+   "nota": "reg. (UE) 2016/679"
+  },
+  {
+   "id": "dato-personale",
+   "nome": "Dato personale",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l1",
+   "riuso": null,
+   "nota": "e trattamento"
+  },
+  {
+   "id": "titolare-del-trattamento",
+   "nome": "Titolare e responsabile del trattamento",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principi-del-trattamento-dei-dati",
+   "nome": "Principi del trattamento dei dati personali",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l1",
+   "riuso": null,
+   "nota": "art. 5 GDPR; basi giuridiche art. 6"
+  },
+  {
+   "id": "diritti-dell-interessato",
+   "nome": "Diritti dell'interessato",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l1",
+   "riuso": null,
+   "nota": "artt. 15-22 GDPR"
+  },
+  {
+   "id": "codice-privacy",
+   "nome": "Codice in materia di protezione dei dati personali",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l1",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto amministrativo 1 e Diritto ecclesiastico"
+  },
+  {
+   "id": "garante-privacy",
+   "nome": "Garante per la protezione dei dati personali",
+   "tipo": "organo",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l1",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "violazione-dei-dati-personali",
+   "nome": "Violazione dei dati personali (data breach)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "direttiva-nis-2",
+   "nome": "Direttiva NIS 2 e d.lgs. n. 138/2024",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l1",
+   "riuso": null,
+   "nota": "dir. (UE) 2022/2555"
+  },
+  {
+   "id": "agenzia-per-la-cybersicurezza-nazionale",
+   "nome": "Agenzia per la cybersicurezza nazionale (ACN)",
+   "tipo": "organo",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legge-90-2024",
+   "nome": "Legge sulla cybersicurezza (l. n. 90/2024)",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l1",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "intelligenza-artificiale",
+   "nome": "Intelligenza artificiale",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "regolamento-sull-intelligenza-artificiale",
+   "nome": "Regolamento sull'intelligenza artificiale (reg. (UE) 2024/1689)",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l2",
+   "riuso": null,
+   "nota": "stesso id e nome di Diritto dell'Unione europea; modificato dal reg. (UE) 2026/1744"
+  },
+  {
+   "id": "sistemi-di-ia-ad-alto-rischio",
+   "nome": "Sistemi di IA ad alto rischio",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l2",
+   "riuso": null,
+   "nota": "e pratiche vietate"
+  },
+  {
+   "id": "legge-132-2025",
+   "nome": "Legge sull'intelligenza artificiale (l. n. 132/2025)",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "giustizia-predittiva",
+   "nome": "Giustizia predittiva",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "illecita-diffusione-di-contenuti-generati-con-ia",
+   "nome": "Illecita diffusione di contenuti generati o alterati con IA",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l2",
+   "riuso": null,
+   "nota": "art. 612-quater c.p. (deepfake)"
+  },
+  {
+   "id": "blockchain",
+   "nome": "Blockchain e registri distribuiti",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l2",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "smart-contract",
+   "nome": "Smart contract",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u08",
+   "lezione": "u08-l2",
+   "riuso": null,
+   "nota": "art. 8-ter d.l. n. 135/2018"
+  }
+ ],
+ "fontiEsame": [
+  {
+   "id": "quiz",
+   "docente": "Ugo Lopez",
+   "corsi": [
+    "uniba-lmg-1-al",
+    "uniba-lmg-1-mz",
+    "uniba-ssg-1"
+   ],
+   "file": "domande-esame/quiz-informatica-con-risposte.txt",
+   "nota": "Quesiti a risposta chiusa con la risposta (PDF «Risposte Informatica», senza nome del docente). Il catalogo Cineca indica Ugo Lopez, il sito del corso di studio Rosa Buonamassa: docente da confermare. L'esame è scritto: 31 quesiti a risposta multipla (6 opzioni) in 31 minuti, idoneità con almeno 18 risposte esatte."
+  }
+ ],
+ "tracce": [
+  {
+   "id": "esame-quiz-01",
+   "fonte": "quiz",
+   "testo": "Un certificato digitale:",
+   "lezioni": [
+    "u04-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "certificato-digitale"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Cose brutte 1",
+   "rispostaNelFile": "contiene dati anagrafici e la chiave pubblica dell'utente",
+   "risposta": "contiene dati anagrafici e la chiave pubblica dell'utente",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-02",
+   "fonte": "quiz",
+   "testo": "Se ricevo un documento cifrato per garantire la riservatezza in che modo lo decifro:",
+   "lezioni": [
+    "u04-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "crittografia-asimmetrica"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Cose brutte 2",
+   "rispostaNelFile": "con la chiave privata del destinatario",
+   "risposta": "con la chiave privata del destinatario",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-03",
+   "fonte": "quiz",
+   "testo": "Se voglio inviare un documento che dia garanzia della mia identità (autenticazione) in che modo uso la cifratura asimmetrica?",
+   "lezioni": [
+    "u04-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "crittografia-asimmetrica"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Cose brutte 3",
+   "rispostaNelFile": "cifro il documento con la chiave privata del mittente",
+   "risposta": "cifro il documento con la chiave privata del mittente",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-04",
+   "fonte": "quiz",
+   "testo": "Per utilizzare la cifratura ibrida su un documento cosa devo fare?",
+   "lezioni": [
+    "u04-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "cifratura-ibrida"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Cose brutte 4 e 8",
+   "rispostaNelFile": "genero una chiave simmetrica casuale e la uso per cifrare il documento; cifro la chiave simmetrica con la chiave pubblica del destinatario",
+   "risposta": "genero una chiave simmetrica casuale e la uso per cifrare il documento; cifro la chiave simmetrica con la chiave pubblica del destinatario",
+   "corretta": true,
+   "nota": "ripetuto nel file (nn. 4 e 8); nel n. 4 «causale» è refuso per «casuale»"
+  },
+  {
+   "id": "esame-quiz-05",
+   "fonte": "quiz",
+   "testo": "Se voglio inviare un documento riservato ad una persona, in che modo uso la cifratura asimmetrica?",
+   "lezioni": [
+    "u04-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "crittografia-asimmetrica"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Cose brutte 5 e 6",
+   "rispostaNelFile": "cifro il documento con la chiave pubblica del destinatario",
+   "risposta": "cifro il documento con la chiave pubblica del destinatario",
+   "corretta": true,
+   "nota": "ripetuto nel file (n. 5 dice «registrato», refuso per «riservato»)"
+  },
+  {
+   "id": "esame-quiz-06",
+   "fonte": "quiz",
+   "testo": "Un sistema di cifratura asimmetrico:",
+   "lezioni": [
+    "u04-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "crittografia-asimmetrica"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Cose brutte 7",
+   "rispostaNelFile": "utilizza due chiavi, una per cifrare e l'altra per decifrare",
+   "risposta": "utilizza due chiavi, una per cifrare e l'altra per decifrare",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-07",
+   "fonte": "quiz",
+   "testo": "Se ricevo un documento cifrato per garantire l'identità del mittente in che modo lo decifro?",
+   "lezioni": [
+    "u04-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "crittografia-asimmetrica"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Cose brutte 9",
+   "rispostaNelFile": "con la chiave pubblica del mittente",
+   "risposta": "con la chiave pubblica del mittente",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-08",
+   "fonte": "quiz",
+   "testo": "La licenza GNU/LGPL:",
+   "lezioni": [
+    "u03-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "licenza-gnu-lgpl"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Licenze 1",
+   "rispostaNelFile": "si applica a librerie di software che restano libere",
+   "risposta": "si applica a librerie di software che restano libere",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-09",
+   "fonte": "quiz",
+   "testo": "La licenza GNU/GPL è virale nel senso che:",
+   "lezioni": [
+    "u03-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "licenza-gnu-gpl",
+    "copyleft"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Licenze 2",
+   "rispostaNelFile": "ogni modifica effettuata deve essere distribuita con la stessa licenza",
+   "risposta": "ogni modifica effettuata deve essere distribuita con la stessa licenza",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-10",
+   "fonte": "quiz",
+   "testo": "Quale delle seguenti licenze può essere utilizzata per diffondere un brano musicale?",
+   "lezioni": [
+    "u03-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "licenze-creative-commons"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Licenze 3",
+   "rispostaNelFile": "Creative Commons",
+   "risposta": "Creative Commons",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-11",
+   "fonte": "quiz",
+   "testo": "Quale delle seguenti risorse nasce per essere utilizzata per manualistica tecnica?",
+   "lezioni": [
+    "u03-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "licenza-gnu-fdl"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Licenze 4",
+   "rispostaNelFile": "la licenza GFDL, prodotta dalla FSF per opere tecnico-funzionali",
+   "risposta": "la licenza GFDL, prodotta dalla FSF per opere tecnico-funzionali",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-12",
+   "fonte": "quiz",
+   "testo": "Quale delle seguenti licenze Creative Commons è la più liberale delle altre?",
+   "lezioni": [
+    "u03-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "licenze-creative-commons"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Licenze 5",
+   "rispostaNelFile": "Attribution, Share Alike (BY-SA)",
+   "risposta": "Fra tutte le licenze Creative Commons la meno restrittiva è la sola Attribuzione (BY); fra combinazioni che contengono anche NC o ND, la BY-SA è la più liberale",
+   "corretta": false,
+   "nota": "risposta del file giusta solo se fra le opzioni manca la BY da sola: scrivere la domanda con opzioni BY-SA, BY-NC, BY-ND, BY-NC-ND (giusta BY-SA) e spiegare che la BY sola è ancora più aperta"
+  },
+  {
+   "id": "esame-quiz-13",
+   "fonte": "quiz",
+   "testo": "Nella licenza Creative Commons non è permessa la combinazione:",
+   "lezioni": [
+    "u03-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "licenze-creative-commons"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Licenze 6",
+   "rispostaNelFile": "Attribution, No Derivs, Share Alike (ND e SA si escludono)",
+   "risposta": "Attribution, No Derivs, Share Alike (ND e SA si escludono)",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-14",
+   "fonte": "quiz",
+   "testo": "Una sezione secondaria invariante:",
+   "lezioni": [
+    "u03-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "sezione-secondaria-invariante",
+    "licenza-gnu-fdl"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Licenze 7",
+   "rispostaNelFile": "rende il copyleft parziale",
+   "risposta": "rende il copyleft parziale",
+   "corretta": true,
+   "nota": "la formula «copyleft parziale» non è nella dispensa: spiegarla come conseguenza del fatto che quelle sezioni non si possono modificare"
+  },
+  {
+   "id": "esame-quiz-15",
+   "fonte": "quiz",
+   "testo": "Cosa è l'hash?",
+   "lezioni": [
+    "u04-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "funzione-di-hash"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Hash 1",
+   "rispostaNelFile": "una sequenza (stringa) di numeri e lettere ricavata dal documento: la sua impronta",
+   "risposta": "una sequenza (stringa) di numeri e lettere ricavata dal documento: la sua impronta",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-16",
+   "fonte": "quiz",
+   "testo": "Se inserisco uno spazio in più tra due parole e genero nuovamente l'hash cosa succede rispetto alla prima versione dell'hash?",
+   "lezioni": [
+    "u04-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "funzione-di-hash"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Hash 2",
+   "rispostaNelFile": "l'hash cambia",
+   "risposta": "l'hash cambia",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-17",
+   "fonte": "quiz",
+   "testo": "Quali sono le proprietà dell'hash?",
+   "lezioni": [
+    "u04-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "funzione-di-hash"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Hash 3",
+   "rispostaNelFile": "coerenza e univocità",
+   "risposta": "coerenza e univocità",
+   "corretta": true,
+   "nota": "la dispensa aggiunge apparente casualità e non invertibilità"
+  },
+  {
+   "id": "esame-quiz-18",
+   "fonte": "quiz",
+   "testo": "Cosa garantisce la firma digitale?",
+   "lezioni": [
+    "u04-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "firma-digitale"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Firma digitale 1",
+   "rispostaNelFile": "integrità dei dati e identità del mittente",
+   "risposta": "integrità dei dati e identità del mittente",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-19",
+   "fonte": "quiz",
+   "testo": "Come viene generata la firma digitale?",
+   "lezioni": [
+    "u04-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "firma-digitale",
+    "funzione-di-hash"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Firma digitale 2",
+   "rispostaNelFile": "l'hash del documento viene generato con chiave privata del mittente",
+   "risposta": "l'hash del documento viene cifrato con la chiave privata del mittente",
+   "corretta": false,
+   "nota": "il file dice «generato»: l'hash si genera dal documento e poi si cifra con la chiave privata (dispensa p. 12)"
+  },
+  {
+   "id": "esame-quiz-20",
+   "fonte": "quiz",
+   "testo": "Come vengono rilevati i ritardi di consegna nelle PEC?",
+   "lezioni": [
+    "u05-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "mancata-consegna-pec",
+    "ricevute-pec"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "PEC 1",
+   "rispostaNelFile": "al gestore del mittente non arriva la ricevuta di presa in carico",
+   "risposta": "al gestore del mittente non arriva la ricevuta di presa in carico",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-21",
+   "fonte": "quiz",
+   "testo": "Dopo la trasmissione di un messaggio tra due caselle PEC cosa si verifica?",
+   "lezioni": [
+    "u05-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "ricevute-pec"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "PEC 2",
+   "rispostaNelFile": "al mittente arrivano due certificati (la ricevuta di accettazione e la ricevuta di avvenuta consegna)",
+   "risposta": "al mittente arrivano due certificati (la ricevuta di accettazione e la ricevuta di avvenuta consegna)",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-22",
+   "fonte": "quiz",
+   "testo": "La PEC:",
+   "lezioni": [
+    "u05-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "posta-elettronica-certificata"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "PEC 3",
+   "rispostaNelFile": "è simile a una raccomandata con ricevuta di ritorno",
+   "risposta": "è simile a una raccomandata con ricevuta di ritorno",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-23",
+   "fonte": "quiz",
+   "testo": "Un software open source è open in quanto:",
+   "lezioni": [
+    "u03-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "software-libero",
+    "open-source-initiative"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 1",
+   "rispostaNelFile": "modificabile (il codice sorgente è aperto)",
+   "risposta": "modificabile (il codice sorgente è aperto)",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-24",
+   "fonte": "quiz",
+   "testo": "Dato un documento di testo l'operazione di copia incolla è:",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "operazioni-di-editing"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 2 e 12",
+   "rispostaNelFile": "editing",
+   "risposta": "editing",
+   "corretta": true,
+   "nota": "ripetuto nel file (nn. 2 e 12)"
+  },
+  {
+   "id": "esame-quiz-25",
+   "fonte": "quiz",
+   "testo": "Per aggiungere una diapositiva da menu devo:",
+   "lezioni": [
+    "u02-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "diapositiva"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 3",
+   "rispostaNelFile": "accedere al menu Inserisci",
+   "risposta": "accedere al menu Inserisci",
+   "corretta": true,
+   "nota": "nel file «raggiungere», refuso per «aggiungere»; risposta «accedere ai menu, inserisci»"
+  },
+  {
+   "id": "esame-quiz-26",
+   "fonte": "quiz",
+   "testo": "In un programma di elaborazione testi le operazioni copia/incolla e taglia/incolla:",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "operazioni-di-editing"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 4",
+   "rispostaNelFile": "con la prima duplico, con la seconda sposto",
+   "risposta": "con la prima duplico, con la seconda sposto",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-27",
+   "fonte": "quiz",
+   "testo": "Se voglio impostare un'interlinea doppia a quale voce del menu dovrò accedere?",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "livelli-di-formattazione"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 5",
+   "rispostaNelFile": "Formato > Paragrafo",
+   "risposta": "Formato > Paragrafo",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-28",
+   "fonte": "quiz",
+   "testo": "In una presentazione multimediale un effetto di transizione:",
+   "lezioni": [
+    "u02-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "effetto-di-transizione"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 6",
+   "rispostaNelFile": "avviene tra diapositive e si applica tra quella selezionata e quella precedente",
+   "risposta": "avviene tra diapositive e si applica tra quella selezionata e quella precedente",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-29",
+   "fonte": "quiz",
+   "testo": "Un paragrafo è:",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "paragrafo-elaborazione-testi"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 7",
+   "rispostaNelFile": "una porzione di testo delimitata da caratteri di invio a capo",
+   "risposta": "una porzione di testo delimitata da caratteri di invio a capo",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-30",
+   "fonte": "quiz",
+   "testo": "In una presentazione PowerPoint o Impress, per aggiungere una diapositiva:",
+   "lezioni": [
+    "u02-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "diapositiva"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 8",
+   "rispostaNelFile": "tasto destro del mouse nel riquadro diapositive (Nuova diapositiva)",
+   "risposta": "tasto destro del mouse nel riquadro diapositive (Nuova diapositiva)",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-31",
+   "fonte": "quiz",
+   "testo": "Cosa è possibile cambiare utilizzando il comando Formato pagina?",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "livelli-di-formattazione"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 9",
+   "rispostaNelFile": "il tipo di allineamento (sinistro, destro, giustificato) del testo",
+   "risposta": "il formato del foglio, l'orientamento, i margini, l'intestazione e il piè di pagina: l'allineamento è formattazione di paragrafo",
+   "corretta": false,
+   "nota": "risposta del file SBAGLIATA: per la dispensa (p. 5) l'allineamento è formattazione del paragrafo, la pagina riguarda foglio, margini e intestazioni"
+  },
+  {
+   "id": "esame-quiz-32",
+   "fonte": "quiz",
+   "testo": "Uno stile di formattazione di paragrafo è:",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "stile-di-formattazione"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 10 e 17",
+   "rispostaNelFile": "una collezione di formattazioni di carattere e di paragrafo",
+   "risposta": "una collezione di formattazioni di carattere e di paragrafo",
+   "corretta": true,
+   "nota": "ripetuto nel file (nn. 10 e 17)"
+  },
+  {
+   "id": "esame-quiz-33",
+   "fonte": "quiz",
+   "testo": "In una presentazione multimediale (PowerPoint o Impress), il passaggio da una diapositiva alla successiva:",
+   "lezioni": [
+    "u02-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "effetto-di-transizione",
+    "diapositiva"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 11; Altre cose 5",
+   "rispostaNelFile": "avviene al clic del mouse o automaticamente dopo un numero intero di secondi",
+   "risposta": "avviene al clic del mouse o automaticamente dopo un numero intero di secondi",
+   "corretta": true,
+   "nota": "ripetuto nel file (Open 11 e Altre cose 5); la modalità di avanzamento non è descritta in dettaglio nella dispensa (p. 6: «velocità di transizione e modalità di avanzamento»)"
+  },
+  {
+   "id": "esame-quiz-34",
+   "fonte": "quiz",
+   "testo": "Tra i seguenti quale può essere considerato un software operativo?",
+   "lezioni": [
+    "u01-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "software-operativo-e-applicativo",
+    "sistema-operativo"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 13",
+   "rispostaNelFile": "Windows",
+   "risposta": "Windows",
+   "corretta": true,
+   "nota": "nel file «Windows x»"
+  },
+  {
+   "id": "esame-quiz-35",
+   "fonte": "quiz",
+   "testo": "La riga di intestazione:",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "livelli-di-formattazione"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 14",
+   "rispostaNelFile": "è una caratteristica della pagina",
+   "risposta": "è una caratteristica della pagina",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-36",
+   "fonte": "quiz",
+   "testo": "Incolla speciale:",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "operazioni-di-editing"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 15",
+   "rispostaNelFile": "trasferisce il testo ma non la formattazione",
+   "risposta": "trasferisce il testo ma non la formattazione",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-37",
+   "fonte": "quiz",
+   "testo": "La giustificazione è:",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "livelli-di-formattazione"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 16",
+   "rispostaNelFile": "l'allineamento di un paragrafo ai margini destro e sinistro",
+   "risposta": "l'allineamento di un paragrafo ai margini destro e sinistro",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-38",
+   "fonte": "quiz",
+   "testo": "Nel cifrario di Cesare:",
+   "lezioni": [
+    "u04-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "cifrario-di-cesare",
+    "crittografia"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Open e sistemi operativi 18",
+   "rispostaNelFile": "l'algoritmo è il numero degli spostamenti",
+   "risposta": "l'algoritmo è la traslazione (lo scorrimento) dell'alfabeto; il numero degli spostamenti è la chiave",
+   "corretta": false,
+   "nota": "risposta del file SBAGLIATA: per la dispensa (p. 10) l'algoritmo è la traslazione e il numero dei posti è la chiave; la domanda chiede di distinguerli"
+  },
+  {
+   "id": "esame-quiz-39",
+   "fonte": "quiz",
+   "testo": "Posso vedere il testo della Costituzione mediante Normattiva?",
+   "lezioni": [
+    "u06-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "normattiva"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Banche dati 1",
+   "rispostaNelFile": "sì: c'è un collegamento nella pagina iniziale, ma è possibile anche dalla ricerca avanzata",
+   "risposta": "sì: c'è un collegamento nella pagina iniziale, ma è possibile anche dalla ricerca avanzata",
+   "corretta": true,
+   "nota": "la dispensa non lo dice: fatto verificabile sul portale"
+  },
+  {
+   "id": "esame-quiz-40",
+   "fonte": "quiz",
+   "testo": "La ricerca documentale «pubblica AND amministrazione» fornisce:",
+   "lezioni": [
+    "u06-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "operatori-booleani"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Banche dati 2",
+   "rispostaNelFile": "tutti i documenti che contengono entrambe le parole «pubblica» e «amministrazione», indipendentemente dalla loro distanza",
+   "risposta": "tutti i documenti che contengono entrambe le parole «pubblica» e «amministrazione», indipendentemente dalla loro distanza",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-41",
+   "fonte": "quiz",
+   "testo": "La ricerca documentale «pubblica OR amministrazione» fornisce:",
+   "lezioni": [
+    "u06-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "operatori-booleani"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Banche dati 3",
+   "rispostaNelFile": "tutti i documenti che contengono almeno una delle due parole «pubblica» e «amministrazione»",
+   "risposta": "tutti i documenti che contengono almeno una delle due parole «pubblica» e «amministrazione»",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-42",
+   "fonte": "quiz",
+   "testo": "Usando Normattiva posso:",
+   "lezioni": [
+    "u06-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "normattiva",
+    "multivigenza"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Banche dati 4",
+   "rispostaNelFile": "reperire un atto normativo e tutti i suoi aggiornamenti da quando è stato emanato",
+   "risposta": "reperire un atto normativo e tutti i suoi aggiornamenti da quando è stato emanato",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-43",
+   "fonte": "quiz",
+   "testo": "Normattiva è:",
+   "lezioni": [
+    "u06-l2"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "normattiva"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Banche dati 5",
+   "rispostaNelFile": "un portale per la ricerca di leggi",
+   "risposta": "un portale per la ricerca di leggi",
+   "corretta": true,
+   "nota": "nel file «Normativa»"
+  },
+  {
+   "id": "esame-quiz-44",
+   "fonte": "quiz",
+   "testo": "Quale delle seguenti non rientra tra le libertà di Stallman?",
+   "lezioni": [
+    "u03-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "quattro-liberta-del-software-libero",
+    "richard-stallman"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Stallman",
+   "rispostaNelFile": "vendere copie del programma a prezzi contenuti",
+   "risposta": "vendere copie del programma a prezzi contenuti",
+   "corretta": true,
+   "nota": "nel file «Stalmann»; le quattro libertà: eseguire, studiare e adattare, ridistribuire copie, migliorare e distribuire i miglioramenti"
+  },
+  {
+   "id": "esame-quiz-45",
+   "fonte": "quiz",
+   "testo": "Quali sono gli elementi che fanno parte della memoria virtuale?",
+   "lezioni": [
+    "u01-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "memoria-cache",
+    "memoria-centrale",
+    "memoria-di-massa"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Memoria 1",
+   "rispostaNelFile": "memoria cache, RAM, hard disk",
+   "risposta": "la risposta attesa al quiz è «cache, RAM, hard disk», cioè la gerarchia di memorie in cui il sistema operativo cerca un dato",
+   "corretta": false,
+   "nota": "in senso tecnico stretto la memoria virtuale usa RAM e spazio su disco; la dispensa (p. 3) descrive la ricerca del dato in cache, poi RAM, poi memoria di massa: spiegare la risposta del quiz con quella gerarchia e annotare la precisione"
+  },
+  {
+   "id": "esame-quiz-46",
+   "fonte": "quiz",
+   "testo": "Quale di queste è una memoria magnetica?",
+   "lezioni": [
+    "u01-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "memoria-di-massa"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Memoria 2",
+   "rispostaNelFile": "hard disk",
+   "risposta": "hard disk",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-47",
+   "fonte": "quiz",
+   "testo": "Quale di queste è una memoria ottica?",
+   "lezioni": [
+    "u01-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "memoria-di-massa"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Memoria 3",
+   "rispostaNelFile": "CD/DVD-ROM",
+   "risposta": "CD/DVD-ROM",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-48",
+   "fonte": "quiz",
+   "testo": "Cosa è il file system?",
+   "lezioni": [
+    "u01-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "file-system"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Memoria 4",
+   "rispostaNelFile": "la parte del sistema operativo che gestisce la memoria di massa",
+   "risposta": "la parte del sistema operativo che gestisce la memoria di massa",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-49",
+   "fonte": "quiz",
+   "testo": "In che modo i processi si alternano nel ciclo di esecuzione?",
+   "lezioni": [
+    "u01-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "processo-informatico",
+    "multitasking"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 1",
+   "rispostaNelFile": "il processo passa dalla coda di Ready allo stato di Running; dopo un intervallo di tempo predefinito torna in Ready; passa dal Running alla coda di Waiting se ha bisogno di dati esterni per proseguire",
+   "risposta": "il processo passa dalla coda di Ready allo stato di Running; dopo un intervallo di tempo predefinito torna in Ready; passa dal Running alla coda di Waiting se ha bisogno di dati esterni per proseguire",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-50",
+   "fonte": "quiz",
+   "testo": "Qual è la differenza tra reti a commutazione di circuito e di pacchetto?",
+   "lezioni": [
+    "u01-l3"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "reti-a-commutazione"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 2",
+   "rispostaNelFile": "nella commutazione di circuito il percorso è fisso per tutta la comunicazione; in quella di pacchetto il messaggio è diviso in pacchetti che viaggiano anche su percorsi diversi e, se uno arriva corrotto, si ritrasmette solo quello",
+   "risposta": "nella commutazione di circuito il percorso è fisso per tutta la comunicazione; in quella di pacchetto il messaggio è diviso in pacchetti che viaggiano anche su percorsi diversi e, se uno arriva corrotto, si ritrasmette solo quello",
+   "corretta": true,
+   "nota": "la ritrasmissione del solo pacchetto corrotto non è nella dispensa: fatto da manuale"
+  },
+  {
+   "id": "esame-quiz-51",
+   "fonte": "quiz",
+   "testo": "Qual è la differenza tra hub e switch?",
+   "lezioni": [
+    "u01-l3"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "topologie-di-rete"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 3",
+   "rispostaNelFile": "entrambi si usano nelle reti a stella; l'hub distribuisce i messaggi a tutti gli host collegati (broadcast), lo switch inoltra il messaggio solo all'host di destinazione",
+   "risposta": "entrambi si usano nelle reti a stella; l'hub distribuisce i messaggi a tutti gli host collegati (broadcast), lo switch inoltra il messaggio solo all'host di destinazione",
+   "corretta": true,
+   "nota": "hub e switch non sono descritti nella dispensa (p. 4 parla del dispositivo centrale della rete a stella): spiegarli come fatto da manuale"
+  },
+  {
+   "id": "esame-quiz-52",
+   "fonte": "quiz",
+   "testo": "La GPU è:",
+   "lezioni": [
+    "u01-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "scheda-video-e-gpu"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 4",
+   "rispostaNelFile": "un'unità di elaborazione (processore) specifica per le elaborazioni grafiche",
+   "risposta": "un'unità di elaborazione (processore) specifica per le elaborazioni grafiche",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-53",
+   "fonte": "quiz",
+   "testo": "Il time slice è relativo a:",
+   "lezioni": [
+    "u01-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "multitasking"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 6",
+   "rispostaNelFile": "un sistema multitasking",
+   "risposta": "un sistema multitasking",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-54",
+   "fonte": "quiz",
+   "testo": "Cosa si intende per ALU?",
+   "lezioni": [
+    "u01-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "unita-aritmetico-logica",
+    "processore-cpu"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 7",
+   "rispostaNelFile": "l'unità aritmetico-logica contenuta nella CPU",
+   "risposta": "l'unità aritmetico-logica contenuta nella CPU",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-55",
+   "fonte": "quiz",
+   "testo": "Quale dei seguenti dispositivi fa parte della macchina di von Neumann?",
+   "lezioni": [
+    "u01-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "architettura-di-von-neumann"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 8",
+   "rispostaNelFile": "CPU e memoria centrale",
+   "risposta": "CPU e memoria centrale",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-56",
+   "fonte": "quiz",
+   "testo": "Cosa è la CPU?",
+   "lezioni": [
+    "u01-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "processore-cpu"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 9",
+   "rispostaNelFile": "l'unità di elaborazione",
+   "risposta": "l'unità di elaborazione",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-57",
+   "fonte": "quiz",
+   "testo": "Quale strato del sistema operativo è più vicino alla macchina fisica?",
+   "lezioni": [
+    "u01-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "sistema-operativo",
+    "kernel-e-shell"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 10",
+   "rispostaNelFile": "il gestore dei processi (gerarchia: macchina fisica reale, gestore dei processi, gestore della memoria, gestore delle periferiche, file system, applicazioni)",
+   "risposta": "il gestore dei processi (gerarchia: macchina fisica reale, gestore dei processi, gestore della memoria, gestore delle periferiche, file system, applicazioni)",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-58",
+   "fonte": "quiz",
+   "testo": "Cosa è il token ring?",
+   "lezioni": [
+    "u01-l3"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "protocolli-di-accesso",
+    "topologie-di-rete"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 11",
+   "rispostaNelFile": "il protocollo delle reti ad anello",
+   "risposta": "il protocollo delle reti ad anello",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-59",
+   "fonte": "quiz",
+   "testo": "Lo switch:",
+   "lezioni": [
+    "u01-l3"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "topologie-di-rete"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 12",
+   "rispostaNelFile": "è utilizzato nelle reti a stella",
+   "risposta": "è utilizzato nelle reti a stella",
+   "corretta": true,
+   "nota": ""
+  },
+  {
+   "id": "esame-quiz-60",
+   "fonte": "quiz",
+   "testo": "Quale di questi è un valido indirizzo di posta elettronica?",
+   "lezioni": [
+    "u05-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "posta-elettronica"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 13",
+   "rispostaNelFile": "nome.cognome(chiocciola)dominio.it (nel PDF un esempio con il simbolo della chiocciola)",
+   "risposta": "nome.cognome(chiocciola)dominio.it (nel PDF un esempio con il simbolo della chiocciola)",
+   "corretta": true,
+   "nota": "NON scrivere un indirizzo completo con la chiocciola (il cancello lo legge come dato personale): chiedere quale struttura sia valida (nome utente, chiocciola, nome del servizio, dominio) e descrivere le opzioni a parole"
+  },
+  {
+   "id": "esame-quiz-61",
+   "fonte": "quiz",
+   "testo": "Quale delle seguenti informazioni è corretta?",
+   "lezioni": [
+    "u01-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "processore-cpu",
+    "memoria-centrale",
+    "memoria-di-massa"
+   ],
+   "senzaFonte": false,
+   "tipo": "quiz",
+   "numeroNelFile": "Altre cose 14",
+   "rispostaNelFile": "il mio PC ha una CPU da 4 GHz, 16 GB di RAM, 2 TB di hard disk",
+   "risposta": "il mio PC ha una CPU da 4 GHz, 16 GB di RAM, 2 TB di hard disk",
+   "corretta": true,
+   "nota": "domanda sulle unità di misura: frequenza in hertz, memoria in byte e multipli"
+  }
+ ],
+ "regoleTracceQuiz": "Ogni traccia «quiz» diventa una domanda «multipla» (o, se le opzioni non si prestano, un «verofalso») con \"esame\": [\"quiz\"], nella lezione indicata, fedele al quesito e con la risposta del campo \"risposta\" (non \"rispostaNelFile\" quando \"corretta\" è false). Per il cancello serve inoltre in ogni lezione con tracce almeno una domanda «aperta» con \"esame\": [\"quiz\"] sul tema principale dei quesiti della lezione. Le domande quiz contano tra le 13–15 della lezione (multiple e vero/falso possono superare il numero ordinario).",
+ "aggiornamenti": [
+  {
+   "id": "agg-01",
+   "blocco": "g1",
+   "pagine": [
+    5,
+    6
+   ],
+   "tema": "Programmi per l'ufficio: OpenOffice oggi",
+   "prima": "OpenOffice presentato come la suite libera di riferimento",
+   "oggi": "OpenOffice è ancora distribuito come Apache OpenOffice (progetto della Apache Software Foundation); dal 2010 ne deriva LibreOffice (The Document Foundation), oggi la suite libera più diffusa, con gli stessi moduli (Writer, Impress, Calc) e le stesse funzioni descritte. Le operazioni di editing e formattazione valgono anche per Microsoft Word e PowerPoint.",
+   "fonte": {
+    "titolo": "Apache OpenOffice, sito ufficiale; The Document Foundation, LibreOffice",
+    "url": "https://www.openoffice.org/"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-02",
+   "blocco": "g1",
+   "pagine": [
+    7,
+    9
+   ],
+   "tema": "Licenza GNU GPL: versione vigente",
+   "prima": "GPL descritta con 12 articoli (è la versione 2 del 1991)",
+   "oggi": "La versione corrente è la GNU GPL versione 3 del 29 giugno 2007 (termini e condizioni in 18 sezioni numerate da 0 a 17); la versione 2 resta usata da molti programmi (tra cui il kernel Linux). Il principio del copyleft e la clausola di viralità sono invariati; anche la LGPL ha una versione 3 (2007).",
+   "fonte": {
+    "titolo": "GNU Project, GNU General Public License version 3",
+    "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-03",
+   "blocco": "g1",
+   "pagine": [
+    9,
+    9
+   ],
+   "tema": "Licenze Creative Commons: versione vigente",
+   "prima": "Creative Commons descritte senza versione (associazione fondata nel 2001)",
+   "oggi": "Le licenze vigenti sono la versione 4.0 Internazionale (CC BY, BY-SA, BY-ND, BY-NC, BY-NC-SA, BY-NC-ND: sei licenze, perché ND e SA si escludono); esiste anche lo strumento CC0 per rinunciare a tutti i diritti (dedica al pubblico dominio). I tre livelli (legal code, commons deed, codice leggibile dalle macchine) restano.",
+   "fonte": {
+    "titolo": "Creative Commons, Attribuzione 4.0 Internazionale (legal code)",
+    "url": "https://creativecommons.org/licenses/by/4.0/legalcode.it"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-04",
+   "blocco": "g1",
+   "pagine": [
+    7,
+    7
+   ],
+   "tema": "Il software nella legge sul diritto d'autore",
+   "prima": "software ricondotto dalla dottrina al bene immateriale; registro presso la SIAE",
+   "oggi": "I programmi per elaboratore sono tutelati come opere letterarie dalla l. n. 633/1941 (art. 2, n. 8, e artt. 64-bis ss., inseriti dal d.lgs. n. 518/1992 in attuazione della direttiva 91/250/CEE, oggi dir. 2009/24/CE): la tutela nasce con la creazione, la registrazione nel registro pubblico speciale tenuto dalla SIAE (art. 103) è facoltativa e serve come prova.",
+   "fonte": {
+    "titolo": "Normattiva, legge 22 aprile 1941, n. 633 (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-05",
+   "blocco": "g2",
+   "pagine": [
+    10,
+    13
+   ],
+   "tema": "Documento informatico e firme elettroniche",
+   "prima": "firma digitale come unica firma con valore legale; regole tecniche anteriori al 2010",
+   "oggi": "CAD (d.lgs. n. 82/2005) vigente e regolamento eIDAS (reg. (UE) n. 910/2014, applicabile dal 1° luglio 2016): firma elettronica semplice, avanzata, qualificata (la firma digitale è una firma qualificata); art. 20, comma 1-bis, CAD: forma scritta ed efficacia dell'art. 2702 c.c. con firma digitale, qualificata o avanzata, o con processo AgID; negli altri casi libera valutazione del giudice; reg. (UE) 2024/1183 (in vigore dal 20 maggio 2024): portafoglio europeo di identità digitale da offrire entro la fine del 2026; IT-Wallet (art. 64-quater CAD, 2024). Le autorità di certificazione sono oggi prestatori di servizi fiduciari qualificati vigilati dall'AgID. Testo a p. 13.",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 7 marzo 2005, n. 82, art. 20 (testo vigente); EUR-Lex, reg. (UE) 2024/1183",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art20"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-06",
+   "blocco": "g2",
+   "pagine": [
+    14,
+    15
+   ],
+   "tema": "PEC: fonte istitutiva e gestori",
+   "prima": "«La PEC è stata istituita con la legge n. 16 del 2003»; gestori iscritti nell'elenco tenuto da DigitPA",
+   "oggi": "La PEC è disciplinata dal d.P.R. 11 febbraio 2005, n. 68 (in vigore dal 13 maggio 2005), emanato in base all'art. 27 della l. n. 3/2003, e dall'art. 48 CAD; l'elenco dei gestori è tenuto dall'AgID, che dal 2012 (d.l. n. 83/2012) ha sostituito DigitPA (già CNIPA). Il riferimento alla «legge n. 16 del 2003» è un errore. Obbligo di PEC per le società dal 2008 (d.l. n. 185/2008), oggi domicilio digitale obbligatorio per imprese, professionisti e PA (art. 3-bis CAD).",
+   "fonte": {
+    "titolo": "Normattiva, d.P.R. 11 febbraio 2005, n. 68",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.presidente.repubblica:2005-02-11;68"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-07",
+   "blocco": "g2",
+   "pagine": [
+    15,
+    16
+   ],
+   "tema": "Domicilio digitale e identità digitale",
+   "prima": "PEC come semplice raccomandata elettronica; nessuna identità digitale",
+   "oggi": "Domicilio digitale (art. 3-bis CAD, testo vigente dal 30 giugno 2022): obbligatorio per PA, professionisti iscritti in albi ed elenchi, imprese; facoltativo per i cittadini tramite INAD (art. 6-quater CAD); INI-PEC (art. 6-bis) e IPA (art. 6-ter). Identità digitale: SPID (art. 64 CAD), CIE (art. 66 CAD), CNS; dal 28 febbraio 2021 accesso ai servizi online delle PA solo con SPID, CIE o CNS (d.l. n. 76/2020); app IO come punto di accesso (art. 64-bis CAD). Testo a p. 16.",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 7 marzo 2005, n. 82, art. 3-bis (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art3bis"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-08",
+   "blocco": "g2",
+   "pagine": [
+    17,
+    18
+   ],
+   "tema": "Normattiva e banche dati pubbliche",
+   "prima": "Normattiva con gli atti pubblicati in Gazzetta Ufficiale «a partire dal 1946»; elenco di banche dati gratuite del 2008 circa",
+   "oggi": "Normattiva contiene tutti gli atti normativi numerati pubblicati nella Gazzetta Ufficiale dal 1861, nel testo originario, vigente a una data e multivigente; è realizzata e gestita dall'Istituto Poligrafico e Zecca dello Stato. Le banche dati della Corte costituzionale (pronunce dal 1956), della giustizia amministrativa e di EUR-Lex restano gratuite. L'esistenza attuale di Summa Lex e del portale Diritto&Diritti non è stata verificata: citarli come esempi storici.",
+   "fonte": {
+    "titolo": "Normattiva, Guida all'uso: il portale della legge vigente",
+    "url": "https://www.normattiva.it/staticPage/guidaAllUso_Normattiva"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-09",
+   "blocco": "g2",
+   "pagine": [
+    19,
+    19
+   ],
+   "tema": "Processo telematico civile e penale",
+   "prima": "nessun cenno al processo telematico",
+   "oggi": "PCT: deposito telematico obbligatorio per gradi dal 30 giugno 2014 (d.l. n. 179/2012); oggi art. 196-quater disp. att. c.p.c. (d.lgs. n. 149/2022): deposito degli atti di difensori e PM esclusivamente telematico, provvedimenti e verbali telematici; art. 196-quinquies disp. att. c.p.c. PPT: artt. 110, 111-bis e 111-ter c.p.p. (d.lgs. n. 150/2022): atti come documenti informatici, deposito esclusivamente telematico, fascicolo informatico, con calendario graduale per uffici fissato dal d.m. n. 217/2023 e dai decreti successivi (da ultimo d.m. n. 206/2025 e d.m. n. 114/2026). Processo amministrativo telematico obbligatorio dal 1° gennaio 2017. Testo a p. 19.",
+   "fonte": {
+    "titolo": "Normattiva, d.m. 30 dicembre 2025, n. 206 (testo consolidato) e codice di procedura penale, art. 111-bis",
+    "url": "https://www.normattiva.it/eli/id/2025/12/31//25G00215/CONSOLIDATED"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-10",
+   "blocco": "g2",
+   "pagine": [
+    20,
+    21
+   ],
+   "tema": "Reati informatici e illeciti in rete: testo vigente del codice penale",
+   "prima": "frode informatica con multa «da 51 a 1000 euro»; stalking punito con la reclusione da sei mesi a quattro anni; ingiuria come reato; vilipendio della religione di Stato; diffamazione se il messaggio è «trasmesso da almeno due persone»",
+   "oggi": "Art. 640-ter c.p.: reclusione da sei mesi a tre anni e multa da 51 a 1.032 euro; da uno a cinque anni se il fatto produce un trasferimento di denaro, di valore monetario o di valuta virtuale o è commesso con abuso della qualità di operatore del sistema; da due a sei anni con furto o indebito utilizzo dell'identità digitale. Art. 612-bis c.p.: reclusione da un anno a sei anni e sei mesi (l. n. 69/2019), pena aumentata se il fatto è commesso con strumenti informatici o telematici. Ingiuria (art. 594 c.p.) abrogata dal d.lgs. n. 7/2016: oggi illecito civile con sanzione pecuniaria civile; diffamazione (art. 595 c.p.) = offesa alla reputazione comunicando con più persone, aggravata se recata con un mezzo di pubblicità (internet e social). Art. 402 c.p. (vilipendio della religione dello Stato) dichiarato illegittimo da Corte cost. n. 508/2000; oggi art. 403 c.p. (offese a una confessione religiosa mediante vilipendio di persone, multa). Sostituzione di persona: art. 494 c.p.",
+   "fonte": {
+    "titolo": "Normattiva, codice penale (testo vigente), artt. 494, 595, 612-bis, 640-ter; Corte costituzionale, sentenza n. 508/2000",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:codice.penale:1930-10-19;1398"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-11",
+   "blocco": "g2",
+   "pagine": [
+    20,
+    21
+   ],
+   "tema": "Cybersicurezza e inasprimento dei reati informatici (l. n. 90/2024)",
+   "prima": "nessun cenno",
+   "oggi": "La l. 28 giugno 2024, n. 90 (in vigore dal 17 luglio 2024) ha inasprito le pene dei reati informatici (accesso abusivo, art. 615-ter c.p.: fino a tre anni, da due a dieci anni nelle ipotesi aggravate) e ha introdotto l'estorsione mediante reati informatici (art. 629, terzo comma, c.p.: reclusione da sei a dodici anni). Testo a p. 23.",
+   "fonte": {
+    "titolo": "Normattiva, legge 28 giugno 2024, n. 90",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-06-28;90"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-12",
+   "blocco": "g2",
+   "pagine": [
+    21,
+    21
+   ],
+   "tema": "Pirateria digitale: contrasto oggi",
+   "prima": "Comitato tecnico contro la pirateria digitale istituito nel 2008 presso la Presidenza del Consiglio",
+   "oggi": "La l. 14 luglio 2023, n. 93 (in vigore dall'8 agosto 2023) disciplina la prevenzione e la repressione della diffusione illecita di contenuti tutelati dal diritto d'autore attraverso le reti di comunicazione elettronica e affida all'AGCOM ordini di disabilitazione dell'accesso ai siti pirata. Il Comitato del 2008 va presentato come precedente storico.",
+   "fonte": {
+    "titolo": "Normattiva, legge 14 luglio 2023, n. 93",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-07-14;93"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-13",
+   "blocco": "g2",
+   "pagine": [
+    22,
+    22
+   ],
+   "tema": "Lavoro al videoterminale",
+   "prima": "titolo VII del «Decreto Legislativo del 2008»",
+   "oggi": "Il riferimento è al d.lgs. 9 aprile 2008, n. 81 (Testo unico sulla salute e sicurezza sul lavoro), titolo VII, artt. 172-177, vigenti: pausa di 15 minuti ogni 120 minuti di applicazione continuativa (art. 175 d.lgs. n. 81/2008); visite biennali per chi è idoneo con prescrizioni o limitazioni e per chi ha compiuto 50 anni, quinquennali negli altri casi, salvo diversa periodicità decisa dal medico competente; dispositivi speciali di correzione visiva a spese del datore (art. 176 d.lgs. n. 81/2008).",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 9 aprile 2008, n. 81, art. 176 (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81~art176"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-14",
+   "blocco": "g2",
+   "pagine": [
+    20,
+    23
+   ],
+   "tema": "Protezione dei dati personali e social network",
+   "prima": "privacy nei social network senza riferimenti normativi; «non sempre si è tutelati dalla legge italiana ed europea» se il social ha sede all'estero",
+   "oggi": "Reg. (UE) 2016/679 (GDPR), applicabile dal 25 maggio 2018: si applica anche ai titolari stabiliti fuori dall'Unione che offrono servizi a persone che si trovano nell'Unione (art. 3); Codice privacy (d.lgs. n. 196/2003) adeguato dal d.lgs. n. 101/2018 (in vigore dal 19 settembre 2018); Garante per la protezione dei dati personali; data breach da notificare entro 72 ore; sanzioni fino a 20 milioni di euro o al 4% del fatturato mondiale. Testo a p. 23.",
+   "fonte": {
+    "titolo": "EUR-Lex, regolamento (UE) 2016/679; Normattiva, d.lgs. 10 agosto 2018, n. 101",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-15",
+   "blocco": "g2",
+   "pagine": [
+    23,
+    23
+   ],
+   "tema": "Cybersicurezza: NIS 2",
+   "prima": "nessun cenno",
+   "oggi": "Dir. (UE) 2022/2555 (NIS 2) recepita con il d.lgs. 4 settembre 2024, n. 138 (in vigore dal 16 ottobre 2024): obblighi di gestione del rischio e di notifica degli incidenti per soggetti essenziali e importanti; autorità nazionale competente NIS, punto di contatto unico e CSIRT Italia è l'Agenzia per la cybersicurezza nazionale (d.l. n. 82/2021).",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 4 settembre 2024, n. 138",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-04;138"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-16",
+   "blocco": "g2",
+   "pagine": [
+    24,
+    24
+   ],
+   "tema": "Intelligenza artificiale: regolamento europeo e legge italiana",
+   "prima": "nessun cenno",
+   "oggi": "Reg. (UE) 2024/1689 (in vigore dal 1° agosto 2024): divieti dal 2 febbraio 2025, modelli per finalità generali dal 2 agosto 2025; il reg. (UE) 2026/1744 dell'8 luglio 2026 (in vigore dal 27 luglio 2026) rinvia gli obblighi per i sistemi ad alto rischio dell'allegato III al 2 dicembre 2027 e per quelli dell'allegato I al 2 agosto 2028 e vieta le applicazioni che creano immagini intime realistiche senza consenso. L. 23 settembre 2025, n. 132 (in vigore dal 10 ottobre 2025): art. 13 professioni intellettuali, art. 15 decisione sempre al magistrato, art. 20 AgID e ACN autorità nazionali, art. 612-quater c.p. (illecita diffusione di contenuti generati o alterati con IA, reclusione da uno a cinque anni, a querela) e aggravante art. 61, n. 11-undecies, c.p. Blockchain e smart contract: art. 8-ter d.l. n. 135/2018. Testo a p. 24.",
+   "fonte": {
+    "titolo": "Normattiva, legge 23 settembre 2025, n. 132; Parlamento europeo, comunicato «AI Act: EP approves simplification measures» (giugno 2026); regolamento (UE) 2026/1744",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-17",
+   "blocco": "g2",
+   "pagine": [
+    20,
+    20
+   ],
+   "tema": "Centro nazionale per il contrasto della pedopornografia online",
+   "prima": "Centro istituito nel 2006 presso la Polizia postale; blocco dei siti entro 6 ore; conservazione del materiale per 45 giorni",
+   "oggi": "Il Centro è previsto dall'art. 14-bis della l. n. 269/1998, inserito dalla l. n. 38/2006, presso il servizio di polizia postale; i termini di 6 ore per l'inibizione e di 45 giorni per la conservazione non sono stati ricontrollati sul testo vigente: formulazione prudente senza cifre o con «secondo la disciplina del 2006».",
+   "fonte": {
+    "titolo": "Normattiva, legge 3 agosto 1998, n. 269",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-08-03;269"
+   },
+   "verificato": false
+  }
+ ],
+ "classi": {
+  "uniba-lmg-1-al": {
+   "docente": "Ugo Lopez",
+   "inProgramma": "tutto",
+   "note": "4° anno, I semestre, 3 CFU, idoneità. Programma ufficiale in 4 moduli da 8 ore: fondamenti e documento digitale (firme, PEC); ricerca documentale e banche dati giuridiche; processo telematico e protezione dei dati; nuove tecnologie (blockchain, IA, giustizia predittiva). Testi: materiale del docente su Teams. Esame scritto: 31 quesiti a 6 opzioni in 31 minuti, idoneo con 18 esatte. Il sito del CdS indica Rosa Buonamassa."
+  },
+  "uniba-lmg-1-mz": {
+   "docente": "Ugo Lopez",
+   "inProgramma": "tutto",
+   "note": "Canale unico: stesso docente, programma ed esame di A-L."
+  },
+  "uniba-ssg-1": {
+   "docente": "Ugo Lopez",
+   "inProgramma": "tutto",
+   "note": "Per SSG è al 1° anno (I semestre, 3 CFU), stesso docente e stesso programma."
+  }
+ },
+ "colore": "#2f7f86",
+ "dubbi": [
+  "docente: catalogo Cineca Ugo Lopez, sito del CdS Rosa Buonamassa",
+  "fonte del quiz: il file non indica docente né anno; risposte di p. 1 «Open 9» (Formato pagina) e «Open 18» (cifrario di Cesare) corrette perché sbagliate",
+  "p. 21 peculato del dipendente pubblico che naviga su internet: la dispensa lo afferma in modo generale; giurisprudenza non verificata",
+  "agg-17: termini di 6 ore e 45 giorni del Centro contro la pedopornografia non ricontrollati",
+  "agg-08: esistenza attuale di Summa Lex e Diritto&Diritti non verificata"
+ ]
+}

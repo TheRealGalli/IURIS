@@ -2,7 +2,7 @@
 //   node piani/strumenti/rassegna-domande-2.mjs mostra "<Cartella>" <unita>    → sintesi e domande del ripasso, con i difetti trovati a macchina
 //   node piani/strumenti/rassegna-domande-2.mjs verifica "<Cartella>" <unita>  → controlla piani/fase-domande-2/<slug>/<unita>.json
 //   node piani/strumenti/rassegna-domande-2.mjs applica "<Cartella>" [--prova] → riscrive le domande sul posto e aggiorna programma.json
-//   node piani/strumenti/rassegna-domande-2.mjs lotti                          → unità e numero di domande nel ripasso (per dividere il lavoro)
+//   node piani/strumenti/rassegna-domande-2.mjs lotti ["<Cartella>"]             → unità e numero di domande nel ripasso (per dividere il lavoro)
 // La proposta: { "riscritte": { "<id>": { campi di testo nuovi } }, "essenziali": [id], "daParte": [id], "note": "" }
 // Gli id, il tipo, la lezione, le voci, le pagine e il campo esame non cambiano mai: si riscrive solo il testo.
 import fs from 'node:fs';
@@ -10,7 +10,9 @@ import path from 'node:path';
 import { validateUnit } from '../../studio/scripts/validate-content.mjs';
 const radice = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const [modo, cartella, arg] = process.argv.slice(2);
-const MATERIE = ['Diritto Costituzionale', 'Diritto Privato', 'Diritto Romano ', 'Filosofia del Diritto', 'Filosofia del Diritto MZ', 'Filosofia del Diritto SSG', 'Storia del Diritto Italiano'];
+// Materie di `lotti`: le sette del 1° anno, oppure quelle date (`lotti "<Cartella>"` o IURIS_MATERIE="A|B").
+const MATERIE_1 = ['Diritto Costituzionale', 'Diritto Privato', 'Diritto Romano ', 'Filosofia del Diritto', 'Filosofia del Diritto MZ', 'Filosofia del Diritto SSG', 'Storia del Diritto Italiano'];
+const MATERIE = cartella ? [cartella] : process.env.IURIS_MATERIE ? process.env.IURIS_MATERIE.split('|') : MATERIE_1;
 const slugDi = (c) => c.trim().toLowerCase().replace(/\s+/g, '-');
 const dirDi = (c) => path.join(radice, c, '05 - Contenuti');
 const leggi = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));

@@ -1,0 +1,3 @@
+# Diritto commerciale 1 · oltre g5
+oltre-05.json: 10 voci su 16 (63%), mediana 169 parole; fonti Normattiva (CCII artt. 2, 12, 121; d.lgs. n. 83/2022), Gazzetta Ufficiale (sent. Corte cost. n. 148/2024), Treccani. Schede inverse 10/16 (63%) in lavoro/parziali/g5-schede-inverse.json. 2 nuovi collegamenti (imprenditore-commerciale->statuto, composizione-negoziata->imprenditore-agricolo); due altri previsti (registro delle imprese, scritture contabili: voci di g7) non inseriti perché non ancora definite. Cancello verde.
+Non incluso: dettagli non verificati (riforma 1952, ricchezza mobile, operatore di borsa).

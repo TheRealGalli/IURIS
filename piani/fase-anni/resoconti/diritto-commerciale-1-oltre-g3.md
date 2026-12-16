@@ -1,0 +1,3 @@
+# Diritto commerciale 1 · oltre g3
+oltre-03.json: 10 voci su 14 (71%), mediana 161 parole; schede inverse 10/14 (71%) in lavoro/parziali/g3-schede-inverse.json; 4 nuovi collegamenti (29 -> 33 relazioni, 2,36 per voce). Fonti consultate: Consob (l. n. 216/1974, pagina Commissione, 50 anni di storia), Normattiva (art. 52 d.lgs. n. 159/2011; testi c.c. riscontrati sulla copia allineata a Normattiva in Diritto Privato), Treccani (Impresa, Atto, L'impresa), EUR-Lex (sintesi C-41/90). Cancello verde, 0 avvisi.
+Non incluso: collegamenti verso voci di altri blocchi non ancora scritte (azienda, registro delle imprese, intermediari finanziari): da aggiungere in chiusura. Data della sentenza Höfner non riportata (solo anno 1991, da fonti secondarie).

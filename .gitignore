@@ -1,36 +1,24 @@
 # Pubblica solo l'app, la documentazione e i contenuti strutturati delle materie.
+# Regola generale: di ogni cartella di primo livello (una materia) si pubblica solo «05 - Contenuti/»;
+# le cartelle elencate dopo restano intere (studio, piani, .github) o del tutto fuori (fonti, volantino, cartelle nascoste).
 /*
 !/.gitignore
-!/.github/
 !/README.md
 !/INDICE.md
 !/AGENTS.md
-!/piani/
-!/studio/
-!/Diritto Romano /
-/Diritto Romano /*
-!/Diritto Romano /05 - Contenuti/
-!/Filosofia del Diritto/
-/Filosofia del Diritto/*
-!/Filosofia del Diritto/05 - Contenuti/
-!/Filosofia del Diritto SSG/
-/Filosofia del Diritto SSG/*
-!/Filosofia del Diritto SSG/05 - Contenuti/
-!/Diritto Costituzionale/
-/Diritto Costituzionale/*
-!/Diritto Costituzionale/05 - Contenuti/
-!/Diritto Privato/
-/Diritto Privato/*
-!/Diritto Privato/05 - Contenuti/
-!/Diritto Costituzionale Martines/
-/Diritto Costituzionale Martines/*
-!/Diritto Costituzionale Martines/05 - Contenuti/
-!/Filosofia del Diritto MZ/
-/Filosofia del Diritto MZ/*
-!/Filosofia del Diritto MZ/05 - Contenuti/
-!/Storia del Diritto Italiano/
-/Storia del Diritto Italiano/*
-!/Storia del Diritto Italiano/05 - Contenuti/
+!/*/
+/*/*
+!/*/05 - Contenuti/
+/.*/
+!/.github/
+!/.github/*
+!/piani/*
+!/studio/*
+# Norme/<id>/: testo degli atti (norme.json, norme/); le pagine scaricate da Normattiva (fonte/) restano fuori
+!/Norme/*
+/Norme/*/fonte/
+/_fonti-anni/
+/volantino/
 
 **/.DS_Store
 **/node_modules/

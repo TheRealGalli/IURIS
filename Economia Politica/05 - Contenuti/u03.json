@@ -1,0 +1,2088 @@
+{
+  "id": "u03",
+  "ordine": 3,
+  "titolo": "L'impresa e la funzione di produzione",
+  "capitolo": "cap. 7–8 (§§ 29–46)",
+  "pagine": [
+    17,
+    27
+  ],
+  "abstract": "L'unità apre la teoria dell'offerta: spiega che cosa decide l'impresa e perché costi e ricavi sono i suoi due pilastri, distingue costi contabili e costi opportunità, introduce l'extraprofitto e la funzione di produzione di breve periodo, con produttività media e marginale e la legge della produttività marginale decrescente, per arrivare agli isoquanti e al saggio marginale di sostituzione tecnica nel lungo periodo.",
+  "note": "Nella funzione di breve periodo l'impresa razionale non si ferma al punto di flesso: produce dove la produttività marginale è decrescente ma ancora positiva, oltre il massimo della produttività media.",
+  "noteRedazione": [
+    "Pagine 17-27 del testo IURIS (riscrittura delle pp. 17-27 di fonte.txt; PDF pp. 23-33). Grafici e formule resi a parole con assi, pendenza, spostamenti ed equilibrio; tabelle numeriche ricopiate dal PDF (esempio q = 3L + 2√K; tabella input-output da 0,5 a 15,2) e ricalcolate (le colonne PMg e PMe sono nostre).",
+    "p. 21 (fonte): i fattori fissi non variano nel breve periodo (la fonte scrive «nel tempo»); nel lungo periodo tutti i fattori sono variabili. Corretto nel testo.",
+    "p. 23 (fonte): la fonte si contraddice su dove collocarsi («sul punto di flesso» e poi «dopo il punto di flesso») e parla di «tratto convesso» dopo il flesso, che è invece concavo. Nel testo l'impresa razionale produce dove la produttività marginale è decrescente ma ancora positiva: oltre il flesso e prima che la marginale diventi negativa; finché la produttività media cresce conviene aggiungere input (il fattore fisso è ancora sottoutilizzato), quindi di norma ci si colloca oltre il massimo della media. Sui dati della tabella: l'incremento massimo è del quarto lavoratore (4,0), dal quinto in poi decresce; la fonte colloca il congestionamento «con il quarto».",
+    "p. 27 (fonte): con input perfetti sostituti l'SMST è costante, ed è uguale a 1 solo se la sostituzione è uno a uno (stessa produttività marginale); la fonte lo dice sempre uguale a 1.",
+    "Esempi numerici nostri: profitto contabile ed economico (100.000, 70.000, 35.000 euro), SMST di 2 e di 0,5 sul grafico degli isoquanti. Della fonte sono soltanto i valori dell'esempio delle magliette e la tabella input-output. Nessun dato reale inventato.",
+    "Voci citate di altri blocchi e non definite qui: massimizzazione-del-profitto, profitto, ricavo-medio, ricavo-marginale, costo-totale, costi-fissi, costi-variabili, costo-medio, costo-marginale, isocosto, combinazione-ottima-dei-fattori, relazione-tra-medie-e-marginali (u04); forme-di-mercato, barriere-all-entrata, concorrenza-perfetta (g4); curva-di-indifferenza, saggio-marginale-di-sostituzione, beni-perfetti-sostituti, beni-perfetti-complementi (g3); curva-di-domanda (g1).",
+    "Verifica (dicembre 2026): testo IURIS pp. 17-27 riletto contro fonte.txt e il PDF (pp. 23-33, grafici e tabelle); ricalcolati tutti gli esempi numerici (q = 3L + 2√K, tabella PMg/PMe, SMST). Corretti: descrizione dell'esempio delle magliette (i coefficienti 3 e 2√K non sono «ore per unità»), zona razionale di produzione precisata (dal massimo della PMe a PMg = 0, nell'esempio 6-8 lavoratori) in testo, sintesi, punti chiave e domande u03-q022/q028; distrattori di u03-q022 e q023; concetti di u03-q009; due relazioni (etichetta, tipo); nota per chi studia. Nobel 1973 a Leontief (analisi input-output) e date 1905–1999 controllati (nobelprize.org non raggiungibile: en.wikipedia.org/wiki/Wassily_Leontief). Nessuna norma giuridica nel blocco."
+  ],
+  "lezioni": [
+    {
+      "id": "u03-l1",
+      "titolo": "L'impresa: costi opportunità, extraprofitto e scelte di produzione",
+      "pagine": [
+        17,
+        20
+      ],
+      "minuti": 36,
+      "sintesi": "### L'impresa e l'offerta di mercato\nLe imprese formano l'offerta di un mercato. Quando producono lo stesso genere di beni e le scelte dell'una condizionano quelle dell'altra, costituiscono un [[settore-produttivo|settore]] (o industria). Analizzando i tratti strutturali di un settore, come le [[barriere-all-entrata|barriere all'entrata]] e all'uscita e la completezza dell'informazione, lo si colloca in una delle [[forme-di-mercato|forme di mercato]]: [[concorrenza-perfetta|concorrenza perfetta]], concorrenza monopolistica, oligopolio, monopolio. Il settore non coincide con la singola impresa: la prima è l'insieme in cui si guarda la concorrenza, la seconda il soggetto che decide. Per esempio, tutte le imprese di trasporto marittimo formano un settore, e ciascuna armatrice sceglie quanti viaggi organizzare.\nLa teoria dell'offerta studia le decisioni del produttore, che deve stabilire che cosa, quanto e per chi produrre. Queste decisioni poggiano su due pilastri, i **costi** da sostenere e i **ricavi** ottenibili sul mercato, e hanno uno scopo: la [[massimizzazione-del-profitto|massimizzazione del profitto]], cioè la differenza più alta possibile tra ricavi e costi. Per raggiungerlo l'impresa deve produrre in modo efficiente, ottenendo la quantità che dà il ricavo maggiore al costo minore. Il ragionamento è di tipo marginale: produrre una unità in più ha senso se il ricavo che porta supera il costo che richiede, regola che si precisa nell'unità 5, *Ricavi e massimizzazione del profitto*.\n\n### Costi contabili e costi opportunità\nPer misurare il [[profitto|profitto]] bisogna chiarire che cosa sia un costo. Il [[costo-contabile|costo contabile]] è la spesa realmente sostenuta, che l'impresa registra nei propri libri. Il [[costo-opportunita|costo opportunità]] è invece ciò a cui si rinuncia non usando una risorsa nel migliore impiego alternativo: non compare in contabilità, ma è un guadagno mancato.\n| | Costo contabile | Costo opportunità |\n|---|---|---|\n| Che cos'è | Spesa effettivamente sostenuta | Guadagno a cui si rinuncia |\n| È registrato nei libri? | Sì | No |\n| Entra nel profitto contabile | Sì | No |\n| Entra nel profitto economico | Sì | Sì |\n| Esempio | Stipendi dei dipendenti | Salario che l'imprenditore avrebbe altrove |\nL'esempio tipico è la remunerazione dell'imprenditore. Chi lavora nella propria azienda non riceve uno stipendio, ma per sapere se l'attività convenga deve contare quanto guadagnerebbe lavorando altrove. Lo stesso vale per il capitale: un immobile messo a disposizione dell'impresa avrebbe potuto essere affittato, e il canone perso è un costo opportunità. Ecco un caso numerico: un'impresa incassa 100.000 euro e ne spende 70.000 in costi registrati, quindi il profitto contabile è 30.000; ma il titolare avrebbe guadagnato 35.000 come dipendente, e il profitto economico è 30.000 meno 35.000, cioè meno 5.000: l'attività, a conti fatti, non conviene.\n\n### L'extraprofitto e l'obiettivo dell'impresa\nPerché un'attività sia davvero vantaggiosa serve un [[extraprofitto|extraprofitto]], cioè un guadagno superiore a quello che le stesse risorse avrebbero reso al tasso di interesse di mercato o nel miglior impiego alternativo. Nell'esempio precedente l'extraprofitto è negativo: l'impresa guadagna meno di quanto il suo titolare avrebbe ottenuto altrove. Quando invece resta un margine positivo dopo aver pagato anche [[costo-opportunita|costi opportunità]] del lavoro e del capitale dell'imprenditore, l'attività è davvero conveniente e attira altre imprese nel [[settore-produttivo|settore]].\nNon sempre l'obiettivo ultimo è il [[profitto|profitto]]. Nelle grandi imprese, dirette da manager che non ne sono proprietari, può prevalere la crescita dell'azienda: è l'[[impresa-manageriale|impresa manageriale]]. Per ricondurre gli interessi dei dirigenti a quelli della proprietà, i soci possono assegnare loro azioni, così che anch'essi abbiano convenienza a far salire il profitto.\n\n### Tecnologia, costi e ricavi\nLa [[tecnologia-di-produzione|tecnologia di produzione]] è il modo in cui l'impresa combina i [[fattori-produttivi|fattori produttivi]] (lavoro, capitale, risorse naturali, informazione, *know-how*, marca): è ciò che descrive la [[funzione-di-produzione|funzione di produzione]]. I costi sono la traduzione in denaro della tecnologia disponibile e si distinguono tra breve e [[breve-e-lungo-periodo|lungo periodo]].\n| Misura | Simbolo | Come si calcola |\n|---|---|---|\n| Costo totale | CT | Costi fissi più [[costi-variabili|costi variabili]] nel breve periodo; solo variabili nel lungo |\n| Costo medio | CMe | Costo totale diviso per le unità prodotte |\n| Costo marginale | CMg | Variazione del costo totale per una unità in più; ignora i [[costi-fissi|costi fissi]] |\n| Ricavo medio | RMe | Ricavo totale diviso per le unità vendute |\n| Ricavo marginale | RMg | Variazione del ricavo per una unità in più |\nIl costo marginale non si distingue tra breve e lungo periodo perché riguarda solo la parte variabile: il costo marginale dei costi fissi sarebbe sempre zero. Il costo medio, invece, si distingue in costo medio di breve periodo (CMeBP) e di lungo periodo (CMeLP). Nell'unità 4, *I costi di produzione*, si vedrà come si costruiscono [[costo-totale|costo totale]], [[costo-medio|costo medio]] e [[costo-marginale|costo marginale]]. Sul lato dei ricavi, in [[concorrenza-perfetta|concorrenza perfetta]] il prezzo è un dato del mercato e solo la quantità spetta al produttore.\n\n### La scelta del volume di produzione\nLo schema del capitolo ha due colonne. A sinistra, [[tecnologia-di-produzione|tecnologia]] e [[prezzi-dei-fattori-produttivi|prezzi dei fattori]] producono il [[costo-totale|costo totale]], da cui derivano [[costo-medio|costo medio]] e [[costo-marginale|costo marginale]]; a destra, la [[curva-di-domanda|curva di domanda]] dà il [[ricavo-medio|ricavo medio]] e poi il [[ricavo-marginale|ricavo marginale]]. Al centro un controllo verifica se convenga produrre nel [[breve-e-lungo-periodo|breve periodo]] e se convenga chiudere nel lungo; il risultato è la scelta del volume di produzione. Una volta deciso di produrre, resta da stabilire il volume ottimale, e questa è una scelta di efficienza: tra le quantità possibili si cerca quella che rende al massimo il [[profitto|profitto]], tenendo conto del costo di ogni unità aggiuntiva.\n\n### La funzione di produzione\nLa [[funzione-di-produzione|funzione di produzione]] dice quanta produzione massima si ottiene con certe quantità di input. «Massima» è la parola chiave: la funzione descrive ciò che la [[tecnologia-di-produzione|tecnologia]] consente se le risorse sono usate al meglio, ed è il punto di partenza per calcolare quanto costa ogni quantità di bene.",
+      "puntiChiave": [
+        "Un settore è un insieme di imprese omogenee e interdipendenti; dalla sua struttura dipende la forma di mercato.",
+        "L'impresa decide che cosa, quanto e per chi produrre in base a due pilastri: costi e ricavi, con l'obiettivo del profitto.",
+        "Il costo contabile è la spesa registrata; il costo opportunità è il guadagno a cui si rinuncia per l'impiego alternativo.",
+        "Il profitto economico tiene conto dei costi opportunità, quello contabile no.",
+        "Serve un extraprofitto: un guadagno superiore a quello del miglior impiego alternativo delle stesse risorse.",
+        "Nelle imprese con manager non proprietari può prevalere la crescita dell'impresa; le azioni ai manager riallineano gli interessi.",
+        "Nel breve periodo il costo totale è fisso più variabile; nel lungo periodo solo variabile; il costo marginale guarda solo ai costi variabili.",
+        "La funzione di produzione dà la massima quantità ottenibile con date quantità di input."
+      ],
+      "memoria": [
+        {
+          "voce": "Profitto",
+          "dettaglio": "ricavi meno costi"
+        },
+        {
+          "voce": "Costo contabile",
+          "dettaglio": "spesa registrata nei libri"
+        },
+        {
+          "voce": "Costo opportunità",
+          "dettaglio": "guadagno perso dell'impiego alternativo migliore"
+        },
+        {
+          "voce": "Costo marginale",
+          "dettaglio": "riguarda solo i costi variabili"
+        },
+        {
+          "voce": "In concorrenza perfetta",
+          "dettaglio": "il prezzo è dato dal mercato"
+        }
+      ],
+      "concetti": [
+        "settore-produttivo",
+        "costo-contabile",
+        "costo-opportunita",
+        "extraprofitto",
+        "impresa-manageriale",
+        "tecnologia-di-produzione",
+        "funzione-di-produzione",
+        "massimizzazione-del-profitto",
+        "fattori-produttivi"
+      ]
+    },
+    {
+      "id": "u03-l2",
+      "titolo": "Fattori produttivi e funzione di produzione di breve periodo",
+      "pagine": [
+        21,
+        24
+      ],
+      "minuti": 38,
+      "sintesi": "### Fattori fissi e fattori variabili\nI [[fattori-produttivi|fattori produttivi]] sono gli input impiegati per ottenere un bene. Si dividono in **fissi**, la cui quantità non cambia nel [[breve-e-lungo-periodo|breve periodo]] (il capitale: macchinari, impianti), e **variabili**, che seguono la quantità prodotta (il lavoro). La distinzione dipende dall'orizzonte temporale: nel lungo periodo anche il capitale può essere accresciuto e tutti i fattori diventano variabili. Il processo produttivo lega i fattori all'output e si descrive con una formula matematica, la [[funzione-di-produzione|funzione di produzione]], che approssima la realtà.\n| Tipo di fattore | Che cosa si può cambiare | Esempio |\n|---|---|---|\n| Fisso | Nulla nel breve periodo | Macchinari e impianti |\n| Variabile | La quantità segue la produzione | Ore di lavoro, energia |\nIl termine «fisso» non significa che il fattore non costi o non serva: vuol dire soltanto che, in quell'orizzonte temporale, la sua quantità non si può adeguare alla produzione voluta. Con due fattori, uno fisso e uno variabile, la funzione si può disegnare su un piano.\n\n### Breve e lungo periodo\nIl [[breve-e-lungo-periodo|breve periodo]] è il lasso di tempo in cui almeno un fattore resta fisso; il lungo periodo è quello in cui tutti possono cambiare. Non sono durate fisse: dipendono dalla produzione. Per un agricoltore che impiega un anno a procurarsi nuova terra e attrezzature, il breve periodo è ogni orizzonte inferiore all'anno; per un'impresa che attende tre anni una nave nuova, arriva fino a tre anni. Dal tipo di periodo dipende la struttura dei costi: nel breve periodo il [[costo-totale|costo totale]] somma [[costi-fissi|costi fissi]] e [[costi-variabili|costi variabili]], nel lungo periodo restano soltanto i secondi.\n| | Breve periodo | Lungo periodo |\n|---|---|---|\n| Fattori | Almeno uno fisso | Tutti variabili |\n| Come si produce di più | Solo con i [[fattori-fissi-e-variabili|fattori variabili]] | Anche ampliando gli impianti |\n| Costo totale | Fisso più variabile | Solo variabile |\n| Esempio | Più viaggi con più personale | Ampliare la flotta |\n\n### La funzione di produzione e l'efficienza\nLa [[funzione-di-produzione|funzione di produzione]] è il legame tecnico che associa a ogni combinazione di input la massima quantità di output: O = f(L, K, …). Per produrre in modo efficiente occorre usare le quantità minime di input per un dato output. La funzione presuppone però l'[[efficienza-produttiva|efficienza produttiva]], cioè che l'impresa stia sulla frontiera di produzione; molti studi empirici mostrano che molte imprese vi restano al di sotto.\nUn esempio: con q = 3L + 2√K, L = 40 e K = 64 si ha q = 3 · 40 + 2 · 8 = 136. Altre combinazioni danno altri valori: con L = 10 e K = 9 si ha 3 · 10 + 2 · 3 = 36; con L = 20 e K = 25 si ha 3 · 20 + 2 · 5 = 70; con L = 30 e K = 25 si ottiene 100. Più input danno di regola più output. Lo stesso output può nascere da combinazioni diverse di fattori, per esempio un po' più di lavoro e un po' meno capitale: è ciò che gli [[isoquanto|isoquanti]] rappresentano, e se ne parla più avanti.\n\n### La produzione con un solo fattore variabile\nPer disegnare la funzione si tiene fisso K, il [[fattori-fissi-e-variabili|fattore fisso]], e si lascia variare L, il fattore variabile, scrivendo q = f(L). La curva, con il lavoro sull'asse orizzontale e l'output sul verticale, ha forma di **sigmoide**: parte da zero, cresce dapprima più che proporzionalmente (tratto convesso), poi più lentamente (tratto concavo). Con l'esempio della tabella, la produzione passa da 0,5 con un lavoratore a 8 con quattro, a 16,6 con otto, per scendere a 15,2 con dieci: il decimo lavoratore intralcia gli altri. La forma della curva dipende dalla [[tecnologia-di-produzione|tecnologia]]. Se le macchine non possono funzionare senza lavoratori, con zero ore di lavoro la produzione è nulla.\nIl **punto di flesso** è dove la curva cambia concavità. Prima del flesso ogni lavoratore in più produce più del precedente, e aumentare l'input conviene. Dopo, l'affollamento intorno al macchinario riduce l'apporto di ciascuno: la [[produttivita-marginale|produttività marginale]] decresce, fino ad azzerarsi e perfino a diventare negativa.\n\n### Produttività media e marginale\nLa [[produttivita-media|produttività media]] è l'output per unità di input: PMe = output ÷ input. La [[produttivita-marginale|produttività marginale]] è l'output aggiuntivo che dà una unità in più di input: PMg = Δoutput ÷ Δinput. I dati dell'esempio permettono di calcolarle:\n| Lavoratori | Output | PMg | PMe |\n|---|---|---|---|\n| 3 | 4 | 2,5 | circa 1,33 |\n| 4 | 8 | 4,0 | 2,0 |\n| 6 | 14,5 | 2,8 | circa 2,42 |\n| 8 | 16,6 | 0,7 | circa 2,08 |\n| 9 | 16,3 | −0,3 | circa 1,81 |\nLa marginale tocca il massimo con il quarto lavoratore, poi cala, e diventa negativa con il nono. La media cresce fino al sesto e poi scende. Si leggono così tre fasi: dall'uno al quattro l'incremento cresce, dal cinque all'otto l'incremento è decrescente ma positivo, dal nove la produzione totale diminuisce.\n| Fase | Lavoratori | Produttività marginale | Produzione totale |\n|---|---|---|---|\n| Prima del flesso | 1-4 | Crescente (da 0,5 a 4,0) | Cresce sempre più in fretta |\n| Dopo il flesso | 5-8 | Decrescente ma positiva (da 3,7 a 0,7) | Cresce sempre più lentamente |\n| Oltre il massimo | 9-10 | Negativa | Diminuisce |\nTutto questo ha una conseguenza sui costi: dove la [[produttivita-marginale|produttività marginale]] è alta, ottenere una unità in più costa poco, cioè il [[costo-marginale|costo marginale]] è basso, e viceversa. Nel disegno a due grafici sovrapposti, la produzione totale sta in alto e le due produttività in basso: la curva della marginale sale e poi scende tagliando la curva della media proprio nel punto più alto di quest'ultima, poi continua a scendere fino a passare sotto l'asse orizzontale. Regola generale: una grandezza media cresce finché la marginale sta sopra di essa e comincia a calare quando la marginale scende sotto; perciò la media è massima proprio dove le due coincidono (si veda la [[relazione-tra-medie-e-marginali|relazione tra medie e marginali]]).\n\n### La legge della produttività marginale decrescente\nLa [[legge-della-produttivita-marginale-decrescente|legge della produttività marginale decrescente]] dice che, in ogni processo produttivo, a un certo punto ogni unità aggiuntiva di [[fattori-fissi-e-variabili|fattore variabile]] produce meno della precedente. Nasce dal rapporto tra fattore fisso e variabile: in un'azienda agricola con la terra fissa, oltre una certa soglia nuovi lavoratori non fanno crescere il raccolto quanto i precedenti. Se non valesse, produrre sempre di più converrebbe senza limiti. Vale anche nel [[breve-e-lungo-periodo|lungo periodo]], quando i fattori fissi diventano variabili: l'aggiunta di un fattore senza il necessario aumento degli altri incontra comunque rendimenti decrescenti. La legge ha una conseguenza sui costi: se ogni lavoratore in più produce meno, ottenere una unità in più richiede più ore di lavoro e quindi costa di più; per questo il [[costo-marginale|costo marginale]], visto nell'unità 4, *I costi di produzione*, finisce per crescere.\n\n### Dove conviene collocarsi\nFermarsi prima del flesso non conviene perché c'è ancora un tratto di [[produttivita-marginale|produttività marginale]] crescente; spingersi alla fase di produttività marginale negativa è peggio ancora, perché più lavoro riduce l'output. L'impresa razionale si colloca dopo il flesso, dove la produttività marginale è decrescente ma ancora positiva. Finché la [[produttivita-media|produttività media]] cresce conviene aggiungere lavoro, perché il macchinario è ancora sottoutilizzato e ogni ora rende più della media precedente; il massimo della media si raggiunge quando la marginale è già in discesa. La zona razionale va dunque dal massimo della produttività media al punto in cui la marginale si annulla: nell'esempio della tabella, dal sesto all'ottavo lavoratore. Il punto preciso dentro questa zona dipende dal mercato, che chiede una certa quantità. Il produttore sceglie dove stare sulla curva, non la sua forma, che dipende dalla [[tecnologia-di-produzione|tecnologia]]. In breve: né nel tratto in cui la produttività media sale ancora, né in quello in cui la marginale è negativa; la zona della scelta è quella centrale.",
+      "puntiChiave": [
+        "I fattori fissi non variano nel breve periodo; nel lungo periodo tutti i fattori sono variabili.",
+        "Il breve periodo ha almeno un fattore fisso; la sua durata dipende dal tipo di produzione.",
+        "La funzione di produzione dà l'output massimo con dati input; presuppone l'efficienza produttiva.",
+        "La curva di breve periodo è una sigmoide: convessa fino al flesso, concava dopo.",
+        "Produttività media è output su input; marginale è la variazione dell'output per una unità in più di input.",
+        "La media cresce finché la marginale sta sopra di essa ed è massima quando le due coincidono.",
+        "La legge della produttività marginale decrescente nasce dal rapporto tra fattore fisso e variabile.",
+        "L'impresa razionale produce dopo il flesso, tra il massimo della produttività media e il punto in cui la marginale si annulla."
+      ],
+      "memoria": [
+        {
+          "voce": "q = 3L + 2√K",
+          "dettaglio": "con L = 40 e K = 64 dà 136"
+        },
+        {
+          "voce": "Flesso",
+          "dettaglio": "la produttività marginale è al massimo"
+        },
+        {
+          "voce": "PMe",
+          "dettaglio": "massima dove PMe = PMg"
+        },
+        {
+          "voce": "PMg",
+          "dettaglio": "negativa quando l'output scende"
+        },
+        {
+          "voce": "Legge",
+          "dettaglio": "oltre una soglia ogni unità produce meno della precedente"
+        },
+        {
+          "voce": "Zona razionale",
+          "dettaglio": "dal massimo della PMe al punto in cui PMg = 0"
+        }
+      ],
+      "concetti": [
+        "fattori-produttivi",
+        "fattori-fissi-e-variabili",
+        "breve-e-lungo-periodo",
+        "funzione-di-produzione",
+        "efficienza-produttiva",
+        "produttivita-media",
+        "produttivita-marginale",
+        "legge-della-produttivita-marginale-decrescente",
+        "costo-medio"
+      ]
+    },
+    {
+      "id": "u03-l3",
+      "titolo": "Il lungo periodo: isoquanti e saggio marginale di sostituzione tecnica",
+      "pagine": [
+        25,
+        27
+      ],
+      "minuti": 27,
+      "sintesi": "### Dalla superficie di produzione agli isoquanti\nNel [[breve-e-lungo-periodo|lungo periodo]] tutti i fattori sono variabili e la produzione si rappresenta in tre dimensioni: sui due assi di base si misurano le quantità di due fattori, per esempio lavoro e capitale, in verticale l'output. La superficie assomiglia a una cupola. Tagliandola con piani orizzontali si ottengono gli [[isoquanto|isoquanti]]: curve che uniscono le combinazioni dei due fattori capaci di dare lo stesso output. Più il piano è alto, più l'isoquanto è lontano dall'origine, e maggiore la produzione. Sul piano cartesiano il capitale K sta sull'asse verticale e il lavoro L su quello orizzontale.\n\n### Le proprietà degli isoquanti\nGli [[isoquanto|isoquanti]] hanno proprietà costanti, molto simili a quelle delle [[curva-di-indifferenza|curve di indifferenza]] del consumatore, con una differenza: l'output si misura esattamente, la soddisfazione no.\n| Proprietà | Che cosa significa | Perché |\n|---|---|---|\n| Decrescenti | Meno lavoro richiede più capitale | I fattori sono sostituibili |\n| Non si intersecano | Un punto non può dare due output | Sono sezioni della stessa superficie |\n| Convessi verso l'origine | Si cede sempre meno di un fattore man mano che lo si accumula | Vale la [[legge-della-produttivita-marginale-decrescente|legge della produttività marginale decrescente]] |\n| Più lontani, più output | q3 > q2 > q1 | Più fattori danno più prodotto |\nLa forma dipende dalla [[tecnologia-di-produzione|tecnologia]]. Spostarsi lungo una curva cambia soltanto la ricetta, non la quantità; passare a un'altra curva cambia la quantità. La pendenza conta perché dice in che modo, data la tecnologia, l'impresa può sostituire capitale e lavoro lasciando l'output uguale. Per spiegare la convessità: se si parte da un punto con molto capitale e poco lavoro, il lavoro è molto produttivo e poca produzione si perde cedendo capitale; man mano che il lavoro cresce la sua [[produttivita-marginale|produttività marginale]] cala e quella del capitale, ormai raro, sale, e per ogni unità di lavoro in più se ne cede meno.\n\n### Il saggio marginale di sostituzione tecnica\nLa pendenza dell'[[isoquanto|isoquanto]] è il [[saggio-marginale-di-sostituzione-tecnica|saggio marginale di sostituzione tecnica]] (SMST): di quanto deve aumentare l'impiego di un input se se ne riduce un altro di una unità, per lasciare invariata la produzione. Si dimostra che è uguale al rapporto tra le [[produttivita-marginale|produttività marginali]] dei due fattori, in valore assoluto: SMST = PMgL ÷ PMgK. È l'analogo per l'impresa del [[saggio-marginale-di-sostituzione|saggio marginale di sostituzione]] del consumatore.\nNel grafico dell'esempio quattro punti A, B, C, D scendono su un isoquanto. Tra C e D l'SMST vale 0,5: per avere una unità di lavoro in più si cede mezza unità di capitale. Tra A e B vale 2: per ogni unità di lavoro in più si cedono due unità di capitale. Più si scende, più il lavoro è abbondante e meno capitale se ne cede. Questo spiega perché l'SMST cala lungo l'isoquanto, ed è lo stesso rapporto tra le produttività marginali: dove il lavoro rende poco rispetto al capitale, il saggio è basso.\nUn caso numerico: se in un punto la produttività marginale del lavoro è 6 e quella del capitale è 3, l'SMST vale 6 ÷ 3 = 2, e per tenere costante la produzione ogni unità di lavoro cui si rinuncia richiede due unità di capitale in più. Dove le due produttività sono uguali, il saggio vale 1.\n\n### Input perfetti complementi: Leontief\n[[wassily-leontief|Wassily Leontief]] ha studiato la forma della [[funzione-di-produzione|funzione di produzione]] quando gli input sono **perfetti complementi** e vanno usati in proporzione fissa. Per ogni automobile servono quattro ruote e un volante: q = min(ruote ÷ 4; volanti ÷ 1). Questa [[funzione-di-produzione-di-leontief|funzione di produzione di Leontief]] ha in tre dimensioni forma di piramide e [[isoquanto|isoquanti]] ad angolo retto, a «L». Aggiungere un solo fattore non fa crescere l'output: servono entrambi, nella proporzione giusta. È l'analogo produttivo dei [[beni-perfetti-complementi|beni perfetti complementi]].\n\n### Input perfetti sostituti\nCon [[fattori-perfetti-sostituti|input perfetti sostituti]] l'imprenditore è indifferente tra l'uno e l'altro e può produrre anche con uno solo. Gli [[isoquanto|isoquanti]] diventano rette parallele inclinate verso il basso e l'[[saggio-marginale-di-sostituzione-tecnica|SMST]] è costante, pari alla pendenza della retta. Vale 1 solo se la sostituzione è uno a uno, cioè se i due fattori hanno la stessa [[produttivita-marginale|produttività marginale]]; se uno rende il doppio dell'altro vale 2. L'imprenditore sceglie il fattore che costa meno, e nel caso estremo lo usa da solo. Il caso corrisponde ai [[beni-perfetti-sostituti|beni perfetti sostituti]] del consumatore.\n| Caso | Forma dell'isoquanto | SMST |\n|---|---|---|\n| Fattori sostituibili con sostituzione decrescente | Convesso, scende | Decrescente lungo la curva |\n| Perfetti complementi ([[wassily-leontief|Leontief]]) | A «L» | Nullo sul tratto orizzontale, infinito su quello verticale |\n| Perfetti sostituti | Retta | Costante |",
+      "puntiChiave": [
+        "Nel lungo periodo la funzione di produzione è una superficie a tre dimensioni; gli isoquanti ne sono le sezioni orizzontali.",
+        "Gli isoquanti sono decrescenti, convessi, non si intersecano e più sono lontani dall'origine più output danno.",
+        "La convessità deriva dalla legge della produttività marginale decrescente.",
+        "L'SMST è la pendenza dell'isoquanto in valore assoluto ed è uguale al rapporto tra le produttività marginali.",
+        "Con perfetti complementi (Leontief) gli isoquanti sono a «L» e i fattori vanno aumentati in proporzione fissa.",
+        "Con perfetti sostituti gli isoquanti sono rette e l'SMST è costante; vale 1 solo con sostituzione uno a uno.",
+        "Con perfetti sostituti si usa il fattore che costa meno."
+      ],
+      "memoria": [
+        {
+          "voce": "SMST",
+          "dettaglio": "valore assoluto di PMgL su PMgK"
+        },
+        {
+          "voce": "Leontief",
+          "dettaglio": "isoquanti a L, proporzioni fisse"
+        },
+        {
+          "voce": "Perfetti sostituti",
+          "dettaglio": "isoquanti rette, SMST costante"
+        },
+        {
+          "voce": "Isoquanti",
+          "dettaglio": "q3 > q2 > q1 se più lontani dall'origine"
+        },
+        {
+          "voce": "SMST con PMgL 6 e PMgK 3",
+          "dettaglio": "vale 2"
+        },
+        {
+          "voce": "Isoquanto",
+          "dettaglio": "sezione orizzontale della superficie di produzione"
+        }
+      ],
+      "concetti": [
+        "isoquanto",
+        "saggio-marginale-di-sostituzione-tecnica",
+        "funzione-di-produzione-di-leontief",
+        "wassily-leontief",
+        "fattori-perfetti-sostituti",
+        "produttivita-marginale",
+        "legge-della-produttivita-marginale-decrescente",
+        "curva-di-indifferenza",
+        "beni-perfetti-complementi",
+        "beni-perfetti-sostituti",
+        "saggio-marginale-di-sostituzione"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "settore-produttivo",
+      "nome": "Settore produttivo (industria)",
+      "tipo": "concetto",
+      "alias": [
+        "settore",
+        "industria",
+        "settore industriale"
+      ],
+      "breve": "Insieme di imprese omogenee e interdipendenti che producono lo stesso tipo di bene; la sua struttura determina la forma di mercato.",
+      "definizione": "Insieme di imprese che producono beni dello stesso tipo e dipendono le une dalle altre, perché le scelte di ciascuna influenzano quelle delle altre. Detto anche **industria**, è l'unità con cui l'economia analizza l'offerta di mercato. Guardando le sue caratteristiche strutturali, come le barriere all'entrata e all'uscita, il numero delle imprese e la completezza dell'informazione, lo si classifica in una struttura precisa: concorrenza perfetta, concorrenza monopolistica, oligopolio o monopolio. Non coincide con la singola impresa, che è il soggetto che decide quanto produrre: il settore è l'insieme in cui si osserva la loro concorrenza.",
+      "pagine": [
+        17,
+        17
+      ]
+    },
+    {
+      "id": "costo-contabile",
+      "nome": "Costo contabile",
+      "tipo": "concetto",
+      "alias": [
+        "costi contabili",
+        "costo registrato"
+      ],
+      "breve": "Spesa effettivamente sostenuta dall'impresa, che essa può o deve registrare nei libri contabili; entra nel profitto contabile.",
+      "definizione": "Costo che l'impresa sostiene realmente, pagando un prezzo per un fattore o un servizio, e che può o deve iscrivere nei propri libri: stipendi, materie prime, affitti, interessi pagati. È l'unico che entra nel **profitto contabile**, differenza tra ricavi e spese registrate. Va distinto dal costo opportunità, che invece non è una spesa registrata ma un guadagno a cui si rinuncia. Per decidere se un'attività convenga davvero non basta il costo contabile: occorre sommarvi anche i costi opportunità dell'imprenditore, e solo il confronto con questa misura più ampia mostra il profitto economico.",
+      "pagine": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "costo-opportunita",
+      "nome": "Costo opportunità",
+      "tipo": "concetto",
+      "alias": [
+        "costo opportunità",
+        "costi opportunità",
+        "costo-opportunità"
+      ],
+      "breve": "Valore del miglior impiego alternativo a cui si rinuncia usando una risorsa; non è registrato in contabilità.",
+      "definizione": "Valore del miglior impiego alternativo di una risorsa, cioè guadagno a cui si rinuncia scegliendo di usarla in un certo modo. Non è una spesa e non compare nei libri contabili, ma entra nel calcolo della convenienza economica. L'esempio classico è la remunerazione dell'imprenditore, che non riceve uno stipendio dalla propria azienda ma rinuncia a quello che guadagnerebbe lavorando altrove; vale lo stesso per il capitale, come un immobile che potrebbe essere affittato. Il **profitto economico** tiene conto dei costi opportunità, quello contabile no. È il motivo per cui un'attività in utile può comunque non convenire.",
+      "pagine": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "extraprofitto",
+      "nome": "Extraprofitto",
+      "tipo": "concetto",
+      "alias": [
+        "profitto in eccesso"
+      ],
+      "breve": "Profitto in eccesso rispetto a quello ottenibile impiegando le stesse risorse al tasso di mercato o nel miglior impiego alternativo.",
+      "definizione": "Profitto ricavato in eccedenza rispetto a quello che si sarebbe ottenuto impiegando le stesse risorse al tasso di interesse di mercato o nel miglior impiego alternativo. È la condizione perché l'attività economica risulti vantaggiosa: se, dopo aver contato tutti i costi, compresi i costi opportunità del lavoro e del capitale dell'imprenditore, resta un margine positivo, l'impresa guadagna più di quanto potrebbe altrove. Un extraprofitto nullo significa che le risorse rendono quanto in ogni altro uso; uno negativo che sarebbe meglio impiegarle diversamente. Non va confuso con il semplice profitto contabile, che ignora i costi opportunità.",
+      "pagine": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "impresa-manageriale",
+      "nome": "Impresa manageriale",
+      "tipo": "concetto",
+      "alias": [
+        "impresa gestita da manager",
+        "impresa con manager non proprietari"
+      ],
+      "breve": "Impresa guidata da dirigenti non proprietari, che possono puntare alla crescita dell'azienda più che al profitto.",
+      "definizione": "Grande impresa diretta da manager che non ne sono proprietari. In casi simili l'obiettivo ultimo non è sempre la massimizzazione del profitto: i dirigenti possono preferire accrescere la dimensione dell'impresa, perché dalla grandezza traggono potere, stabilità o prestigio. Per allineare gli interessi, la proprietà può attribuire azioni ai manager, così che il valore del loro patrimonio dipenda dai risultati dell'impresa e li spinga a far crescere il profitto. L'impresa manageriale mostra che la teoria dell'offerta usa il profitto come ipotesi di lavoro, ma che la realtà delle grandi società può discostarsene.",
+      "pagine": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "tecnologia-di-produzione",
+      "nome": "Tecnologia di produzione",
+      "tipo": "concetto",
+      "alias": [
+        "tecnologia",
+        "tecnologia produttiva"
+      ],
+      "breve": "Modo in cui l'impresa combina i fattori produttivi per ottenere output: è ciò che la funzione di produzione descrive.",
+      "definizione": "Insieme dei modi in cui un'impresa può combinare i fattori produttivi (lavoro, capitale, risorse naturali, informazione, risorse immateriali come il *know-how* e la marca) per ottenere un bene. È ciò che la funzione di produzione descrive e si considera un dato per l'imprenditore: l'impresa non ne cambia la forma, sceglie solo dove collocarsi. La tecnologia determina i costi, che ne sono la stima in denaro, distinti in breve e lungo periodo. A parità di prezzi dei fattori, una tecnologia più produttiva richiede meno input per lo stesso output e comporta quindi costi più bassi.",
+      "pagine": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "breve-e-lungo-periodo",
+      "nome": "Breve e lungo periodo",
+      "tipo": "concetto",
+      "alias": [
+        "breve periodo",
+        "lungo periodo"
+      ],
+      "breve": "Orizzonti temporali dell'impresa: nel breve almeno un fattore è fisso, nel lungo tutti i fattori possono variare.",
+      "definizione": "Orizzonti temporali con cui si studia la produzione. Il **breve periodo** è un lasso di tempo abbastanza corto da lasciare almeno un fattore produttivo fisso: si può produrre di più solo con i fattori variabili. Il **lungo periodo** è un lasso abbastanza lungo perché tutti gli input possano essere variati, ampliando gli impianti. Non sono durate fisse ma dipendono dal tipo di produzione: se un agricoltore impiega un anno a procurarsi nuova terra e attrezzature, il breve periodo è ogni orizzonte inferiore all'anno; se una nave richiede tre anni, arriva fino a tre anni. Dal tipo di periodo dipende la struttura dei costi.",
+      "pagine": [
+        21,
+        21
+      ]
+    },
+    {
+      "id": "fattori-produttivi",
+      "nome": "Fattori produttivi",
+      "tipo": "concetto",
+      "alias": [
+        "input",
+        "fattore di produzione",
+        "fattori della produzione"
+      ],
+      "breve": "Beni o servizi impiegati nel processo produttivo: lavoro, capitale, risorse naturali, informazione, know-how.",
+      "definizione": "Beni o servizi impiegati nel processo produttivo per ottenere un output: il lavoro, il capitale (macchine e impianti), le risorse naturali, l'informazione e le risorse immateriali come il *know-how* e la marca. Detti anche **input**, sono i termini con cui si scrive la funzione di produzione. Si distinguono per la loro variabilità nel tempo in fattori fissi e fattori variabili. Il loro prezzo, insieme alla loro produttività, determina i costi di produzione: più un fattore è produttivo, meno ne serve per una data produzione; più è caro, più alto è il costo.",
+      "pagine": [
+        21,
+        21
+      ]
+    },
+    {
+      "id": "fattori-fissi-e-variabili",
+      "nome": "Fattori fissi e fattori variabili",
+      "tipo": "concetto",
+      "alias": [
+        "fattori fissi",
+        "fattori variabili",
+        "fattore fisso",
+        "fattore variabile"
+      ],
+      "breve": "Fissi: quantità non modificabile nel breve periodo (capitale); variabili: la quantità segue la produzione (lavoro).",
+      "definizione": "Distinzione dei fattori produttivi in base alla possibilità di cambiarne la quantità. I **fattori fissi**, come il capitale (macchinari, impianti), non si possono modificare nel breve periodo e causano **costi fissi**, dovuti anche se non si produce. I **fattori variabili**, come il lavoro, seguono la quantità prodotta e causano costi variabili. La distinzione non è assoluta ma dipende dall'orizzonte temporale: nel lungo periodo anche il capitale si può aumentare, e tutti i fattori diventano variabili. Il rapporto tra un fattore fisso e uno variabile è all'origine della legge della produttività marginale decrescente.",
+      "pagine": [
+        21,
+        21
+      ]
+    },
+    {
+      "id": "funzione-di-produzione",
+      "nome": "Funzione di produzione",
+      "tipo": "concetto",
+      "alias": [
+        "funzione della produzione"
+      ],
+      "breve": "Relazione tecnica che lega le quantità di input alla massima quantità di output ottenibile con la tecnologia disponibile.",
+      "definizione": "Relazione tecnica, espressa in forma matematica, che lega le quantità di input utilizzate alla massima quantità di output ottenibile: O = f(X1, X2, …, Xn), in pratica f(L, K, …) con lavoro e capitale. A ogni processo produttivo associa il prodotto massimo realizzabile, che dipende dalle risorse impiegate e dal modo in cui sono usate; di regola più input danno più output. Dà per scontata l'efficienza produttiva. Ha forme diverse nel breve periodo, con un fattore variabile (una sigmoide), e nel lungo periodo con due fattori variabili (una superficie, di cui gli isoquanti sono le sezioni). Ne dipendono i costi, che la rispecchiano.",
+      "pagine": [
+        21,
+        22
+      ]
+    },
+    {
+      "id": "efficienza-produttiva",
+      "nome": "Efficienza produttiva (tecnica)",
+      "tipo": "concetto",
+      "alias": [
+        "efficienza tecnica"
+      ],
+      "breve": "Condizione in cui l'impresa ottiene da dati input il massimo output, cioè raggiunge la frontiera di produzione.",
+      "definizione": "Condizione per cui l'impresa ottiene da quantità date di input il massimo output possibile, oppure usa le quantità minime di input per un dato output: raggiunge cioè la frontiera di produzione. La funzione di produzione la dà per scontata. Molti studi empirici mostrano che nella realtà non sempre avviene e che molti imprenditori producono in modo inefficiente, restando sotto la frontiera. Va distinta dall'efficienza economica, che sceglie tra le combinazioni tecnicamente efficienti quella a costo minimo; qui l'efficienza è puramente tecnica, e riguarda quanto si produce con certi input.",
+      "pagine": [
+        22,
+        22
+      ]
+    },
+    {
+      "id": "produttivita-media",
+      "nome": "Produttività media",
+      "tipo": "concetto",
+      "alias": [
+        "produttività media di un input",
+        "prodotto medio"
+      ],
+      "breve": "Rapporto tra l'output e la quantità di un dato input impiegata per ottenerlo: PMe = output ÷ input.",
+      "definizione": "Rapporto tra la quantità di output e la quantità di un dato input utilizzata per ottenerla: PMe = output ÷ input. Dice quanto rende in media ciascuna unità, per esempio ogni ora di lavoro. Sul grafico delle produttività cresce finché la produttività marginale sta sopra di essa, raggiunge il massimo dove le due si eguagliano e poi decresce. È una regola generale: una grandezza media sale quando la marginale è superiore alla media, scende quando è inferiore. Nell'esempio numerico con otto lavoratori su dieci il prodotto medio, circa 2,08, è già calato rispetto al massimo di circa 2,42 raggiunto con sei.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "produttivita-marginale",
+      "nome": "Produttività marginale",
+      "tipo": "concetto",
+      "alias": [
+        "prodotto marginale",
+        "produttività marginale di un input"
+      ],
+      "breve": "Output aggiuntivo che dà una unità in più di input: PMg = variazione dell'output ÷ variazione dell'input.",
+      "definizione": "Quantità di output che ogni unità aggiuntiva di un input produce, cioè la variazione dell'output dovuta a un aumento unitario dell'input: PMg = Δoutput ÷ Δinput. È la pendenza della funzione di produzione: cresce fino al punto di flesso, poi decresce, e può diventare negativa se la produzione totale scende. Il suo rapporto con la produttività media è una regola matematica: la media è massima quando le due si eguagliano. Nel lungo periodo il rapporto tra le produttività marginali dei due fattori dà il saggio marginale di sostituzione tecnica, pendenza dell'isoquanto, mentre sul lato dei costi la produttività marginale decrescente fa crescere il costo marginale.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "legge-della-produttivita-marginale-decrescente",
+      "nome": "Legge della produttività marginale decrescente",
+      "tipo": "concetto",
+      "alias": [
+        "produttività marginale decrescente",
+        "rendimenti marginali decrescenti"
+      ],
+      "breve": "In ogni processo produttivo, da un certo punto in poi ogni unità aggiuntiva di fattore variabile produce meno della precedente.",
+      "definizione": "Regola per cui, in ogni processo produttivo, da un certo punto della funzione di produzione la produttività marginale è decrescente: se a una quantità data di fattore fisso si combinano quantità crescenti di fattore variabile, a un certo punto ogni unità addizionale produce meno output della precedente. Nasce dal rapporto tra fattore fisso e variabile: in un'azienda agricola con terra fissa, oltre una soglia i nuovi lavoratori non fanno crescere il raccolto quanto i primi. Se non valesse, produrre sempre di più converrebbe senza limite. Vale anche nel lungo periodo ed è il fondamento di costo marginale crescente e isoquanti convessi.",
+      "pagine": [
+        23,
+        24
+      ]
+    },
+    {
+      "id": "isoquanto",
+      "nome": "Isoquanto",
+      "tipo": "concetto",
+      "alias": [
+        "isoquanti",
+        "curva di isoprodotto"
+      ],
+      "breve": "Curva dei punti che rappresentano le combinazioni di due fattori produttivi capaci di dare lo stesso livello di output.",
+      "definizione": "Luogo dei punti, nel piano delle quantità di due fattori produttivi (capitale sull'asse verticale e lavoro su quello orizzontale), che rappresentano le diverse combinazioni capaci di produrre lo stesso output: è una sezione orizzontale della superficie tridimensionale della funzione di produzione di lungo periodo. È decrescente, non si interseca mai con altri isoquanti ed è convesso verso l'origine per la legge della produttività marginale decrescente; più è lontano dall'origine, maggiore è la produzione. La pendenza è il saggio marginale di sostituzione tecnica. È l'analogo produttivo della curva di indifferenza del consumatore.",
+      "pagine": [
+        25,
+        25
+      ]
+    },
+    {
+      "id": "saggio-marginale-di-sostituzione-tecnica",
+      "nome": "Saggio marginale di sostituzione tecnica",
+      "tipo": "concetto",
+      "alias": [
+        "SMST",
+        "saggio di sostituzione tecnica",
+        "saggio marginale di sostituzione tecnica (SMST)"
+      ],
+      "breve": "Pendenza dell'isoquanto: input da aggiungere per ogni unità ceduta dell'altro, a parità di output.",
+      "definizione": "Pendenza in valore assoluto dell'isoquanto: indica di quanto deve aumentare l'uso di un input se si riduce di una unità l'uso dell'altro, mantenendo costante la produzione. Si dimostra che è uguale al rapporto tra le produttività marginali dei due fattori: SMST = PMgL ÷ PMgK. Decresce lungo l'isoquanto, perché man mano che un fattore abbonda la sua produttività scende; per esempio vale 2 tra due punti in alto a sinistra e 0,5 tra due punti in basso a destra. Nella combinazione ottima di fattori è uguale al rapporto tra i prezzi dei fattori, cioè alla pendenza dell'isocosto.",
+      "pagine": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "funzione-di-produzione-di-leontief",
+      "nome": "Funzione di produzione di Leontief",
+      "tipo": "concetto",
+      "alias": [
+        "funzione di Leontief",
+        "perfetti complementi in produzione"
+      ],
+      "breve": "Funzione di produzione con input perfetti complementi, usati in proporzione fissa: isoquanti a L, in 3D una piramide.",
+      "definizione": "Funzione di produzione che descrive il caso in cui gli input sono perfetti complementi, cioè vanno usati in proporzione fissa tra loro: per ogni automobile servono quattro ruote e un volante, quindi q = min(ruote ÷ 4; volanti ÷ 1). Per accrescere l'output occorre aumentare tutti gli input in quella proporzione. In tre dimensioni ha forma di piramide, e gli isoquanti hanno forma a «L», ad angolo retto, con il vertice su una semiretta uscente dall'origine: aumentare uno solo dei fattori lascia invariata la produzione. È il caso opposto a quello dei fattori perfetti sostituti e prende il nome dall'economista che la studiò.",
+      "pagine": [
+        26,
+        26
+      ]
+    },
+    {
+      "id": "wassily-leontief",
+      "nome": "Wassily Leontief",
+      "tipo": "persona",
+      "alias": [
+        "Leontief"
+      ],
+      "breve": "Economista russo naturalizzato statunitense (1905–1999) che studiò la funzione di produzione con input perfetti complementi.",
+      "definizione": "Economista russo naturalizzato statunitense (1905–1999) a cui è intitolata la funzione di produzione con input perfetti complementi, usati in proporzione fissa e rappresentati da isoquanti ad angolo retto. È noto soprattutto per l'analisi input-output, che descrive come i settori di un'economia si forniscono reciprocamente beni intermedi, e per questo ricevette il premio Nobel per l'economia nel 1973. Nello studio dell'impresa il suo nome ricorda il caso limite in cui i fattori non sono sostituibili: la produzione è determinata dal fattore più scarso rispetto alla proporzione richiesta.",
+      "pagine": [
+        26,
+        26
+      ]
+    },
+    {
+      "id": "fattori-perfetti-sostituti",
+      "nome": "Fattori produttivi perfetti sostituti",
+      "tipo": "concetto",
+      "alias": [
+        "input perfetti sostituti",
+        "perfetti sostituti in produzione"
+      ],
+      "breve": "Input intercambiabili in proporzione costante: isoquanti rette, SMST costante; si usa il fattore che costa meno.",
+      "definizione": "Input che l'imprenditore può usare indifferentemente l'uno al posto dell'altro, in una proporzione costante: si può produrre con uno solo dei due e ottenere lo stesso livello di produzione. Gli isoquanti sono rette parallele inclinate verso il basso e il saggio marginale di sostituzione tecnica è costante, pari alla pendenza; vale 1 solo se la sostituzione è uno a uno, cioè se i due input hanno la stessa produttività marginale. Poiché sono intercambiabili, l'imprenditore sceglie quello che costa meno, e nel caso estremo lo usa da solo. È il caso opposto ai perfetti complementi di Leontief.",
+      "pagine": [
+        27,
+        27
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "settore-produttivo",
+      "a": "forme-di-mercato",
+      "tipo": "collegato",
+      "etichetta": "assume una struttura di"
+    },
+    {
+      "da": "settore-produttivo",
+      "a": "barriere-all-entrata",
+      "tipo": "collegato",
+      "etichetta": "si classifica per le"
+    },
+    {
+      "da": "costo-contabile",
+      "a": "costo-opportunita",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "costo-opportunita",
+      "a": "extraprofitto",
+      "tipo": "causa",
+      "etichetta": "entra nel calcolo dell'"
+    },
+    {
+      "da": "extraprofitto",
+      "a": "profitto",
+      "tipo": "esempio-di",
+      "etichetta": "è un tipo di"
+    },
+    {
+      "da": "costo-contabile",
+      "a": "profitto",
+      "tipo": "causa",
+      "etichetta": "determina il profitto contabile"
+    },
+    {
+      "da": "costo-opportunita",
+      "a": "profitto",
+      "tipo": "causa",
+      "etichetta": "determina il profitto economico"
+    },
+    {
+      "da": "impresa-manageriale",
+      "a": "massimizzazione-del-profitto",
+      "tipo": "contrasta",
+      "etichetta": "può discostarsi dalla"
+    },
+    {
+      "da": "impresa-manageriale",
+      "a": "profitto",
+      "tipo": "contrasta",
+      "etichetta": "può sacrificare il"
+    },
+    {
+      "da": "tecnologia-di-produzione",
+      "a": "funzione-di-produzione",
+      "tipo": "causa",
+      "etichetta": "determina la forma della"
+    },
+    {
+      "da": "tecnologia-di-produzione",
+      "a": "costo-totale",
+      "tipo": "causa",
+      "etichetta": "determina il"
+    },
+    {
+      "da": "tecnologia-di-produzione",
+      "a": "efficienza-produttiva",
+      "tipo": "collegato",
+      "etichetta": "presuppone l'"
+    },
+    {
+      "da": "fattori-produttivi",
+      "a": "tecnologia-di-produzione",
+      "tipo": "parte-di",
+      "etichetta": "sono combinati dalla"
+    },
+    {
+      "da": "breve-e-lungo-periodo",
+      "a": "fattori-fissi-e-variabili",
+      "tipo": "causa",
+      "etichetta": "distingue i"
+    },
+    {
+      "da": "breve-e-lungo-periodo",
+      "a": "isoquanto",
+      "tipo": "collegato",
+      "etichetta": "nel lungo si rappresenta con gli"
+    },
+    {
+      "da": "funzione-di-produzione",
+      "a": "breve-e-lungo-periodo",
+      "tipo": "collegato",
+      "etichetta": "cambia forma tra"
+    },
+    {
+      "da": "fattori-fissi-e-variabili",
+      "a": "fattori-produttivi",
+      "tipo": "interpreta",
+      "etichetta": "classifica i"
+    },
+    {
+      "da": "fattori-fissi-e-variabili",
+      "a": "legge-della-produttivita-marginale-decrescente",
+      "tipo": "causa",
+      "etichetta": "genera la"
+    },
+    {
+      "da": "efficienza-produttiva",
+      "a": "funzione-di-produzione",
+      "tipo": "collegato",
+      "etichetta": "è presupposta dalla"
+    },
+    {
+      "da": "efficienza-produttiva",
+      "a": "massimizzazione-del-profitto",
+      "tipo": "causa",
+      "etichetta": "è condizione della"
+    },
+    {
+      "da": "funzione-di-produzione",
+      "a": "costo-totale",
+      "tipo": "causa",
+      "etichetta": "orienta il"
+    },
+    {
+      "da": "produttivita-marginale",
+      "a": "funzione-di-produzione",
+      "tipo": "interpreta",
+      "etichetta": "è la pendenza della"
+    },
+    {
+      "da": "produttivita-media",
+      "a": "funzione-di-produzione",
+      "tipo": "interpreta",
+      "etichetta": "si ricava dalla"
+    },
+    {
+      "da": "produttivita-media",
+      "a": "produttivita-marginale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "produttivita-marginale",
+      "a": "relazione-tra-medie-e-marginali",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso della"
+    },
+    {
+      "da": "legge-della-produttivita-marginale-decrescente",
+      "a": "produttivita-marginale",
+      "tipo": "causa",
+      "etichetta": "fa decrescere la"
+    },
+    {
+      "da": "legge-della-produttivita-marginale-decrescente",
+      "a": "isoquanto",
+      "tipo": "causa",
+      "etichetta": "rende convesso l'"
+    },
+    {
+      "da": "saggio-marginale-di-sostituzione-tecnica",
+      "a": "isoquanto",
+      "tipo": "interpreta",
+      "etichetta": "è la pendenza dell'"
+    },
+    {
+      "da": "saggio-marginale-di-sostituzione-tecnica",
+      "a": "produttivita-marginale",
+      "tipo": "interpreta",
+      "etichetta": "è il rapporto tra le"
+    },
+    {
+      "da": "saggio-marginale-di-sostituzione-tecnica",
+      "a": "combinazione-ottima-dei-fattori",
+      "tipo": "causa",
+      "etichetta": "regge la"
+    },
+    {
+      "da": "funzione-di-produzione-di-leontief",
+      "a": "fattori-perfetti-sostituti",
+      "tipo": "contrasta",
+      "etichetta": "si oppone ai"
+    },
+    {
+      "da": "funzione-di-produzione-di-leontief",
+      "a": "funzione-di-produzione",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso della"
+    },
+    {
+      "da": "funzione-di-produzione-di-leontief",
+      "a": "beni-perfetti-complementi",
+      "tipo": "collegato",
+      "etichetta": "è l'analogo dei"
+    },
+    {
+      "da": "wassily-leontief",
+      "a": "funzione-di-produzione-di-leontief",
+      "tipo": "crea",
+      "etichetta": "ha formulato la"
+    },
+    {
+      "da": "wassily-leontief",
+      "a": "isoquanto",
+      "tipo": "interpreta",
+      "etichetta": "ha descritto gli isoquanti a L"
+    },
+    {
+      "da": "fattori-perfetti-sostituti",
+      "a": "saggio-marginale-di-sostituzione-tecnica",
+      "tipo": "causa",
+      "etichetta": "rende costante il"
+    },
+    {
+      "da": "fattori-perfetti-sostituti",
+      "a": "beni-perfetti-sostituti",
+      "tipo": "collegato",
+      "etichetta": "è l'analogo dei"
+    },
+    {
+      "da": "massimizzazione-del-profitto",
+      "a": "extraprofitto",
+      "tipo": "causa",
+      "etichetta": "mira a ottenere l'"
+    },
+    {
+      "da": "fattori-fissi-e-variabili",
+      "a": "costi-fissi",
+      "tipo": "causa",
+      "etichetta": "genera i"
+    },
+    {
+      "da": "fattori-fissi-e-variabili",
+      "a": "costi-variabili",
+      "tipo": "causa",
+      "etichetta": "genera i"
+    },
+    {
+      "da": "funzione-di-produzione-di-leontief",
+      "a": "isoquanto",
+      "tipo": "causa",
+      "etichetta": "genera isoquanti a L"
+    },
+    {
+      "da": "fattori-perfetti-sostituti",
+      "a": "isoquanto",
+      "tipo": "causa",
+      "etichetta": "rende rettilinei gli"
+    },
+    {
+      "da": "produttivita-marginale",
+      "a": "costo-marginale",
+      "tipo": "causa",
+      "etichetta": "si riflette in senso inverso nel"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-wassily-leontief",
+      "anno": 1973,
+      "data": "1973",
+      "titolo": "Nobel per l'economia a Wassily Leontief",
+      "descrizione": "Il premio Nobel per l'economia del 1973 viene assegnato a Wassily Leontief per l'analisi input-output. Il suo nome resta legato anche allo studio della produzione con input perfetti complementi, usati in proporzione fissa, che dà alla funzione di produzione isoquanti ad angolo retto e mostra il caso opposto alla sostituibilità tra i fattori.",
+      "tipo": "altro",
+      "pagine": [
+        17,
+        27
+      ],
+      "concetti": [
+        "wassily-leontief",
+        "funzione-di-produzione-di-leontief"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u03-q001",
+      "lezione": "u03-l1",
+      "livello": "base",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "settore-produttivo",
+        "forme-di-mercato",
+        "barriere-all-entrata"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è un settore produttivo, o industria, e come la sua struttura permette di classificare la forma di mercato in cui operano le imprese?",
+      "risposta": "È l'insieme di imprese omogenee e interdipendenti, cioè che producono lo stesso genere di beni e le cui scelte si condizionano a vicenda. Studiandone le caratteristiche strutturali, come le barriere all'entrata e all'uscita e la perfezione dell'informazione, il settore si colloca in una forma di mercato: concorrenza perfetta, concorrenza monopolistica, oligopolio o monopolio. Il settore non coincide con la singola impresa, che è il soggetto che sceglie quanto produrre."
+    },
+    {
+      "id": "u03-q002",
+      "lezione": "u03-l1",
+      "livello": "base",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "costo-contabile",
+        "costo-opportunita"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra costo contabile e costo opportunità di un'impresa e quale dei due non compare nei libri contabili?",
+      "risposta": "Il costo contabile è la spesa realmente sostenuta dall'impresa, che essa può o deve registrare nei libri: stipendi, materie prime, affitti. Il costo opportunità è invece il valore del miglior impiego alternativo a cui si rinuncia usando una risorsa in un certo modo: è un guadagno mancato, non una spesa, e per questo non compare in contabilità. Entrambi contano nel profitto economico, solo il primo in quello contabile."
+    },
+    {
+      "id": "u03-q003",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "costo-opportunita",
+        "costo-contabile"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché la remunerazione dell'imprenditore che lavora nella propria azienda è un costo opportunità e come cambia il calcolo della convenienza dell'attività?",
+      "risposta": "L'imprenditore non riceve uno stipendio dalla sua azienda e quindi non c'è una spesa registrata. Tuttavia, lavorando lì, rinuncia a quanto guadagnerebbe altrove, e questo guadagno mancato è un costo opportunità. Nel calcolo della convenienza economica va sottratto ai ricavi insieme ai costi contabili: lo stesso vale per il capitale conferito, come un immobile che potrebbe essere affittato. Il profitto economico risulta così più basso di quello contabile."
+    },
+    {
+      "id": "u03-q004",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "extraprofitto",
+        "costo-opportunita"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è l'extraprofitto e perché un'attività con un profitto contabile positivo può non essere davvero vantaggiosa per il suo titolare?",
+      "risposta": "L'extraprofitto è il guadagno in eccesso rispetto a quello che le stesse risorse avrebbero reso al tasso di interesse di mercato o nel miglior impiego alternativo. Un profitto contabile positivo non basta, perché ignora i costi opportunità: se il titolare guadagnerebbe di più impiegando altrove il proprio lavoro e il proprio capitale, l'extraprofitto è negativo e l'attività, a conti fatti, non conviene."
+    },
+    {
+      "id": "u03-q005",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "impresa-manageriale",
+        "massimizzazione-del-profitto"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché nelle grandi imprese guidate da manager non proprietari l'obiettivo può non essere soltanto il profitto, e con quale strumento la proprietà può rimediare?",
+      "risposta": "I manager non proprietari possono preferire la crescita dell'azienda, che dà loro potere e stabilità, alla massimizzazione del profitto, che va a vantaggio dei soci. Per allineare gli interessi, la proprietà può assegnare ai manager azioni dell'impresa: così il valore del loro patrimonio dipende dai risultati e conviene anche a loro far salire il profitto. L'impresa manageriale mostra che il profitto è un'ipotesi di lavoro della teoria."
+    },
+    {
+      "id": "u03-q006",
+      "lezione": "u03-l1",
+      "livello": "avanzato",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "costo-marginale",
+        "costo-medio",
+        "costo-totale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché il costo marginale non si distingue tra breve e lungo periodo, mentre il costo totale e il costo medio sì? Si faccia riferimento ai costi fissi.",
+      "risposta": "Il costo marginale è la variazione del costo per una unità in più di produzione e guarda soltanto alla parte variabile della struttura dei costi: i costi fissi non cambiano al variare della produzione e il loro contributo marginale sarebbe sempre zero. Il costo totale invece è fisso più variabile nel breve periodo e solo variabile nel lungo, e di conseguenza anche il costo medio ha una versione di breve e una di lungo periodo."
+    },
+    {
+      "id": "u03-q007",
+      "lezione": "u03-l1",
+      "livello": "base",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "costo-contabile",
+        "costo-opportunita"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un'impresa registra in contabilità i salari versati ai propri dipendenti. Come si classifica questa spesa nel calcolo dei costi dell'impresa?",
+      "opzioni": [
+        "Costo opportunità, mai registrato nei libri contabili",
+        "Extraprofitto, eccedenza sul miglior impiego alternativo",
+        "Costo contabile, registrato nei libri dell'impresa",
+        "Costo marginale, variazione per una unità in più"
+      ],
+      "corretta": 2,
+      "spiegazione": "I salari sono una spesa realmente sostenuta e iscritta nei libri: sono un costo contabile. Il costo opportunità è un guadagno mancato e non è una spesa registrata, l'extraprofitto è un profitto e non un costo, e il costo marginale è una misura per unità prodotta, non una categoria di spesa."
+    },
+    {
+      "id": "u03-q008",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "costo-opportunita",
+        "extraprofitto"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un titolare ha un profitto contabile di 30.000 euro, ma lavorando altrove guadagnerebbe 35.000 euro. Che cos'è il suo profitto economico dopo i costi opportunità?",
+      "opzioni": [
+        "Positivo e pari a 30.000 euro",
+        "Negativo e pari a 5.000 euro",
+        "Positivo e pari a 65.000 euro",
+        "Nullo perché le due somme si compensano"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il profitto economico si ottiene sottraendo al profitto contabile i costi opportunità: 30.000 meno 35.000 fa meno 5.000. Il 30.000 è il solo profitto contabile; 65.000 somma invece le due cifre senza motivo; nullo richiederebbe che i due importi fossero uguali. L'attività risulta quindi svantaggiosa."
+    },
+    {
+      "id": "u03-q009",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "concorrenza-perfetta",
+        "massimizzazione-del-profitto"
+      ],
+      "tipo": "multipla",
+      "domanda": "In concorrenza perfetta, quale scelta ha l'impresa riguardo ai ricavi e che cosa le è imposto dal mercato?",
+      "opzioni": [
+        "Decide la quantità e subisce il prezzo di mercato",
+        "Decide il prezzo e subisce la quantità imposta",
+        "Non decide né la quantità né il prezzo di vendita",
+        "Decide entrambe, senza alcun vincolo esterno al suo operato"
+      ],
+      "corretta": 0,
+      "spiegazione": "In concorrenza perfetta il prezzo non è nella disponibilità del produttore ma è un dato di mercato, mentre la quantità da produrre dipende da lui. Le altre risposte invertono i ruoli, negano ogni sua scelta o attribuiscono all'impresa un potere di prezzo che appartiene al monopolista, il che contraddice l'idea stessa di concorrenza perfetta."
+    },
+    {
+      "id": "u03-q010",
+      "lezione": "u03-l1",
+      "livello": "base",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "costo-opportunita",
+        "costo-contabile"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il profitto economico tiene conto anche dei costi opportunità, mentre il profitto contabile considera soltanto i costi contabili effettivamente sostenuti e registrati dall'impresa nei propri libri.",
+      "vero": true,
+      "spiegazione": "È la distinzione di fondo: il profitto contabile è la differenza tra ricavi e spese registrate, il profitto economico sottrae in più il valore delle alternative abbandonate, come il salario che l'imprenditore avrebbe altrove o il canone dell'immobile non affittato. Per questo può essere negativo anche con un utile contabile positivo."
+    },
+    {
+      "id": "u03-q011",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "costo-opportunita",
+        "costo-contabile"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il costo opportunità di una risorsa è una spesa che l'impresa registra nei libri contabili ogni volta che rinuncia a usarla in un impiego alternativo.",
+      "vero": false,
+      "spiegazione": "Il costo opportunità non è una spesa e non si registra: è il guadagno a cui si rinuncia non usando la risorsa nel suo impiego migliore. A essere registrato nei libri è il costo contabile, cioè la spesa effettivamente sostenuta. Per questo il profitto contabile può ignorare costi opportunità che pesano nel profitto economico."
+    },
+    {
+      "id": "u03-q012",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "costo-opportunita"
+      ],
+      "tipo": "completa",
+      "testo": "Il costo {{opportunità}} di una risorsa è il valore del miglior impiego alternativo a cui l'impresa rinuncia usandola, e a differenza del costo contabile non è registrato nei libri.",
+      "spiegazione": "Il costo opportunità misura il guadagno mancato, non una spesa sostenuta: per questo non figura in contabilità. È il concetto che permette di distinguere il profitto economico da quello contabile, perché il primo lo sottrae mentre il secondo lo ignora."
+    },
+    {
+      "id": "u03-q013",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "costo-contabile",
+        "costo-opportunita",
+        "extraprofitto"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi la differenza tra profitto contabile e profitto economico, mostrando con un esempio numerico il ruolo dei costi opportunità e dell'extraprofitto.",
+      "traccia": "Il **profitto contabile** è la differenza tra i ricavi e i costi effettivamente sostenuti e registrati nei libri; il **profitto economico** sottrae in più i **costi opportunità**, cioè i guadagni a cui si rinuncia usando le risorse dell'impresa in quel modo. Il primo risponde a una domanda di contabilità, il secondo a una domanda di convenienza.\n\nUn esempio: un'impresa incassa 100.000 euro e ha spese registrate per 70.000, quindi il profitto contabile è 30.000. Ma il titolare avrebbe guadagnato 35.000 euro lavorando come dipendente: il profitto economico è 30.000 meno 35.000, cioè meno 5.000, e l'attività non conviene.\n\nPerché sia davvero vantaggiosa serve un **extraprofitto**, un guadagno superiore a quello del miglior impiego alternativo delle stesse risorse al tasso di mercato. Il lavoro e il capitale dell'imprenditore, come un immobile che potrebbe essere affittato, sono i costi opportunità tipici: non vengono pagati ma vanno contati. Il confronto tra le due misure evita di considerare in utile un'attività che, rispetto alle alternative, fa perdere valore al suo titolare.",
+      "punti": [
+        {
+          "testo": "Il profitto contabile è ricavi meno costi effettivamente sostenuti e registrati",
+          "chiavi": [
+            "contabile",
+            "registrat"
+          ]
+        },
+        {
+          "testo": "Il profitto economico sottrae anche i costi opportunità, guadagni a cui si rinuncia",
+          "chiavi": [
+            "opportunit",
+            "economico"
+          ]
+        },
+        {
+          "testo": "Con ricavi 100.000, spese 70.000 e alternativa 35.000 il profitto economico è meno 5.000",
+          "chiavi": [
+            "100.000",
+            "35.000",
+            "5.000"
+          ]
+        },
+        {
+          "testo": "Un'attività è vantaggiosa solo se dà un extraprofitto rispetto al miglior impiego alternativo",
+          "chiavi": [
+            "extraprofitto",
+            "alternativ"
+          ]
+        },
+        {
+          "testo": "Lavoro e capitale dell'imprenditore sono costi opportunità tipici anche se non pagati",
+          "chiavi": [
+            "lavoro",
+            "capitale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u03-q014",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "massimizzazione-del-profitto",
+        "costo-marginale",
+        "tecnologia-di-produzione"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri i due pilastri della teoria dell'offerta e come l'impresa sceglie quanto produrre, distinguendo costi e ricavi nelle diverse misure.",
+      "traccia": "La teoria dell'offerta studia la decisione dell'impresa su che cosa, quanto e per chi produrre; essa poggia su due pilastri, i **costi** e i **ricavi**, con l'obiettivo del profitto, differenza tra i due. L'impresa deve produrre in modo efficiente, cioè ottenere la quantità che dà il ricavo maggiore al costo minore.\n\nI costi dipendono dalla tecnologia e dai prezzi dei fattori: il costo totale (fisso più variabile nel breve periodo, solo variabile nel lungo), il costo medio e il costo marginale, che guarda soltanto alla parte variabile. I ricavi dipendono dalla curva di domanda: in concorrenza perfetta il prezzo è dato dal mercato e solo la quantità è decisa dal produttore, e si distinguono ricavo medio e ricavo marginale.\n\nL'impresa confronta le due colonne, controlla se convenga produrre nel breve periodo e se chiudere nel lungo, e poi sceglie il volume ottimale: una scelta di efficienza, perché tra le quantità possibili cerca quella più redditizia. In sintesi, i costi guardano alla produzione e i ricavi al mercato: la scelta del volume nasce dal loro incontro.",
+      "punti": [
+        {
+          "testo": "L'impresa decide che cosa, quanto e per chi produrre per massimizzare il profitto",
+          "chiavi": [
+            "quanto",
+            "per chi"
+          ]
+        },
+        {
+          "testo": "I due pilastri della teoria dell'offerta sono i costi e i ricavi dell'impresa",
+          "chiavi": [
+            "costi",
+            "ricavi"
+          ]
+        },
+        {
+          "testo": "Il costo totale è fisso più variabile nel breve periodo, solo variabile nel lungo",
+          "chiavi": [
+            "fiss",
+            "variabil"
+          ]
+        },
+        {
+          "testo": "In concorrenza perfetta il prezzo è dato dal mercato e l'impresa sceglie la quantità",
+          "chiavi": [
+            "prezzo",
+            "quantit"
+          ]
+        },
+        {
+          "testo": "Dopo aver deciso di produrre si cerca il volume ottimale, una scelta di efficienza",
+          "chiavi": [
+            "ottimale",
+            "efficienza"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u03-q015",
+      "lezione": "u03-l1",
+      "livello": "base",
+      "pagine": [
+        17,
+        20
+      ],
+      "concetti": [
+        "costo-totale",
+        "costo-medio",
+        "costo-marginale",
+        "ricavo-marginale",
+        "extraprofitto"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascuna misura della teoria dell'offerta alla sua definizione corretta, riferita ai costi e ai ricavi dell'impresa produttrice.",
+      "coppie": [
+        [
+          "Costo totale",
+          "Costi fissi più costi variabili nel breve periodo"
+        ],
+        [
+          "Costo medio",
+          "Costo totale diviso le unità prodotte"
+        ],
+        [
+          "Costo marginale",
+          "Variazione del costo per una unità in più"
+        ],
+        [
+          "Ricavo marginale",
+          "Variazione del ricavo per una unità in più"
+        ],
+        [
+          "Extraprofitto",
+          "Guadagno oltre il miglior impiego alternativo"
+        ]
+      ]
+    },
+    {
+      "id": "u03-q016",
+      "lezione": "u03-l2",
+      "livello": "base",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "fattori-produttivi",
+        "fattori-fissi-e-variabili",
+        "breve-e-lungo-periodo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra fattori produttivi fissi e variabili e perché la distinzione dipende dall'orizzonte temporale considerato dall'impresa?",
+      "risposta": "I fattori fissi, come il capitale (macchinari e impianti), hanno una quantità che non si può cambiare nel breve periodo; i fattori variabili, come il lavoro, seguono la quantità prodotta. La distinzione non è assoluta: nel lungo periodo l'impresa ha il tempo di ampliare anche gli impianti, perciò tutti i fattori diventano variabili. Nel breve periodo almeno un fattore resta fisso e causa costi dovuti anche senza produrre."
+    },
+    {
+      "id": "u03-q017",
+      "lezione": "u03-l2",
+      "livello": "base",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "breve-e-lungo-periodo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si definiscono il breve e il lungo periodo nella teoria dell'impresa e perché la loro durata non è uguale per tutti i settori?",
+      "risposta": "Il breve periodo è un lasso di tempo in cui almeno un fattore produttivo resta fisso, così che si può produrre di più solo con i fattori variabili; il lungo periodo è un lasso in cui tutti gli input possono variare. Non hanno una durata unica: dipende dal tempo necessario per adeguare gli impianti, che per un agricoltore può essere un anno e per un'impresa che attende una nave nuova tre anni."
+    },
+    {
+      "id": "u03-q018",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "funzione-di-produzione",
+        "efficienza-produttiva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa esprime la funzione di produzione e perché si parla di massima quantità di output ottenibile con certe quantità di input?",
+      "risposta": "La funzione di produzione è il legame tecnico che associa a ogni combinazione di input il prodotto ottenibile con la tecnologia disponibile. Si parla di massima quantità perché la funzione descrive ciò che si può ottenere usando al meglio le risorse, cioè sulla frontiera di produzione. Dà quindi per scontata l'efficienza produttiva, che molti studi empirici mostrano non essere sempre raggiunta dalle imprese reali."
+    },
+    {
+      "id": "u03-q019",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "funzione-di-produzione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Con la funzione di produzione q = 3L + 2√K, quanto output massimo si ottiene con 40 ore di lavoro e 64 unità di capitale? Si mostri il calcolo.",
+      "risposta": "Si sostituiscono i valori nella formula: q = 3 · 40 + 2 · √64. Il primo addendo vale 3 per 40, cioè 120. Per il secondo occorre la radice quadrata di 64, che è 8, e moltiplicata per 2 fa 16. Sommando 120 e 16 si ottiene 136 unità di prodotto. Con più lavoro o più capitale l'output sale: con L = 30 e K = 25 si avrebbe, per esempio, 3 · 30 + 2 · 5 = 100."
+    },
+    {
+      "id": "u03-q020",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "produttivita-media",
+        "produttivita-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono la produttività media e la produttività marginale di un input e quale legame c'è tra i rispettivi andamenti nel breve periodo?",
+      "risposta": "La produttività media è l'output per unità di input, cioè output diviso input; la produttività marginale è l'output aggiuntivo dato da una unità in più di input, cioè la variazione dell'output diviso la variazione dell'input. La media cresce finché la marginale sta sopra di essa, è massima quando le due coincidono e poi decresce: è una regola matematica per ogni grandezza media e marginale."
+    },
+    {
+      "id": "u03-q021",
+      "lezione": "u03-l2",
+      "livello": "avanzato",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "legge-della-produttivita-marginale-decrescente",
+        "fattori-fissi-e-variabili"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché la legge della produttività marginale decrescente si spiega con il rapporto tra fattore fisso e fattore variabile? Si faccia un esempio agricolo.",
+      "risposta": "Quando quantità crescenti di fattore variabile si combinano con una quantità data di fattore fisso, a un certo punto ogni unità aggiuntiva produce meno della precedente. In un'azienda agricola con la terra fissa e il lavoro variabile, oltre una soglia la terra non dà raccolti crescenti per quanti lavoratori si aggiungano: l'incremento di output di ciascun nuovo lavoratore diminuisce. Se non fosse così, produrre sempre di più converrebbe senza limiti."
+    },
+    {
+      "id": "u03-q022",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "produttivita-marginale",
+        "legge-della-produttivita-marginale-decrescente"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nella funzione di produzione di breve periodo con un solo fattore variabile, in quale tratto si colloca l'impresa razionale?",
+      "opzioni": [
+        "Prima del flesso, dove la marginale cresce",
+        "Dopo il flesso, con marginale decrescente ma positiva",
+        "Oltre il massimo, con produttività marginale negativa",
+        "Sul punto di flesso, dove la marginale è massima"
+      ],
+      "corretta": 1,
+      "spiegazione": "Prima del flesso, e anche subito dopo finché la produttività media sale, conviene aggiungere lavoro; oltre il massimo della produzione la produttività marginale è negativa e più lavoro riduce l'output. Fermarsi sul flesso significa rinunciare al tratto in cui ogni lavoratore rende ancora molto. L'impresa razionale produce nel tratto intermedio, dove l'output cresce ma con incrementi decrescenti."
+    },
+    {
+      "id": "u03-q023",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "produttivita-marginale"
+      ],
+      "tipo": "multipla",
+      "domanda": "Con 4 lavoratori l'output di un'impresa è 8 e con 5 lavoratori è 11,7. Quanto vale la produttività marginale del quinto lavoratore?",
+      "opzioni": [
+        "2,34 unità di output",
+        "11,7 unità di output",
+        "19,7 unità di output",
+        "3,7 unità di output"
+      ],
+      "corretta": 3,
+      "spiegazione": "La produttività marginale è la variazione dell'output per una unità in più di input: 11,7 meno 8 fa 3,7. Il valore 2,34 è invece la produttività media con cinque lavoratori, cioè 11,7 diviso 5; 11,7 è l'output totale e 19,7 somma le due produzioni invece di sottrarle."
+    },
+    {
+      "id": "u03-q024",
+      "lezione": "u03-l2",
+      "livello": "base",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "breve-e-lungo-periodo",
+        "fattori-fissi-e-variabili"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel lungo periodo tutti i fattori produttivi diventano variabili, perché l'impresa ha il tempo di modificare anche il capitale, come macchinari e impianti.",
+      "vero": true,
+      "spiegazione": "È la differenza di fondo con il breve periodo: in un orizzonte abbastanza lungo l'impresa può ampliare gli impianti, comprare nuove macchine o costruire nuovi stabilimenti, e quindi tutti gli input possono cambiare. Nel breve periodo almeno un fattore resta fisso e la produzione si accresce soltanto con quelli variabili."
+    },
+    {
+      "id": "u03-q025",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "produttivita-marginale",
+        "legge-della-produttivita-marginale-decrescente"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Oltre il punto di flesso della funzione di produzione di breve periodo la produttività marginale continua a crescere e la curva rimane convessa, quindi conviene produrre il più possibile.",
+      "vero": false,
+      "spiegazione": "Il flesso è proprio il punto in cui la curva cambia concavità: dopo di esso la produttività marginale è decrescente e la curva è concava. La produttività marginale può addirittura diventare negativa oltre il massimo della produzione, e allora aggiungere lavoro fa scendere l'output: non conviene produrre il più possibile."
+    },
+    {
+      "id": "u03-q026",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "produttivita-marginale"
+      ],
+      "tipo": "completa",
+      "testo": "La {{produttività marginale}} di un input è la variazione dell'output ottenuta aggiungendo una unità di quell'input: si calcola dividendo la variazione dell'output per la variazione dell'input impiegato.",
+      "spiegazione": "È il rapporto Δoutput ÷ Δinput e corrisponde alla pendenza della funzione di produzione. Cresce fino al flesso, poi decresce e può diventare negativa: non va confusa con la produttività media, che divide l'output totale per l'input totale."
+    },
+    {
+      "id": "u03-q027",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "funzione-di-produzione",
+        "produttivita-marginale",
+        "legge-della-produttivita-marginale-decrescente"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri l'andamento della funzione di produzione di breve periodo con un solo fattore variabile e il significato del punto di flesso.",
+      "traccia": "Se si tiene fisso il capitale K e si fa variare il lavoro L, la funzione q = f(L) ha la forma di una **sigmoide**: parte da zero, cresce prima più che proporzionalmente (tratto convesso) e poi più lentamente (tratto concavo).\n\nIl **punto di flesso** è dove la curva cambia concavità. Prima del flesso ogni lavoratore aggiunto produce più del precedente, quindi la produttività marginale cresce; dopo, l'affollamento intorno al macchinario fa scendere l'apporto di ciascuno e la produttività marginale è decrescente, fino ad azzerarsi e poi a diventare negativa, quando la produzione totale comincia a scendere.\n\nNell'esempio numerico la produzione sale da 0,5 con un lavoratore a 16,6 con otto e poi scende a 15,2 con dieci; l'incremento massimo, 4,0, è del quarto lavoratore. La forma della curva dipende dalla tecnologia, non dalla scelta dell'impresa, che decide soltanto dove collocarsi su di essa. Questo spiega perché, a parità di tecnologia, imprese diverse possono operare in punti diversi della stessa curva.",
+      "punti": [
+        {
+          "testo": "La funzione di breve periodo con un solo fattore variabile è una sigmoide",
+          "chiavi": [
+            "sigmoide"
+          ]
+        },
+        {
+          "testo": "Il punto di flesso è dove la curva cambia concavità da convessa a concava",
+          "chiavi": [
+            "flesso",
+            "concavit"
+          ]
+        },
+        {
+          "testo": "Prima del flesso la produttività marginale cresce, dopo decresce fino a diventare negativa",
+          "chiavi": [
+            "cresce",
+            "decresc"
+          ]
+        },
+        {
+          "testo": "Nell'esempio il quarto lavoratore dà l'incremento massimo, il decimo fa scendere la produzione",
+          "chiavi": [
+            "quarto",
+            "decimo"
+          ]
+        },
+        {
+          "testo": "La forma della curva dipende dalla tecnologia, l'impresa sceglie solo dove collocarsi",
+          "chiavi": [
+            "tecnologia",
+            "collocarsi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u03-q028",
+      "lezione": "u03-l2",
+      "livello": "avanzato",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "produttivita-media",
+        "produttivita-marginale",
+        "legge-della-produttivita-marginale-decrescente"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi il rapporto tra produttività media e produttività marginale e dove conviene collocarsi all'impresa razionale nella funzione di produzione di breve periodo.",
+      "traccia": "La **produttività marginale** cresce fino al flesso, poi decresce e può diventare negativa; la **produttività media** cresce finché la marginale sta sopra di essa, raggiunge il massimo dove le due coincidono e poi cala. È una regola matematica generale per ogni coppia di grandezza media e marginale.\n\nNell'esempio con dieci lavoratori la marginale tocca 4,0 con il quarto, la media arriva a circa 2,42 con il sesto, la marginale diventa negativa con il nono lavoratore.\n\nL'impresa razionale non si ferma prima del flesso, dove aggiungere lavoro rende sempre di più, e non si spinge dove la marginale è negativa. Finché la media cresce conviene aggiungere lavoro, perché il fattore fisso è ancora sottoutilizzato. Si colloca perciò nel tratto in cui la marginale è decrescente ma positiva, tra il massimo della produttività media e il punto in cui la marginale si annulla (nell'esempio, dal sesto all'ottavo lavoratore); il punto esatto dipende dalla domanda di mercato. Per questo il tratto concavo con produttività marginale ancora positiva è l'area in cui ha senso produrre.",
+      "punti": [
+        {
+          "testo": "La produttività media è massima nel punto in cui coincide con la marginale",
+          "chiavi": [
+            "massim",
+            "coincid"
+          ]
+        },
+        {
+          "testo": "La marginale cresce fino al flesso, poi decresce e può diventare negativa",
+          "chiavi": [
+            "flesso",
+            "negativ"
+          ]
+        },
+        {
+          "testo": "La marginale massima è 4,0 con il quarto, la media massima con il sesto",
+          "chiavi": [
+            "4,0",
+            "sesto"
+          ]
+        },
+        {
+          "testo": "L'impresa razionale evita il tratto con produttività marginale negativa e quello prima del flesso",
+          "chiavi": [
+            "negativ",
+            "flesso"
+          ]
+        },
+        {
+          "testo": "Si colloca dove la marginale è decrescente ma positiva, in base alla domanda di mercato",
+          "chiavi": [
+            "positiv",
+            "mercato"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u03-q029",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        21,
+        24
+      ],
+      "concetti": [
+        "funzione-di-produzione",
+        "produttivita-marginale"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine le fasi della produzione di breve periodo che attraversa un'impresa man mano che aggiunge lavoratori allo stesso macchinario.",
+      "elementi": [
+        "Produttività marginale crescente nel tratto convesso",
+        "Punto di flesso della funzione di produzione",
+        "Produttività marginale decrescente ma ancora positiva",
+        "Massimo della produzione totale",
+        "Produttività marginale negativa e produzione in calo"
+      ],
+      "spiegazione": "Si parte dal tratto convesso con marginale crescente, si passa dal flesso e poi dal tratto concavo con marginale decrescente; al massimo della produzione la marginale è nulla e oltre diventa negativa, con l'output in discesa."
+    },
+    {
+      "id": "u03-q030",
+      "lezione": "u03-l3",
+      "livello": "base",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "isoquanto",
+        "funzione-di-produzione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è un isoquanto, come si ricava dalla funzione di produzione di lungo periodo e che cosa indica la sua distanza dall'origine degli assi?",
+      "risposta": "Un isoquanto è l'insieme dei punti che rappresentano le combinazioni di due fattori produttivi (capitale sull'asse verticale, lavoro su quello orizzontale) capaci di dare lo stesso output. Si ottiene come sezione orizzontale della superficie tridimensionale della funzione di produzione. Più è lontano dall'origine, maggiore è la produzione: si ha q3 maggiore di q2 e di q1 per curve via via più esterne."
+    },
+    {
+      "id": "u03-q031",
+      "lezione": "u03-l3",
+      "livello": "medio",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "isoquanto",
+        "legge-della-produttivita-marginale-decrescente"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono le proprietà degli isoquanti per pendenza, intersezioni e convessità e perché sono convessi verso l'origine degli assi?",
+      "risposta": "Sono decrescenti, perché i fattori sono sostituibili e meno lavoro richiede più capitale; non si intersecano mai, perché sono sezioni della stessa superficie e un punto non può dare due livelli di output; sono convessi verso l'origine. La convessità deriva dalla legge della produttività marginale decrescente: man mano che un fattore abbonda la sua produttività scende e se ne cede sempre meno dell'altro."
+    },
+    {
+      "id": "u03-q032",
+      "lezione": "u03-l3",
+      "livello": "medio",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "saggio-marginale-di-sostituzione-tecnica",
+        "produttivita-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è il saggio marginale di sostituzione tecnica e a quale rapporto tra le produttività marginali dei due fattori è uguale?",
+      "risposta": "È la pendenza dell'isoquanto, in valore assoluto: indica di quanto deve aumentare l'impiego di un input se si riduce di una unità l'impiego dell'altro, per lasciare invariata la produzione. Si dimostra che è uguale al rapporto tra le produttività marginali: SMST = PMgL diviso PMgK. Si usa il valore assoluto perché il rapporto è negativo."
+    },
+    {
+      "id": "u03-q033",
+      "lezione": "u03-l3",
+      "livello": "medio",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "saggio-marginale-di-sostituzione-tecnica",
+        "produttivita-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In un punto la produttività marginale del lavoro è 6 e quella del capitale è 3. Quanto vale il saggio marginale di sostituzione tecnica e che cosa significa?",
+      "risposta": "Si divide la produttività marginale del lavoro per quella del capitale: 6 diviso 3 fa 2. Vuol dire che, per lasciare invariata la produzione, ogni unità di lavoro a cui si rinuncia va compensata con due unità di capitale in più. Lungo l'isoquanto il saggio decresce: dove il lavoro abbonda e rende meno, se ne scambia meno capitale."
+    },
+    {
+      "id": "u03-q034",
+      "lezione": "u03-l3",
+      "livello": "avanzato",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "funzione-di-produzione-di-leontief",
+        "wassily-leontief",
+        "beni-perfetti-complementi"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa descrive la funzione di produzione di Leontief e quale forma hanno i suoi isoquanti? Si faccia l'esempio dell'automobile con ruote e volante.",
+      "risposta": "Descrive la produzione quando gli input sono perfetti complementi, usati in proporzione fissa: per ogni auto servono quattro ruote e un volante, quindi q = min(ruote ÷ 4; volanti ÷ 1). Gli isoquanti hanno forma a «L», ad angolo retto, e in tre dimensioni la funzione è una piramide. Aumentare uno solo degli input non fa crescere l'output: bisogna accrescerli nella proporzione prefissata."
+    },
+    {
+      "id": "u03-q035",
+      "lezione": "u03-l3",
+      "livello": "avanzato",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "fattori-perfetti-sostituti",
+        "saggio-marginale-di-sostituzione-tecnica"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come sono fatti gli isoquanti con input perfetti sostituti e perché l'SMST non vale sempre 1? Quale input sceglie in tal caso l'imprenditore?",
+      "risposta": "Gli isoquanti sono rette parallele inclinate verso il basso e l'SMST è costante, pari alla pendenza. Vale 1 solo se la sostituzione è uno a uno, cioè se i due input hanno la stessa produttività marginale: se uno rende il doppio dell'altro vale 2. Poiché sono intercambiabili, l'imprenditore sceglie l'input che costa meno e, nel caso estremo, lo usa da solo."
+    },
+    {
+      "id": "u03-q036",
+      "lezione": "u03-l3",
+      "livello": "medio",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "funzione-di-produzione-di-leontief",
+        "fattori-perfetti-sostituti"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale forma hanno gli isoquanti di una tecnologia in cui due input sono perfetti complementi usati in proporzione fissa?",
+      "opzioni": [
+        "Rette parallele inclinate verso il basso",
+        "Curve convesse che non toccano gli assi",
+        "Angoli retti con il vertice su una semiretta",
+        "Circonferenze concentriche attorno all'origine degli assi"
+      ],
+      "corretta": 2,
+      "spiegazione": "Con perfetti complementi, come ruote e volanti, l'output è fissato dal fattore più scarso rispetto alla proporzione richiesta: gli isoquanti sono a «L» con il vertice sulla semiretta delle combinazioni efficienti. Le rette parallele sono dei perfetti sostituti, le curve convesse il caso intermedio."
+    },
+    {
+      "id": "u03-q037",
+      "lezione": "u03-l3",
+      "livello": "avanzato",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "fattori-perfetti-sostituti",
+        "saggio-marginale-di-sostituzione-tecnica"
+      ],
+      "tipo": "multipla",
+      "domanda": "Con due input perfetti sostituti, in quale caso il saggio marginale di sostituzione tecnica vale esattamente 1?",
+      "opzioni": [
+        "Sempre, qualunque sia la produttività di ciascuno dei due input",
+        "Quando uno dei due input costa il doppio dell'altro",
+        "Soltanto quando gli isoquanti sono ad angolo retto",
+        "Quando i due input hanno la stessa produttività marginale"
+      ],
+      "corretta": 3,
+      "spiegazione": "Per perfetti sostituti le produttività marginali sono costanti e l'SMST è il loro rapporto: vale 1 solo se sono uguali, cioè se si sostituiscono uno a uno. Non vale sempre 1; il prezzo dei fattori non entra nel saggio tecnico, ma nella scelta; gli angoli retti sono il caso dei complementi."
+    },
+    {
+      "id": "u03-q038",
+      "lezione": "u03-l3",
+      "livello": "base",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "isoquanto"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Gli isoquanti di una stessa mappa non si intersecano mai, perché sono sezioni della medesima superficie e una combinazione di fattori non può dare due livelli di produzione.",
+      "vero": true,
+      "spiegazione": "Se due isoquanti si incrociassero, il punto comune dovrebbe corrispondere a due livelli di output diversi, il che è impossibile poiché la funzione di produzione associa a ogni combinazione di input un solo output. Gli isoquanti sono sezioni orizzontali di una stessa superficie, quindi stanno a quote diverse."
+    },
+    {
+      "id": "u03-q039",
+      "lezione": "u03-l3",
+      "livello": "medio",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "saggio-marginale-di-sostituzione-tecnica"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel tratto di un isoquanto in cui il saggio marginale di sostituzione tecnica vale 2, per ogni unità di lavoro in più l'impresa cede mezza unità di capitale.",
+      "vero": false,
+      "spiegazione": "Un saggio pari a 2 significa che per ogni unità di lavoro in più si cedono due unità di capitale, non mezza. Mezza unità di capitale corrisponderebbe a un saggio di 0,5, come nel tratto in basso a destra dell'isoquanto, dove il lavoro abbonda già e se ne scambia meno capitale."
+    },
+    {
+      "id": "u03-q040",
+      "lezione": "u03-l3",
+      "livello": "avanzato",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "isoquanto",
+        "legge-della-produttivita-marginale-decrescente"
+      ],
+      "tipo": "completa",
+      "testo": "Gli isoquanti sono convessi verso l'origine per effetto della legge della produttività marginale {{decrescente}}: man mano che un fattore abbonda la sua produttività scende e se ne cede sempre meno dell'altro.",
+      "spiegazione": "La convessità dipende dal calo della produttività marginale del fattore più abbondante: lungo l'isoquanto il saggio marginale di sostituzione tecnica diminuisce, perché per ogni unità in più di lavoro si cede una quantità minore di capitale."
+    },
+    {
+      "id": "u03-q041",
+      "lezione": "u03-l3",
+      "livello": "medio",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "isoquanto",
+        "saggio-marginale-di-sostituzione-tecnica",
+        "produttivita-marginale"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri le proprietà degli isoquanti e il significato del saggio marginale di sostituzione tecnica, anche con un esempio numerico.",
+      "traccia": "Un **isoquanto** è la sezione orizzontale della superficie di produzione di lungo periodo: unisce le combinazioni di due fattori che danno lo stesso output. È decrescente, perché i fattori sono sostituibili; non si interseca mai con altri, perché sono sezioni della stessa superficie; è convesso verso l'origine per la legge della produttività marginale decrescente. Più è lontano dall'origine, maggiore è la produzione.\n\nLa sua pendenza in valore assoluto è il **saggio marginale di sostituzione tecnica**: di quanto aumentare un input riducendo l'altro di una unità a parità di produzione, ed è uguale al rapporto PMgL diviso PMgK.\n\nPer esempio, se PMgL è 6 e PMgK è 3, l'SMST vale 2: a ogni unità di lavoro in più si cedono due unità di capitale. Il valore decresce lungo la curva, perché dove il lavoro abbonda rende meno. Gli isoquanti sono dunque per l'impresa ciò che le curve di indifferenza sono per il consumatore.",
+      "punti": [
+        {
+          "testo": "L'isoquanto unisce le combinazioni di due fattori che danno lo stesso output",
+          "chiavi": [
+            "combinazion",
+            "output"
+          ]
+        },
+        {
+          "testo": "È decrescente, convesso verso l'origine e non si interseca con gli altri isoquanti",
+          "chiavi": [
+            "convess",
+            "interse"
+          ]
+        },
+        {
+          "testo": "L'SMST è la pendenza in valore assoluto ed è uguale a PMgL diviso PMgK",
+          "chiavi": [
+            "pendenza",
+            "pmg"
+          ]
+        },
+        {
+          "testo": "Con PMgL 6 e PMgK 3 l'SMST vale 2: due unità di capitale",
+          "chiavi": [
+            "6",
+            "2"
+          ]
+        },
+        {
+          "testo": "Il saggio decresce lungo la curva perché il fattore abbondante rende meno",
+          "chiavi": [
+            "decresc",
+            "abbond"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u03-q042",
+      "lezione": "u03-l3",
+      "livello": "avanzato",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "funzione-di-produzione-di-leontief",
+        "fattori-perfetti-sostituti",
+        "isoquanto"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi confronti i due casi limite degli isoquanti, perfetti complementi di Leontief e perfetti sostituti, con il caso intermedio di sostituibilità decrescente.",
+      "traccia": "Con **sostituibilità decrescente** gli isoquanti sono curve convesse e decrescenti, con SMST che diminuisce lungo la curva: i fattori si sostituiscono, ma sempre meno man mano che uno abbonda.\n\nCon **perfetti complementi** (funzione di Leontief) gli input vanno usati in proporzione fissa, come quattro ruote e un volante per ogni automobile: gli isoquanti hanno forma a «L» e, in tre dimensioni, la funzione è una piramide. Aumentare un solo input non fa crescere l'output.\n\nCon **perfetti sostituti** gli input sono intercambiabili: gli isoquanti sono rette parallele inclinate verso il basso e l'SMST è costante, pari a 1 solo se la sostituzione è uno a uno, cioè se i due input hanno la stessa produttività marginale. L'imprenditore sceglie l'input che costa meno e, nel caso estremo, lo usa da solo. La forma degli isoquanti riassume quindi il grado di sostituibilità tra gli input nella tecnologia dell'impresa.",
+      "punti": [
+        {
+          "testo": "Con sostituibilità decrescente gli isoquanti sono curve convesse e l'SMST diminuisce lungo la curva",
+          "chiavi": [
+            "convess",
+            "smst"
+          ]
+        },
+        {
+          "testo": "Con perfetti complementi gli isoquanti sono a L, input in proporzione fissa",
+          "chiavi": [
+            "complement",
+            "proporzione"
+          ]
+        },
+        {
+          "testo": "Con perfetti sostituti gli isoquanti sono rette parallele e l'SMST è costante",
+          "chiavi": [
+            "rett",
+            "costante"
+          ]
+        },
+        {
+          "testo": "L'SMST vale 1 solo se i due input hanno la stessa produttività marginale",
+          "chiavi": [
+            "stessa",
+            "1"
+          ]
+        },
+        {
+          "testo": "Con perfetti sostituti l'imprenditore sceglie l'input che costa meno e può usarlo da solo",
+          "chiavi": [
+            "costa meno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u03-q043",
+      "lezione": "u03-l3",
+      "livello": "medio",
+      "pagine": [
+        25,
+        27
+      ],
+      "concetti": [
+        "funzione-di-produzione-di-leontief",
+        "fattori-perfetti-sostituti",
+        "isoquanto",
+        "saggio-marginale-di-sostituzione-tecnica"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun caso di combinazione tra input produttivi alla forma degli isoquanti e al comportamento del saggio marginale di sostituzione tecnica.",
+      "coppie": [
+        [
+          "Perfetti complementi di Leontief",
+          "Isoquanti ad angolo retto"
+        ],
+        [
+          "Perfetti sostituti",
+          "Rette con saggio costante"
+        ],
+        [
+          "Sostituibilità decrescente",
+          "Curve convesse con saggio decrescente"
+        ],
+        [
+          "Isoquanto più lontano dall'origine",
+          "Livello di produzione maggiore"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "L'impresa e la funzione di produzione",
+    "figli": [
+      {
+        "testo": "L'impresa e le sue scelte",
+        "figli": [
+          {
+            "testo": "Settore produttivo",
+            "nota": "imprese omogenee e interdipendenti",
+            "concetto": "settore-produttivo",
+            "figli": [
+              {
+                "testo": "Forme di mercato",
+                "nota": "concorrenza, monopolio, oligopolio",
+                "concetto": "forme-di-mercato",
+                "figli": [
+                  {
+                    "testo": "Concorrenza perfetta",
+                    "nota": "il prezzo è dato dal mercato",
+                    "concetto": "concorrenza-perfetta"
+                  },
+                  {
+                    "testo": "Barriere all'entrata",
+                    "nota": "ostacoli per chi vuole entrare",
+                    "concetto": "barriere-all-entrata"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Teoria dell'offerta",
+            "nota": "decide che cosa, quanto e per chi produrre",
+            "figli": [
+              {
+                "testo": "Costi",
+                "nota": "dipendono dalla tecnologia",
+                "figli": [
+                  {
+                    "testo": "Costo totale",
+                    "nota": "costi fissi più variabili",
+                    "concetto": "costo-totale"
+                  },
+                  {
+                    "testo": "Costo medio",
+                    "nota": "costo totale per unità prodotta",
+                    "concetto": "costo-medio"
+                  },
+                  {
+                    "testo": "Costo marginale",
+                    "nota": "solo la parte variabile",
+                    "concetto": "costo-marginale"
+                  }
+                ]
+              },
+              {
+                "testo": "Ricavi",
+                "nota": "dati dalla domanda",
+                "figli": [
+                  {
+                    "testo": "Ricavo medio",
+                    "nota": "ricavo per unità venduta",
+                    "concetto": "ricavo-medio"
+                  },
+                  {
+                    "testo": "Ricavo marginale",
+                    "nota": "ricavo di una unità in più",
+                    "concetto": "ricavo-marginale"
+                  }
+                ]
+              },
+              {
+                "testo": "Massimizzazione del profitto",
+                "nota": "ricavi meno costi",
+                "concetto": "massimizzazione-del-profitto"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Costi e profitto",
+        "figli": [
+          {
+            "testo": "Costo contabile",
+            "nota": "spesa registrata nei libri",
+            "concetto": "costo-contabile"
+          },
+          {
+            "testo": "Costo opportunità",
+            "nota": "guadagno perso dell'impiego alternativo",
+            "concetto": "costo-opportunita",
+            "figli": [
+              {
+                "testo": "Remunerazione dell'imprenditore",
+                "nota": "non pagata, ma da contare"
+              },
+              {
+                "testo": "Capitale conferito",
+                "nota": "per esempio un immobile"
+              }
+            ]
+          },
+          {
+            "testo": "Profitto",
+            "nota": "contabile o economico",
+            "concetto": "profitto"
+          },
+          {
+            "testo": "Extraprofitto",
+            "nota": "oltre il miglior impiego alternativo",
+            "concetto": "extraprofitto"
+          },
+          {
+            "testo": "Impresa manageriale",
+            "nota": "i manager puntano alla crescita",
+            "concetto": "impresa-manageriale",
+            "figli": [
+              {
+                "testo": "Azioni ai manager",
+                "nota": "riallineano gli interessi"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Tecnologia e fattori produttivi",
+        "figli": [
+          {
+            "testo": "Tecnologia di produzione",
+            "nota": "come si combinano i fattori",
+            "concetto": "tecnologia-di-produzione"
+          },
+          {
+            "testo": "Fattori produttivi",
+            "nota": "lavoro, capitale, risorse naturali",
+            "concetto": "fattori-produttivi",
+            "figli": [
+              {
+                "testo": "Fattori fissi e variabili",
+                "nota": "fissi solo nel breve periodo",
+                "concetto": "fattori-fissi-e-variabili",
+                "figli": [
+                  {
+                    "testo": "Costi fissi",
+                    "nota": "dovuti anche senza produrre",
+                    "concetto": "costi-fissi"
+                  },
+                  {
+                    "testo": "Costi variabili",
+                    "nota": "seguono la produzione",
+                    "concetto": "costi-variabili"
+                  }
+                ]
+              },
+              {
+                "testo": "Breve e lungo periodo",
+                "nota": "dipendono dal tipo di produzione",
+                "concetto": "breve-e-lungo-periodo",
+                "figli": [
+                  {
+                    "testo": "Breve periodo",
+                    "nota": "almeno un fattore è fisso"
+                  },
+                  {
+                    "testo": "Lungo periodo",
+                    "nota": "tutti i fattori sono variabili"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "La funzione di produzione",
+        "figli": [
+          {
+            "testo": "Funzione di produzione",
+            "nota": "output massimo con dati input",
+            "concetto": "funzione-di-produzione",
+            "figli": [
+              {
+                "testo": "Efficienza produttiva",
+                "nota": "si raggiunge la frontiera",
+                "concetto": "efficienza-produttiva"
+              },
+              {
+                "testo": "Esempio con le magliette",
+                "nota": "q = 3L + 2√K: con L = 40 e K = 64, q = 136"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Breve periodo: un fattore variabile",
+        "figli": [
+          {
+            "testo": "Funzione sigmoide",
+            "nota": "convessa, poi concava",
+            "figli": [
+              {
+                "testo": "Punto di flesso",
+                "nota": "la produttività marginale è al massimo"
+              },
+              {
+                "testo": "Tratto concavo",
+                "nota": "marginale decrescente ma positiva: qui ci si colloca"
+              },
+              {
+                "testo": "Produttività marginale negativa",
+                "nota": "l'output scende: si evita"
+              }
+            ]
+          },
+          {
+            "testo": "Produttività media",
+            "nota": "output diviso input",
+            "concetto": "produttivita-media"
+          },
+          {
+            "testo": "Produttività marginale",
+            "nota": "variazione dell'output per unità di input",
+            "concetto": "produttivita-marginale"
+          },
+          {
+            "testo": "Legge della produttività marginale decrescente",
+            "nota": "nasce dal fattore fisso",
+            "concetto": "legge-della-produttivita-marginale-decrescente"
+          },
+          {
+            "testo": "Media e marginale",
+            "nota": "la media è massima quando le due coincidono",
+            "concetto": "relazione-tra-medie-e-marginali"
+          }
+        ]
+      },
+      {
+        "testo": "Lungo periodo: isoquanti",
+        "figli": [
+          {
+            "testo": "Isoquanto",
+            "nota": "combinazioni che danno lo stesso output",
+            "concetto": "isoquanto",
+            "figli": [
+              {
+                "testo": "Decrescente",
+                "nota": "più lavoro, meno capitale"
+              },
+              {
+                "testo": "Non si interseca",
+                "nota": "sezioni della stessa superficie"
+              },
+              {
+                "testo": "Convesso",
+                "nota": "effetto della produttività marginale decrescente"
+              },
+              {
+                "testo": "Curva di indifferenza",
+                "nota": "l'analogo per il consumatore",
+                "concetto": "curva-di-indifferenza"
+              }
+            ]
+          },
+          {
+            "testo": "Saggio marginale di sostituzione tecnica",
+            "nota": "pendenza: PMgL su PMgK",
+            "concetto": "saggio-marginale-di-sostituzione-tecnica",
+            "figli": [
+              {
+                "testo": "Saggio marginale di sostituzione (consumo)",
+                "nota": "l'analogo per il consumatore",
+                "concetto": "saggio-marginale-di-sostituzione"
+              }
+            ]
+          },
+          {
+            "testo": "Funzione di Leontief",
+            "nota": "isoquanti a L, proporzioni fisse",
+            "concetto": "funzione-di-produzione-di-leontief",
+            "figli": [
+              {
+                "testo": "Wassily Leontief",
+                "nota": "autore dello studio",
+                "concetto": "wassily-leontief"
+              },
+              {
+                "testo": "Beni perfetti complementi",
+                "nota": "l'analogo per il consumatore",
+                "concetto": "beni-perfetti-complementi"
+              }
+            ]
+          },
+          {
+            "testo": "Perfetti sostituti",
+            "nota": "isoquanti rette, SMST costante",
+            "concetto": "fattori-perfetti-sostituti",
+            "figli": [
+              {
+                "testo": "Beni perfetti sostituti",
+                "nota": "l'analogo per il consumatore",
+                "concetto": "beni-perfetti-sostituti"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

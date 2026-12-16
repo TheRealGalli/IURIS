@@ -1,0 +1,2141 @@
+{
+  "id": "u02",
+  "ordine": 2,
+  "titolo": "I beni, l'equilibrio di mercato e l'elasticità",
+  "capitolo": "cap. 3–6 (§§ 13–28)",
+  "pagine": [
+    7,
+    16
+  ],
+  "abstract": "L'unità classifica i beni (di consumo, durevoli, complementari, sostituti, normali, inferiori, di lusso, di Giffen), mostra come domanda e offerta si incontrano nel prezzo di equilibrio e come ne escono i surplus di consumatori e produttori, spiega che cosa accade quando il mercato non è in equilibrio e introduce l'elasticità della domanda (al prezzo, incrociata e al reddito) con il suo legame con il ricavo. Chiude con le curve di indifferenza del consumatore e gli isoquanti del produttore.",
+  "note": "Nel testo i termini sono in valore assoluto: l'elasticità della domanda al prezzo è sempre negativa, perciò si ragiona sul suo modulo. Gli esempi numerici sono di solito semplificati: servono a capire il procedimento di calcolo.",
+  "noteRedazione": [
+    "Pagine 7-16 del testo IURIS (riscrittura delle pp. 7-16 di fonte.txt; pp. 13-22 del PDF). Grafici e formule descritti a parole con assi, pendenza, spostamenti ed equilibrio.",
+    "pp. 13-14 (fonte): il testo sul ricavo totale e marginale continua in fondo a p. 14 e il § 26 (elasticità incrociata) sta dopo il § 27: nel testo IURIS il ricavo marginale chiude p. 13 e l'elasticità incrociata apre p. 14, per rispettare l'ordine logico.",
+    "p. 7 (fonte): gli esempi «gioielli» come bene normale (anzi di lusso) e «pane» come bene inferiore sono resi con cautela: il pane è un bene di prima necessità e non è inferiore per forza; un bene è inferiore se il consumo cala quando aumenta il reddito.",
+    "p. 14 (fonte): l'elasticità al reddito negativa caratterizza i beni inferiori; i beni di Giffen ne sono un caso estremo (inferiori, con effetto di reddito che prevale su quello di sostituzione). Corretto nel testo.",
+    "p. 11 (fonte): le frasi sulla variazione del prezzo in caso di eccesso di domanda e di eccesso di offerta erano invertite; nel testo con eccesso di domanda il prezzo tende a salire e con eccesso di offerta a scendere.",
+    "p. 8 (fonte): la «domanda compensata» è citata soltanto per spiegare che la curva di domanda ordinaria mostra anche l'effetto di reddito; definita nel blocco g3. Gli esempi numerici su elasticità, ricavo (1.000, 1.200, 880) e surplus di tre consumatori e tre produttori sono nostri, con numeri piccoli per il calcolo; della fonte sono soltanto i valori 100 e 80 del surplus del consumatore.",
+    "Verifica (dicembre 2026): riletto il testo IURIS pp. 7-16 contro la fonte, le sintesi, le 37 voci del blocco, le relazioni e tutte le 45 domande. Corretti: domanda compensata (la curva ordinaria somma effetto di sostituzione e di reddito, quella compensata mostra solo il primo), collegamento errato di «beni di prima necessità» alla voce bene inferiore, «beni secondari» usato in due sensi dalla fonte (p. 7 inferiori, p. 12 non essenziali: nel testo «non essenziali»), alias sbagliati della domanda perfettamente rigida, elasticità al reddito espressa sulle quantità, domande q028 (frase doppia) e q030 (sequenza non univoca)."
+  ],
+  "lezioni": [
+    {
+      "id": "u02-l1",
+      "titolo": "I beni e l'equilibrio tra domanda e offerta",
+      "pagine": [
+        7,
+        9
+      ],
+      "minuti": 42,
+      "sintesi": "### Il bene economico e la scarsità\nUn bene, o servizio, è qualunque mezzo capace di soddisfare un bisogno. Il [[bene-economico|bene economico]] è il bene disponibile in quantità limitata, ed è questa limitatezza a dare senso ai modelli economici. Se la produttività marginale fosse sempre crescente, quindi con costi marginali sempre decrescenti, e se anche l'utilità marginale fosse sempre crescente, i modelli non avrebbero senso: la [[scarsita-delle-risorse|scarsità]], con la decrescenza di [[utilita-marginale|utilità]] e [[produttivita-marginale|produttività marginali]], regge tutto il ragionamento. I beni abbondanti come l'aria non sono beni economici, perché nessuno deve scegliere come usarli.\n### Come si classificano i beni\nI beni economici si dividono in categorie che si intrecciano. I [[beni-di-consumo-e-di-investimento|beni di consumo]] soddisfano subito i bisogni; i beni di investimento sono usati per produrre altri beni. I [[beni-durevoli-e-non-durevoli|beni durevoli]] soddisfano bisogni prolungati nel tempo (un'automobile, un elettrodomestico), mentre quelli non durevoli si usano una volta sola (una mela). Altre due categorie contano per la domanda. I [[beni-complementari|beni complementari]] si consumano insieme, come caffè e zucchero; quasi tutti i fattori produttivi sono complementari tra loro. I [[beni-sostituti|beni sostituti]] possono invece prendere il posto l'uno dell'altro secondo i gusti, come caffè e tè; nei processi produttivi si parla di input sostituibili, come plastica e plexiglas. Il grado di complementarità o sostituibilità cambia la forma delle funzioni di utilità e di produzione.\n| Categoria | Che cosa sono | Esempio |\n|---|---|---|\n| Beni di consumo | Soddisfano subito il bisogno | Pane |\n| Beni di investimento | Servono per produrre | Un macchinario |\n| Beni durevoli | Usati più volte nel tempo | Automobile |\n| Beni non durevoli | Usati una volta | Una mela |\n| Beni complementari | Si consumano insieme | Caffè e zucchero |\n| Beni sostituti | Si scambiano tra loro | Caffè e tè |\n### I beni in relazione al prezzo e al reddito\nIl rapporto con i prezzi, che si misura con l'[[elasticita-incrociata|elasticità incrociata]], è immediato. Se aumenta il prezzo di un bene, cresce la domanda del suo sostituto (rincara il caffè, si vende più tè) e cala la domanda dei complementari (rincara il caffè, si compra meno zucchero). Il rapporto con il reddito è più sottile. Il reddito indica quanto un consumatore può spendere in totale, e il potere d'acquisto ([[reddito-monetario-e-reddito-reale|reddito reale, distinto dal reddito monetario]]) misura quanto quella somma permette di comprare. Un [[bene-normale|bene normale]] è quello il cui consumo aumenta quando cresce il reddito reale: i gioielli sono un esempio, e tra i beni normali quelli per cui la spesa cresce più del reddito sono i [[bene-di-lusso|beni di lusso]]. Un [[bene-inferiore|bene inferiore]] è invece quello il cui consumo si riduce quando il reddito cresce, perché ci si orienta verso beni più ricercati. Essere un bene di prima necessità, come il pane, non rende per forza inferiore un bene: ciò che conta è come il consumo reagisce al reddito. La classificazione può cambiare nel tempo: la benzina, bene normale, potrebbe diventare inferiore se la mobilità si orientasse su forme più sostenibili.\nEsistono poi i [[bene-di-giffen|beni di Giffen]], per i quali non vale la [[legge-della-domanda|legge della domanda]]: quando il prezzo sale, il consumo aumenta invece di ridursi. Sono l'unica eccezione per cui la curva di domanda può smettere di essere decrescente.\n### Effetto di sostituzione ed effetto di reddito\nQuando cambia il prezzo di un bene, le scelte di consumo mutano per due canali. L'[[effetto-di-sostituzione|effetto di sostituzione]] è la variazione della quantità domandata dovuta soltanto al cambiamento del prezzo relativo: se il prezzo sale, il bene è meno conveniente rispetto agli altri e se ne consuma meno, a parità di potere d'acquisto. L'[[effetto-di-reddito|effetto di reddito]] è la variazione dovuta al cambiamento del reddito reale prodotto dal nuovo prezzo: un rincaro rende la famiglia più povera e la quantità può calare o crescere a seconda che il bene sia normale o inferiore. Perciò l'effetto di sostituzione ha un verso solo, quello di reddito no. Se il bene è inferiore e l'effetto di reddito prevale su quello di sostituzione, il consumo cresce al crescere del prezzo: è il caso del bene di Giffen. La curva di domanda ordinaria somma i due effetti. Se invece si osserva la relazione tra prezzo e quantità tenendo fermo il potere d'acquisto, cioè compensando il consumatore della perdita o del guadagno di reddito reale, si ottiene la [[domanda-compensata|domanda compensata]], che mostra solo l'effetto di sostituzione ed è sempre decrescente.\n### L'equilibrio di mercato\nIl [[mercato|mercato]] è il sistema di regole e consuetudini in cui acquirenti e venditori si incontrano, e il [[sistema-dei-prezzi|sistema dei prezzi]] ne coordina le scelte. La [[curva-di-domanda|domanda]] è la quantità che il consumatore desidera acquistare per ogni livello di prezzo (relazione inversa), la [[curva-di-offerta|offerta]] la quantità che il produttore vuole vendere (relazione diretta). Il [[prezzo-di-equilibrio|prezzo di equilibrio]] è il prezzo al quale le due quantità coincidono. Sul grafico, con il prezzo sull'asse verticale e la quantità su quello orizzontale, la domanda scende, l'offerta sale e si incontrano nel punto E, a cui corrispondono il prezzo PE e la quantità qE. Se il prezzo è più alto di PE, i produttori vorrebbero vendere più di quanto i consumatori comprano; se è più basso, accade il contrario: il mercato tende perciò al punto di incrocio.\n### Spostamento della curva e movimento lungo la curva\nVa distinto lo [[spostamento-della-curva|spostamento della curva e il movimento lungo la curva]]. La curva di domanda si sposta a destra o a sinistra quando cambia qualcosa che non è il prezzo del bene: reddito, gusti, prezzi di beni collegati. Se si sposta a destra, a ogni prezzo i consumatori comprano di più (a P1 la quantità passa da q1 a q2); se si sposta a sinistra, comprano di meno. Il movimento lungo la curva avviene invece quando cambia solo il prezzo del bene, ad esempio perché la curva di offerta si è spostata. Per l'offerta vale lo stesso schema, con i fattori che incidono sui costi e sull'uso dei [[fattori-produttivi|fattori produttivi]]: si sposta a destra per l'aumento del numero di produttori, tecnologie migliori o costi minori; a sinistra per un rincaro delle materie prime. Un esempio: se i consumatori sviluppano un forte gusto per un bene, la domanda trasla a destra e a offerta invariata prezzo e quantità di equilibrio salgono; se un progresso tecnico abbassa i costi, l'offerta trasla a destra e il prezzo di equilibrio scende mentre la quantità aumenta.",
+      "puntiChiave": [
+        "Il bene economico è disponibile in quantità limitata: la scarsità con la decrescenza di utilità e produttività dà senso ai modelli.",
+        "Beni complementari si consumano insieme; beni sostituti si scambiano: se sale il prezzo di un bene, la domanda del sostituto cresce e quella del complementare cala.",
+        "Bene normale: il consumo cresce con il reddito reale; bene inferiore: il consumo cala; bene di lusso: la spesa cresce più del reddito.",
+        "Il bene di Giffen è l'eccezione alla legge della domanda: all'aumento del prezzo il consumo aumenta.",
+        "Effetto di sostituzione: a parità di potere d'acquisto, se il prezzo sale si consuma meno; effetto di reddito: dipende dal tipo di bene e non ha verso unico.",
+        "Il prezzo di equilibrio è dove le curve di domanda e di offerta si incontrano e le quantità coincidono.",
+        "Lo spostamento della curva dipende da fattori diversi dal prezzo del bene; il movimento lungo la curva da una variazione del suo prezzo."
+      ],
+      "memoria": [
+        {
+          "voce": "Complementari",
+          "dettaglio": "caffè e zucchero; se sale uno cala l'altro"
+        },
+        {
+          "voce": "Sostituti",
+          "dettaglio": "caffè e tè; se sale uno sale l'altro"
+        },
+        {
+          "voce": "Bene normale",
+          "dettaglio": "consumo crescente con il reddito reale"
+        },
+        {
+          "voce": "Bene inferiore",
+          "dettaglio": "consumo decrescente con il reddito reale"
+        },
+        {
+          "voce": "Effetto di sostituzione",
+          "dettaglio": "unidirezionale; effetto di reddito: no"
+        },
+        {
+          "voce": "Equilibrio",
+          "dettaglio": "punto E con prezzo PE e quantità qE"
+        }
+      ],
+      "concetti": [
+        "bene-economico",
+        "beni-complementari",
+        "beni-sostituti",
+        "beni-durevoli-e-non-durevoli",
+        "beni-di-consumo-e-di-investimento",
+        "bene-normale",
+        "bene-inferiore",
+        "bene-di-lusso",
+        "prezzo-di-equilibrio",
+        "spostamento-della-curva",
+        "bene-di-giffen",
+        "effetto-di-sostituzione",
+        "effetto-di-reddito",
+        "domanda-compensata"
+      ]
+    },
+    {
+      "id": "u02-l2",
+      "titolo": "Surplus, mercati non in equilibrio ed elasticità della domanda",
+      "pagine": [
+        10,
+        13
+      ],
+      "minuti": 50,
+      "sintesi": "### Il surplus del consumatore\nIl [[surplus-del-consumatore|surplus del consumatore]] (o rendita), che dipende dalla [[curva-di-domanda|curva di domanda]], è il guadagno netto che il consumatore ricava da un acquisto. È la differenza tra il massimo che sarebbe disposto a pagare per una unità, cioè il [[prezzo-di-riserva|prezzo di riserva]], e il prezzo di mercato che paga davvero. Un esempio: se è pronto a spendere 100 per un'unità e la compra a 80, il suo surplus psicologico iniziale è 20 (100 − 80). Sul grafico, con il prezzo sull'asse verticale e la quantità su quello orizzontale, la rendita del consumatore è l'area che sta sotto la curva di domanda e sopra la linea orizzontale del prezzo di mercato. Il surplus è massimo con le prime unità, perché l'[[utilita-marginale|utilità marginale]] e quindi il prezzo di riserva sono alti; man mano che si consumano altre unità dello stesso bene, il bene è meno scarso per chi lo consuma e il prezzo di riserva scende, fino a eguagliare il prezzo pagato.\n### Il surplus del produttore e il surplus totale\nIl [[surplus-del-produttore|surplus del produttore]] (o rendita), legato alla [[curva-di-offerta|curva di offerta]], è la differenza tra il prezzo a cui vende una unità e il [[costo-marginale|costo marginale]] di quella unità: rendita unitaria = P − CMa. La rendita totale è la somma delle rendite unitarie di tutte le unità prodotte e misura il vantaggio che l'impresa ricava dallo scambio. Sul grafico, per una produzione qE, è l'area del triangolo O-PE-E, cioè compresa tra la linea del prezzo di equilibrio e la curva di offerta. Il [[surplus-totale|surplus totale]] è il benessere complessivo della società derivante dal mercato, cioè la somma del surplus del consumatore e di quello del produttore. Un esempio con numeri piccoli: tre consumatori sono pronti a pagare 10, 8 e 6 euro un bene che costa 6; i loro surplus sono 4, 2 e 0, per un totale di 6. Tre produttori con costi marginali di 2, 4 e 6 che vendono a 6 ottengono surplus di 4, 2 e 0. Il surplus totale è massimo all'equilibrio, dove il mercato concorrenziale riesce a far incontrare chi dà più valore al bene e chi lo produce a minor costo: spostando il prezzo, una parte degli scambi vantaggiosi sparisce.\n### I mercati non in equilibrio\nIl mercato può non trovarsi sul [[prezzo-di-equilibrio|prezzo di equilibrio]]. Si ha [[eccesso-di-domanda|eccesso di domanda]] quando i consumatori vogliono più di quanto i produttori offrano, e ciò avviene se il prezzo è inferiore a quello di equilibrio: per esempio quando una norma fissa un [[prezzo-massimo-imposto|prezzo massimo imposto]], il calmiere, che porta il prezzo da PE al valore più basso P''. A quel prezzo i consumatori chiedono la quantità q2 e i produttori ne offrono q1; il segmento CD, tra le due curve, è l'eccesso di domanda. Se il prezzo fosse libero, tenderebbe a salire e a ristabilire l'equilibrio; ma se il calmiere lo impedisce, alcuni restano senza il bene e si formano code o mercati paralleli. Si ha [[eccesso-di-offerta|eccesso di offerta]] quando il prezzo è superiore all'equilibrio (P'): i consumatori comprano q1, i produttori vorrebbero vendere q2 e il segmento AB indica le quantità invendute; il prezzo tende a scendere fino a pareggiare le due quantità.\nUn prezzo imposto sotto l'equilibrio dà un esempio di inefficienza: gli scambi che per consumatori e produttori sarebbero stati vantaggiosi non avvengono più e una parte del surplus totale va perduta (la cosiddetta [[perdita-secca|perdita secca]]). Per questo il calmiere, pensato a tutela dei compratori, può trasformarsi in scarsità e mercati paralleli. Lo stesso accade, in senso opposto, con un prezzo fissato sopra l'equilibrio, che lascia invenduta una parte della produzione.\n| | Eccesso di domanda | Eccesso di offerta |\n|---|---|---|\n| Prezzo rispetto all'equilibrio | Più basso (per esempio calmiere) | Più alto |\n| Quantità | Domandata maggiore di quella offerta | Offerta maggiore di quella domandata |\n| Tendenza del prezzo | A salire | A scendere |\n### L'elasticità della domanda al prezzo\nL'[[elasticita-della-domanda-al-prezzo|elasticità della domanda al prezzo]] misura la reattività delle quantità domandate al prezzo ed è legata all'inclinazione della curva, ma non coincide con la pendenza. Si calcola dividendo la variazione percentuale della quantità per la variazione percentuale del prezzo: ε = (Δq/q) ÷ (ΔP/P) = (Δq/ΔP) · (P/q). Una curva quasi parallela all'asse verticale è anelastica (poca reazione delle quantità), una quasi parallela all'asse orizzontale è elastica (grande reazione). Il segno è sempre negativo perché prezzo e quantità si muovono in senso opposto ([[legge-della-domanda|legge della domanda]]), perciò si usa il valore assoluto. Un esempio: se il prezzo sale del 10% e la quantità scende del 20%, l'elasticità è 20 ÷ 10 = 2: domanda elastica; se la quantità scende solo del 5%, è 0,5: domanda rigida. Su una curva lineare la pendenza è costante ma l'elasticità cambia: è infinita in alto, vale 1 a metà e tende a zero in basso; con m pendenza, ε = (1/m) · (P/q). Con P = 10 − q: a P = 8 e q = 2 si ha ε = 4; a P = 5 e q = 5 si ha ε = 1; a P = 2 e q = 8 si ha ε = 0,25.\nIl valore dell'elasticità dipende dai gusti dei consumatori, dalla possibilità di sostituire il bene con altri e dalla natura del bene: se esistono molti sostituti il rincaro spinge a cambiare e la domanda è elastica; se non ve ne sono, come per un farmaco insostituibile, si continua ad acquistare e la domanda è rigida. Per l'offerta vale un ragionamento speculare.\nEsistono due casi estremi. La [[domanda-perfettamente-elastica|domanda perfettamente elastica]] (ε = ∞) è una retta orizzontale: il prezzo non cambia e, a ogni minima variazione di prezzo, le quantità cambiano all'infinito. La [[domanda-perfettamente-rigida|domanda perfettamente rigida]] (ε = 0) è una retta verticale: le quantità non cambiano al variare del prezzo. In pratica i beni di prima necessità e quelli senza sostituti hanno domanda rigida; quelli non essenziali, come l'acqua minerale, hanno domanda elastica.\n### Elasticità e ricavo\nIl [[ricavo-totale|ricavo totale]] dell'impresa, che dal [[profitto|profitto]] differisce per i costi, è RT = P · q. Se la domanda è elastica, un aumento di prezzo riduce molto le quantità e il ricavo cala; se è rigida, riduce poco le quantità e il ricavo cresce; se ε in modulo = 1 il ricavo non cambia. Un esempio: a 10 euro si vendono 100 unità (RT = 1.000); a 8 euro se ne vendono 150 (RT = 1.200, domanda elastica) oppure 110 (RT = 880, domanda rigida). Il ricavo è una retta solo se il prezzo è costante, cioè con domanda perfettamente elastica: è il caso dell'[[impresa-price-taker|impresa price taker]] in [[concorrenza-perfetta|concorrenza perfetta]]. Altrimenti è una curva concava che, con un'impresa [[impresa-price-maker|price maker]], sale finché ε in modulo > 1, tocca il massimo a ε in modulo = 1 e scende poi fino a zero. Il [[ricavo-marginale|ricavo marginale]] è la variazione del ricavo totale per una unità in più: RMg = ΔRT/Δq. È decrescente, perché per vendere una unità in più il produttore deve abbassare il prezzo anche delle precedenti, ed è inferiore al prezzo; con domanda lineare è una retta con pendenza doppia di quella della domanda.\n| Elasticità (in modulo) | Se il prezzo scende | Se il prezzo sale |\n|---|---|---|\n| Maggiore di 1 (elastica) | Il ricavo aumenta | Il ricavo diminuisce |\n| Uguale a 1 | Il ricavo non cambia | Il ricavo non cambia |\n| Minore di 1 (rigida) | Il ricavo diminuisce | Il ricavo aumenta |",
+      "puntiChiave": [
+        "Il surplus del consumatore è la differenza tra prezzo di riserva e prezzo pagato; è l'area tra la curva di domanda e il prezzo.",
+        "Il surplus del produttore è la differenza tra il prezzo e il costo marginale di ogni unità; il surplus totale è la somma dei due.",
+        "Con eccesso di domanda il prezzo è sotto l'equilibrio e tende a salire; con eccesso di offerta è sopra e tende a scendere.",
+        "Un prezzo massimo imposto (calmiere) crea eccesso di domanda: alcuni consumatori restano senza il bene.",
+        "L'elasticità è la variazione percentuale della quantità divisa per quella del prezzo; si usa il valore assoluto.",
+        "Su una curva lineare l'elasticità è infinita in alto, 1 a metà e zero in basso; ε in modulo > 1 domanda elastica, < 1 rigida.",
+        "Se ε in modulo > 1 il ricavo cresce al calare del prezzo, se ε in modulo < 1 cresce al salire del prezzo; il ricavo è massimo a ε in modulo = 1.",
+        "Il ricavo marginale è decrescente e inferiore al prezzo; per l'impresa price taker coincide con il prezzo."
+      ],
+      "memoria": [
+        {
+          "voce": "Surplus del consumatore",
+          "dettaglio": "prezzo di riserva − prezzo pagato (100 − 80 = 20)"
+        },
+        {
+          "voce": "Surplus del produttore",
+          "dettaglio": "P − CMa"
+        },
+        {
+          "voce": "Elasticità",
+          "dettaglio": "ε = (Δq/q) ÷ (ΔP/P)"
+        },
+        {
+          "voce": "Domanda lineare",
+          "dettaglio": "ε = (1/m) · (P/q); infinita in alto, 1 a metà, 0 in basso"
+        },
+        {
+          "voce": "Ricavo totale",
+          "dettaglio": "RT = P · q; massimo a ε in modulo = 1"
+        },
+        {
+          "voce": "Ricavo marginale",
+          "dettaglio": "RMg = ΔRT/Δq; pendenza doppia della domanda lineare"
+        }
+      ],
+      "concetti": [
+        "surplus-del-consumatore",
+        "surplus-del-produttore",
+        "surplus-totale",
+        "prezzo-di-riserva",
+        "eccesso-di-domanda",
+        "eccesso-di-offerta",
+        "prezzo-massimo-imposto",
+        "elasticita-della-domanda-al-prezzo",
+        "domanda-perfettamente-elastica",
+        "domanda-perfettamente-rigida",
+        "costo-marginale",
+        "ricavo-totale",
+        "ricavo-marginale",
+        "prezzo-di-equilibrio"
+      ]
+    },
+    {
+      "id": "u02-l3",
+      "titolo": "Elasticità incrociata e al reddito; curve di indifferenza e isoquanti",
+      "pagine": [
+        14,
+        16
+      ],
+      "minuti": 31,
+      "sintesi": "### L'elasticità incrociata\nL'[[elasticita-incrociata|elasticità incrociata]] misura quanto la quantità domandata di un bene reagisca quando cambia il prezzo di un altro bene. Si calcola, partendo dalla [[curva-di-domanda|curva di domanda]], come il rapporto tra la variazione percentuale della quantità del bene 1 e quella del prezzo del bene 2: ε = (Δq1/q1) ÷ (ΔP2/P2). Il segno dice che tipo di legame c'è. Per i [[beni-complementari|beni complementari]], come caffè e zucchero, se il prezzo del bene 2 sale diminuisce anche il consumo del bene 1: il coefficiente è negativo. Per i [[beni-sostituti|beni sostituti]], come caffè e tè, se il prezzo del bene 2 sale aumenta il consumo del bene 1: il coefficiente è positivo. Un esempio: se il prezzo del tè sale del 10% e la quantità di caffè richiesta sale del 5%, l'elasticità incrociata è +0,5 e i due beni sono sostituti.\n### L'elasticità della domanda al reddito\nL'[[elasticita-della-domanda-al-reddito|elasticità della domanda al reddito]] misura la reattività della quantità domandata di un bene al reddito del consumatore: ε = (Δq/q) ÷ (ΔR/R), dove R è il reddito. Di regola il consumo cresce con il reddito, cioè con il potere d'acquisto, e il coefficiente è positivo. Per i beni normali di prima necessità è positivo ma inferiore a 1: la quantità domandata cresce in proporzione meno del reddito. Per i [[bene-di-lusso|beni di lusso]] supera 1: la quantità domandata cresce in proporzione più del reddito. Per i [[bene-inferiore|beni inferiori]] è negativo: all'aumentare del reddito il consumo scende. I [[bene-di-giffen|beni di Giffen]] sono un caso estremo di bene inferiore, nel quale l'effetto di reddito è così forte da prevalere sull'effetto di sostituzione. Come la [[elasticita-della-domanda-al-prezzo|elasticità al prezzo]], si legge dal segno e dal modulo del coefficiente. Un esempio: se il reddito sale del 10% e la quantità richiesta sale del 20%, l'elasticità è 2 e il bene è di lusso.\n| Elasticità al reddito | Tipo di bene | Come cambia la spesa |\n|---|---|---|\n| Negativa | Inferiore (caso estremo: Giffen) | Cala al crescere del reddito |\n| Tra 0 e 1 | Normale di prima necessità | Cresce meno del reddito |\n| Maggiore di 1 | Di lusso | Cresce più del reddito |\n### Le curve di indifferenza\nFinora si è considerata l'utilità legata a un solo bene. Con due beni, e quindi con un [[consumatore-razionale|consumatore]] che sceglie tra panieri, occorre una rappresentazione tridimensionale: sui due assi orizzontali stanno le quantità di X1 e X2, sull'asse verticale l'[[utilita|utilità]], e il grafico ha la forma di una cupola o semicupola. Ogni punto di una sezione orizzontale della cupola è un [[paniere-di-beni|paniere]], cioè una combinazione di quantità dei due beni, che dà lo stesso livello di utilità. Proiettando quella sezione sul piano cartesiano, con le quantità dei due beni sugli assi, si ottiene una curva. È la [[curva-di-indifferenza|curva di indifferenza]]: l'insieme dei panieri che il consumatore giudica equivalenti. Muovendosi lungo la stessa curva l'utilità non cambia, cambia solo la composizione del paniere; passando a un'altra curva cambia il livello di utilità. Con piani diversi si ottengono molte curve, una dentro l'altra: quelle più lontane dall'origine corrispondono a più utilità. Le curve si restringono fino al [[punto-di-sazieta|punto di sazietà]], da cui un ulteriore consumo ridurrebbe l'utilità; di solito però la funzione è una semicupola e le curve sono scendenti e convesse. Hanno inclinazione negativa, sono convesse verso l'origine (man mano che si possiede più di un bene, per averne un'unità in più si è disposti a cedere sempre meno dell'altro) e non si intersecano, perché un paniere non può dare due livelli di utilità diversi: la pendenza in ciascun punto è il [[saggio-marginale-di-sostituzione|saggio marginale di sostituzione]].\n### Gli isoquanti\nLo stesso ragionamento vale per il produttore e per la sua [[funzione-di-produzione|funzione di produzione]]. Quando l'impresa deve scegliere tra due fattori produttivi, alcune combinazioni portano alla stessa produzione: le curve che le uniscono si chiamano [[isoquanto|isoquanti]] (dal prefisso *iso-*, «uguale», e *quanto*). L'isoquanto è l'insieme delle combinazioni di input (per esempio capitale e lavoro) con le quali si ottiene lo stesso output. Ha la stessa forma della curva di indifferenza, ma non misura soddisfazione: misura una quantità prodotta che si può misurare in modo esatto. Un isoquanto più lontano dall'origine indica una produzione maggiore. Con esso l'impresa può scegliere, tra le combinazioni che danno lo stesso output, quella meno costosa.\n| | Curva di indifferenza | Isoquanto |\n|---|---|---|\n| Soggetto | Consumatore | Produttore |\n| Che cosa unisce | Panieri di beni con la stessa utilità | Combinazioni di input con lo stesso output |\n| Che cosa varia lungo la curva | La composizione del paniere | La combinazione dei fattori |\n| Più lontano dall'origine | Più utilità | Più produzione |",
+      "puntiChiave": [
+        "L'elasticità incrociata mette in rapporto la variazione percentuale della quantità di un bene con quella del prezzo di un altro bene.",
+        "Elasticità incrociata negativa: beni complementari; positiva: beni sostituti.",
+        "L'elasticità della domanda al reddito è positiva per i beni normali, maggiore di 1 per i beni di lusso, minore di 1 per i beni di prima necessità.",
+        "L'elasticità al reddito negativa caratterizza i beni inferiori; il bene di Giffen ne è un caso estremo.",
+        "La curva di indifferenza raccoglie i panieri di due beni che danno lo stesso livello di utilità.",
+        "Le curve di indifferenza hanno inclinazione negativa, sono convesse verso l'origine e non si intersecano.",
+        "L'isoquanto raccoglie le combinazioni di input che producono lo stesso output; è il corrispondente della curva di indifferenza per il produttore."
+      ],
+      "memoria": [
+        {
+          "voce": "Elasticità incrociata",
+          "dettaglio": "negativa per complementari, positiva per sostituti"
+        },
+        {
+          "voce": "Elasticità al reddito",
+          "dettaglio": "ε = (Δq/q) ÷ (ΔR/R)"
+        },
+        {
+          "voce": "Bene di lusso",
+          "dettaglio": "elasticità al reddito > 1"
+        },
+        {
+          "voce": "Bene inferiore",
+          "dettaglio": "elasticità al reddito < 0"
+        },
+        {
+          "voce": "Curva di indifferenza",
+          "dettaglio": "stessa utilità, composizione diversa del paniere"
+        },
+        {
+          "voce": "Isoquanto",
+          "dettaglio": "stesso output, combinazioni diverse di input"
+        }
+      ],
+      "concetti": [
+        "elasticita-incrociata",
+        "elasticita-della-domanda-al-reddito",
+        "bene-di-lusso",
+        "bene-inferiore",
+        "bene-di-giffen",
+        "beni-complementari",
+        "beni-sostituti",
+        "curva-di-indifferenza",
+        "isoquanto",
+        "paniere-di-beni",
+        "utilita",
+        "punto-di-sazieta",
+        "saggio-marginale-di-sostituzione"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "bene-economico",
+      "nome": "Bene economico",
+      "tipo": "concetto",
+      "alias": [
+        "bene",
+        "bene o servizio"
+      ],
+      "breve": "Bene o servizio disponibile in quantità limitata, capace di soddisfare un bisogno: la scarsità dà senso ai modelli.",
+      "definizione": "Il **bene economico** è un bene o servizio che serve a soddisfare un bisogno ed è disponibile in quantità limitata, per cui occorre scegliere come usarlo. La limitatezza è ciò che dà senso ai modelli economici: se la produttività marginale crescesse sempre, i costi marginali sempre decrescerebbero e anche l'utilità marginale crescesse sempre, nessuna scelta avrebbe senso. Si distingue dal bene libero, come l'aria, abbondante e non scarso, che non ha prezzo perché nessuno deve sceglierne l'uso. Può essere tangibile (un oggetto) o intangibile (un servizio).",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "beni-complementari",
+      "nome": "Beni complementari",
+      "tipo": "concetto",
+      "alias": [
+        "complementari",
+        "bene complementare"
+      ],
+      "breve": "Beni che si consumano insieme: se aumenta il prezzo di uno, cala la domanda dell'altro.",
+      "definizione": "I **beni complementari** sono beni che si consumano insieme, per cui il consumo dell'uno si accompagna a quello dell'altro: caffè e zucchero ne sono l'esempio tipico. Se il prezzo di un bene complementare aumenta, la domanda anche dell'altro diminuisce, perché se ne compra meno insieme. Nella produzione quasi tutti i fattori produttivi (capitale e lavoro) sono complementari. Il grado di complementarità cambia la forma delle funzioni di utilità e di produzione. Si distinguono dai beni sostituti, che possono prendere il posto l'uno dell'altro e per i quali l'elasticità incrociata è positiva; per i complementari è negativa.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "beni-sostituti",
+      "nome": "Beni sostituti (succedanei)",
+      "tipo": "concetto",
+      "alias": [
+        "sostituti",
+        "succedanei",
+        "bene sostituto"
+      ],
+      "breve": "Beni che possono prendere il posto l'uno dell'altro nel consumo: se sale il prezzo di uno, cresce la domanda dell'altro.",
+      "definizione": "I **beni sostituti** (o succedanei) soddisfano lo stesso bisogno e possono prendere il posto l'uno dell'altro secondo i gusti del consumatore: caffè e tè ne sono l'esempio più semplice. Se sale il prezzo di uno, la domanda dell'altro aumenta, e l'elasticità incrociata è positiva. Nei processi produttivi esistono input sostituibili, come plastica e plexiglas. Quanto più numerosi e vicini sono i sostituti, tanto più la domanda di un bene è elastica. Si distinguono dai beni complementari, che si consumano insieme e per i quali il rincaro dell'uno riduce la domanda dell'altro.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "beni-durevoli-e-non-durevoli",
+      "nome": "Beni durevoli e non durevoli",
+      "tipo": "concetto",
+      "alias": [
+        "beni durevoli",
+        "beni non durevoli"
+      ],
+      "breve": "Beni che soddisfano bisogni prolungati nel tempo (durevoli) e beni che si usano una volta sola (non durevoli).",
+      "definizione": "I **beni durevoli** soddisfano bisogni prolungati nel tempo e possono essere usati più volte: un'automobile o un elettrodomestico. Nella categoria rientrano anche i beni di investimento. I **beni non durevoli** si utilizzano una volta sola e si consumano con l'uso: una mela, un pasto. La distinzione conta perché la spesa per un bene durevole si distribuisce su più periodi e quindi reagisce in modo diverso a prezzi e reddito. Si intreccia con quella tra beni di consumo e di investimento, che guarda invece allo scopo per cui il bene è usato.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "beni-di-consumo-e-di-investimento",
+      "nome": "Beni di consumo e beni di investimento",
+      "tipo": "concetto",
+      "alias": [
+        "beni di consumo",
+        "beni di investimento"
+      ],
+      "breve": "Beni di consumo soddisfano subito i bisogni; i beni di investimento sono usati per produrre altri beni.",
+      "definizione": "I **beni di consumo** soddisfano immediatamente i bisogni delle persone: alimentari, abiti, servizi. I **beni di investimento** non servono a soddisfare un bisogno diretto, ma si impiegano per produrre altri beni nel tempo: macchinari, attrezzature, impianti. La distinzione è importante perché le famiglie acquistano soprattutto i primi, le imprese i secondi, e perché la formazione di capitale, cioè l'accumulo di beni di investimento, è alla base della crescita. Un bene può essere di consumo o di investimento secondo l'uso che se ne fa; i beni durevoli possono appartenere a entrambe le categorie.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "bene-normale",
+      "nome": "Bene normale",
+      "tipo": "concetto",
+      "alias": [
+        "beni normali"
+      ],
+      "breve": "Bene il cui consumo aumenta quando cresce il reddito reale dei consumatori.",
+      "definizione": "Il **bene normale** è il bene il cui consumo aumenta quando cresce il reddito reale, cioè il potere d'acquisto. È la regola generale del consumo: con più reddito si acquista di più. L'elasticità della domanda al reddito è positiva; per i beni di lusso supera 1, per quelli di prima necessità resta inferiore a 1. I gioielli sono un esempio di bene normale, anzi di lusso. La classificazione dipende dal comportamento e può cambiare nel tempo: la benzina, bene normale, potrebbe diventare inferiore se ci si orientasse a una mobilità più sostenibile. Si contrappone al bene inferiore.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "bene-inferiore",
+      "nome": "Bene inferiore",
+      "tipo": "concetto",
+      "alias": [
+        "beni inferiori"
+      ],
+      "breve": "Bene il cui consumo diminuisce quando cresce il reddito reale, perché ci si orienta verso beni più ricercati.",
+      "definizione": "Il **bene inferiore** è il bene il cui consumo si riduce quando il potere d'acquisto aumenta, perché la scelta di consumo si orienta verso beni più sofisticati. L'elasticità della domanda al reddito è negativa. Non coincide con il bene di prima necessità: il pane, ad esempio, è di prima necessità ma non è per forza inferiore; conta come reagisce il consumo al reddito. Il bene di Giffen è il caso estremo di bene inferiore, in cui l'effetto di reddito prevale su quello di sostituzione e il consumo cresce quando il prezzo sale. Si contrappone al bene normale.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "bene-di-lusso",
+      "nome": "Bene di lusso",
+      "tipo": "concetto",
+      "alias": [
+        "beni di lusso"
+      ],
+      "breve": "Bene normale per il quale la spesa cresce più che proporzionalmente al reddito: elasticità al reddito superiore a 1.",
+      "definizione": "Il **bene di lusso** è un bene normale la cui quantità domandata cresce in proporzione più del reddito, così che la sua quota sul bilancio familiare aumenta: l'elasticità al reddito è maggiore di 1: se il reddito aumenta del 10%, il consumo cresce più del 10%. Esempi tipici sono i gioielli. Si distingue dal bene normale di prima necessità, la cui elasticità al reddito è positiva ma inferiore a 1, e dal bene inferiore, la cui elasticità è negativa. La distinzione serve a prevedere come cambierà la domanda quando i redditi crescono o scendono, per esempio in una fase di espansione o di crisi.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "prezzo-di-equilibrio",
+      "nome": "Prezzo di equilibrio",
+      "tipo": "concetto",
+      "alias": [
+        "equilibrio di mercato",
+        "punto di equilibrio"
+      ],
+      "breve": "Prezzo al quale la quantità domandata e quella offerta sono uguali: punto di incrocio tra curva di domanda e di offerta.",
+      "definizione": "Il **prezzo di equilibrio** è il prezzo al quale la quantità che i consumatori vogliono acquistare è uguale a quella che i produttori vogliono vendere. Sul grafico si trova nel punto E in cui la curva di domanda e quella di offerta si incrociano: lì il mercato si assesta sulla quantità di equilibrio qE al prezzo PE. Se il prezzo è più alto si ha un eccesso di offerta e tende a scendere, se è più basso si ha un eccesso di domanda e tende a salire. Nell'equilibrio il surplus totale è massimo e le risorse sono allocate in modo efficiente.",
+      "pagine": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "spostamento-della-curva",
+      "nome": "Spostamento della curva e movimento lungo la curva",
+      "tipo": "concetto",
+      "alias": [
+        "traslazione della curva",
+        "movimento lungo la curva"
+      ],
+      "breve": "Distinzione tra variazioni di fattori diversi dal prezzo, che spostano la curva, e variazioni del prezzo, che muovono lungo di essa.",
+      "definizione": "Lo **spostamento della curva** si ha quando cambia una determinante diversa dal prezzo del bene: per la domanda reddito, gusti o prezzi di beni collegati; per l'offerta tecnologia, numero di produttori o costi dei fattori. La curva trasla a destra (a ogni prezzo si domanda o si offre di più) o a sinistra (di meno). Il **movimento lungo la curva** avviene invece quando varia solo il prezzo del bene, e a volte è la conseguenza dello spostamento dell'altra curva: se l'offerta si sposta, il prezzo di equilibrio cambia e i consumatori si muovono lungo la loro curva di domanda. Non vanno confusi.",
+      "pagine": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "surplus-del-consumatore",
+      "nome": "Surplus del consumatore",
+      "tipo": "concetto",
+      "alias": [
+        "rendita del consumatore"
+      ],
+      "breve": "Guadagno netto del consumatore: differenza tra il prezzo di riserva e il prezzo di mercato che paga.",
+      "definizione": "Il **surplus del consumatore** (o rendita del consumatore) è il guadagno netto che si ricava da un acquisto, cioè la differenza tra il prezzo che si sarebbe disposti a pagare (prezzo di riserva) e il prezzo di mercato effettivamente pagato: chi è pronto a spendere 100 e paga 80 ha un surplus di 20. Sul grafico è l'area tra la curva di domanda e la linea orizzontale del prezzo di mercato. È massimo per le prime unità, perché il prezzo di riserva diminuisce man mano che si consuma. Insieme al surplus del produttore forma il surplus totale.",
+      "pagine": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "surplus-del-produttore",
+      "nome": "Surplus del produttore",
+      "tipo": "concetto",
+      "alias": [
+        "rendita del produttore"
+      ],
+      "breve": "Guadagno netto del produttore: differenza tra il prezzo di vendita e il costo marginale di ogni unità.",
+      "definizione": "Il **surplus del produttore** (o rendita del produttore) è il vantaggio che l'impresa ricava dalla vendita: per ogni unità è la differenza tra il prezzo di mercato e il costo marginale (rendita unitaria = P − CMa), cioè tra il prezzo a cui sarebbe stata disposta a vendere e quello a cui vende davvero. La rendita totale è la somma delle rendite unitarie. Sul grafico è l'area del triangolo O-PE-E, compresa tra il prezzo di equilibrio e la curva di offerta. Va distinto dal profitto, che si calcola sottraendo ai ricavi i costi totali di produzione.",
+      "pagine": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "surplus-totale",
+      "nome": "Surplus totale",
+      "tipo": "concetto",
+      "alias": [
+        "benessere totale",
+        "surplus sociale"
+      ],
+      "breve": "Benessere totale della società derivante dallo scambio: somma del surplus del consumatore e del produttore.",
+      "definizione": "Il **surplus totale** è il benessere complessivo che la società ricava dalla partecipazione al mercato, cioè dalla produzione e dallo scambio di beni economici. Si calcola sommando il surplus del consumatore e quello del produttore. È massimo nel punto di equilibrio: se il prezzo si sposta sopra o sotto quel livello, una parte degli scambi vantaggiosi sparisce e il benessere diminuisce. Per questo il mercato concorrenziale è considerato un meccanismo efficiente, capace di far incontrare chi dà più valore al bene e chi lo produce al costo minore.",
+      "pagine": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "prezzo-di-riserva",
+      "nome": "Prezzo di riserva",
+      "tipo": "concetto",
+      "alias": [
+        "prezzo massimo disposto a pagare"
+      ],
+      "breve": "Il massimo che il consumatore è disposto a pagare per una unità aggiuntiva di un bene.",
+      "definizione": "Il **prezzo di riserva** è il prezzo massimo che un consumatore è disposto a pagare per una unità aggiuntiva di un bene: oltre quel livello non acquista. Riflette l'utilità marginale dell'unità, perciò diminuisce man mano che si consuma più dello stesso bene e la scarsità si riduce. La curva di domanda può essere letta come la successione dei prezzi di riserva delle unità successive. La differenza tra il prezzo di riserva e il prezzo di mercato effettivamente pagato è il surplus del consumatore. Non va confuso con il prezzo di equilibrio, che è quello di mercato.",
+      "pagine": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "eccesso-di-domanda",
+      "nome": "Eccesso di domanda",
+      "tipo": "concetto",
+      "alias": [
+        "domanda in eccesso"
+      ],
+      "breve": "Situazione in cui la quantità domandata supera quella offerta, perché il prezzo è inferiore a quello di equilibrio.",
+      "definizione": "Si ha **eccesso di domanda** quando, a un dato prezzo, i consumatori vogliono acquistare più di quanto i produttori offrano. Si verifica se il prezzo è inferiore a quello di equilibrio, per esempio quando una norma impone un prezzo massimo. Sul grafico è il segmento tra le due curve in corrispondenza di quel prezzo (nell'esempio CD): le quantità richieste che i produttori non riescono a fornire. In un mercato libero il prezzo tende a salire fino a ristabilire l'equilibrio; con un calmiere resta basso e alcuni consumatori restano senza il bene. Si distingue dall'eccesso di offerta.",
+      "pagine": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "eccesso-di-offerta",
+      "nome": "Eccesso di offerta",
+      "tipo": "concetto",
+      "alias": [
+        "offerta in eccesso",
+        "invenduto"
+      ],
+      "breve": "Situazione in cui la quantità offerta supera quella domandata, perché il prezzo è superiore a quello di equilibrio.",
+      "definizione": "Si ha **eccesso di offerta** quando i produttori mettono sul mercato più di quanto i consumatori acquistino al prezzo praticato. Si verifica se il prezzo è superiore a quello di equilibrio: a P' i consumatori comprano q1 e i produttori vorrebbero vendere q2, e il segmento AB (nell'esempio) misura le quantità invendute. Il prezzo tende a scendere fino a pareggiare le due quantità. Si distingue dall'eccesso di domanda, in cui i consumatori vogliono più di quanto sia offerto e il prezzo tende a salire.",
+      "pagine": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "prezzo-massimo-imposto",
+      "nome": "Prezzo massimo imposto (calmiere)",
+      "tipo": "istituto",
+      "alias": [
+        "calmiere",
+        "prezzo calmierato",
+        "price cap"
+      ],
+      "breve": "Norma che vieta di vendere un bene al di sopra di un certo prezzo: sotto l'equilibrio crea eccesso di domanda.",
+      "definizione": "Il **prezzo massimo imposto** (o calmiere) è una regola pubblica che fissa il prezzo di un bene a un livello inferiore a quello di equilibrio per proteggere i compratori. Il suo effetto è un **eccesso di domanda**: a quel prezzo i consumatori vogliono più di quanto i produttori offrono, e alcuni restano senza il bene, con code, razionamenti o mercati paralleli. Una parte del surplus totale va perduta, perché scambi vantaggiosi per entrambe le parti non avvengono. Si distingue da un prezzo minimo, fissato sopra l'equilibrio, che invece genera eccesso di offerta e invenduto.",
+      "pagine": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "elasticita-della-domanda-al-prezzo",
+      "nome": "Elasticità della domanda al prezzo",
+      "tipo": "concetto",
+      "alias": [
+        "elasticità della domanda",
+        "elasticità al prezzo"
+      ],
+      "breve": "Rapporto tra la variazione percentuale della quantità domandata e quella del prezzo: misura la reattività della domanda.",
+      "definizione": "L'**elasticità della domanda al prezzo** è il rapporto tra la variazione percentuale della quantità domandata e la variazione percentuale del prezzo: ε = (Δq/q) ÷ (ΔP/P) = (Δq/ΔP) · (P/q). Misura quanto la domanda reagisca al prezzo; il segno è negativo e si usa il modulo. Se ε in modulo > 1 la domanda è elastica, se ε in modulo < 1 è rigida, se ε in modulo = 1 ha elasticità unitaria. Su una domanda lineare l'elasticità è infinita in alto, 1 a metà e zero in basso; vale ε = (1/m) · (P/q). Dipende da gusti, sostituti e natura dei beni, e determina l'andamento del ricavo.",
+      "pagine": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "domanda-perfettamente-elastica",
+      "nome": "Domanda perfettamente elastica",
+      "tipo": "concetto",
+      "alias": [
+        "domanda infinitamente elastica"
+      ],
+      "breve": "Domanda con elasticità infinita: retta orizzontale, prezzo costante e quantità che varia senza limiti.",
+      "definizione": "La **domanda perfettamente elastica** è la domanda con elasticità infinita (ε = ∞): sul grafico è una retta orizzontale, con coefficiente angolare uguale a zero. Il prezzo non cambia al variare della quantità e a ogni variazione minima di prezzo corrisponde una variazione infinita della quantità. È la domanda che vede un'impresa in concorrenza perfetta, che non può influenzare il prezzo, e per questo il suo ricavo totale è una retta. Si contrappone alla domanda perfettamente rigida, in cui la quantità non cambia mai.",
+      "pagine": [
+        12,
+        12
+      ]
+    },
+    {
+      "id": "domanda-perfettamente-rigida",
+      "nome": "Domanda perfettamente rigida",
+      "tipo": "concetto",
+      "alias": [
+        "domanda totalmente rigida"
+      ],
+      "breve": "Domanda con elasticità uguale a zero: retta verticale, la quantità non varia al variare del prezzo.",
+      "definizione": "La **domanda perfettamente rigida** è la domanda con elasticità nulla (ε = 0): sul grafico è una retta parallela all'asse delle ordinate, cioè verticale. La quantità domandata resta la stessa qualunque sia il prezzo. Nella realtà il caso più vicino è quello dei beni di prima necessità o primari, per i quali la domanda cala poco anche se il prezzo sale molto; è invece elastica la domanda dei beni non essenziali, come l'acqua minerale. Si contrappone alla domanda perfettamente elastica e ha un ricavo che cresce al crescere del prezzo.",
+      "pagine": [
+        12,
+        12
+      ]
+    },
+    {
+      "id": "elasticita-incrociata",
+      "nome": "Elasticità incrociata",
+      "tipo": "concetto",
+      "alias": [
+        "elasticità incrociata della domanda"
+      ],
+      "breve": "Rapporto tra la variazione percentuale della quantità di un bene e quella del prezzo di un altro bene.",
+      "definizione": "L'**elasticità incrociata** misura la reattività della domanda di un bene al variare del prezzo di un altro bene: è il rapporto tra la variazione percentuale della quantità del bene 1 e la variazione percentuale del prezzo del bene 2, ε = (Δq1/q1) ÷ (ΔP2/P2). Il suo segno indica la natura dei beni: negativo se sono complementari (se sale il prezzo del bene 2 cala il consumo del bene 1), positivo se sono sostituti (sale anche il consumo del bene 1). Se è vicino a zero, i beni sono indipendenti. Non va confusa con l'elasticità al prezzo del bene stesso.",
+      "pagine": [
+        14,
+        14
+      ]
+    },
+    {
+      "id": "elasticita-della-domanda-al-reddito",
+      "nome": "Elasticità della domanda al reddito",
+      "tipo": "concetto",
+      "alias": [
+        "elasticità al reddito"
+      ],
+      "breve": "Rapporto tra la variazione percentuale della quantità domandata e quella del reddito del consumatore.",
+      "definizione": "L'**elasticità della domanda al reddito** misura la reattività della quantità domandata di un bene alla variazione del reddito del consumatore: ε = (Δq/q) ÷ (ΔR/R). Il suo segno e il suo valore classificano i beni: negativa per i beni inferiori (il consumo cala quando il reddito sale; i beni di Giffen ne sono un caso estremo), positiva e inferiore a 1 per i beni normali di prima necessità, superiore a 1 per i beni di lusso. Consente di prevedere come la domanda cambierà quando i redditi crescono o diminuiscono. Non va confusa con l'elasticità al prezzo.",
+      "pagine": [
+        14,
+        14
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "beni-complementari",
+      "a": "beni-sostituti",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dai"
+    },
+    {
+      "da": "beni-sostituti",
+      "a": "elasticita-incrociata",
+      "tipo": "causa",
+      "etichetta": "dà segno positivo a"
+    },
+    {
+      "da": "beni-complementari",
+      "a": "elasticita-incrociata",
+      "tipo": "causa",
+      "etichetta": "dà segno negativo a"
+    },
+    {
+      "da": "beni-durevoli-e-non-durevoli",
+      "a": "bene-economico",
+      "tipo": "parte-di",
+      "etichetta": "è una classe di"
+    },
+    {
+      "da": "beni-di-consumo-e-di-investimento",
+      "a": "bene-economico",
+      "tipo": "parte-di",
+      "etichetta": "è una classe di"
+    },
+    {
+      "da": "beni-durevoli-e-non-durevoli",
+      "a": "beni-di-consumo-e-di-investimento",
+      "tipo": "collegato",
+      "etichetta": "si intreccia con"
+    },
+    {
+      "da": "bene-normale",
+      "a": "bene-inferiore",
+      "tipo": "contrasta",
+      "etichetta": "si oppone al"
+    },
+    {
+      "da": "bene-di-lusso",
+      "a": "bene-normale",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "bene-di-giffen",
+      "a": "bene-inferiore",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso estremo di"
+    },
+    {
+      "da": "elasticita-della-domanda-al-reddito",
+      "a": "bene-inferiore",
+      "tipo": "interpreta",
+      "etichetta": "identifica il"
+    },
+    {
+      "da": "elasticita-della-domanda-al-reddito",
+      "a": "bene-di-lusso",
+      "tipo": "interpreta",
+      "etichetta": "identifica il"
+    },
+    {
+      "da": "effetto-di-reddito",
+      "a": "bene-di-giffen",
+      "tipo": "causa",
+      "etichetta": "spiega il"
+    },
+    {
+      "da": "effetto-di-sostituzione",
+      "a": "domanda-compensata",
+      "tipo": "parte-di",
+      "etichetta": "è il solo effetto della"
+    },
+    {
+      "da": "prezzo-di-equilibrio",
+      "a": "curva-di-domanda",
+      "tipo": "collegato",
+      "etichetta": "nasce dall'incrocio con la"
+    },
+    {
+      "da": "prezzo-di-equilibrio",
+      "a": "curva-di-offerta",
+      "tipo": "collegato",
+      "etichetta": "nasce dall'incrocio con la"
+    },
+    {
+      "da": "spostamento-della-curva",
+      "a": "prezzo-di-equilibrio",
+      "tipo": "causa",
+      "etichetta": "modifica il"
+    },
+    {
+      "da": "prezzo-di-equilibrio",
+      "a": "surplus-totale",
+      "tipo": "causa",
+      "etichetta": "massimizza il"
+    },
+    {
+      "da": "surplus-del-consumatore",
+      "a": "surplus-totale",
+      "tipo": "parte-di",
+      "etichetta": "è una componente del"
+    },
+    {
+      "da": "surplus-del-produttore",
+      "a": "surplus-totale",
+      "tipo": "parte-di",
+      "etichetta": "è una componente del"
+    },
+    {
+      "da": "prezzo-di-riserva",
+      "a": "surplus-del-consumatore",
+      "tipo": "causa",
+      "etichetta": "determina il"
+    },
+    {
+      "da": "prezzo-di-riserva",
+      "a": "utilita-marginale",
+      "tipo": "interpreta",
+      "etichetta": "riflette la"
+    },
+    {
+      "da": "costo-marginale",
+      "a": "surplus-del-produttore",
+      "tipo": "causa",
+      "etichetta": "riduce il"
+    },
+    {
+      "da": "eccesso-di-domanda",
+      "a": "eccesso-di-offerta",
+      "tipo": "contrasta",
+      "etichetta": "si oppone a"
+    },
+    {
+      "da": "prezzo-massimo-imposto",
+      "a": "eccesso-di-domanda",
+      "tipo": "causa",
+      "etichetta": "genera"
+    },
+    {
+      "da": "eccesso-di-domanda",
+      "a": "prezzo-di-equilibrio",
+      "tipo": "collegato",
+      "etichetta": "si riassorbe nel"
+    },
+    {
+      "da": "eccesso-di-offerta",
+      "a": "prezzo-di-equilibrio",
+      "tipo": "collegato",
+      "etichetta": "si riassorbe nel"
+    },
+    {
+      "da": "prezzo-massimo-imposto",
+      "a": "surplus-totale",
+      "tipo": "contrasta",
+      "etichetta": "riduce il"
+    },
+    {
+      "da": "elasticita-della-domanda-al-prezzo",
+      "a": "curva-di-domanda",
+      "tipo": "interpreta",
+      "etichetta": "misura la reattività lungo la"
+    },
+    {
+      "da": "domanda-perfettamente-elastica",
+      "a": "elasticita-della-domanda-al-prezzo",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso estremo di"
+    },
+    {
+      "da": "domanda-perfettamente-rigida",
+      "a": "elasticita-della-domanda-al-prezzo",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso estremo di"
+    },
+    {
+      "da": "domanda-perfettamente-elastica",
+      "a": "domanda-perfettamente-rigida",
+      "tipo": "contrasta",
+      "etichetta": "si oppone alla"
+    },
+    {
+      "da": "elasticita-della-domanda-al-prezzo",
+      "a": "ricavo-totale",
+      "tipo": "causa",
+      "etichetta": "determina l'andamento del"
+    },
+    {
+      "da": "impresa-price-taker",
+      "a": "domanda-perfettamente-elastica",
+      "tipo": "collegato",
+      "etichetta": "fronteggia una"
+    },
+    {
+      "da": "elasticita-incrociata",
+      "a": "elasticita-della-domanda-al-prezzo",
+      "tipo": "contrasta",
+      "etichetta": "non coincide con la"
+    },
+    {
+      "da": "elasticita-della-domanda-al-reddito",
+      "a": "elasticita-incrociata",
+      "tipo": "contrasta",
+      "etichetta": "non coincide con la"
+    },
+    {
+      "da": "ricavo-marginale",
+      "a": "ricavo-totale",
+      "tipo": "parte-di",
+      "etichetta": "è la variazione del"
+    },
+    {
+      "da": "curva-di-indifferenza",
+      "a": "isoquanto",
+      "tipo": "collegato",
+      "etichetta": "ha come corrispettivo"
+    },
+    {
+      "da": "curva-di-indifferenza",
+      "a": "utilita",
+      "tipo": "collegato",
+      "etichetta": "raccoglie punti di uguale"
+    },
+    {
+      "da": "spostamento-della-curva",
+      "a": "curva-di-domanda",
+      "tipo": "collegato",
+      "etichetta": "può spostare la"
+    },
+    {
+      "da": "spostamento-della-curva",
+      "a": "curva-di-offerta",
+      "tipo": "collegato",
+      "etichetta": "può spostare la"
+    },
+    {
+      "da": "scarsita-delle-risorse",
+      "a": "bene-economico",
+      "tipo": "causa",
+      "etichetta": "definisce il"
+    },
+    {
+      "da": "surplus-del-produttore",
+      "a": "curva-di-offerta",
+      "tipo": "interpreta",
+      "etichetta": "sta sopra la"
+    },
+    {
+      "da": "surplus-del-consumatore",
+      "a": "curva-di-domanda",
+      "tipo": "interpreta",
+      "etichetta": "sta sotto la"
+    },
+    {
+      "da": "isoquanto",
+      "a": "funzione-di-produzione",
+      "tipo": "interpreta",
+      "etichetta": "rappresenta la"
+    },
+    {
+      "da": "paniere-di-beni",
+      "a": "curva-di-indifferenza",
+      "tipo": "parte-di",
+      "etichetta": "è un punto della"
+    }
+  ],
+  "eventi": [],
+  "domande": [
+    {
+      "id": "u02-q001",
+      "lezione": "u02-l1",
+      "livello": "base",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "bene-normale",
+        "bene-inferiore",
+        "bene-di-lusso"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra bene normale e bene inferiore e perché il fatto di essere un bene di prima necessità non basta a renderlo inferiore?",
+      "risposta": "Un bene normale è quello il cui consumo aumenta quando cresce il reddito reale; un bene inferiore è quello il cui consumo diminuisce quando il reddito cresce, perché ci si orienta verso beni più ricercati. Essere di prima necessità, come il pane, non rende per forza inferiore un bene: ciò che conta è come il consumo reagisce al reddito. Per esempio la benzina, bene normale, potrebbe diventare inferiore con una mobilità più sostenibile."
+    },
+    {
+      "id": "u02-q002",
+      "lezione": "u02-l1",
+      "livello": "base",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "beni-complementari",
+        "beni-sostituti"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono i beni complementari e i beni sostituti e come reagisce la domanda di un bene quando aumenta il prezzo di un bene collegato?",
+      "risposta": "I beni complementari si consumano insieme, come caffè e zucchero: se aumenta il prezzo di uno, la domanda anche dell'altro diminuisce. I beni sostituti possono prendere il posto l'uno dell'altro secondo i gusti, come caffè e tè: se aumenta il prezzo di uno, la domanda dell'altro cresce. Il rapporto tra i prezzi e le quantità consumate dei beni collegati è quindi opposto nei due casi."
+    },
+    {
+      "id": "u02-q003",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "bene-di-giffen",
+        "legge-della-domanda",
+        "effetto-di-reddito"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è un bene di Giffen e perché rappresenta un'eccezione alla legge della domanda secondo cui al salire del prezzo la quantità domandata scende?",
+      "risposta": "Il bene di Giffen è un bene per il quale, all'aumentare del prezzo, il consumo anziché ridursi aumenta. È un caso estremo di bene inferiore: l'effetto di reddito, che spinge a consumare di più di un bene inferiore quando ci si impoverisce, è più forte dell'effetto di sostituzione, che spinge a consumarne meno. Perciò la curva di domanda può cessare di essere decrescente solo per questi beni."
+    },
+    {
+      "id": "u02-q004",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "effetto-di-sostituzione",
+        "effetto-di-reddito",
+        "domanda-compensata"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono l'effetto di sostituzione e l'effetto di reddito quando cambia il prezzo di un bene e quale dei due non ha un verso univoco?",
+      "risposta": "L'effetto di sostituzione è la variazione della quantità domandata dovuta solo al cambiamento del prezzo relativo del bene: se il prezzo sale se ne consuma meno, a parità di potere d'acquisto. L'effetto di reddito è la variazione dovuta al cambiamento del reddito reale prodotto dal nuovo prezzo: può far aumentare o diminuire il consumo a seconda che il bene sia normale o inferiore, quindi non ha verso univoco."
+    },
+    {
+      "id": "u02-q005",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "prezzo-di-equilibrio",
+        "curva-di-domanda",
+        "curva-di-offerta"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è il prezzo di equilibrio e in che punto del grafico con prezzo sull'asse verticale e quantità su quello orizzontale si individua?",
+      "risposta": "Il prezzo di equilibrio è il prezzo al quale la quantità che i consumatori vogliono acquistare è uguale a quella che i produttori vogliono vendere. Sul grafico si trova nel punto E in cui la curva di domanda, discendente, e la curva di offerta, ascendente, si incrociano: lì il mercato si assesta sulla quantità di equilibrio qE al prezzo PE, e le risorse sono allocate in modo efficiente."
+    },
+    {
+      "id": "u02-q006",
+      "lezione": "u02-l1",
+      "livello": "avanzato",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "spostamento-della-curva",
+        "prezzo-di-equilibrio"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Dopo un progresso tecnologico che riduce i costi di produzione di un bene, che cosa accade alla curva di offerta, al prezzo di equilibrio e alla quantità scambiata, a domanda invariata?",
+      "risposta": "Una tecnologia migliore sposta la curva di offerta verso destra: a ogni prezzo i produttori offrono di più. A domanda invariata il nuovo incrocio con la curva di domanda avviene a un prezzo di equilibrio più basso e a una quantità maggiore. I consumatori reagiscono muovendosi lungo la loro curva di domanda, che non si sposta, perché è cambiato soltanto il prezzo."
+    },
+    {
+      "id": "u02-q007",
+      "lezione": "u02-l1",
+      "livello": "base",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "beni-complementari",
+        "elasticita-incrociata"
+      ],
+      "tipo": "multipla",
+      "domanda": "Il prezzo del caffè aumenta. Quale effetto atteso ha il rincaro sulla domanda di zucchero, bene complementare del caffè, a parità di altre condizioni?",
+      "opzioni": [
+        "La domanda di zucchero diminuisce, perché si consumano insieme",
+        "La domanda di zucchero aumenta, perché il caffè è diventato più caro",
+        "La domanda di zucchero resta invariata, perché sono due beni diversi",
+        "La domanda di zucchero cresce, perché lo zucchero sostituisce il caffè"
+      ],
+      "corretta": 0,
+      "spiegazione": "Per i beni complementari il rincaro di uno riduce la domanda dell'altro, perché se ne acquista meno insieme. Le altre risposte descrivono un legame di sostituzione (il caffè rincarato fa crescere la domanda del tè, non dello zucchero) o l'indipendenza, che non vale per beni consumati insieme."
+    },
+    {
+      "id": "u02-q008",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "spostamento-della-curva",
+        "curva-di-domanda",
+        "bene-normale"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale fra questi fenomeni provoca uno spostamento verso destra della curva di domanda di un bene, anziché un semplice movimento lungo di essa?",
+      "opzioni": [
+        "Un aumento del prezzo del bene stesso sul mercato concorrenziale",
+        "Più reddito disponibile per i consumatori di un bene normale",
+        "Una diminuzione del prezzo del bene stesso rilevata sul mercato",
+        "Uno spostamento verso destra della curva di offerta"
+      ],
+      "corretta": 1,
+      "spiegazione": "Se il reddito sale e il bene è normale, a ogni prezzo si domanda di più e la curva trasla a destra. Le variazioni del prezzo del bene stesso provocano soltanto movimenti lungo la curva; lo spostamento a destra della curva di offerta abbassa il prezzo di equilibrio e porta a muoversi lungo la domanda."
+    },
+    {
+      "id": "u02-q009",
+      "lezione": "u02-l1",
+      "livello": "avanzato",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "bene-di-giffen",
+        "bene-normale",
+        "effetto-di-reddito"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Un bene normale diventa un bene di Giffen quando l'effetto di reddito supera l'effetto di sostituzione e il consumo cresce al crescere del prezzo.",
+      "vero": false,
+      "spiegazione": "Il bene di Giffen è un caso estremo di bene inferiore, non normale. Solo per un bene inferiore l'effetto di reddito spinge a consumare di più quando il potere d'acquisto cala per il rincaro; in un bene normale l'effetto di reddito va nello stesso senso dell'effetto di sostituzione e il consumo scende."
+    },
+    {
+      "id": "u02-q010",
+      "lezione": "u02-l1",
+      "livello": "base",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "prezzo-di-equilibrio",
+        "curva-di-domanda",
+        "curva-di-offerta"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il prezzo di equilibrio è quello a cui la quantità domandata è uguale a quella offerta e corrisponde al punto di incrocio delle due curve.",
+      "vero": true,
+      "spiegazione": "È la definizione: nel punto E l'ammontare che i consumatori vogliono acquistare pareggia quello che i produttori vogliono vendere. Per prezzi più alti si ha un eccesso di offerta, per prezzi più bassi un eccesso di domanda, perciò il mercato tende al punto di incrocio."
+    },
+    {
+      "id": "u02-q011",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "spostamento-della-curva",
+        "curva-di-domanda"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La curva di domanda si sposta verso destra quando aumenta il prezzo del bene, perché i consumatori reagiscono al rincaro acquistando quantità maggiori.",
+      "vero": false,
+      "spiegazione": "Se cambia il prezzo del bene si ha un movimento lungo la curva, non uno spostamento. Il rincaro porta a domandare meno, in base alla legge della domanda. La curva si sposta a destra quando cambia un altro fattore, per esempio il reddito dei consumatori o i loro gusti."
+    },
+    {
+      "id": "u02-q012",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "effetto-di-sostituzione"
+      ],
+      "tipo": "completa",
+      "testo": "L'effetto di {{sostituzione}} è la variazione della quantità domandata dovuta soltanto al cambiamento del prezzo relativo del bene, a parità di potere d'acquisto del consumatore.",
+      "spiegazione": "L'effetto di sostituzione ha un solo verso: se il prezzo del bene aumenta se ne consuma di meno, perché diventa meno conveniente rispetto agli altri beni. Va distinto dall'effetto di reddito, che dipende dalla variazione del potere d'acquisto."
+    },
+    {
+      "id": "u02-q013",
+      "lezione": "u02-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "spostamento-della-curva",
+        "curva-di-domanda",
+        "curva-di-offerta",
+        "prezzo-di-equilibrio"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi la differenza tra spostamento della curva di domanda e movimento lungo la curva di domanda, con esempi delle rispettive cause.",
+      "traccia": "La curva di domanda **si sposta** verso destra o verso sinistra quando cambia una determinante diversa dal prezzo del bene: il reddito dei consumatori, i loro gusti, i prezzi dei beni collegati. Se la curva si sposta a destra, a ogni prezzo i consumatori comprano di più (a P1 la quantità passa da q1 a q2); se si sposta a sinistra, comprano di meno.\n\nIl **movimento lungo la curva** si ha invece quando cambia solo il prezzo del bene, ad esempio perché si è spostata la curva di offerta e il mercato ha trovato un nuovo prezzo di equilibrio. I consumatori reagiscono al prezzo nuovo e si muovono su un altro punto della stessa curva.\n\nLo stesso schema vale per l'offerta: si sposta per tecnologia, numero di produttori o costi dei fattori; si muove lungo la curva se cambia il prezzo.\n\nUn esempio sul mercato intero: se si diffonde un gusto per un bene, la domanda si sposta a destra e, a offerta invariata, prezzo e quantità di equilibrio salgono; i produttori si muovono lungo la curva di offerta. Se invece un progresso tecnico abbassa i costi, si sposta l'offerta e il prezzo di equilibrio scende: i consumatori si muovono lungo la curva di domanda.",
+      "punti": [
+        {
+          "testo": "Lo spostamento deriva da fattori diversi dal prezzo del bene",
+          "chiavi": [
+            "spostamento",
+            "diverso"
+          ]
+        },
+        {
+          "testo": "Esempi di cause sono reddito gusti e prezzi di beni collegati",
+          "chiavi": [
+            "reddito",
+            "gusti"
+          ]
+        },
+        {
+          "testo": "Il movimento lungo la curva nasce da una variazione del prezzo",
+          "chiavi": [
+            "movimento",
+            "prezzo"
+          ]
+        },
+        {
+          "testo": "Può essere provocato da uno spostamento della curva di offerta",
+          "chiavi": [
+            "offerta",
+            "sposta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u02-q014",
+      "lezione": "u02-l1",
+      "livello": "avanzato",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "bene-normale",
+        "bene-inferiore",
+        "bene-di-lusso",
+        "bene-di-giffen"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri come si classificano i beni in relazione al reddito (normali, inferiori, di lusso, di Giffen) e che cosa li distingue.",
+      "traccia": "La classificazione si fonda sulla reazione del consumo al reddito reale. I **beni normali** hanno consumo crescente con il reddito; tra essi i **beni di lusso** sono quelli la cui spesa cresce più del reddito (elasticità al reddito maggiore di 1), mentre per i beni di prima necessità la quantità domandata cresce in proporzione meno del reddito.\n\nI **beni inferiori** hanno consumo decrescente al crescere del reddito, perché ci si orienta verso beni più ricercati; l'elasticità al reddito è negativa. Essere di prima necessità, come il pane, non rende per forza inferiore un bene.\n\nI **beni di Giffen** sono un caso estremo di bene inferiore: l'effetto di reddito prevale su quello di sostituzione e, quando il prezzo sale, il consumo aumenta. Sono l'unica eccezione alla legge della domanda.\n\nLa classificazione non è fissa: dipende dal comportamento dei consumatori e può mutare con il tempo e con il reddito, come per la benzina, bene normale che potrebbe diventare inferiore se si diffondesse una mobilità più sostenibile. Per capire a quale categoria appartenga un bene basta osservare il segno e la grandezza dell'elasticità della domanda al reddito.",
+      "punti": [
+        {
+          "testo": "I beni normali hanno consumo crescente con il reddito",
+          "chiavi": [
+            "normal",
+            "cresc"
+          ]
+        },
+        {
+          "testo": "I beni di lusso hanno spesa che cresce più del reddito",
+          "chiavi": [
+            "lusso",
+            "più del reddito"
+          ]
+        },
+        {
+          "testo": "I beni inferiori hanno consumo decrescente con il reddito",
+          "chiavi": [
+            "inferior",
+            "decresc"
+          ]
+        },
+        {
+          "testo": "Il bene di Giffen è un caso estremo con consumo crescente al salire del prezzo",
+          "chiavi": [
+            "giffen",
+            "prezzo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u02-q015",
+      "lezione": "u02-l1",
+      "livello": "base",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "bene-economico",
+        "beni-complementari",
+        "beni-sostituti",
+        "beni-durevoli-e-non-durevoli",
+        "beni-di-consumo-e-di-investimento"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascuna categoria di beni alla caratteristica che la definisce secondo la classificazione dei beni economici.",
+      "coppie": [
+        [
+          "Bene economico",
+          "Disponibile in quantità limitata"
+        ],
+        [
+          "Beni durevoli",
+          "Soddisfano bisogni prolungati nel tempo"
+        ],
+        [
+          "Beni di investimento",
+          "Servono per produrre altri beni"
+        ],
+        [
+          "Beni complementari",
+          "Si consumano insieme"
+        ],
+        [
+          "Beni sostituti",
+          "Possono prendere il posto l'uno dell'altro"
+        ]
+      ]
+    },
+    {
+      "id": "u02-q016",
+      "lezione": "u02-l2",
+      "livello": "base",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "surplus-del-consumatore",
+        "prezzo-di-riserva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è il surplus del consumatore e come si calcola? Se una persona è disposta a spendere 100 per un'unità e la compra a 80, quanto vale?",
+      "risposta": "Il surplus del consumatore è il guadagno netto che si ricava da un acquisto: la differenza tra il prezzo massimo che si sarebbe disposti a pagare (prezzo di riserva) e il prezzo di mercato pagato. Nell'esempio 100 − 80 = 20. Sul grafico è l'area tra la curva di domanda e la linea orizzontale del prezzo di mercato, ed è massimo con le prime unità acquistate."
+    },
+    {
+      "id": "u02-q017",
+      "lezione": "u02-l2",
+      "livello": "base",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "surplus-del-produttore",
+        "surplus-totale",
+        "costo-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è il surplus del produttore, come si calcola per una singola unità e che cos'è il surplus totale?",
+      "risposta": "Il surplus del produttore è il vantaggio che l'impresa ricava dalla vendita: per ogni unità è la differenza tra il prezzo di mercato e il costo marginale (rendita unitaria = P − CMa); sommando le rendite unitarie si ha la rendita totale, area del triangolo sotto il prezzo di equilibrio. Il surplus totale è il benessere della società derivante dal mercato, cioè la somma del surplus dei consumatori e di quello dei produttori."
+    },
+    {
+      "id": "u02-q018",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "eccesso-di-domanda",
+        "prezzo-massimo-imposto",
+        "eccesso-di-offerta"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è un eccesso di domanda, quando si verifica e che cosa accade se una norma impone un prezzo massimo inferiore a quello di equilibrio?",
+      "risposta": "Si ha eccesso di domanda quando a un dato prezzo i consumatori vogliono acquistare più di quanto i produttori siano disposti a offrire: avviene se il prezzo è inferiore a quello di equilibrio. Se una norma impone un prezzo massimo (calmiere) sotto l'equilibrio, il prezzo non può salire e l'eccesso di domanda persiste: alcuni consumatori restano senza il bene e si possono formare code o mercati paralleli."
+    },
+    {
+      "id": "u02-q019",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "elasticita-della-domanda-al-prezzo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si definisce l'elasticità della domanda al prezzo? Se il prezzo sale del 10% e la quantità domandata scende del 20%, quanto vale e che tipo di domanda è?",
+      "risposta": "L'elasticità è il rapporto tra la variazione percentuale della quantità domandata e la variazione percentuale del prezzo: ε = (Δq/q) ÷ (ΔP/P). Qui è −20 ÷ 10 = −2; in valore assoluto vale 2. Poiché ε in modulo > 1, la domanda è elastica: la quantità reagisce più che proporzionalmente al prezzo. Se la quantità fosse scesa solo del 5%, si avrebbe 0,5 e la domanda sarebbe rigida."
+    },
+    {
+      "id": "u02-q020",
+      "lezione": "u02-l2",
+      "livello": "avanzato",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "elasticita-della-domanda-al-prezzo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché lungo una curva di domanda lineare l'elasticità cambia da punto a punto pur essendo costante la pendenza? Si usi come esempio la retta P = 10 − q.",
+      "risposta": "L'elasticità è ε = (1/m) · (P/q), con m pendenza della retta: poiché m è costante, ciò che cambia è il rapporto P/q, grande in alto e piccolo in basso. Con P = 10 − q, m = 1: a P = 8 e q = 2 si ha ε = 4 (elastica); a P = 5 e q = 5 si ha ε = 1; a P = 2 e q = 8 si ha ε = 0,25 (rigida). Così l'elasticità decresce scendendo lungo la curva."
+    },
+    {
+      "id": "u02-q021",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "ricavo-totale",
+        "elasticita-della-domanda-al-prezzo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come varia il ricavo totale di un'impresa quando il prezzo cala, a seconda che la domanda sia elastica, rigida o con elasticità unitaria? Si faccia un esempio numerico.",
+      "risposta": "Il ricavo è RT = P · q. Con domanda elastica (ε in modulo > 1) il calo di prezzo fa crescere le quantità più che proporzionalmente e il ricavo aumenta: da 10 euro e 100 unità (RT = 1.000) a 8 euro e 150 unità (RT = 1.200). Con domanda rigida (ε in modulo < 1) il ricavo diminuisce: a 8 euro e 110 unità RT = 880. Con elasticità unitaria il ricavo non cambia."
+    },
+    {
+      "id": "u02-q022",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "ricavo-totale",
+        "elasticita-della-domanda-al-prezzo"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un'impresa vende 100 unità a 10 euro. Se riduce il prezzo a 8 euro e la domanda è elastica, quale effetto atteso ha sul ricavo totale?",
+      "opzioni": [
+        "Il ricavo totale resta invariato qualunque sia l'elasticità della domanda",
+        "Il ricavo totale diminuisce, perché il prezzo unitario è più basso del precedente",
+        "Il ricavo totale aumenta, perché le quantità crescono più del prezzo",
+        "Il ricavo totale dipende soltanto dai costi di produzione dell'impresa"
+      ],
+      "corretta": 2,
+      "spiegazione": "Con domanda elastica la quantità reagisce più che proporzionalmente al calo di prezzo, perciò il ricavo aumenta (per esempio 8 euro per 150 unità danno 1.200 contro 1.000). Le altre risposte ignorano il ruolo dell'elasticità o confondono il ricavo con i costi, che non entrano in RT = P · q."
+    },
+    {
+      "id": "u02-q023",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "domanda-perfettamente-rigida",
+        "domanda-perfettamente-elastica"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale fra queste curve di domanda ha elasticità uguale a zero, con quantità che non reagiscono mai al prezzo?",
+      "opzioni": [
+        "Una retta orizzontale, parallela all'asse delle quantità",
+        "Una retta verticale, parallela all'asse dei prezzi",
+        "Una retta inclinata con pendenza costante nel grafico",
+        "Una curva che sale da sinistra verso destra"
+      ],
+      "corretta": 1,
+      "spiegazione": "La domanda perfettamente rigida è una retta verticale: qualunque sia il prezzo la quantità non cambia, quindi ε = 0. La retta orizzontale è la domanda perfettamente elastica (ε infinita); una retta inclinata ha elasticità variabile da punto a punto; una curva crescente non è una domanda."
+    },
+    {
+      "id": "u02-q024",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "eccesso-di-domanda",
+        "prezzo-massimo-imposto"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Quando il prezzo è fissato per legge sotto il livello di equilibrio, i consumatori vogliono acquistare più di quanto i produttori siano disposti a offrire.",
+      "vero": true,
+      "spiegazione": "Con il calmiere il prezzo resta artificialmente basso: la domanda cresce e l'offerta cala rispetto all'equilibrio, perciò si forma un eccesso di domanda. Parte dei consumatori resta senza il bene e una porzione del surplus totale va perduta."
+    },
+    {
+      "id": "u02-q025",
+      "lezione": "u02-l2",
+      "livello": "avanzato",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "elasticita-della-domanda-al-prezzo",
+        "ricavo-totale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Se l'elasticità della domanda al prezzo è in valore assoluto inferiore a 1, una riduzione del prezzo fa aumentare il ricavo totale dell'impresa.",
+      "vero": false,
+      "spiegazione": "Con domanda rigida (ε in modulo < 1) il calo di prezzo fa crescere poco le quantità, quindi si vendono quasi le stesse unità a un prezzo più basso e il ricavo diminuisce. Il ricavo cresce al calare del prezzo solo se la domanda è elastica (ε in modulo > 1)."
+    },
+    {
+      "id": "u02-q026",
+      "lezione": "u02-l2",
+      "livello": "base",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "surplus-totale",
+        "surplus-del-consumatore",
+        "surplus-del-produttore"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il surplus totale è dato dalla somma del surplus del consumatore e di quello del produttore ed è massimo nel punto di equilibrio del mercato concorrenziale.",
+      "vero": true,
+      "spiegazione": "Il surplus totale misura il benessere derivante dallo scambio e si ottiene sommando i due surplus. All'equilibrio si realizzano tutti gli scambi vantaggiosi; allontanandosi dal prezzo di equilibrio, sia sopra sia sotto, una parte del benessere va perduta."
+    },
+    {
+      "id": "u02-q027",
+      "lezione": "u02-l2",
+      "livello": "avanzato",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "elasticita-della-domanda-al-prezzo"
+      ],
+      "tipo": "completa",
+      "testo": "Per una domanda lineare l'elasticità vale ε = (1/m) · (P/q), dove m è la pendenza: è molto alta nel punto più {{alto}} della retta e tende a zero nel punto più basso.",
+      "spiegazione": "Poiché la pendenza è costante, a variare lungo la retta è il rapporto P/q: in alto il prezzo è grande e la quantità piccola, perciò l'elasticità tende a infinito; in basso accade il contrario e l'elasticità tende a zero."
+    },
+    {
+      "id": "u02-q028",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "elasticita-della-domanda-al-prezzo",
+        "ricavo-totale",
+        "ricavo-marginale"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi il rapporto tra elasticità della domanda e ricavo totale dell'impresa, distinguendo i casi di domanda elastica, rigida e unitaria.",
+      "traccia": "Il **ricavo totale** è il prodotto del prezzo per la quantità venduta, RT = P · q, e prezzo e quantità si muovono in senso opposto: l'effetto netto dipende dall'**elasticità**.\n\nSe la domanda è **elastica** (ε in modulo > 1), un aumento di prezzo riduce molto le quantità e il ricavo diminuisce; una riduzione di prezzo fa invece aumentare il ricavo. Se è **rigida** (ε in modulo < 1), un aumento di prezzo riduce poco le quantità e il ricavo cresce; una riduzione lo fa diminuire. Se ε in modulo = 1 il ricavo non cambia.\n\nPer esempio, a 10 euro e 100 unità RT = 1.000; a 8 euro e 150 unità RT = 1.200, e la domanda è elastica. Con domanda non perfettamente elastica la curva del ricavo è concava: sale finché ε in modulo > 1, tocca il massimo a ε in modulo = 1 e poi scende.\n\nIl ricavo marginale, cioè la variazione del ricavo totale vendendo una unità in più, è decrescente e inferiore al prezzo, perché per vendere l'unità aggiuntiva il produttore deve ribassare il prezzo anche delle precedenti. Per l'impresa in concorrenza perfetta, che vede una domanda perfettamente elastica, il prezzo è dato e il ricavo marginale coincide con il prezzo.",
+      "punti": [
+        {
+          "testo": "RT = P per q con prezzo e quantità in senso opposto",
+          "chiavi": [
+            "prezzo",
+            "quantità"
+          ]
+        },
+        {
+          "testo": "Con domanda elastica il ricavo aumenta al calare del prezzo",
+          "chiavi": [
+            "elastica",
+            "aumenta"
+          ]
+        },
+        {
+          "testo": "Con domanda rigida il ricavo cresce al salire del prezzo",
+          "chiavi": [
+            "rigida",
+            "cresce"
+          ]
+        },
+        {
+          "testo": "Con elasticità unitaria il ricavo non cambia ed è massimo",
+          "chiavi": [
+            "unitari",
+            "massimo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u02-q029",
+      "lezione": "u02-l2",
+      "livello": "avanzato",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "prezzo-massimo-imposto",
+        "eccesso-di-domanda",
+        "surplus-totale",
+        "prezzo-di-equilibrio"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri che cosa accade in un mercato concorrenziale quando una norma fissa il prezzo di un bene sotto quello di equilibrio, parlando di eccesso di domanda e surplus.",
+      "traccia": "Il **prezzo di equilibrio** PE è quello al quale quantità domandata e offerta coincidono. Se una norma lo porta, con un **prezzo massimo imposto** o calmiere, a un valore inferiore P'', i consumatori vogliono la quantità q2 mentre i produttori ne offrono soltanto q1.\n\nLa differenza, il segmento tra le due curve, è l'**eccesso di domanda**: quantità richieste che nessuno riesce a fornire. In un mercato libero il prezzo salirebbe fino a ripristinare l'equilibrio; con il calmiere resta basso, perciò alcuni restano senza il bene e si formano code o mercati paralleli.\n\nSul piano del benessere, gli scambi vantaggiosi che non avvengono fanno perdere una parte del **surplus totale**: il calmiere, pensato per proteggere i compratori, può produrre scarsità e inefficienza.\n\nSe invece il prezzo fosse fissato sopra l'equilibrio si avrebbe l'effetto opposto, un eccesso di offerta con quantità invendute. In entrambi i casi il surplus totale, che è massimo all'equilibrio, si riduce: per questo il mercato concorrenziale lasciato libero di raggiungere il suo prezzo è considerato efficiente nell'allocare le risorse.",
+      "punti": [
+        {
+          "testo": "Il calmiere porta il prezzo sotto l'equilibrio",
+          "chiavi": [
+            "calmier",
+            "sotto"
+          ]
+        },
+        {
+          "testo": "La quantità domandata supera quella offerta e c'è eccesso di domanda",
+          "chiavi": [
+            "eccesso",
+            "domanda"
+          ]
+        },
+        {
+          "testo": "Alcuni consumatori restano senza il bene",
+          "chiavi": [
+            "senza",
+            "code"
+          ]
+        },
+        {
+          "testo": "Una parte del surplus totale va perduta",
+          "chiavi": [
+            "surplus",
+            "perduta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u02-q030",
+      "lezione": "u02-l2",
+      "livello": "medio",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "elasticita-della-domanda-al-prezzo"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine le tappe del procedimento che porta a calcolare l'elasticità della domanda al prezzo partendo dalle variazioni osservate sul mercato.",
+      "elementi": [
+        "Si rilevano prezzo e quantità domandata prima e dopo la variazione",
+        "Si calcolano le variazioni percentuali della quantità e del prezzo",
+        "Si divide la variazione percentuale della quantità per quella del prezzo",
+        "Si prende il valore assoluto del rapporto ottenuto",
+        "Si confronta il risultato con 1 e si classifica la domanda"
+      ],
+      "spiegazione": "Si parte dai valori osservati, se ne ricavano le variazioni percentuali, si divide quella della quantità per quella del prezzo, si usa il modulo perché il segno è sempre negativo e infine si confronta il risultato con 1: sopra è elastica, sotto rigida, pari a 1 unitaria."
+    },
+    {
+      "id": "u02-q031",
+      "lezione": "u02-l3",
+      "livello": "base",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "elasticita-incrociata",
+        "beni-complementari",
+        "beni-sostituti"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è l'elasticità incrociata della domanda e che cosa indica il suo segno per beni complementari e per beni sostituti?",
+      "risposta": "L'elasticità incrociata misura la reattività della quantità domandata di un bene alla variazione del prezzo di un altro bene: ε = (Δq1/q1) ÷ (ΔP2/P2). Per beni complementari, come caffè e zucchero, quando il prezzo del bene 2 sale diminuisce il consumo del bene 1 e il coefficiente è negativo; per beni sostituti, come caffè e tè, il consumo del bene 1 aumenta e il coefficiente è positivo."
+    },
+    {
+      "id": "u02-q032",
+      "lezione": "u02-l3",
+      "livello": "medio",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "elasticita-incrociata",
+        "beni-sostituti"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Se il prezzo del tè aumenta del 10% e la quantità richiesta di caffè aumenta del 5%, quanto vale l'elasticità incrociata e che relazione c'è tra i due beni?",
+      "risposta": "L'elasticità incrociata è il rapporto tra la variazione percentuale della quantità del bene 1 (caffè) e quella del prezzo del bene 2 (tè): 5% ÷ 10% = +0,5. Poiché il coefficiente è positivo, quando il prezzo del tè sale si compra più caffè: i due beni sono sostituti. Se il coefficiente fosse stato negativo, sarebbero stati complementari."
+    },
+    {
+      "id": "u02-q033",
+      "lezione": "u02-l3",
+      "livello": "medio",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "elasticita-della-domanda-al-reddito",
+        "bene-di-lusso",
+        "bene-inferiore"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è l'elasticità della domanda al reddito e come permette di distinguere beni di lusso, beni normali di prima necessità e beni inferiori?",
+      "risposta": "L'elasticità al reddito è il rapporto tra la variazione percentuale della quantità domandata e quella del reddito: ε = (Δq/q) ÷ (ΔR/R). Se è maggiore di 1 il bene è di lusso, perché la quantità domandata cresce in proporzione più del reddito; se è positiva ma inferiore a 1 è un bene normale di prima necessità, la cui quantità domandata cresce in proporzione meno del reddito; se è negativa è un bene inferiore, il cui consumo cala quando il reddito sale."
+    },
+    {
+      "id": "u02-q034",
+      "lezione": "u02-l3",
+      "livello": "medio",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "elasticita-della-domanda-al-reddito",
+        "bene-di-lusso"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Se il reddito di una famiglia aumenta del 10% e la quantità richiesta di un bene cresce del 20%, quanto vale l'elasticità al reddito e di che bene si tratta?",
+      "risposta": "L'elasticità al reddito è la variazione percentuale della quantità divisa per quella del reddito: 20% ÷ 10% = 2. Il coefficiente è positivo e maggiore di 1, quindi il bene è normale e, più precisamente, di lusso: la spesa per questo bene cresce più che proporzionalmente rispetto al reddito. Con un coefficiente tra 0 e 1 sarebbe un bene di prima necessità."
+    },
+    {
+      "id": "u02-q035",
+      "lezione": "u02-l3",
+      "livello": "base",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "curva-di-indifferenza",
+        "paniere-di-beni",
+        "utilita"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è una curva di indifferenza e che cosa accade all'utilità del consumatore quando si muove lungo di essa o passa a un'altra curva?",
+      "risposta": "Una curva di indifferenza rappresenta sul piano cartesiano, con le quantità dei due beni sugli assi, tutti i panieri che il consumatore giudica equivalenti, cioè che gli danno la stessa utilità. Muovendosi lungo la stessa curva cambia solo la composizione del paniere e l'utilità resta uguale; passando a un'altra curva cambia il livello di utilità, più alto per le curve più lontane dall'origine."
+    },
+    {
+      "id": "u02-q036",
+      "lezione": "u02-l3",
+      "livello": "avanzato",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "isoquanto",
+        "curva-di-indifferenza",
+        "funzione-di-produzione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è un isoquanto, in che cosa somiglia alla curva di indifferenza e in che cosa se ne distingue?",
+      "risposta": "L'isoquanto è l'insieme delle combinazioni di input (per esempio capitale e lavoro) con le quali l'impresa ottiene la stessa quantità di prodotto. Come la curva di indifferenza ha inclinazione negativa ed è convesso verso l'origine, ma riguarda il produttore e misura una quantità prodotta che si può determinare in modo esatto, non una soddisfazione. Un isoquanto più lontano dall'origine indica un output maggiore."
+    },
+    {
+      "id": "u02-q037",
+      "lezione": "u02-l3",
+      "livello": "medio",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "elasticita-incrociata",
+        "beni-complementari"
+      ],
+      "tipo": "multipla",
+      "domanda": "Il prezzo del bene B sale e la quantità richiesta del bene A scende. Che cosa indica il segno dell'elasticità incrociata calcolata per A rispetto a B?",
+      "opzioni": [
+        "Il coefficiente è positivo e i due beni sono tra loro sostituti",
+        "Il coefficiente è nullo e i due beni sono del tutto indipendenti",
+        "Il coefficiente è negativo e i due beni sono complementari",
+        "Il coefficiente è sempre negativo per qualsiasi coppia di beni"
+      ],
+      "corretta": 2,
+      "spiegazione": "Se il prezzo di B sale e la quantità di A scende, la variazione percentuale di A e quella del prezzo di B hanno segno opposto: il coefficiente è negativo e A e B sono complementari. Per i sostituti il segno sarebbe positivo; se il coefficiente fosse zero i beni sarebbero indipendenti; non è sempre negativo, perché per i sostituti è positivo."
+    },
+    {
+      "id": "u02-q038",
+      "lezione": "u02-l3",
+      "livello": "medio",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "elasticita-della-domanda-al-reddito",
+        "bene-di-lusso"
+      ],
+      "tipo": "multipla",
+      "domanda": "Per un bene la cui spesa cresce più che proporzionalmente al reddito, quale valore assume l'elasticità della domanda al reddito?",
+      "opzioni": [
+        "Un valore pari a zero in ogni caso di consumo",
+        "Un valore negativo, tipico dei beni inferiori e di Giffen",
+        "Un valore compreso tra zero e uno, tipico dei beni di prima necessità",
+        "Un valore superiore a uno, tipico dei beni di lusso"
+      ],
+      "corretta": 3,
+      "spiegazione": "Se la quantità cresce di una percentuale maggiore di quella del reddito, il rapporto tra le due variazioni supera 1: è il caso dei beni di lusso. Un valore negativo indica un bene inferiore; un valore tra 0 e 1 un bene normale di prima necessità; zero significherebbe che il reddito non influisce sul consumo."
+    },
+    {
+      "id": "u02-q039",
+      "lezione": "u02-l3",
+      "livello": "medio",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "elasticita-della-domanda-al-reddito",
+        "bene-inferiore"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "L'elasticità della domanda al reddito è positiva per ogni bene, perché quando il reddito aumenta si consuma di più di ciascun bene.",
+      "vero": false,
+      "spiegazione": "Per i beni inferiori l'elasticità al reddito è negativa: all'aumentare del reddito il consumo diminuisce, perché ci si orienta su beni più ricercati. Il caso estremo è quello dei beni di Giffen. Solo per i beni normali il coefficiente è positivo."
+    },
+    {
+      "id": "u02-q040",
+      "lezione": "u02-l3",
+      "livello": "base",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "curva-di-indifferenza",
+        "utilita"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La curva di indifferenza riunisce i panieri di due beni che danno al consumatore lo stesso livello di utilità, senza cambiarne la soddisfazione complessiva.",
+      "vero": true,
+      "spiegazione": "Ogni punto della curva è un paniere diverso, con quantità diverse dei due beni, ma tutti sono equivalenti per il consumatore: muovendosi lungo la curva l'utilità non varia. Per cambiare livello di utilità bisogna passare a un'altra curva."
+    },
+    {
+      "id": "u02-q041",
+      "lezione": "u02-l3",
+      "livello": "medio",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "isoquanto",
+        "curva-di-indifferenza"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Gli isoquanti raccolgono le combinazioni di beni di consumo che danno al consumatore la stessa utilità e perciò coincidono con le curve di indifferenza.",
+      "vero": false,
+      "spiegazione": "Gli isoquanti riguardano il produttore: uniscono combinazioni di fattori produttivi (input) che danno lo stesso output. Le curve di indifferenza riguardano il consumatore e uniscono panieri con la stessa utilità. Le forme sono simili, ma l'oggetto e il soggetto sono diversi."
+    },
+    {
+      "id": "u02-q042",
+      "lezione": "u02-l3",
+      "livello": "base",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "isoquanto",
+        "curva-di-indifferenza"
+      ],
+      "tipo": "completa",
+      "testo": "L'{{isoquanto}} è l'insieme delle combinazioni di input che consentono all'impresa di ottenere la stessa quantità di prodotto, e corrisponde per il produttore alla curva di indifferenza del consumatore.",
+      "spiegazione": "Il nome richiama il prefisso *iso-*, «uguale», e la quantità di prodotto: tutte le combinazioni di capitale e lavoro su uno stesso isoquanto danno lo stesso output. Più lontano dall'origine si trova l'isoquanto, maggiore è la produzione."
+    },
+    {
+      "id": "u02-q043",
+      "lezione": "u02-l3",
+      "livello": "medio",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "elasticita-della-domanda-al-reddito",
+        "bene-di-lusso",
+        "bene-inferiore",
+        "bene-normale"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi che cos'è l'elasticità della domanda al reddito e come essa permette di distinguere beni normali, inferiori e di lusso.",
+      "traccia": "L'**elasticità della domanda al reddito** misura la reattività della quantità domandata di un bene alla variazione del reddito del consumatore: ε = (Δq/q) ÷ (ΔR/R).\n\nDi norma il consumo cresce con il reddito, cioè con il potere d'acquisto, e il coefficiente è positivo: sono i **beni normali**. Tra essi, per i beni di prima necessità il coefficiente è positivo ma inferiore a 1, cioè la quantità domandata cresce in proporzione meno del reddito; per i **beni di lusso** supera 1 e la quantità domandata cresce in proporzione più del reddito.\n\nPer i **beni inferiori** il coefficiente è negativo: quando il reddito aumenta il consumo diminuisce, perché ci si orienta verso beni più ricercati. I beni di Giffen ne sono un caso estremo. Per esempio, se il reddito sale del 10% e la quantità del 20%, l'elasticità è 2 e il bene è di lusso.\n\nIl confronto con l'elasticità incrociata aiuta a non confondere: quest'ultima misura la reazione della quantità di un bene al prezzo di un altro bene (negativa per i complementari, positiva per i sostituti); l'elasticità al reddito misura la reazione al reddito del consumatore. In entrambi i casi il segno è l'informazione decisiva.",
+      "punti": [
+        {
+          "testo": "È il rapporto tra la variazione percentuale della quantità e quella del reddito",
+          "chiavi": [
+            "percentual",
+            "reddito"
+          ]
+        },
+        {
+          "testo": "Nei beni normali il coefficiente è positivo",
+          "chiavi": [
+            "normal",
+            "positiv"
+          ]
+        },
+        {
+          "testo": "Per i beni di lusso supera 1 e per la prima necessità è inferiore a 1",
+          "chiavi": [
+            "lusso",
+            "1"
+          ]
+        },
+        {
+          "testo": "Nei beni inferiori il coefficiente è negativo",
+          "chiavi": [
+            "inferior",
+            "negativ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u02-q044",
+      "lezione": "u02-l3",
+      "livello": "avanzato",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "curva-di-indifferenza",
+        "isoquanto",
+        "utilita",
+        "funzione-di-produzione"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri che cosa sono la curva di indifferenza e l'isoquanto, mettendo in luce somiglianze e differenze tra consumatore e produttore.",
+      "traccia": "Con due beni l'utilità si rappresenta in tre dimensioni, con una cupola o semicupola; sezionandola con piani orizzontali e proiettando sul piano cartesiano si ottengono le **curve di indifferenza**, che uniscono i panieri con la stessa utilità. Le curve più lontane dall'origine corrispondono a più utilità, scendono da sinistra a destra, sono convesse verso l'origine e non si intersecano.\n\nPer il produttore l'analogo è l'**isoquanto**, che unisce le combinazioni di input (capitale e lavoro) con le quali si ottiene lo stesso output. Ha una forma simile alla curva di indifferenza, ma non misura una soddisfazione bensì una quantità prodotta, determinabile con esattezza; più lontano dall'origine, più output.\n\nLa differenza è nel soggetto (consumatore o impresa), nelle grandezze sugli assi (beni o fattori) e in ciò che resta costante (utilità o produzione).\n\nPer scegliere il paniere, il consumatore preferisce sempre la curva più alta che può raggiungere; per scegliere i fattori, l'impresa cerca, tra le combinazioni sullo stesso isoquanto, quella meno costosa. Il parallelismo sarà ripreso quando si studieranno vincolo di bilancio, isocosto ed equilibrio del consumatore e dell'impresa.",
+      "punti": [
+        {
+          "testo": "La curva di indifferenza unisce panieri con la stessa utilità",
+          "chiavi": [
+            "panieri",
+            "utilità"
+          ]
+        },
+        {
+          "testo": "L'isoquanto unisce combinazioni di input con lo stesso output",
+          "chiavi": [
+            "input",
+            "output"
+          ]
+        },
+        {
+          "testo": "Hanno forma simile con inclinazione negativa e convessità",
+          "chiavi": [
+            "convess",
+            "negativ"
+          ]
+        },
+        {
+          "testo": "Una misura la soddisfazione l'altra una quantità prodotta",
+          "chiavi": [
+            "soddisfazione",
+            "quantità"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u02-q045",
+      "lezione": "u02-l3",
+      "livello": "medio",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "elasticita-incrociata",
+        "elasticita-della-domanda-al-reddito",
+        "bene-inferiore",
+        "bene-di-lusso"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun valore dell'elasticità al tipo di bene o di rapporto tra beni che esso indica secondo la classificazione dei beni.",
+      "coppie": [
+        [
+          "Elasticità incrociata negativa",
+          "Beni complementari"
+        ],
+        [
+          "Elasticità incrociata positiva",
+          "Beni sostituti"
+        ],
+        [
+          "Elasticità al reddito negativa",
+          "Bene inferiore"
+        ],
+        [
+          "Elasticità al reddito maggiore di 1",
+          "Bene di lusso"
+        ],
+        [
+          "Elasticità al reddito tra 0 e 1",
+          "Bene normale di prima necessità"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "I beni, l'equilibrio di mercato e l'elasticità",
+    "figli": [
+      {
+        "testo": "I beni",
+        "figli": [
+          {
+            "testo": "Bene economico",
+            "nota": "disponibile in quantità limitata",
+            "concetto": "bene-economico"
+          },
+          {
+            "testo": "Classificazione per uso",
+            "nota": "consumo, investimento, durata",
+            "figli": [
+              {
+                "testo": "Beni di consumo e di investimento",
+                "nota": "soddisfano subito o servono a produrre",
+                "concetto": "beni-di-consumo-e-di-investimento"
+              },
+              {
+                "testo": "Beni durevoli e non durevoli",
+                "nota": "usati più volte o una volta sola",
+                "concetto": "beni-durevoli-e-non-durevoli"
+              }
+            ]
+          },
+          {
+            "testo": "Rapporto con altri beni",
+            "nota": "si misura con l'elasticità incrociata",
+            "figli": [
+              {
+                "testo": "Beni complementari",
+                "nota": "si consumano insieme",
+                "concetto": "beni-complementari"
+              },
+              {
+                "testo": "Beni sostituti",
+                "nota": "si scambiano tra loro",
+                "concetto": "beni-sostituti"
+              }
+            ]
+          },
+          {
+            "testo": "Rapporto con il reddito",
+            "nota": "si misura con l'elasticità al reddito",
+            "figli": [
+              {
+                "testo": "Bene normale",
+                "nota": "consumo cresce con il reddito",
+                "concetto": "bene-normale",
+                "figli": [
+                  {
+                    "testo": "Bene di lusso",
+                    "nota": "la spesa cresce più del reddito",
+                    "concetto": "bene-di-lusso"
+                  }
+                ]
+              },
+              {
+                "testo": "Bene inferiore",
+                "nota": "consumo cala con il reddito",
+                "concetto": "bene-inferiore",
+                "figli": [
+                  {
+                    "testo": "Bene di Giffen",
+                    "nota": "il consumo cresce con il prezzo",
+                    "concetto": "bene-di-giffen"
+                  }
+                ]
+              },
+              {
+                "testo": "Reddito reale",
+                "nota": "potere d'acquisto",
+                "concetto": "reddito-monetario-e-reddito-reale"
+              }
+            ]
+          },
+          {
+            "testo": "Effetti di una variazione di prezzo",
+            "figli": [
+              {
+                "testo": "Effetto di sostituzione",
+                "nota": "un solo verso",
+                "concetto": "effetto-di-sostituzione"
+              },
+              {
+                "testo": "Effetto di reddito",
+                "nota": "verso non univoco",
+                "concetto": "effetto-di-reddito"
+              },
+              {
+                "testo": "Domanda compensata",
+                "nota": "a parità di reddito",
+                "concetto": "domanda-compensata"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "L'equilibrio di mercato",
+        "figli": [
+          {
+            "testo": "Mercato",
+            "nota": "incontro di domanda e offerta",
+            "concetto": "mercato",
+            "figli": [
+              {
+                "testo": "Curva di domanda",
+                "nota": "decrescente",
+                "concetto": "curva-di-domanda"
+              },
+              {
+                "testo": "Curva di offerta",
+                "nota": "crescente",
+                "concetto": "curva-di-offerta"
+              }
+            ]
+          },
+          {
+            "testo": "Prezzo di equilibrio",
+            "nota": "punto E, quantità qE",
+            "concetto": "prezzo-di-equilibrio"
+          },
+          {
+            "testo": "Spostamento della curva",
+            "nota": "non il prezzo, ma altri fattori",
+            "concetto": "spostamento-della-curva",
+            "figli": [
+              {
+                "testo": "Cause per la domanda",
+                "nota": "reddito, gusti, prezzi di altri beni"
+              },
+              {
+                "testo": "Cause per l'offerta",
+                "nota": "tecnologia, costi, numero di produttori"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Surplus e benessere",
+        "figli": [
+          {
+            "testo": "Surplus del consumatore",
+            "nota": "prezzo di riserva meno prezzo pagato",
+            "concetto": "surplus-del-consumatore",
+            "figli": [
+              {
+                "testo": "Prezzo di riserva",
+                "nota": "il massimo che si è disposti a pagare",
+                "concetto": "prezzo-di-riserva"
+              }
+            ]
+          },
+          {
+            "testo": "Surplus del produttore",
+            "nota": "P meno costo marginale",
+            "concetto": "surplus-del-produttore",
+            "figli": [
+              {
+                "testo": "Costo marginale",
+                "nota": "costo dell'unità in più",
+                "concetto": "costo-marginale"
+              }
+            ]
+          },
+          {
+            "testo": "Surplus totale",
+            "nota": "massimo all'equilibrio",
+            "concetto": "surplus-totale"
+          }
+        ]
+      },
+      {
+        "testo": "Mercati non in equilibrio",
+        "figli": [
+          {
+            "testo": "Eccesso di domanda",
+            "nota": "prezzo sotto l'equilibrio, tende a salire",
+            "concetto": "eccesso-di-domanda",
+            "figli": [
+              {
+                "testo": "Prezzo massimo imposto",
+                "nota": "il calmiere",
+                "concetto": "prezzo-massimo-imposto",
+                "figli": [
+                  {
+                    "testo": "Perdita secca",
+                    "nota": "surplus che va perduto",
+                    "concetto": "perdita-secca"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Eccesso di offerta",
+            "nota": "prezzo sopra l'equilibrio, tende a scendere",
+            "concetto": "eccesso-di-offerta"
+          }
+        ]
+      },
+      {
+        "testo": "Elasticità della domanda al prezzo",
+        "figli": [
+          {
+            "testo": "Elasticità della domanda al prezzo",
+            "nota": "variazione percentuale di q su quella di P",
+            "concetto": "elasticita-della-domanda-al-prezzo",
+            "figli": [
+              {
+                "testo": "Domanda elastica",
+                "nota": "modulo maggiore di 1"
+              },
+              {
+                "testo": "Elasticità unitaria",
+                "nota": "modulo uguale a 1, ricavo massimo"
+              },
+              {
+                "testo": "Domanda rigida",
+                "nota": "modulo minore di 1"
+              },
+              {
+                "testo": "Domanda perfettamente elastica",
+                "nota": "retta orizzontale",
+                "concetto": "domanda-perfettamente-elastica",
+                "figli": [
+                  {
+                    "testo": "Impresa price taker",
+                    "nota": "la vede davanti a sé",
+                    "concetto": "impresa-price-taker"
+                  }
+                ]
+              },
+              {
+                "testo": "Domanda perfettamente rigida",
+                "nota": "retta verticale",
+                "concetto": "domanda-perfettamente-rigida"
+              }
+            ]
+          },
+          {
+            "testo": "Ricavo totale",
+            "nota": "RT = P per q",
+            "concetto": "ricavo-totale",
+            "figli": [
+              {
+                "testo": "Ricavo marginale",
+                "nota": "RMg decrescente, pendenza doppia",
+                "concetto": "ricavo-marginale"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Altre elasticità",
+        "figli": [
+          {
+            "testo": "Elasticità incrociata",
+            "nota": "segno negativo: complementari, positivo: sostituti",
+            "concetto": "elasticita-incrociata"
+          },
+          {
+            "testo": "Elasticità della domanda al reddito",
+            "nota": "classifica i beni",
+            "concetto": "elasticita-della-domanda-al-reddito"
+          }
+        ]
+      },
+      {
+        "testo": "Curve di indifferenza e isoquanti",
+        "figli": [
+          {
+            "testo": "Curva di indifferenza",
+            "nota": "panieri con la stessa utilità",
+            "concetto": "curva-di-indifferenza",
+            "figli": [
+              {
+                "testo": "Paniere di beni",
+                "nota": "combinazione di quantità",
+                "concetto": "paniere-di-beni"
+              },
+              {
+                "testo": "Utilità",
+                "nota": "livello costante sulla curva",
+                "concetto": "utilita"
+              },
+              {
+                "testo": "Punto di sazietà",
+                "nota": "oltre, l'utilità cala",
+                "concetto": "punto-di-sazieta"
+              },
+              {
+                "testo": "Saggio marginale di sostituzione",
+                "nota": "pendenza della curva",
+                "concetto": "saggio-marginale-di-sostituzione"
+              }
+            ]
+          },
+          {
+            "testo": "Isoquanto",
+            "nota": "combinazioni di input con lo stesso output",
+            "concetto": "isoquanto"
+          }
+        ]
+      }
+    ]
+  }
+}

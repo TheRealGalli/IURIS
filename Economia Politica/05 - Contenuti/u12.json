@@ -1,0 +1,2327 @@
+{
+  "id": "u12",
+  "ordine": 12,
+  "titolo": "Asimmetrie informative, esternalità e beni pubblici",
+  "capitolo": "cap. 18–20 (§§ 115–126)",
+  "pagine": [
+    86,
+    92
+  ],
+  "abstract": "L'unità mostra tre casi in cui il mercato concorrenziale non basta: quando una parte sa più dell'altra (selezione avversa e azzardo morale, con il mercato dei bidoni di Akerlof), quando le scelte producono costi o benefici per terzi (esternalità, imposta correttiva, teorema di Coase) e quando il bene non si può far pagare né dividere (beni pubblici, free riding, condizione di Samuelson).",
+  "note": "Il caso del mercato dei bidoni usa numeri semplici e di fantasia, utili solo per capire il meccanismo: all'esame conta il ragionamento, non le cifre.",
+  "noteRedazione": [
+    "Fonte unica: appunti dalle lezioni di economia politica (2021), pp. 86-92 del testo IURIS (= pp. 86-92 di fonte.txt, pp. 92-98 del PDF). Grafici descritti dal PDF: esternalità negativa (offerta SS = costo marginale privato, SS' = costo marginale privato più esternalità, DD domanda, qS minore di qE), esternalità positiva (DD e DD' più alta, qE minore di qS), domanda di bene pubblico come somma verticale (A 0,50 più B 0,60 = 1,10 alla prima unità).",
+    "p. 87: il mercato dei bidoni è l'articolo di George Akerlof del 1970 (The Market for «Lemons»); la fonte esprime i prezzi in dollari e in euro in modo incoerente, qui si usano euro (valori di fantasia: 1.000 e 2.000 venditori, 1.200 e 2.400 acquirenti, media 1.800).",
+    "p. 88: la fonte pone l'imposta correttiva «pari all'esternalità marginale nel punto di equilibrio»; la regola corretta è l'esternalità marginale alla quantità socialmente ottima, che con esternalità costante coincide. Nel grafico l'area verde è il gettito, l'area blu la perdita secca dell'imposta e il triangolo rosso la perdita sociale della produzione eccessiva: descrizione resa a parole.",
+    "p. 90: Coase 1960 (The Problem of Social Cost) e Samuelson 1954 (The Pure Theory of Public Expenditure) sono date di manuale, non presenti nella fonte. p. 91: la fonte parla di «tasso marginale di trasformazione» e di «saggi marginali»; qui si usa «saggio marginale di trasformazione» come nel resto del corso.",
+    "p. 92: la pagina è quasi solo un grafico: la domanda di bene pubblico è la somma verticale delle curve individuali; i numeri 0,50 e 0,60 del grafico sono unità monetarie illustrative (nel PDF in dollari).",
+    "Verifica (dicembre 2026): controllate pp. 86-92 contro la fonte e i grafici del PDF, tutte le domande, voci e relazioni; corretti il riferimento al colore di un'area del grafico (u12-l2), la definizione giuridica dei beni pubblici (artt. 822 ss. c.c.) e un rimando «viste» in u12-q030. Date Akerlof 1970, Coase 1960, Samuelson 1954 confermate."
+  ],
+  "lezioni": [
+    {
+      "id": "u12-l1",
+      "titolo": "Le asimmetrie informative",
+      "pagine": [
+        86,
+        87
+      ],
+      "minuti": 39,
+      "sintesi": "### Quando una parte sa più dell'altra\nIl modello di mercato concorrenziale che si studia nelle prime unità funziona bene se compratori e venditori conoscono quello che comprano e vendono: i prezzi riassumono le informazioni e ognuno sceglie in modo razionale. Ma spesso le cose non stanno così. Si ha un'[[asimmetria-informativa|asimmetria informativa]] quando le due parti di uno scambio o di un contratto non sanno le stesse cose: il venditore conosce la qualità del prodotto che offre, il lavoratore sa quanto è davvero capace, l'assicurato sa quanto è prudente, mentre la controparte può solo supporlo.\nIn teoria basterebbe che chi sa dichiarasse la verità e il problema scomparirebbe. Il guaio è che chi sa ha spesso un interesse strategico a tacere o a presentare le cose in modo favorevole a sé, e allora molti scambi che gioverebbero a entrambi non vengono conclusi. Per questo l'asimmetria è un caso tipico di [[fallimenti-del-mercato|fallimento del mercato]]: il sistema dei prezzi non basta a portare alle scelte migliori. La perdita di efficienza che ne deriva non è sempre uguale: dipende da come sono organizzati i mercati e da quali strumenti le parti hanno per far emergere le informazioni.\n### Informazione asimmetrica, incerta, incompleta\nPer capire a che cosa ci si riferisca bisogna distinguere tre aspetti, che nel linguaggio comune si confondono. L'informazione è asimmetrica quando una parte ne sa più dell'altra. È incerta quando la probabilità di un evento è affidata a una valutazione che può essere oggettiva, cioè statistica, oppure soggettiva. È incompleta quando nessuno dispone di tutti i dati. Quest'ultimo caso, da solo, non crea guai: se l'informazione manca a tutti allo stesso modo resta simmetrica, e i prezzi continuano ad assegnare le risorse in modo ordinato. Il problema nasce solo quando una delle due parti sa di più dell'altra e può approfittarne.\n| Tipo di informazione | Che cosa significa | Crea fallimento del mercato? |\n|---|---|---|\n| Asimmetrica | Una parte sa più dell'altra | Sì, se la parte informata può approfittarne |\n| Incerta | La probabilità dell'evento è oggettiva o soggettiva | Non di per sé |\n| Incompleta per tutti | Nessuno ha tutti i dati | No, resta simmetrica |\n### Il vantaggio informativo e il modello principale-agente\nIl vantaggio informativo si può sfruttare in due momenti: prima della firma, e allora si parla di opportunismo precontrattuale, oppure dopo, e allora di opportunismo postcontrattuale. Il quadro per studiare il secondo caso è il [[modello-principale-agente|modello principale-agente]]. Un soggetto, il principale, affida a un altro, l'agente, lo svolgimento di un'attività, ma non può osservare tutto ciò che l'agente fa. Poiché ciascuno persegue il proprio interesse e non quello altrui, il principale non può essere sicuro che l'agente non aggiri gli accordi. Il rimedio tipico è scrivere nel contratto clausole che avvicinino l'interesse dell'agente a quello del principale, come premi legati al risultato o controlli periodici.\n### Segnalare e selezionare\nPer superare l'asimmetria si può agire in due modi, entrambi inclusi nel [[signaling-e-screening|signaling e screening]]. Con il *signaling* (segnalazione) è la parte meglio informata che comunica ciò che sa: il lavoratore che vuole dimostrare le sue capacità presenta un titolo di studio, che per il datore di lavoro è un segnale. Con lo *[[signaling-e-screening|screening]]* (selezione) è la parte meno informata che costruisce una situazione in cui l'altra si rivela da sé. Il datore di lavoro può per esempio offrire due contratti, uno con paga fissa e uno con paga più alta ma con orari o mansioni più gravosi: chi è più capace sceglierà il secondo, e con la scelta si fa conoscere.\n### Informazione nascosta e azioni nascoste\nLe asimmetrie si dividono in due grandi famiglie. La prima riguarda l'*[[selezione-avversa|hidden knowledge]]*, l'informazione nascosta che una parte possiede prima del contratto. Il suo risultato tipico è la [[selezione-avversa|selezione avversa]] (*adverse selection*): sul mercato restano soltanto i tipi peggiori, per esempio i lavoratori meno preparati o i prodotti di qualità scadente, perché sono gli unici che possono sostenere le condizioni offerte. Nei casi più gravi il mercato si dissolve del tutto: chi sa che vi circolano solo prodotti scadenti non ha più motivo di comprare. È il primo modo in cui l'asimmetria manda in crisi il mercato e si colloca nella fase precontrattuale.\nLa seconda famiglia riguarda le *[[azzardo-morale|hidden actions]]*, le azioni nascoste, che compaiono dopo la firma. Qui il risultato è l'[[azzardo-morale|azzardo morale]] (*moral hazard*): una parte usa in modo opportunistico le informazioni private di cui dispone per scaricare il rischio sull'altra. L'esempio da manuale è l'assicurato che, sentendosi coperto, trascura le precauzioni e così aumenta il rischio che l'assicuratore finirà per sostenere.\n| | Selezione avversa | Azzardo morale |\n|---|---|---|\n| Asimmetria | Informazione nascosta | Azioni nascoste |\n| Momento | Prima del contratto | Dopo il contratto |\n| Che cosa succede | Restano i tipi peggiori | Il rischio viene scaricato sulla parte meno informata |\n| Esempio | Auto di bassa qualità | Assicurato che non si cautela |\n### Il mercato dei bidoni\nL'esempio più celebre di [[selezione-avversa|selezione avversa]] è il [[mercato-dei-bidoni|mercato dei bidoni]] (*[[mercato-dei-bidoni|market for lemons]]*), proposto da [[george-akerlof|George Akerlof]] nell'articolo del 1970 *The Market for «Lemons»*. [[george-akerlof|Akerlof]] descrive il mercato delle auto usate: le auto di qualità scadente sono i *lemons* (bidoni), quelle buone i *plums* (letteralmente susine, cioè usato garantito). Si supponga che sul mercato ci siano 100 auto, 50 bidoni e 50 perle, e che i venditori vogliano almeno 1.000 euro per un bidone e 2.000 per una perla. Gli acquirenti hanno un [[prezzo-di-riserva|prezzo di riserva]], cioè il massimo che accetterebbero di pagare, di 1.200 euro per un bidone e di 2.400 per una perla. Se la qualità fosse visibile, i due prodotti avrebbero due mercati separati e nessun problema.\nMa l'auto non rivela se è buona o cattiva, e solo il venditore lo sa. Sapendo che metà delle auto è buona e metà no, la scelta ragionevole per il compratore è la media ponderata dei suoi prezzi di riserva: 0,5 × 1.200 + 0,5 × 2.400 = 1.800 euro. Questo prezzo medio si forma sempre quando mancano segnali e selezione. Ma 1.800 è sotto i 2.000 che i proprietari di perle vogliono e sopra i 1.000 dei proprietari di bidoni: i primi si ritirano, restano solo bidoni. Un compratore che lo intuisce capisce che con 1.800 euro comprerebbe al massimo un bidone, che per lui vale 1.200, e rinuncia a comprare. Il mercato rischia di sparire. Le soluzioni sono il signaling, come la garanzia del venditore, e lo [[signaling-e-screening|screening]], come la perizia del compratore.\nLo stesso meccanismo si può osservare nel cosiddetto mercato politico. Gli elettori, che non riescono a distinguere i politici bravi da quelli mediocri, ragionano sulla media e vogliono retribuzioni più basse; così i politici migliori, che avrebbero alternative più convenienti, rinunciano a candidarsi e resta chi vale meno.",
+      "puntiChiave": [
+        "Asimmetria informativa: una parte sa più dell'altra; è un fallimento del mercato perché i prezzi non bastano a coordinare lo scambio.",
+        "Se l'informazione manca a tutti allo stesso modo resta simmetrica e non disturba l'allocazione delle risorse.",
+        "Opportunismo precontrattuale e postcontrattuale: il vantaggio informativo si sfrutta prima o dopo la firma del contratto.",
+        "Modello principale-agente: il principale non osserva l'agente; il rimedio è la clausola contrattuale che allinea gli interessi.",
+        "Signaling: la parte informata segnala (titolo di studio). Screening: la parte meno informata induce a rivelarsi (contratti alternativi).",
+        "Selezione avversa (informazione nascosta, prima del contratto) e azzardo morale (azioni nascoste, dopo il contratto).",
+        "Mercato dei bidoni di Akerlof (1970): il prezzo medio scaccia le auto buone e restano solo le cattive.",
+        "Numeri dell'esempio: 1.000 e 2.000 per i venditori, 1.200 e 2.400 per i compratori, media 1.800."
+      ],
+      "memoria": [
+        {
+          "voce": "Akerlof",
+          "dettaglio": "articolo del 1970, il mercato dei bidoni"
+        },
+        {
+          "voce": "Prezzo medio",
+          "dettaglio": "0,5 × 1.200 + 0,5 × 2.400 = 1.800 euro"
+        },
+        {
+          "voce": "Selezione avversa",
+          "dettaglio": "informazione nascosta, prima del contratto"
+        },
+        {
+          "voce": "Azzardo morale",
+          "dettaglio": "azioni nascoste, dopo il contratto"
+        },
+        {
+          "voce": "Signaling e screening",
+          "dettaglio": "segnala chi sa, seleziona chi non sa"
+        }
+      ],
+      "concetti": [
+        "asimmetria-informativa",
+        "modello-principale-agente",
+        "signaling-e-screening",
+        "selezione-avversa",
+        "azzardo-morale",
+        "mercato-dei-bidoni",
+        "george-akerlof",
+        "fallimenti-del-mercato",
+        "prezzo-di-riserva"
+      ]
+    },
+    {
+      "id": "u12-l2",
+      "titolo": "Le esternalità e il teorema di Coase",
+      "pagine": [
+        88,
+        90
+      ],
+      "minuti": 40,
+      "sintesi": "### Costi e benefici che ricadono su altri\nNel modello di [[concorrenza-perfetta|concorrenza perfetta]] si presume che chi decide sopporti tutte le conseguenze delle sue scelte: il prezzo che paga riflette quanto costa produrre e quanto vale consumare. Un'[[esternalita|esternalità]] è un caso in cui questo non avviene: la scelta di un soggetto produce vantaggi o danni che ricadono sulla collettività o su terzi, senza che chi decide li paghi né li incassi. Anche le [[esternalita|esternalità]] sono dunque un [[fallimenti-del-mercato|fallimento del mercato]]: i prezzi non si eguagliano ai costi e ai benefici reali perché non portano con sé tutte le informazioni necessarie, e i costi o i benefici marginali considerati dal mercato sono incompleti.\nSi distinguono due tipi. Le [[esternalita-negativa|esternalità negative]] sono i danni che una scelta provoca agli altri: l'inquinamento, il fumo passivo, i rumori molesti. Le [[esternalita-positiva|esternalità positive]] sono i vantaggi che una scelta procura agli altri: un vaccino protegge anche chi non l'ha fatto, l'istruzione e la ricerca arricchiscono tutta la collettività, l'arte e la cultura migliorano la vita di tutti.\n### L'esternalità negativa nel grafico\nCon un'[[esternalita-negativa|esternalità negativa]] il [[costo-marginale-sociale|costo marginale sociale]] è maggiore del [[costo-marginale|costo marginale]] privato. Il [[costo-marginale|costo marginale]] privato è quello che sostiene chi produce; il [[costo-marginale-sociale|costo marginale sociale]] lo comprende e vi aggiunge il costo dell'[[esternalita|esternalità]], perché racchiude tutto ciò che la collettività sopporta per ogni unità in più.\nIl grafico ha il prezzo sull'asse verticale e la quantità su quello orizzontale. La [[curva-di-domanda|curva di domanda]] DD scende; la [[curva-di-offerta|curva di offerta]] SS, che coincide con il costo marginale privato, sale. Si disegna poi una linea orizzontale: è l'[[esternalita|esternalità]] marginale, supposta costante per semplicità (potrebbe anche variare). Sommandola al costo marginale privato si ottiene una nuova curva SS', più alta e parallela alla prima, che rappresenta il costo marginale sociale. Il mercato libero sceglie la quantità qE, dove DD incontra SS; la quantità socialmente migliore qS, dove DD incontra SS', è più bassa e comporta un prezzo più alto. Tra qS e qE ogni unità prodotta costa alla società più di quanto valga per chi la compra, e la somma di queste differenze è la perdita di benessere causata dall'esternalità, che nel grafico è un triangolo.\n### Imposta correttiva e regolamentazione\nCome portare il mercato dalla quantità qE a quella qS? Un primo strumento è l'[[imposta-pigouviana|imposta pigouviana]] (o correttiva), dal nome dell'economista Arthur Pigou: un tributo pari all'[[esternalita|esternalità]] marginale. Se è calcolata bene, fa salire il prezzo pagato dal compratore e riduce da sola le quantità; lo Stato incassa il gettito, che nel grafico è un rettangolo. L'imposta ha però anch'essa un costo: provoca una [[perdita-secca|perdita secca]], un triangolo che riduce il [[surplus-totale|surplus sociale]]. Si ritiene tollerabile perché è più piccola della perdita che l'[[esternalita|esternalità]] provocava da sola.\nQuando l'imposta non è facile da applicare, per esempio perché l'esternalità è difficile da misurare, si può ricorrere alla regolamentazione: si impone per legge un limite, come il peso massimo di plastica consentito in un imballaggio, che ha lo stesso scopo di ridurre le quantità.\n### L'esternalità positiva e l'incentivo\nCon un'[[esternalita-positiva|esternalità positiva]] il [[beneficio-marginale|beneficio marginale]] sociale supera quello privato: comprende il beneficio di chi consuma più quello che ricade sugli altri. Nel grafico la domanda DD misura il beneficio privato, mentre una curva DD' più alta misura il beneficio sociale; l'offerta è crescente. Il mercato lascia la quantità qE, quella in cui si incontrano DD e offerta, che è troppo bassa; la quantità socialmente migliore qS, dove l'offerta incontra DD', è maggiore e con prezzo più alto. La distanza verticale tra le due domande misura il beneficio dell'[[esternalita|esternalità]].\nPer portare le quantità al livello giusto si **internalizza** l'[[esternalita|esternalità]], di norma con un sussidio o un incentivo: le borse di studio premiano l'istruzione, che giova a tutti. Il sussidio [[spostamento-della-curva|sposta verso destra]] la [[curva-di-domanda|curva di domanda]], cioè quella del [[beneficio-marginale|beneficio marginale]], e si arriva a un nuovo equilibrio con prezzo e quantità più alti.\n| | Esternalità negativa | Esternalità positiva |\n|---|---|---|\n| Effetto sugli altri | Costo (danno) | Beneficio (vantaggio) |\n| Confronto tra grandezze | Costo sociale maggiore di quello privato | Beneficio sociale maggiore di quello privato |\n| Il mercato produce | Troppo | Troppo poco |\n| Rimedio tipico | Imposta correttiva o regolamentazione | Sussidio o incentivo |\n### Il teorema di Coase\nGli strumenti visti finora sono interventi dello Stato. L'economista [[ronald-coase|Ronald Coase]] propose una strada diversa, nell'articolo del 1960 sul problema del costo sociale. Per il [[teorema-di-coase|teorema di Coase]] tutte le [[esternalita|esternalità]], positive e negative, possono rientrare nel mercato se i diritti di proprietà sono definiti in modo adeguato. Per [[ronald-coase|Coase]] le [[esternalita|esternalità]] nascono perché nessuno è titolare di un diritto: l'aria e l'acqua pulite non appartengono a nessuno, quindi nessuno può chiedere un compenso a chi le inquina. Se quel diritto esistesse, chi subisce il danno riceverebbe un indennizzo pari al suo costo, e lo scambio dei diritti farebbe emergere il prezzo giusto e quindi l'efficienza.\nSi pensi all'inquinamento di un fiume. Se la proprietà del fiume è dell'azienda che inquina, è l'azienda a sopportare il danno e quindi a farsene carico. Se invece il fiume appartiene all'ente locale, l'impresa deve pagare un indennizzo per poterlo inquinare. Il punto, dice Coase, non è a chi si assegna il diritto, ma che lo si assegni.\nIl teorema ha limiti pratici. Definire i diritti non sempre è possibile: l'aria che respiriamo non si può dividere in proprietà. E negoziare un accordo di compensazione ha un costo, i [[costi-di-transazione|costi di transazione]]: cercare le informazioni, trattare, scrivere e far rispettare l'accordo. Se sono alti, l'accordo non si fa e l'esternalità resta.",
+      "puntiChiave": [
+        "Esternalità: costi o benefici di una scelta che ricadono su altri e non su chi decide; fallimento del mercato.",
+        "Esternalità negativa: il costo marginale sociale supera quello privato; il mercato produce troppo.",
+        "Esternalità positiva: il beneficio marginale sociale supera quello privato; il mercato produce troppo poco.",
+        "Imposta pigouviana: tributo pari all'esternalità marginale; riduce le quantità e dà gettito allo Stato, con una perdita secca tollerabile.",
+        "Regolamentazione: limiti diretti quando l'imposta è difficile da applicare, come il peso massimo della plastica negli imballaggi.",
+        "Sussidio e incentivo per le esternalità positive: la domanda si sposta a destra, prezzo e quantità salgono.",
+        "Teorema di Coase (1960): con diritti di proprietà ben definiti le esternalità rientrano nel mercato; conta che il diritto sia assegnato, non a chi.",
+        "Limiti del teorema: diritti difficili da definire (l'aria) e costi di transazione alti per accordarsi."
+      ],
+      "memoria": [
+        {
+          "voce": "Coase",
+          "dettaglio": "1960, diritti di proprietà"
+        },
+        {
+          "voce": "Imposta pigouviana",
+          "dettaglio": "pari all'esternalità marginale"
+        },
+        {
+          "voce": "Esternalità negativa",
+          "dettaglio": "costo sociale maggiore di quello privato"
+        },
+        {
+          "voce": "Esternalità positiva",
+          "dettaglio": "beneficio sociale maggiore di quello privato"
+        },
+        {
+          "voce": "Limiti di Coase",
+          "dettaglio": "diritti da definire, costi di transazione"
+        }
+      ],
+      "concetti": [
+        "esternalita",
+        "esternalita-negativa",
+        "esternalita-positiva",
+        "costo-marginale-sociale",
+        "imposta-pigouviana",
+        "teorema-di-coase",
+        "ronald-coase",
+        "costi-di-transazione",
+        "beneficio-marginale",
+        "costo-marginale",
+        "perdita-secca",
+        "curva-di-domanda",
+        "curva-di-offerta",
+        "fallimenti-del-mercato",
+        "spostamento-della-curva",
+        "surplus-totale"
+      ]
+    },
+    {
+      "id": "u12-l3",
+      "titolo": "I beni pubblici",
+      "pagine": [
+        91,
+        92
+      ],
+      "minuti": 26,
+      "sintesi": "### Escludibilità e rivalità\nPer capire perché alcuni beni non si possono lasciare al mercato bisogna osservarne due caratteristiche. L'[[escludibilita|escludibilità]] è la possibilità di tenere fuori dal consumo chi non ha pagato: il biglietto del cinema la garantisce, perché senza biglietto non si entra. La [[rivalita-nel-consumo|rivalità nel consumo]] c'è quando un bene, una volta consumato da una persona, non può più essere consumato da un'altra: un pasto mangiato da me non lo mangia nessun altro.\nUn [[bene-pubblico-puro|bene pubblico puro]] è un bene che non è né [[escludibilita|escludibile]] né rivale. Non è escludibile perché, una volta prodotto, è difficile o impossibile impedirne il godimento a chi non ha pagato, come con l'illuminazione stradale. Non è rivale perché il consumo di una persona non impedisce agli altri di consumarlo nello stesso tempo, come avviene con la musica o con la pittura: che io ascolti una canzone non toglie nulla a chi la ascolta insieme a me. Questa definizione economica non coincide con quella giuridica dei beni pubblici, che sono i beni demaniali e patrimoniali dello Stato e degli altri enti pubblici (artt. 822 ss. c.c.), studiati in Diritto privato e in Diritto amministrativo.\n| | Rivale | Non rivale |\n|---|---|---|\n| **Escludibile** | Bene privato (un pasto) | Bene a pagamento a uso collettivo (un cinema) |\n| **Non escludibile** | Bene a uso comune (un pascolo libero) | Bene pubblico puro (illuminazione stradale) |\n### Perché il mercato non produce beni pubblici\nSe i beni pubblici fossero lasciati ai privati, il mercato non arriverebbe nemmeno a un'allocazione inefficiente: semplicemente il bene non verrebbe prodotto. La ragione è il [[free-riding|free riding]], cioè il comportamento di chi viaggia a sbafo: se nessuno può essere escluso e il consumo non è rivale, ciascuno si aspetta che a pagare siano gli altri, per goderne poi gratuitamente. Se tutti ragionano così, nessuno paga.\nIn linguaggio da [[teoria-dei-giochi|teoria dei giochi]], non pagare è la [[strategia-dominante|strategia dominante]] di ogni individuo: qualunque cosa facciano gli altri, a ciascuno conviene non contribuire. Ma il risultato che ne segue è sub-ottimale per tutti. La situazione migliore, il [[first-best-e-second-best|first best]], sarebbe che tutti contribuissero in modo da produrre un bene i cui benefici sociali superano i costi. Per questo i beni pubblici sono normalmente forniti dallo Stato e finanziati con le imposte, che obbligano tutti a pagare.\n### La condizione di Samuelson\nLa [[condizione-di-samuelson|condizione di Samuelson]], dal nome di [[paul-samuelson|Paul Samuelson]], che la formulò negli anni Cinquanta del XX secolo d.C. (articolo del 1954), dice quanta quantità di [[bene-pubblico-puro|bene pubblico]] sia efficiente. In un bene privato ciascuno sceglie la propria quantità; in un [[bene-pubblico-puro|bene pubblico puro]] la quantità è la stessa per tutti: se si produce un servizio di sicurezza, tutti i cittadini ricevono lo stesso servizio. Perciò la condizione di efficienza non guarda il beneficio di un singolo, ma quello sociale: la somma dei [[saggio-marginale-di-sostituzione|saggi marginali di sostituzione]] di tutti gli individui tra beni privati e bene pubblico deve eguagliare il [[saggio-marginale-di-trasformazione|saggio marginale di trasformazione]], cioè il [[costo-marginale|costo marginale]] di fornitura del bene pubblico in termini di beni privati cui si rinuncia.\nDalla condizione discende una differenza essenziale nella costruzione della domanda. Per un bene privato la [[curva-di-domanda|curva di domanda]] di mercato si ottiene sommando, a ogni prezzo, le quantità richieste dai singoli consumatori. Per un bene pubblico puro le quantità non si sommano, perché sono uguali per tutti; ciò che cambia da persona a persona è il [[beneficio-marginale|beneficio marginale]], e la domanda di mercato, che esprime il beneficio sociale, si ottiene sommando verticalmente i benefici dei singoli.\n### Un esempio numerico\nSi immaginino due consumatori, A e B, con curve di domanda decrescenti. Con una sola unità di [[bene-pubblico-puro|bene pubblico]], A le attribuisce un valore di 0,50 euro e B di 0,60 euro: il beneficio sociale è 0,50 + 0,60 = 1,10 euro. Se produrre quell'unità costa 1,00 euro, è efficiente produrla, perché il beneficio sociale supera il costo, anche se né A né B, da soli, la pagherebbero a quel prezzo. Il grafico, con le due curve e la curva di mercato più alta di entrambe, mostra proprio questo: la domanda di mercato sta sopra ogni curva individuale perché ne è la somma verticale.",
+      "puntiChiave": [
+        "Escludibilità: si può impedire il consumo a chi non paga. Rivalità: il consumo di uno impedisce quello di un altro.",
+        "Bene pubblico puro: né escludibile né rivale (illuminazione stradale, musica, pittura).",
+        "Il mercato non produce beni pubblici a causa del free riding: ciascuno attende che paghino gli altri.",
+        "Non pagare è la strategia dominante di ogni individuo, ma il risultato è sub-ottimale per tutti.",
+        "Il bene pubblico è normalmente fornito dallo Stato e finanziato con le imposte.",
+        "Condizione di Samuelson: la somma dei saggi marginali di sostituzione eguaglia il saggio marginale di trasformazione.",
+        "Domanda di bene pubblico: somma verticale dei benefici marginali, non somma orizzontale delle quantità.",
+        "Esempio: 0,50 euro di A più 0,60 euro di B fanno un beneficio sociale di 1,10 euro per la prima unità."
+      ],
+      "memoria": [
+        {
+          "voce": "Bene pubblico puro",
+          "dettaglio": "non escludibile e non rivale"
+        },
+        {
+          "voce": "Free riding",
+          "dettaglio": "viaggiare a sbafo, il mercato non nasce"
+        },
+        {
+          "voce": "Samuelson",
+          "dettaglio": "la somma dei saggi marginali eguaglia il costo marginale"
+        },
+        {
+          "voce": "Domanda pubblica",
+          "dettaglio": "somma verticale dei benefici"
+        },
+        {
+          "voce": "Esempio",
+          "dettaglio": "0,50 + 0,60 = 1,10 euro"
+        }
+      ],
+      "concetti": [
+        "bene-pubblico-puro",
+        "escludibilita",
+        "rivalita-nel-consumo",
+        "free-riding",
+        "condizione-di-samuelson",
+        "paul-samuelson",
+        "saggio-marginale-di-sostituzione",
+        "saggio-marginale-di-trasformazione",
+        "strategia-dominante",
+        "beneficio-marginale",
+        "first-best-e-second-best",
+        "fallimenti-del-mercato",
+        "curva-di-domanda"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "asimmetria-informativa",
+      "nome": "Asimmetria informativa",
+      "tipo": "concetto",
+      "alias": [
+        "informazione asimmetrica",
+        "asimmetrie informative"
+      ],
+      "breve": "Situazione in cui una parte di uno scambio o di un contratto sa più dell'altra e può approfittarne.",
+      "definizione": "Condizione in cui le due parti di un contratto o di uno scambio non dispongono delle stesse informazioni: una conosce la qualità del bene, il proprio comportamento o le proprie capacità, l'altra no. L'asimmetria è un **fallimento del mercato** perché il sistema dei prezzi, da solo, non porta a scambi vantaggiosi per entrambe. Si distingue dall'informazione incerta (la probabilità di un evento è oggettiva o soggettiva) e da quella incompleta, che resta simmetrica quando manca a tutti. Può essere sfruttata prima del contratto (opportunismo precontrattuale: selezione avversa) o dopo (opportunismo postcontrattuale: azzardo morale) e si cura con segnali, selezione e clausole.",
+      "pagine": [
+        86,
+        86
+      ]
+    },
+    {
+      "id": "modello-principale-agente",
+      "nome": "Modello principale-agente",
+      "tipo": "concetto",
+      "alias": [
+        "principale e agente",
+        "rapporto di agenzia"
+      ],
+      "breve": "Schema che studia il rapporto tra chi affida un'attività (principale) e chi la svolge (agente), senza poterlo controllare del tutto.",
+      "definizione": "Schema teorico con cui si analizza l'asimmetria informativa dopo la firma del contratto: il principale affida all'agente lo svolgimento di un'attività, ma non osserva tutto ciò che questi fa, e ciascuno persegue il proprio tornaconto. Si pone allora il problema di come garantire che l'agente non aggiri gli accordi. La soluzione consiste nell'inserire clausole contrattuali, come premi legati al risultato o controlli, che avvicinino l'interesse dell'agente a quello del principale. È il quadro in cui si inserisce l'azzardo morale; non va confuso con la selezione avversa, che riguarda informazioni nascoste prima del contratto.",
+      "pagine": [
+        86,
+        86
+      ]
+    },
+    {
+      "id": "signaling-e-screening",
+      "nome": "Signaling e screening",
+      "tipo": "concetto",
+      "alias": [
+        "signaling",
+        "screening",
+        "segnalazione e selezione"
+      ],
+      "breve": "Due rimedi all'asimmetria informativa: la parte informata si rivela (signaling), la meno informata induce a rivelarsi (screening).",
+      "definizione": "Coppia di strumenti con cui si supera un'asimmetria informativa. Nel *signaling* (segnalazione) la parte che gode del vantaggio informativo comunica ciò che sa alla controparte, per esempio il lavoratore che presenta un titolo di studio per ottenere una certa retribuzione. Nello *screening* (selezione) è la parte meno informata a indurre l'altra a rivelarsi, costruendo contratti che fanno emergere le sue caratteristiche: per esempio una paga più alta per orari o mansioni gravosi, che solo il lavoratore più capace sceglie. Entrambi servono a evitare la selezione avversa e la scomparsa del mercato.",
+      "pagine": [
+        86,
+        86
+      ]
+    },
+    {
+      "id": "selezione-avversa",
+      "nome": "Selezione avversa",
+      "tipo": "concetto",
+      "alias": [
+        "adverse selection",
+        "informazione nascosta",
+        "hidden knowledge"
+      ],
+      "breve": "Asimmetria prima del contratto per cui sul mercato restano solo i tipi peggiori, o il mercato scompare.",
+      "definizione": "Conseguenza dell'informazione nascosta (*hidden knowledge*) prima della firma del contratto: una parte conosce la qualità del bene o le proprie caratteristiche, l'altra no, e per cautela tutti trattano alla stessa condizione media. Il risultato è che restano sul mercato solo i tipi peggiori, come i lavoratori poco preparati o i prodotti di bassa qualità, perché gli unici disposti a reggere quel prezzo; nei casi estremi il mercato scompare. È la prima forma di fallimento del mercato da asimmetria. Si distingue dall'azzardo morale, che nasce dopo il contratto da azioni nascoste. L'esempio classico è il mercato dei bidoni.",
+      "pagine": [
+        86,
+        87
+      ]
+    },
+    {
+      "id": "azzardo-morale",
+      "nome": "Azzardo morale",
+      "tipo": "concetto",
+      "alias": [
+        "moral hazard",
+        "azioni nascoste",
+        "hidden actions"
+      ],
+      "breve": "Uso opportunistico, dopo il contratto, di informazioni private per scaricare il rischio sulla parte meno informata.",
+      "definizione": "Comportamento opportunistico che si verifica dopo la firma di un contratto: una parte sfrutta le informazioni private o le azioni che l'altra non può osservare per trasferirle il rischio di un evento. Il caso tipico è l'assicurato che, sentendosi coperto, riduce le precauzioni e fa aumentare il rischio a carico dell'assicuratore. Nasce dalle azioni nascoste (*hidden actions*) e si affronta con clausole contrattuali e controlli, come franchigie e premi legati al comportamento. Si distingue dalla selezione avversa, che riguarda informazioni nascoste già prima del contratto e non azioni compiute dopo.",
+      "pagine": [
+        87,
+        87
+      ]
+    },
+    {
+      "id": "mercato-dei-bidoni",
+      "nome": "Mercato dei bidoni (market for lemons)",
+      "tipo": "concetto",
+      "alias": [
+        "mercato dei limoni",
+        "market for lemons",
+        "lemons"
+      ],
+      "breve": "Esempio di Akerlof (1970) di selezione avversa nelle auto usate: il prezzo medio scaccia le auto buone.",
+      "definizione": "Modello di selezione avversa proposto da George Akerlof nel 1970 per il mercato delle auto usate, divise in bidoni (*lemons*, auto cattive) e perle (*plums*, usato buono). Poiché il compratore non distingue la qualità e offre un prezzo medio tra i suoi prezzi di riserva, i proprietari delle auto buone, che vogliono di più, si ritirano e sul mercato restano solo bidoni; un compratore che lo sa può rinunciare a comprare e il mercato scompare. Con 50 bidoni e 50 perle, riserve 1.200 e 2.400 euro, il prezzo medio è 1.800. Si evita con garanzie (signaling) e perizie (screening).",
+      "pagine": [
+        87,
+        87
+      ]
+    },
+    {
+      "id": "george-akerlof",
+      "nome": "George Akerlof",
+      "tipo": "persona",
+      "alias": [
+        "Akerlof"
+      ],
+      "breve": "Economista statunitense, autore dell'articolo del 1970 sul mercato dei bidoni che fondò lo studio della selezione avversa.",
+      "definizione": "Economista statunitense, autore nel 1970 dell'articolo *The Market for «Lemons»*, nel quale mostra con l'esempio delle auto usate come l'asimmetria informativa possa far scomparire un mercato. Il suo lavoro ha posto le basi dello studio della selezione avversa e ha avviato la teoria delle asimmetrie informative, oggi applicata ad assicurazioni, credito e mercato del lavoro. Il suo modello è un esempio di fallimento del mercato in cui i prezzi non trasmettono la qualità dei beni. Le soluzioni da lui indicate sono i meccanismi con cui le parti possono rivelare le informazioni, cioè il signaling e lo screening.",
+      "pagine": [
+        87,
+        87
+      ]
+    },
+    {
+      "id": "esternalita",
+      "nome": "Esternalità",
+      "tipo": "concetto",
+      "alias": [
+        "esternalità economica",
+        "effetto esterno",
+        "esternalità di mercato"
+      ],
+      "breve": "Costo o beneficio di una scelta che non ricade su chi decide ma su altri soggetti o sulla collettività.",
+      "definizione": "Effetto che una scelta di produzione o di consumo ha su soggetti che non partecipano alla decisione, senza che il decisore ne paghi il costo o ne incassi il beneficio. È un fallimento del mercato: i prezzi non comprendono tutte le informazioni e i costi o i benefici marginali considerati dal mercato sono incompleti, così le quantità prodotte non sono efficienti. Può essere negativa (danno agli altri, come l'inquinamento) o positiva (vantaggio agli altri, come l'istruzione). Gli strumenti per correggerla sono le imposte, i sussidi, la regolamentazione e, per Coase, la definizione dei diritti di proprietà.",
+      "pagine": [
+        88,
+        88
+      ]
+    },
+    {
+      "id": "esternalita-negativa",
+      "nome": "Esternalità negativa",
+      "tipo": "concetto",
+      "alias": [
+        "esternalità negative",
+        "costi esterni"
+      ],
+      "breve": "Danno che una scelta provoca agli altri senza che chi decide ne sopporti il costo: il mercato produce troppo.",
+      "definizione": "Esternalità in cui le scelte individuali producono effetti dannosi sugli altri, come l'inquinamento, il fumo passivo e i rumori molesti. Poiché il costo marginale sociale è maggiore del costo marginale privato, il mercato libero produce una quantità superiore a quella socialmente ottima e a un prezzo troppo basso. Nel grafico la curva di offerta che tiene conto dell'esternalità sta sopra quella privata. Si corregge con l'imposta pigouviana, pari all'esternalità marginale, o con la regolamentazione, che limita le quantità; per la scuola di Coase anche attribuendo diritti di proprietà. Si distingue dall'esternalità positiva, che produce benefici.",
+      "pagine": [
+        88,
+        88
+      ]
+    },
+    {
+      "id": "esternalita-positiva",
+      "nome": "Esternalità positiva",
+      "tipo": "concetto",
+      "alias": [
+        "esternalità positive",
+        "benefici esterni"
+      ],
+      "breve": "Vantaggio che una scelta procura agli altri senza compenso: il mercato produce troppo poco.",
+      "definizione": "Esternalità in cui l'attività di un soggetto procura benefici ad altri, come l'immunizzazione, l'arte e la cultura, l'istruzione e la ricerca. Poiché il beneficio marginale sociale supera quello privato, il prezzo e la quantità scambiati dal mercato sono inferiori a quelli efficienti. Si corregge internalizzandola con sussidi o incentivi, per esempio le borse di studio, che spostano a destra la curva di domanda, cioè del beneficio marginale, e portano a un nuovo equilibrio con prezzi e quantità più alti. La distanza verticale tra le due curve di domanda misura l'entità dell'esternalità. Si distingue dall'esternalità negativa, che produce danni.",
+      "pagine": [
+        89,
+        89
+      ]
+    },
+    {
+      "id": "costo-marginale-sociale",
+      "nome": "Costo marginale sociale",
+      "tipo": "concetto",
+      "alias": [
+        "costo sociale marginale",
+        "costo marginale sociale"
+      ],
+      "breve": "Costo marginale privato più il costo dell'esternalità negativa: tutti i costi che la collettività sopporta per ogni unità.",
+      "definizione": "Costo di produrre un'unità in più per l'intera società: è la somma del costo marginale privato, sostenuto da chi produce, e del costo marginale dell'esternalità negativa che l'attività provoca agli altri. Quando c'è un'esternalità negativa è maggiore del costo privato; nel grafico, se l'esternalità è costante, la sua curva è parallela alla curva di offerta ma più alta, e incontra la domanda a una quantità più bassa, quella socialmente ottima. Serve a calcolare l'imposta correttiva, che porta il mercato a produrre tenendo conto di tutti i costi. Si contrappone al beneficio marginale sociale.",
+      "pagine": [
+        88,
+        88
+      ]
+    },
+    {
+      "id": "imposta-pigouviana",
+      "nome": "Imposta pigouviana (correttiva)",
+      "tipo": "istituto",
+      "alias": [
+        "imposta correttiva",
+        "tassa pigouviana",
+        "tassazione correttiva"
+      ],
+      "breve": "Imposta pari all'esternalità marginale che fa pagare a chi produce il danno agli altri e riduce le quantità.",
+      "definizione": "Tributo istituito per correggere un'esternalità negativa, dal nome dell'economista Arthur Pigou. È fissato pari all'esternalità marginale: se è calcolato correttamente fa salire il prezzo e riduce le quantità fino al livello socialmente ottimo, e lo Stato incassa un gettito. Ha un costo, perché provoca una perdita secca che riduce il surplus sociale, ma si ritiene tollerabile pur di eliminare o ridurre l'esternalità. Quando è difficile da applicare si ricorre alla regolamentazione (per esempio limiti al peso della plastica negli imballaggi). È uno degli incentivi fiscali, accanto agli incentivi di mercato e alla definizione dei diritti di proprietà.",
+      "pagine": [
+        88,
+        89
+      ]
+    },
+    {
+      "id": "teorema-di-coase",
+      "nome": "Teorema di Coase",
+      "tipo": "concetto",
+      "alias": [
+        "teorema di coase",
+        "proprietà dei diritti"
+      ],
+      "breve": "Le esternalità rientrano nel mercato se i diritti di proprietà sono ben definiti, a prescindere da chi li riceve.",
+      "definizione": "Proposizione di Ronald Coase (1960) secondo cui tutte le esternalità, positive e negative, possono essere reinserite nel mercato ridefinendo opportunamente i diritti di proprietà. Le esternalità nascono dall'assenza di un diritto, per esempio all'aria o all'acqua pulite: se il diritto esiste, chi subisce il danno riceve un indennizzo pari al costo e lo scambio dei diritti fa emergere il prezzo corretto e l'efficienza. Importa che il diritto sia assegnato, non a chi. Ha due limiti pratici: non sempre i diritti si possono definire (l'inquinamento atmosferico) e i costi di transazione per gli accordi possono essere alti.",
+      "pagine": [
+        90,
+        90
+      ]
+    },
+    {
+      "id": "ronald-coase",
+      "nome": "Ronald Coase",
+      "tipo": "persona",
+      "alias": [
+        "Coase"
+      ],
+      "breve": "Economista britannico (1910–2013), autore dell'articolo del 1960 sul costo sociale che propone la soluzione dei diritti di proprietà.",
+      "definizione": "Economista britannico che ha dato il nome al teorema sull'internalizzazione delle esternalità. Nell'articolo del 1960 sul problema del costo sociale sostiene che le esternalità nascono dall'assenza di diritti di proprietà e che, se i diritti sono definiti e i costi di negoziazione sono bassi, le parti possono accordarsi da sole senza l'intervento dello Stato. È la soluzione alternativa all'imposta correttiva di Pigou. Il suo lavoro ha richiamato l'attenzione sui costi di transazione, cioè sulle spese necessarie per raggiungere gli accordi, come limite pratico del teorema.",
+      "pagine": [
+        90,
+        90
+      ]
+    },
+    {
+      "id": "costi-di-transazione",
+      "nome": "Costi di transazione",
+      "tipo": "concetto",
+      "alias": [
+        "costi di negoziazione",
+        "costi di contrattazione"
+      ],
+      "breve": "Costi di cercare informazioni, trattare e far rispettare un accordo, oltre al costo materiale di produzione.",
+      "definizione": "Costi che le parti devono sostenere per concludere e far rispettare un accordo: cercare la controparte e le informazioni, negoziare, scrivere il contratto, controllarne l'esecuzione, farlo valere. Sono diversi dal costo di produzione di un bene. Nel teorema di Coase costituiscono il limite pratico principale: se sono alti, le parti non raggiungono gli accordi di compensazione e l'esternalità resta, per quanto i diritti siano ben definiti. Lo stesso concetto è usato nella filosofia del diritto (analisi economica del diritto) per spiegare perché istituzioni e regole giuridiche riducono questi costi; qui è visto dal lato dell'economia.",
+      "pagine": [
+        90,
+        90
+      ]
+    },
+    {
+      "id": "bene-pubblico-puro",
+      "nome": "Bene pubblico puro",
+      "tipo": "concetto",
+      "alias": [
+        "bene pubblico",
+        "beni pubblici puri"
+      ],
+      "breve": "Bene non escludibile e non rivale nel consumo, che il mercato non produce da solo.",
+      "definizione": "Bene che presenta due caratteristiche insieme: non è escludibile, perché una volta prodotto è difficile o impossibile impedire a chi non ha pagato di goderne, e non è rivale, perché il consumo di uno non impedisce agli altri di consumarlo. Esempi sono l'illuminazione stradale, la sicurezza, la musica e la pittura. Il mercato privato non lo produrrebbe, per il free riding, e per questo lo fornisce di norma lo Stato, con le imposte. L'espressione ha qui significato economico: non coincide con i beni pubblici del diritto costituzionale e amministrativo, cioè i beni demaniali e patrimoniali dello Stato.",
+      "pagine": [
+        91,
+        91
+      ]
+    },
+    {
+      "id": "escludibilita",
+      "nome": "Escludibilità",
+      "tipo": "concetto",
+      "alias": [
+        "escludibile",
+        "principio di esclusione"
+      ],
+      "breve": "Possibilità di impedire il consumo di un bene a chi non ha pagato il prezzo.",
+      "definizione": "Caratteristica di un bene che consente di escludere dal consumo i soggetti che non hanno pagato il prezzo per fruirne. Un biglietto di ingresso rende escludibile un concerto in un teatro; un'illuminazione stradale non lo è, perché non si può impedire a nessuno di camminare sotto un lampione. Insieme alla rivalità nel consumo serve a classificare i beni: privati (escludibili e rivali), pubblici puri (né escludibili né rivali), beni a uso comune e beni a pagamento a uso collettivo. Dove manca, chi non paga può comunque godere del bene e nasce il free riding.",
+      "pagine": [
+        91,
+        91
+      ]
+    },
+    {
+      "id": "rivalita-nel-consumo",
+      "nome": "Rivalità nel consumo",
+      "tipo": "concetto",
+      "alias": [
+        "rivalità",
+        "beni rivali"
+      ],
+      "breve": "Caratteristica per cui un bene, una volta consumato da una persona, non è più consumabile da un'altra.",
+      "definizione": "Caratteristica per la quale il consumo di un bene o servizio da parte di un soggetto ne impedisce o ne riduce il consumo da parte di un altro: un pasto è rivale, perché se lo mangio io non lo mangia nessun altro. Un bene non rivale, come un'opera d'arte da ammirare o una canzone da ascoltare, può essere goduto da molti nello stesso tempo senza che ne diminuisca il valore per ciascuno. Insieme all'escludibilità serve a distinguere i beni privati dai beni pubblici puri, che non sono né escludibili né rivali.",
+      "pagine": [
+        91,
+        91
+      ]
+    },
+    {
+      "id": "free-riding",
+      "nome": "Free riding",
+      "tipo": "concetto",
+      "alias": [
+        "free rider",
+        "passeggero clandestino",
+        "viaggiatore a sbafo"
+      ],
+      "breve": "Comportamento di chi attende che gli altri paghino un bene per goderne gratis.",
+      "definizione": "Atteggiamento di chi, quando un bene non è escludibile né rivale, aspetta che siano gli altri a pagare per la sua produzione, per poi usufruirne a costo zero. Se tutti ragionano così nessuno contribuisce e il bene non viene prodotto: è la ragione per cui il mercato dei beni pubblici fallisce. Nei termini della teoria dei giochi non pagare è la strategia dominante di ciascun individuo, ma il risultato è sub-ottimale rispetto a quello in cui tutti contribuiscono. Il rimedio è la fornitura pubblica del bene, finanziata con imposte, che rendono obbligatorio il contributo.",
+      "pagine": [
+        91,
+        91
+      ]
+    },
+    {
+      "id": "condizione-di-samuelson",
+      "nome": "Condizione di Samuelson",
+      "tipo": "concetto",
+      "alias": [
+        "regola di Samuelson"
+      ],
+      "breve": "Regola di efficienza per i beni pubblici: la somma dei saggi marginali di sostituzione eguaglia il saggio marginale di trasformazione.",
+      "definizione": "Regola formulata da Paul Samuelson per stabilire la quantità efficiente di un bene pubblico puro. Poiché la quantità è uguale per tutti, la condizione di efficienza non riguarda il beneficio di un singolo ma quello sociale: la somma dei saggi marginali di sostituzione di tutti gli individui tra beni privati e bene pubblico deve essere uguale al saggio marginale di trasformazione, cioè al costo marginale di fornitura. Ne discende che la domanda di mercato di un bene pubblico si costruisce sommando verticalmente i benefici marginali dei singoli, e non orizzontalmente le quantità, come per un bene privato.",
+      "pagine": [
+        91,
+        91
+      ]
+    },
+    {
+      "id": "paul-samuelson",
+      "nome": "Paul Samuelson",
+      "tipo": "persona",
+      "alias": [
+        "Samuelson"
+      ],
+      "breve": "Economista statunitense (1915–2009), autore della teoria dei beni pubblici e della condizione che porta il suo nome.",
+      "definizione": "Economista statunitense, tra i grandi della teoria economica del Novecento, premio Nobel per l'economia nel 1970. Nella teoria dei beni pubblici ha formulato, nell'articolo del 1954 sulla teoria pura della spesa pubblica, la condizione di efficienza che porta il suo nome: la somma dei saggi marginali di sostituzione deve eguagliare il saggio marginale di trasformazione. Con essa si spiega che per un bene pubblico puro la domanda di mercato è la somma verticale dei benefici individuali. Da non confondere con Ronald Coase, che propose la definizione dei diritti di proprietà.",
+      "pagine": [
+        91,
+        91
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "asimmetria-informativa",
+      "a": "fallimenti-del-mercato",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "selezione-avversa",
+      "a": "asimmetria-informativa",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "azzardo-morale",
+      "a": "asimmetria-informativa",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "selezione-avversa",
+      "a": "azzardo-morale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "modello-principale-agente",
+      "a": "asimmetria-informativa",
+      "tipo": "interpreta",
+      "etichetta": "descrive l'"
+    },
+    {
+      "da": "modello-principale-agente",
+      "a": "azzardo-morale",
+      "tipo": "collegato",
+      "etichetta": "inquadra l'"
+    },
+    {
+      "da": "signaling-e-screening",
+      "a": "selezione-avversa",
+      "tipo": "contrasta",
+      "etichetta": "argina la"
+    },
+    {
+      "da": "signaling-e-screening",
+      "a": "asimmetria-informativa",
+      "tipo": "contrasta",
+      "etichetta": "attenuano l'"
+    },
+    {
+      "da": "mercato-dei-bidoni",
+      "a": "selezione-avversa",
+      "tipo": "esempio-di",
+      "etichetta": "illustra la"
+    },
+    {
+      "da": "george-akerlof",
+      "a": "mercato-dei-bidoni",
+      "tipo": "crea",
+      "etichetta": "formula il"
+    },
+    {
+      "da": "mercato-dei-bidoni",
+      "a": "prezzo-di-riserva",
+      "tipo": "collegato",
+      "etichetta": "usa il"
+    },
+    {
+      "da": "esternalita",
+      "a": "fallimenti-del-mercato",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "esternalita-negativa",
+      "a": "esternalita",
+      "tipo": "esempio-di",
+      "etichetta": "è una specie di"
+    },
+    {
+      "da": "esternalita-positiva",
+      "a": "esternalita",
+      "tipo": "esempio-di",
+      "etichetta": "è una specie di"
+    },
+    {
+      "da": "esternalita-negativa",
+      "a": "esternalita-positiva",
+      "tipo": "contrasta",
+      "etichetta": "si oppone all'"
+    },
+    {
+      "da": "costo-marginale-sociale",
+      "a": "esternalita-negativa",
+      "tipo": "interpreta",
+      "etichetta": "misura l'"
+    },
+    {
+      "da": "costo-marginale-sociale",
+      "a": "costo-marginale",
+      "tipo": "supera",
+      "etichetta": "supera il"
+    },
+    {
+      "da": "imposta-pigouviana",
+      "a": "esternalita-negativa",
+      "tipo": "contrasta",
+      "etichetta": "corregge l'"
+    },
+    {
+      "da": "imposta-pigouviana",
+      "a": "perdita-secca",
+      "tipo": "causa",
+      "etichetta": "provoca una"
+    },
+    {
+      "da": "esternalita-positiva",
+      "a": "beneficio-marginale",
+      "tipo": "collegato",
+      "etichetta": "rende diverso dal sociale il"
+    },
+    {
+      "da": "teorema-di-coase",
+      "a": "esternalita",
+      "tipo": "interpreta",
+      "etichetta": "spiega le"
+    },
+    {
+      "da": "ronald-coase",
+      "a": "teorema-di-coase",
+      "tipo": "crea",
+      "etichetta": "formula il"
+    },
+    {
+      "da": "costi-di-transazione",
+      "a": "teorema-di-coase",
+      "tipo": "contrasta",
+      "etichetta": "limitano il"
+    },
+    {
+      "da": "teorema-di-coase",
+      "a": "imposta-pigouviana",
+      "tipo": "contrasta",
+      "etichetta": "è l'alternativa all'"
+    },
+    {
+      "da": "bene-pubblico-puro",
+      "a": "escludibilita",
+      "tipo": "collegato",
+      "etichetta": "manca di"
+    },
+    {
+      "da": "bene-pubblico-puro",
+      "a": "rivalita-nel-consumo",
+      "tipo": "collegato",
+      "etichetta": "manca di"
+    },
+    {
+      "da": "escludibilita",
+      "a": "rivalita-nel-consumo",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "free-riding",
+      "a": "bene-pubblico-puro",
+      "tipo": "causa",
+      "etichetta": "ostacola il mercato del"
+    },
+    {
+      "da": "free-riding",
+      "a": "strategia-dominante",
+      "tipo": "esempio-di",
+      "etichetta": "è un esempio di"
+    },
+    {
+      "da": "condizione-di-samuelson",
+      "a": "bene-pubblico-puro",
+      "tipo": "interpreta",
+      "etichetta": "regola l'efficienza del"
+    },
+    {
+      "da": "condizione-di-samuelson",
+      "a": "saggio-marginale-di-trasformazione",
+      "tipo": "collegato",
+      "etichetta": "pareggia il"
+    },
+    {
+      "da": "paul-samuelson",
+      "a": "condizione-di-samuelson",
+      "tipo": "crea",
+      "etichetta": "formula la"
+    },
+    {
+      "da": "bene-pubblico-puro",
+      "a": "fallimenti-del-mercato",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "condizione-di-samuelson",
+      "a": "curva-di-domanda",
+      "tipo": "interpreta",
+      "etichetta": "spiega la somma verticale della"
+    },
+    {
+      "da": "esternalita-negativa",
+      "a": "costo-marginale",
+      "tipo": "collegato",
+      "etichetta": "rende diverso dal sociale il"
+    },
+    {
+      "da": "escludibilita",
+      "a": "free-riding",
+      "tipo": "causa",
+      "etichetta": "se manca, favorisce il"
+    },
+    {
+      "da": "paul-samuelson",
+      "a": "bene-pubblico-puro",
+      "tipo": "interpreta",
+      "etichetta": "studia l'efficienza del"
+    },
+    {
+      "da": "costo-marginale-sociale",
+      "a": "imposta-pigouviana",
+      "tipo": "causa",
+      "etichetta": "ne fissa la base per l'"
+    },
+    {
+      "da": "ronald-coase",
+      "a": "costi-di-transazione",
+      "tipo": "interpreta",
+      "etichetta": "richiama l'attenzione sui"
+    },
+    {
+      "da": "esternalita-positiva",
+      "a": "fallimenti-del-mercato",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "azzardo-morale",
+      "a": "fallimenti-del-mercato",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "signaling-e-screening",
+      "a": "azzardo-morale",
+      "tipo": "contrasta",
+      "etichetta": "limita l'"
+    },
+    {
+      "da": "george-akerlof",
+      "a": "selezione-avversa",
+      "tipo": "interpreta",
+      "etichetta": "ne studia la"
+    },
+    {
+      "da": "modello-principale-agente",
+      "a": "signaling-e-screening",
+      "tipo": "collegato",
+      "etichetta": "usa rimedi diversi da"
+    },
+    {
+      "da": "rivalita-nel-consumo",
+      "a": "free-riding",
+      "tipo": "collegato",
+      "etichetta": "se manca, favorisce il"
+    },
+    {
+      "da": "teorema-di-coase",
+      "a": "esternalita-negativa",
+      "tipo": "interpreta",
+      "etichetta": "riporta nel mercato l'"
+    },
+    {
+      "da": "teorema-di-coase",
+      "a": "esternalita-positiva",
+      "tipo": "interpreta",
+      "etichetta": "riporta nel mercato l'"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-condizione-di-samuelson",
+      "anno": 1954,
+      "data": "1954",
+      "titolo": "La teoria pura della spesa pubblica di Samuelson",
+      "descrizione": "Paul Samuelson pubblica l'articolo sulla teoria pura della spesa pubblica, in cui formula la condizione di efficienza per i beni pubblici: la somma dei saggi marginali di sostituzione deve eguagliare il costo marginale di fornitura, e la domanda del bene pubblico si costruisce sommando i benefici individuali in verticale. È il punto di partenza della teoria moderna della fornitura pubblica.",
+      "tipo": "opera",
+      "pagine": [
+        86,
+        92
+      ],
+      "concetti": [
+        "condizione-di-samuelson",
+        "bene-pubblico-puro",
+        "paul-samuelson"
+      ]
+    },
+    {
+      "id": "ev-teorema-di-coase",
+      "anno": 1960,
+      "data": "1960",
+      "titolo": "Il problema del costo sociale di Coase",
+      "descrizione": "Ronald Coase pubblica l'articolo sul problema del costo sociale e sostiene che le esternalità si risolvono con diritti di proprietà ben definiti e trattative tra le parti, a prescindere da chi riceve il diritto, quando i costi di transazione sono bassi. L'idea sposta il dibattito dall'intervento dello Stato, con imposte e regolamenti, alla definizione dei diritti e alla loro negoziazione.",
+      "tipo": "opera",
+      "pagine": [
+        86,
+        92
+      ],
+      "concetti": [
+        "teorema-di-coase",
+        "ronald-coase",
+        "esternalita",
+        "costi-di-transazione"
+      ]
+    },
+    {
+      "id": "ev-mercato-dei-bidoni",
+      "anno": 1970,
+      "data": "1970",
+      "titolo": "Il mercato dei bidoni di Akerlof",
+      "descrizione": "George Akerlof pubblica l'articolo sul mercato delle auto usate, nel quale mostra che l'asimmetria informativa tra venditore e compratore può far scomparire un mercato per selezione avversa, perché il prezzo medio scaccia i prodotti buoni. Da quel lavoro nasce lo studio delle asimmetrie informative su assicurazioni, credito e lavoro.",
+      "tipo": "opera",
+      "pagine": [
+        86,
+        92
+      ],
+      "concetti": [
+        "mercato-dei-bidoni",
+        "george-akerlof",
+        "selezione-avversa"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u12-q001",
+      "lezione": "u12-l1",
+      "livello": "base",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "asimmetria-informativa",
+        "fallimenti-del-mercato"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa si intende per asimmetria informativa tra le parti di un contratto e perché viene considerata un fallimento del mercato?",
+      "risposta": "Si ha asimmetria informativa quando una parte dello scambio conosce qualità, rischi o intenzioni che l'altra ignora, per esempio il venditore che sa se l'auto è buona. È un fallimento del mercato perché chi sa ha spesso interesse a tacere o a distorcere le informazioni, e così scambi vantaggiosi per entrambe le parti non si concludono: il sistema dei prezzi da solo non trasmette quanto serve a coordinare le scelte."
+    },
+    {
+      "id": "u12-q002",
+      "lezione": "u12-l1",
+      "livello": "base",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "asimmetria-informativa"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché un'informazione che manca a tutti i partecipanti a uno scambio non crea un problema di asimmetria informativa e non disturba l'allocazione delle risorse?",
+      "risposta": "Se nessuno dispone di quell'informazione, tutti si trovano nella stessa condizione: l'informazione è incompleta per ciascuno ma resta simmetrica. Nessuna parte può approfittare di un vantaggio perché nessuno ne ha uno, e i prezzi continuano a formarsi sulla base delle stesse conoscenze. Il fallimento del mercato nasce solo quando una parte ne sa di più dell'altra e può sfruttare il divario."
+    },
+    {
+      "id": "u12-q003",
+      "lezione": "u12-l1",
+      "livello": "medio",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "modello-principale-agente",
+        "asimmetria-informativa"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In un contratto in cui l'agente svolge un'attività per il principale, perché nasce un problema di informazione e come lo si può attenuare?",
+      "risposta": "Il principale non osserva tutto ciò che l'agente fa, e ciascuno persegue il proprio tornaconto e non quello altrui: il principale non è sicuro che l'agente non aggiri gli accordi. Il problema si attenua inserendo nel contratto clausole specifiche che allineino gli interessi, per esempio premi legati al risultato o controlli periodici, così che all'agente convenga comportarsi come il principale desidera."
+    },
+    {
+      "id": "u12-q004",
+      "lezione": "u12-l1",
+      "livello": "base",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "signaling-e-screening"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra signaling e screening, e quale parte del rapporto di lavoro compie ciascuna delle due azioni?",
+      "risposta": "Nel signaling è la parte più informata a comunicare ciò che sa: il lavoratore presenta un titolo di studio per segnalare le sue capacità. Nello screening è la parte meno informata a indurre l'altra a rivelarsi: il datore di lavoro offre contratti con paghe o mansioni diverse, e la scelta del lavoratore ne fa emergere le abilità. In entrambi i casi l'informazione nascosta viene portata allo scoperto."
+    },
+    {
+      "id": "u12-q005",
+      "lezione": "u12-l1",
+      "livello": "medio",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "selezione-avversa",
+        "azzardo-morale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In che modo selezione avversa e azzardo morale si distinguono per il momento in cui compare l'asimmetria e per ciò che ne consegue?",
+      "risposta": "La selezione avversa nasce dall'informazione nascosta prima del contratto e porta a far restare sul mercato solo i tipi peggiori, come i prodotti di scarsa qualità. L'azzardo morale nasce da azioni nascoste dopo la firma e consiste nell'uso opportunistico di informazioni private per scaricare il rischio sulla parte meno informata, come l'assicurato che si cautela meno perché coperto."
+    },
+    {
+      "id": "u12-q006",
+      "lezione": "u12-l1",
+      "livello": "medio",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "mercato-dei-bidoni",
+        "george-akerlof",
+        "selezione-avversa"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Qual è l'idea del mercato dei bidoni di Akerlof e perché in quel mercato rischiano di restare solo le auto di cattiva qualità?",
+      "risposta": "Nel mercato delle auto usate il venditore conosce la qualità e il compratore no. Il compratore, non sapendo distinguere, offre un prezzo medio. Chi possiede un'auto buona vorrebbe di più e si ritira dal mercato, perciò restano solo le auto cattive; il compratore, che lo capisce, può non comprare affatto e il mercato scompare. L'asimmetria informativa porta così alla selezione avversa."
+    },
+    {
+      "id": "u12-q007",
+      "lezione": "u12-l1",
+      "livello": "base",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "selezione-avversa",
+        "mercato-dei-bidoni"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel mercato delle auto usate di Akerlof il compratore non riconosce la qualità delle auto. Quale risultato produce questa asimmetria informativa?",
+      "opzioni": [
+        "Il prezzo cresce fino a coincidere con quello delle auto migliori",
+        "Restano sul mercato soprattutto le auto di qualità scadente",
+        "Il venditore rivela sempre la qualità, per ottenere un prezzo più alto",
+        "Le auto buone e cattive si vendono in due mercati distinti"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il prezzo medio che il compratore è disposto a offrire è sotto il valore delle auto buone e spinge i loro proprietari a ritirarsi: è la selezione avversa. Gli altri esiti descrivono un prezzo alto, la rivelazione volontaria della qualità o due mercati separati, che richiederebbero informazione simmetrica o strumenti di segnalazione."
+    },
+    {
+      "id": "u12-q008",
+      "lezione": "u12-l1",
+      "livello": "medio",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "azzardo-morale",
+        "asimmetria-informativa"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un assicurato, sapendosi coperto, trascura le precauzioni dopo aver firmato la polizza. Quale fenomeno economico descrive questo comportamento?",
+      "opzioni": [
+        "Selezione avversa, perché l'assicurato nasconde informazioni prima del contratto",
+        "Signaling, perché l'assicurato comunica all'assicuratore ciò che sa fare",
+        "Azzardo morale, perché usa azioni nascoste dopo la firma",
+        "Screening, perché l'assicuratore induce l'assicurato a rivelarsi"
+      ],
+      "corretta": 2,
+      "spiegazione": "Si tratta di azzardo morale: il comportamento dannoso compare dopo il contratto, perché l'assicurato sfrutta azioni che la controparte non osserva per scaricarle il rischio. La selezione avversa riguarda informazioni nascoste prima della firma; signaling e screening sono rimedi, non comportamenti dannosi."
+    },
+    {
+      "id": "u12-q009",
+      "lezione": "u12-l1",
+      "livello": "avanzato",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "signaling-e-screening"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un datore di lavoro propone due contratti: uno con paga fissa e uno con paga maggiore ma con turni più gravosi. Quale strumento sta usando?",
+      "opzioni": [
+        "Screening, perché la scelta del lavoratore ne rivela le capacità",
+        "Signaling, perché il datore comunica le sue informazioni al lavoratore",
+        "Azzardo morale, perché il datore scarica il rischio sul lavoratore",
+        "Selezione avversa, perché i lavoratori migliori lasciano il mercato"
+      ],
+      "corretta": 0,
+      "spiegazione": "È screening: la parte meno informata, il datore, costruisce un'alternativa tra contratti che induce il lavoratore a rivelarsi con la scelta. Nel signaling sarebbe invece il lavoratore a segnalare (un titolo di studio). Gli altri casi descrivono fenomeni diversi, non uno strumento adottato dal datore per rivelare le abilità."
+    },
+    {
+      "id": "u12-q010",
+      "lezione": "u12-l1",
+      "livello": "base",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "asimmetria-informativa"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Quando una informazione è incompleta per tutti i partecipanti allo scambio nello stesso modo, essa resta simmetrica e non disturba l'allocazione delle risorse da parte del mercato.",
+      "vero": true,
+      "spiegazione": "È corretto: il fallimento del mercato nasce dalla differenza di conoscenza tra le parti. Se nessuno sa, nessuno può approfittare di un vantaggio e i prezzi continuano a svolgere la loro funzione, anche se l'informazione è incompleta."
+    },
+    {
+      "id": "u12-q011",
+      "lezione": "u12-l1",
+      "livello": "medio",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "selezione-avversa",
+        "azzardo-morale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La selezione avversa è un fenomeno che compare dopo la stipula del contratto, quando una parte nasconde azioni compiute e scarica il rischio sull'altra parte contrattuale.",
+      "vero": false,
+      "spiegazione": "Questa descrizione è dell'azzardo morale. La selezione avversa è invece un fenomeno precontrattuale: nasce dall'informazione nascosta e fa restare sul mercato i tipi peggiori. L'errore sta nel momento in cui compare l'asimmetria, che è prima e non dopo il contratto."
+    },
+    {
+      "id": "u12-q012",
+      "lezione": "u12-l1",
+      "livello": "avanzato",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "signaling-e-screening"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nello screening è la parte più informata a segnalare alla controparte le proprie qualità, per esempio presentando al datore di lavoro il proprio titolo di studio.",
+      "vero": false,
+      "spiegazione": "Questa è la definizione del signaling. Nello screening, al contrario, è la parte meno informata a indurre l'altra a rivelarsi, per esempio con contratti diversi tra cui il lavoratore sceglie. L'errore è nel soggetto che agisce: chi segnala è il più informato, chi seleziona è il meno informato."
+    },
+    {
+      "id": "u12-q013",
+      "lezione": "u12-l1",
+      "livello": "base",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "mercato-dei-bidoni"
+      ],
+      "tipo": "completa",
+      "testo": "Nel mercato delle auto usate descritto da George Akerlof nel 1970 le auto di cattiva qualità sono chiamate {{bidoni}}, mentre quelle buone sono dette perle.",
+      "spiegazione": "Il termine inglese lemons indica le auto difettose; l'esempio mostra come la qualità scadente possa scacciare quella buona quando il compratore non può distinguerle e offre un prezzo medio."
+    },
+    {
+      "id": "u12-q014",
+      "lezione": "u12-l1",
+      "livello": "medio",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "mercato-dei-bidoni",
+        "selezione-avversa",
+        "signaling-e-screening"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli del mercato dei bidoni di Akerlof: come nasce la selezione avversa, con quali numeri si illustra e come la si può evitare.",
+      "traccia": "Akerlof descrive il mercato delle auto usate, divise in bidoni, di scarsa qualità, e perle, di buona qualità.\n\nSi supponga che 50 auto siano bidoni e 50 siano perle. I venditori vogliono almeno 1.000 euro per un bidone e 2.000 per una perla; il compratore ha un prezzo di riserva di 1.200 per un bidone e di 2.400 per una perla. Se la qualità fosse visibile, ogni categoria avrebbe il suo mercato. Ma la qualità è nota solo al venditore: il compratore, sapendo che il mercato è diviso a metà, offre la media dei suoi prezzi di riserva, cioè 1.800 euro.\n\nQuesto prezzo è inferiore ai 2.000 che chiedono i proprietari di perle, che si ritirano, mentre resta superiore al prezzo dei bidoni. Sul mercato restano solo i bidoni, e un compratore che lo capisce può rinunciare a comprare: il mercato scompare. Il rimedio sta nel signaling, per esempio una garanzia offerta dal venditore, e nello screening, come la perizia fatta dal compratore.\n\nLo stesso schema vale in altri campi: nel mercato politico gli elettori, che non distinguono i politici buoni dai cattivi, ragionano sulla media e vogliono abbassare le retribuzioni; così ai migliori non conviene candidarsi e restano i peggiori. In ogni caso l'asimmetria è un fallimento del mercato, perché il prezzo medio non trasmette la qualità.",
+      "punti": [
+        {
+          "testo": "Akerlof descrive il mercato delle auto usate divise in bidoni e perle",
+          "chiavi": [
+            "bidon",
+            "perl",
+            "usat"
+          ]
+        },
+        {
+          "testo": "Il compratore non vede la qualità e offre la media dei suoi prezzi di riserva",
+          "chiavi": [
+            "media",
+            "riserva",
+            "1800"
+          ]
+        },
+        {
+          "testo": "Il prezzo medio supera quello dei bidoni ma non basta ai venditori di perle",
+          "chiavi": [
+            "2000",
+            "ritir"
+          ]
+        },
+        {
+          "testo": "Restano solo auto di scarsa qualità e il mercato può scomparire",
+          "chiavi": [
+            "restano",
+            "scompar"
+          ]
+        },
+        {
+          "testo": "Garanzia e perizia sono i rimedi di signaling e screening",
+          "chiavi": [
+            "signaling",
+            "screening",
+            "garanzia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12-q015",
+      "lezione": "u12-l1",
+      "livello": "avanzato",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "asimmetria-informativa",
+        "selezione-avversa",
+        "azzardo-morale",
+        "modello-principale-agente"
+      ],
+      "tipo": "aperta",
+      "domanda": "Confronti selezione avversa e azzardo morale come forme di asimmetria informativa: momento, causa, conseguenze e rimedi contrattuali.",
+      "traccia": "Entrambe nascono da un'informazione che una parte possiede e l'altra no, ma operano in momenti diversi.\n\nLa selezione avversa è precontrattuale: dipende dall'informazione nascosta (*hidden knowledge*) e porta a far restare sul mercato solo i tipi peggiori, come i prodotti di scarsa qualità o i lavoratori poco preparati. Nei casi gravi il mercato scompare. Si argina con il signaling, che porta la parte informata a segnalare le sue qualità, e con lo screening, che induce la parte meno informata a selezionare.\n\nL'azzardo morale è postcontrattuale: dipende dalle azioni nascoste (*hidden actions*) e consiste nell'uso opportunistico di informazioni private per scaricare il rischio sulla parte meno informata, come l'assicurato che si cautela meno. Si studia con il modello principale-agente e si affronta con clausole che allineino gli interessi, come premi legati al risultato e controlli.\n\nIn sintesi, la differenza sta nel momento e nel meccanismo: la selezione avversa riguarda chi entra nel contratto, perché attira i tipi peggiori; l'azzardo morale riguarda come si comporta chi è già dentro, perché il rischio si sposta sull'altra parte. Per questo gli strumenti sono diversi, segnali e selezione da un lato, incentivi e controlli dall'altro, ma entrambi servono a far emergere informazioni che il prezzo, da solo, non trasmette.",
+      "punti": [
+        {
+          "testo": "La selezione avversa è precontrattuale e nasce dall'informazione nascosta",
+          "chiavi": [
+            "precontrattual",
+            "nascost",
+            "prima"
+          ]
+        },
+        {
+          "testo": "L'azzardo morale è postcontrattuale e nasce dalle azioni nascoste",
+          "chiavi": [
+            "postcontrattual",
+            "dopo",
+            "azioni"
+          ]
+        },
+        {
+          "testo": "Nella selezione avversa restano sul mercato i tipi peggiori",
+          "chiavi": [
+            "peggior",
+            "scarsa"
+          ]
+        },
+        {
+          "testo": "L'azzardo morale scarica il rischio sulla parte meno informata",
+          "chiavi": [
+            "rischio",
+            "scaric"
+          ]
+        },
+        {
+          "testo": "Rimedi per la selezione avversa signaling e screening e per l'azzardo morale clausole contrattuali",
+          "chiavi": [
+            "signaling",
+            "screening",
+            "clausol"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12-q016",
+      "lezione": "u12-l2",
+      "livello": "base",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "esternalita",
+        "esternalita-negativa",
+        "esternalita-positiva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa si intende per esternalità e quale differenza c'è tra esternalità negative ed esternalità positive, con un esempio per ciascuna?",
+      "risposta": "Un'esternalità è un costo o un beneficio che una scelta produce su altri e non su chi decide. È negativa quando causa un danno, come l'inquinamento o il fumo passivo; è positiva quando procura un vantaggio ad altri, come un vaccino, l'istruzione o la ricerca. In entrambi i casi i prezzi di mercato non incorporano l'effetto e il mercato libero produce una quantità non efficiente."
+    },
+    {
+      "id": "u12-q017",
+      "lezione": "u12-l2",
+      "livello": "base",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "esternalita-negativa",
+        "costo-marginale-sociale",
+        "costo-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Con un'esternalità negativa, come si confrontano costo marginale privato e costo marginale sociale e che cosa comprende quest'ultimo?",
+      "risposta": "Il costo marginale sociale è maggiore del costo marginale privato. Comprende il costo marginale sostenuto da chi produce più il costo che l'esternalità negativa addossa agli altri: in sostanza racchiude tutti i costi che la collettività sopporta per ogni unità in più. Nel grafico è una curva di offerta più alta di quella privata, parallela se l'esternalità è costante."
+    },
+    {
+      "id": "u12-q018",
+      "lezione": "u12-l2",
+      "livello": "medio",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "esternalita-negativa",
+        "curva-di-offerta",
+        "curva-di-domanda"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In un grafico con prezzo sull'asse verticale e quantità su quello orizzontale, che cosa cambia per un bene con esternalità negativa tra equilibrio di mercato ed equilibrio socialmente ottimo?",
+      "risposta": "L'equilibrio di mercato è dove la domanda incontra l'offerta privata; quello socialmente ottimo è dove la domanda incontra l'offerta che comprende l'esternalità, più alta e parallela. Quest'ultimo ha una quantità più bassa e un prezzo più alto: il mercato libero produce troppo, perché tra le due quantità ogni unità costa alla società più di quanto valga per chi la compra."
+    },
+    {
+      "id": "u12-q019",
+      "lezione": "u12-l2",
+      "livello": "medio",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "imposta-pigouviana",
+        "perdita-secca",
+        "esternalita-negativa"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come funziona un'imposta correttiva su un'esternalità negativa e perché provoca una perdita secca pur essendo giustificata?",
+      "risposta": "L'imposta pigouviana è pari all'esternalità marginale: fa salire il prezzo pagato dal compratore e riduce le quantità fino al livello socialmente ottimo, mentre lo Stato incassa il gettito. Provoca una perdita secca perché riduce il surplus sociale; ma si ritiene tollerabile, perché è minore della perdita che l'esternalità produceva da sola, dovuta alla distanza tra benefici e costi sociali della produzione eccessiva."
+    },
+    {
+      "id": "u12-q020",
+      "lezione": "u12-l2",
+      "livello": "base",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "esternalita-positiva",
+        "beneficio-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché con un'esternalità positiva il mercato produce meno del livello efficiente e come si può correggere questa quantità troppo bassa?",
+      "risposta": "Il beneficio marginale sociale supera quello privato, perché comprende anche il vantaggio che ricade sugli altri; il mercato, che guarda solo al beneficio privato, si ferma a una quantità inferiore all'ottimo. Si corregge internalizzando l'esternalità con sussidi o incentivi, come le borse di studio, che spostano a destra la curva di domanda e portano a un nuovo equilibrio con prezzi e quantità più alti."
+    },
+    {
+      "id": "u12-q021",
+      "lezione": "u12-l2",
+      "livello": "medio",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "teorema-di-coase",
+        "ronald-coase",
+        "costi-di-transazione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa afferma il teorema di Coase sulle esternalità e quali due limiti pratici ne riducono l'applicazione?",
+      "risposta": "Secondo il teorema di Coase tutte le esternalità, positive e negative, possono rientrare nel mercato se si definiscono bene i diritti di proprietà: chi subisce il danno riceve un indennizzo pari al costo e lo scambio dei diritti fa emergere il prezzo giusto. I limiti sono due: non sempre i diritti sono definibili, come per l'aria, e gli accordi di compensazione hanno costi di transazione."
+    },
+    {
+      "id": "u12-q022",
+      "lezione": "u12-l2",
+      "livello": "base",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "esternalita-negativa",
+        "esternalita-positiva"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale fra queste attività è un tipico esempio di esternalità positiva, cioè di vantaggio che ricade su soggetti diversi da chi decide?",
+      "opzioni": [
+        "L'inquinamento di un fiume da parte di una fabbrica",
+        "Il rumore molesto di una discoteca per i vicini",
+        "Il fumo passivo respirato da chi sta vicino a un fumatore",
+        "La vaccinazione che protegge anche le persone non vaccinate"
+      ],
+      "corretta": 3,
+      "spiegazione": "Il vaccino protegge anche chi non l'ha fatto, quindi il beneficio ricade su terzi: è un'esternalità positiva. Inquinamento, rumore e fumo passivo sono invece esternalità negative, perché danneggiano gli altri e non vengono pagati da chi li causa."
+    },
+    {
+      "id": "u12-q023",
+      "lezione": "u12-l2",
+      "livello": "medio",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "imposta-pigouviana",
+        "esternalita-negativa"
+      ],
+      "tipo": "multipla",
+      "domanda": "Per correggere un'esternalità negativa con un'imposta pigouviana, quale deve essere l'importo del tributo?",
+      "opzioni": [
+        "Pari all'esternalità marginale, cioè al danno per unità",
+        "Pari al costo marginale privato di produzione del bene",
+        "Pari al prezzo di mercato dell'ultima unità venduta",
+        "Pari alla perdita secca complessiva generata dalla produzione"
+      ],
+      "corretta": 0,
+      "spiegazione": "L'imposta deve eguagliare l'esternalità marginale: così il prezzo che il compratore paga include il danno agli altri. Il costo privato non è la misura del danno, il prezzo di mercato non c'entra con l'esternalità, e la perdita secca è l'effetto collaterale dell'imposta, non il suo importo."
+    },
+    {
+      "id": "u12-q024",
+      "lezione": "u12-l2",
+      "livello": "avanzato",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "teorema-di-coase",
+        "ronald-coase"
+      ],
+      "tipo": "multipla",
+      "domanda": "Secondo Coase, in un'esternalità da inquinamento di un fiume che cosa conta davvero per ottenere l'efficienza?",
+      "opzioni": [
+        "Che il diritto di proprietà sia assegnato al soggetto che inquina",
+        "Che il diritto di proprietà sia assegnato all'ente locale",
+        "Che lo Stato impedisca in ogni caso la produzione inquinante",
+        "Che il diritto di proprietà sia assegnato, a chiunque"
+      ],
+      "corretta": 3,
+      "spiegazione": "Per il teorema conta che il diritto esista e sia definito, non a chi: se il fiume è dell'azienda essa internalizza il danno, se è dell'ente locale paga un indennizzo. Le prime due risposte indicano un soggetto preciso, la terza un intervento che Coase non richiede."
+    },
+    {
+      "id": "u12-q025",
+      "lezione": "u12-l2",
+      "livello": "base",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "esternalita-negativa",
+        "costo-marginale-sociale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Con un'esternalità negativa il costo marginale sociale è maggiore del costo marginale privato, perché comprende anche il costo che l'attività addossa agli altri soggetti.",
+      "vero": true,
+      "spiegazione": "È la definizione: il costo sociale somma il costo di chi produce e il danno che ricade sulla collettività, quindi supera sempre quello privato. Per questo il mercato libero, che guarda solo al costo privato, produce una quantità troppo alta rispetto all'ottimo sociale."
+    },
+    {
+      "id": "u12-q026",
+      "lezione": "u12-l2",
+      "livello": "medio",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "esternalita-positiva",
+        "beneficio-marginale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Con un'esternalità positiva il beneficio marginale sociale è la somma del beneficio marginale privato e dei benefici marginali che l'attività procura agli altri.",
+      "vero": true,
+      "spiegazione": "È la definizione: il beneficio sociale include tutto ciò che la società riceve, quindi anche le ricadute positive sugli altri, e per questo supera quello privato."
+    },
+    {
+      "id": "u12-q027",
+      "lezione": "u12-l2",
+      "livello": "avanzato",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "imposta-pigouviana",
+        "perdita-secca"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Introdurre un'imposta correttiva su un'esternalità negativa non comporta alcuna perdita di surplus sociale, perché porta direttamente alle quantità efficienti.",
+      "vero": false,
+      "spiegazione": "L'imposta riduce il surplus e crea una perdita secca, rappresentata nel grafico da un triangolo. Si ritiene tollerabile perché è più piccola della perdita causata dall'esternalità non corretta. L'errore è dire che non vi sia alcuna perdita: ce n'è una, ma minore del danno evitato."
+    },
+    {
+      "id": "u12-q028",
+      "lezione": "u12-l2",
+      "livello": "medio",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "teorema-di-coase",
+        "costi-di-transazione"
+      ],
+      "tipo": "completa",
+      "testo": "Il teorema di Coase incontra limiti pratici perché definire i diritti non è sempre possibile e perché gli accordi tra le parti hanno {{costi}} di transazione.",
+      "spiegazione": "I costi di transazione sono le spese per cercare informazioni, trattare e far rispettare l'accordo: se sono alti, l'accordo di compensazione non si raggiunge e l'esternalità resta anche con diritti ben definiti."
+    },
+    {
+      "id": "u12-q029",
+      "lezione": "u12-l2",
+      "livello": "medio",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "esternalita-negativa",
+        "imposta-pigouviana",
+        "costo-marginale-sociale"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli delle esternalità negative: perché il mercato produce troppo, come si rappresentano nel grafico e quali sono i modi per correggerle.",
+      "traccia": "Un'esternalità negativa è un danno che una scelta produce sugli altri senza che chi decide lo sopporti, per esempio l'inquinamento.\n\nIl costo marginale sociale è maggiore del costo marginale privato, perché aggiunge a questo il costo dell'esternalità. Nel grafico con prezzo e quantità la curva di offerta privata incontra la domanda alla quantità di mercato, mentre la curva del costo sociale, più alta e parallela se l'esternalità è costante, la incontra a una quantità più bassa e a un prezzo più alto. Tra le due quantità ogni unità costa alla società più di quanto valga: il mercato produce troppo.\n\nI rimedi sono due. L'imposta correttiva, pari all'esternalità marginale, alza il prezzo e riduce le quantità; dà gettito allo Stato e provoca una perdita secca tollerabile. Se l'imposta non è agevole si ricorre alla regolamentazione, per esempio un limite al peso della plastica negli imballaggi.\n\nL'esternalità positiva è speculare: il beneficio sociale supera quello privato e il mercato produce troppo poco, quindi si usano sussidi e incentivi come le borse di studio, che spostano a destra la domanda e portano prezzo e quantità più in alto.",
+      "punti": [
+        {
+          "testo": "Il costo marginale sociale supera quello privato e include l'esternalità",
+          "chiavi": [
+            "sociale",
+            "esternalit",
+            "supera"
+          ]
+        },
+        {
+          "testo": "Il mercato produce una quantità troppo alta a un prezzo troppo basso",
+          "chiavi": [
+            "troppo",
+            "quantit"
+          ]
+        },
+        {
+          "testo": "L'imposta correttiva pari all'esternalità marginale riduce le quantità",
+          "chiavi": [
+            "imposta",
+            "marginale"
+          ]
+        },
+        {
+          "testo": "L'imposta dà gettito e provoca una perdita secca tollerabile",
+          "chiavi": [
+            "gettito",
+            "secca"
+          ]
+        },
+        {
+          "testo": "La regolamentazione limita direttamente le quantità quando l'imposta non è applicabile",
+          "chiavi": [
+            "regolament",
+            "limit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12-q030",
+      "lezione": "u12-l2",
+      "livello": "avanzato",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "teorema-di-coase",
+        "ronald-coase",
+        "imposta-pigouviana",
+        "esternalita"
+      ],
+      "tipo": "aperta",
+      "domanda": "Spieghi il teorema di Coase sulle esternalità e lo confronti con la soluzione dell'imposta correttiva, indicando i limiti pratici del teorema.",
+      "traccia": "Coase vede le esternalità come il frutto dell'assenza di diritti di proprietà. L'inquinamento esiste, per esempio, perché nessuno ha il diritto di avere aria o acqua pulite.\n\nSe il diritto esistesse, chi subisce il danno avrebbe un indennizzo pari al suo costo, e lo scambio dei diritti farebbe emergere il prezzo corretto e l'efficienza, senza imposte. Se il fiume appartiene all'azienda che inquina, essa internalizza l'esternalità; se appartiene all'ente locale, l'azienda paga un indennizzo. Il punto non è a chi si assegna il diritto, ma che lo si assegni.\n\nL'imposta pigouviana è invece uno strumento dello Stato: fissa un prezzo del danno uguale all'esternalità marginale. Il teorema ha due limiti: non sempre si possono definire i diritti, come nell'inquinamento dell'aria, e gli accordi comportano costi di transazione.\n\nIn pratica Coase sposta la soluzione dallo Stato ai privati: se i costi di negoziazione sono bassi, le parti raggiungono l'accordo efficiente da sole; se sono alti, resta spazio per imposte, sussidi o regolamentazione, come accade per molte esternalità negative e positive.",
+      "punti": [
+        {
+          "testo": "Per Coase le esternalità nascono dall'assenza di diritti di proprietà",
+          "chiavi": [
+            "assenza",
+            "diritti",
+            "propriet"
+          ]
+        },
+        {
+          "testo": "Con un diritto chi subisce il danno riceve un indennizzo pari al costo",
+          "chiavi": [
+            "indennizz",
+            "costo"
+          ]
+        },
+        {
+          "testo": "Conta che il diritto sia assegnato non a chi",
+          "chiavi": [
+            "assegn",
+            "non a chi"
+          ]
+        },
+        {
+          "testo": "L'imposta pigouviana è uno strumento statale, il teorema usa trattative tra privati",
+          "chiavi": [
+            "imposta",
+            "stato",
+            "privat"
+          ]
+        },
+        {
+          "testo": "Limiti pratici sono la definizione dei diritti e i costi di transazione",
+          "chiavi": [
+            "definizione",
+            "transazione"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12-q031",
+      "lezione": "u12-l3",
+      "livello": "base",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "escludibilita",
+        "rivalita-nel-consumo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono l'escludibilità e la rivalità nel consumo e con quali esempi si distinguono nei beni privati e pubblici?",
+      "risposta": "L'escludibilità è la possibilità di impedire il consumo a chi non ha pagato; la rivalità c'è quando un bene consumato da una persona non può più essere consumato da un'altra. Un pasto è escludibile e rivale; l'illuminazione stradale non è escludibile, perché non si può impedirne l'uso, e la musica non è rivale, perché ascoltarla insieme non la consuma."
+    },
+    {
+      "id": "u12-q032",
+      "lezione": "u12-l3",
+      "livello": "base",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "bene-pubblico-puro",
+        "escludibilita",
+        "rivalita-nel-consumo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali due caratteristiche deve avere un bene per essere un bene pubblico puro in senso economico?",
+      "risposta": "Un bene pubblico puro non è escludibile e non è rivale nel consumo. Non è escludibile perché, una volta prodotto, è difficile o impossibile impedirne il godimento a chi non ha pagato, come per l'illuminazione stradale. Non è rivale perché l'uso da parte di una persona non impedisce l'uso agli altri nello stesso tempo, come con la musica o con un quadro da ammirare."
+    },
+    {
+      "id": "u12-q033",
+      "lezione": "u12-l3",
+      "livello": "medio",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "free-riding",
+        "bene-pubblico-puro"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché il mercato lasciato ai privati non riesce a produrre un bene pubblico puro e come si chiama il comportamento che lo impedisce?",
+      "risposta": "Il comportamento si chiama free riding: poiché nessuno può essere escluso e il consumo non è rivale, ciascuno si aspetta che a pagare siano gli altri per goderne a costo zero. Se tutti ragionano allo stesso modo nessuno paga, e il mercato non arriva nemmeno a un'allocazione inefficiente: semplicemente il bene non viene prodotto."
+    },
+    {
+      "id": "u12-q034",
+      "lezione": "u12-l3",
+      "livello": "avanzato",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "free-riding",
+        "strategia-dominante"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In che senso non pagare un bene pubblico è la strategia dominante e perché il risultato per tutti è sub-ottimale?",
+      "risposta": "Non pagare è dominante perché, qualunque cosa facciano gli altri, a ciascuno conviene non contribuire e godere gratis. Se tutti seguono questa strategia il bene non si produce, mentre la situazione migliore, il first best, sarebbe che tutti pagassero e si producesse un bene i cui benefici sociali superano i costi. La scelta razionale di ciascuno porta quindi a un esito peggiore per tutti."
+    },
+    {
+      "id": "u12-q035",
+      "lezione": "u12-l3",
+      "livello": "avanzato",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "condizione-di-samuelson",
+        "saggio-marginale-di-trasformazione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa stabilisce la condizione di Samuelson per un bene pubblico puro e con quali grandezze si esprime?",
+      "risposta": "La condizione di Samuelson stabilisce che la somma dei saggi marginali di sostituzione tra beni privati e bene pubblico, di tutti gli individui, sia uguale al saggio marginale di trasformazione, cioè al costo marginale di fornitura del bene pubblico in beni privati. In sostanza conta il beneficio sociale, che deve eguagliare il costo marginale, e non il beneficio marginale del singolo."
+    },
+    {
+      "id": "u12-q036",
+      "lezione": "u12-l3",
+      "livello": "avanzato",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "curva-di-domanda",
+        "beneficio-marginale",
+        "bene-pubblico-puro"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si costruisce la curva di domanda di un bene pubblico puro e in che cosa differisce da quella di un bene privato?",
+      "risposta": "Per un bene privato la domanda di mercato somma, a ogni prezzo, le quantità richieste da ciascuno. Per un bene pubblico puro le quantità sono uguali per tutti e non si sommano: cambia il beneficio marginale di ciascuno, e la domanda di mercato, che esprime il beneficio sociale, si ottiene sommando verticalmente questi benefici individuali."
+    },
+    {
+      "id": "u12-q037",
+      "lezione": "u12-l3",
+      "livello": "base",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "bene-pubblico-puro",
+        "rivalita-nel-consumo"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale fra questi beni ha le caratteristiche di un bene pubblico puro, cioè non escludibile e non rivale nel consumo?",
+      "opzioni": [
+        "Un pasto consumato in un ristorante da un cliente pagante",
+        "L'illuminazione di una strada aperta a tutti i passanti",
+        "Un biglietto di ingresso a un concerto in un teatro",
+        "Un'automobile acquistata dal singolo consumatore per sé"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'illuminazione stradale non si può negare a chi non paga né si consuma quando la usa uno in più. Il pasto è rivale e escludibile, il biglietto del concerto rende escludibile l'ingresso, e l'automobile è un bene privato rivale: nessuno degli altri è un bene pubblico puro."
+    },
+    {
+      "id": "u12-q038",
+      "lezione": "u12-l3",
+      "livello": "medio",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "free-riding",
+        "bene-pubblico-puro"
+      ],
+      "tipo": "multipla",
+      "domanda": "Perché il mercato privato non produce un bene pubblico puro come la sicurezza di un quartiere?",
+      "opzioni": [
+        "Perché tutti i cittadini vorrebbero pagare un prezzo molto elevato",
+        "Perché ciascuno si aspetta che paghino gli altri e ne goda gratis",
+        "Perché i costi di produzione sono sempre inferiori ai benefici sociali",
+        "Perché lo Stato vieta ai privati di fornire servizi di sicurezza"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il free riding spinge ciascuno ad attendere che paghino gli altri: se nessuno può essere escluso nessuno ha interesse a contribuire. Le altre risposte indicano un prezzo alto desiderato da tutti, un confronto di costi e benefici che non spiega il fallimento, o un divieto che non è la causa."
+    },
+    {
+      "id": "u12-q039",
+      "lezione": "u12-l3",
+      "livello": "medio",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "condizione-di-samuelson",
+        "saggio-marginale-di-sostituzione"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cosa deve eguagliare, secondo la condizione di Samuelson, la somma dei saggi marginali di sostituzione di tutti gli individui?",
+      "opzioni": [
+        "Il costo medio di produzione del bene pubblico",
+        "Il prezzo di mercato del bene pubblico fissato dalle imprese",
+        "Il saggio marginale di trasformazione del bene pubblico",
+        "Il reddito complessivo dei cittadini che usano il bene"
+      ],
+      "corretta": 2,
+      "spiegazione": "La somma dei saggi marginali di sostituzione deve essere uguale al saggio marginale di trasformazione, cioè al costo marginale di fornire il bene pubblico in termini di beni privati. Il costo medio, il prezzo di mercato (che per un bene pubblico non si forma) e il reddito non compaiono nella condizione."
+    },
+    {
+      "id": "u12-q040",
+      "lezione": "u12-l3",
+      "livello": "base",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "escludibilita",
+        "rivalita-nel-consumo"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Un bene è rivale nel consumo quando l'uso da parte di una persona impedisce a un'altra di consumarlo nello stesso tempo, come accade con un pasto.",
+      "vero": true,
+      "spiegazione": "Corretto: la rivalità si ha quando il consumo di uno riduce o impedisce quello di un altro. Un pasto mangiato da un cliente non può essere mangiato da un altro, a differenza di una musica che si ascolta insieme."
+    },
+    {
+      "id": "u12-q041",
+      "lezione": "u12-l3",
+      "livello": "medio",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "bene-pubblico-puro",
+        "free-riding"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel caso di un bene pubblico puro il mercato lasciato ai privati rischia di non produrre il bene affatto, perché ciascuno attende che paghino gli altri.",
+      "vero": true,
+      "spiegazione": "È l'effetto del free riding: se nessuno può essere escluso e il consumo non è rivale, nessuno ha interesse a contribuire e il mercato non nasce. Per questo il bene viene di norma fornito dallo Stato e finanziato con le imposte, che rendono obbligatorio il contributo."
+    },
+    {
+      "id": "u12-q042",
+      "lezione": "u12-l3",
+      "livello": "avanzato",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "curva-di-domanda",
+        "beneficio-marginale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La domanda di mercato di un bene pubblico puro si ottiene sommando in orizzontale le quantità richieste da ciascun consumatore, come per un qualsiasi bene privato.",
+      "vero": false,
+      "spiegazione": "Per un bene pubblico puro la quantità è uguale per tutti e non si somma; si sommano in verticale i benefici marginali dei singoli. L'errore è applicare il metodo del bene privato, che somma le quantità in orizzontale."
+    },
+    {
+      "id": "u12-q043",
+      "lezione": "u12-l3",
+      "livello": "base",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "free-riding"
+      ],
+      "tipo": "completa",
+      "testo": "Chi attende che siano gli altri a pagare un bene non escludibile per poi goderne a costo zero adotta un comportamento di {{free riding}}.",
+      "spiegazione": "Il free riding porta, se diffuso, a non produrre il bene pubblico: ciascuno aspetta che contribuiscano gli altri e nessuno paga, anche se tutti trarrebbero beneficio dal bene."
+    },
+    {
+      "id": "u12-q044",
+      "lezione": "u12-l3",
+      "livello": "medio",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "bene-pubblico-puro",
+        "free-riding",
+        "escludibilita",
+        "rivalita-nel-consumo"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli dei beni pubblici puri: definizione, motivo per cui il mercato fallisce e come interviene lo Stato.",
+      "traccia": "I beni si classificano con due caratteristiche. L'escludibilità è la possibilità di impedire il consumo a chi non ha pagato; la rivalità c'è quando il consumo di uno impedisce quello di un altro.\n\nUn bene pubblico puro non è né escludibile né rivale: l'illuminazione stradale non si può negare a chi non paga, la musica o un quadro si godono insieme senza consumarsi. Per questo nasce il free riding: ciascuno si aspetta che paghino gli altri per goderne gratis. Non pagare è la strategia dominante, ma se tutti la seguono il bene non viene prodotto.\n\nLa soluzione migliore, il first best, richiederebbe che tutti contribuissero in modo che i benefici sociali superino i costi. Poiché ciò non avviene spontaneamente, lo Stato fornisce il bene e lo finanzia con le imposte, che rendono obbligatorio il contributo.\n\nCome esempio, la sicurezza di un quartiere o l'illuminazione stradale giovano a tutti, anche a chi non ha pagato, e non si consumano quando li usa una persona in più: per questo nessun privato avrebbe convenienza a produrli da solo e serve un finanziamento comune.",
+      "punti": [
+        {
+          "testo": "Il bene pubblico puro non è escludibile né rivale",
+          "chiavi": [
+            "escludibil",
+            "rival"
+          ]
+        },
+        {
+          "testo": "Esempi sono illuminazione stradale, musica e pittura",
+          "chiavi": [
+            "illuminazione",
+            "music"
+          ]
+        },
+        {
+          "testo": "Il free riding fa attendere che paghino gli altri",
+          "chiavi": [
+            "free",
+            "altri",
+            "gratis"
+          ]
+        },
+        {
+          "testo": "Non pagare è la strategia dominante e il bene non viene prodotto",
+          "chiavi": [
+            "dominante",
+            "produc"
+          ]
+        },
+        {
+          "testo": "Lo Stato fornisce il bene e lo finanzia con le imposte",
+          "chiavi": [
+            "stato",
+            "imposte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12-q045",
+      "lezione": "u12-l3",
+      "livello": "avanzato",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "condizione-di-samuelson",
+        "paul-samuelson",
+        "curva-di-domanda",
+        "saggio-marginale-di-trasformazione"
+      ],
+      "tipo": "aperta",
+      "domanda": "Spieghi la condizione di Samuelson e come essa modifica la costruzione della curva di domanda di un bene pubblico puro rispetto a un bene privato.",
+      "traccia": "La condizione di Samuelson dice quando la quantità di un bene pubblico puro è efficiente. Poiché la quantità è uguale per tutti, ciò che conta è il beneficio sociale: la somma dei saggi marginali di sostituzione di tutti gli individui tra beni privati e bene pubblico deve essere uguale al saggio marginale di trasformazione, cioè al costo marginale di fornitura.\n\nPer un bene privato la domanda di mercato somma le quantità che ciascuno chiede a ogni prezzo. Per un bene pubblico puro le quantità non si sommano, perché sono identiche per tutti: se si produce un servizio di sicurezza, ogni cittadino riceve lo stesso servizio. Cambia il beneficio marginale di ciascuno, e la domanda di mercato si ottiene sommando verticalmente questi benefici.\n\nEsempio: se per la prima unità A offre 0,50 e B 0,60, il beneficio sociale è 1,10 euro, anche se nessuno dei due da solo la pagherebbe a quel prezzo.\n\nÈ la ragione per cui un bene pubblico efficiente può non nascere spontaneamente e va fornito collettivamente.",
+      "punti": [
+        {
+          "testo": "La somma dei saggi marginali di sostituzione deve eguagliare il saggio marginale di trasformazione",
+          "chiavi": [
+            "somma",
+            "sostituzione",
+            "trasformazione"
+          ]
+        },
+        {
+          "testo": "Il beneficio sociale deve eguagliare il costo marginale di fornitura",
+          "chiavi": [
+            "sociale",
+            "costo marginale"
+          ]
+        },
+        {
+          "testo": "La domanda di un bene pubblico somma verticalmente i benefici individuali",
+          "chiavi": [
+            "verticale",
+            "benefici"
+          ]
+        },
+        {
+          "testo": "Per il bene privato si sommano in orizzontale le quantità",
+          "chiavi": [
+            "orizzontal",
+            "quantit"
+          ]
+        },
+        {
+          "testo": "Esempio numerico con 0,50 più 0,60 uguale 1,10",
+          "chiavi": [
+            "0",
+            "50",
+            "0",
+            "60",
+            "1",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12-q046",
+      "lezione": "u12-l3",
+      "livello": "medio",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "curva-di-domanda",
+        "beneficio-marginale",
+        "bene-pubblico-puro"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Se per la prima unità di un bene pubblico puro A offre 0,50 euro e B 0,60 euro, quale beneficio sociale si ottiene e quando conviene produrla?",
+      "risposta": "Il beneficio sociale è la somma dei benefici individuali, cioè 0,50 più 0,60 uguale 1,10 euro, perché per un bene pubblico puro le domande si sommano in verticale. Conviene produrre la prima unità se il suo costo marginale è inferiore o uguale a 1,10 euro: per esempio con un costo di 1,00 euro il beneficio supera il costo e la produzione è efficiente, anche se nessuno dei due la pagherebbe da solo."
+    },
+    {
+      "id": "u12-q047",
+      "lezione": "u12-l1",
+      "livello": "medio",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "mercato-dei-bidoni",
+        "prezzo-di-riserva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Se metà delle auto usate è buona e metà no e i compratori hanno prezzi di riserva di 1.200 e 2.400 euro, quale prezzo medio offrono e chi si ritira?",
+      "risposta": "Il prezzo medio è 0,5 per 1.200 più 0,5 per 2.400, cioè 600 più 1.200 uguale 1.800 euro. I proprietari di perle vogliono almeno 2.000 euro, quindi a 1.800 si ritirano dal mercato e restano soltanto i bidoni: la media attira solo chi ha auto di qualità inferiore."
+    },
+    {
+      "id": "u12-q048",
+      "lezione": "u12-l1",
+      "livello": "medio",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "mercato-dei-bidoni",
+        "selezione-avversa"
+      ],
+      "tipo": "ordina",
+      "consegna": "Nel mercato delle auto usate descritto da Akerlof nel 1970, metti in ordine le tappe con cui la selezione avversa fa scomparire le auto buone dal mercato.",
+      "elementi": [
+        "Il compratore non distingue le auto buone da quelle cattive",
+        "Il compratore offre un prezzo medio tra i suoi prezzi di riserva",
+        "I venditori di auto buone giudicano insufficiente quel prezzo",
+        "Le auto buone escono dal mercato",
+        "Restano solo auto di scarsa qualità",
+        "Il mercato può scomparire"
+      ],
+      "spiegazione": "Prima l'asimmetria informativa, poi il prezzo medio, che scaccia le auto buone: resta un mercato di auto cattive e, nei casi estremi, nessun compratore."
+    },
+    {
+      "id": "u12-q049",
+      "lezione": "u12-l2",
+      "livello": "medio",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "esternalita-negativa",
+        "imposta-pigouviana"
+      ],
+      "tipo": "ordina",
+      "consegna": "Per un bene che provoca un'esternalità negativa e viene tassato con imposta correttiva, metti in ordine i passaggi dall'equilibrio di mercato a quello socialmente ottimo.",
+      "elementi": [
+        "Il mercato libero fissa la quantità dove domanda e offerta privata si incontrano",
+        "Si osserva che il costo marginale sociale supera quello privato",
+        "Si introduce un'imposta pari all'esternalità marginale",
+        "Il prezzo pagato dal compratore aumenta",
+        "La quantità scende al livello socialmente ottimo",
+        "Lo Stato incassa il gettito e si accetta la perdita secca"
+      ],
+      "spiegazione": "Si parte dall'equilibrio di mercato, si riconosce che il costo sociale supera quello privato e con l'imposta si porta la quantità all'ottimo, con gettito e una perdita secca tollerabile."
+    },
+    {
+      "id": "u12-q050",
+      "lezione": "u12-l1",
+      "livello": "medio",
+      "pagine": [
+        86,
+        87
+      ],
+      "concetti": [
+        "selezione-avversa",
+        "azzardo-morale",
+        "signaling-e-screening"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nello studio delle asimmetrie informative tra le parti di un contratto, abbina ogni situazione descritta al suo nome economico corretto.",
+      "coppie": [
+        [
+          "Restano sul mercato solo prodotti di scarsa qualità",
+          "Selezione avversa"
+        ],
+        [
+          "L'assicurato si cautela meno dopo la polizza",
+          "Azzardo morale"
+        ],
+        [
+          "Il lavoratore presenta un titolo di studio al datore",
+          "Signaling"
+        ],
+        [
+          "Il datore offre contratti con paghe diverse per selezionare",
+          "Screening"
+        ]
+      ]
+    },
+    {
+      "id": "u12-q051",
+      "lezione": "u12-l2",
+      "livello": "medio",
+      "pagine": [
+        88,
+        90
+      ],
+      "concetti": [
+        "esternalita-negativa",
+        "esternalita-positiva",
+        "teorema-di-coase",
+        "imposta-pigouviana"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nello studio delle esternalità e dei rimedi proposti dagli economisti, abbina ogni caso concreto al concetto economico a cui si collega.",
+      "coppie": [
+        [
+          "Inquinamento di un fiume da parte di una fabbrica",
+          "Esternalità negativa"
+        ],
+        [
+          "Vaccino che protegge anche i non vaccinati",
+          "Esternalità positiva"
+        ],
+        [
+          "Tributo pari al danno per unità",
+          "Imposta pigouviana"
+        ],
+        [
+          "Diritto di proprietà sul fiume assegnato a un soggetto",
+          "Teorema di Coase"
+        ]
+      ]
+    },
+    {
+      "id": "u12-q052",
+      "lezione": "u12-l3",
+      "livello": "medio",
+      "pagine": [
+        91,
+        92
+      ],
+      "concetti": [
+        "escludibilita",
+        "rivalita-nel-consumo",
+        "bene-pubblico-puro",
+        "free-riding"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nella classificazione economica dei beni secondo escludibilità e rivalità, abbina ogni bene o comportamento alla categoria corretta.",
+      "coppie": [
+        [
+          "Pasto in un ristorante",
+          "Bene privato"
+        ],
+        [
+          "Illuminazione stradale",
+          "Bene pubblico puro"
+        ],
+        [
+          "Biglietto di ingresso a un concerto",
+          "Escludibile e non rivale"
+        ],
+        [
+          "Attendere che paghino gli altri",
+          "Free riding"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Asimmetrie, esternalità e beni pubblici",
+    "nota": "tre casi in cui il mercato da solo non basta",
+    "concetto": "fallimenti-del-mercato",
+    "figli": [
+      {
+        "testo": "Asimmetrie informative",
+        "nota": "una parte sa più dell'altra",
+        "figli": [
+          {
+            "testo": "Asimmetria informativa",
+            "nota": "fallimento del mercato",
+            "concetto": "asimmetria-informativa",
+            "figli": [
+              {
+                "testo": "Prima del contratto",
+                "nota": "informazione nascosta",
+                "figli": [
+                  {
+                    "testo": "Selezione avversa",
+                    "nota": "restano i tipi peggiori",
+                    "concetto": "selezione-avversa"
+                  }
+                ]
+              },
+              {
+                "testo": "Dopo il contratto",
+                "nota": "azioni nascoste",
+                "figli": [
+                  {
+                    "testo": "Azzardo morale",
+                    "nota": "scarica il rischio sull'altro",
+                    "concetto": "azzardo-morale"
+                  },
+                  {
+                    "testo": "Modello principale-agente",
+                    "nota": "il principale non vede l'agente",
+                    "concetto": "modello-principale-agente"
+                  }
+                ]
+              },
+              {
+                "testo": "Rimedi",
+                "nota": "portare le informazioni allo scoperto",
+                "figli": [
+                  {
+                    "testo": "Signaling e screening",
+                    "nota": "segnala chi sa, seleziona chi non sa",
+                    "concetto": "signaling-e-screening"
+                  },
+                  {
+                    "testo": "Clausole contrattuali",
+                    "nota": "allineano gli interessi"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Mercato dei bidoni",
+            "nota": "auto usate: il prezzo medio scaccia le buone",
+            "concetto": "mercato-dei-bidoni",
+            "figli": [
+              {
+                "testo": "George Akerlof",
+                "nota": "articolo del 1970",
+                "concetto": "george-akerlof"
+              },
+              {
+                "testo": "Prezzo di riserva",
+                "nota": "massimo che il compratore paga",
+                "concetto": "prezzo-di-riserva"
+              },
+              {
+                "testo": "Prezzo medio",
+                "nota": "0,5 per 1.200 più 0,5 per 2.400"
+              },
+              {
+                "testo": "Esito",
+                "nota": "restano i bidoni o il mercato sparisce"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Esternalità",
+        "nota": "costi o benefici che ricadono su terzi",
+        "figli": [
+          {
+            "testo": "Esternalità",
+            "nota": "fallimento del mercato",
+            "concetto": "esternalita",
+            "figli": [
+              {
+                "testo": "Esternalità negativa",
+                "nota": "il mercato produce troppo",
+                "concetto": "esternalita-negativa",
+                "figli": [
+                  {
+                    "testo": "Costo marginale sociale",
+                    "nota": "privato più esternalità",
+                    "concetto": "costo-marginale-sociale"
+                  },
+                  {
+                    "testo": "Imposta pigouviana",
+                    "nota": "pari all'esternalità marginale",
+                    "concetto": "imposta-pigouviana"
+                  },
+                  {
+                    "testo": "Perdita secca",
+                    "nota": "costo tollerabile dell'imposta",
+                    "concetto": "perdita-secca"
+                  },
+                  {
+                    "testo": "Regolamentazione",
+                    "nota": "limiti diretti alle quantità"
+                  }
+                ]
+              },
+              {
+                "testo": "Esternalità positiva",
+                "nota": "il mercato produce troppo poco",
+                "concetto": "esternalita-positiva",
+                "figli": [
+                  {
+                    "testo": "Beneficio marginale",
+                    "nota": "sociale maggiore del privato",
+                    "concetto": "beneficio-marginale"
+                  },
+                  {
+                    "testo": "Sussidio e incentivo",
+                    "nota": "sposta la domanda a destra"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Teorema di Coase",
+            "nota": "diritti di proprietà ben definiti",
+            "concetto": "teorema-di-coase",
+            "figli": [
+              {
+                "testo": "Ronald Coase",
+                "nota": "articolo del 1960",
+                "concetto": "ronald-coase"
+              },
+              {
+                "testo": "Diritto da assegnare",
+                "nota": "non conta a chi"
+              },
+              {
+                "testo": "Costi di transazione",
+                "nota": "limite pratico degli accordi",
+                "concetto": "costi-di-transazione",
+                "figli": [
+                  {
+                    "testo": "Diritti non definibili",
+                    "nota": "aria e inquinamento atmosferico"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Beni pubblici",
+        "nota": "né escludibili né rivali",
+        "figli": [
+          {
+            "testo": "Bene pubblico puro",
+            "nota": "il mercato non lo produce",
+            "concetto": "bene-pubblico-puro",
+            "figli": [
+              {
+                "testo": "Escludibilità",
+                "nota": "impedire il consumo a chi non paga",
+                "concetto": "escludibilita"
+              },
+              {
+                "testo": "Rivalità nel consumo",
+                "nota": "un consumo esclude l'altro",
+                "concetto": "rivalita-nel-consumo"
+              },
+              {
+                "testo": "Free riding",
+                "nota": "ciascuno attende che paghino gli altri",
+                "concetto": "free-riding",
+                "figli": [
+                  {
+                    "testo": "Strategia dominante",
+                    "nota": "non pagare conviene sempre",
+                    "concetto": "strategia-dominante"
+                  },
+                  {
+                    "testo": "First best",
+                    "nota": "tutti pagano e il bene si produce",
+                    "concetto": "first-best-e-second-best"
+                  }
+                ]
+              },
+              {
+                "testo": "Condizione di Samuelson",
+                "nota": "somma dei saggi marginali",
+                "concetto": "condizione-di-samuelson",
+                "figli": [
+                  {
+                    "testo": "Paul Samuelson",
+                    "nota": "articolo del 1954",
+                    "concetto": "paul-samuelson"
+                  },
+                  {
+                    "testo": "Saggio marginale di sostituzione",
+                    "nota": "valore per il singolo",
+                    "concetto": "saggio-marginale-di-sostituzione"
+                  },
+                  {
+                    "testo": "Saggio marginale di trasformazione",
+                    "nota": "costo marginale di fornitura",
+                    "concetto": "saggio-marginale-di-trasformazione"
+                  },
+                  {
+                    "testo": "Domanda del bene pubblico",
+                    "nota": "somma verticale dei benefici",
+                    "concetto": "curva-di-domanda"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Fornitura pubblica",
+            "nota": "lo Stato produce e finanzia con imposte",
+            "figli": [
+              {
+                "testo": "Esempi",
+                "nota": "illuminazione stradale, sicurezza, musica"
+              },
+              {
+                "testo": "Esempio numerico",
+                "nota": "0,50 più 0,60 uguale 1,10"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

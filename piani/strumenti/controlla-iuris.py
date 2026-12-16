@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Controllo del testo IURIS (Originale scritto da noi) contro le fonti.
 
-Uso: python3 piani/strumenti/controlla-iuris.py <file.txt> [<file.txt> …]  [--json] [--fonte=<testo.txt>] [--extra=<testo.txt>]
+Uso: python3 piani/strumenti/controlla-iuris.py <file.txt> [<file.txt> …]  [--json] [--fonte=<testo.txt>] [--extra=<testo.txt>] [--rigoroso]
 Romano: --fonte="Diritto Romano /00 - Appunti e fonti/testo/pennacchio.txt" --extra=(stessa)
+Materie nuove (anni 2–5): passare SEMPRE --fonte e --extra (i predefiniti sono quelli di costituzionale) e --rigoroso:
+  --extra si può ripetere (più file); --rigoroso fa fallire anche le pagine «a vuoto» (nessuna pagina fonte con lo
+  stesso numero) e i file fonte/extra senza righe «=== pagina N ===». Nell'uscita --json ogni pagina ha anche
+  "citazioni" (parole tra «…») e "senzaFonte".
 
 Il testo IURIS è diviso «=== pagina N ===»: la pagina N riscrive la pagina N del riassunto Martines
 (stessa numerazione), con dentro i temi del percorso A-L (Bin-Pitruzzella) che le appartengono.
@@ -48,16 +52,24 @@ def riferimenti(t):
 
 def main():
     global MART, BINP
+    extra = []
     for a in sys.argv[1:]:
         # --fonte=<testo per pagina della materia> (default: Martines) e --extra=<altra fonte per l'originalità>
         if a.startswith('--fonte='): MART = Path(a.split('=', 1)[1])
-        if a.startswith('--extra='): BINP = Path(a.split('=', 1)[1])
+        if a.startswith('--extra='): extra.append(Path(a.split('=', 1)[1]))
+    if extra: BINP = extra[0]
+    else: extra = [BINP]
+    rigoroso = '--rigoroso' in sys.argv
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     if not args:
         print(__doc__); sys.exit(2)
     mart = pagine(MART)
+    if rigoroso:
+        for f, pp in [(MART, mart)] + [(e, pagine(e)) for e in extra]:
+            if not pp:
+                print(f'ERRORE {f}: nessuna riga «=== pagina N ===» (il controllo sarebbe a vuoto)'); sys.exit(2)
     fonti_g = set()
-    for p in list(mart.values()) + list(pagine(BINP).values()):
+    for p in list(mart.values()) + [q for e in extra for q in pagine(e).values()]:
         fonti_g |= grammi(parole(p))
     errori, righe = 0, []
     for f in args:
@@ -82,8 +94,11 @@ def main():
             if not (0.8 <= nw / ns <= 2.2) and src.strip(): avv.append(f'lunghezza {nw}/{ns} parole = {nw/ns:.2f}')
             if forma: avv.append(f'diario di lezione: {", ".join(forma[:3])}')
             if trattini: avv.append(f'{trattini} righe con «- »: usare «• » per gli elenchi')
+            senza_fonte = not src.strip()
+            if senza_fonte and rigoroso: err.append('nessuna pagina della fonte con questo numero (controllo a vuoto)')
+            citazioni = sum(len(parole(m)) for m in re.findall(r'«([^»]{0,1200})»', testo))
             if err: errori += 1
-            righe.append({'file': f, 'pagina': n, 'parole': nw, 'paroleFonte': ns, 'errori': err, 'avvisi': avv})
+            righe.append({'file': f, 'pagina': n, 'parole': nw, 'paroleFonte': ns, 'citazioni': citazioni, 'senzaFonte': senza_fonte, 'errori': err, 'avvisi': avv})
     if '--json' in sys.argv:
         print(json.dumps(righe, ensure_ascii=False, indent=1))
     else:
@@ -91,7 +106,7 @@ def main():
             if r['errori'] or r['avvisi']:
                 print(f"p. {r['pagina']}: " + ' | '.join(['ERRORE ' + e for e in r['errori']] + r['avvisi']))
         tot = sum(r['parole'] for r in righe); tf = sum(r['paroleFonte'] for r in righe)
-        print(f"{len(righe)} pagine, {tot} parole (fonte Martines {tf}); pagine con errori: {errori}")
+        print(f"{len(righe)} pagine, {tot} parole (fonte {Path(MART).name} {tf}); pagine con errori: {errori}")
     sys.exit(1 if errori else 0)
 
 if __name__ == '__main__':

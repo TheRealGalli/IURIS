@@ -1,0 +1,259 @@
+{
+  "versione": 1,
+  "nota": "Tabella unica delle materie (app e script). Ordine dell'array = ordine dei riquadri dentro ogni gruppo-anno. stato: «pronta» = entra nel manifest al sync; «in-arrivo» = riquadro spento, il sync la salta anche se ha unità. classi: per id di classe { anno, semestre, cfu, docente } oppure { opzionale: true, ... }; assente = la classe non ha la materia. Lo slug non si cambia mai (chiave dei progressi) e deve derivare dalla cartella. Istruzioni in AGENTS.md, «Aggiungere una materia».",
+  "materie": [
+    {
+      "slug": "filosofia-del-diritto", "cartella": "Filosofia del Diritto", "nome": "Filosofia del diritto", "breve": "Filosofia del diritto",
+      "area": "filosofia", "colore": "#2f5d8a", "icona": "materia-filosofia", "stato": "pronta", "originali": true,
+      "classi": { "uniba-lmg-1-al": { "anno": 1, "docente": "Antonio Incampo" } }
+    },
+    {
+      "slug": "filosofia-del-diritto-mz", "cartella": "Filosofia del Diritto MZ", "nome": "Filosofia del diritto", "breve": "Filosofia del diritto",
+      "area": "filosofia", "colore": "#37679a", "icona": "materia-filosofia", "stato": "pronta", "originali": true,
+      "classi": { "uniba-lmg-1-mz": { "anno": 1, "docente": "M. Mangini" } }
+    },
+    {
+      "slug": "filosofia-del-diritto-ssg", "cartella": "Filosofia del Diritto SSG", "nome": "Filosofia del diritto", "breve": "Filosofia del diritto",
+      "area": "filosofia", "colore": "#33628f", "icona": "materia-filosofia", "stato": "pronta", "originali": true,
+      "classi": { "uniba-ssg-1": { "anno": 1, "docente": "Guglielmo Siniscalchi" } }
+    },
+    {
+      "slug": "diritto-romano", "cartella": "Diritto Romano ", "nome": "Storia del diritto romano", "breve": "Diritto romano",
+      "area": "romanistica", "colore": "#9a3b2e", "icona": "materia-romano", "stato": "pronta", "originali": true,
+      "classi": {
+        "uniba-lmg-1-al": { "anno": 1, "docente": "S.R. Alessandrì" },
+        "uniba-lmg-1-mz": { "anno": 1, "docente": "Pia Starace" },
+        "uniba-ssg-1": { "anno": 1, "docente": "Pia Starace" }
+      }
+    },
+    {
+      "slug": "diritto-costituzionale", "cartella": "Diritto Costituzionale", "nome": "Diritto costituzionale", "breve": "Costituzionale",
+      "area": "costituzionale", "colore": "#3f7a52", "icona": "materia-costituzionale", "stato": "pronta", "originali": true, "norme": ["l-87-1953"],
+      "classi": {
+        "uniba-lmg-1-al": { "anno": 1, "docente": "A. Torre" },
+        "uniba-lmg-1-mz": { "anno": 1, "docente": "R.G. Rodio" },
+        "uniba-ssg-1": { "anno": 1, "docente": "Andrea Bonomi" }
+      }
+    },
+    {
+      "slug": "diritto-privato", "cartella": "Diritto Privato", "nome": "Istituzioni di diritto privato", "breve": "Diritto privato",
+      "area": "privato", "colore": "#b07a1e", "icona": "materia-privato", "stato": "pronta", "originali": true,
+      "classi": {
+        "uniba-lmg-1-al": { "anno": 1, "docente": "Michele Lobuono" },
+        "uniba-lmg-1-mz": { "anno": 1, "docente": "Mauro Pennasilico" },
+        "uniba-ssg-1": { "anno": 1, "docente": "Michele Lobuono" }
+      }
+    },
+    {
+      "slug": "storia-del-diritto-italiano", "cartella": "Storia del Diritto Italiano", "nome": "Storia del diritto italiano", "breve": "Storia del diritto italiano",
+      "area": "storia", "colore": "#6b5b95", "icona": "materia-storia", "stato": "pronta", "originali": true,
+      "classi": {
+        "uniba-lmg-1-al": { "anno": 1, "cfu": 10, "docente": "Francesco Mastroberti" },
+        "uniba-lmg-1-mz": { "anno": 1, "cfu": 10, "docente": "Francesco Mastroberti" },
+        "uniba-ssg-1": { "anno": 1, "cfu": 9, "docente": "Francesco Mastroberti" }
+      }
+    },
+    {
+      "slug": "istituzioni-di-diritto-romano", "cartella": "Istituzioni di Diritto Romano", "nome": "Istituzioni di diritto romano", "breve": "Istituzioni di diritto romano",
+      "area": "romanistica", "colore": "#a8456f", "icona": "materia-istituzioni", "stato": "in-arrivo", "originali": false,
+      "classi": {
+        "uniba-lmg-1-al": { "anno": 1, "semestre": "II", "cfu": 9, "docente": "Andrea Lovato" },
+        "uniba-lmg-1-mz": { "anno": 1, "semestre": "II", "cfu": 9, "docente": "Daniele Vittorio Piacente" }
+      }
+    },
+    {
+      "slug": "abilita-informatiche-per-giuristi", "cartella": "Abilita Informatiche per Giuristi", "nome": "Abilità informatiche per giuristi", "breve": "Abilità informatiche",
+      "area": "informatica", "colore": "#2f7f86", "icona": "materia-informatica", "stato": "in-arrivo", "originali": false,
+      "classi": { "uniba-lmg-1-al": { "anno": 4, "semestre": "I", "cfu": 3, "docente": "Ugo Lopez" }, "uniba-lmg-1-mz": { "anno": 4, "semestre": "I", "cfu": 3, "docente": "Ugo Lopez" }, "uniba-ssg-1": { "anno": 1, "semestre": "I", "cfu": 3, "docente": "Ugo Lopez" } }
+    },
+    {
+      "slug": "lingua-inglese", "cartella": "Lingua Inglese", "nome": "Lingua inglese", "breve": "Lingua inglese",
+      "area": "lingue", "colore": "#5c6b7a", "icona": "materia-inglese", "stato": "in-arrivo", "originali": false,
+      "classi": { "uniba-ssg-1": { "anno": 1, "semestre": "II", "cfu": 6, "docente": "Paola Francesca Rizzi" } }
+    },
+    {"slug": "diritto-commerciale-1", "cartella": "Diritto Commerciale 1", "nome": "Diritto commerciale 1", "breve": "Commerciale 1", "area": "commerciale", "colore": "#0e7490", "stato": "pronta", "originali": true, "norme": ["tub", "codice-crisi", "tuf"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 2, "semestre": "II", "cfu": 6, "docente": "Francesca Vessia"},
+        "uniba-lmg-1-mz": {"anno": 2, "semestre": "II", "cfu": 6, "docente": "Massimo Di Rienzo"},
+        "uniba-ssg-1": {"anno": 2, "semestre": "II", "cfu": 6, "docente": "Vincenzo Vito Chionna"}
+      }
+    },
+    {"slug": "diritto-del-lavoro", "cartella": "Diritto del Lavoro", "nome": "Diritto del lavoro", "breve": "Diritto del lavoro", "area": "lavoro", "colore": "#b45309", "stato": "in-arrivo", "originali": false, "norme": ["statuto-lavoratori", "l-604-1966", "dlgs-23-2015", "dlgs-81-2015", "l-146-1990", "dlgs-165-2001"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 2, "semestre": "Annuale", "cfu": 12, "docente": "Marco Barbieri"},
+        "uniba-lmg-1-mz": {"anno": 2, "semestre": "Annuale", "cfu": 12, "docente": "Roberto Voza"},
+        "uniba-ssg-1": {"anno": 2, "semestre": "Annuale", "cfu": 12, "docente": "Vimercati"}
+      }
+    },
+    {"slug": "diritto-ecclesiastico", "cartella": "Diritto Ecclesiastico", "nome": "Diritto ecclesiastico", "breve": "Ecclesiastico", "area": "ecclesiastico", "colore": "#7a4fa3", "stato": "pronta", "originali": true, "norme": ["accordo-villa-madama"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 2, "semestre": "I", "cfu": 9, "docente": "Carmela Ventrella"},
+        "uniba-lmg-1-mz": {"anno": 2, "semestre": "I", "cfu": 9, "docente": "Carmela Ventrella"},
+        "uniba-ssg-1": {"anno": 2, "semestre": "I", "cfu": 6, "docente": "Martucci"}
+      }
+    },
+    {"slug": "diritto-internazionale", "cartella": "Diritto Internazionale", "nome": "Diritto internazionale", "breve": "Internazionale", "area": "internazionale", "colore": "#1e6fb8", "stato": "pronta", "originali": true, "norme": ["l-218-1995"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 2, "semestre": "I", "cfu": 9, "docente": "Marina Castellaneta"},
+        "uniba-lmg-1-mz": {"anno": 2, "semestre": "I", "cfu": 9, "docente": "Antonio Leandro"},
+        "uniba-ssg-1": {"anno": 2, "semestre": "II", "cfu": 9, "docente": "Ingravallo"}
+      }
+    },
+    {"slug": "economia-politica", "cartella": "Economia Politica", "nome": "Economia politica", "breve": "Economia politica", "area": "economia", "colore": "#4d7c0f", "stato": "pronta", "originali": true,
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 2, "cfu": 9, "docente": "Annunziata De Felice"},
+        "uniba-lmg-1-mz": {"anno": 2, "cfu": 9, "docente": "Annunziata De Felice"},
+        "uniba-ssg-1": {"anno": 2, "semestre": "II", "cfu": 9, "docente": "Annunziata De Felice"}
+      }
+    },
+    {"slug": "inglese-giuridico", "cartella": "Inglese Giuridico", "nome": "Inglese giuridico", "breve": "Inglese giuridico", "area": "lingue", "colore": "#64748b", "icona": "materia-inglese", "stato": "pronta", "originali": true,
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 2, "semestre": "I", "cfu": 6, "docente": "Maria Dicosola"},
+        "uniba-lmg-1-mz": {"anno": 2, "semestre": "I", "cfu": 6, "docente": "Maria Dicosola"}
+      }
+    },
+    {"slug": "diritto-amministrativo-1", "cartella": "Diritto Amministrativo 1", "nome": "Diritto amministrativo 1", "breve": "Amministrativo 1", "area": "amministrativo", "colore": "#2e7d5b", "stato": "in-arrivo", "originali": false, "norme": ["l-241-1990", "dlgs-165-2001", "codice-contratti-pubblici"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 3, "semestre": "II", "cfu": 9, "docente": "Agostino Meale"},
+        "uniba-lmg-1-mz": {"anno": 3, "semestre": "II", "cfu": 9, "docente": "Giuseppe Andrea Primerano"},
+        "uniba-ssg-1": {"anno": 3, "semestre": "II", "cfu": 9, "docente": "Giuseppe Andrea Primerano"}
+      }
+    },
+    {"slug": "diritto-commerciale-2", "cartella": "Diritto Commerciale 2", "nome": "Diritto commerciale 2", "breve": "Commerciale 2", "area": "commerciale", "colore": "#155e75", "stato": "in-arrivo", "originali": false, "norme": ["codice-crisi", "tuf", "tub"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 3, "semestre": "I", "cfu": 9, "docente": "Vincenzo Vito Chionna"},
+        "uniba-lmg-1-mz": {"anno": 3, "semestre": "I", "cfu": 9, "docente": "Massimo Di Rienzo"},
+        "uniba-ssg-1": {"anno": 3, "semestre": "I", "cfu": 9, "docente": "Massimo Di Rienzo"}
+      }
+    },
+    {"slug": "diritto-dell-unione-europea", "cartella": "Diritto dell Unione Europea", "nome": "Diritto dell'Unione europea", "breve": "Unione europea", "area": "internazionale", "colore": "#2456a6", "stato": "in-arrivo", "originali": false, "norme": ["tue", "tfue", "carta-ue"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 3, "cfu": 9, "docente": "Antonietta Damato"},
+        "uniba-lmg-1-mz": {"anno": 3, "cfu": 9, "docente": "Antonietta Damato"},
+        "uniba-ssg-1": {"anno": 3, "semestre": "I", "cfu": 6, "docente": "Antonietta Damato"}
+      }
+    },
+    {"slug": "diritto-penale-1", "cartella": "Diritto Penale 1", "nome": "Diritto penale 1", "breve": "Penale 1", "area": "penale", "colore": "#a23b3b", "stato": "in-arrivo", "originali": false, "norme": ["codice-penale"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 3, "semestre": "II", "cfu": 6, "docente": "Filippo Bottalico"},
+        "uniba-lmg-1-mz": {"anno": 3, "semestre": "II", "cfu": 6, "docente": "Vincenzo Bruno Muscatiello"},
+        "uniba-ssg-1": {"anno": 3, "semestre": "II", "cfu": 6, "docente": "Persio"}
+      }
+    },
+    {"slug": "diritto-tributario", "cartella": "Diritto Tributario", "nome": "Diritto tributario", "breve": "Tributario", "area": "tributario", "colore": "#a16207", "stato": "in-arrivo", "originali": false, "norme": ["statuto-contribuente", "dlgs-546-1992", "tu-giustizia-tributaria", "tuir", "dpr-600-1973", "dpr-633-1972"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 3, "semestre": "I", "cfu": 9, "docente": "Antonio Felice Uricchio"},
+        "uniba-lmg-1-mz": {"anno": 3, "semestre": "I", "cfu": 9, "docente": "Gianluca Selicato"},
+        "uniba-ssg-1": {"anno": 2, "semestre": "I", "cfu": 9, "docente": "Antonio Felice Uricchio"}
+      }
+    },
+    {"slug": "diritto-dei-mercati-agroalimentari", "cartella": "Diritto dei Mercati Agroalimentari", "nome": "Diritto dei mercati agroalimentari", "breve": "Mercati agroalimentari", "area": "agrario", "colore": "#6b8e23", "stato": "in-arrivo", "originali": false,
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 3, "semestre": "II", "cfu": 9, "docente": "Irene Canfora"},
+        "uniba-lmg-1-mz": {"anno": 3, "semestre": "II", "cfu": 9, "docente": "Irene Canfora"}
+      }
+    },
+    {"slug": "diritto-penale-2", "cartella": "Diritto Penale 2", "nome": "Diritto penale 2", "breve": "Penale 2", "area": "penale", "colore": "#8a2f2f", "stato": "in-arrivo", "originali": false, "norme": ["codice-penale"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 4, "semestre": "I", "cfu": 9, "docente": "Filippo Bottalico"},
+        "uniba-lmg-1-mz": {"anno": 4, "semestre": "I", "cfu": 9, "docente": "Vincenzo Bruno Muscatiello"}
+      }
+    },
+    {"slug": "diritto-amministrativo-2", "cartella": "Diritto Amministrativo 2", "nome": "Diritto amministrativo 2", "breve": "Amministrativo 2", "area": "amministrativo", "colore": "#256b4d", "stato": "in-arrivo", "originali": false, "norme": ["cpa"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 4, "semestre": "I", "cfu": 9, "docente": "Agostino Meale"},
+        "uniba-lmg-1-mz": {"anno": 4, "semestre": "I", "cfu": 9, "docente": "Giuseppe Andrea Primerano"}
+      }
+    },
+    {"slug": "diritto-costituzionale-comparato", "cartella": "Diritto Costituzionale Comparato", "nome": "Diritto costituzionale comparato", "breve": "Costituzionale comparato", "area": "comparato", "colore": "#4f8a6b", "stato": "in-arrivo", "originali": false,
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 4, "semestre": "I", "cfu": 9, "docente": "Marina Calamo Specchia"},
+        "uniba-lmg-1-mz": {"anno": 4, "semestre": "I", "cfu": 9, "docente": "Marina Calamo Specchia"}
+      }
+    },
+    {"slug": "diritto-processuale-penale-1", "cartella": "Diritto Processuale Penale 1", "nome": "Diritto processuale penale 1", "breve": "Processuale penale 1", "area": "processuale", "colore": "#7f3f5f", "stato": "in-arrivo", "originali": false, "norme": ["codice-procedura-penale"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 4, "semestre": "II", "cfu": 9, "docente": "Marilena Colamussi"},
+        "uniba-lmg-1-mz": {"anno": 4, "semestre": "II", "cfu": 9, "docente": "Nicola Triggiani"}
+      }
+    },
+    {"slug": "diritto-processuale-civile-1", "cartella": "Diritto Processuale Civile 1", "nome": "Diritto processuale civile 1", "breve": "Processuale civile 1", "area": "processuale", "colore": "#5a5f9a", "stato": "in-arrivo", "originali": false, "norme": ["codice-procedura-civile", "disp-att-cpc"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 4, "semestre": "II", "cfu": 9, "docente": "Domenico Dalfino"},
+        "uniba-lmg-1-mz": {"anno": 4, "semestre": "II", "cfu": 9, "docente": "Giovanna Reali"}
+      }
+    },
+    {"slug": "diritto-civile-1", "cartella": "Diritto Civile 1", "nome": "Diritto civile 1", "breve": "Civile 1", "area": "privato", "colore": "#c08a2e", "stato": "in-arrivo", "originali": false,
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 4, "semestre": "II", "cfu": 6, "docente": "Mariano Robles"},
+        "uniba-lmg-1-mz": {"anno": 4, "semestre": "II", "cfu": 6, "docente": "Mariano Robles"}
+      }
+    },
+    {"slug": "sociologia-del-diritto", "cartella": "Sociologia del Diritto", "nome": "Sociologia del diritto", "breve": "Sociologia del diritto", "area": "filosofia", "colore": "#5b7a99", "stato": "in-arrivo", "originali": false,
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 5, "semestre": "I", "cfu": 9, "docente": "Ivan Pupolizio"},
+        "uniba-lmg-1-mz": {"anno": 5, "semestre": "I", "cfu": 9, "docente": "Ivan Pupolizio"}
+      }
+    },
+    {"slug": "diritto-processuale-penale-2", "cartella": "Diritto Processuale Penale 2", "nome": "Diritto processuale penale 2", "breve": "Processuale penale 2", "area": "processuale", "colore": "#6d3552", "stato": "in-arrivo", "originali": false, "norme": ["codice-procedura-penale"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 5, "semestre": "I", "cfu": 6, "docente": "Marilena Colamussi"},
+        "uniba-lmg-1-mz": {"anno": 5, "semestre": "I", "cfu": 6, "docente": "Nicola Triggiani"}
+      }
+    },
+    {"slug": "diritto-processuale-civile-2", "cartella": "Diritto Processuale Civile 2", "nome": "Diritto processuale civile 2", "breve": "Processuale civile 2", "area": "processuale", "colore": "#4c5187", "stato": "in-arrivo", "originali": false, "norme": ["codice-procedura-civile", "disp-att-cpc"],
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 5, "semestre": "I", "cfu": 6, "docente": "Domenico Dalfino"},
+        "uniba-lmg-1-mz": {"anno": 5, "semestre": "I", "cfu": 6, "docente": "Domenico Dalfino"}
+      }
+    },
+    {"slug": "diritto-civile-2", "cartella": "Diritto Civile 2", "nome": "Diritto civile 2", "breve": "Civile 2", "area": "privato", "colore": "#a87722", "stato": "in-arrivo", "originali": false,
+      "classi": {
+        "uniba-lmg-1-al": {"anno": 5, "semestre": "I", "cfu": 9, "docente": "Mariano Robles"},
+        "uniba-lmg-1-mz": {"anno": 5, "semestre": "I", "cfu": 9, "docente": "Mariano Robles"}
+      }
+    },
+    {"slug": "ordinamento-giudiziario", "cartella": "Ordinamento Giudiziario", "nome": "Ordinamento giudiziario", "breve": "Ordinamento giudiziario", "area": "processuale", "colore": "#6a6f8f", "stato": "in-arrivo", "originali": false, "norme": ["ordinamento-giudiziario"],
+      "classi": {
+        "uniba-lmg-1-al": {"opzionale": true, "semestre": "II", "cfu": 9, "docente": "Deluca"},
+        "uniba-lmg-1-mz": {"opzionale": true, "semestre": "II", "cfu": 9, "docente": "Deluca"},
+        "uniba-ssg-1": {"opzionale": true, "semestre": "II", "cfu": 9, "docente": "Deluca"}
+      }
+    },
+    {"slug": "diritto-canonico", "cartella": "Diritto Canonico", "nome": "Diritto canonico", "breve": "Diritto canonico", "area": "ecclesiastico", "colore": "#8e5bb5", "stato": "in-arrivo", "originali": false,
+      "classi": {
+        "uniba-lmg-1-al": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Carmela Ventrella"},
+        "uniba-lmg-1-mz": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Carmela Ventrella"},
+        "uniba-ssg-1": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Carmela Ventrella"}
+      }
+    },
+    {"slug": "diritto-di-famiglia", "cartella": "Diritto di Famiglia", "nome": "Diritto di famiglia", "breve": "Diritto di famiglia", "area": "privato", "colore": "#c9973f", "stato": "in-arrivo", "originali": false, "norme": ["l-898-1970", "l-184-1983", "l-76-2016"],
+      "classi": {
+        "uniba-lmg-1-al": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Costantino"},
+        "uniba-lmg-1-mz": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Costantino"},
+        "uniba-ssg-1": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Costantino"}
+      }
+    },
+    {"slug": "diritto-agrario", "cartella": "Diritto Agrario", "nome": "Diritto agrario", "breve": "Diritto agrario", "area": "agrario", "colore": "#7a9a2e", "stato": "in-arrivo", "originali": false,
+      "classi": {
+        "uniba-lmg-1-al": {"opzionale": true, "semestre": "II", "cfu": 9, "docente": "Genovese"},
+        "uniba-lmg-1-mz": {"opzionale": true, "semestre": "II", "cfu": 9, "docente": "Genovese"},
+        "uniba-ssg-1": {"opzionale": true, "semestre": "II", "cfu": 9, "docente": "Genovese"}
+      }
+    },
+    {"slug": "criminologia", "cartella": "Criminologia", "nome": "Criminologia", "breve": "Criminologia", "area": "penale", "colore": "#9c4a5a", "stato": "in-arrivo", "originali": false, "norme": ["codice-penale"],
+      "classi": {
+        "uniba-lmg-1-al": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Pasculli"},
+        "uniba-lmg-1-mz": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Pasculli"},
+        "uniba-ssg-1": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Pasculli"}
+      }
+    },
+    {"slug": "diritto-penale-del-lavoro", "cartella": "Diritto Penale del Lavoro", "nome": "Diritto penale del lavoro", "breve": "Penale del lavoro", "area": "penale", "colore": "#b04a4a", "stato": "in-arrivo", "originali": false, "norme": ["codice-penale", "dlgs-231-2001"],
+      "classi": {
+        "uniba-lmg-1-al": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Filippo Bottalico"},
+        "uniba-lmg-1-mz": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Filippo Bottalico"},
+        "uniba-ssg-1": {"opzionale": true, "semestre": "I", "cfu": 9, "docente": "Filippo Bottalico"}
+      }
+    }
+  ]
+}

@@ -109,13 +109,27 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
 .materia-casella { position: relative; min-width: 0; scroll-snap-align: start; scroll-margin-top: 4px; }
 .materia-griglia.altre-sotto .materia-lista { -webkit-mask-image: linear-gradient(#000 calc(100% - 18px), transparent); mask-image: linear-gradient(#000 calc(100% - 18px), transparent); }
 @keyframes materia-accenno { 0%, 100% { transform: none; } 45%, 55% { transform: translateY(-30px); } }
-.materia-lista.accenno .materia-casella { animation: materia-accenno 1.3s ease-in-out .9s 1 both; }
-@media (prefers-reduced-motion: reduce) { .materia-lista.accenno .materia-casella { animation: none; } }
+/* i titoletti dei gruppi (tranne il primo, fermo in alto) si muovono con i riquadri, come in uno scorrimento vero */
+.materia-lista.accenno :is(.materia-casella, .materia-gruppo:not(:first-child)) { animation: materia-accenno 1.3s ease-in-out .9s 1 both; }
+@media (prefers-reduced-motion: reduce) { .materia-lista.accenno :is(.materia-casella, .materia-gruppo) { animation: none; } }
 .materia-nome {
-  position: fixed; z-index: 2000; width: max-content; max-width: 240px; padding: 6px 9px; border: 1px solid var(--line-2); border-radius: 8px;
+  position: fixed; z-index: 2000; width: max-content; max-width: 280px; padding: 6px 9px; border: 1px solid var(--line-2); border-radius: 8px;
   background: var(--ink); color: var(--bg); font-size: 11px; line-height: 1.35; pointer-events: none;
 }
 .materia-dettagli { display: block; opacity: .72; font-size: 10px; }
+/* Materie di più anni: titoletti fissi («Primo anno» … «Opzionali») su tutta la riga, riquadri ad altezza fissa */
+.materia-lista.a-gruppi { --gruppo-h: 22px; grid-auto-rows: auto; max-height: calc(var(--materia-h) * 2 + 16px + var(--gruppo-h)); }
+.materia-lista.a-gruppi .materia-casella { height: var(--materia-h); scroll-margin-top: calc(var(--gruppo-h) + 6px); }
+.materia-gruppo {
+  grid-column: 1 / -1; position: sticky; top: -4px; z-index: 1; height: var(--gruppo-h); margin: 0 -4px -4px; padding: 6px 6px 0;
+  display: flex; align-items: center; background: var(--griglia-bg, var(--bg)); scroll-snap-align: start;
+  font-size: 10px; text-transform: uppercase; letter-spacing: .12em; color: var(--ink-3); white-space: nowrap;
+}
+.materia-gruppo:not(:first-child) { margin-top: 4px; }
+/* Barra laterale: il titoletto prende il posto dell'etichetta «Materie» («Materie · Primo anno»), stesso carattere e
+   stesso rientro delle etichette di Studio e Backup. */
+.side .materia-gruppo { font-size: 10.5px; padding: 0 10px; gap: .55em; }
+.materia-gruppo-sep { opacity: .7; letter-spacing: 0; }
 /* Invito a inviare materiale: compatto, in fondo alla barra sopra la demo */
 .invia-materiale {
   display: flex; align-items: flex-start; gap: 9px; padding: 9px 10px; border-radius: var(--radius-s); text-decoration: none;

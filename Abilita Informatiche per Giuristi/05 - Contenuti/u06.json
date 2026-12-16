@@ -1,0 +1,1597 @@
+{
+  "id": "u06",
+  "ordine": 6,
+  "titolo": "Informatica giuridica, banche dati e processo telematico",
+  "capitolo": "Capitolo 6",
+  "pagine": [
+    17,
+    19
+  ],
+  "abstract": "Che cos'è l'informatica giuridica e come si cercano le fonti del diritto con gli strumenti informatici. L'unità ripercorre dalla giurimetria di Loevinger alla giuscibernetica di Losano, distingue informatica giuridica documentale, metadocumentale e giudiziaria, spiega banche dati testuali e bibliografiche, ricerca per estremi e testuale, operatori AND, OR, NOT e NEAR, il portale Normattiva con la multivigenza, e chiude con il processo civile, penale e amministrativo telematico. Serve all'esame scritto, che chiede operatori booleani e Normattiva.",
+  "note": "Aggiornato: Normattiva raccoglie oggi gli atti dal 1861 (non dal 1946) e il deposito degli atti nei processi civile e penale è oggi telematico per legge (d.lgs. n. 149/2022 e n. 150/2022). Summa Lex e Diritto&Diritti sono citati come esempi storici.",
+  "noteRedazione": [
+    "Pagine IURIS 17-19 (testo IURIS g2), che riscrivono le pp. 17-19 dell'ossatura: pp. 14-15 della dispensa (banche dati, ricerca, operatori, Normattiva e portali gratuiti) e p. 19 pagina di aggiornamento compilata sulle fonti ufficiali. Integrazioni: i quesiti del quiz su Normattiva e operatori booleani (esame-quiz-39...43) sono domande con esame quiz.",
+    "agg-08 (pp. 17-18): Normattiva contiene tutti gli atti normativi numerati pubblicati nella Gazzetta Ufficiale dal 1861, nel testo originario, vigente e multivigente, ed è gestita dall'Istituto Poligrafico e Zecca dello Stato (la dispensa dice «dal 1946»); Corte costituzionale (pronunce dal 1956), giustizia amministrativa, EUR-Lex gratuite; Summa Lex e Diritto&Diritti citati solo come esempi storici perché l'esistenza attuale non è verificata (dubbi). Fonte: Normattiva, Guida all'uso (piano, 15 dicembre 2026).",
+    "agg-09 (p. 19): PCT, deposito telematico obbligatorio per gradi dal 30 giugno 2014 (d.l. n. 179/2012) e oggi artt. 196-quater e 196-quinquies disp. att. c.p.c. (d.lgs. n. 149/2022); PPT con artt. 110, 111-bis e 111-ter c.p.p. (d.lgs. n. 150/2022) e calendario dei decreti ministeriali (d.m. n. 217/2023, d.m. n. 206/2025, d.m. n. 114/2026); processo amministrativo telematico dal 1 gennaio 2017. Fonte: Normattiva, d.m. 30 dicembre 2025, n. 206, e art. 111-bis c.p.p. (piano).",
+    "Date: la dispensa dice «dal 64» per il servizio americano di ricerca giuridica (interpretato come 1964, come nella dispensa; la denominazione «Law Research Service» non è verificata e il servizio non ha una voce); «fine anni sessanta» per Losano senza anno esatto. La banca dati della Corte dei conti (sentenze dal 2001) e quella del Consiglio di Stato (dal 1966, nella dispensa) sono citate come nella fonte e non verificate.",
+    "Quiz esame-quiz-39: la dispensa non dice che da Normattiva si legge la Costituzione; è un fatto verificabile sul portale (collegamento nella pagina iniziale, ricerca avanzata). Esame-quiz-43 nel file dice «Normativa», refuso per Normattiva.",
+    "Il d.m. n. 217/2023 è del 2023 (giorno non verificato: l'evento indica solo l'anno); i d.m. n. 206/2025 e n. 114/2026 sono dal piano."
+  ],
+  "lezioni": [
+    {
+      "id": "u06-l1",
+      "titolo": "Informatica giuridica e banche dati",
+      "pagine": [
+        17,
+        17
+      ],
+      "minuti": 40,
+      "sintesi": "### Dalla giurimetria alla giuscibernetica\n\nNel 1949 lo studioso americano [[lee-loevinger|Lee Loevinger]] lanciò una disciplina che chiamò [[giurimetria|giurimetria]] e che voleva usare i computer per trattare le grandi masse di dati di cui avevano bisogno le autorità antitrust. In seguito un altro studioso riprese il termine per indicare in generale l'applicazione dell'informatica al diritto e ne diede un assetto sistematico, in tre settori: l'impiego del calcolatore a fini di documentazione; la traduzione in modelli logici delle norme e delle attività dei giuristi; il pronostico sull'esito delle cause future, tema sentito soprattutto negli ordinamenti di *common law*. Dal 1964 negli Stati Uniti operò un servizio di ricerca legale con un calcolatore che conteneva precedenti giurisprudenziali e si poteva interrogare a distanza, da terminali collegati con linee telefoniche.\n\nIn Italia queste idee arrivano alla fine degli anni sessanta con [[mario-losano|Mario Losano]], che propose il nome [[giuscibernetica|giuscibernetica]] per indicare qualunque impiego della cibernetica nel diritto. La cibernetica si occupava di costruire e studiare macchine capaci di operare come se avessero un cervello. Il nome che ha poi prevalso è [[informatica-giuridica|informatica giuridica]].\n\n### Informatica giuridica in senso stretto e in senso lato\n\n| | Contenuto | Esempi |\n|---|---|---|\n| In senso stretto | Applicazione dell'informatica al diritto | Documentale, metadocumentale, giudiziaria |\n| In senso lato | In più, il diritto dell'informatica | Tutela giuridica del software, contratti conclusi con mezzi elettronici |\n\nIn senso stretto l'[[informatica-giuridica|informatica giuridica]] ha tre tipi di attività:\n\n| Tipo | Che cosa fa |\n|---|---|\n| Documentale | Riguarda le [[banca-dati-giuridica|banche dati]] giuridiche |\n| Metadocumentale | Studia e realizza programmi di consulenza giuridica |\n| Giudiziaria | Governa per via elettronica l'attività dei giudici |\n\n### L'informatica giuridica documentale\n\nL'[[informatica-giuridica-documentale|informatica giuridica documentale]] studia come classificare, immagazzinare e ritrovare con mezzi elettronici i documenti dei quattro ambiti che interessano il giurista: normativo, giurisprudenziale, dottrinale e bibliografico. Vi rientrano le norme, i provvedimenti dei giudici, gli scritti della dottrina (commentari e trattati) e le indicazioni bibliografiche, ordinati in appositi archivi digitali: le [[banca-dati-giuridica|banche dati]].\n\n### Che cos'è una banca dati\n\nUna [[banca-dati-giuridica|banca dati]] è un insieme di dati ordinati con criteri logici, da cui si possono estrarre quelli che servono con criteri di ricerca specifici. Si distingue da un semplice archivio consultabile per cinque caratteri: la libertà di scegliere il dato; la possibilità di combinare liberamente i criteri con [[operatori-booleani|operatori logici]]; l'uso di segni convenzionali quando il dato è noto solo in parte; la possibilità di indicare a quale categoria appartiene il dato cercato; il carattere colloquiale dell'interrogazione, simile a un dialogo con la macchina.\n\nLa [[banca-dati-giuridica|banca dati]] ha due componenti. La prima è la **base di dati**, formata da uno o più gruppi di documenti divisi in archivi e caratterizzata dall'**indicizzazione totale**: nella ricerca ogni parola del documento può servire da parola chiave. La seconda è il programma di interrogazione, con la sua interfaccia grafica, che confronta ciò che l'utente digita con il contenuto degli archivi e restituisce tutti i documenti in cui compaiono quei termini.\n\n### Testuali o bibliografiche, online o offline\n\nLe [[banca-dati-giuridica|banche dati]] giuridiche sono **testuali** quando contengono il testo integrale delle fonti, come leggi e sentenze, e **bibliografiche** quando offrono solo riferimenti a testi che si trovano in altre [[banca-dati-giuridica|banche dati]] testuali o su siti internet. Sul piano tecnico sono **online** se i dati stanno su un computer remoto raggiunto via internet e si aggiornano di continuo, oppure **offline** se sono su supporti ottici come i DVD e si consultano anche senza connessione, ma si aggiornano meno spesso.",
+      "puntiChiave": [
+        "Loevinger nel 1949 propone la giurimetria: uso dei computer per i dati delle autorità antitrust; il termine passa a indicare l'applicazione dell'informatica al diritto.",
+        "La giurimetria ha tre settori: documentazione, modelli logici delle norme, previsione delle sentenze.",
+        "In Italia Losano alla fine degli anni sessanta propone la giuscibernetica, applicazione della cibernetica al diritto; oggi si dice informatica giuridica.",
+        "L'informatica giuridica in senso stretto è documentale, metadocumentale (programmi di consulenza) e giudiziaria; in senso lato comprende il diritto dell'informatica.",
+        "L'informatica giuridica documentale riguarda quattro campi: normativo, giurisprudenziale, dottrinale, bibliografico.",
+        "Una banca dati ha una base di dati con indicizzazione totale e un software di interrogazione con interfaccia grafica.",
+        "Le banche dati sono testuali o bibliografiche, online (aggiornate di continuo) o offline (su DVD, aggiornate meno spesso)."
+      ],
+      "memoria": [
+        {
+          "voce": "1949",
+          "dettaglio": "Loevinger e la giurimetria"
+        },
+        {
+          "voce": "Fine anni sessanta",
+          "dettaglio": "Losano e la giuscibernetica"
+        },
+        {
+          "voce": "Tre attività",
+          "dettaglio": "documentale, metadocumentale, giudiziaria"
+        },
+        {
+          "voce": "Quattro campi",
+          "dettaglio": "normativo, giurisprudenziale, dottrinale, bibliografico"
+        },
+        {
+          "voce": "Banca dati",
+          "dettaglio": "base di dati con indicizzazione totale e software di interrogazione"
+        },
+        {
+          "voce": "Testuale e bibliografica",
+          "dettaglio": "testo integrale o solo riferimenti"
+        },
+        {
+          "voce": "Online e offline",
+          "dettaglio": "aggiornamento continuo o meno frequente"
+        }
+      ],
+      "concetti": [
+        "informatica-giuridica",
+        "giurimetria",
+        "lee-loevinger",
+        "mario-losano",
+        "giuscibernetica",
+        "informatica-giuridica-documentale",
+        "banca-dati-giuridica"
+      ]
+    },
+    {
+      "id": "u06-l2",
+      "titolo": "Ricerca normativa, Normattiva e processo telematico",
+      "pagine": [
+        18,
+        19
+      ],
+      "minuti": 45,
+      "sintesi": "### Due modi di cercare\n\nLe [[banca-dati-giuridica|banche dati]] permettono due tipi di [[ricerca-per-estremi-e-testuale|ricerca]]. La **[[ricerca-per-estremi-e-testuale|ricerca per estremi]]** non richiede competenze particolari: si scrivono la specie dell'atto, la data e il numero, ed è la strada giusta quando quegli elementi sono già noti. La **[[ricerca-per-estremi-e-testuale|ricerca testuale]]** si fa con una o più parole chiave, e serve quando gli estremi non si conoscono. I termini scritti nei campi di ricerca formano la stringa di ricerca e si combinano con criteri booleani o di prossimità.\n\n### Operatori booleani e di prossimità\n\nCon più parole chiave i risultati possono essere moltissimi e in parte fuori tema, perciò si collegano con gli [[operatori-booleani|operatori logici]]:\n\n| Operatore | Che cosa fa | Esempio |\n|---|---|---|\n| [[operatori-booleani|AND]] | Pretende che tutti i termini compaiano nel documento, a qualsiasi distanza | pubblica [[operatori-booleani|AND]] amministrazione: documenti con entrambe le parole |\n| [[operatori-booleani|OR]] | Accetta i documenti in cui compare almeno uno dei termini | pubblica [[operatori-booleani|OR]] amministrazione: documenti con una o con l'altra o con entrambe |\n| [[operatori-booleani|NOT]] | Messo prima di una parola, esclude i documenti che la contengono | pubblica NOT sicurezza: esclude i documenti con «sicurezza» |\n\nL'[[operatore-di-prossimita|operatore di prossimità]] **[[operatore-di-prossimita|NEAR]]** seleziona i documenti in cui le parole chiave compaiono entrambe a una distanza non superiore a un massimo, che dipende dalla [[banca-dati-giuridica|banca dati]]: è più preciso di AND, che non guarda la distanza.\n\n### Normattiva\n\n[[normattiva|Normattiva]] è la [[banca-dati-giuridica|banca dati]] testuale pubblica della normativa. Raccoglie gli atti normativi numerati comparsi sulla Gazzetta Ufficiale a partire dal 1861, cioè fin dall'unità d'Italia, e non dal 1946 come talvolta si legge. Di ogni atto si può leggere la versione originaria, quella in vigore a un giorno a scelta o quella [[multivigenza|multivigente]]; il portale è realizzato e gestito dall'Istituto Poligrafico e Zecca dello Stato. Offre due modalità di ricerca. Quella **semplice** usa il titolo dell'atto e non gli estremi, e richiede la presenza di tutte le parole, cioè applica l'operatore AND: i risultati sono tanti, e per ridurli basta aggiungere anche solo uno degli estremi. Quella **avanzata** consente di trovare l'atto nella forma originaria, senza le modifiche successive, anche se non è più in vigore. La norma si può vedere nel testo iniziale o con gli aggiornamenti, ricostruendo la sua vita con la [[multivigenza|multivigenza]]. Dalla pagina iniziale c'è anche un collegamento al testo della Costituzione, raggiungibile pure dalla ricerca avanzata.\n\n### Altre banche dati gratuite\n\nSono [[banche-dati-pubbliche-gratuite|consultabili da tutti]] senza costo: la [[banca-dati-giuridica|banca dati]] delle pronunce della Corte costituzionale, con sentenze e ordinanze dal 1956; le [[banca-dati-giuridica|banche dati]] della giustizia amministrativa (Consiglio di Stato e tribunali amministrativi regionali); la [[banca-dati-giuridica|banca dati]] della Corte dei conti; EUR-Lex, che offre il diritto dell'Unione europea e altri documenti delle istituzioni europee. Summa Lex e Diritto&Diritti sono esempi storici di portali di consultazione libera: l'esistenza attuale non è verificata.\n\n### Il processo telematico\n\nL'informatica giudiziaria si è concretizzata nei processi telematici, in cui atti e documenti sono formati, depositati e conservati come documenti informatici dentro un [[fascicolo-informatico|fascicolo informatico]].\n\nNel [[processo-civile-telematico|processo civile telematico]] ([[processo-civile-telematico|PCT]]) il deposito in rete degli atti degli avvocati è diventato obbligatorio per gradi a partire dal 30 giugno 2014 (d.l. n. 179/2012). La riforma Cartabia, d.lgs. n. 149/2022, ha portato la disciplina nelle disposizioni di attuazione del codice di procedura civile: gli artt. 196-quater e 196-quinquies disp. att. c.p.c. prevedono che pubblico ministero, difensori e soggetti nominati o delegati dal giudice depositino atti e documenti solo per via telematica, e telematico è anche il deposito di provvedimenti e verbali d'udienza. Si torna alla carta solo se il capo dell'ufficio lo autorizza perché i sistemi informatici non funzionano e c'è urgenza, o se il giudice ordina il deposito di singoli atti in forma cartacea. L'atto che il magistrato redige in forma elettronica è firmato digitalmente e inserito nel [[fascicolo-informatico|fascicolo informatico]]. Gli avvocati notificano, di regola, con la PEC.\n\nNel [[processo-penale-telematico|processo penale telematico]] il d.lgs. n. 150/2022 ha stabilito che gli atti scritti siano formati e conservati come documenti informatici (art. 110 c.p.p.), che atti, documenti, richieste e memorie si depositino solo con strumenti telematici (art. 111-bis c.p.p.) e che i fascicoli siano informatici (art. 111-ter c.p.p.). Fanno eccezione gli atti che parti e persona offesa compiono personalmente. L'obbligo si applica ufficio per ufficio, seguendo un calendario fissato con decreti del Ministro della giustizia (d.m. n. 217/2023 e provvedimenti successivi, da ultimo d.m. n. 206/2025 e n. 114/2026); i difensori depositano attraverso il portale del deposito degli atti penali, i magistrati con l'applicativo APP.\n\n| Processo | Obbligo telematico | Fonte principale |\n|---|---|---|\n| Civile | Dal 30 giugno 2014, per gradi | Artt. 196-quater e 196-quinquies disp. att. c.p.c. |\n| Penale | Per uffici, secondo i decreti ministeriali | Artt. 110, 111-bis e 111-ter c.p.p. |\n| Amministrativo | Dal 1° gennaio 2017 | Codice del processo amministrativo |\n| Tributario | Regola per i ricorsi alle corti di giustizia tributaria | Disciplina del processo tributario |",
+      "puntiChiave": [
+        "La ricerca per estremi si usa quando si conoscono tipo, data e numero dell'atto; la ricerca testuale quando si hanno solo parole chiave.",
+        "AND esige tutti i termini nel documento, OR almeno uno, NOT esclude un termine; NEAR esige che i termini siano vicini entro una distanza massima.",
+        "Normattiva è una banca dati testuale pubblica che raccoglie gli atti normativi numerati dal 1861, nel testo originario, vigente e multivigente.",
+        "La ricerca semplice di Normattiva usa il titolo e applica AND; quella avanzata trova anche l'atto nella forma originaria e le leggi non più in vigore.",
+        "Dalla pagina iniziale di Normattiva si accede al testo della Costituzione.",
+        "Sono gratuite le banche dati della Corte costituzionale (dal 1956), della giustizia amministrativa, della Corte dei conti e EUR-Lex.",
+        "Nel processo civile il deposito degli atti è solo telematico (artt. 196-quater e 196-quinquies disp. att. c.p.c.); nel penale vale lo stesso per gli artt. 110, 111-bis e 111-ter c.p.p."
+      ],
+      "memoria": [
+        {
+          "voce": "Normattiva",
+          "dettaglio": "atti dal 1861; testo originario, vigente, multivigente"
+        },
+        {
+          "voce": "pubblica AND amministrazione",
+          "dettaglio": "documenti con entrambe le parole"
+        },
+        {
+          "voce": "pubblica OR amministrazione",
+          "dettaglio": "documenti con almeno una delle parole"
+        },
+        {
+          "voce": "NEAR",
+          "dettaglio": "parole entro una distanza massima"
+        },
+        {
+          "voce": "30 giugno 2014",
+          "dettaglio": "obbligo del deposito telematico civile (d.l. n. 179/2012)"
+        },
+        {
+          "voce": "art. 196-quater disp. att. c.p.c.",
+          "dettaglio": "deposito solo telematico nel civile"
+        },
+        {
+          "voce": "art. 111-bis c.p.p.",
+          "dettaglio": "deposito solo telematico nel penale"
+        },
+        {
+          "voce": "1 gennaio 2017",
+          "dettaglio": "processo amministrativo telematico"
+        }
+      ],
+      "concetti": [
+        "ricerca-per-estremi-e-testuale",
+        "operatori-booleani",
+        "operatore-di-prossimita",
+        "normattiva",
+        "multivigenza",
+        "banche-dati-pubbliche-gratuite",
+        "processo-civile-telematico",
+        "processo-penale-telematico",
+        "fascicolo-informatico"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "informatica-giuridica",
+      "nome": "Informatica giuridica",
+      "tipo": "concetto",
+      "alias": [
+        "informatica del diritto",
+        "informatica giuridica in senso stretto",
+        "informatica giuridica in senso lato"
+      ],
+      "breve": "Applicazione dell'informatica al diritto; in senso lato comprende anche il diritto dell'informatica.",
+      "definizione": "Disciplina che studia le applicazioni dell'informatica alle scienze giuridiche: è il nome oggi comunemente accettato, dopo la giurimetria e la giuscibernetica. In **senso stretto** è l'applicazione dell'informatica al diritto, con tre tipi di attività: documentale (le banche dati giuridiche), metadocumentale (programmi di consulenza giuridica) e giudiziaria (la gestione elettronica dell'attività giudiziaria). In **senso lato** comprende anche il **diritto dell'informatica**, cioè gli effetti giuridici dell'uso dell'informatica nel campo del diritto, come la tutela giuridica del software o i contratti conclusi con strumenti elettronici. Non va confusa con l'informatica in generale: ha per oggetto il diritto.",
+      "pagine": [
+        17,
+        17
+      ]
+    },
+    {
+      "id": "giurimetria",
+      "nome": "Giurimetria",
+      "tipo": "concetto",
+      "alias": [
+        "jurimetrics"
+      ],
+      "breve": "Scienza proposta da Loevinger nel 1949 che usa l'informatica per elaborare dati giuridici; poi, in senso ampio, informatica giuridica.",
+      "definizione": "Nome dato nel 1949 da Lee Loevinger a una nuova scienza che auspicava l'impiego delle tecnologie informatiche per trattare le enormi quantità di dati di cui le autorità antitrust avevano bisogno. Un altro studioso adottò poi il termine per indicare in generale l'applicazione dell'informatica al diritto, e le diede un ordine sistematico in tre settori: l'uso del calcolatore per la documentazione; l'applicazione di modelli logici alle norme e alle attività giuridiche; la previsione delle sentenze future, importante nei sistemi di *common law*. È il precedente da cui nascono sia la giuscibernetica sia l'informatica giuridica.",
+      "pagine": [
+        17,
+        17
+      ]
+    },
+    {
+      "id": "lee-loevinger",
+      "nome": "Lee Loevinger",
+      "tipo": "persona",
+      "alias": [
+        "Loevinger"
+      ],
+      "breve": "Studioso americano che nel 1949 presentò la giurimetria, uso dei computer per i dati giuridici.",
+      "definizione": "Studioso americano che nel 1949 presentò una nuova scienza da lui chiamata giurimetria, per l'uso delle tecnologie informatiche nel trattare le enormi quantità di dati necessari alle agenzie antitrust. Il suo nome è legato all'inizio del dialogo tra informatica e diritto: dal punto di vista di Loevinger il computer serve a organizzare e analizzare dati giuridici in modo sistematico, e non solo a conservare documenti. Altri studiosi usarono poi la sua parola per indicare l'applicazione dell'informatica al diritto, e in Italia la giuscibernetica di Losano ne riprese le idee alla fine degli anni sessanta.",
+      "pagine": [
+        17,
+        17
+      ]
+    },
+    {
+      "id": "mario-losano",
+      "nome": "Mario G. Losano",
+      "tipo": "persona",
+      "alias": [
+        "Losano",
+        "Mario Losano"
+      ],
+      "breve": "Giurista italiano che alla fine degli anni sessanta introdusse in Italia la giuscibernetica.",
+      "definizione": "Studioso italiano che alla fine degli anni sessanta fece arrivare in Italia le teorie americane sull'informatica nel diritto, proponendo il nome di giuscibernetica per ogni applicazione della cibernetica al diritto. La cibernetica studia come costruire e analizzare macchine capaci di operare come se avessero un cervello, cioè come l'uomo; Losano ne fece un'applicazione ai problemi dei giuristi. Il termine che si è poi imposto per questi studi non è il suo ma informatica giuridica. Per l'esame si ricorda soprattutto il nome della disciplina che propose, con la data approssimata (fine anni sessanta) e il legame con la cibernetica.",
+      "pagine": [
+        17,
+        17
+      ]
+    },
+    {
+      "id": "giuscibernetica",
+      "nome": "Giuscibernetica",
+      "tipo": "concetto",
+      "alias": [
+        "cibernetica giuridica"
+      ],
+      "breve": "Nome proposto da Losano per ogni applicazione della cibernetica al diritto; oggi si dice informatica giuridica.",
+      "definizione": "Termine introdotto in Italia da Mario Losano alla fine degli anni sessanta per indicare ogni applicazione della cibernetica al diritto. La **cibernetica** era la scienza che mirava a costruire e studiare macchine capaci di operare come l'uomo, come se avessero un cervello. La giuscibernetica porta dunque nel diritto l'idea di macchine che trattino informazioni giuridiche, e si colloca dopo la giurimetria americana. Con il tempo è prevalso il termine **informatica giuridica**, che indica lo studio delle applicazioni informatiche alle scienze giuridiche in modo più ampio e meno legato all'idea della macchina che imita il cervello.",
+      "pagine": [
+        17,
+        17
+      ]
+    },
+    {
+      "id": "informatica-giuridica-documentale",
+      "nome": "Informatica giuridica documentale",
+      "tipo": "concetto",
+      "alias": [
+        "informatica documentale",
+        "informatica giuridica documentaria"
+      ],
+      "breve": "Disciplina che studia classificazione, memorizzazione e ricerca elettronica dei documenti giuridici.",
+      "definizione": "Parte dell'informatica giuridica che studia la classificazione, l'immagazzinamento e il reperimento con mezzi elettronici dei documenti riguardanti i quattro campi di maggiore interesse del giurista: il campo **normativo** (le norme giuridiche), il **giurisprudenziale** (i provvedimenti dei giudici), il **dottrinale** (commentari e trattati) e il **bibliografico** (le indicazioni bibliografiche). I documenti sono classificati e organizzati in archivi specifici, le banche dati. Va distinta dall'informatica giuridica metadocumentale, che si occupa di programmi di consulenza giuridica, e da quella giudiziaria, che riguarda la gestione elettronica dell'attività giudiziaria.",
+      "pagine": [
+        17,
+        17
+      ]
+    },
+    {
+      "id": "banca-dati-giuridica",
+      "nome": "Banca dati giuridica",
+      "tipo": "concetto",
+      "alias": [
+        "banca dati",
+        "banche dati",
+        "banca dati testuale",
+        "banca dati bibliografica",
+        "indicizzazione totale"
+      ],
+      "breve": "Insieme di dati giuridici organizzati logicamente e interrogabili con criteri di ricerca; testuale o bibliografica, online o offline.",
+      "definizione": "Insieme di dati organizzati logicamente da cui si possono estrarre quelli voluti con specifici criteri di ricerca. Si distingue da un semplice archivio perché consente la libertà di scelta del dato, la combinazione dei criteri con operatori logici, l'uso di segni convenzionali per dati incogniti, la ricerca per tipo di dato e il carattere colloquiale dell'interrogazione. Ha una **base di dati**, con **indicizzazione totale** (ogni termine può essere parola chiave), e un **software di interrogazione**. Può essere **testuale** (testo completo di leggi e sentenze) o **bibliografica** (soli riferimenti), **online** (aggiornata di continuo) oppure **offline** (su supporti come i DVD, aggiornata meno spesso).",
+      "pagine": [
+        17,
+        18
+      ]
+    },
+    {
+      "id": "ricerca-per-estremi-e-testuale",
+      "nome": "Ricerca per estremi e ricerca testuale",
+      "tipo": "procedura",
+      "alias": [
+        "ricerca per estremi",
+        "ricerca testuale",
+        "stringa di ricerca"
+      ],
+      "breve": "Le due ricerche delle banche dati: per tipo, data e numero dell'atto, oppure per parole chiave.",
+      "definizione": "Le due modalità di ricerca nelle banche dati. La **ricerca per estremi** non richiede conoscenze tecniche: basta inserire il tipo, la data e il numero dell'atto da reperire, e si usa quando gli estremi sono già noti. La **ricerca testuale** si fa inserendo una o più parole chiave, ed è utile quando gli estremi non si conoscono. I termini scritti negli appositi campi formano la **stringa di ricerca** e si combinano secondo criteri booleani o di prossimità. La banca dati confronta la stringa con i documenti archiviati e restituisce quelli che contengono i termini richiesti, grazie all'indicizzazione totale.",
+      "pagine": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "operatori-booleani",
+      "nome": "Operatori booleani (AND, OR, NOT)",
+      "tipo": "concetto",
+      "alias": [
+        "AND",
+        "OR",
+        "NOT",
+        "operatori logici"
+      ],
+      "breve": "Operatori che combinano le parole chiave: AND tutte, OR almeno una, NOT esclude un termine.",
+      "definizione": "Operatori di relazione con cui nella ricerca testuale si combinano le parole chiave, per limitare risultati troppo numerosi o poco pertinenti. **AND** tra due o più termini richiede che siano tutti presenti nei documenti ricercati, a qualsiasi distanza tra loro: «pubblica AND amministrazione» dà i documenti che contengono entrambe le parole. **OR** richiede che sia presente almeno uno dei termini. **NOT**, collocato prima di una parola, esclude i documenti che la contengono. La ricerca semplice di Normattiva usa implicitamente AND. A differenza dell'operatore di prossimità NEAR, i booleani non considerano la distanza tra le parole.",
+      "pagine": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "operatore-di-prossimita",
+      "nome": "Operatore di prossimità (NEAR)",
+      "tipo": "concetto",
+      "alias": [
+        "NEAR",
+        "operatore di vicinanza"
+      ],
+      "breve": "Operatore che seleziona i documenti in cui le parole chiave sono vicine, entro una distanza massima.",
+      "definizione": "Operatore di vicinanza che agisce su due o più parole chiave selezionando i documenti in cui le parole sono presenti a una distanza massima che dipende dalla banca dati. È più preciso dell'operatore booleano AND, il quale richiede soltanto che i termini compaiano nel documento, comunque lontani: NEAR esige invece che i termini stiano vicini, e quindi è utile per cercare espressioni o concetti che richiedono le parole accostate. Insieme agli operatori booleani fa parte dei criteri con cui si costruisce la stringa di ricerca nella ricerca testuale; la distanza consentita è impostata dalla banca dati usata.",
+      "pagine": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "normattiva",
+      "nome": "Normattiva",
+      "tipo": "fonte",
+      "alias": [
+        "portale Normattiva"
+      ],
+      "breve": "Banca dati testuale pubblica degli atti normativi numerati dal 1861, nel testo originario, vigente e multivigente.",
+      "definizione": "Portale pubblico, realizzato e gestito dall'Istituto Poligrafico e Zecca dello Stato, che raccoglie gli atti normativi numerati pubblicati nella Gazzetta Ufficiale dal 1861 (e non dal 1946, come talvolta si crede), nel testo originario, in quello vigente a una data scelta e in versione multivigente. Offre la ricerca **semplice**, per denominazione dell'atto, che applica AND e dà molti risultati, e la ricerca **avanzata**, che permette di trovare l'atto nella forma originaria, anche non più in vigore. Dalla pagina iniziale si accede al testo della Costituzione, ritrovabile anche dalla ricerca avanzata. È una banca dati gratuita e testuale.",
+      "pagine": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "multivigenza",
+      "nome": "Multivigenza",
+      "tipo": "concetto",
+      "alias": [
+        "modalità multivigente",
+        "testo multivigente"
+      ],
+      "breve": "Visualizzazione di un atto normativo con tutte le sue modifiche nel tempo, dal testo originario a oggi.",
+      "definizione": "Modalità con cui Normattiva mostra una norma nel suo ciclo di vita: il testo originario, corredato degli aggiornamenti successivi, in modo che si veda come è cambiato nel tempo e quale versione era vigente a una certa data. Permette perciò di reperire un atto normativo e tutti i suoi aggiornamenti dal momento in cui è stato emanato. Si distingue dal testo vigente, che mostra soltanto la versione attuale (o in vigore a una data scelta), e dal testo originario, privo delle modifiche successive. Per il giurista è essenziale quando deve applicare una norma a fatti passati e conoscere il testo allora vigente.",
+      "pagine": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "banche-dati-pubbliche-gratuite",
+      "nome": "Banche dati giuridiche pubbliche e gratuite",
+      "tipo": "fonte",
+      "alias": [
+        "banche dati gratuite",
+        "EUR-Lex",
+        "banca dati della Corte costituzionale"
+      ],
+      "breve": "Banche dati liberamente consultabili: Corte costituzionale (dal 1956), giustizia amministrativa, Corte dei conti, EUR-Lex.",
+      "definizione": "Banche dati giuridiche consultabili da tutti senza costo. La banca dati della **Corte costituzionale** contiene le sue pronunce, sentenze e ordinanze, dal 1956; quelle della **giustizia amministrativa** le decisioni del Consiglio di Stato e dei TAR; quella della **Corte dei conti** le sue sentenze, dal 2001 con alcune precedenti importanti; **EUR-Lex** dà accesso libero al diritto dell'Unione europea, alla giurisprudenza della Corte di giustizia e ad altri documenti dell'Unione. Anche Normattiva è gratuita. Summa Lex e Diritto&Diritti sono ricordati come esempi storici di portali di consultazione libera, senza garanzia sulla loro esistenza attuale.",
+      "pagine": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "processo-civile-telematico",
+      "nome": "Processo civile telematico",
+      "tipo": "procedura",
+      "alias": [
+        "PCT"
+      ],
+      "breve": "Processo in cui atti e provvedimenti si depositano per via telematica: obbligo dal 2014, oggi art. 196-quater disp. att. c.p.c.",
+      "definizione": "Processo civile nel quale gli atti dei difensori, del pubblico ministero e dei soggetti nominati dal giudice, i provvedimenti e i verbali d'udienza sono depositati esclusivamente per via telematica in un fascicolo informatico. Il deposito telematico degli atti dei difensori è divenuto obbligatorio per gradi dal 30 giugno 2014 (d.l. n. 179/2012); oggi la regola è nell'art. 196-quater disp. att. c.p.c., introdotto dalla riforma Cartabia (d.lgs. n. 149/2022). La carta è ammessa solo per un malfunzionamento urgente dei sistemi, con autorizzazione del capo dell'ufficio, o se il giudice ordina il deposito di singoli atti. Le notifiche degli avvocati avvengono di regola con la PEC.",
+      "pagine": [
+        19,
+        19
+      ]
+    },
+    {
+      "id": "processo-penale-telematico",
+      "nome": "Processo penale telematico",
+      "tipo": "procedura",
+      "alias": [
+        "PPT"
+      ],
+      "breve": "Processo penale in cui atti e fascicoli sono informatici e il deposito è telematico (artt. 110, 111-bis, 111-ter c.p.p.).",
+      "definizione": "Processo penale riformato dal d.lgs. n. 150/2022, in cui gli atti per cui è richiesta la forma scritta sono redatti e conservati come documenti informatici (art. 110 c.p.p.), atti, documenti, richieste e memorie si depositano esclusivamente con modalità telematiche (art. 111-bis c.p.p.) e i fascicoli sono informatici (art. 111-ter c.p.p.). Gli atti che le parti e la persona offesa compiono personalmente possono essere depositati anche in forma non telematica. L'obbligo si estende per gradi secondo un calendario fissato con decreti ministeriali (d.m. n. 217/2023 e successivi): i difensori usano il portale del deposito degli atti penali, i magistrati l'applicativo APP.",
+      "pagine": [
+        19,
+        19
+      ]
+    },
+    {
+      "id": "fascicolo-informatico",
+      "nome": "Fascicolo informatico",
+      "tipo": "istituto",
+      "alias": [
+        "fascicolo elettronico",
+        "fascicolo digitale"
+      ],
+      "breve": "Raccolta in forma di documenti informatici degli atti del processo, in cui si formano, depositano e conservano.",
+      "definizione": "Contenitore elettronico nel quale, nei processi telematici, gli atti e i documenti sono formati, depositati e conservati come documenti informatici. Nel processo civile l'atto che il magistrato redige in formato elettronico è sottoscritto con firma digitale e depositato nel fascicolo informatico (art. 196-quinquies disp. att. c.p.c.); nel processo penale i fascicoli sono informatici per l'art. 111-ter c.p.p. Sostituisce il fascicolo cartaceo e rende gli atti accessibili alle parti in rete, con garanzie di autenticità fornite dalla firma digitale e dalla PEC. È la base dell'informatica giudiziaria, cioè della gestione elettronica dell'attività dei giudici.",
+      "pagine": [
+        19,
+        19
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "giurimetria",
+      "a": "informatica-giuridica",
+      "tipo": "evolve-in",
+      "etichetta": "si trasforma nella"
+    },
+    {
+      "da": "giurimetria",
+      "a": "giuscibernetica",
+      "tipo": "evolve-in",
+      "etichetta": "precede la"
+    },
+    {
+      "da": "giuscibernetica",
+      "a": "informatica-giuridica",
+      "tipo": "evolve-in",
+      "etichetta": "ha lasciato il posto all'"
+    },
+    {
+      "da": "lee-loevinger",
+      "a": "giurimetria",
+      "tipo": "crea",
+      "etichetta": "propone la"
+    },
+    {
+      "da": "mario-losano",
+      "a": "giuscibernetica",
+      "tipo": "crea",
+      "etichetta": "propone la"
+    },
+    {
+      "da": "informatica-giuridica-documentale",
+      "a": "informatica-giuridica",
+      "tipo": "parte-di",
+      "etichetta": "è un tipo di"
+    },
+    {
+      "da": "banca-dati-giuridica",
+      "a": "informatica-giuridica-documentale",
+      "tipo": "parte-di",
+      "etichetta": "è lo strumento dell'"
+    },
+    {
+      "da": "ricerca-per-estremi-e-testuale",
+      "a": "banca-dati-giuridica",
+      "tipo": "parte-di",
+      "etichetta": "è il modo di interrogare una"
+    },
+    {
+      "da": "operatori-booleani",
+      "a": "ricerca-per-estremi-e-testuale",
+      "tipo": "parte-di",
+      "etichetta": "servono alla"
+    },
+    {
+      "da": "operatore-di-prossimita",
+      "a": "operatori-booleani",
+      "tipo": "contrasta",
+      "etichetta": "è più preciso degli"
+    },
+    {
+      "da": "normattiva",
+      "a": "banca-dati-giuridica",
+      "tipo": "esempio-di",
+      "etichetta": "è una"
+    },
+    {
+      "da": "multivigenza",
+      "a": "normattiva",
+      "tipo": "parte-di",
+      "etichetta": "è una modalità di"
+    },
+    {
+      "da": "banche-dati-pubbliche-gratuite",
+      "a": "banca-dati-giuridica",
+      "tipo": "esempio-di",
+      "etichetta": "sono banche dati"
+    },
+    {
+      "da": "normattiva",
+      "a": "banche-dati-pubbliche-gratuite",
+      "tipo": "parte-di",
+      "etichetta": "fa parte delle"
+    },
+    {
+      "da": "processo-civile-telematico",
+      "a": "fascicolo-informatico",
+      "tipo": "collegato",
+      "etichetta": "si svolge nel"
+    },
+    {
+      "da": "processo-penale-telematico",
+      "a": "fascicolo-informatico",
+      "tipo": "collegato",
+      "etichetta": "si svolge nel"
+    },
+    {
+      "da": "processo-civile-telematico",
+      "a": "processo-penale-telematico",
+      "tipo": "contrasta",
+      "etichetta": "si affianca al"
+    },
+    {
+      "da": "processo-civile-telematico",
+      "a": "informatica-giuridica",
+      "tipo": "esempio-di",
+      "etichetta": "è un'applicazione dell'"
+    },
+    {
+      "da": "processo-penale-telematico",
+      "a": "informatica-giuridica",
+      "tipo": "esempio-di",
+      "etichetta": "è un'applicazione dell'"
+    },
+    {
+      "da": "fascicolo-informatico",
+      "a": "documento-informatico",
+      "tipo": "parte-di",
+      "etichetta": "è fatto di"
+    },
+    {
+      "da": "fascicolo-informatico",
+      "a": "firma-digitale",
+      "tipo": "collegato",
+      "etichetta": "reca la"
+    },
+    {
+      "da": "processo-civile-telematico",
+      "a": "posta-elettronica-certificata",
+      "tipo": "influenza",
+      "etichetta": "notifica con la"
+    },
+    {
+      "da": "lee-loevinger",
+      "a": "informatica-giuridica",
+      "tipo": "influenza",
+      "etichetta": "apre la strada all'"
+    },
+    {
+      "da": "mario-losano",
+      "a": "lee-loevinger",
+      "tipo": "influenza",
+      "etichetta": "porta in Italia le idee di"
+    },
+    {
+      "da": "giuscibernetica",
+      "a": "informatica-giuridica-documentale",
+      "tipo": "collegato",
+      "etichetta": "precede l'"
+    },
+    {
+      "da": "informatica-giuridica-documentale",
+      "a": "banche-dati-pubbliche-gratuite",
+      "tipo": "causa",
+      "etichetta": "si realizza anche con le"
+    },
+    {
+      "da": "operatori-booleani",
+      "a": "normattiva",
+      "tipo": "influenza",
+      "etichetta": "guidano la ricerca di"
+    },
+    {
+      "da": "operatore-di-prossimita",
+      "a": "ricerca-per-estremi-e-testuale",
+      "tipo": "parte-di",
+      "etichetta": "affina la"
+    },
+    {
+      "da": "multivigenza",
+      "a": "banca-dati-giuridica",
+      "tipo": "parte-di",
+      "etichetta": "è una funzione delle"
+    },
+    {
+      "da": "processo-penale-telematico",
+      "a": "documento-informatico",
+      "tipo": "causa",
+      "etichetta": "richiede gli atti come"
+    },
+    {
+      "da": "informatica-giuridica",
+      "a": "programmi-per-elaboratore",
+      "tipo": "collegato",
+      "etichetta": "comprende la tutela dei"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-giurimetria",
+      "anno": 1949,
+      "data": "1949",
+      "titolo": "La giurimetria di Loevinger",
+      "descrizione": "Nel 1949 Lee Loevinger presenta la giurimetria, disciplina che propone di usare le tecnologie informatiche per trattare le grandi masse di dati delle autorità antitrust. È la prima forma di dialogo organizzato tra diritto e informatica, da cui deriveranno la giuscibernetica e poi l'informatica giuridica.",
+      "tipo": "opera",
+      "pagine": [
+        17,
+        19
+      ],
+      "concetti": [
+        "giurimetria",
+        "lee-loevinger"
+      ]
+    },
+    {
+      "id": "ev-banca-dati-giuridica",
+      "anno": 1964,
+      "data": "1964",
+      "titolo": "Primo servizio di ricerca giuridica interrogabile a distanza",
+      "descrizione": "Dal 1964 negli Stati Uniti un servizio di ricerca legale usa un elaboratore che contiene precedenti giurisprudenziali ed è interrogabile a distanza da terminali collegati con linee telefoniche. È l'antenata delle banche dati giuridiche online di oggi, come Normattiva o EUR-Lex.",
+      "tipo": "istituzione",
+      "pagine": [
+        17,
+        19
+      ],
+      "concetti": [
+        "banca-dati-giuridica"
+      ]
+    },
+    {
+      "id": "ev-processo-civile-telematico",
+      "anno": 2014,
+      "data": "30 giugno 2014",
+      "titolo": "Deposito telematico obbligatorio nel processo civile",
+      "descrizione": "Dal 30 giugno 2014 il deposito in rete degli atti degli avvocati è obbligatorio per gradi nel processo civile (d.l. n. 179/2012). Da allora la carta non è più il canale normale e il fascicolo informatico diventa il luogo in cui si formano e si conservano atti e provvedimenti.",
+      "tipo": "legge",
+      "pagine": [
+        17,
+        19
+      ],
+      "concetti": [
+        "processo-civile-telematico"
+      ]
+    },
+    {
+      "id": "ev-fascicolo-informatico",
+      "anno": 2017,
+      "data": "1 gennaio 2017",
+      "titolo": "Processo amministrativo telematico obbligatorio",
+      "descrizione": "Dal 1° gennaio 2017 anche il processo amministrativo si svolge in forma telematica, con atti e fascicoli informatici. Insieme al processo civile e a quello penale, completa il quadro dei giudizi in cui le parti non usano più la carta, mentre il processo tributario ha scelto la via telematica per i ricorsi.",
+      "tipo": "legge",
+      "pagine": [
+        17,
+        19
+      ],
+      "concetti": [
+        "fascicolo-informatico"
+      ]
+    },
+    {
+      "id": "ev-processo-penale-telematico",
+      "anno": 2022,
+      "data": "10 ottobre 2022",
+      "titolo": "Riforme Cartabia e deposito telematico",
+      "descrizione": "Il 10 ottobre 2022 sono emanati i d.lgs. n. 149 e n. 150, attuazione della riforma Cartabia: nel civile il deposito telematico entra negli artt. 196-quater e 196-quinquies disp. att. c.p.c., nel penale gli artt. 110, 111-bis e 111-ter c.p.p. impongono atti e fascicoli informatici e deposito solo telematico.",
+      "tipo": "codificazione",
+      "pagine": [
+        17,
+        19
+      ],
+      "concetti": [
+        "processo-penale-telematico",
+        "processo-civile-telematico"
+      ]
+    },
+    {
+      "id": "ev-calendario-del-processo-penale-telematico",
+      "anno": 2023,
+      "data": "2023",
+      "titolo": "Calendario del deposito penale telematico",
+      "descrizione": "Il d.m. n. 217/2023 fissa il calendario per gradi con cui il deposito telematico diventa obbligatorio negli uffici giudiziari penali; decreti successivi, da ultimo i d.m. n. 206/2025 e n. 114/2026, estendono l'obbligo, e la copertura di tutti gli uffici è attesa entro la fine del decennio.",
+      "tipo": "altro",
+      "pagine": [
+        17,
+        19
+      ],
+      "concetti": [
+        "processo-penale-telematico"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u06-q001",
+      "lezione": "u06-l1",
+      "livello": "base",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "informatica-giuridica"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa si intende per informatica giuridica in senso stretto e in senso lato, e quali attività comprende la prima?",
+      "risposta": "In senso stretto è l'applicazione dell'informatica al diritto, con tre tipi di attività: documentale, che riguarda le banche dati giuridiche; metadocumentale, che studia e realizza programmi di consulenza giuridica; giudiziaria, che riguarda la gestione elettronica dell'attività giudiziaria. In senso lato comprende anche il diritto dell'informatica, cioè gli effetti giuridici dell'uso dell'informatica, come la tutela del software o i contratti conclusi con strumenti elettronici."
+    },
+    {
+      "id": "u06-q002",
+      "lezione": "u06-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "giurimetria",
+        "lee-loevinger"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Chi presentò la giurimetria nel 1949, a che cosa voleva servirsi dell'informatica e quali tre settori ne fece lo studioso che ne generalizzò il significato?",
+      "risposta": "Fu Lee Loevinger, studioso americano, che voleva usare le tecnologie informatiche per elaborare le enormi quantità di dati di cui avevano bisogno le agenzie antitrust. Un altro studioso adottò il termine per indicare l'applicazione dell'informatica al diritto e individuò tre settori: l'uso dell'elaboratore per la documentazione, l'applicazione di modelli logici alle norme e alle attività giuridiche, la previsione delle sentenze future, importante nei sistemi di common law."
+    },
+    {
+      "id": "u06-q003",
+      "lezione": "u06-l1",
+      "livello": "base",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "giuscibernetica",
+        "mario-losano"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è la giuscibernetica e chi la introdusse in Italia alla fine degli anni sessanta?",
+      "risposta": "È la scienza proposta da Mario Losano che indica ogni applicazione della cibernetica al diritto. La cibernetica studiava come costruire macchine capaci di operare come l'uomo, cioè come se avessero un cervello. Con il tempo il termine più accettato per lo studio delle applicazioni informatiche alle scienze giuridiche è diventato informatica giuridica, e la giuscibernetica è rimasta come nome storico della prima fase in Italia."
+    },
+    {
+      "id": "u06-q004",
+      "lezione": "u06-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "informatica-giuridica-documentale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono i quattro campi di maggiore interesse del giurista studiati dall'informatica giuridica documentale e quali documenti vi rientrano?",
+      "risposta": "Sono il campo normativo, con le norme giuridiche; il giurisprudenziale, con i provvedimenti dei giudici; il dottrinale, con commentari e trattati; il bibliografico, con le indicazioni bibliografiche. L'informatica giuridica documentale studia come classificare, immagazzinare e ritrovare con mezzi elettronici questi documenti, che vengono organizzati in specifici archivi, cioè banche dati."
+    },
+    {
+      "id": "u06-q005",
+      "lezione": "u06-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "banca-dati-giuridica"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Da quali due componenti è formata una banca dati giuridica e che cosa significa che la sua base di dati ha indicizzazione totale?",
+      "risposta": "La banca dati ha una base di dati, formata da uno o più insiemi di documenti divisi in archivi, e un software di interrogazione con interfaccia grafica. L'indicizzazione totale significa che tutti i termini del documento possono essere considerati parole chiave nella fase di ricerca. Il software confronta i dati inseriti dall'utente con quelli dell'archivio e restituisce tutti i documenti che contengono quei termini."
+    },
+    {
+      "id": "u06-q006",
+      "lezione": "u06-l1",
+      "livello": "base",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "banca-dati-giuridica"
+      ],
+      "tipo": "multipla",
+      "domanda": "Una banca dati giuridica testuale, a differenza di una banca dati bibliografica, che cosa contiene?",
+      "opzioni": [
+        "Il testo integrale delle fonti",
+        "Soltanto l'elenco dei riferimenti ai testi disponibili altrove",
+        "Soltanto i commenti della dottrina, senza le fonti",
+        "Le copie su supporti ottici, come i DVD, delle fonti"
+      ],
+      "corretta": 0,
+      "spiegazione": "Una banca dati testuale offre il testo integrale delle fonti del diritto, mentre una bibliografica contiene solo i riferimenti a testi disponibili in altre banche dati testuali o su siti internet. Online e offline riguardano invece il modo in cui i dati sono conservati e aggiornati, non il contenuto."
+    },
+    {
+      "id": "u06-q007",
+      "lezione": "u06-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "informatica-giuridica",
+        "giuscibernetica"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale espressione è oggi comunemente accettata per indicare lo studio delle applicazioni informatiche alle scienze giuridiche?",
+      "opzioni": [
+        "Giuscibernetica, proposta in Italia alla fine degli anni sessanta",
+        "Informatica giuridica, anche in senso lato",
+        "Giurimetria, intesa soltanto come uso dell'elaboratore per la documentazione",
+        "Informatica meta-documentale, riservata ai programmi di consulenza"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il termine ormai comunemente accettato è informatica giuridica: in senso stretto è l'applicazione dell'informatica al diritto, in senso lato comprende anche il diritto dell'informatica. La giuscibernetica e la giurimetria sono nomi storici proposti prima, mentre la metadocumentale è solo una delle attività dell'informatica giuridica."
+    },
+    {
+      "id": "u06-q008",
+      "lezione": "u06-l1",
+      "livello": "base",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "giurimetria",
+        "lee-loevinger"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Lee Loevinger nel 1949 presentò una scienza che chiamò giurimetria e che auspicava l'uso dell'informatica per trattare i grandi volumi di dati delle autorità antitrust.",
+      "vero": true,
+      "spiegazione": "È la nascita della giurimetria: Loevinger proponeva di usare le tecnologie informatiche per elaborare le enormi quantità di dati necessarie alle agenzie antitrust. Un altro studioso adottò il termine per indicare in generale l'applicazione dell'informatica al diritto e ne individuò tre settori."
+    },
+    {
+      "id": "u06-q009",
+      "lezione": "u06-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "informatica-giuridica-documentale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "L'informatica giuridica documentale si occupa della gestione elettronica dell'attività dei giudici nei processi, mentre quella giudiziaria riguarda le banche dati delle norme e delle sentenze.",
+      "vero": false,
+      "spiegazione": "Le definizioni sono scambiate: l'informatica giuridica documentale riguarda le banche dati giuridiche, cioè la classificazione e il reperimento dei documenti, mentre l'informatica giudiziaria riguarda la gestione elettronica dell'attività giudiziaria, che oggi si realizza nei processi telematici."
+    },
+    {
+      "id": "u06-q010",
+      "lezione": "u06-l1",
+      "livello": "avanzato",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "banca-dati-giuridica"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Una banca dati online ha i dati su supporti ottici come i DVD ed è aggiornata meno spesso di una banca dati offline, che si consulta tramite internet.",
+      "vero": false,
+      "spiegazione": "È il contrario: la banca dati online ha i dati su un computer remoto raggiungibile via internet e si aggiorna in modo costante, mentre quella offline è su supporti ottici come i DVD, si consulta anche senza connessione ed è aggiornata meno spesso."
+    },
+    {
+      "id": "u06-q011",
+      "lezione": "u06-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "banca-dati-giuridica"
+      ],
+      "tipo": "completa",
+      "testo": "Le banche dati giuridiche possono essere testuali, se contengono il testo completo delle fonti del diritto come leggi e sentenze, oppure {{bibliografiche}}, se contengono solo riferimenti a testi disponibili in altre banche dati.",
+      "spiegazione": "Le bibliografiche indicano dove trovare un testo senza riportarlo; le testuali lo contengono per intero. La distinzione è diversa da quella tra banche online e offline, che riguarda l'aggiornamento e il supporto."
+    },
+    {
+      "id": "u06-q012",
+      "lezione": "u06-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "giurimetria",
+        "giuscibernetica",
+        "informatica-giuridica",
+        "lee-loevinger",
+        "mario-losano"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli dell'evoluzione dalla giurimetria alla giuscibernetica fino all'informatica giuridica, indicando gli autori e le attività dell'informatica giuridica in senso stretto.",
+      "traccia": "Nel 1949 lo studioso americano **Lee Loevinger** presenta la **giurimetria**, scienza che vuole usare l'informatica per elaborare i molti dati di cui le agenzie antitrust hanno bisogno. Un altro studioso riprende il termine per indicare l'applicazione dell'informatica al diritto e individua tre settori: documentazione, modelli logici, previsione delle sentenze.\n\nIn Italia le teorie americane arrivano alla fine degli anni sessanta con **Mario Losano**, che propone la **giuscibernetica**, cioè ogni applicazione della cibernetica al diritto; la cibernetica studia macchine che operano come l'uomo. Il termine oggi accettato è **informatica giuridica**.\n\nIn senso stretto è l'applicazione dell'informatica al diritto e comprende tre attività: la **documentale** (banche dati), la **metadocumentale** (programmi di consulenza giuridica) e la **giudiziaria** (gestione elettronica dell'attività giudiziaria). In senso lato comprende anche il **diritto dell'informatica**, per esempio la tutela del software e i contratti conclusi con mezzi elettronici.",
+      "punti": [
+        {
+          "testo": "Loevinger presenta la giurimetria nel 1949 per elaborare i dati delle agenzie antitrust",
+          "chiavi": [
+            "1949",
+            "antitrust"
+          ]
+        },
+        {
+          "testo": "Losano propone la giuscibernetica alla fine degli anni sessanta",
+          "chiavi": [
+            "losano",
+            "sessanta"
+          ]
+        },
+        {
+          "testo": "Il termine oggi accettato è informatica giuridica",
+          "chiavi": [
+            "informatica giuridica"
+          ]
+        },
+        {
+          "testo": "Le attività in senso stretto sono documentale, metadocumentale e giudiziaria",
+          "chiavi": [
+            "documentale",
+            "giudiziaria"
+          ]
+        },
+        {
+          "testo": "In senso lato comprende il diritto dell'informatica",
+          "chiavi": [
+            "senso lato",
+            "diritto dell'informatica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u06-q013",
+      "lezione": "u06-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "informatica-giuridica-documentale",
+        "banca-dati-giuridica"
+      ],
+      "tipo": "aperta",
+      "domanda": "Illustri che cosa sono le banche dati giuridiche: componenti, caratteri che le distinguono da un archivio, tipi testuale e bibliografico, online e offline.",
+      "traccia": "Una **banca dati** è un insieme di dati organizzati logicamente da cui si estraggono quelli voluti con specifici criteri di ricerca. Appartiene all'**informatica giuridica documentale**, che si occupa di norme, provvedimenti, dottrina e bibliografia.\n\nSi distingue da un semplice archivio consultabile per cinque caratteri: la libertà di scelta del dato, la combinazione dei criteri con operatori logici, i segni convenzionali per i dati incogniti, la ricerca per tipo di dato e il carattere colloquiale dell'interrogazione.\n\nHa due componenti: la **base di dati**, divisa in archivi e con **indicizzazione totale**, e il **software di interrogazione** con interfaccia grafica, che confronta i termini inseriti con quelli archiviati.\n\nÈ **testuale** se contiene il testo completo delle fonti, **bibliografica** se contiene solo riferimenti; **online** se i dati stanno su un computer remoto ed è aggiornata di continuo, **offline** se è su supporti come i DVD e si aggiorna meno spesso.",
+      "punti": [
+        {
+          "testo": "Una banca dati è un insieme di dati organizzati logicamente interrogabile con criteri specifici",
+          "chiavi": [
+            "organizzat",
+            "criteri"
+          ]
+        },
+        {
+          "testo": "Ha una base di dati con indicizzazione totale e un software di interrogazione",
+          "chiavi": [
+            "base di dati",
+            "indicizzazione"
+          ]
+        },
+        {
+          "testo": "Si distingue dall'archivio per la libertà di scelta e la combinazione con operatori logici",
+          "chiavi": [
+            "operatori",
+            "libert"
+          ]
+        },
+        {
+          "testo": "È testuale se contiene il testo delle fonti e bibliografica se contiene solo riferimenti",
+          "chiavi": [
+            "testual",
+            "bibliograf"
+          ]
+        },
+        {
+          "testo": "È online se aggiornata di continuo e offline se su supporti ottici",
+          "chiavi": [
+            "online",
+            "offline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u06-q014",
+      "lezione": "u06-l1",
+      "livello": "medio",
+      "pagine": [
+        17,
+        17
+      ],
+      "concetti": [
+        "informatica-giuridica",
+        "informatica-giuridica-documentale",
+        "giurimetria",
+        "giuscibernetica"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun termine dell'informatica giuridica alla descrizione.",
+      "coppie": [
+        [
+          "Informatica giuridica documentale",
+          "banche dati giuridiche"
+        ],
+        [
+          "Informatica giuridica metadocumentale",
+          "programmi di consulenza giuridica"
+        ],
+        [
+          "Informatica giudiziaria",
+          "gestione elettronica dell'attività giudiziaria"
+        ],
+        [
+          "Giurimetria",
+          "termine di Loevinger del 1949"
+        ],
+        [
+          "Giuscibernetica",
+          "termine di Losano per la cibernetica nel diritto"
+        ]
+      ]
+    },
+    {
+      "id": "u06-q015",
+      "lezione": "u06-l2",
+      "livello": "base",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "normattiva"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Si può vedere il testo della Costituzione mediante Normattiva?",
+      "opzioni": [
+        "No, la Costituzione non è un atto normativo numerato dalla Gazzetta Ufficiale",
+        "Sì, ma solo con una ricerca per estremi di un atto già noto",
+        "Sì, con un collegamento nella pagina iniziale",
+        "Sì, ma soltanto nel testo originario pubblicato nel 1948 dalla Gazzetta"
+      ],
+      "corretta": 2,
+      "spiegazione": "Dalla pagina iniziale del portale c'è un collegamento al testo della Costituzione, che si raggiunge anche con la ricerca avanzata. Non è vero che sia esclusa o che serva una ricerca per estremi, e il portale mostra anche il testo vigente e le modifiche, non soltanto il testo originario."
+    },
+    {
+      "id": "u06-q016",
+      "lezione": "u06-l2",
+      "livello": "medio",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "operatori-booleani"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cosa fornisce la ricerca documentale «pubblica AND amministrazione» in una banca dati?",
+      "opzioni": [
+        "Tutti i documenti con almeno una delle due parole",
+        "Tutti i documenti con entrambe le parole, comunque lontane",
+        "Solo i documenti in cui le due parole compaiono vicine tra loro",
+        "Tutti i documenti con la prima parola ma non la seconda"
+      ],
+      "corretta": 1,
+      "spiegazione": "AND richiede che tutti i termini siano presenti nel documento, indipendentemente dalla loro distanza. La richiesta di almeno una parola è OR, la vicinanza è dell'operatore NEAR e l'esclusione della seconda parola sarebbe NOT."
+    },
+    {
+      "id": "u06-q017",
+      "lezione": "u06-l2",
+      "livello": "medio",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "operatori-booleani"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cosa fornisce la ricerca documentale «pubblica OR amministrazione» in una banca dati?",
+      "opzioni": [
+        "Tutti i documenti con entrambe le parole vicine tra loro",
+        "Soltanto i documenti con la parola amministrazione",
+        "Tutti i documenti con almeno una delle due parole",
+        "Nessun documento che contenga la parola pubblica"
+      ],
+      "corretta": 2,
+      "spiegazione": "OR seleziona i documenti nei quali compare almeno una delle parole indicate: quindi quelli con una sola o con entrambe. Con entrambe le parole vicine si userebbe NEAR, mentre l'esclusione di una parola è la funzione di NOT."
+    },
+    {
+      "id": "u06-q018",
+      "lezione": "u06-l2",
+      "livello": "medio",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "normattiva",
+        "multivigenza"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Usando Normattiva, che cosa è possibile fare riguardo a un atto normativo e alle sue modifiche?",
+      "opzioni": [
+        "Trovare soltanto la versione vigente oggi, senza altre",
+        "Reperire l'atto e i suoi aggiornamenti dall'emanazione",
+        "Leggere solo la sua versione cartacea originale pubblicata",
+        "Leggere soltanto atti emanati dopo il 1946, mai prima"
+      ],
+      "corretta": 1,
+      "spiegazione": "Con la multivigenza il portale permette di reperire un atto normativo e tutti i suoi aggiornamenti dal momento in cui è stato emanato, oltre alla versione vigente a una data scelta. L'archivio non si limita alla versione attuale né ai soli atti del 1946, perché parte dal 1861."
+    },
+    {
+      "id": "u06-q019",
+      "lezione": "u06-l2",
+      "livello": "base",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "normattiva"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cos'è Normattiva?",
+      "opzioni": [
+        "Una banca dati delle sentenze della Cassazione",
+        "Un portale per la ricerca di leggi e atti normativi",
+        "Un registro dei brevetti e dei marchi",
+        "Un sistema per il deposito degli atti dei processi"
+      ],
+      "corretta": 1,
+      "spiegazione": "Normattiva è la banca dati testuale pubblica degli atti normativi numerati, gestita dall'Istituto Poligrafico e Zecca dello Stato. Non contiene le sentenze della Cassazione, non è un registro di brevetti e il deposito degli atti nei processi avviene con altri strumenti telematici."
+    },
+    {
+      "id": "u06-q020",
+      "lezione": "u06-l2",
+      "livello": "base",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "ricerca-per-estremi-e-testuale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Qual è la differenza tra ricerca per estremi e ricerca testuale in una banca dati giuridica e quando si usa ciascuna?",
+      "risposta": "La ricerca per estremi non richiede conoscenze tecniche: si indicano il tipo, la data e il numero dell'atto, e si usa quando questi elementi sono già noti. La ricerca testuale inserisce una o più parole chiave e serve quando gli estremi non si conoscono; i termini formano la stringa di ricerca e si combinano secondo criteri booleani o di prossimità."
+    },
+    {
+      "id": "u06-q021",
+      "lezione": "u06-l2",
+      "livello": "medio",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "operatore-di-prossimita",
+        "operatori-booleani"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa fanno gli operatori booleani AND, OR e NOT e in che cosa differisce da AND l'operatore di prossimità NEAR?",
+      "risposta": "AND chiede che tutti i termini siano nel documento, OR che ci sia almeno uno dei termini, NOT esclude i documenti che contengono la parola che lo segue. NEAR seleziona i documenti in cui le parole chiave sono presenti a una distanza massima che dipende dalla banca dati: a differenza di AND, che non guarda la distanza, richiede che i termini siano vicini."
+    },
+    {
+      "id": "u06-q022",
+      "lezione": "u06-l2",
+      "livello": "medio",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "processo-civile-telematico",
+        "fascicolo-informatico"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa stabilisce l'art. 196-quater disp. att. c.p.c. per il processo civile telematico e da quando è obbligatorio il deposito telematico degli avvocati?",
+      "risposta": "Stabilisce che il deposito di atti e documenti da parte del pubblico ministero, dei difensori e dei soggetti nominati o delegati dal giudice avviene esclusivamente con modalità telematiche, e così pure quello di provvedimenti e verbali d'udienza. Per gli atti dei difensori il deposito telematico è obbligatorio per gradi dal 30 giugno 2014 (d.l. n. 179/2012); la carta è ammessa solo con autorizzazione per guasto urgente o per ordine del giudice."
+    },
+    {
+      "id": "u06-q023",
+      "lezione": "u06-l2",
+      "livello": "base",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "banche-dati-pubbliche-gratuite",
+        "normattiva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali banche dati giuridiche pubbliche e gratuite si possono consultare oltre a Normattiva e che cosa contengono?",
+      "risposta": "La banca dati della Corte costituzionale contiene sentenze e ordinanze dal 1956; quelle della giustizia amministrativa le decisioni del Consiglio di Stato e dei tribunali amministrativi regionali; quella della Corte dei conti le sue sentenze; EUR-Lex il diritto dell'Unione europea, la giurisprudenza della Corte di giustizia e altri documenti delle istituzioni europee. Sono tutte consultabili senza costo."
+    },
+    {
+      "id": "u06-q024",
+      "lezione": "u06-l2",
+      "livello": "medio",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "processo-penale-telematico",
+        "banche-dati-pubbliche-gratuite"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa prevedono gli artt. 110, 111-bis e 111-ter c.p.p. per il processo penale telematico e come si estende l'obbligo agli uffici?",
+      "risposta": "L'art. 110 c.p.p. dispone che gli atti per cui è richiesta la forma scritta siano redatti e conservati come documenti informatici, l'art. 111-bis c.p.p. che il deposito di atti, documenti, richieste e memorie sia esclusivamente telematico, l'art. 111-ter c.p.p. che i fascicoli siano informatici. L'obbligo si estende per gradi ufficio per ufficio, secondo un calendario fissato con decreti del Ministro della giustizia, a partire dal d.m. n. 217/2023."
+    },
+    {
+      "id": "u06-q025",
+      "lezione": "u06-l2",
+      "livello": "base",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "normattiva"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Normattiva contiene gli atti normativi numerati pubblicati nella Gazzetta Ufficiale a partire dal 1946, nel solo testo vigente, senza la possibilità di vedere le versioni precedenti.",
+      "vero": false,
+      "spiegazione": "Normattiva raccoglie gli atti dal 1861, nel testo originario, in quello vigente a una data scelta e in versione multivigente, cioè con gli aggiornamenti nel tempo. Il 1946 è un errore diffuso, e la ricerca avanzata permette di trovare anche le leggi non più in vigore."
+    },
+    {
+      "id": "u06-q026",
+      "lezione": "u06-l2",
+      "livello": "medio",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "processo-civile-telematico"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel processo civile telematico, i difensori depositano gli atti esclusivamente per via telematica, e la carta è ammessa solo se il capo dell'ufficio la autorizza per urgenti guasti dei sistemi.",
+      "vero": true,
+      "spiegazione": "L'art. 196-quater disp. att. c.p.c. prevede il deposito esclusivamente telematico; la carta è possibile se il capo dell'ufficio lo autorizza perché i sistemi informatici non funzionano e c'è urgenza, oppure se il giudice ordina il deposito cartaceo di singoli atti."
+    },
+    {
+      "id": "u06-q027",
+      "lezione": "u06-l2",
+      "livello": "medio",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "operatori-booleani"
+      ],
+      "tipo": "completa",
+      "testo": "La ricerca semplice di Normattiva usa il titolo dell'atto e richiede la presenza di tutte le parole, e quindi applica l'operatore booleano {{AND}}, con la conseguenza di restituire un numero elevato di risultati.",
+      "spiegazione": "Per ridurre i risultati si può aggiungere anche solo uno degli estremi dell'atto, oppure usare la ricerca avanzata. L'operatore OR invece accetta documenti con almeno una delle parole."
+    },
+    {
+      "id": "u06-q028",
+      "lezione": "u06-l2",
+      "livello": "medio",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "normattiva",
+        "operatori-booleani",
+        "multivigenza"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli di Normattiva e degli operatori della ricerca testuale: che cosa contiene il portale, come si cerca e che cosa sono AND, OR, NOT e NEAR.",
+      "traccia": "**Normattiva** è la banca dati testuale pubblica degli atti normativi numerati pubblicati nella Gazzetta Ufficiale dal 1861, nel testo originario, vigente e multivigente. Il portale è gestito dall'Istituto Poligrafico e Zecca dello Stato.\n\nLa ricerca **semplice** usa il titolo dell'atto e applica l'operatore AND; la ricerca **avanzata** permette di trovare l'atto nella forma originaria e anche le leggi non più in vigore. Con la **multivigenza** si ricostruisce il ciclo di vita della norma. Dalla pagina iniziale si può raggiungere il testo della Costituzione.\n\nNella ricerca testuale gli **operatori booleani** combinano le parole chiave: AND richiede tutti i termini, OR almeno uno, NOT esclude un termine. L'operatore di prossimità **NEAR** richiede che i termini siano vicini entro una distanza massima, che dipende dalla banca dati.",
+      "punti": [
+        {
+          "testo": "Normattiva è una banca dati testuale pubblica degli atti normativi dal 1861",
+          "chiavi": [
+            "normattiva",
+            "1861"
+          ]
+        },
+        {
+          "testo": "Offre testo originario, vigente e multivigente",
+          "chiavi": [
+            "originari",
+            "multivigen"
+          ]
+        },
+        {
+          "testo": "La ricerca semplice usa il titolo e applica AND, quella avanzata trova l'atto originario",
+          "chiavi": [
+            "semplice",
+            "avanzata"
+          ]
+        },
+        {
+          "testo": "AND richiede tutti i termini, OR almeno uno, NOT esclude un termine",
+          "chiavi": [
+            "and",
+            "or",
+            "not"
+          ]
+        },
+        {
+          "testo": "NEAR richiede vicinanza dei termini entro una distanza massima",
+          "chiavi": [
+            "near",
+            "distanza"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u06-q029",
+      "lezione": "u06-l2",
+      "livello": "avanzato",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "processo-civile-telematico",
+        "processo-penale-telematico",
+        "fascicolo-informatico"
+      ],
+      "tipo": "aperta",
+      "domanda": "Descriva il processo telematico civile e penale: da quando è obbligatorio il deposito, quali norme lo prevedono e come funziona il fascicolo informatico.",
+      "traccia": "L'informatica giudiziaria si realizza nei **processi telematici**, in cui atti e documenti sono formati, depositati e conservati come documenti informatici in un **fascicolo informatico**.\n\nNel **processo civile** il deposito telematico degli atti dei difensori è obbligatorio per gradi dal 30 giugno 2014 (d.l. n. 179/2012); oggi l'art. 196-quater disp. att. c.p.c., introdotto dalla riforma Cartabia (d.lgs. n. 149/2022), prevede il deposito esclusivamente telematico di atti, provvedimenti e verbali, con la carta solo in casi eccezionali. L'atto del magistrato è sottoscritto con firma digitale (art. 196-quinquies disp. att. c.p.c.); gli avvocati notificano di regola con la PEC.\n\nNel **processo penale** il d.lgs. n. 150/2022 ha imposto atti informatici (art. 110 c.p.p.), deposito solo telematico (art. 111-bis c.p.p.) e fascicoli informatici (art. 111-ter c.p.p.), con un calendario per uffici fissato da decreti ministeriali. Il processo amministrativo telematico è obbligatorio dal 1° gennaio 2017.",
+      "punti": [
+        {
+          "testo": "L'informatica giudiziaria si realizza nei processi telematici con fascicolo informatico",
+          "chiavi": [
+            "fascicolo",
+            "telematic"
+          ]
+        },
+        {
+          "testo": "Nel civile il deposito telematico è obbligatorio per gradi dal 30 giugno 2014",
+          "chiavi": [
+            "2014",
+            "gradi"
+          ]
+        },
+        {
+          "testo": "L'art. 196-quater disp. att. c.p.c. prevede il deposito esclusivamente telematico",
+          "chiavi": [
+            "196",
+            "esclusivamente"
+          ]
+        },
+        {
+          "testo": "Nel penale gli artt. 110, 111-bis e 111-ter c.p.p. impongono atti, deposito e fascicoli informatici",
+          "chiavi": [
+            "111",
+            "informatic"
+          ]
+        },
+        {
+          "testo": "L'obbligo penale si applica per uffici secondo decreti ministeriali",
+          "chiavi": [
+            "uffici",
+            "decret"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u06-q030",
+      "lezione": "u06-l2",
+      "livello": "medio",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "giurimetria",
+        "processo-civile-telematico",
+        "processo-penale-telematico"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine cronologico questi sviluppi dell'informatica giuridica e del processo telematico, dalla giurimetria alla riforma Cartabia del processo penale.",
+      "elementi": [
+        "Giurimetria di Loevinger (1949)",
+        "Servizio di ricerca legale interrogabile a distanza (1964)",
+        "Obbligo del deposito telematico civile (2014)",
+        "Processo amministrativo telematico obbligatorio (2017)",
+        "Riforme Cartabia del processo civile e penale (2022)"
+      ],
+      "spiegazione": "Il percorso va dalla giurimetria del 1949 al servizio di ricerca del 1964, poi dall'obbligo civile del 2014 al processo amministrativo del 2017, fino ai decreti attuativi della riforma Cartabia del 2022."
+    },
+    {
+      "id": "u06-q031",
+      "lezione": "u06-l2",
+      "livello": "medio",
+      "pagine": [
+        18,
+        19
+      ],
+      "concetti": [
+        "operatori-booleani",
+        "operatore-di-prossimita",
+        "normattiva",
+        "ricerca-per-estremi-e-testuale"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun operatore o modalità di ricerca alla sua funzione nelle banche dati e in Normattiva.",
+      "coppie": [
+        [
+          "AND",
+          "tutti i termini presenti nel documento"
+        ],
+        [
+          "OR",
+          "almeno uno dei termini presente"
+        ],
+        [
+          "NOT",
+          "esclude i documenti con la parola"
+        ],
+        [
+          "NEAR",
+          "termini vicini entro una distanza massima"
+        ],
+        [
+          "Ricerca avanzata di Normattiva",
+          "trova anche l'atto nella forma originaria"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Informatica giuridica e processo telematico",
+    "figli": [
+      {
+        "testo": "Informatica giuridica",
+        "figli": [
+          {
+            "testo": "Informatica giuridica",
+            "nota": "senso stretto e senso lato",
+            "concetto": "informatica-giuridica",
+            "figli": [
+              {
+                "testo": "Giurimetria",
+                "nota": "Loevinger, 1949",
+                "concetto": "giurimetria",
+                "figli": [
+                  {
+                    "testo": "Lee Loevinger",
+                    "concetto": "lee-loevinger"
+                  }
+                ]
+              },
+              {
+                "testo": "Giuscibernetica",
+                "nota": "fine anni sessanta",
+                "concetto": "giuscibernetica",
+                "figli": [
+                  {
+                    "testo": "Mario Losano",
+                    "concetto": "mario-losano"
+                  }
+                ]
+              },
+              {
+                "testo": "Informatica giuridica documentale",
+                "nota": "quattro campi",
+                "concetto": "informatica-giuridica-documentale"
+              },
+              {
+                "testo": "Metadocumentale e giudiziaria",
+                "nota": "consulenza e gestione dei processi"
+              },
+              {
+                "testo": "Diritto dell'informatica",
+                "nota": "software e contratti",
+                "figli": [
+                  {
+                    "testo": "Programmi per elaboratore",
+                    "concetto": "programmi-per-elaboratore"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Banche dati",
+        "figli": [
+          {
+            "testo": "Banca dati giuridica",
+            "nota": "testuale o bibliografica",
+            "concetto": "banca-dati-giuridica",
+            "figli": [
+              {
+                "testo": "Base di dati e indicizzazione totale",
+                "nota": "ogni parola è chiave"
+              },
+              {
+                "testo": "Online e offline",
+                "nota": "aggiornamento continuo o no"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Ricerca",
+        "figli": [
+          {
+            "testo": "Ricerca per estremi e testuale",
+            "concetto": "ricerca-per-estremi-e-testuale",
+            "figli": [
+              {
+                "testo": "Operatori booleani",
+                "nota": "AND, OR, NOT",
+                "concetto": "operatori-booleani"
+              },
+              {
+                "testo": "Operatore NEAR",
+                "nota": "parole vicine",
+                "concetto": "operatore-di-prossimita"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Normattiva",
+        "figli": [
+          {
+            "testo": "Normattiva",
+            "nota": "atti dal 1861",
+            "concetto": "normattiva",
+            "figli": [
+              {
+                "testo": "Multivigenza",
+                "nota": "testo e aggiornamenti",
+                "concetto": "multivigenza"
+              },
+              {
+                "testo": "Ricerca semplice e avanzata",
+                "nota": "AND e testo originario"
+              }
+            ]
+          },
+          {
+            "testo": "Banche dati gratuite",
+            "nota": "Corte costituzionale, EUR-Lex",
+            "concetto": "banche-dati-pubbliche-gratuite"
+          }
+        ]
+      },
+      {
+        "testo": "Processo telematico",
+        "figli": [
+          {
+            "testo": "Fascicolo informatico",
+            "concetto": "fascicolo-informatico",
+            "figli": [
+              {
+                "testo": "Documento informatico",
+                "concetto": "documento-informatico"
+              },
+              {
+                "testo": "Firma digitale",
+                "nota": "atti del magistrato",
+                "concetto": "firma-digitale"
+              }
+            ]
+          },
+          {
+            "testo": "Processo civile telematico",
+            "nota": "dal 30 giugno 2014",
+            "concetto": "processo-civile-telematico",
+            "figli": [
+              {
+                "testo": "Notifiche con PEC",
+                "concetto": "posta-elettronica-certificata"
+              }
+            ]
+          },
+          {
+            "testo": "Processo penale telematico",
+            "nota": "artt. 110, 111-bis, 111-ter c.p.p.",
+            "concetto": "processo-penale-telematico"
+          },
+          {
+            "testo": "Processo amministrativo e tributario",
+            "nota": "telematici"
+          }
+        ]
+      }
+    ]
+  }
+}

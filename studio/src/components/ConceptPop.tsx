@@ -14,11 +14,11 @@ import { caricaArticolo, testoBreve, type SchedaArticolo } from '../lib/articoli
  * scheda dell'articolo con il testo breve, anche quando l'atto sta in un'altra materia; il clic apre l'articolo
  * (se la materia non fa parte del corso scelto, il clic mostra la scheda con il testo intero).
  */
-type Stato = { x: number; y: number; sopra: boolean } & ({ tipo: 'c'; id: string } | { tipo: 'a'; id: string; materia?: string; fuori: boolean });
+type Stato = { x: number; y: number; sopra: boolean } & ({ tipo: 'c'; id: string } | { tipo: 'a'; id: string; materia?: string; atto?: string; fuori: boolean });
 
 const posizione = (s: Stato) => (s.sopra ? { left: s.x, bottom: s.y } : { left: s.x, top: s.y });
 
-export function useConceptPop(ref: RefObject<HTMLElement>, opzioni?: { hover?: boolean; rispettaSelezione?: boolean }) {
+export function useConceptPop(ref: RefObject<HTMLElement>, opzioni?: { hover?: boolean; rispettaSelezione?: boolean; soloArticoli?: boolean }) {
   const idx = useCorso();
   const p = useProgresso(idx.corso.materia.slug);
   const [stato, setStato] = useState<Stato | null>(null);
@@ -33,7 +33,7 @@ export function useConceptPop(ref: RefObject<HTMLElement>, opzioni?: { hover?: b
     const sotto = r.bottom + 220 < window.innerHeight;
     // sotto la parola se c'è posto, altrimenti sopra (ancorata al bordo inferiore: l'altezza della scheda varia)
     const dove = { x, y: sotto ? r.bottom + 8 : Math.max(12, window.innerHeight - r.top + 8), sopra: !sotto };
-    if (a.classList.contains('ax')) setStato({ tipo: 'a', id: a.dataset.art!, materia: a.dataset.materia, fuori: !!a.dataset.fuori, ...dove });
+    if (a.classList.contains('ax')) setStato({ tipo: 'a', id: a.dataset.art!, materia: a.dataset.materia, atto: a.dataset.atto, fuori: !!a.dataset.fuori, ...dove });
     else setStato({ tipo: 'c', id: a.dataset.c!, ...dove });
   }, []);
 
@@ -42,7 +42,8 @@ export function useConceptPop(ref: RefObject<HTMLElement>, opzioni?: { hover?: b
     // Ascolto sul documento e filtro sul contenitore: funziona anche quando il testo compare dopo il primo render
     // (gli Originali si caricano in modo asincrono e il ref era ancora vuoto quando si agganciavano gli ascoltatori).
     const link = (e: Event) => {
-      const a = (e.target as HTMLElement | null)?.closest?.('a.cx, a.ax[data-art]') as HTMLElement | null;
+      // soloArticoli: i collegamenti alle voci restano collegamenti normali (risposte delle domande)
+      const a = (e.target as HTMLElement | null)?.closest?.(opzioni?.soloArticoli ? 'a.ax[data-art]' : 'a.cx, a.ax[data-art]') as HTMLElement | null;
       return a && ref.current?.contains(a) ? a : null;
     };
     const onClick = (e: MouseEvent) => {
@@ -75,7 +76,7 @@ export function useConceptPop(ref: RefObject<HTMLElement>, opzioni?: { hover?: b
       document.removeEventListener('pointerout', onOut);
       clearTimeout(timer.current);
     };
-  }, [ref, apri, opzioni?.hover, opzioni?.rispettaSelezione]);
+  }, [ref, apri, opzioni?.hover, opzioni?.rispettaSelezione, opzioni?.soloArticoli]);
 
   useEffect(() => {
     if (!stato) return;
@@ -97,11 +98,11 @@ export function useConceptPop(ref: RefObject<HTMLElement>, opzioni?: { hover?: b
   }, [stato]);
 
   // il testo dell'articolo arriva dalla materia che ospita l'atto (scaricata alla prima citazione)
-  const chiave = stato?.tipo === 'a' ? `${stato.materia ?? ''}/${stato.id}` : null;
+  const chiave = stato?.tipo === 'a' ? `${stato.atto ? `_${stato.atto}` : stato.materia ?? ''}/${stato.id}` : null;
   useEffect(() => {
     if (!chiave || stato?.tipo !== 'a') return;
     let vivo = true;
-    caricaArticolo(idx, stato.id, stato.materia).then((scheda) => { if (vivo) setArticolo({ chiave, scheda }); })
+    caricaArticolo(idx, stato.id, stato.materia, stato.atto).then((scheda) => { if (vivo) setArticolo({ chiave, scheda }); })
       .catch(() => { if (vivo) setArticolo({ chiave, scheda: null }); });
     return () => { vivo = false; };
   }, [chiave, idx]);
@@ -121,10 +122,11 @@ export function useConceptPop(ref: RefObject<HTMLElement>, opzioni?: { hover?: b
               {scheda.abrogato && <span className="chip">abrogato</span>}
             </div>
             <h4>{scheda.etichetta}{scheda.tema ? <span className="pop-tema"> · {scheda.tema}</span> : null}</h4>
+            {scheda.nota && <div className="faint small" style={{ margin: '-2px 0 6px' }}>{scheda.nota}</div>}
             <div className="pop-commi">{breve!.testo.map((t, i) => <p key={i}>{t}</p>)}</div>
             {!stato.fuori && (
               <div className="row" style={{ marginTop: 10 }}>
-                <a className="btn btn-sm" href={href(`/norme/${stato.id}`)} data-materia={stato.materia} onClick={() => setStato(null)}>
+                <a className="btn btn-sm" href={href(stato.atto ? `/norme/${stato.atto}/${stato.id}` : `/norme/${stato.id}`)} data-materia={stato.materia} data-atto={stato.atto} onClick={() => setStato(null)}>
                   {breve!.tagliato ? 'Leggi tutto l\'articolo' : 'Apri l\'articolo'}
                 </a>
               </div>

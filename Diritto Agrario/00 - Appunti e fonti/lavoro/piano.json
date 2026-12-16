@@ -1,0 +1,2095 @@
+{
+ "versione": 1,
+ "materia": {
+  "slug": "diritto-agrario",
+  "cartella": "Diritto Agrario",
+  "nome": "Diritto agrario",
+  "anno": "opzionale",
+  "genere": "positivo",
+  "testoIuris": "agrario-iuris.txt"
+ },
+ "fonti": [
+  {
+   "id": "germano",
+   "file": "testo/germano-diritto-agroalimentare.txt",
+   "pdf": "~/Desktop/pdf /opzionali/Diritto Agrario dell'UE Germanò .pdf",
+   "descrizione": "Riassunto (anonimo) della parte agroalimentare del manuale di A. Germanò: UE e agroalimentare, mercato e nozione di alimento, sicurezza alimentare, informazione ed etichetta, informazioni obbligatorie e volontarie, DOP, IGP e STG, biologico, controlli, commercio, rintracciabilità, pubblicità. Capitoli numerati con salti (manca l'11, due capitoli 12, manca il 14 come numero stampato «CAPITOL 14»). Testo pulito, senza dati personali; fermo al 2019 circa",
+   "pagine": 40,
+   "parole": 12800,
+   "uso": "ossatura",
+   "aggiornataAl": 2019
+  },
+  {
+   "id": "buttaro-impresa-agricola",
+   "file": "testo/buttaro-imprenditore-agricolo.txt",
+   "pdf": null,
+   "descrizione": "Riassunto del Buttaro-Castellano-Vessia, Corso di diritto commerciale I, cap. 2 «L'imprenditore agricolo» (pp. 46-53 dell'ossatura di Diritto commerciale 1, pp. 62-68 di quella di Diritto dei mercati agroalimentari), aggiunto in coda perché il programma di Diritto agrario comprende l'impresa agricola e il riassunto di Germanò non la tratta",
+   "pagine": 7,
+   "parole": 4140,
+   "uso": "ossatura",
+   "aggiornataAl": 2020
+  },
+  {
+   "id": "mercati-riassunto",
+   "file": "../../Diritto dei Mercati Agroalimentari/00 - Appunti e fonti/lavoro/fonte.txt",
+   "pdf": "~/Desktop/pdf /3 anno/riassunto-diritto-dei-mercati-agroalimentari-1.pdf",
+   "descrizione": "Riassunto (Bari) di un manuale di diritto dei mercati agroalimentari (ossatura di Diritto dei mercati agroalimentari, pp. 1-61): in extra.txt alle pp. 1001-1061, solo per integrare PAC, OCM, sicurezza alimentare, organizzazioni di produttori, DOP e IGP, biologico, marchi e pratiche sleali",
+   "pagine": 61,
+   "parole": 24300,
+   "uso": "integrazione",
+   "aggiornataAl": 2021
+  },
+  {
+   "id": "genovese",
+   "file": "domande-esame/Genovese, domande d'esame.pdf",
+   "pdf": "~/Desktop/pdf /opzionali/DOMANDE DIRITTO AGRARIO DELL'UE.pdf",
+   "descrizione": "Domande d'esame di Amarillide Genovese: 15 voci, 12 distinte, senza risposte",
+   "pagine": 1,
+   "parole": 75,
+   "uso": "tracce",
+   "aggiornataAl": null
+  }
+ ],
+ "ossatura": {
+  "pagine": 47,
+  "parole": 17613,
+  "concordanza": [
+   {
+    "iuris": [
+     1,
+     40
+    ],
+    "fonte": "germano",
+    "pagine": [
+     1,
+     40
+    ]
+   },
+   {
+    "iuris": [
+     41,
+     47
+    ],
+    "fonte": "buttaro-impresa-agricola",
+    "pagine": [
+     1,
+     7
+    ]
+   }
+  ],
+  "note": "pp. 1-40 = pagine 1-40 del PDF di Germanò, righe riunite in capoversi. Dentro ogni lezione le interruzioni di pagina sono state spostate a fine frase per avere pagine di peso simile e perché ogni lezione cominci con il suo titolo (script lavoro/costruisci-fonte.py): la corrispondenza con le pagine del PDF è approssimativa (± 1 pagina); il testo originale per pagina è in testo/germano-diritto-agroalimentare.txt. Pagine più corte: 20-22 (cap. 7, circa 120-220 parole). Il PDF ha lacune proprie: frasi interrotte a fine pagina (pp. 37 e 40, rintracciabilità e pubblicità comparativa) e un capitolo «12» sulla natura delle indicazioni in etichetta di poche righe: vanno completati con le norme vigenti, dichiarandolo. pp. 41-47 = riassunto del Buttaro sull'imprenditore agricolo (stesso testo delle pp. 62-68 di Diritto dei mercati agroalimentari). extra.txt = riassunto di Diritto dei mercati agroalimentari pp. 1-61 come pp. 1001-1061."
+ },
+ "unita": [
+  {
+   "id": "u01",
+   "ordine": 1,
+   "titolo": "L'Unione europea e il mercato degli alimenti",
+   "capitolo": "capp. 1-2",
+   "pagine": [
+    1,
+    7
+   ],
+   "blocco": "g1",
+   "lezioni": [
+    {
+     "id": "u01-l1",
+     "titolo": "Le competenze dell'Unione in agricoltura e alimentazione",
+     "pagine": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "u01-l2",
+     "titolo": "Il mercato alimentare e la nozione di alimento",
+     "pagine": [
+      3,
+      5
+     ]
+    },
+    {
+     "id": "u01-l3",
+     "titolo": "Denominazioni degli alimenti e mutuo riconoscimento",
+     "pagine": [
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u02",
+   "ordine": 2,
+   "titolo": "La sicurezza alimentare",
+   "capitolo": "cap. 3",
+   "pagine": [
+    8,
+    11
+   ],
+   "blocco": "g1",
+   "lezioni": [
+    {
+     "id": "u02-l1",
+     "titolo": "Alimenti a rischio, analisi del rischio e precauzione",
+     "pagine": [
+      8,
+      9
+     ]
+    },
+    {
+     "id": "u02-l2",
+     "titolo": "Prodotti difettosi e igiene degli alimenti",
+     "pagine": [
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u03",
+   "ordine": 3,
+   "titolo": "L'informazione alimentare e l'etichetta",
+   "capitolo": "capp. 4-6",
+   "pagine": [
+    12,
+    19
+   ],
+   "blocco": "g1",
+   "lezioni": [
+    {
+     "id": "u03-l1",
+     "titolo": "Il consumatore di alimenti e il diritto all'informazione",
+     "pagine": [
+      12,
+      13
+     ]
+    },
+    {
+     "id": "u03-l2",
+     "titolo": "L'etichetta e le indicazioni obbligatorie",
+     "pagine": [
+      14,
+      16
+     ]
+    },
+    {
+     "id": "u03-l3",
+     "titolo": "Nutrizione, allergeni, irradiazione e OGM",
+     "pagine": [
+      17,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u04",
+   "ordine": 4,
+   "titolo": "Indicazioni nazionali e informazioni volontarie",
+   "capitolo": "capp. 7-8",
+   "pagine": [
+    20,
+    24
+   ],
+   "blocco": "g2",
+   "lezioni": [
+    {
+     "id": "u04-l1",
+     "titolo": "Indicazioni nazionali obbligatorie, origine e made in Italy",
+     "pagine": [
+      20,
+      22
+     ]
+    },
+    {
+     "id": "u04-l2",
+     "titolo": "Le informazioni volontarie di qualità",
+     "pagine": [
+      23,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u05",
+   "ordine": 5,
+   "titolo": "DOP, IGP, STG e produzione biologica",
+   "capitolo": "capp. 9-10",
+   "pagine": [
+    25,
+    32
+   ],
+   "blocco": "g2",
+   "lezioni": [
+    {
+     "id": "u05-l1",
+     "titolo": "DOP e IGP: nozione, registrazione e tutela",
+     "pagine": [
+      25,
+      27
+     ]
+    },
+    {
+     "id": "u05-l2",
+     "titolo": "Indicazioni geografiche semplici, marchi collettivi e STG",
+     "pagine": [
+      28,
+      30
+     ]
+    },
+    {
+     "id": "u05-l3",
+     "titolo": "La produzione biologica",
+     "pagine": [
+      31,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u06",
+   "ordine": 6,
+   "titolo": "Controlli, filiera, rintracciabilità e pubblicità",
+   "capitolo": "capp. 12-15",
+   "pagine": [
+    33,
+    40
+   ],
+   "blocco": "g3",
+   "lezioni": [
+    {
+     "id": "u06-l1",
+     "titolo": "I controlli sui prodotti agroalimentari di qualità",
+     "pagine": [
+      33,
+      34
+     ]
+    },
+    {
+     "id": "u06-l2",
+     "titolo": "Etichetta e contratto, vendita nella filiera e rintracciabilità",
+     "pagine": [
+      35,
+      37
+     ]
+    },
+    {
+     "id": "u06-l3",
+     "titolo": "La pubblicità alimentare e la pubblicità comparativa",
+     "pagine": [
+      38,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u07",
+   "ordine": 7,
+   "titolo": "L'impresa agricola",
+   "capitolo": "Buttaro, cap. 2",
+   "pagine": [
+    41,
+    47
+   ],
+   "blocco": "g3",
+   "lezioni": [
+    {
+     "id": "u07-l1",
+     "titolo": "Specialità dell'impresa agricola e riforma del 2001",
+     "pagine": [
+      41,
+      43
+     ]
+    },
+    {
+     "id": "u07-l2",
+     "titolo": "Ciclo biologico, attività connesse e società agricole",
+     "pagine": [
+      44,
+      47
+     ]
+    }
+   ]
+  }
+ ],
+ "blocchi": [
+  {
+   "id": "g1",
+   "pagine": [
+    1,
+    19
+   ],
+   "unita": [
+    "u01",
+    "u02",
+    "u03"
+   ],
+   "parole": 6735,
+   "integrare": [
+    {
+     "fonte": "mercati-riassunto",
+     "pagine": [
+      1001,
+      1003
+     ],
+     "temi": "PAC, finalità (art. 39 TFUE) e OCM, per la lezione sulle competenze"
+    },
+    {
+     "fonte": "mercati-riassunto",
+     "pagine": [
+      1008,
+      1015
+     ],
+     "temi": "mutuo riconoscimento, Dassonville e Cassis de Dijon, reg. (CE) n. 178/2002, alimento, alimento a rischio, analisi del rischio, precauzione, EFSA"
+    }
+   ],
+   "note": "Fonte del 2019 circa. Aggiornamenti: agg-01 (PAC, 27 Stati), agg-02 (art. 34 TFUE, reg. (UE) 2019/515), agg-03 (reg. (UE) 2019/1381, non verificato: in termini generali), agg-04 (prodotti difettosi, d.lgs. n. 211/2026: la traccia esame-genovese-05 richiede una sintesi completa che la fonte non dà), agg-05 (pacchetto igiene, reg. 854/2004 abrogato), agg-06 (reg. 1169/2011 e d.lgs. n. 231/2017), agg-07 (vino), agg-08 (OGM, novel food, NGT, l. n. 172/2023). Errori della fonte da correggere: «principio di primizia» = primato; «comma 1 par 1» dell'art. 38 TFUE (è il par. 1); «art. 28 del trattato» = art. 34 TFUE; la «norma» del 2002 sulla precauzione nacque dopo la crisi della BSE (anni Novanta), non «nel 2002 con il caso della mucca pazza»; le ostriche sono un esempio di animali vivi preparati per il consumo: rileggere l'art. 2 reg. (CE) n. 178/2002 (sono esclusi gli animali vivi, salvo quelli preparati per l'immissione sul mercato ai fini del consumo umano); «claims nutrizionali obbligatori» = dichiarazione nutrizionale (art. 30 reg. (UE) n. 1169/2011), da non confondere con i claims volontari del reg. (CE) n. 1924/2006; il «primo brevetto del 1905» sull'irradiazione e le opinioni di FAO e OMS vanno dette in termini generali; gli OGM non sono «novel food» (agg-08); «Inghilterra» = Regno Unito. Le voci pubblicita-ingannevole e rintracciabilita sono di g3, indicazione-di-origine di g2: qui si citano soltanto. La traccia esame-genovese-07 (informazioni obbligatorie UE e nazionali) ha l'aperta in g2, ma la sintesi di u03-l2 e u03-l3 deve bastare per la parte UE."
+  },
+  {
+   "id": "g2",
+   "pagine": [
+    20,
+    32
+   ],
+   "unita": [
+    "u04",
+    "u05"
+   ],
+   "parole": 4597,
+   "integrare": [
+    {
+     "fonte": "mercati-riassunto",
+     "pagine": [
+      1045,
+      1054
+     ],
+     "temi": "politica della qualità, DOP e IGP (registrazione, tutela, evocazione, Feta, conflitti con i marchi), STG e biologico, per portare le sintesi al livello delle altre materie"
+    },
+    {
+     "fonte": "mercati-riassunto",
+     "pagine": [
+      1055,
+      1058
+     ],
+     "temi": "marchio collettivo, marchio di certificazione e marchi regionali di qualità"
+    }
+   ],
+   "note": "Blocco più corto (4.597 parole): le pagine 20-22 sono brevi e il capitolo sulle indicazioni volontarie è astratto; le sintesi vanno portate al livello delle altre materie spiegando ogni istituto con le norme vigenti (reg. (UE) n. 1169/2011, reg. (UE) 2024/1143, reg. (UE) 2018/848), dichiarando l'integrazione nelle noteRedazione. Aggiornamenti: agg-09 (origine), agg-10 (l. n. 75/2026), agg-11 (reg. (UE) 2024/1143), agg-12 (biologico). Errori della fonte: «Reg. 1829/2002» per la DOP Feta è il reg. (CE) n. 1829/2002 della Commissione (corretto il numero, controllare con prudenza); «primi regolamenti del 199» = 1992; la sentenza Parmesan (Corte di giustizia, Grande Sezione, 26 febbraio 2008, causa C-132/05, Commissione c. Germania) ha escluso l'inadempimento della Germania: la fonte dice che l'obbligo di tutela d'ufficio fu introdotto «per ribaltarla» (reg. (UE) n. 1151/2012, art. 13, par. 3; oggi nel reg. 2024/1143): data e numero da manuale, contenuto solo come nella fonte; «Reg. 2082/92 sostituito dal Reg. 509/2006 e poi dal 1151/2012» corretto, ma oggi reg. 2024/1143; «MIPAAF» = oggi MASAF; il «marchio identificativo della produzione agroalimentare nazionale» con prudenza (non verificato). Le voci marchio-collettivo, marchio-di-certificazione, denominazione-di-origine-protetta ecc. hanno gli stessi id di Diritto dei mercati agroalimentari e di Diritto commerciale 1: definirle dal punto di vista del diritto agrario senza contraddirle."
+  },
+  {
+   "id": "g3",
+   "pagine": [
+    33,
+    47
+   ],
+   "unita": [
+    "u06",
+    "u07"
+   ],
+   "parole": 6281,
+   "integrare": [
+    {
+     "fonte": "mercati-riassunto",
+     "pagine": [
+      1027,
+      1031
+     ],
+     "temi": "filiera, vendita diretta, contratti di cessione e integrazione verticale"
+    },
+    {
+     "fonte": "mercati-riassunto",
+     "pagine": [
+      1032,
+      1034
+     ],
+     "temi": "organizzazioni di produttori e d.lgs. n. 102/2005"
+    },
+    {
+     "fonte": "mercati-riassunto",
+     "pagine": [
+      1043,
+      1044
+     ],
+     "temi": "pratiche commerciali sleali nella filiera"
+    }
+   ],
+   "note": "pp. 33-40 dal riassunto di Germanò (capitoli 12, «12», 13, 14 e 15 della fonte, numerati con salti); pp. 41-47 dal riassunto del Buttaro sull'imprenditore agricolo, lo stesso testo di Diritto commerciale 1 e di Diritto dei mercati agroalimentari: stessi id e nomi. Il PDF si interrompe a metà frase a fine p. 37 (rintracciabilità degli alimenti composti) e a fine del capitolo sulla pubblicità comparativa: completare con l'art. 18 reg. (CE) n. 178/2002 (rintracciabilità «un passo indietro e un passo avanti» a parole nostre, registrazione di fornitori e clienti, ritiro e richiamo, art. 19) e con la dir. 2006/114/CE, dichiarandolo. Il capitolo «12» sulla natura delle indicazioni in etichetta è di poche righe: spiegare il nesso con la proposta contrattuale e l'offerta al pubblico (art. 1336 c.c.) solo nei termini della fonte. Aggiornamenti: agg-13 (controlli, d.lgs. n. 27/2021, verificato in parte), agg-14 (d.lgs. n. 198/2021, l. n. 61/2022), agg-15 (pubblicità, d.lgs. n. 145/2007, d.lgs. n. 30/2026), agg-16 (CCII). Errori della fonte: «direttiva del 2000» sulla pubblicità = dir. 2000/13/CE (oggi reg. (UE) n. 1169/2011); «asimmetria informatica» = informativa; «comparizione» = comparazione."
+  }
+ ],
+ "voci": [
+  {
+   "id": "diritto-agroalimentare",
+   "nome": "Diritto agroalimentare",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "competenze-esclusive-dell-unione",
+   "nome": "Competenze esclusive dell'Unione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dell'Unione europea"
+  },
+  {
+   "id": "competenze-concorrenti-dell-unione",
+   "nome": "Competenze concorrenti dell'Unione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dell'Unione europea"
+  },
+  {
+   "id": "sussidiarieta-ue",
+   "nome": "Sussidiarietà europea",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "principio-di-proporzionalita-ue",
+   "nome": "Principio di proporzionalità (diritto dell'Unione)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dell'Unione europea"
+  },
+  {
+   "id": "primato-del-diritto-ue",
+   "nome": "Primato del diritto dell'Unione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "diritto-costituzionale",
+   "nota": "la fonte dice «principio di primizia»"
+  },
+  {
+   "id": "politica-agricola-comune",
+   "nome": "Politica agricola comune (PAC)",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "organizzazione-comune-dei-mercati",
+   "nome": "Organizzazione comune dei mercati agricoli (OCM)",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "regolamento-ue",
+   "nome": "Regolamento dell'Unione europea",
+   "tipo": "fonte",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "sicurezza-degli-approvvigionamenti",
+   "nome": "Sicurezza degli approvvigionamenti (food security)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "regolamento-178-2002",
+   "nome": "Regolamento (CE) n. 178/2002 sulla legislazione alimentare",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "nozione-di-alimento",
+   "nome": "Alimento (art. 2 reg. (CE) n. 178/2002)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "mangime",
+   "nome": "Mangime",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "mercato-alimentare",
+   "nome": "Mercato alimentare",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sicurezza-alimentare-food-safety",
+   "nome": "Sicurezza igienico-sanitaria degli alimenti (food safety)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "contaminanti-alimentari",
+   "nome": "Contaminanti degli alimenti",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "denominazione-di-vendita",
+   "nome": "Denominazione di vendita degli alimenti",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente; qui anche denominazione legale, usuale e descrittiva (art. 17 reg. (UE) n. 1169/2011)"
+  },
+  {
+   "id": "mercato-muto",
+   "nome": "Mercato muto",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "libera-circolazione-delle-merci",
+   "nome": "Libera circolazione delle merci",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "misure-di-effetto-equivalente",
+   "nome": "Misure di effetto equivalente alle restrizioni quantitative",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "deroghe-dell-articolo-36",
+   "nome": "Deroghe dell'art. 36 TFUE",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dell'Unione europea"
+  },
+  {
+   "id": "sentenza-cassis-de-dijon",
+   "nome": "Sentenza Cassis de Dijon",
+   "tipo": "opera",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "principio-del-mutuo-riconoscimento",
+   "nome": "Principio del mutuo riconoscimento",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "regolamento-reciproco-riconoscimento-merci",
+   "nome": "Regolamento (UE) 2019/515 sul reciproco riconoscimento delle merci",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "alimento-a-rischio",
+   "nome": "Alimento a rischio (art. 14 reg. (CE) n. 178/2002)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "pericolo-e-rischio-alimentare",
+   "nome": "Pericolo e rischio (art. 3 reg. (CE) n. 178/2002)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "analisi-del-rischio",
+   "nome": "Analisi del rischio (valutazione, gestione e comunicazione)",
+   "tipo": "procedura",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "autorita-europea-per-la-sicurezza-alimentare",
+   "nome": "Autorità europea per la sicurezza alimentare (EFSA)",
+   "tipo": "organo",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "principio-di-precauzione",
+   "nome": "Principio di precauzione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "principio-di-prevenzione",
+   "nome": "Principio di prevenzione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "crisi-della-bse",
+   "nome": "Crisi della BSE (encefalopatia spongiforme bovina)",
+   "tipo": "evento",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "responsabilita-del-produttore",
+   "nome": "Responsabilità del produttore",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": "diritto-privato",
+   "nota": "qui per i prodotti alimentari difettosi"
+  },
+  {
+   "id": "prodotto-difettoso",
+   "nome": "Prodotto difettoso",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "direttiva-prodotti-difettosi-2024-2853",
+   "nome": "Direttiva (UE) 2024/2853 sulla responsabilità per danno da prodotti difettosi",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": "recepita dal d.lgs. n. 211/2026 (agg-04)"
+  },
+  {
+   "id": "pacchetto-igiene",
+   "nome": "Pacchetto igiene (2004)",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "sistema-haccp",
+   "nome": "Sistema HACCP (analisi dei rischi e punti critici di controllo)",
+   "tipo": "procedura",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "materiali-a-contatto-con-gli-alimenti",
+   "nome": "Materiali e oggetti a contatto con gli alimenti",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "asimmetria-informativa",
+   "nome": "Asimmetria informativa",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": "anche in Economia politica: qui nel mercato degli alimenti"
+  },
+  {
+   "id": "consumatore",
+   "nome": "Consumatore",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": "diritto-privato",
+   "nota": "qui il consumatore di alimenti e il consumatore finale (art. 3 reg. (CE) n. 178/2002)"
+  },
+  {
+   "id": "diritto-a-essere-informato",
+   "nome": "Diritto del consumatore a essere informato",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": "non il diritto all'informazione (libertà di stampa) del 1° anno"
+  },
+  {
+   "id": "neoformalismo-contrattuale",
+   "nome": "Neoformalismo contrattuale",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "regolamento-informazioni-alimenti",
+   "nome": "Regolamento (UE) n. 1169/2011 sulle informazioni sugli alimenti",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "pratiche-commerciali-scorrette",
+   "nome": "Pratiche commerciali scorrette",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": "diritto-privato",
+   "nota": ""
+  },
+  {
+   "id": "etichetta-alimentare",
+   "nome": "Etichetta dei prodotti alimentari",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "regole-tecniche",
+   "nome": "Regole tecniche nazionali sui prodotti",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "obbligo-di-stand-still",
+   "nome": "Obbligo di stand still",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": "anche in Diritto dell'Unione europea: qui per le regole tecniche (dir. (UE) 2015/1535)"
+  },
+  {
+   "id": "procedura-di-informazione-regole-tecniche",
+   "nome": "Procedura di informazione sulle regole tecniche (dir. (UE) 2015/1535)",
+   "tipo": "procedura",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "pratiche-leali-d-informazione",
+   "nome": "Pratiche leali d'informazione (art. 7 reg. (UE) n. 1169/2011)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "indicazioni-obbligatorie-in-etichetta",
+   "nome": "Indicazioni obbligatorie in etichetta (art. 9 reg. (UE) n. 1169/2011)",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "data-di-scadenza",
+   "nome": "Data di scadenza e termine minimo di conservazione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "dichiarazione-nutrizionale",
+   "nome": "Dichiarazione nutrizionale",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "indicazioni-nutrizionali-e-sulla-salute",
+   "nome": "Indicazioni nutrizionali e sulla salute (reg. (CE) n. 1924/2006)",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "integratore-alimentare",
+   "nome": "Integratore alimentare",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "allergeni-in-etichetta",
+   "nome": "Allergeni in etichetta (art. 21 reg. (UE) n. 1169/2011)",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "alimenti-irradiati",
+   "nome": "Alimenti trattati con radiazioni ionizzanti",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "organismi-geneticamente-modificati",
+   "nome": "Organismi geneticamente modificati (OGM)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "nuovi-alimenti",
+   "nome": "Nuovi alimenti (novel food)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "nuove-tecniche-genomiche",
+   "nome": "Nuove tecniche genomiche (NGT)",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u03",
+   "riuso": null,
+   "nota": "reg. (UE) 2026/1388 (agg-08)"
+  },
+  {
+   "id": "art-39-regolamento-1169-2011",
+   "nome": "Art. 39 reg. (UE) n. 1169/2011 (indicazioni obbligatorie nazionali)",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "indicazione-di-origine",
+   "nome": "Indicazione del paese d'origine o del luogo di provenienza",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "origine-ingrediente-primario",
+   "nome": "Origine dell'ingrediente primario (reg. di esecuzione (UE) 2018/775)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "decreti-origine",
+   "nome": "Decreti italiani sull'origine in etichetta",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "made-in-italy",
+   "nome": "Indicazione «Made in Italy»",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "frode-nell-esercizio-del-commercio",
+   "nome": "Frode nell'esercizio del commercio (art. 515 c.p.)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "frode-alimentare",
+   "nome": "Frode alimentare (art. 517-sexies c.p.)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legge-75-2026",
+   "nome": "Legge n. 75/2026 sui reati agroalimentari",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "informazioni-volontarie",
+   "nome": "Informazioni volontarie sugli alimenti",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "qualita-legale",
+   "nome": "Qualità legale degli alimenti",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "indicazioni-facoltative-di-qualita",
+   "nome": "Indicazioni facoltative di qualità",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "indicazioni-di-rilievo-religioso-o-etico",
+   "nome": "Indicazioni volontarie di rilievo religioso o etico",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "marchio-di-certificazione",
+   "nome": "Marchio di certificazione",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "denominazione-di-origine-protetta",
+   "nome": "Denominazione di origine protetta (DOP)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "indicazione-geografica-protetta",
+   "nome": "Indicazione geografica protetta (IGP)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "disciplinare-di-produzione",
+   "nome": "Disciplinare di produzione",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "registrazione-delle-dop-e-igp",
+   "nome": "Procedura di registrazione delle DOP e IGP",
+   "tipo": "procedura",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "regolamento-1151-2012",
+   "nome": "Regolamento (UE) n. 1151/2012 sui regimi di qualità",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "regolamento-indicazioni-geografiche-2024",
+   "nome": "Regolamento (UE) 2024/1143 sulle indicazioni geografiche",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "tutela-ex-officio",
+   "nome": "Tutela ex officio delle DOP e IGP",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "sentenza-parmesan",
+   "nome": "Sentenza Parmesan (causa C-132/05)",
+   "tipo": "opera",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "caso-feta",
+   "nome": "Caso Feta",
+   "tipo": "opera",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "indicazione-geografica-semplice",
+   "nome": "Indicazione geografica semplice",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "marchio-collettivo",
+   "nome": "Marchio collettivo",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "divieto-di-marchio-geografico-individuale",
+   "nome": "Divieto di marchio geografico individuale",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "marchi-regionali-di-qualita",
+   "nome": "Marchi nazionali e regionali di qualità e di origine",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "denominazione-comunale-di-origine",
+   "nome": "Denominazione comunale di origine (De.C.O.)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "specialita-tradizionale-garantita",
+   "nome": "Specialità tradizionale garantita (STG)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "agricoltura-biologica",
+   "nome": "Agricoltura biologica",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "regolamento-biologico-2018-848",
+   "nome": "Regolamento (UE) 2018/848 sulla produzione biologica",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "logo-biologico-ue",
+   "nome": "Logo biologico dell'UE",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "controllo-e-certificazione-biologica",
+   "nome": "Controllo e certificazione dei prodotti biologici",
+   "tipo": "procedura",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "certificazione-di-gruppo",
+   "nome": "Certificazione di gruppo (art. 36 reg. (UE) 2018/848)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "marchio-ecolabel",
+   "nome": "Marchio Ecolabel UE",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legge-23-2022",
+   "nome": "Legge n. 23/2022 sulla produzione biologica",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "controlli-ufficiali",
+   "nome": "Controlli ufficiali sugli alimenti",
+   "tipo": "procedura",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "regolamento-controlli-ufficiali-2017-625",
+   "nome": "Regolamento (UE) 2017/625 sui controlli ufficiali",
+   "tipo": "norma",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "organismi-di-controllo",
+   "nome": "Organismi di controllo dei prodotti di qualità",
+   "tipo": "organo",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "esercizio-privato-di-pubbliche-funzioni",
+   "nome": "Esercizio privato di funzioni e servizi pubblici",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": "anche in Diritto amministrativo 1: qui gli organismi di controllo delle DOP, IGP e del biologico"
+  },
+  {
+   "id": "icqrf",
+   "nome": "Ispettorato centrale della tutela della qualità e repressione frodi (ICQRF)",
+   "tipo": "organo",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "controperizia",
+   "nome": "Controperizia (art. 35 reg. (UE) 2017/625)",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "etichetta-come-clausola-contrattuale",
+   "nome": "Indicazioni in etichetta come clausole contrattuali",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "filiera-agroalimentare",
+   "nome": "Filiera agroalimentare",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "vendita-diretta",
+   "nome": "Vendita diretta dell'imprenditore agricolo",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "filiera-corta",
+   "nome": "Filiera corta",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente; legge n. 61/2022 sul chilometro zero"
+  },
+  {
+   "id": "organizzazioni-di-produttori",
+   "nome": "Organizzazione di produttori (OP)",
+   "tipo": "organo",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "decreto-legislativo-102-2005",
+   "nome": "D.lgs. n. 102/2005 sulla regolazione dei mercati agroalimentari",
+   "tipo": "norma",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "contratti-di-coltivazione-allevamento-e-fornitura",
+   "nome": "Contratti di coltivazione, allevamento e fornitura",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "grande-distribuzione-organizzata",
+   "nome": "Grande distribuzione organizzata (GDO)",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "pratiche-commerciali-sleali-nella-filiera",
+   "nome": "Pratiche commerciali sleali nella filiera agroalimentare",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente; integrazione (agg-14)"
+  },
+  {
+   "id": "rintracciabilita",
+   "nome": "Rintracciabilità degli alimenti (art. 18 reg. (CE) n. 178/2002)",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pubblicita-ingannevole",
+   "nome": "Pubblicità ingannevole",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": "anche in Diritto commerciale 1 e Diritto civile 1"
+  },
+  {
+   "id": "pubblicita-comparativa",
+   "nome": "Pubblicità comparativa",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "direttiva-pubblicita-2006-114",
+   "nome": "Direttiva 2006/114/CE sulla pubblicità ingannevole e comparativa",
+   "tipo": "norma",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pubblicita-alimentare",
+   "nome": "Pubblicità degli alimenti",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "asserzioni-ambientali",
+   "nome": "Asserzioni ambientali (green claims)",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "imprenditore-agricolo",
+   "nome": "Imprenditore agricolo",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "art-2135-cc",
+   "nome": "Art. 2135 c.c. (vecchia e nuova formulazione)",
+   "tipo": "norma",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "riforma-dell-impresa-agricola-2001",
+   "nome": "Riforma dell'impresa agricola (d.lgs. n. 228/2001)",
+   "tipo": "norma",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "teoria-del-doppio-rischio",
+   "nome": "Teoria del doppio rischio",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "attivita-agricole-essenziali",
+   "nome": "Attività agricole essenziali",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "coltivazione-del-fondo",
+   "nome": "Coltivazione del fondo",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "allevamento-di-animali",
+   "nome": "Allevamento di animali",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "criterio-del-ciclo-biologico",
+   "nome": "Criterio del ciclo biologico",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "attivita-agricole-connesse",
+   "nome": "Attività agricole connesse",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "connessione-soggettiva",
+   "nome": "Connessione soggettiva",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "connessione-oggettiva",
+   "nome": "Connessione oggettiva",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "multifunzionalita-dell-agricoltura",
+   "nome": "Multifunzionalità dell'agricoltura",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "societa-agricola",
+   "nome": "Società agricola",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente e Diritto commerciale 1"
+  },
+  {
+   "id": "imprenditore-agricolo-professionale",
+   "nome": "Imprenditore agricolo professionale (IAP)",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "agriturismo",
+   "nome": "Agriturismo",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto dei mercati agroalimentari: stesso id e stesso nome, definizione coerente"
+  },
+  {
+   "id": "liquidazione-giudiziale",
+   "nome": "Liquidazione giudiziale",
+   "tipo": "procedura",
+   "blocco": "g3",
+   "unita": "u07",
+   "riuso": null,
+   "nota": "anche in Diritto commerciale 1 e 2: qui l'esclusione dell'imprenditore agricolo"
+  }
+ ],
+ "fontiEsame": [
+  {
+   "id": "genovese",
+   "docente": "Amarillide Genovese",
+   "corsi": [
+    "uniba-lmg-1-al",
+    "uniba-lmg-1-mz",
+    "uniba-ssg-1"
+   ],
+   "file": "domande-esame/Genovese, domande d'esame.pdf"
+  }
+ ],
+ "tracce": [
+  {
+   "id": "esame-genovese-01",
+   "fonte": "genovese",
+   "testo": "Definizione di alimento",
+   "lezioni": [
+    "u01-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "nozione-di-alimento",
+    "mangime",
+    "regolamento-178-2002",
+    "contaminanti-alimentari"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-genovese-02",
+   "fonte": "genovese",
+   "testo": "Sicurezza alimentare (principio di precauzione)",
+   "lezioni": [
+    "u02-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "sicurezza-alimentare-food-safety",
+    "principio-di-precauzione",
+    "analisi-del-rischio",
+    "alimento-a-rischio"
+   ],
+   "senzaFonte": false,
+   "nota": "Nell'elenco compare anche come «Sicurezza alimentare» e «Principio di precauzione» (voci 5 e 6): una sola traccia, aperta che copre entrambi gli aspetti."
+  },
+  {
+   "id": "esame-genovese-03",
+   "fonte": "genovese",
+   "testo": "Mutuo riconoscimento",
+   "lezioni": [
+    "u01-l3"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "principio-del-mutuo-riconoscimento",
+    "sentenza-cassis-de-dijon",
+    "misure-di-effetto-equivalente",
+    "regolamento-reciproco-riconoscimento-merci"
+   ],
+   "senzaFonte": false,
+   "nota": "Nel PDF «Mutua riconoscimento»: refuso corretto."
+  },
+  {
+   "id": "esame-genovese-04",
+   "fonte": "genovese",
+   "testo": "Reg. 178/2002",
+   "lezioni": [
+    "u01-l2",
+    "u02-l1"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "regolamento-178-2002",
+    "nozione-di-alimento",
+    "autorita-europea-per-la-sicurezza-alimentare",
+    "principio-di-precauzione"
+   ],
+   "senzaFonte": false,
+   "nota": "Nel PDF «Reg. 178 barra 2002» (dettato). L'aperta va in u01-l2 e richiama anche analisi del rischio, precauzione ed EFSA (u02-l1) e la rintracciabilità (art. 18, unità 6)."
+  },
+  {
+   "id": "esame-genovese-05",
+   "fonte": "genovese",
+   "testo": "Responsabilità del prodotto difettoso",
+   "lezioni": [
+    "u02-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "responsabilita-del-produttore",
+    "prodotto-difettoso",
+    "direttiva-prodotti-difettosi-2024-2853"
+   ],
+   "senzaFonte": false,
+   "nota": "La fonte ne dà solo una pagina: sintesi da completare con gli artt. 114 ss. cod. cons. come sostituiti dal d.lgs. n. 211/2026 (agg-04)."
+  },
+  {
+   "id": "esame-genovese-06",
+   "fonte": "genovese",
+   "testo": "Etichetta",
+   "lezioni": [
+    "u03-l2"
+   ],
+   "blocco": "g1",
+   "concetti": [
+    "etichetta-alimentare",
+    "indicazioni-obbligatorie-in-etichetta",
+    "regolamento-informazioni-alimenti",
+    "pratiche-leali-d-informazione"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-genovese-07",
+   "fonte": "genovese",
+   "testo": "Informazioni obbligatorie sia previste dall'UE sia dal diritto nazionale",
+   "lezioni": [
+    "u04-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "art-39-regolamento-1169-2011",
+    "indicazioni-obbligatorie-in-etichetta",
+    "indicazione-di-origine",
+    "decreti-origine"
+   ],
+   "senzaFonte": false,
+   "nota": "Nel PDF «sia previste dall'UE dal diritto nazionale». La parte UE è in u03-l2 e u03-l3 (blocco g1): l'aperta sta in u04-l1 e deve riassumere anche le indicazioni obbligatorie dell'Unione (art. 9 reg. (UE) n. 1169/2011, allergeni, dichiarazione nutrizionale)."
+  },
+  {
+   "id": "esame-genovese-08",
+   "fonte": "genovese",
+   "testo": "Art. 39 reg. 1169/2011",
+   "lezioni": [
+    "u04-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "art-39-regolamento-1169-2011",
+    "indicazione-di-origine",
+    "origine-ingrediente-primario"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-genovese-09",
+   "fonte": "genovese",
+   "testo": "DOP e IGP",
+   "lezioni": [
+    "u05-l1"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "denominazione-di-origine-protetta",
+    "indicazione-geografica-protetta",
+    "disciplinare-di-produzione",
+    "regolamento-indicazioni-geografiche-2024"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-genovese-10",
+   "fonte": "genovese",
+   "testo": "Biologico",
+   "lezioni": [
+    "u05-l3"
+   ],
+   "blocco": "g2",
+   "concetti": [
+    "agricoltura-biologica",
+    "regolamento-biologico-2018-848",
+    "controllo-e-certificazione-biologica",
+    "logo-biologico-ue"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  },
+  {
+   "id": "esame-genovese-11",
+   "fonte": "genovese",
+   "testo": "Controlli e rintracciabilità",
+   "lezioni": [
+    "u06-l1",
+    "u06-l2"
+   ],
+   "blocco": "g3",
+   "concetti": [
+    "controlli-ufficiali",
+    "regolamento-controlli-ufficiali-2017-625",
+    "rintracciabilita",
+    "organismi-di-controllo"
+   ],
+   "senzaFonte": false,
+   "nota": "Nell'elenco compare anche «Rintracciabilità» da sola (voce 14): l'aperta sta in u06-l2 e tratta sia i controlli sia la rintracciabilità (art. 18 reg. (CE) n. 178/2002)."
+  },
+  {
+   "id": "esame-genovese-12",
+   "fonte": "genovese",
+   "testo": "Pubblicità alimentare e nello specifico la comparativa",
+   "lezioni": [
+    "u06-l3"
+   ],
+   "blocco": "g3",
+   "concetti": [
+    "pubblicita-comparativa",
+    "pubblicita-alimentare",
+    "pubblicita-ingannevole",
+    "direttiva-pubblicita-2006-114"
+   ],
+   "senzaFonte": false,
+   "nota": ""
+  }
+ ],
+ "aggiornamenti": [
+  {
+   "id": "agg-01",
+   "blocco": "g1",
+   "pagine": [
+    1,
+    2
+   ],
+   "tema": "PAC 2023-2027 e Unione a 27",
+   "prima": "regolamenti PAC del 17 dicembre 2013 descritti come vigenti; Unione «di 28 Stati»",
+   "oggi": "Dal 1° gennaio 2023 la PAC 2023-2027 si regge sul reg. (UE) 2021/2115 (piani strategici nazionali della PAC; abroga i regg. (UE) nn. 1305/2013 e 1307/2013), sul reg. (UE) 2021/2116 (finanziamento, gestione e monitoraggio; abroga il reg. (UE) n. 1306/2013) e sul reg. (UE) 2021/2117, che modifica il reg. (UE) n. 1308/2013 (OCM unica, che resta in vigore modificato), il reg. (UE) n. 1151/2012 e altri. Gli Stati membri sono 27 dal 1° febbraio 2020 (uscita del Regno Unito). Nel testo: la riforma del 2021 orienta i pagamenti a obiettivi ambientali e climatici, in termini generali. Stessa verifica di Diritto dei mercati agroalimentari (agg-01).",
+   "fonte": {
+    "titolo": "Commissione europea, DG Agricoltura, The common agricultural policy: 2023-27",
+    "url": "https://agriculture.ec.europa.eu/common-agricultural-policy/cap-overview/cap-2023-27_en"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-02",
+   "blocco": "g1",
+   "pagine": [
+    6,
+    7
+   ],
+   "tema": "Mutuo riconoscimento e numerazione del Trattato",
+   "prima": "la fonte cita l'«art. 28 del trattato» e il mutuo riconoscimento solo come principio giurisprudenziale",
+   "oggi": "L'art. 28 del Trattato CE è oggi l'art. 34 TFUE (le deroghe sono nell'art. 36 TFUE). Il mutuo riconoscimento delle merci è disciplinato dal reg. (UE) 2019/515 (dichiarazione di mutuo riconoscimento, procedura di valutazione, rete SOLVIT), che ha sostituito il reg. (CE) n. 764/2008; la procedura di notifica delle regole tecniche (stand still) è oggi nella dir. (UE) 2015/1535. Stessa base di Diritto dei mercati agroalimentari (unità 2). Dettagli procedurali solo in termini generali.",
+   "fonte": {
+    "titolo": "Commissione europea, Mutual recognition of goods",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/mutual-recognition-goods_en"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-03",
+   "blocco": "g1",
+   "pagine": [
+    8,
+    9
+   ],
+   "tema": "Trasparenza dell'analisi del rischio",
+   "prima": "reg. (CE) n. 178/2002 nella versione originaria",
+   "oggi": "Il reg. (UE) 2019/1381 (applicabile dal 27 marzo 2021) ha modificato il reg. (CE) n. 178/2002 rafforzando la trasparenza della valutazione del rischio (pubblicità degli studi presentati all'EFSA, comunicazione del rischio, registro degli studi commissionati). Il principio di precauzione resta nell'art. 7 reg. (CE) n. 178/2002. Nel testo solo in termini generali.",
+   "fonte": {
+    "titolo": "Commissione europea, Transparency and sustainability of the EU risk assessment in the food chain",
+    "url": "https://food.ec.europa.eu/horizontal-topics/general-food-law/transparency-and-sustainability-eu-risk-assessment-food-chain_en"
+   },
+   "verificato": false
+  },
+  {
+   "id": "agg-04",
+   "blocco": "g1",
+   "pagine": [
+    10,
+    11
+   ],
+   "tema": "Responsabilità per danno da prodotti difettosi",
+   "prima": "responsabilità del produttore secondo la dir. 85/374/CEE (in Italia d.P.R. n. 224/1988, poi artt. 114-127 cod. cons.)",
+   "oggi": "La dir. (UE) 2024/2853 abroga la dir. 85/374/CEE ed è recepita dal d.lgs. 6 novembre 2026, n. 211 (G.U. n. 272 del 21 novembre 2026, in vigore dal 6 dicembre 2026), che sostituisce il titolo II della parte IV del codice del consumo mantenendo la numerazione degli artt. 114-127 cod. cons. e aggiungendo l'art. 126-bis cod. cons. Punti utili: responsabile è l'«operatore economico» per il danno alla persona fisica (art. 114 cod. cons.); nozione ampia di prodotto, che comprende anche software e file per la fabbricazione digitale (art. 115 cod. cons.); responsabili in cascata: fabbricante, importatore, rappresentante autorizzato, fornitore di servizi logistici, poi distributori e piattaforme se non indicano l'operatore (art. 116 cod. cons.); difetto = il prodotto non offre la sicurezza che si può legittimamente attendere, con i fattori elencati (art. 117 cod. cons.); esimenti, tra cui il rischio da sviluppo (art. 118 cod. cons.); presunzioni di difetto e di nesso causale (art. 120 cod. cons.); danni risarcibili: morte, lesioni personali, danni a beni non professionali e distruzione di dati (art. 123 cod. cons.), senza la vecchia franchigia; prescrizione tre anni (art. 125 cod. cons.); decadenza dieci anni, venticinque per lesioni latenti (art. 126 cod. cons.). Le nuove regole valgono per i prodotti immessi sul mercato dal 9 dicembre 2026 (art. 2 dir. (UE) 2024/2853); per quelli immessi prima resta la disciplina precedente: dirlo con prudenza, senza citare la norma transitoria italiana (non letta).",
+   "fonte": {
+    "titolo": "Normattiva, decreto legislativo 6 novembre 2026, n. 211",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-11-06;211"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-05",
+   "blocco": "g1",
+   "pagine": [
+    10,
+    11
+   ],
+   "tema": "Igiene degli alimenti e controlli: reg. (CE) n. 854/2004",
+   "prima": "la fonte presenta il «pacchetto igiene» con i regg. nn. 852, 853 e 854/2004 e la dir. 93/43/CEE come precedente",
+   "oggi": "Il pacchetto igiene si applica dal 1° gennaio 2006 (regg. (CE) nn. 852/2004 e 853/2004, ancora vigenti; la dir. 93/43/CEE è abrogata). Il reg. (CE) n. 854/2004 (controlli ufficiali sui prodotti di origine animale) e il reg. (CE) n. 882/2004 sono stati abrogati e sostituiti dal reg. (UE) 2017/625 sui controlli ufficiali, applicabile dal 14 dicembre 2019 (la fonte stessa lo cita alle pp. 33-34). In Italia l'adeguamento è il d.lgs. 2 febbraio 2021, n. 27 (in vigore dal 26 marzo 2021). Materiali a contatto: reg. (CE) n. 1935/2004.",
+   "fonte": {
+    "titolo": "Normattiva, decreto legislativo 2 febbraio 2021, n. 27",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2021-02-02;27"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-06",
+   "blocco": "g1",
+   "pagine": [
+    12,
+    16
+   ],
+   "tema": "Reg. (UE) n. 1169/2011 e sanzioni italiane",
+   "prima": "«28 Paesi membri»; nessuna disciplina sanzionatoria italiana",
+   "oggi": "Il reg. (UE) n. 1169/2011 si applica dal 13 dicembre 2014 (dichiarazione nutrizionale obbligatoria dal 13 dicembre 2016); gli Stati membri sono 27. Le sanzioni italiane sono nel d.lgs. 15 dicembre 2017, n. 231 (in vigore dal 9 maggio 2018), che ha abrogato il d.lgs. n. 109/1992 sull'etichettatura. Cifre delle sanzioni e autorità competente: non lette, non citarle. La denominazione dell'alimento è legale, usuale o descrittiva (art. 17 reg. (UE) n. 1169/2011); la lingua è nell'art. 15, la leggibilità negli artt. 13 e allegato IV, le pratiche leali d'informazione nell'art. 7, l'elenco delle indicazioni obbligatorie nell'art. 9: rileggere sul testo dell'Unione prima di citare commi e cifre.",
+   "fonte": {
+    "titolo": "Normattiva, decreto legislativo 15 dicembre 2017, n. 231",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2017-12-15;231"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-07",
+   "blocco": "g1",
+   "pagine": [
+    17,
+    19
+   ],
+   "tema": "Vino: ingredienti e dichiarazione nutrizionale",
+   "prima": "la fonte non ne parla; il vino era escluso da elenco ingredienti e dichiarazione nutrizionale",
+   "oggi": "Dall'8 dicembre 2023, per effetto del reg. (UE) 2021/2117 che ha modificato l'art. 119 reg. (UE) n. 1308/2013, il vino e i vini aromatizzati devono riportare elenco degli ingredienti e dichiarazione nutrizionale; possono essere forniti anche con un mezzo elettronico (codice QR) indicato in etichetta, mentre gli allergeni e il valore energetico restano sull'etichetta fisica; il vino prodotto prima dell'8 dicembre 2023 può essere venduto fino a esaurimento scorte. Nel testo in due o tre frasi, nella lezione su nutrizione e allergeni.",
+   "fonte": {
+    "titolo": "Commissione europea, New rules for wine labelling enter into application (7 dicembre 2023)",
+    "url": "https://agriculture.ec.europa.eu/media/news/new-rules-wine-labelling-enter-application-2023-12-07_en"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-08",
+   "blocco": "g1",
+   "pagine": [
+    17,
+    19
+   ],
+   "tema": "OGM, nuovi alimenti e nuove tecniche genomiche",
+   "prima": "gli alimenti geneticamente modificati sono presentati come «novel food»",
+   "oggi": "Gli alimenti e i mangimi geneticamente modificati sono disciplinati dal reg. (CE) n. 1829/2003 (autorizzazione) e dal reg. (CE) n. 1830/2003 (tracciabilità ed etichettatura, con la soglia di presenza accidentale dello 0,9%); i nuovi alimenti (novel food) dal reg. (UE) 2015/2283, applicabile dal 1° gennaio 2018, che ha sostituito il reg. (CE) n. 258/97: gli OGM sono esclusi dal suo ambito. Nuove tecniche genomiche: reg. (UE) 2026/1388, in vigore dal 16 luglio 2026 e applicabile dal 17 luglio 2028; le piante NGT di categoria 1 sono trattate come quelle ottenute con metodi convenzionali, quelle di categoria 2 restano soggette alle regole sugli OGM con adattamenti; le NGT di categoria 1 sono escluse dalla produzione biologica; fino al 2028 alle NGT si applica la normativa sugli OGM. In Italia la l. 1 dicembre 2023, n. 172 (in vigore dal 16 dicembre 2023) vieta la produzione e l'immissione sul mercato di alimenti prodotti da colture cellulari di animali vertebrati («carne coltivata») e l'uso di denominazioni di carne per prodotti a base di proteine vegetali: dirlo senza commenti sulla compatibilità con il diritto dell'Unione (non verificata). Le date sugli OGM del 2003 e sul reg. 2015/2283 sono da manuale; riletti qui solo NGT (EFSA) e l. n. 172/2023 (Normattiva).",
+   "fonte": {
+    "titolo": "EFSA, Nuove tecniche genomiche",
+    "url": "https://www.efsa.europa.eu/it/topics/new-genomic-techniques"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-09",
+   "blocco": "g2",
+   "pagine": [
+    20,
+    22
+   ],
+   "tema": "Origine in etichetta: regole dell'Unione e decreti italiani",
+   "prima": "l'art. 39 reg. (UE) n. 1169/2011 come sola base delle indicazioni nazionali sull'origine",
+   "oggi": "Oltre all'art. 26 reg. (UE) n. 1169/2011, dal 1° aprile 2020 si applica il reg. di esecuzione (UE) 2018/775 sull'origine dell'ingrediente primario quando è diversa da quella dichiarata dell'alimento. In Italia i decreti interministeriali sull'origine di latte e prodotti lattiero-caseari, pasta di grano duro, riso, derivati del pomodoro e carni suine trasformate (dal 2017-2020) sono stati prorogati, da ultimo con decreto del 26 dicembre 2025, fino al 31 dicembre 2026, in attesa delle regole dell'Unione: dire che il regime è sperimentale e prorogato, senza escludere una nuova proroga. Fonte istituzionale: portale etichettatura della Camera di commercio di Torino; decreto in G.U. non letto.",
+   "fonte": {
+    "titolo": "Camera di commercio di Torino, Portale etichettatura, Decreti origine: nuova proroga al 31 dicembre 2026",
+    "url": "https://portale-etichettatura.lab-to.camcom.it/news/2026/2/12/decreti-origine-nuova-proroga-al-31-dicembre-2026/"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-10",
+   "blocco": "g2",
+   "pagine": [
+    21,
+    22
+   ],
+   "tema": "Reati agroalimentari e Made in Italy: legge n. 75/2026",
+   "prima": "la fonte parla solo della «frode in commercio» del c.p. e di un'evoluzione penale non precisata",
+   "oggi": "La l. 21 aprile 2026, n. 75 (Disposizioni sanzionatorie a tutela dei prodotti alimentari italiani; G.U. n. 110 del 14 maggio 2026, in vigore dal 29 maggio 2026) introduce nel codice penale un capo II-bis sui delitti contro il patrimonio agroalimentare: nuovi artt. 517-sexies c.p. (frode alimentare), 517-septies c.p. (commercio di alimenti con segni mendaci), 517-octies c.p. (pena accessoria e aggravanti), 518.1 e 518.2 c.p. (pene accessorie e confisca obbligatoria anche per equivalente); abroga gli artt. 516 c.p. (vendita di sostanze alimentari non genuine come genuine) e 517-bis c.p.; modifica l'art. 517-quater c.p. (contraffazione dei segni di indicazione geografica e di denominazione protetta dei prodotti agroalimentari: reclusione da uno a quattro anni e multa da 10.000 a 50.000 euro) e l'art. 25-bis.1 d.lgs. n. 231/2001. L'art. 515 c.p. (frode nell'esercizio del commercio) resta. Pene dei nuovi articoli non lette: non citarle. Made in Italy: l'art. 4, comma 49, l. n. 350/2003 e la l. 27 dicembre 2023, n. 206 (valorizzazione e tutela del made in Italy, in vigore dall'11 gennaio 2024) solo in termini generali; il «marchio identificativo» della fonte va presentato con prudenza, il Ministero si chiama oggi Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF).",
+   "fonte": {
+    "titolo": "Normattiva, legge 21 aprile 2026, n. 75",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-04-21;75"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-11",
+   "blocco": "g2",
+   "pagine": [
+    23,
+    30
+   ],
+   "tema": "Indicazioni geografiche, STG e indicazioni facoltative: reg. (UE) 2024/1143",
+   "prima": "reg. (UE) n. 1151/2012 (e prima regg. (CEE) n. 2081/92, (CEE) n. 2082/92 e (CE) n. 509/2006) come disciplina vigente",
+   "oggi": "Il reg. (UE) 2024/1143 dell'11 aprile 2024 (in vigore e applicabile dal 13 maggio 2024) disciplina in un unico testo le indicazioni geografiche di vini, bevande spiritose e prodotti agricoli, le specialità tradizionali garantite e le indicazioni facoltative di qualità; abroga il reg. (UE) n. 1151/2012. Le DOP e IGP già registrate restano protette. Attuazione: reg. delegato (UE) 2025/27 e reg. di esecuzione (UE) 2025/26. Le regole della fonte (nozioni di DOP e IGP, disciplinare, registrazione, opposizione, tutela ex officio, STG, art. 28 sulle indicazioni facoltative nazionali) vanno presentate come disciplina oggi trasfusa nel reg. 2024/1143; i numeri degli articoli nuovi e i termini procedurali solo se riletti sul testo, altrimenti in termini generali. Il reg. 2024/1143 rafforza il ruolo delle associazioni di produttori. Stessa verifica di Diritto dei mercati agroalimentari (agg-06).",
+   "fonte": {
+    "titolo": "Commissione europea, Indicazioni geografiche e regimi di qualità",
+    "url": "https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-and-quality-schemes-explained_it"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-12",
+   "blocco": "g2",
+   "pagine": [
+    31,
+    32
+   ],
+   "tema": "Produzione biologica: reg. (UE) 2018/848 e legge italiana",
+   "prima": "il reg. 2018/848 descritto come «nuovo»; nessuna legge italiana",
+   "oggi": "Il reg. (UE) 2018/848 si applica dal 1° gennaio 2022 (rinvio di un anno disposto dal reg. (UE) 2020/1693) e ha abrogato il reg. (CE) n. 834/2007; certificazione di gruppo nell'art. 36. In Italia la l. 9 marzo 2022, n. 23 (in vigore dal 7 aprile 2022) tutela e promuove la produzione biologica: tra l'altro prevede un marchio biologico italiano per i prodotti ottenuti da materia prima italiana e i distretti biologici (art. 1); gli altri contenuti solo in termini generali. Le NGT di categoria 1 sono escluse dal biologico (agg-08). Il «prezzo d'intervento» della fonte è storia della vecchia PAC.",
+   "fonte": {
+    "titolo": "EUR-Lex, sintesi: Norme UE sulla produzione e l'etichettatura dei prodotti biologici dal 2022",
+    "url": "https://eur-lex.europa.eu/IT/legal-content/summary/eu-rules-on-producing-and-labelling-organic-products-from-2022.html"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-13",
+   "blocco": "g3",
+   "pagine": [
+    33,
+    34
+   ],
+   "tema": "Controlli ufficiali e organismi di controllo",
+   "prima": "norma EN 45011 per gli organismi privati; delega del Ministero «agricolo»; autorizzazione degli organismi secondo i primi regolamenti del 1992",
+   "oggi": "Il reg. (UE) 2017/625 si applica dal 14 dicembre 2019 e ha sostituito il reg. (CE) n. 882/2004; prevede la delega di compiti di controllo a organismi delegati (artt. 28 ss.) e il diritto dell'operatore a una controperizia a proprie spese (art. 35). In Italia: d.lgs. 2 febbraio 2021, n. 27 (adeguamento al reg. 2017/625, in vigore dal 26 marzo 2021). Per DOP, IGP e biologico i controlli sono svolti da organismi di controllo autorizzati dal MASAF (vigilanza dell'ICQRF); la norma EN 45011 è stata sostituita dalla UNI CEI EN ISO/IEC 17065 (accreditamento degli organismi di certificazione di prodotto): dirlo in termini generali.",
+   "fonte": {
+    "titolo": "EUR-Lex, regolamento (UE) 2017/625, testo consolidato",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A02017R0625-20191214"
+   },
+   "verificato": false
+  },
+  {
+   "id": "agg-14",
+   "blocco": "g3",
+   "pagine": [
+    35,
+    37
+   ],
+   "tema": "Filiera: d.lgs. n. 102/2005, pratiche sleali e chilometro zero",
+   "prima": "contratti agroindustriali e intese di filiera del d.lgs. n. 102/2005; nessuna disciplina delle pratiche sleali",
+   "oggi": "Le pratiche commerciali sleali nella filiera sono vietate dal d.lgs. 8 novembre 2021, n. 198 (in vigore dal 15 dicembre 2021), che attua la dir. (UE) 2019/633 e abroga l'art. 62 d.l. n. 1/2012: contratti di cessione scritti prima della consegna, durata di regola non inferiore a dodici mesi, pagamenti entro 30 giorni per i prodotti deperibili e 60 per gli altri (art. 4), contrasto affidato all'ICQRF (verifiche e testo come in Diritto dei mercati agroalimentari, agg-03 e agg-04). Vendita a chilometro zero e filiera corta: l. 17 maggio 2022, n. 61 (in vigore dal 26 giugno 2022), senza riportare le definizioni numeriche (non lette). Una riforma del reg. (UE) n. 1308/2013 approvata nel 2026 rende di regola obbligatorio il contratto scritto per le consegne di prodotti agricoli: formulazione prudente, senza numero (agg-02 di Diritto dei mercati agroalimentari, non verificato).",
+   "fonte": {
+    "titolo": "Gazzetta Ufficiale, d.lgs. 8 novembre 2021, n. 198",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2021/11/30/21G00202/sg"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-15",
+   "blocco": "g3",
+   "pagine": [
+    38,
+    40
+   ],
+   "tema": "Pubblicità alimentare: d.lgs. n. 145/2007, claims e asserzioni ambientali",
+   "prima": "la «direttiva del 2000» (dir. 2000/13/CE) come disciplina della pubblicità degli alimenti",
+   "oggi": "La dir. 2000/13/CE è abrogata dal reg. (UE) n. 1169/2011, che si applica anche alla pubblicità degli alimenti (art. 7, par. 4). La dir. 2006/114/CE è attuata in Italia dal d.lgs. 2 agosto 2007, n. 145 (pubblicità ingannevole e comparativa nei rapporti tra professionisti), mentre verso i consumatori valgono gli artt. 18 ss. cod. cons. (pratiche commerciali scorrette). Indicazioni nutrizionali e sulla salute: reg. (CE) n. 1924/2006. Asserzioni ambientali: la dir. (UE) 2024/825 è recepita dal d.lgs. 20 febbraio 2026, n. 30 (G.U. n. 56 del 9 marzo 2026, in vigore dal 24 marzo 2026), che modifica il codice del consumo contro le asserzioni ambientali generiche o non verificabili; le nuove regole si applicano dal 27 settembre 2026. Elenco delle pratiche vietate non letto: solo termini generali.",
+   "fonte": {
+    "titolo": "Normattiva, decreto legislativo 20 febbraio 2026, n. 30",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-02-20;30"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-16",
+   "blocco": "g3",
+   "pagine": [
+    41,
+    47
+   ],
+   "tema": "Imprenditore agricolo e crisi d'impresa",
+   "prima": "l'imprenditore agricolo esonerato dal fallimento (r.d. n. 267/1942)",
+   "oggi": "Con il CCII (d.lgs. n. 14/2019, in vigore dal 15 luglio 2022) il fallimento è sostituito dalla liquidazione giudiziale: l'imprenditore agricolo resta escluso dalla liquidazione giudiziale e rientra tra i soggetti delle procedure di sovraindebitamento (art. 2, comma 1, lett. c), CCII); può accedere agli accordi di ristrutturazione dei debiti e alla composizione negoziata della crisi. Dettagli delle procedure con prudenza. L'art. 2135 c.c. vigente va citato com'è su Normattiva (testo dopo il d.lgs. n. 228/2001). Stessa verifica di Diritto dei mercati agroalimentari (agg-08).",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 12 gennaio 2019, n. 14, art. 2",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art2"
+   },
+   "verificato": "2026-12-15"
+  }
+ ],
+ "classi": {
+  "uniba-lmg-1-al": {
+   "docente": "Domenico Cristallo, Amarillide Genovese",
+   "inProgramma": "tutto",
+   "note": "Esame opzionale, II semestre, 9 CFU. Manuale ufficiale: A. Germanò, Manuale di diritto agrario, 10ª ed., Giappichelli 2026 (pp. 1-383 e 405-449; 6 CFU: pp. 1-306). Il riassunto disponibile copre solo la parte agroalimentare del manuale; l'impresa agricola è integrata dal riassunto del Buttaro (unità 7); mancano fonti del diritto agrario, proprietà fondiaria, contratti agrari, imprese e società agricole oltre la nozione, ambiente e territorio: vanno dette nel programma della materia come parti non coperte."
+  },
+  "uniba-lmg-1-mz": {
+   "docente": "Domenico Cristallo, Amarillide Genovese",
+   "inProgramma": "tutto",
+   "note": "Stesso insegnamento e stesso programma di A-L (catalogo LMG/01)."
+  },
+  "uniba-ssg-1": {
+   "docente": "Domenico Cristallo, Amarillide Genovese",
+   "inProgramma": "tutto",
+   "note": "In SSG è una delle discipline della scelta obbligata del 2° anno (gruppo con Diritto agrario dell'Unione europea, Diritto bancario, Diritto dei mercati finanziari): stesso programma."
+  }
+ },
+ "colore": "#7a9a2e",
+ "dubbi": [
+  "Il PDF si chiama «Diritto agrario dell'UE», ma manuale (Germanò) e docente delle domande (Genovese) sono di Diritto agrario (II semestre, Cristallo e Genovese); Diritto agrario dell'Unione europea (I semestre, Canfora e Cristallo) usa Costato – Russo: la materia è intestata a Diritto agrario.",
+  "Il riassunto copre solo la parte agroalimentare del manuale Germanò: mancano fonti, proprietà fondiaria, contratti agrari, imprese e società agricole oltre la nozione (integrata dal Buttaro), ambiente.",
+  "agg-03 (reg. (UE) 2019/1381) e agg-13 (controlli: deleghe e norme di accreditamento) non riletti su EUR-Lex, che blocca le richieste automatiche: formulazione prudente.",
+  "agg-09: proroga dei decreti italiani sull'origine fino al 31 dicembre 2026 letta su fonte camerale, non in Gazzetta Ufficiale; possibile nuova proroga dopo dicembre 2026."
+ ]
+}

@@ -28,6 +28,17 @@ export default function Glossario() {
       .filter((x) => !soloDeboli || livello(x.m.media, x.m.viste) === 'debole');
   }, [idx, p, q, tipo, unita, soloDeboli]);
 
+  // Esempi del segnaposto presi dalla materia aperta: le tre voci più collegate con un nome breve
+  // («imperium, pretore, mancipatio» valeva solo per Romano). «anche in latino» solo se ci sono voci con il latino.
+  const segnaposto = useMemo(() => {
+    const latino = idx.corso.concetti.some((c) => c.latino);
+    const corto = `Cerca un termine${latino ? ', anche in latino' : ''}…`;
+    const esempi = idx.corso.concetti.filter((c) => c.nome.length <= 18 && c.tipo !== 'persona')
+      .sort((x, y) => (idx.relazioniPerConcetto.get(y.id)?.length ?? 0) - (idx.relazioniPerConcetto.get(x.id)?.length ?? 0))
+      .slice(0, 3).map((c) => c.latino ?? c.nome);
+    return { corto, lungo: esempi.length === 3 ? `${corto} (es. ${esempi.join(', ')})` : corto };
+  }, [idx]);
+
   const lettere = useMemo(() => {
     const m = new Map<string, number>();
     for (const { c } of lista) { const l = norm(c.nome)[0]?.toUpperCase() ?? '#'; m.set(l, (m.get(l) ?? 0) + 1); }
@@ -70,7 +81,7 @@ export default function Glossario() {
         {!compact && idx.schedeInverse.length > 0 && <a className="btn" href={href('/allena?modo=inverse')}>Schede inverse · {idx.schedeInverse.length} termini</a>}
       </div>
       <div className="card stack glossary-search" style={{ gap: 12, marginBottom: 18 }}>
-        <input className="input input-lg" type="search" aria-label="Cerca nel glossario" placeholder={compact ? 'Cerca un termine, anche in latino…' : 'Cerca un termine, anche in latino… (es. imperium, pretore, mancipatio)'} value={q} onChange={(e) => setQ(e.target.value)} autoFocus={!matchMedia('(pointer: coarse)').matches} />
+        <input className="input input-lg" type="search" aria-label="Cerca nel glossario" placeholder={compact ? segnaposto.corto : segnaposto.lungo} value={q} onChange={(e) => setQ(e.target.value)} autoFocus={!matchMedia('(pointer: coarse)').matches} />
         {compact ? <>
           <div className="mobile-timeline-actions">
             <button className="mobile-glossary-filters" onClick={() => setFiltersOpen(true)}><Icon n="filtri" size={18} />Filtri{(tipo || unita || soloDeboli) && <span className="mobile-current" />}<span className="faint">{lista.length} voci</span></button>

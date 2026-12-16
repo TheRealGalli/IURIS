@@ -1,0 +1,6 @@
+## piano
+- [generale] fonte: della parte speciale (Lobuono, *Il prestito vitalizio ipotecario*, pp. 1-32, 67-218, 241-308) abbiamo solo una sintesi di 4 pagine del capitolo di Genovese; l'ossatura è completata con le norme vigenti (Normattiva). Servirebbe il libro o un riassunto ampio.
+- [u14-l2] traccia-senza-fonte: «Estinzione patologica» non è un'espressione delle norme; intesa come estinzione per eventi diversi dalla morte (art. 3 d.m. n. 226/2015) e per inadempimento del rimborso graduale (comma 12-bis, art. 40 TUB). Da confermare sul libro.
+- [u15-l2] traccia-senza-fonte: «Figure affini» coperta con vendita della nuda proprietà, mutuo, apertura di credito e rendita vitalizia; vitalizio alimentare e sale and lease back non hanno fonte nel materiale della parte speciale.
+- [u15-l1] traccia-senza-fonte: «Patto marciano e PVI» fondata su comma 12-quater, artt. 2744 c.c., 48-bis e 120-quinquiesdecies TUB e Cass. n. 3532/2025; la lettura del meccanismo di vendita del PVI come patto marciano legale è dottrinale e va presentata con prudenza.
+- [u01-l2] programma: la traccia «Recesso» è intesa come recesso ingiustificato dalle trattative (Gallo, cap. 5); se il docente intende il recesso dal contratto (art. 1373 c.c.), è materia di Civile 1 / Diritto privato.

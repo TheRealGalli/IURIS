@@ -1,0 +1,2556 @@
+{
+ "id": "u15",
+ "ordine": 15,
+ "titolo": "Moneta, inflazione, disoccupazione e modello IS-LM",
+ "capitolo": "cap. 25–28 (§§ 144–169)",
+ "pagine": [
+  103,
+  110
+ ],
+ "abstract": "L'unità chiude il corso con la moneta e le sue funzioni, il mercato monetario e gli strumenti della banca centrale (riserva obbligatoria, tassi ufficiali, mercato aperto, moltiplicatore monetario), con l'inflazione (teoria quantitativa, ipotesi di Fisher, obiettivo della BCE, regola di Taylor), con la disoccupazione (tipi, tasso naturale, isteresi, curva di Phillips) e con il modello IS-LM, che riunisce mercato dei beni e mercato della moneta e mostra gli effetti delle politiche monetaria e fiscale.",
+ "note": "Aggiornato: la BCE persegue un'inflazione del 2% nel medio termine, simmetrica, e fissa tre tassi ufficiali; gli acquisti netti di titoli (quantitative easing) sono finiti. I livelli dei tassi sono quelli di settembre 2026 e possono cambiare a ogni decisione.",
+ "noteRedazione": [
+  "Fonte unica: appunti dalle lezioni di economia politica (2021), pp. 103-110 del testo IURIS (= pp. 103-110 di fonte.txt, pp. 109-116 del PDF). Grafici descritti dal PDF: mercato monetario (offerta verticale, domanda decrescente, tasso sull'asse verticale), disoccupazione classica (salario reale w2 imposto da un sindacato, domanda di lavoro LD, offerta crescente, forza lavoro; A, B e C; AB involontaria e BC volontaria), curva di Phillips (inflazione sull'asse verticale, disoccupazione sull'orizzontale, curva decrescente e convessa), curva IS (AD con bisettrice sopra, curva IS decrescente), curva LM (domanda di moneta LLD che si sposta verso l'alto, offerta LL verticale, LM crescente), IS-LM (incrocio r*, Y*), politica monetaria (LM0 verso LM1, r da r0 a r1, Y da Y0 a Y1) e fiscale (IS0 verso IS1, equilibri E1, E2, E3; descritti E1 iniziale, E3 a parità di tasso, E2 con tasso più alto).",
+  "p. 104 (fonte): la BCE ha «due fondamentali funzioni» ma ne elenca quattro (emissione, banca delle banche, regolamentazione del sistema bancario, politica monetaria): riportate le quattro. «TUR» (tasso ufficiale di riferimento): non più lo strumento, sostituito dai tre tassi ufficiali (agg-02: BCE, comunicato del 13 marzo 2024). Il testo sui titoli è invertito per il caso dell'acquisto: se la banca centrale compra titoli immette liquidità (politica espansiva, tassi giù); se vende, la sottrae (restrittiva, tassi su). agg-04: fine del quantitative easing (APP e PEPP).",
+  "p. 105 (fonte): nella teoria quantitativa M è la quantità di moneta in circolazione, non la base monetaria; il target del 2% «annuo» diventa 2% nel medio termine, simmetrico (agg-01: BCE, strategia dell'8 luglio 2021, valutazione del 30 giugno 2025; fonte consultata: comunicato BCE del 30 giugno 2025). agg-05: inflazione al 10,6% di ottobre 2022 (Eurostat, comunicato 130/2022). La fonte non dà «soglia da non superare»: l'obiettivo è simmetrico.",
+  "p. 106 (fonte): regola di Taylor: se l'inflazione supera l'obiettivo il tasso di interesse deve salire (la fonte scrive «l'inflazione deve aumentare»). agg-03: livelli dei tassi dopo il 2022 (BCE, tabella dei tassi ufficiali): tasso sui depositi 2,50% dal 16 settembre 2026; la decisione del 17 dicembre 2026 non era nota al momento della stesura. §§ 156 (monetary target e inflation target): aggiornato come da agg-01.",
+  "pp. 106-107: i §§ 159 (mercato del lavoro come mercato dinamico) e 162 (disoccupazione classica) hanno solo il titolo e un grafico: § 159 sviluppato con un capoverso di manuale sui flussi; § 162 descritto dal grafico del PDF. p. 107 (fonte): il tasso naturale «interamente volontario» è una tesi di una scuola, non un dato (formulazione prudente).",
+  "p. 108 (fonte): «Philips» è Alban William Phillips (studio del 1958 sui dati del Regno Unito). IS = investment-saving; LM = liquidity preference e money supply (la fonte scrive «liquidity money»); la curva IS esprime l'equilibrio nel mercato dei beni (la fonte dice «dei capitali»).",
+  "pp. 109-110: il modello IS-LM è una rappresentazione di breve periodo con prezzi dati (precisazione di manuale). Politica fiscale espansiva: il reddito sale ma meno dello spostamento della IS, perché il tasso più alto frena l'investimento (effetto di spiazzamento, lettura del grafico E1-E3-E2).",
+  "Verifica (dicembre 2026): tassi BCE controllati sulla tabella ufficiale «Key ECB interest rates» (27/7/2022 0%; 20/9/2023 4%; 11/6/2025 2%; 17/6/2026 2,25%; 16/9/2026 2,50/2,65/2,90%) e chiusura del PEPP sulla pagina BCE; corretti: regola di Taylor (le due componenti si compensano, non «tasso fermo con inflazione in salita»), grafico della disoccupazione classica (curve LD, AJ, LF dal PDF), curva di Phillips (salari monetari nello studio del 1958), tesi della disoccupazione volontaria non attribuita a Friedman; tolto un rimando «come si vedrà più avanti»."
+ ],
+ "lezioni": [
+  {
+   "id": "u15-l1",
+   "titolo": "La moneta, la banca centrale e il moltiplicatore monetario",
+   "pagine": [
+    103,
+    104
+   ],
+   "minuti": 44,
+   "sintesi": "### Che cos'è la moneta e a che cosa serve\nLa [[moneta]] è qualsiasi [[moneta|mezzo di pagamento]] generalmente accettato per scambiare beni e servizi e per estinguere i debiti. Se ne distinguono due tipi. La moneta legale è costituita da banconote e monete metalliche. La moneta fiduciaria è un mezzo di scambio che si basa sul debito di un'impresa privata o di una persona: l'esempio è il deposito bancario, che vale come moneta perché la banca si impegna a restituirlo e chi lo riceve si fida.\nLa moneta svolge quattro funzioni. È un **mezzo di scambio**, perché permette di scambiare beni e servizi in modo più efficiente del baratto, che richiede una coincidenza di bisogni tra le due parti. È un'**unità di conto**: serve per misurare i prezzi e per tenere la contabilità. È una **riserva di valore**: si può conservare e spendere in futuro. È infine la **misura dei pagamenti differiti**, perché consente pagamenti dilazionati e perciò i prestiti.\n### Perché si detiene moneta\nLe persone tengono una parte della ricchezza in [[moneta|moneta]], che non rende, per tre ragioni. Il motivo **transazionale**: per poter fare acquisti. Il motivo **precauzionale**: per avere liquidità di fronte agli imprevisti. Il motivo di **diversificazione del rischio**: la [[moneta|moneta]], pur non producendo rendimenti, è un'attività finanziaria sicura nel portafoglio.\n### Domanda e offerta di moneta\nLa [[domanda-di-moneta|domanda di moneta]] si studia come quella di ogni altro bene, e il suo prezzo è il [[tasso-di-interesse|tasso di interesse]]. Il tasso è il [[costo-opportunita|costo-opportunità]] di tenere [[moneta|moneta]]: chi la tiene rinuncia al rendimento che otterrebbe investendola. Perciò la quantità di [[moneta|moneta]] domandata diminuisce al crescere del tasso, e aumenta al crescere del reddito. Come tasso di riferimento si usa quello a rendimento più basso, cioè il tasso dei titoli pubblici.\nL'offerta di moneta è invece centralizzata: è decisa dalla banca centrale, l'istituzione che emette la moneta legale. Nell'area dell'euro è la [[banca-centrale-europea|Banca centrale europea]] ([[banca-centrale-europea|BCE]]), che con le banche centrali nazionali forma l'Eurosistema. Ha quattro funzioni: emettere banconote e monete, fare da banca delle banche, regolare il sistema bancario e condurre la [[politica-monetaria|politica monetaria]].\n### L'equilibrio del mercato monetario\nLa banca centrale mette in circolazione una quantità di [[moneta|moneta]], la [[base-monetaria|base monetaria]]. Poiché l'offerta è decisa dall'esterno del mercato, nel grafico è una retta verticale: non cambia al variare del tasso. Il grafico ha il [[tasso-di-interesse|tasso di interesse]] sull'asse verticale e la quantità di [[moneta|moneta]] su quello orizzontale; la domanda è una curva decrescente e l'equilibrio è dove incontra l'offerta verticale, con un tasso r0 e una quantità L0.\n### Le leve della banca centrale\nLa [[base-monetaria|base monetaria]] immessa si moltiplica. Gli individui ne tengono in parte come contante e ne depositano in parte in banca; le banche, con i depositi, concedono prestiti, che vengono a loro volta depositati. Questo processo ripetuto è l'effetto di moltiplicazione dei depositi. La banca centrale influenza l'offerta di [[moneta|moneta]] con tre leve.\nLa prima è il [[riserva-obbligatoria|coefficiente di riserva obbligatoria]]. Le banche non possono impiegare tutta la [[base-monetaria|base monetaria]]: devono tenere ferma una parte per far fronte alle richieste di liquidità. Più il coefficiente è alto, più il [[moltiplicatore-monetario|moltiplicatore dei depositi]] è basso. Nell'area dell'euro il coefficiente è dell'1% e le riserve sono remunerate allo 0%.\nLa seconda sono i [[tassi-ufficiali-della-bce|tassi di interesse ufficiali]]. Non esiste un unico tasso di riferimento: la [[banca-centrale-europea|BCE]] ne fissa tre. Sono il [[tassi-ufficiali-della-bce|tasso sui depositi]] presso la banca centrale, quello sulle operazioni di rifinanziamento principali e quello sul rifinanziamento marginale. Dal 2024 l'orientamento della [[politica-monetaria|politica monetaria]] si segnala con il tasso sui depositi; dal 18 settembre 2024 il rifinanziamento principale supera il tasso sui depositi di 15 punti base (prima 50), e il marginale resta 25 punti base sopra il principale.\nLa terza sono le [[operazioni-di-mercato-aperto|operazioni di mercato aperto]], cioè acquisti e vendite di titoli. Se la banca centrale compra titoli, immette liquidità: la politica è espansiva e il [[tasso-di-interesse|tasso di interesse]] scende, perché per comprarli deve offrire prezzi più alti, e un prezzo più alto significa un rendimento più basso. Se li vende sottrae liquidità: la politica è restrittiva e il tasso sale. Da questa leva nasce il [[quantitative-easing|quantitative easing]], gli acquisti di titoli su larga scala: gli acquisti netti del programma APP sono cessati il 1° luglio 2022 e quelli del programma pandemico PEPP a fine marzo 2022, e i titoli in portafoglio si riducono man mano che scadono.\n| Leva | Come agisce | Effetto sul tasso e sulla moneta |\n|---|---|---|\n| Riserva obbligatoria | Più riserve, meno prestiti | Più riserva, minore moltiplicatore |\n| Tassi ufficiali | Costo dei prestiti alle banche | Più alti, tassi di mercato più alti |\n| Acquisto di titoli | Immette liquidità | Tassi giù, politica espansiva |\n| Vendita di titoli | Sottrae liquidità | Tassi su, politica restrittiva |\n### Base monetaria e moltiplicatore monetario\nLa [[base-monetaria|base monetaria]] è il contante in circolazione presso il pubblico (C) più le riserve (R) del sistema bancario. Il [[moltiplicatore-monetario|moltiplicatore monetario]] indica di quanto varia l'offerta di [[moneta|moneta]] (M) per ogni euro in più di base: la [[moneta|moneta]] circolante è la [[base-monetaria|base monetaria]] per il moltiplicatore. Dipende da due elementi: quanto contante tiene il pubblico e quanto le banche devono tenere in riserva. Se aumenta il contante o aumentano le riserve, il moltiplicatore scende; se diminuiscono, sale. Con formula di manuale, se il contante è pari a una frazione k dei depositi e le riserve a una frazione r, il moltiplicatore è (1 + k) ÷ (k + r): con k = 0,2 e r = 0,1 vale 4, e una base di 100 genera 400 di moneta.",
+   "puntiChiave": [
+    "Moneta: mezzo di pagamento generalmente accettato; legale (banconote e monete) e fiduciaria (depositi bancari).",
+    "Funzioni: mezzo di scambio, unità di conto, riserva di valore, misura dei pagamenti differiti.",
+    "Motivi per detenere moneta: transazionale, precauzionale, diversificazione del rischio del portafoglio.",
+    "Il prezzo della moneta è il tasso di interesse, costo-opportunità di detenerla; la domanda è decrescente nel tasso.",
+    "Offerta di moneta: decisa dalla banca centrale, verticale nel grafico; la BCE emette, è banca delle banche, regola le banche, fa politica monetaria.",
+    "Tre leve: riserva obbligatoria (1% nell'area euro), tassi ufficiali (tre), operazioni di mercato aperto.",
+    "Acquisto di titoli: liquidità, tassi giù (espansiva); vendita: tassi su (restrittiva). Fine del QE: APP dal 1° luglio 2022, PEPP a marzo 2022.",
+    "Moneta = base monetaria per moltiplicatore; più contante o più riserve, moltiplicatore più basso."
+   ],
+   "memoria": [
+    {
+     "voce": "Funzioni della moneta",
+     "dettaglio": "scambio, conto, riserva di valore, pagamenti differiti"
+    },
+    {
+     "voce": "Tassi BCE",
+     "dettaglio": "depositi, rifinanziamento principale, marginale"
+    },
+    {
+     "voce": "Riserva obbligatoria",
+     "dettaglio": "1% nell'area euro, remunerata allo 0%"
+    },
+    {
+     "voce": "APP",
+     "dettaglio": "acquisti netti cessati dal 1° luglio 2022"
+    },
+    {
+     "voce": "Moltiplicatore",
+     "dettaglio": "(1 + k) ÷ (k + r)"
+    }
+   ],
+   "concetti": [
+    "moneta",
+    "domanda-di-moneta",
+    "banca-centrale-europea",
+    "tasso-di-interesse",
+    "base-monetaria",
+    "moltiplicatore-monetario",
+    "riserva-obbligatoria",
+    "operazioni-di-mercato-aperto",
+    "quantitative-easing",
+    "tassi-ufficiali-della-bce",
+    "politica-monetaria"
+   ]
+  },
+  {
+   "id": "u15-l2",
+   "titolo": "Inflazione, BCE e regola di Taylor",
+   "pagine": [
+    105,
+    106
+   ],
+   "minuti": 44,
+   "sintesi": "### Inflazione e deflazione\nL'[[inflazione]] è la crescita del livello generale dei prezzi; la **deflazione** è invece una sua diminuzione. L'[[inflazione|inflazione]] non è il rincaro di un bene, ma un aumento generalizzato: si misura con indici dei prezzi, per esempio il [[deflatore-del-pil|deflatore del PIL]] o l'indice dei prezzi al consumo. Il suo controllo è un compito della banca centrale: nell'area dell'euro spetta alla [[banca-centrale-europea|BCE]], che persegue un'inflazione del 2% nel medio termine. Dopo il 2021 l'inflazione dell'area dell'euro è salita fino al 10,6% di ottobre 2022, per il contributo maggiore dell'energia; a quella spinta la [[banca-centrale-europea|BCE]] ha risposto con un ciclo di rialzi dei tassi iniziato nel luglio 2022.\n### Vantaggi e svantaggi\nUn'[[inflazione|inflazione]] moderata ha qualche vantaggio. Avvantaggia i debitori, perché riduce il peso reale dei loro debiti, e mantiene vitale l'economia: induce a contrarre debiti e a non lasciare la [[moneta|moneta]] ferma, e le imprese vedono i prezzi salire un poco nel tempo. La deflazione non è invece benefica: è un segno di stagnazione, perché chi si aspetta prezzi più bassi rinvia gli acquisti. Va evitata anche l'iper-[[inflazione|inflazione]], la crescita molto rapida dei prezzi: distorce i prezzi, e un prezzo distorto non trasmette più informazioni, così il meccanismo di mercato smette di funzionare.\n### La teoria quantitativa della moneta\nLa [[teoria-quantitativa-della-moneta|teoria quantitativa della moneta]] collega [[moneta|moneta]] e prezzi con l'identità P × Q = M × V, dove P è il livello dei prezzi, Q la quantità di beni e servizi scambiati, M la quantità di [[moneta|moneta]] in circolazione e V la velocità di circolazione, cioè quante volte in un periodo ogni unità di moneta cambia di mano. Il valore degli scambi, prezzi per quantità, è uguale alla moneta per la velocità. Se ne ricava il livello dei prezzi: P = (M × V) ÷ Q. Se la quantità di beni Q è data, a un aumento della moneta corrisponde un aumento dei prezzi, cioè [[inflazione|inflazione]]. Se aumentano insieme moneta e beni, i prezzi possono restare stabili: è ciò che accade nei periodi di stagnazione della domanda.\nSu questa base [[milton-friedman|Milton Friedman]] sostiene che l'[[inflazione|inflazione]] è un fenomeno prevalentemente monetario, perché la quantità di moneta tende a crescere più in fretta dei beni e dei servizi del sistema.\n### L'ipotesi di Fisher\nL'[[equazione-di-fisher|equazione di Fisher]] scompone il [[tasso-di-interesse|tasso di interesse]] nominale (n) in due parti: il [[tasso-di-interesse|tasso di interesse]] reale (r) e il tasso di [[inflazione|inflazione]] (i). Vale n = r + i. Se aumenta l'[[inflazione|inflazione]] aumenta anche il tasso nominale, perché chi compra titoli vuole tutelarsi dalla perdita di valore della [[moneta|moneta]] e chiede un tasso più alto. Il tasso reale, depurato dall'inflazione, nasce dall'incontro tra investimento e risparmio, cioè dalla volontà di rinviare il consumo di oggi: quanta più volontà di risparmiare, tanto più basso il tasso reale. Con un tasso reale del 2% e un'inflazione del 3%, il tasso nominale è 5%.\n### L'obiettivo di inflazione della BCE\nIn passato si distingueva tra un obiettivo sulla quantità di [[moneta|moneta]] (*monetary target*) e uno sul livello di [[inflazione|inflazione]] (*[[obiettivo-di-inflazione|inflation target]]*). Con la revisione della strategia dell'8 luglio 2021, confermata dalla valutazione del 30 giugno 2025, l'[[obiettivo-di-inflazione|obiettivo di inflazione]] della [[banca-centrale-europea|BCE]] è uno soltanto: l'[[inflazione|inflazione]] del 2% nel medio termine, simmetrico. Simmetrico significa che sono ugualmente indesiderati gli scostamenti verso l'alto e verso il basso, e che quelli ampi e persistenti richiedono una reazione forte. La quantità di [[moneta|moneta]] non è un obiettivo a sé, ma entra, insieme all'analisi finanziaria, nelle valutazioni su cui la [[banca-centrale-europea|BCE]] fonda le sue decisioni.\n### La regola di Taylor\nLa [[regola-di-taylor|regola di Taylor]], dall'economista John Taylor, descrive come la banca centrale regola il [[tasso-di-interesse|tasso di interesse]] nominale, e quindi l'offerta di [[moneta|moneta]]. Il primo parametro è la distanza tra l'[[inflazione|inflazione]] e l'[[obiettivo-di-inflazione|obiettivo del 2%]]: se l'[[inflazione|inflazione]] lo supera, il tasso deve salire, per frenare la domanda. Se la banca centrale guardasse solo all'inflazione, la regola si fermerebbe qui. Le banche centrali guardano però anche alla crescita. Le due componenti si sommano e possono compensarsi: se l'inflazione sale un poco sopra l'obiettivo ma l'economia cresce meno del suo [[pil-potenziale|potenziale]], il tasso può restare dov'è. Se l'economia si surriscalda, cioè cresce più del [[pil-potenziale|potenziale]], il tasso va aumentato. Al contrario, se l'inflazione scende o l'economia cresce poco o si contrae, il tasso viene ridotto per sostenere l'attività, con una [[politica-monetaria|politica monetaria]] espansiva. In forma schematica: tasso = tasso reale di equilibrio + inflazione + a × (inflazione − obiettivo) + b × (output gap), con a e b positivi.\n| Situazione | Reazione della banca centrale |\n|---|---|\n| Inflazione sopra l'obiettivo | Tasso di interesse in rialzo |\n| Economia surriscaldata (crescita sopra il potenziale) | Tasso in rialzo |\n| Inflazione bassa o crescita debole | Tasso in ribasso |\n| Crescita in linea e inflazione sotto controllo | Tasso invariato |\nI tassi ufficiali della [[banca-centrale-europea|BCE]] seguono questa logica. Dal 27 luglio 2022 sono stati alzati, con il [[tassi-ufficiali-della-bce|tasso sui depositi]] che è passato da −0,50% a 0%, fino al 4% dal 20 settembre 2023; sono poi stati ridotti dal 12 giugno 2024 fino al 2% dall'11 giugno 2025, e nel 2026 sono stati rialzati di nuovo: 2,25% dal 17 giugno 2026 e 2,50% dal 16 settembre 2026, con rifinanziamento principale al 2,65% e marginale al 2,90%. Sono livelli di settembre 2026: ogni nuova decisione può modificarli.",
+   "puntiChiave": [
+    "Inflazione: aumento generale dei prezzi; deflazione: diminuzione generale; iper-inflazione distorce i prezzi e blocca il mercato.",
+    "Inflazione moderata: avvantaggia i debitori e tiene viva l'economia; la deflazione segnala stagnazione.",
+    "Teoria quantitativa: P × Q = M × V; con Q data, più moneta significa più inflazione. M è la moneta in circolazione.",
+    "Friedman: l'inflazione è un fenomeno prevalentemente monetario.",
+    "Fisher: tasso nominale n = tasso reale r + inflazione i; un tasso reale 2% e inflazione 3% danno nominale 5%.",
+    "BCE: inflazione al 2% nel medio termine, obiettivo simmetrico (strategia 8 luglio 2021, valutazione 30 giugno 2025).",
+    "Regola di Taylor: se l'inflazione supera l'obiettivo o l'economia si surriscalda il tasso sale; se è bassa o la crescita è debole scende.",
+    "Tassi BCE: rialzi dal 27 luglio 2022 (depositi al 4% dal 20 settembre 2023), ribassi dal 12 giugno 2024, 2,50% al 16 settembre 2026."
+   ],
+   "memoria": [
+    {
+     "voce": "Teoria quantitativa",
+     "dettaglio": "P × Q = M × V"
+    },
+    {
+     "voce": "Equazione di Fisher",
+     "dettaglio": "n = r + i"
+    },
+    {
+     "voce": "Obiettivo BCE",
+     "dettaglio": "2% nel medio termine, simmetrico"
+    },
+    {
+     "voce": "Taylor",
+     "dettaglio": "inflazione sopra obiettivo, tasso in rialzo"
+    },
+    {
+     "voce": "Inflazione 2022",
+     "dettaglio": "10,6% a ottobre 2022 nell'area euro"
+    }
+   ],
+   "concetti": [
+    "inflazione",
+    "teoria-quantitativa-della-moneta",
+    "milton-friedman",
+    "equazione-di-fisher",
+    "obiettivo-di-inflazione",
+    "regola-di-taylor",
+    "banca-centrale-europea",
+    "tassi-ufficiali-della-bce",
+    "tasso-di-interesse",
+    "politica-monetaria",
+    "pil-potenziale"
+   ]
+  },
+  {
+   "id": "u15-l3",
+   "titolo": "Disoccupazione, curva di Phillips e modello IS-LM",
+   "pagine": [
+    107,
+    110
+   ],
+   "minuti": 52,
+   "sintesi": "### La disoccupazione: definizioni e flussi\nIl [[tasso-di-disoccupazione|tasso di disoccupazione]] è la percentuale dei disoccupati, cioè di chi cerca lavoro, rispetto alla **forza lavoro**, che comprende sia chi ha un impiego sia chi lo sta cercando. Chi non lavora e non cerca lavoro, come uno studente a tempo pieno, non è disoccupato. Il mercato del lavoro è dinamico: ogni giorno persone lasciano o perdono un lavoro e altre ne trovano uno, e il [[tasso-di-disoccupazione|tasso di disoccupazione]] risulta dall'equilibrio tra questi flussi di uscita e di entrata dall'occupazione.\n### I tipi di disoccupazione\nSi distinguono due forme. La [[disoccupazione-frizionale|disoccupazione frizionale]] riguarda chi cambia lavoro volontariamente e chi si sta formando per un certo lavoro: è il tempo che serve a trovare l'impiego giusto. La [[disoccupazione-strutturale|disoccupazione strutturale]] nasce da una discrepanza tra domanda e offerta di lavoro: le competenze richieste dalle imprese non coincidono con quelle offerte dai lavoratori, oppure i posti sono in luoghi diversi da quelli in cui vivono i disoccupati. Il [[tasso-naturale-di-disoccupazione|tasso naturale di disoccupazione]] è il livello fisiologico in un'economia che funziona normalmente, in piena occupazione; misura la disoccupazione di [[breve-e-lungo-periodo|lungo periodo]], indipendente dalle oscillazioni cicliche di [[breve-e-lungo-periodo|breve periodo]] che incidono sul tasso effettivo. Secondo chi sostiene questa teoria è una disoccupazione di natura volontaria: si tratta di una tesi e non di un dato.\n### La disoccupazione classica\nIl grafico mette il salario reale sull'asse verticale e il numero di lavoratori su quello orizzontale. La domanda di lavoro delle imprese è decrescente; l'offerta di lavoro è crescente con il salario. Le curve sono tre: la domanda di lavoro LD, decrescente; la curva AJ di chi è disposto ad accettare un lavoro a quel salario; la curva LF della forza lavoro complessiva, più a destra. Senza interventi l'equilibrio è al salario w* con N* occupati. Se un sindacato ottiene un salario w2 superiore a w*, le imprese assumono solo N2 lavoratori (punto A, sulla domanda). A quel salario chi accetterebbe un lavoro arriva al punto B, sulla curva AJ, e la forza lavoro al punto C, sulla curva LF. I disoccupati sono l'intero tratto da A a C. La parte tra B e C è volontaria: chi non vuole lavorare al salario offerto. La parte tra A e B è involontaria: chi vorrebbe lavorare a quel salario, ma non trova posto.\n### L'isteresi\nL'[[isteresi]] della disoccupazione è l'idea che un calo temporaneo della domanda di lavoro finisca per ridurre in modo duraturo anche l'offerta di lavoro, e quindi per spostare in alto il [[tasso-di-disoccupazione|tasso di disoccupazione]]. Si può attivare attraverso quattro canali. Il primo è la distinzione tra *insider* e *outsider*: alle contrattazioni salariali partecipa solo chi è già occupato e protegge la propria posizione. Il secondo sono i lavoratori scoraggiati: alcune persone smettono di cercare lavoro. Il terzo è la minore intensità della ricerca: cala l'abitudine a cercare attivamente, sia nelle imprese sia tra i lavoratori. Il quarto è lo stock di capitale: se in una recessione si investe poco, in seguito l'economia dispone di meno capitale e di meno occupazione.\n### La curva di Phillips\nNel 1958 l'economista Alban William Phillips rilevò, con i dati del Regno Unito, che la crescita dei salari monetari e la disoccupazione si muovono in senso opposto; la relazione fu poi letta come legame inverso tra [[inflazione|inflazione]] e disoccupazione. La [[curva-di-phillips|curva di Phillips]], con l'[[inflazione|inflazione]] sull'asse verticale e la disoccupazione su quello orizzontale, è decrescente e convessa: a bassa disoccupazione corrisponde alta inflazione, e viceversa. La relazione non è pacifica; una spiegazione è che con inflazione elevata l'attività economica è vivace, i salari salgono, il lavoro diventa più attraente e la domanda cresce, per cui le imprese assumono volentieri e i lavoratori lavorano volentieri. [[milton-friedman|Friedman]] vede nella [[tasso-naturale-di-disoccupazione|disoccupazione naturale]] un limite a questo ragionamento: raggiunto qualsiasi livello di disoccupazione, uno scostamento dell'inflazione non produrrebbe vantaggi duraturi sulla disoccupazione.\n### Il modello IS-LM\nIl [[modello-is-lm|modello IS-LM]] riunisce l'equilibrio del mercato dei beni e quello del mercato della [[moneta|moneta]] in un unico quadro di [[breve-e-lungo-periodo|breve periodo]], nel quale si suppone che i prezzi siano dati. La sigla IS sta per investimento-risparmio (*investment-saving*); LM unisce la [[domanda-di-moneta|preferenza per la liquidità]] (*liquidity preference*, cioè la [[domanda-di-moneta|domanda di moneta]]) e la quantità di [[moneta|moneta]] (*money supply*).\nLa [[curva-is|curva IS]] raccoglie tutte le combinazioni di reddito e [[tasso-di-interesse|tasso di interesse]] per cui il mercato dei beni è in equilibrio. L'idea è che per far crescere gli investimenti si deve abbassare il tasso, che è il costo di finanziarli. Il grafico ha due parti: in alto la [[domanda-aggregata|domanda aggregata]] AD confrontata con la bisettrice a 45 gradi, che si sposta verso l'alto quando il tasso scende da r0 a r1 e porta il reddito da Y0 a Y1; in basso la [[curva-is|curva IS]], con il tasso sull'asse verticale e il reddito su quello orizzontale. Ha pendenza negativa: a un tasso più basso corrisponde un reddito di equilibrio più alto.\nLa [[curva-lm|curva LM]] è la relazione tra reddito e tasso per cui il mercato della moneta è in equilibrio. L'offerta di moneta è una quantità fissa, controllata dalla banca centrale, e nel grafico è una retta verticale. La domanda di moneta cresce con il reddito e diminuisce con il tasso: se il reddito aumenta, la sua curva si sposta verso l'alto, e poiché l'offerta è fissa, il tasso deve salire per riportare in equilibrio il mercato. Per questo la LM è crescente: a più reddito corrisponde un tasso più alto.\nDove le due curve si incrociano il sistema è in equilibrio generale, con reddito Y* e tasso r*.\n| | Curva IS | Curva LM |\n|---|---|---|\n| Mercato in equilibrio | Beni e servizi | Moneta |\n| Pendenza | Negativa | Positiva |\n| Perché | Tasso più basso, più investimento e reddito | Più reddito, più domanda di moneta e tasso più alto |\n| Si sposta con | Politica fiscale | Politica monetaria |\n### Politica monetaria e politica fiscale nel modello\nCon una [[politica-monetaria|politica monetaria]] espansiva l'offerta di [[moneta|moneta]], verticale, si sposta verso destra. La LM scende verso il basso: il [[tasso-di-interesse|tasso di interesse]] si riduce da r0 a r1 e il reddito aumenta da Y0 a Y1.\nCon una [[politica-fiscale|politica fiscale]] espansiva, per esempio una riduzione delle imposte senza taglio della spesa pubblica, la IS si sposta a destra e verso l'alto. La LM resta ferma e il nuovo equilibrio, E2, ha reddito più alto e tasso più alto. Senza l'aumento del tasso il reddito salirebbe fino a Y2, per l'effetto del moltiplicatore; ma il tasso, più alto, frena in parte gli investimenti e il reddito si ferma a Y1, minore di Y2.",
+   "puntiChiave": [
+    "Tasso di disoccupazione: disoccupati diviso forza lavoro; la forza lavoro comprende chi ha un lavoro e chi lo cerca.",
+    "Disoccupazione frizionale: cambio o ricerca di lavoro; strutturale: discrepanza tra domanda e offerta di lavoro.",
+    "Tasso naturale: livello fisiologico di lungo periodo; per i sostenitori è volontario, ma è una tesi.",
+    "Disoccupazione classica: salario w2 oltre l'equilibrio; AB involontaria, BC volontaria.",
+    "Isteresi: un calo temporaneo della domanda di lavoro riduce in modo duraturo l'offerta; canali insider-outsider, scoraggiati, ricerca, capitale.",
+    "Curva di Phillips (1958): relazione inversa tra inflazione e disoccupazione; Friedman la limita con il tasso naturale.",
+    "IS: equilibrio nel mercato dei beni, pendenza negativa; LM: equilibrio nel mercato della moneta, pendenza positiva.",
+    "Politica monetaria espansiva sposta la LM in basso (tasso giù, reddito su); fiscale espansiva sposta la IS a destra (reddito su, tasso su)."
+   ],
+   "memoria": [
+    {
+     "voce": "Phillips",
+     "dettaglio": "1958, dati del Regno Unito"
+    },
+    {
+     "voce": "IS",
+     "dettaglio": "investimento-risparmio, mercato dei beni, pendenza negativa"
+    },
+    {
+     "voce": "LM",
+     "dettaglio": "preferenza per la liquidità e moneta, pendenza positiva"
+    },
+    {
+     "voce": "Politica monetaria",
+     "dettaglio": "LM in basso, tasso giù, reddito su"
+    },
+    {
+     "voce": "Politica fiscale",
+     "dettaglio": "IS a destra, reddito su, tasso su"
+    }
+   ],
+   "concetti": [
+    "tasso-di-disoccupazione",
+    "disoccupazione-frizionale",
+    "disoccupazione-strutturale",
+    "tasso-naturale-di-disoccupazione",
+    "isteresi",
+    "curva-di-phillips",
+    "milton-friedman",
+    "modello-is-lm",
+    "curva-is",
+    "curva-lm",
+    "domanda-di-moneta",
+    "politica-monetaria",
+    "politica-fiscale",
+    "tasso-di-interesse"
+   ]
+  }
+ ],
+ "concetti": [
+  {
+   "id": "moneta",
+   "nome": "Moneta",
+   "tipo": "concetto",
+   "alias": [
+    "mezzo di pagamento",
+    "moneta legale",
+    "moneta fiduciaria"
+   ],
+   "breve": "Mezzo di pagamento generalmente accettato per scambiare beni e servizi e per estinguere i debiti.",
+   "definizione": "Qualsiasi mezzo di pagamento generalmente accettato per lo scambio di beni e servizi e per l'estinzione dei debiti. Può essere legale, cioè banconote e monete metalliche, oppure fiduciaria, basata sul debito di un'impresa privata o di una persona, come il deposito bancario. Svolge quattro funzioni: mezzo di scambio più efficiente del baratto, unità di conto per i prezzi, riserva di valore e misura dei pagamenti differiti. Si detiene per motivi transazionali, precauzionali e di diversificazione del rischio. Il suo prezzo, nel mercato monetario, è il tasso di interesse; la quantità in circolazione dipende dalla banca centrale e dal moltiplicatore.",
+   "pagine": [
+    103,
+    103
+   ]
+  },
+  {
+   "id": "domanda-di-moneta",
+   "nome": "Domanda di moneta",
+   "tipo": "concetto",
+   "alias": [
+    "domanda di liquidità",
+    "preferenza per la liquidità"
+   ],
+   "breve": "Quantità di moneta che gli operatori vogliono detenere: cresce con il reddito e diminuisce con il tasso di interesse.",
+   "definizione": "Quantità di moneta che famiglie e imprese desiderano tenere, per i motivi transazionale, precauzionale e di diversificazione del rischio. Si analizza come quella di ogni altro bene e il suo prezzo è il tasso di interesse, che rappresenta il costo-opportunità di detenere moneta invece di investirla: per questo la domanda diminuisce all'aumentare del tasso e aumenta all'aumentare del reddito. Incontra l'offerta, fissata dalla banca centrale e perciò verticale, nel punto di equilibrio del mercato monetario. Nel modello IS-LM sta alla base della curva LM.",
+   "pagine": [
+    103,
+    104
+   ]
+  },
+  {
+   "id": "banca-centrale-europea",
+   "nome": "Banca centrale europea (BCE)",
+   "tipo": "organo",
+   "alias": [
+    "BCE",
+    "banca centrale"
+   ],
+   "breve": "Banca centrale dell'area dell'euro: emette moneta, è banca delle banche, regola il sistema bancario e conduce la politica monetaria.",
+   "definizione": "Banca centrale dell'area dell'euro, che con le banche centrali nazionali forma l'Eurosistema. Vista dal lato dell'economia, controlla l'offerta di moneta e ha quattro funzioni: emettere banconote e monete, fare da banca delle banche, regolare il sistema bancario e condurre la politica monetaria. Agisce con le leve della riserva obbligatoria, dei tre tassi ufficiali e delle operazioni di mercato aperto, e persegue un obiettivo di inflazione del 2% nel medio termine, simmetrico. Per la sua posizione istituzionale e le norme dei trattati si rinvia al diritto costituzionale e al diritto dell'Unione europea. Non conduce la politica fiscale, che spetta agli Stati.",
+   "pagine": [
+    103,
+    103
+   ]
+  },
+  {
+   "id": "tasso-di-interesse",
+   "nome": "Tasso di interesse",
+   "tipo": "concetto",
+   "alias": [
+    "tasso",
+    "tassi di interesse"
+   ],
+   "breve": "Prezzo della moneta e costo-opportunità di detenerla: il compenso per prestare denaro o rinviare il consumo.",
+   "definizione": "Compenso per l'uso del denaro, espresso in percentuale. Nel mercato monetario è il prezzo del bene-moneta e il costo-opportunità di detenerla, perché chi tiene moneta rinuncia al rendimento che otterrebbe investendola; come tasso di riferimento si usa quello dei titoli pubblici. Si distingue il tasso nominale, che comprende l'inflazione, da quello reale, che ne è depurato (equazione di Fisher: n = r + i). Un tasso più basso stimola l'investimento, e un tasso più alto lo frena. Si regola con la politica monetaria, ad esempio con i tassi ufficiali della banca centrale.",
+   "pagine": [
+    103,
+    104
+   ]
+  },
+  {
+   "id": "base-monetaria",
+   "nome": "Base monetaria",
+   "tipo": "concetto",
+   "alias": [
+    "moneta ad alto potenziale",
+    "moneta della banca centrale"
+   ],
+   "breve": "Contante in circolazione più riserve del sistema bancario: la moneta messa in circolo dalla banca centrale.",
+   "definizione": "Quantità di moneta che la banca centrale mette in circolazione: è data dal contante in circolazione presso il pubblico (C) più le riserve del sistema bancario (R). Una volta in circolo si moltiplica: parte è tenuta come contante e parte è depositata in banca, che ne usa una porzione per prestiti, con un effetto di moltiplicazione dei depositi. L'offerta di moneta nel mercato monetario è fissata dalla banca centrale e perciò è una retta verticale. Non va confusa con la moneta in circolazione M, che è la base per il moltiplicatore, né con il contante da solo.",
+   "pagine": [
+    104,
+    104
+   ]
+  },
+  {
+   "id": "moltiplicatore-monetario",
+   "nome": "Moltiplicatore monetario",
+   "tipo": "concetto",
+   "alias": [
+    "moltiplicatore dei depositi"
+   ],
+   "breve": "Variazione dell'offerta di moneta per ogni euro di variazione della base monetaria: scende con più contante o più riserve.",
+   "definizione": "Indice di quanto varia l'offerta di moneta (M) per una variazione di un euro della base monetaria: la moneta circolante è la base monetaria moltiplicata per il moltiplicatore. Dipende dal contante che il pubblico tiene e dalle riserve obbligatorie: se aumentano, il moltiplicatore scende; se diminuiscono, sale. Con formula di manuale è (1 + k) ÷ (k + r), con k rapporto contante-depositi e r rapporto riserve-depositi: con k = 0,2 e r = 0,1 vale 4. Non è il moltiplicatore keynesiano, che misura l'effetto sul reddito di una variazione della spesa autonoma.",
+   "pagine": [
+    104,
+    104
+   ]
+  },
+  {
+   "id": "riserva-obbligatoria",
+   "nome": "Riserva obbligatoria",
+   "tipo": "istituto",
+   "alias": [
+    "coefficiente di riserva obbligatoria",
+    "riserve obbligatorie"
+   ],
+   "breve": "Quota dei depositi che le banche devono tenere ferma presso la banca centrale: più è alta, minore è il moltiplicatore.",
+   "definizione": "Quota dei depositi che le banche non possono impiegare in prestiti e devono mantenere presso la banca centrale per far fronte alle richieste di liquidità. Più il coefficiente è alto, più è basso il moltiplicatore dei depositi e minore l'offerta di moneta. Nell'area dell'euro il coefficiente è dell'1% e le riserve sono remunerate allo 0%. È una delle tre leve della politica monetaria, con i tassi ufficiali e le operazioni di mercato aperto, e si distingue dalla riserva liberamente scelta dalle banche. Si lega al moltiplicatore monetario.",
+   "pagine": [
+    104,
+    104
+   ]
+  },
+  {
+   "id": "operazioni-di-mercato-aperto",
+   "nome": "Operazioni di mercato aperto",
+   "tipo": "procedura",
+   "alias": [
+    "mercato aperto",
+    "open market"
+   ],
+   "breve": "Acquisti e vendite di titoli da parte della banca centrale: comprare immette liquidità, vendere la sottrae.",
+   "definizione": "Operazioni con cui la banca centrale compra o vende titoli sul mercato. Se compra titoli, immette liquidità e attua una politica monetaria espansiva: per comprare deve offrire prezzi più alti, e un prezzo più alto significa un rendimento minore, cioè un tasso di interesse più basso. Se li vende, sottrae liquidità, la politica è restrittiva e il tasso sale. Da questa leva deriva il quantitative easing. È una delle tre leve della banca centrale, con la riserva obbligatoria e i tassi ufficiali, e agisce sull'offerta di moneta e sul tasso.",
+   "pagine": [
+    104,
+    104
+   ]
+  },
+  {
+   "id": "quantitative-easing",
+   "nome": "Quantitative easing",
+   "tipo": "procedura",
+   "alias": [
+    "QE",
+    "allentamento quantitativo"
+   ],
+   "breve": "Acquisto di titoli su larga scala da parte della banca centrale per immettere liquidità e abbassare i tassi.",
+   "definizione": "Strumento di politica monetaria non convenzionale che consiste nell'acquisto di titoli su larga scala per immettere liquidità e abbassare i tassi quando quelli ufficiali sono già molto bassi; deriva dalle operazioni di mercato aperto. La BCE lo ha attuato con il programma di acquisto di attività (APP), con acquisti netti dall'ottobre 2014 cessati il 1° luglio 2022 e reinvestimenti fino a luglio 2023, e con il programma pandemico (PEPP), avviato a marzo 2020 con 1.850 miliardi di euro, i cui acquisti netti sono cessati a fine marzo 2022 e i reinvestimenti a fine 2024. Oggi i titoli in portafoglio si riducono man mano che scadono.",
+   "pagine": [
+    104,
+    104
+   ]
+  },
+  {
+   "id": "tassi-ufficiali-della-bce",
+   "nome": "Tassi di interesse ufficiali della BCE",
+   "tipo": "istituto",
+   "alias": [
+    "tassi ufficiali",
+    "tasso sui depositi",
+    "tasso di rifinanziamento principale"
+   ],
+   "breve": "I tre tassi con cui la BCE guida la politica monetaria: depositi, rifinanziamento principale e rifinanziamento marginale.",
+   "definizione": "La BCE fissa tre tassi ufficiali: quello sui depositi presso la banca centrale, quello sulle operazioni di rifinanziamento principali e quello sul rifinanziamento marginale. Con la revisione del quadro operativo del 13 marzo 2024 l'orientamento della politica monetaria si segnala con il tasso sui depositi; dal 18 settembre 2024 il rifinanziamento principale è 15 punti base sopra i depositi (prima 50) e il marginale resta 25 punti base sopra il principale. A settembre 2026 il tasso sui depositi era al 2,50%, il principale al 2,65% e il marginale al 2,90%: livelli che ogni nuova decisione può cambiare. Hanno sostituito il vecchio tasso ufficiale di riferimento.",
+   "pagine": [
+    104,
+    104
+   ]
+  },
+  {
+   "id": "politica-monetaria",
+   "nome": "Politica monetaria",
+   "tipo": "concetto",
+   "alias": [
+    "politica monetaria della BCE"
+   ],
+   "breve": "Insieme delle decisioni della banca centrale su offerta di moneta e tassi di interesse per i prezzi e la crescita.",
+   "definizione": "Complesso di decisioni con cui la banca centrale controlla l'offerta di moneta e i tassi di interesse, per mantenere la stabilità dei prezzi e sostenere l'attività economica. Le leve sono la riserva obbligatoria, i tassi ufficiali e le operazioni di mercato aperto. Può essere espansiva, quando riduce i tassi e immette liquidità, o restrittiva. Insieme alla politica fiscale, che spetta ai governi, è una delle due leve della politica economica; nel modello IS-LM una politica monetaria espansiva sposta la curva LM verso il basso, riducendo il tasso e aumentando il reddito.",
+   "pagine": [
+    103,
+    104
+   ]
+  },
+  {
+   "id": "inflazione",
+   "nome": "Inflazione",
+   "tipo": "concetto",
+   "alias": [
+    "aumento generale dei prezzi",
+    "deflazione",
+    "iper-inflazione"
+   ],
+   "breve": "Aumento generale e prolungato del livello dei prezzi; il suo contrario, la diminuzione, è la deflazione.",
+   "definizione": "Crescita del livello generale dei prezzi, misurata con indici come il deflatore del PIL o l'indice dei prezzi al consumo; la diminuzione è la deflazione. Un'inflazione moderata avvantaggia i debitori e mantiene vitale l'economia; la deflazione segnala stagnazione; l'iper-inflazione distorce i prezzi e fa smettere di funzionare il mercato. Secondo la teoria quantitativa dipende dalla moneta in circolazione; secondo la regola di Taylor orienta le scelte sui tassi. Nell'area dell'euro è salita al 10,6% nell'ottobre 2022, e la BCE la contrasta con la politica monetaria perseguendo l'obiettivo del 2% nel medio termine.",
+   "pagine": [
+    105,
+    105
+   ]
+  },
+  {
+   "id": "teoria-quantitativa-della-moneta",
+   "nome": "Teoria quantitativa della moneta",
+   "tipo": "concetto",
+   "alias": [
+    "equazione degli scambi",
+    "P × Q = M × V"
+   ],
+   "breve": "Identità P × Q = M × V: il valore degli scambi è uguale alla moneta in circolazione per la velocità; spiega l'inflazione.",
+   "definizione": "Teoria che lega moneta e prezzi con l'identità P × Q = M × V: i prezzi (P) per la quantità di beni scambiati (Q) sono uguali alla moneta in circolazione (M) per la velocità di circolazione (V). Da essa P = (M × V) ÷ Q: con Q data, un aumento della moneta provoca inflazione; se aumentano insieme moneta e beni i prezzi possono restare stabili. In essa M è la moneta in circolazione, non la sola base monetaria. Sostiene la tesi di Friedman che l'inflazione sia un fenomeno prevalentemente monetario. Si distingue dall'equazione di Fisher, che lega il tasso di interesse all'inflazione.",
+   "pagine": [
+    105,
+    105
+   ]
+  },
+  {
+   "id": "milton-friedman",
+   "nome": "Milton Friedman",
+   "tipo": "persona",
+   "alias": [
+    "Friedman"
+   ],
+   "breve": "Economista statunitense (1912–2006), sostenitore dell'origine monetaria dell'inflazione e del tasso naturale di disoccupazione.",
+   "definizione": "Economista statunitense (1912–2006), esponente della scuola monetarista, premio Nobel per l'economia nel 1976. Per Friedman l'inflazione è un fenomeno prevalentemente monetario, perché la quantità di moneta tende a crescere più rapidamente dei beni e dei servizi del sistema. Nel dibattito sulla curva di Phillips vede nella disoccupazione naturale un limite: raggiunto qualsiasi livello di disoccupazione, uno scostamento dell'inflazione non produce effetti benefici duraturi sull'occupazione. Si distingue da Keynes, che attribuiva alla domanda e alla politica fiscale un ruolo centrale nel breve periodo.",
+   "pagine": [
+    105,
+    105
+   ]
+  },
+  {
+   "id": "equazione-di-fisher",
+   "nome": "Equazione di Fisher",
+   "tipo": "concetto",
+   "alias": [
+    "ipotesi di Fisher",
+    "effetto Fisher"
+   ],
+   "breve": "Il tasso di interesse nominale è la somma del tasso reale e del tasso di inflazione: n = r + i.",
+   "definizione": "Relazione secondo cui il tasso di interesse nominale (n) è la somma del tasso di interesse reale (r) e del tasso di inflazione (i): n = r + i. Se l'inflazione aumenta, aumenta anche il tasso nominale, perché chi compra titoli vuole tutelarsi dalla perdita di valore della moneta. Il tasso reale, depurato dall'inflazione, dipende dall'equilibrio tra investimento e risparmio, cioè dalla volontà di rinviare il consumo presente: più si vuole risparmiare, più è basso. Con r al 2% e inflazione al 3%, il tasso nominale è 5%. Si distingue dalla teoria quantitativa della moneta.",
+   "pagine": [
+    105,
+    105
+   ]
+  },
+  {
+   "id": "obiettivo-di-inflazione",
+   "nome": "Obiettivo di inflazione",
+   "tipo": "concetto",
+   "alias": [
+    "inflation target",
+    "target di inflazione",
+    "obiettivo del 2%"
+   ],
+   "breve": "Obiettivo della BCE: inflazione al 2% nel medio termine, simmetrico, senza un obiettivo autonomo sulla quantità di moneta.",
+   "definizione": "Livello di inflazione che la banca centrale si propone di raggiungere. Per la BCE, con la revisione della strategia dell'8 luglio 2021 confermata dalla valutazione del 30 giugno 2025, è un'inflazione del 2% nel medio termine, simmetrica: scostamenti in alto e in basso sono ugualmente indesiderati e quelli ampi e persistenti richiedono una reazione forte. In precedenza si parlava anche di un obiettivo sulla quantità di moneta (monetary target), che ora non è un obiettivo autonomo ma entra, con l'analisi finanziaria, nelle valutazioni della BCE. Guida la regola di Taylor e i tassi ufficiali.",
+   "pagine": [
+    106,
+    106
+   ]
+  },
+  {
+   "id": "regola-di-taylor",
+   "nome": "Regola di Taylor",
+   "tipo": "concetto",
+   "alias": [
+    "Taylor"
+   ],
+   "breve": "Regola con cui la banca centrale fissa il tasso: sale se l'inflazione supera l'obiettivo o la crescita supera il potenziale.",
+   "definizione": "Regola proposta dall'economista John Taylor per descrivere come la banca centrale regola il tasso di interesse nominale. Il tasso dipende anzitutto dallo scostamento dell'inflazione dall'obiettivo: se la supera deve salire. Dipende anche dalla crescita: se il PIL cresce in linea con il potenziale e l'inflazione è sotto controllo il tasso può restare invariato; se l'economia si surriscalda sale; se l'inflazione scende o l'economia cresce poco o si contrae scende, con una politica espansiva. Legata all'obiettivo di inflazione e al PIL potenziale, guida le scelte sui tassi ufficiali.",
+   "pagine": [
+    106,
+    106
+   ]
+  },
+  {
+   "id": "tasso-di-disoccupazione",
+   "nome": "Tasso di disoccupazione",
+   "tipo": "concetto",
+   "alias": [
+    "disoccupazione",
+    "forza lavoro"
+   ],
+   "breve": "Percentuale dei disoccupati, cioè di chi cerca lavoro, sulla forza lavoro.",
+   "definizione": "Rapporto percentuale tra il numero dei disoccupati, cioè delle persone che cercano un lavoro, e la forza lavoro, che comprende chi ha un impiego e chi lo sta cercando. Chi non lavora e non cerca lavoro non è disoccupato e non fa parte della forza lavoro. Il tasso dipende dai flussi di entrata e uscita dall'occupazione, in un mercato del lavoro dinamico. Si distingue in componenti frizionale e strutturale e, nel lungo periodo, tende al tasso naturale. Nella curva di Phillips è legato in modo inverso all'inflazione.",
+   "pagine": [
+    106,
+    106
+   ]
+  },
+  {
+   "id": "disoccupazione-frizionale",
+   "nome": "Disoccupazione frizionale",
+   "tipo": "concetto",
+   "alias": [
+    "frizionale"
+   ],
+   "breve": "Disoccupazione di chi cambia lavoro volontariamente o si sta formando per un certo lavoro.",
+   "definizione": "Forma di disoccupazione dovuta a chi decide volontariamente di cambiare lavoro e a chi si sta addestrando per un certo lavoro: è il tempo che serve per incontrare l'impiego adatto, anche quando i posti ci sono. Esiste in ogni economia, anche in piena occupazione, e fa parte del tasso naturale. Si distingue dalla disoccupazione strutturale, che nasce da una discrepanza tra domanda e offerta di lavoro, e da quella ciclica, legata alle oscillazioni di breve periodo.",
+   "pagine": [
+    106,
+    106
+   ]
+  },
+  {
+   "id": "disoccupazione-strutturale",
+   "nome": "Disoccupazione strutturale",
+   "tipo": "concetto",
+   "alias": [
+    "strutturale"
+   ],
+   "breve": "Disoccupazione dovuta a una discrepanza tra domanda e offerta di lavoro, per competenze o luoghi.",
+   "definizione": "Forma di disoccupazione che nasce da una discrepanza tra domanda e offerta di lavoro: le competenze o i luoghi richiesti dalle imprese non coincidono con quelli dei lavoratori in cerca di impiego. Si distingue dalla disoccupazione frizionale, che riguarda i passaggi tra un lavoro e l'altro, ed è più duratura. Insieme alla frizionale forma la disoccupazione fisiologica di un sistema economico, il cui livello di lungo periodo è il tasso naturale di disoccupazione. Ha cause che le politiche monetarie e fiscali di breve periodo risolvono poco, come la formazione.",
+   "pagine": [
+    106,
+    106
+   ]
+  },
+  {
+   "id": "tasso-naturale-di-disoccupazione",
+   "nome": "Tasso naturale di disoccupazione",
+   "tipo": "concetto",
+   "alias": [
+    "tasso strutturale di disoccupazione",
+    "disoccupazione naturale"
+   ],
+   "breve": "Livello fisiologico di disoccupazione in piena occupazione, di lungo periodo; per alcuni è volontaria, ma è una tesi.",
+   "definizione": "Livello fisiologico di disoccupazione di un sistema economico in uno stato normale di piena occupazione. Misura la disoccupazione di lungo periodo, indipendente dalle oscillazioni cicliche di breve periodo che incidono sul tasso effettivo. Per chi sostiene questa teoria è di natura volontaria; si tratta di una tesi e non di un dato. Costituisce un limite alla curva di Phillips: raggiunto qualsiasi livello di disoccupazione, uno scostamento dell'inflazione non produce vantaggi duraturi. Comprende la disoccupazione frizionale e quella strutturale.",
+   "pagine": [
+    107,
+    107
+   ]
+  },
+  {
+   "id": "isteresi",
+   "nome": "Isteresi della disoccupazione",
+   "tipo": "concetto",
+   "alias": [
+    "isteresi",
+    "effetto isteresi"
+   ],
+   "breve": "Ipotesi per cui un calo temporaneo della domanda di lavoro riduce in modo duraturo l'offerta di lavoro.",
+   "definizione": "Ipotesi secondo cui una riduzione di breve periodo della domanda di lavoro può comportare una riduzione permanente dell'offerta di lavoro, e quindi spostare in alto il livello della disoccupazione anche dopo la ripresa. Agisce attraverso quattro canali: la distinzione insider-outsider (alle contrattazioni salariali partecipa solo chi è occupato), i lavoratori scoraggiati che smettono di cercare, la minore intensità della ricerca da parte di imprese e lavoratori e lo stock di capitale, ridotto da bassi investimenti in recessione. Si distingue dal tasso naturale, che in teoria non dipende dal ciclo.",
+   "pagine": [
+    107,
+    107
+   ]
+  },
+  {
+   "id": "curva-di-phillips",
+   "nome": "Curva di Phillips",
+   "tipo": "concetto",
+   "alias": [
+    "Phillips"
+   ],
+   "breve": "Relazione inversa osservata da Phillips (1958) tra inflazione e disoccupazione, limitata secondo Friedman dal tasso naturale.",
+   "definizione": "Relazione inversa tra inflazione e disoccupazione che prende il nome dall'economista Alban William Phillips, il quale nel 1958 la osservò sui dati del Regno Unito tra crescita dei salari monetari e disoccupazione: con bassa disoccupazione l'inflazione è alta, e viceversa. Nel grafico, con l'inflazione sull'asse verticale e la disoccupazione su quello orizzontale, è una curva decrescente. Una spiegazione è che con inflazione elevata l'attività è vivace e i salari salgono, perciò le imprese assumono e i lavoratori sono incentivati. Per Friedman, però, la disoccupazione naturale è un limite: raggiunto un livello, uno scostamento dell'inflazione non dà effetti duraturi sulla disoccupazione.",
+   "pagine": [
+    108,
+    108
+   ]
+  },
+  {
+   "id": "modello-is-lm",
+   "nome": "Modello IS-LM",
+   "tipo": "concetto",
+   "alias": [
+    "IS-LM",
+    "curva IS-LM"
+   ],
+   "breve": "Modello di breve periodo che unisce equilibrio del mercato dei beni (IS) e della moneta (LM) per reddito e tasso.",
+   "definizione": "Modello di breve periodo, con prezzi dati, che riunisce in un solo grafico l'equilibrio del mercato dei beni (curva IS) e quello del mercato della moneta (curva LM), con il tasso di interesse sull'asse verticale e il reddito su quello orizzontale. L'incrocio delle due curve dà l'equilibrio generale, con reddito Y* e tasso r*. Consente di studiare gli effetti delle politiche: una politica monetaria espansiva sposta la LM verso il basso (tasso in calo, reddito in aumento); una politica fiscale espansiva sposta la IS verso destra (reddito e tasso in aumento).",
+   "pagine": [
+    108,
+    109
+   ]
+  },
+  {
+   "id": "curva-is",
+   "nome": "Curva IS",
+   "tipo": "concetto",
+   "alias": [
+    "IS",
+    "equilibrio nel mercato dei beni"
+   ],
+   "breve": "Combinazioni di reddito e tasso per cui il mercato dei beni è in equilibrio: pendenza negativa.",
+   "definizione": "Insieme delle combinazioni di reddito e tasso di interesse per cui il mercato dei beni e dei servizi è in equilibrio, cioè per cui investimento e risparmio sono uguali (investment-saving). Ha pendenza negativa: un tasso più basso stimola gli investimenti, sposta in alto la domanda aggregata e porta a un reddito di equilibrio maggiore. Esprime quindi ciò che avviene dal lato della domanda di beni e servizi. Si sposta verso destra con una politica fiscale espansiva, per esempio con una riduzione delle imposte. Si distingue dalla curva LM, che riguarda il mercato della moneta.",
+   "pagine": [
+    108,
+    108
+   ]
+  },
+  {
+   "id": "curva-lm",
+   "nome": "Curva LM",
+   "tipo": "concetto",
+   "alias": [
+    "LM",
+    "equilibrio nel mercato della moneta"
+   ],
+   "breve": "Combinazioni di reddito e tasso per cui il mercato della moneta è in equilibrio: pendenza positiva.",
+   "definizione": "Insieme delle combinazioni di reddito e tasso di interesse per cui domanda e offerta di moneta sono uguali (liquidity preference e money supply). Ha pendenza positiva: l'offerta di moneta è fissa, controllata dalla banca centrale, e se aumenta il reddito cresce la domanda di moneta, così il tasso deve salire per riportare in equilibrio il mercato. Una politica monetaria espansiva la sposta verso il basso, con tasso in calo e reddito in aumento. Si distingue dalla curva IS, che riguarda il mercato dei beni e ha pendenza negativa; l'incrocio dà l'equilibrio generale.",
+   "pagine": [
+    109,
+    109
+   ]
+  }
+ ],
+ "relazioni": [
+  {
+   "da": "moneta",
+   "a": "domanda-di-moneta",
+   "tipo": "collegato",
+   "etichetta": "è oggetto della"
+  },
+  {
+   "da": "tasso-di-interesse",
+   "a": "domanda-di-moneta",
+   "tipo": "causa",
+   "etichetta": "se sale, riduce la"
+  },
+  {
+   "da": "banca-centrale-europea",
+   "a": "moneta",
+   "tipo": "crea",
+   "etichetta": "emette la"
+  },
+  {
+   "da": "banca-centrale-europea",
+   "a": "politica-monetaria",
+   "tipo": "crea",
+   "etichetta": "conduce la"
+  },
+  {
+   "da": "base-monetaria",
+   "a": "moltiplicatore-monetario",
+   "tipo": "collegato",
+   "etichetta": "si moltiplica con il"
+  },
+  {
+   "da": "riserva-obbligatoria",
+   "a": "moltiplicatore-monetario",
+   "tipo": "causa",
+   "etichetta": "riduce il"
+  },
+  {
+   "da": "operazioni-di-mercato-aperto",
+   "a": "tasso-di-interesse",
+   "tipo": "causa",
+   "etichetta": "muovono il"
+  },
+  {
+   "da": "quantitative-easing",
+   "a": "operazioni-di-mercato-aperto",
+   "tipo": "esempio-di",
+   "etichetta": "è una forma di"
+  },
+  {
+   "da": "tassi-ufficiali-della-bce",
+   "a": "politica-monetaria",
+   "tipo": "parte-di",
+   "etichetta": "sono una leva della"
+  },
+  {
+   "da": "riserva-obbligatoria",
+   "a": "politica-monetaria",
+   "tipo": "parte-di",
+   "etichetta": "è una leva della"
+  },
+  {
+   "da": "operazioni-di-mercato-aperto",
+   "a": "politica-monetaria",
+   "tipo": "parte-di",
+   "etichetta": "sono una leva della"
+  },
+  {
+   "da": "banca-centrale-europea",
+   "a": "tassi-ufficiali-della-bce",
+   "tipo": "crea",
+   "etichetta": "fissa i"
+  },
+  {
+   "da": "base-monetaria",
+   "a": "banca-centrale-europea",
+   "tipo": "collegato",
+   "etichetta": "è messa in circolo dalla"
+  },
+  {
+   "da": "politica-monetaria",
+   "a": "tasso-di-interesse",
+   "tipo": "influenza",
+   "etichetta": "agisce sul"
+  },
+  {
+   "da": "moneta",
+   "a": "tasso-di-interesse",
+   "tipo": "collegato",
+   "etichetta": "ha come prezzo il"
+  },
+  {
+   "da": "politica-monetaria",
+   "a": "inflazione",
+   "tipo": "contrasta",
+   "etichetta": "contrasta l'"
+  },
+  {
+   "da": "teoria-quantitativa-della-moneta",
+   "a": "inflazione",
+   "tipo": "interpreta",
+   "etichetta": "spiega l'"
+  },
+  {
+   "da": "milton-friedman",
+   "a": "teoria-quantitativa-della-moneta",
+   "tipo": "influenza",
+   "etichetta": "sostiene la"
+  },
+  {
+   "da": "equazione-di-fisher",
+   "a": "tasso-di-interesse",
+   "tipo": "interpreta",
+   "etichetta": "scompone il"
+  },
+  {
+   "da": "equazione-di-fisher",
+   "a": "inflazione",
+   "tipo": "collegato",
+   "etichetta": "include l'"
+  },
+  {
+   "da": "banca-centrale-europea",
+   "a": "obiettivo-di-inflazione",
+   "tipo": "crea",
+   "etichetta": "fissa l'"
+  },
+  {
+   "da": "regola-di-taylor",
+   "a": "obiettivo-di-inflazione",
+   "tipo": "collegato",
+   "etichetta": "parte dall'"
+  },
+  {
+   "da": "regola-di-taylor",
+   "a": "tasso-di-interesse",
+   "tipo": "influenza",
+   "etichetta": "guida il"
+  },
+  {
+   "da": "regola-di-taylor",
+   "a": "pil-potenziale",
+   "tipo": "collegato",
+   "etichetta": "considera il"
+  },
+  {
+   "da": "obiettivo-di-inflazione",
+   "a": "inflazione",
+   "tipo": "contrasta",
+   "etichetta": "limita l'"
+  },
+  {
+   "da": "disoccupazione-frizionale",
+   "a": "tasso-di-disoccupazione",
+   "tipo": "parte-di",
+   "etichetta": "è una componente del"
+  },
+  {
+   "da": "disoccupazione-strutturale",
+   "a": "tasso-di-disoccupazione",
+   "tipo": "parte-di",
+   "etichetta": "è una componente del"
+  },
+  {
+   "da": "disoccupazione-frizionale",
+   "a": "disoccupazione-strutturale",
+   "tipo": "contrasta",
+   "etichetta": "si distingue dalla"
+  },
+  {
+   "da": "tasso-naturale-di-disoccupazione",
+   "a": "disoccupazione-frizionale",
+   "tipo": "parte-di",
+   "etichetta": "comprende la"
+  },
+  {
+   "da": "tasso-naturale-di-disoccupazione",
+   "a": "disoccupazione-strutturale",
+   "tipo": "parte-di",
+   "etichetta": "comprende la"
+  },
+  {
+   "da": "isteresi",
+   "a": "tasso-naturale-di-disoccupazione",
+   "tipo": "contrasta",
+   "etichetta": "rimette in discussione il"
+  },
+  {
+   "da": "curva-di-phillips",
+   "a": "inflazione",
+   "tipo": "collegato",
+   "etichetta": "lega la disoccupazione all'"
+  },
+  {
+   "da": "curva-di-phillips",
+   "a": "tasso-di-disoccupazione",
+   "tipo": "collegato",
+   "etichetta": "lega l'inflazione al"
+  },
+  {
+   "da": "milton-friedman",
+   "a": "curva-di-phillips",
+   "tipo": "contrasta",
+   "etichetta": "limita la"
+  },
+  {
+   "da": "milton-friedman",
+   "a": "tasso-naturale-di-disoccupazione",
+   "tipo": "influenza",
+   "etichetta": "sostiene il concetto di"
+  },
+  {
+   "da": "modello-is-lm",
+   "a": "curva-is",
+   "tipo": "parte-di",
+   "etichetta": "include la"
+  },
+  {
+   "da": "modello-is-lm",
+   "a": "curva-lm",
+   "tipo": "parte-di",
+   "etichetta": "include la"
+  },
+  {
+   "da": "curva-is",
+   "a": "curva-lm",
+   "tipo": "collegato",
+   "etichetta": "incrocia nell'equilibrio la"
+  },
+  {
+   "da": "curva-lm",
+   "a": "domanda-di-moneta",
+   "tipo": "interpreta",
+   "etichetta": "si ricava dalla"
+  },
+  {
+   "da": "politica-fiscale",
+   "a": "curva-is",
+   "tipo": "influenza",
+   "etichetta": "sposta la"
+  },
+  {
+   "da": "politica-monetaria",
+   "a": "curva-lm",
+   "tipo": "influenza",
+   "etichetta": "sposta la"
+  },
+  {
+   "da": "modello-is-lm",
+   "a": "politica-monetaria",
+   "tipo": "interpreta",
+   "etichetta": "valuta gli effetti della"
+  },
+  {
+   "da": "moltiplicatore-monetario",
+   "a": "moneta",
+   "tipo": "influenza",
+   "etichetta": "amplifica la"
+  },
+  {
+   "da": "tassi-ufficiali-della-bce",
+   "a": "inflazione",
+   "tipo": "contrasta",
+   "etichetta": "frenano l'"
+  },
+  {
+   "da": "quantitative-easing",
+   "a": "politica-monetaria",
+   "tipo": "parte-di",
+   "etichetta": "è una forma di"
+  },
+  {
+   "da": "banca-centrale-europea",
+   "a": "quantitative-easing",
+   "tipo": "crea",
+   "etichetta": "ha attuato il"
+  },
+  {
+   "da": "isteresi",
+   "a": "tasso-di-disoccupazione",
+   "tipo": "influenza",
+   "etichetta": "spinge verso l'alto il"
+  },
+  {
+   "da": "tasso-di-disoccupazione",
+   "a": "tasso-naturale-di-disoccupazione",
+   "tipo": "collegato",
+   "etichetta": "tende al"
+  },
+  {
+   "da": "regola-di-taylor",
+   "a": "politica-monetaria",
+   "tipo": "interpreta",
+   "etichetta": "descrive la"
+  },
+  {
+   "da": "base-monetaria",
+   "a": "riserva-obbligatoria",
+   "tipo": "collegato",
+   "etichetta": "comprende la"
+  },
+  {
+   "da": "obiettivo-di-inflazione",
+   "a": "tassi-ufficiali-della-bce",
+   "tipo": "influenza",
+   "etichetta": "orienta i"
+  }
+ ],
+ "eventi": [
+  {
+   "id": "ev-curva-di-phillips",
+   "anno": 1958,
+   "data": "1958",
+   "titolo": "La curva di Phillips",
+   "descrizione": "L'economista Alban William Phillips osserva, sui dati del Regno Unito, una relazione inversa tra crescita dei salari monetari e disoccupazione, poi letta come legame tra inflazione e disoccupazione: con disoccupazione bassa l'inflazione è più alta. La scoperta orienta a lungo le scelte di politica economica, finché Friedman non sostiene che la disoccupazione naturale limita il vantaggio di inflazioni più alte.",
+   "tipo": "opera",
+   "pagine": [
+    103,
+    110
+   ],
+   "concetti": [
+    "curva-di-phillips",
+    "tasso-di-disoccupazione",
+    "inflazione"
+   ]
+  },
+  {
+   "id": "ev-revisione-strategia-bce-2021",
+   "anno": 2021,
+   "data": "8 luglio 2021",
+   "titolo": "Revisione della strategia della BCE",
+   "descrizione": "La BCE rivede la propria strategia di politica monetaria e fissa un obiettivo di inflazione del 2% nel medio termine, simmetrico: sono ugualmente indesiderati gli scostamenti verso l'alto e verso il basso. La quantità di moneta non è più un obiettivo autonomo ma entra nell'analisi monetaria e finanziaria che affianca quella economica.",
+   "tipo": "politica",
+   "pagine": [
+    103,
+    110
+   ],
+   "concetti": [
+    "obiettivo-di-inflazione",
+    "banca-centrale-europea"
+   ]
+  },
+  {
+   "id": "ev-primo-rialzo-tassi-2022",
+   "anno": 2022,
+   "data": "27 luglio 2022",
+   "titolo": "Primo rialzo dei tassi della BCE dopo la fase dei tassi negativi",
+   "descrizione": "Dopo l'impennata dell'inflazione la BCE comincia ad alzare i tassi: il tasso sui depositi passa da −0,50% a 0%. È l'avvio di un ciclo di rialzi che porta il tasso sui depositi al 4% dal 20 settembre 2023, con cui la banca centrale risponde alla crescita dei prezzi dopo il 2021.",
+   "tipo": "politica",
+   "pagine": [
+    103,
+    110
+   ],
+   "concetti": [
+    "tassi-ufficiali-della-bce",
+    "inflazione"
+   ]
+  },
+  {
+   "id": "ev-inflazione-2022",
+   "anno": 2022,
+   "data": "ottobre 2022",
+   "titolo": "Inflazione al 10,6% nell'area dell'euro",
+   "descrizione": "L'inflazione dell'area dell'euro raggiunge il 10,6% di ottobre 2022, dato Eurostat, con il contributo maggiore dell'energia. È il livello massimo della fase successiva al 2021 e molto superiore all'obiettivo del 2%: da qui il ciclo di rialzi dei tassi del 2022 e del 2023 per riportare i prezzi sotto controllo.",
+   "tipo": "altro",
+   "pagine": [
+    103,
+    110
+   ],
+   "concetti": [
+    "inflazione",
+    "obiettivo-di-inflazione"
+   ]
+  },
+  {
+   "id": "ev-quadro-operativo-bce-2024",
+   "anno": 2024,
+   "data": "13 marzo 2024",
+   "titolo": "Nuovo quadro operativo della politica monetaria della BCE",
+   "descrizione": "La BCE modifica il quadro operativo: l'orientamento della politica monetaria si segnala con il tasso sui depositi. Dal 18 settembre 2024 la distanza tra il tasso sulle operazioni di rifinanziamento principali e quello sui depositi scende da 50 a 15 punti base, mentre quella del rifinanziamento marginale resta di 25 punti base sopra il principale.",
+   "tipo": "politica",
+   "pagine": [
+    103,
+    110
+   ],
+   "concetti": [
+    "tassi-ufficiali-della-bce",
+    "banca-centrale-europea"
+   ]
+  },
+  {
+   "id": "ev-prima-riduzione-tassi-2024",
+   "anno": 2024,
+   "data": "12 giugno 2024",
+   "titolo": "Primo taglio dei tassi dopo il ciclo di rialzi",
+   "descrizione": "Dal 12 giugno 2024 la BCE riduce i tassi ufficiali, scendendo dal 4% fino al 2% dell'11 giugno 2025. Quando l'inflazione rientra verso l'obiettivo e la crescita è debole, la regola di Taylor suggerisce di ridurre il tasso, e il ciclo mostra come la politica monetaria segua l'andamento dei prezzi.",
+   "tipo": "politica",
+   "pagine": [
+    103,
+    110
+   ],
+   "concetti": [
+    "tassi-ufficiali-della-bce",
+    "regola-di-taylor"
+   ]
+  },
+  {
+   "id": "ev-valutazione-strategia-bce-2025",
+   "anno": 2025,
+   "data": "30 giugno 2025",
+   "titolo": "Valutazione della strategia della BCE",
+   "descrizione": "Il Consiglio direttivo della BCE conclude la valutazione della propria strategia di politica monetaria e conferma l'obiettivo di inflazione del 2% nel medio termine, simmetrico, fissato con la revisione del 2021: anche gli scostamenti ampi e persistenti verso il basso richiedono una reazione decisa.",
+   "tipo": "politica",
+   "minore": true,
+   "pagine": [
+    103,
+    110
+   ],
+   "concetti": [
+    "obiettivo-di-inflazione",
+    "banca-centrale-europea"
+   ]
+  },
+  {
+   "id": "ev-rialzo-tassi-bce-2026",
+   "anno": 2026,
+   "data": "17 giugno 2026",
+   "titolo": "La BCE torna a rialzare i tassi ufficiali",
+   "descrizione": "Dopo il ciclo di riduzioni iniziato nel giugno 2024, la BCE alza di nuovo i tassi ufficiali: il tasso sui depositi passa dal 2% al 2,25% e, con la decisione efficace dal 16 settembre 2026, al 2,50%. Mostra come la politica monetaria reagisca all'andamento dell'inflazione.",
+   "tipo": "politica",
+   "minore": true,
+   "pagine": [
+    103,
+    106
+   ],
+   "concetti": [
+    "tassi-ufficiali-della-bce",
+    "banca-centrale-europea"
+   ]
+  }
+ ],
+ "domande": [
+  {
+   "id": "u15-q001",
+   "lezione": "u15-l1",
+   "livello": "base",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "moneta"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cos'è la moneta in economia e che differenza c'è tra moneta legale e moneta fiduciaria, con un esempio per ciascuna?",
+   "risposta": "La moneta è qualsiasi mezzo di pagamento generalmente accettato per scambiare beni e servizi e per estinguere i debiti. La moneta legale è costituita da banconote e monete metalliche; la moneta fiduciaria è un mezzo di scambio basato sul debito di un'impresa privata o di una persona, come il deposito bancario, che vale come moneta perché ci si fida di chi lo ha emesso."
+  },
+  {
+   "id": "u15-q002",
+   "lezione": "u15-l1",
+   "livello": "base",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "moneta"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Quali sono le quattro funzioni della moneta e perché il baratto è meno efficiente della moneta come mezzo di scambio?",
+   "risposta": "La moneta è mezzo di scambio, unità di conto, riserva di valore e misura dei pagamenti differiti. Come mezzo di scambio è più efficiente del baratto, che richiede che due persone abbiano bisogno ciascuna di ciò che l'altra offre; con la moneta si vende in cambio di un mezzo di pagamento accettato da tutti e si compra poi ciò che serve."
+  },
+  {
+   "id": "u15-q003",
+   "lezione": "u15-l1",
+   "livello": "base",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "moneta",
+    "domanda-di-moneta"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Per quali tre motivi gli operatori economici decidono di detenere moneta, pur senza rendimento, invece di investirla?",
+   "risposta": "Per il motivo transazionale, cioè per poter fare acquisti; per il motivo precauzionale, cioè per avere liquidità di fronte a imprevisti; e per diversificare il rischio di un portafoglio finanziario, perché la moneta, pur non generando rendimenti, è un'attività finanziaria sicura."
+  },
+  {
+   "id": "u15-q004",
+   "lezione": "u15-l1",
+   "livello": "medio",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "domanda-di-moneta",
+    "tasso-di-interesse"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Come si forma l'equilibrio del mercato monetario e perché il tasso di interesse è il prezzo della moneta?",
+   "risposta": "La domanda di moneta decresce con il tasso, che è il costo-opportunità di detenere moneta invece di investirla; l'offerta è fissata dalla banca centrale ed è una retta verticale. L'equilibrio è dove la domanda incontra l'offerta. Il tasso è il prezzo della moneta perché misura il rendimento a cui si rinuncia tenendola."
+  },
+  {
+   "id": "u15-q005",
+   "lezione": "u15-l1",
+   "livello": "medio",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "riserva-obbligatoria",
+    "moltiplicatore-monetario"
+   ],
+   "tipo": "flashcard",
+   "domanda": "In che modo il coefficiente di riserva obbligatoria incide sul moltiplicatore dei depositi e quale valore ha nell'area dell'euro?",
+   "risposta": "Le banche non possono impiegare tutta la base monetaria ma devono tenere ferma una parte per rispondere alle richieste di liquidità: più alto è il coefficiente, più basso è il moltiplicatore dei depositi. Nell'area dell'euro il coefficiente è dell'1% e le riserve sono remunerate allo 0%."
+  },
+  {
+   "id": "u15-q006",
+   "lezione": "u15-l1",
+   "livello": "medio",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "operazioni-di-mercato-aperto",
+    "tasso-di-interesse",
+    "politica-monetaria"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Quando la banca centrale compra titoli sul mercato che cosa accade a liquidità e tasso di interesse, e di quale politica si tratta?",
+   "risposta": "Immette liquidità e attua una politica monetaria espansiva: per comprare titoli deve offrire prezzi più alti, e un prezzo più alto significa un rendimento più basso, cioè un tasso di interesse più basso. Se invece vende titoli sottrae liquidità, la politica è restrittiva e il tasso sale."
+  },
+  {
+   "id": "u15-q007",
+   "lezione": "u15-l1",
+   "livello": "base",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "moneta"
+   ],
+   "tipo": "multipla",
+   "domanda": "Quale tra queste funzioni descrive la moneta come strumento per misurare i prezzi dei beni e per tenere la contabilità?",
+   "opzioni": [
+    "Mezzo di scambio, perché sostituisce il baratto",
+    "Unità di conto, perché misura prezzi e conti",
+    "Riserva di valore, perché si può conservare",
+    "Misura dei pagamenti differiti, perché permette i prestiti"
+   ],
+   "corretta": 1,
+   "spiegazione": "L'unità di conto serve a esprimere i prezzi e la contabilità di chi opera nell'economia. Le altre funzioni sono diverse: scambio (acquisti), riserva di valore (spendere in futuro), pagamenti differiti (prestiti e dilazioni)."
+  },
+  {
+   "id": "u15-q008",
+   "lezione": "u15-l1",
+   "livello": "medio",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "tassi-ufficiali-della-bce"
+   ],
+   "tipo": "multipla",
+   "domanda": "Quali sono i tre tassi di interesse ufficiali che la BCE fissa oggi per condurre la politica monetaria?",
+   "opzioni": [
+    "Un tasso di riferimento unico, detto TUR, per tutte le operazioni",
+    "Depositi, rifinanziamento principale e rifinanziamento marginale",
+    "Tasso di sconto, tasso overnight e tasso di cambio",
+    "Rendimento dei titoli pubblici, dei privati e dei depositi bancari"
+   ],
+   "corretta": 1,
+   "spiegazione": "La BCE fissa tre tassi: sui depositi presso la banca centrale, sulle operazioni di rifinanziamento principali e sul rifinanziamento marginale. Il vecchio tasso ufficiale di riferimento non è più lo strumento; il tasso di cambio e i rendimenti di mercato non sono tassi ufficiali."
+  },
+  {
+   "id": "u15-q009",
+   "lezione": "u15-l1",
+   "livello": "avanzato",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "moltiplicatore-monetario"
+   ],
+   "tipo": "multipla",
+   "domanda": "Quale effetto ha un aumento del contante che il pubblico tiene, a parità di riserve e di base monetaria, sul moltiplicatore monetario?",
+   "opzioni": [
+    "Lo fa aumentare, perché circola più moneta legale",
+    "Lo rende uguale a uno, perché le banche non prestano",
+    "Non lo cambia, perché la base resta la stessa",
+    "Lo fa diminuire, perché si depositano meno risorse"
+   ],
+   "corretta": 3,
+   "spiegazione": "Se il pubblico tiene più contante, meno moneta viene depositata e le banche ne prestano meno: il moltiplicatore scende. L'aumento delle riserve ha lo stesso effetto; la base invariata non rende il moltiplicatore costante."
+  },
+  {
+   "id": "u15-q010",
+   "lezione": "u15-l1",
+   "livello": "base",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "banca-centrale-europea",
+    "moneta"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "La banca centrale emette la moneta legale, fa da banca delle banche, regola il sistema bancario e conduce la politica monetaria nell'area dell'euro.",
+   "vero": true,
+   "spiegazione": "Sono le quattro funzioni attribuite alla banca centrale, nell'area dell'euro la BCE. In un'economia moderna l'offerta di moneta è centralizzata e decisa dalla banca centrale."
+  },
+  {
+   "id": "u15-q011",
+   "lezione": "u15-l1",
+   "livello": "medio",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "operazioni-di-mercato-aperto",
+    "quantitative-easing"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Se la banca centrale vende titoli sul mercato aperto immette liquidità nel sistema e riduce il tasso di interesse, attuando una politica monetaria espansiva.",
+   "vero": false,
+   "spiegazione": "È il contrario: vendendo titoli sottrae liquidità, il prezzo dei titoli scende e il tasso sale, con una politica restrittiva. L'acquisto è l'operazione che immette liquidità e riduce i tassi."
+  },
+  {
+   "id": "u15-q012",
+   "lezione": "u15-l1",
+   "livello": "avanzato",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "quantitative-easing"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Il quantitative easing della BCE, cioè gli acquisti netti di titoli del programma APP, continua oggi senza interruzione e senza riduzioni del portafoglio.",
+   "vero": false,
+   "spiegazione": "Gli acquisti netti dell'APP sono cessati il 1° luglio 2022 e quelli del PEPP a fine marzo 2022; i titoli in portafoglio si riducono man mano che scadono. Il QE non è più in corso come programma di acquisto."
+  },
+  {
+   "id": "u15-q013",
+   "lezione": "u15-l1",
+   "livello": "base",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "domanda-di-moneta"
+   ],
+   "tipo": "completa",
+   "testo": "La domanda di moneta dipende dal tasso di interesse, che è il costo-{{opportunità}} di detenere moneta invece di investirla in titoli.",
+   "spiegazione": "Il tasso di interesse è il rendimento a cui si rinuncia tenendo moneta: per questo la domanda di moneta diminuisce quando il tasso sale."
+  },
+  {
+   "id": "u15-q014",
+   "lezione": "u15-l1",
+   "livello": "medio",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "moneta",
+    "base-monetaria",
+    "moltiplicatore-monetario",
+    "riserva-obbligatoria"
+   ],
+   "tipo": "aperta",
+   "domanda": "Mi parli del mercato della moneta: funzioni, offerta e domanda, base monetaria e moltiplicatore monetario.",
+   "traccia": "La moneta è un mezzo di pagamento generalmente accettato, legale (banconote e monete) o fiduciaria (depositi). Ha quattro funzioni: mezzo di scambio, unità di conto, riserva di valore e misura dei pagamenti differiti.\n\nLa domanda di moneta nasce dai motivi transazionale, precauzionale e di diversificazione del rischio, e dipende dal tasso di interesse, costo-opportunità di tenerla. L'offerta è centralizzata: la banca centrale emette la base monetaria, che nel grafico è una retta verticale.\n\nLa base monetaria è il contante in circolazione più le riserve del sistema bancario. Si moltiplica con i depositi: la moneta circolante è la base per il moltiplicatore, che dipende da contante e riserve; più sono alti, più è basso. Con k = 0,2 e r = 0,1 il moltiplicatore è 4: una base di 100 genera 400 di moneta.\n\nIl collegamento da ricordare è che la banca centrale non controlla direttamente la moneta circolante, ma la base monetaria: la quantità finale dipende anche dalle scelte delle banche e del pubblico, cioè dal moltiplicatore.",
+   "punti": [
+    {
+     "testo": "La moneta è un mezzo di pagamento accettato e ha quattro funzioni",
+     "chiavi": [
+      "scambio",
+      "conto",
+      "riserva",
+      "differit"
+     ]
+    },
+    {
+     "testo": "La domanda dipende dal tasso, costo-opportunità di detenere moneta",
+     "chiavi": [
+      "tasso",
+      "opportunit"
+     ]
+    },
+    {
+     "testo": "L'offerta è fissata dalla banca centrale ed è verticale",
+     "chiavi": [
+      "offerta",
+      "verticale"
+     ]
+    },
+    {
+     "testo": "La base monetaria è contante più riserve",
+     "chiavi": [
+      "contante",
+      "riserve"
+     ]
+    },
+    {
+     "testo": "Più contante o più riserve riducono il moltiplicatore",
+     "chiavi": [
+      "moltiplicatore",
+      "scende"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u15-q015",
+   "lezione": "u15-l1",
+   "livello": "avanzato",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "politica-monetaria",
+    "tassi-ufficiali-della-bce",
+    "operazioni-di-mercato-aperto",
+    "quantitative-easing"
+   ],
+   "tipo": "aperta",
+   "domanda": "Spieghi le leve della politica monetaria della BCE: riserva obbligatoria, tassi ufficiali, operazioni di mercato aperto e quantitative easing, con le novità recenti.",
+   "traccia": "La banca centrale influenza l'offerta di moneta con tre leve. La riserva obbligatoria è la quota di depositi che le banche devono tenere ferma: più è alta, più è basso il moltiplicatore dei depositi; nell'area dell'euro è dell'1% e le riserve sono remunerate allo 0%.\n\nI tassi ufficiali oggi sono tre: depositi, rifinanziamento principale e rifinanziamento marginale. Dal 2024 l'orientamento della politica si segnala con il tasso sui depositi; dal 18 settembre 2024 il principale è 15 punti base sopra i depositi e il marginale 25 sopra il principale.\n\nLe operazioni di mercato aperto sono acquisti e vendite di titoli: comprando si immette liquidità e il tasso scende, vendendo si sottrae liquidità e il tasso sale. Da qui il quantitative easing, con APP e PEPP: gli acquisti netti sono cessati nel 2022 e i titoli si riducono man mano che scadono.\n\nDal punto di vista della trasmissione, le tre leve agiscono tutte sul costo e sulla disponibilità di liquidità: cambiano i tassi di mercato, quindi investimenti e consumi, e per questa via la domanda aggregata e i prezzi.",
+   "punti": [
+    {
+     "testo": "La riserva obbligatoria riduce il moltiplicatore e nell'area euro è dell'1 per cento",
+     "chiavi": [
+      "riserva",
+      "1%"
+     ]
+    },
+    {
+     "testo": "I tassi ufficiali sono tre e l'orientamento si segnala con il tasso sui depositi",
+     "chiavi": [
+      "tre",
+      "depositi"
+     ]
+    },
+    {
+     "testo": "Comprare titoli immette liquidità e abbassa il tasso",
+     "chiavi": [
+      "compra",
+      "liquidità",
+      "tasso"
+     ]
+    },
+    {
+     "testo": "Vendere titoli sottrae liquidità e alza il tasso",
+     "chiavi": [
+      "vend",
+      "sottrae"
+     ]
+    },
+    {
+     "testo": "Il quantitative easing è cessato nel 2022 e il portafoglio si riduce",
+     "chiavi": [
+      "2022",
+      "scadono"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u15-q016",
+   "lezione": "u15-l1",
+   "livello": "medio",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "moltiplicatore-monetario",
+    "base-monetaria"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Con un rapporto contante-depositi di 0,2 e un rapporto riserve-depositi di 0,1, quanto vale il moltiplicatore monetario e quanta moneta genera una base di 100?",
+   "risposta": "Il moltiplicatore è (1 + k) ÷ (k + r) = 1,2 ÷ 0,3 = 4. Una base monetaria di 100 genera quindi 400 di moneta in circolazione. Con più contante o più riserve il denominatore cresce e il moltiplicatore scende."
+  },
+  {
+   "id": "u15-q017",
+   "lezione": "u15-l1",
+   "livello": "medio",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "operazioni-di-mercato-aperto",
+    "tasso-di-interesse"
+   ],
+   "tipo": "ordina",
+   "consegna": "Metti in ordine le tappe con cui un acquisto di titoli da parte della banca centrale porta a un calo del tasso di interesse.",
+   "elementi": [
+    "La banca centrale decide di acquistare titoli",
+    "La domanda di titoli aumenta",
+    "Il prezzo dei titoli sale",
+    "Il rendimento dei titoli scende",
+    "Il tasso di interesse si riduce"
+   ],
+   "spiegazione": "Più il prezzo dei titoli sale, più il rendimento cala: così l'acquisto immette liquidità e riduce il tasso."
+  },
+  {
+   "id": "u15-q018",
+   "lezione": "u15-l1",
+   "livello": "medio",
+   "pagine": [
+    103,
+    104
+   ],
+   "concetti": [
+    "moneta",
+    "riserva-obbligatoria",
+    "tassi-ufficiali-della-bce"
+   ],
+   "tipo": "abbina",
+   "consegna": "Abbina ogni strumento o funzione della politica monetaria e della moneta alla sua descrizione più corretta.",
+   "coppie": [
+    [
+     "Unità di conto",
+     "Misura prezzi e contabilità"
+    ],
+    [
+     "Riserva obbligatoria",
+     "Quota dei depositi che le banche tengono ferma"
+    ],
+    [
+     "Tasso sui depositi",
+     "Segnala l'orientamento della politica monetaria BCE"
+    ],
+    [
+     "Quantitative easing",
+     "Acquisto di titoli su larga scala"
+    ]
+   ]
+  },
+  {
+   "id": "u15-q019",
+   "lezione": "u15-l2",
+   "livello": "base",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "inflazione"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cos'è l'inflazione, che cosa la distingue dalla deflazione e perché l'iper-inflazione è dannosa per il mercato?",
+   "risposta": "L'inflazione è un aumento generale dei prezzi, la deflazione una diminuzione del livello generale dei prezzi. L'iper-inflazione, cioè una crescita molto rapida dei prezzi, distorce i prezzi, e un prezzo distorto non trasmette più informazioni: il meccanismo di mercato smette di funzionare."
+  },
+  {
+   "id": "u15-q020",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "inflazione"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Perché un po' di inflazione è considerata positiva per l'economia e perché invece la deflazione è da evitare?",
+   "risposta": "Un'inflazione moderata riduce il peso reale dei debiti e avvantaggia i debitori, induce a non tenere ferma la moneta e a contrarre debiti, e mantiene vitale l'economia perché le imprese vedono i prezzi salire un poco. La deflazione è segno di stagnazione: chi si aspetta prezzi più bassi rinvia gli acquisti."
+  },
+  {
+   "id": "u15-q021",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "teoria-quantitativa-della-moneta"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cosa afferma l'identità P × Q = M × V della teoria quantitativa della moneta e che cosa ne deriva per l'inflazione?",
+   "risposta": "Il valore degli scambi, prezzi per quantità di beni, è uguale alla moneta in circolazione per la velocità di circolazione. Ne deriva P = (M × V) ÷ Q: se la quantità di beni Q è data, un aumento della moneta M fa salire i prezzi, cioè provoca inflazione; se aumentano insieme M e Q i prezzi possono restare stabili."
+  },
+  {
+   "id": "u15-q022",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "milton-friedman",
+    "teoria-quantitativa-della-moneta"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Qual è la tesi di Milton Friedman sull'origine dell'inflazione e su quale idea sulla crescita della moneta si fonda?",
+   "risposta": "Per Friedman l'inflazione è un fenomeno prevalentemente monetario: la quantità di moneta tende a crescere sempre più rapidamente dei beni e dei servizi del sistema. Se i beni sono dati, un aumento della moneta fa salire i prezzi secondo la teoria quantitativa."
+  },
+  {
+   "id": "u15-q023",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "equazione-di-fisher"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cosa afferma l'equazione di Fisher tra tasso nominale, tasso reale e inflazione e perché chi compra titoli chiede un tasso più alto quando i prezzi salgono?",
+   "risposta": "Il tasso di interesse nominale è la somma del tasso reale e dell'inflazione: n = r + i. Se l'inflazione aumenta, chi acquista titoli vuole tutelarsi dalla perdita di valore della moneta e chiede un tasso più alto. Il tasso reale, depurato dall'inflazione, dipende dall'equilibrio tra investimento e risparmio."
+  },
+  {
+   "id": "u15-q024",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "obiettivo-di-inflazione",
+    "banca-centrale-europea"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Qual è oggi l'obiettivo di inflazione della BCE e che cosa significa che è simmetrico?",
+   "risposta": "È un'inflazione del 2% nel medio termine. Simmetrico significa che sono ugualmente indesiderati gli scostamenti verso l'alto e verso il basso, e che quelli ampi e persistenti richiedono una reazione forte. La quantità di moneta non è più un obiettivo autonomo ma entra nell'analisi economica e finanziaria."
+  },
+  {
+   "id": "u15-q025",
+   "lezione": "u15-l2",
+   "livello": "avanzato",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "regola-di-taylor",
+    "tasso-di-interesse"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cosa dice la regola di Taylor sulla reazione della banca centrale a un'inflazione superiore all'obiettivo e a una crescita superiore al potenziale?",
+   "risposta": "Se l'inflazione supera l'obiettivo il tasso di interesse deve salire; se l'economia si surriscalda, cioè cresce più del suo potenziale, il tasso va aumentato. Se l'inflazione scende o la crescita è debole, il tasso viene ridotto, con politica espansiva; se la crescita è in linea con il potenziale può restare invariato."
+  },
+  {
+   "id": "u15-q026",
+   "lezione": "u15-l2",
+   "livello": "base",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "inflazione"
+   ],
+   "tipo": "multipla",
+   "domanda": "Che cosa è l'inflazione secondo la definizione economica ordinaria, in un sistema economico di mercato?",
+   "opzioni": [
+    "Una crescita generalizzata del livello dei prezzi",
+    "Un aumento del prezzo di un solo bene",
+    "Una riduzione generale del livello dei prezzi",
+    "Un aumento della quantità di moneta senza prezzi"
+   ],
+   "corretta": 0,
+   "spiegazione": "L'inflazione è l'aumento generale dei prezzi, non il rincaro di un bene. La riduzione generale è la deflazione; l'aumento della moneta è una possibile causa e non la definizione."
+  },
+  {
+   "id": "u15-q027",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "equazione-di-fisher"
+   ],
+   "tipo": "multipla",
+   "domanda": "Con un tasso di interesse reale del 2% e un'inflazione del 3%, quale tasso di interesse nominale prevede l'equazione di Fisher?",
+   "opzioni": [
+    "1%, perché si sottrae l'inflazione dal tasso reale",
+    "6%, perché si moltiplicano i due valori tra loro",
+    "5%, perché si somma l'inflazione al tasso reale",
+    "3%, perché il tasso nominale uguaglia l'inflazione"
+   ],
+   "corretta": 2,
+   "spiegazione": "L'equazione di Fisher è n = r + i, quindi 2% + 3% = 5%. Sottrarre dà −1%, moltiplicare e uguagliare non rispettano la relazione tra tasso nominale, reale e inflazione."
+  },
+  {
+   "id": "u15-q028",
+   "lezione": "u15-l2",
+   "livello": "avanzato",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "regola-di-taylor",
+    "pil-potenziale"
+   ],
+   "tipo": "multipla",
+   "domanda": "Se l'economia cresce più del suo potenziale e l'inflazione supera l'obiettivo, che cosa prevede la regola di Taylor per il tasso di interesse?",
+   "opzioni": [
+    "Va aumentato, perché l'economia si surriscalda e i prezzi salgono",
+    "Va ridotto, perché l'economia ha bisogno di maggiori investimenti",
+    "Va mantenuto invariato, perché la crescita è sempre positiva",
+    "Va azzerato, perché l'inflazione non dipende dai tassi di interesse"
+   ],
+   "corretta": 0,
+   "spiegazione": "Con inflazione sopra l'obiettivo e crescita sopra il potenziale il tasso deve salire per frenare la domanda. Ridurlo sarebbe una politica espansiva, adatta a inflazione bassa o crescita debole."
+  },
+  {
+   "id": "u15-q029",
+   "lezione": "u15-l2",
+   "livello": "base",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "teoria-quantitativa-della-moneta"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Nella teoria quantitativa della moneta M indica la quantità di moneta in circolazione, mentre V indica la velocità con cui questa circola.",
+   "vero": true,
+   "spiegazione": "È corretto: P × Q = M × V, con M la moneta in circolazione e V la velocità di circolazione. M non coincide con la sola base monetaria."
+  },
+  {
+   "id": "u15-q030",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "obiettivo-di-inflazione"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Secondo la strategia attuale della BCE l'inflazione non deve superare il 2%, mentre scostamenti verso il basso sono accettabili e senza conseguenze.",
+   "vero": false,
+   "spiegazione": "L'obiettivo è un'inflazione del 2% nel medio termine ed è simmetrico: sono ugualmente indesiderati gli scostamenti verso l'alto e verso il basso. Non è una soglia da non superare."
+  },
+  {
+   "id": "u15-q031",
+   "lezione": "u15-l2",
+   "livello": "avanzato",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "equazione-di-fisher"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Secondo l'equazione di Fisher un aumento dell'inflazione, a parità di tasso reale, porta a un aumento del tasso di interesse nominale.",
+   "vero": true,
+   "spiegazione": "Poiché n = r + i, se i sale e r non cambia, sale anche n: chi presta o compra titoli vuole essere protetto dalla perdita di valore della moneta e chiede un compenso maggiore."
+  },
+  {
+   "id": "u15-q032",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "obiettivo-di-inflazione"
+   ],
+   "tipo": "completa",
+   "testo": "L'obiettivo di inflazione della BCE è pari al 2% nel medio termine ed è {{simmetrico}}: gli scostamenti verso l'alto e verso il basso sono ugualmente indesiderati.",
+   "spiegazione": "Dopo la revisione della strategia del 2021 l'obiettivo non è una soglia da non superare ma un livello da raggiungere nel medio termine; la quantità di moneta non è un obiettivo autonomo."
+  },
+  {
+   "id": "u15-q033",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "inflazione",
+    "teoria-quantitativa-della-moneta",
+    "equazione-di-fisher"
+   ],
+   "tipo": "aperta",
+   "domanda": "Mi parli dell'inflazione: definizione, vantaggi e svantaggi, teoria quantitativa della moneta e ipotesi di Fisher.",
+   "traccia": "L'inflazione è l'aumento generale dei prezzi; la deflazione è la diminuzione del livello generale. Un'inflazione moderata avvantaggia i debitori e mantiene vitale l'economia; la deflazione segnala stagnazione; l'iper-inflazione distorce i prezzi e blocca il mercato.\n\nLa teoria quantitativa afferma che P × Q = M × V, cioè prezzi per quantità sono uguali a moneta per velocità di circolazione: P = (M × V) ÷ Q. Con Q data, più moneta significa più inflazione; per Friedman l'inflazione è un fenomeno prevalentemente monetario.\n\nSecondo l'equazione di Fisher il tasso nominale è la somma del tasso reale e dell'inflazione: n = r + i. Se l'inflazione sale, sale anche il tasso nominale, perché chi acquista titoli vuole tutelarsi dalla perdita di valore; il tasso reale dipende dall'equilibrio tra investimento e risparmio.\n\nIl filo conduttore è che tra moneta, prezzi e tassi esistono relazioni che le banche centrali usano per orientare le aspettative: il tasso nominale riflette l'inflazione attesa e l'obiettivo dichiarato ne ancora le previsioni.",
+   "punti": [
+    {
+     "testo": "L'inflazione è l'aumento generale dei prezzi e la deflazione la diminuzione",
+     "chiavi": [
+      "aumento generale",
+      "deflazione"
+     ]
+    },
+    {
+     "testo": "L'inflazione moderata avvantaggia i debitori",
+     "chiavi": [
+      "debitor",
+      "moderata"
+     ]
+    },
+    {
+     "testo": "La teoria quantitativa è P per Q uguale a M per V",
+     "chiavi": [
+      "p × q",
+      "m × v"
+     ]
+    },
+    {
+     "testo": "Per Friedman l'inflazione è un fenomeno monetario",
+     "chiavi": [
+      "friedman",
+      "monetari"
+     ]
+    },
+    {
+     "testo": "L'equazione di Fisher è tasso nominale uguale a reale più inflazione=fisher,n",
+     "chiavi": [
+      "r + i"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u15-q034",
+   "lezione": "u15-l2",
+   "livello": "avanzato",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "obiettivo-di-inflazione",
+    "regola-di-taylor",
+    "tassi-ufficiali-della-bce",
+    "banca-centrale-europea"
+   ],
+   "tipo": "aperta",
+   "domanda": "Spieghi l'obiettivo di inflazione della BCE e la regola di Taylor, e come i tassi ufficiali hanno reagito all'inflazione dopo il 2021.",
+   "traccia": "La BCE persegue un'inflazione del 2% nel medio termine, con un obiettivo simmetrico: sono ugualmente indesiderati scostamenti verso l'alto e verso il basso, e quelli ampi e persistenti richiedono una reazione forte. La strategia è stata rivista l'8 luglio 2021 e confermata il 30 giugno 2025; la quantità di moneta non è un obiettivo autonomo.\n\nLa regola di Taylor dice che il tasso nominale si regola sullo scostamento dell'inflazione dall'obiettivo e sulla crescita rispetto al potenziale: se l'inflazione supera l'obiettivo o l'economia si surriscalda il tasso sale; se l'inflazione è bassa o la crescita è debole scende.\n\nDopo l'inflazione del 10,6% dell'ottobre 2022 la BCE ha alzato i tassi dal 27 luglio 2022 fino al 4% sui depositi dal 20 settembre 2023, li ha ridotti dal giugno 2024 e a settembre 2026 il tasso sui depositi era al 2,50%.\n\nIn sintesi, la regola non è meccanica: la banca centrale la usa come riferimento per spiegare e valutare le proprie decisioni, tenendo conto anche dell'incertezza sulle stime del potenziale e dei tempi con cui i tassi agiscono sull'economia.",
+   "punti": [
+    {
+     "testo": "L'obiettivo della BCE è il 2% nel medio termine ed è simmetrico",
+     "chiavi": [
+      "2%",
+      "simmetric",
+      "medio"
+     ]
+    },
+    {
+     "testo": "La strategia è stata rivista nel 2021 e confermata nel 2025",
+     "chiavi": [
+      "2021",
+      "2025"
+     ]
+    },
+    {
+     "testo": "La regola di Taylor guarda all'inflazione e alla crescita rispetto al potenziale",
+     "chiavi": [
+      "taylor",
+      "potenziale"
+     ]
+    },
+    {
+     "testo": "Con inflazione alta o economia surriscaldata il tasso sale",
+     "chiavi": [
+      "sale",
+      "surriscald"
+     ]
+    },
+    {
+     "testo": "Dopo l'ottobre 2022 la BCE ha alzato i tassi fino al 4 per cento nel 2023",
+     "chiavi": [
+      "4%",
+      "2023",
+      "2022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u15-q035",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "inflazione",
+    "obiettivo-di-inflazione"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Quale episodio recente ha portato l'inflazione dell'area dell'euro molto sopra l'obiettivo e come ha reagito la BCE?",
+   "risposta": "Dopo il 2021 l'inflazione è salita fino al 10,6% di ottobre 2022, soprattutto per il contributo dell'energia, molto sopra l'obiettivo del 2%. La BCE ha risposto con un ciclo di rialzi dei tassi iniziato il 27 luglio 2022, con il tasso sui depositi portato dal −0,50% fino al 4% dal 20 settembre 2023."
+  },
+  {
+   "id": "u15-q036",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "equazione-di-fisher",
+    "regola-di-taylor"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Con un tasso reale del 2% e un'inflazione che sale dal 3% al 4%, di quanto cambia il tasso nominale secondo Fisher e perché?",
+   "risposta": "Il tasso nominale n = r + i passa da 2% + 3% = 5% a 2% + 4% = 6%: sale di un punto. Aumenta come l'inflazione perché chi acquista titoli vuole tutelarsi dalla perdita di valore della moneta. Il tasso reale non cambia, perché dipende da risparmio e investimento."
+  },
+  {
+   "id": "u15-q037",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "regola-di-taylor",
+    "tasso-di-interesse"
+   ],
+   "tipo": "ordina",
+   "consegna": "In base alla regola di Taylor, metti in ordine i passaggi con cui la banca centrale reagisce a un'economia che si surriscalda e a un'inflazione sopra l'obiettivo.",
+   "elementi": [
+    "La crescita supera il potenziale e l'inflazione supera il 2%",
+    "La banca centrale valuta lo scostamento dall'obiettivo",
+    "Alza i tassi ufficiali",
+    "La domanda aggregata si raffredda",
+    "L'inflazione torna verso l'obiettivo"
+   ],
+   "spiegazione": "Il rialzo dei tassi frena investimenti e consumi, riduce la domanda e quindi le pressioni sui prezzi."
+  },
+  {
+   "id": "u15-q038",
+   "lezione": "u15-l2",
+   "livello": "medio",
+   "pagine": [
+    105,
+    106
+   ],
+   "concetti": [
+    "inflazione",
+    "teoria-quantitativa-della-moneta",
+    "equazione-di-fisher",
+    "obiettivo-di-inflazione"
+   ],
+   "tipo": "abbina",
+   "consegna": "Nello studio dell'inflazione abbina ogni espressione economica alla definizione o alla formula che meglio la descrive.",
+   "coppie": [
+    [
+     "Teoria quantitativa",
+     "P × Q = M × V"
+    ],
+    [
+     "Equazione di Fisher",
+     "n = r + i"
+    ],
+    [
+     "Obiettivo della BCE",
+     "2% nel medio termine, simmetrico"
+    ],
+    [
+     "Deflazione",
+     "Diminuzione generale dei prezzi"
+    ]
+   ]
+  },
+  {
+   "id": "u15-q039",
+   "lezione": "u15-l3",
+   "livello": "base",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "tasso-di-disoccupazione"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Come si calcola il tasso di disoccupazione e che cosa comprende la forza lavoro?",
+   "risposta": "È la percentuale dei disoccupati, cioè di chi cerca lavoro, rispetto alla forza lavoro. La forza lavoro comprende sia chi ha un lavoro sia chi lo sta cercando. Chi non lavora e non cerca lavoro non fa parte della forza lavoro e non è disoccupato."
+  },
+  {
+   "id": "u15-q040",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "disoccupazione-frizionale",
+    "disoccupazione-strutturale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che differenza c'è tra disoccupazione frizionale e disoccupazione strutturale e con quali esempi si caratterizzano?",
+   "risposta": "La frizionale riguarda chi cambia lavoro volontariamente e chi si sta addestrando per un certo lavoro: è il tempo necessario per incontrare l'impiego adatto. La strutturale nasce da una discrepanza tra domanda e offerta di lavoro, per esempio competenze richieste dalle imprese diverse da quelle dei disoccupati."
+  },
+  {
+   "id": "u15-q041",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "tasso-naturale-di-disoccupazione"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cos'è il tasso naturale di disoccupazione e perché non va considerato un dato certo sulla volontarietà della disoccupazione?",
+   "risposta": "È il livello fisiologico di disoccupazione in un'economia normale con piena occupazione: misura la disoccupazione di lungo periodo, indipendente dalle oscillazioni cicliche di breve periodo. Che sia interamente volontaria è la tesi di alcuni economisti, non un dato: va presentata come impostazione teorica."
+  },
+  {
+   "id": "u15-q042",
+   "lezione": "u15-l3",
+   "livello": "avanzato",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "isteresi"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cos'è l'isteresi della disoccupazione e attraverso quali quattro canali può attivarsi?",
+   "risposta": "È l'ipotesi che una riduzione di breve periodo della domanda di lavoro porti a una riduzione permanente dell'offerta di lavoro. I canali sono quattro: la distinzione insider-outsider nelle contrattazioni salariali, i lavoratori scoraggiati che smettono di cercare, la minore intensità della ricerca da parte di imprese e lavoratori e il minore stock di capitale dovuto a bassi investimenti in recessione."
+  },
+  {
+   "id": "u15-q043",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "curva-di-phillips"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cosa osservò Phillips nel 1958 sulla relazione tra inflazione e disoccupazione e come si disegna la sua curva?",
+   "risposta": "Con i dati del Regno Unito osservò una relazione inversa tra crescita dei salari monetari e disoccupazione, poi letta come relazione tra inflazione e disoccupazione: quando la disoccupazione è bassa l'inflazione è alta, e viceversa. Nel grafico, con inflazione sull'asse verticale e disoccupazione su quello orizzontale, la curva è decrescente. Una spiegazione è che con inflazione elevata i salari salgono e imprese e lavoratori sono incentivati."
+  },
+  {
+   "id": "u15-q044",
+   "lezione": "u15-l3",
+   "livello": "avanzato",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "curva-di-phillips",
+    "tasso-naturale-di-disoccupazione",
+    "milton-friedman"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Perché per Friedman il tasso naturale di disoccupazione è un limite al ragionamento sulla curva di Phillips?",
+   "risposta": "Perché, a suo parere, raggiunto qualsiasi livello di disoccupazione, uno scostamento dell'inflazione non produce effetti benefici duraturi sulla disoccupazione: il livello di lungo periodo è quello naturale. Quindi l'inflazione più alta non garantisce una disoccupazione più bassa in modo stabile."
+  },
+  {
+   "id": "u15-q045",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "curva-is",
+    "modello-is-lm"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cos'è la curva IS, quale equilibrio rappresenta e perché ha pendenza negativa?",
+   "risposta": "La curva IS è l'insieme delle combinazioni di reddito e tasso di interesse per cui il mercato dei beni e dei servizi è in equilibrio (investment-saving). Ha pendenza negativa perché a un tasso più basso corrisponde più investimento: la domanda aggregata sale e il reddito di equilibrio è maggiore."
+  },
+  {
+   "id": "u15-q046",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "curva-lm",
+    "domanda-di-moneta"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cos'è la curva LM, quale equilibrio rappresenta e perché ha pendenza positiva?",
+   "risposta": "La curva LM è l'insieme delle combinazioni di reddito e tasso per cui il mercato della moneta è in equilibrio. Ha pendenza positiva perché l'offerta di moneta è fissa: se il reddito aumenta cresce la domanda di moneta e il tasso deve salire per riportare in equilibrio il mercato."
+  },
+  {
+   "id": "u15-q047",
+   "lezione": "u15-l3",
+   "livello": "avanzato",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "modello-is-lm",
+    "politica-monetaria",
+    "politica-fiscale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Nel modello IS-LM che cosa accade a reddito e tasso con una politica monetaria espansiva e con una politica fiscale espansiva?",
+   "risposta": "Con una politica monetaria espansiva la LM si sposta verso il basso: il tasso scende e il reddito aumenta. Con una politica fiscale espansiva la IS si sposta a destra e in alto: reddito e tasso aumentano, ma il reddito sale meno dello spostamento della IS perché il tasso più alto frena gli investimenti."
+  },
+  {
+   "id": "u15-q048",
+   "lezione": "u15-l3",
+   "livello": "base",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "tasso-di-disoccupazione"
+   ],
+   "tipo": "multipla",
+   "domanda": "Chi viene incluso nella forza lavoro nel calcolo del tasso di disoccupazione di un Paese?",
+   "opzioni": [
+    "Solo chi ha un lavoro dipendente a tempo pieno",
+    "Chi ha un lavoro e chi lo sta cercando",
+    "Solo chi cerca lavoro e non ne ha uno",
+    "Tutta la popolazione residente, compresi gli studenti"
+   ],
+   "corretta": 1,
+   "spiegazione": "La forza lavoro comprende gli occupati e i disoccupati, cioè chi ha un lavoro e chi lo cerca. Chi non lavora e non cerca lavoro è fuori dalla forza lavoro."
+  },
+  {
+   "id": "u15-q049",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "curva-is",
+    "curva-lm"
+   ],
+   "tipo": "multipla",
+   "domanda": "Quale pendenza hanno rispettivamente la curva IS e la curva LM nel piano con il reddito sull'asse orizzontale e il tasso su quello verticale?",
+   "opzioni": [
+    "Entrambe orizzontali, in quanto i tassi sono fissi",
+    "IS positiva e LM negativa, in direzioni opposte",
+    "Entrambe positive, con pendenze diverse tra loro",
+    "IS negativa e LM positiva, in direzioni opposte"
+   ],
+   "corretta": 3,
+   "spiegazione": "La IS è decrescente perché a tassi più bassi corrisponde più investimento e reddito; la LM è crescente perché a più reddito serve un tasso più alto per mantenere l'equilibrio della moneta."
+  },
+  {
+   "id": "u15-q050",
+   "lezione": "u15-l3",
+   "livello": "avanzato",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "isteresi"
+   ],
+   "tipo": "multipla",
+   "domanda": "Quale tra queste è un canale attraverso cui si può attivare l'isteresi della disoccupazione dopo un calo temporaneo della domanda?",
+   "opzioni": [
+    "La riduzione dei salari nominali concordata dai sindacati",
+    "L'aumento della produttività dei lavoratori occupati",
+    "I lavoratori scoraggiati che smettono di cercare lavoro",
+    "L'aumento degli investimenti in capitale durante la recessione"
+   ],
+   "corretta": 2,
+   "spiegazione": "Tra i quattro canali ci sono gli scoraggiati: smettono di cercare e riducono l'offerta di lavoro in modo duraturo. Gli altri non sono canali dell'isteresi: l'investimento in recessione, semmai, cala e riduce lo stock di capitale."
+  },
+  {
+   "id": "u15-q051",
+   "lezione": "u15-l3",
+   "livello": "base",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "curva-di-phillips"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "La curva di Phillips descrive una relazione inversa tra inflazione e disoccupazione: a bassa disoccupazione corrisponde un'inflazione più alta.",
+   "vero": true,
+   "spiegazione": "È ciò che osservò Phillips nel 1958 con i dati del Regno Unito, guardando alla crescita dei salari monetari, che si riflette sui prezzi. La relazione è decrescente: quando la disoccupazione è bassa i salari e l'attività salgono e con essi l'inflazione."
+  },
+  {
+   "id": "u15-q052",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "tasso-naturale-di-disoccupazione"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Il tasso naturale di disoccupazione coincide con la disoccupazione ciclica e include solo chi perde il lavoro durante una recessione.",
+   "vero": false,
+   "spiegazione": "Il tasso naturale è il livello fisiologico di lungo periodo, indipendente dal ciclo: comprende la disoccupazione frizionale e quella strutturale. La disoccupazione ciclica è invece legata alle oscillazioni di breve periodo."
+  },
+  {
+   "id": "u15-q053",
+   "lezione": "u15-l3",
+   "livello": "avanzato",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "curva-is",
+    "politica-fiscale"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Con una politica fiscale espansiva la curva IS si sposta a destra e, con LM ferma, il tasso di interesse di equilibrio aumenta.",
+   "vero": true,
+   "spiegazione": "La IS a destra e in alto incontra una LM crescente e ferma in un punto con reddito e tasso più alti. Il tasso più alto frena in parte gli investimenti, per cui il reddito sale meno dello spostamento della IS."
+  },
+  {
+   "id": "u15-q054",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "curva-lm",
+    "politica-monetaria"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Una politica monetaria espansiva sposta la curva LM verso l'alto e riduce il reddito di equilibrio, perché aumenta il costo del denaro.",
+   "vero": false,
+   "spiegazione": "Una politica monetaria espansiva sposta la LM verso il basso e a destra: il tasso di interesse scende e il reddito aumenta. L'errore è nella direzione dello spostamento e nell'effetto."
+  },
+  {
+   "id": "u15-q055",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "modello-is-lm"
+   ],
+   "tipo": "completa",
+   "testo": "Nel modello IS-LM la sigla IS sta per {{investimento}}-risparmio, cioè per l'equilibrio nel mercato dei beni, mentre LM riguarda l'equilibrio del mercato della moneta.",
+   "spiegazione": "La curva IS esprime l'equilibrio dal lato della domanda di beni e servizi, quando investimento e risparmio coincidono; la LM unisce preferenza per la liquidità e offerta di moneta."
+  },
+  {
+   "id": "u15-q056",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "tasso-naturale-di-disoccupazione",
+    "isteresi",
+    "curva-di-phillips"
+   ],
+   "tipo": "aperta",
+   "domanda": "Mi parli della disoccupazione: tasso, tipi, tasso naturale, isteresi e curva di Phillips con il limite posto da Friedman.",
+   "traccia": "Il tasso di disoccupazione è la percentuale dei disoccupati sulla forza lavoro, che comprende chi lavora e chi cerca lavoro. La frizionale riguarda chi cambia lavoro o si forma; la strutturale nasce da una discrepanza tra domanda e offerta di lavoro.\n\nIl tasso naturale è il livello fisiologico di lungo periodo in piena occupazione; per alcuni è volontario, ma è una tesi. L'isteresi è l'ipotesi che un calo temporaneo della domanda di lavoro riduca in modo permanente l'offerta, attraverso insider-outsider, scoraggiati, minore ricerca e minore capitale.\n\nLa curva di Phillips, del 1958, descrive una relazione inversa tra inflazione e disoccupazione. Per Friedman il tasso naturale è un limite: raggiunto qualsiasi livello di disoccupazione, uno scostamento dell'inflazione non produce effetti benefici duraturi.\n\nIl collegamento tra i temi è che la disoccupazione di lungo periodo non dipende solo dalla domanda ma anche da fattori strutturali e dalla storia recente del mercato, come mostra l'isteresi, e che le politiche di domanda hanno quindi limiti.",
+   "punti": [
+    {
+     "testo": "Il tasso di disoccupazione è la percentuale di disoccupati sulla forza lavoro",
+     "chiavi": [
+      "percentuale",
+      "forza lavoro"
+     ]
+    },
+    {
+     "testo": "Frizionale e strutturale sono le due forme di disoccupazione",
+     "chiavi": [
+      "frizional",
+      "struttural"
+     ]
+    },
+    {
+     "testo": "Il tasso naturale è il livello fisiologico di lungo periodo",
+     "chiavi": [
+      "naturale",
+      "fisiologic"
+     ]
+    },
+    {
+     "testo": "L'isteresi riduce l'offerta di lavoro in modo duraturo con quattro canali",
+     "chiavi": [
+      "isteresi",
+      "insider",
+      "scoraggiat"
+     ]
+    },
+    {
+     "testo": "La curva di Phillips è inversa e Friedman la limita con il tasso naturale",
+     "chiavi": [
+      "phillips",
+      "friedman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u15-q057",
+   "lezione": "u15-l3",
+   "livello": "avanzato",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "modello-is-lm",
+    "curva-is",
+    "curva-lm",
+    "politica-monetaria",
+    "politica-fiscale"
+   ],
+   "tipo": "aperta",
+   "domanda": "Spieghi il modello IS-LM: come si costruiscono le due curve, che cosa significa il loro incrocio e quali effetti hanno le politiche monetaria e fiscale espansive.",
+   "traccia": "Il modello IS-LM è una rappresentazione di breve periodo con prezzi dati. La curva IS raccoglie le combinazioni di reddito e tasso per cui il mercato dei beni è in equilibrio: ha pendenza negativa perché un tasso più basso aumenta l'investimento, la domanda aggregata e quindi il reddito. La curva LM raccoglie le combinazioni per cui il mercato della moneta è in equilibrio: ha pendenza positiva perché con più reddito cresce la domanda di moneta e, con offerta fissa, il tasso deve salire.\n\nL'incrocio delle due curve dà l'equilibrio generale, con reddito Y* e tasso r*.\n\nUna politica monetaria espansiva sposta la LM verso il basso: il tasso scende e il reddito aumenta. Una politica fiscale espansiva sposta la IS verso destra: reddito e tasso salgono, ma il reddito aumenta meno dello spostamento della IS perché il tasso più alto frena gli investimenti.\n\nCome lettura finale, il modello mostra perché le due politiche non sono equivalenti: quella monetaria agisce abbassando il tasso, quella fiscale agisce sulla spesa ma può far salire il tasso e frenare in parte l'investimento privato.",
+   "punti": [
+    {
+     "testo": "La curva IS è decrescente perché un tasso più basso stimola l'investimento",
+     "chiavi": [
+      "is",
+      "decrescent",
+      "investiment"
+     ]
+    },
+    {
+     "testo": "La curva LM è crescente perché più reddito richiede un tasso più alto",
+     "chiavi": [
+      "lm",
+      "crescente",
+      "tasso"
+     ]
+    },
+    {
+     "testo": "L'incrocio dà l'equilibrio generale con Y e r",
+     "chiavi": [
+      "equilibrio",
+      "incrocio"
+     ]
+    },
+    {
+     "testo": "Una politica monetaria espansiva sposta la LM in basso",
+     "chiavi": [
+      "monetaria",
+      "lm",
+      "basso"
+     ]
+    },
+    {
+     "testo": "Una politica fiscale espansiva sposta la IS a destra e il tasso sale",
+     "chiavi": [
+      "fiscale",
+      "is",
+      "destra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u15-q058",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "curva-di-phillips",
+    "inflazione"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Nella curva di Phillips, con l'inflazione sull'asse verticale e la disoccupazione sull'orizzontale, che cosa accade all'inflazione se la disoccupazione scende molto?",
+   "risposta": "Sale: la curva è decrescente e convessa, quindi a una disoccupazione molto bassa corrisponde un'inflazione alta. Una spiegazione è che con attività vivace i salari salgono, il lavoro è più incentivato e la domanda cresce, spingendo i prezzi."
+  },
+  {
+   "id": "u15-q059",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "modello-is-lm",
+    "politica-fiscale",
+    "curva-is"
+   ],
+   "tipo": "ordina",
+   "consegna": "Nel modello IS-LM, metti in ordine i passaggi con cui una riduzione delle imposte senza taglio della spesa porta a un nuovo equilibrio.",
+   "elementi": [
+    "Il governo riduce le imposte senza ridurre la spesa pubblica",
+    "La domanda aggregata aumenta",
+    "La curva IS si sposta verso destra",
+    "La LM resta ferma",
+    "Il nuovo equilibrio ha reddito e tasso più alti"
+   ],
+   "spiegazione": "Con la LM ferma, la IS spostata incontra una LM crescente in un punto con reddito e tasso maggiori; il tasso più alto frena in parte gli investimenti."
+  },
+  {
+   "id": "u15-q060",
+   "lezione": "u15-l3",
+   "livello": "medio",
+   "pagine": [
+    107,
+    110
+   ],
+   "concetti": [
+    "tasso-di-disoccupazione",
+    "isteresi",
+    "curva-is",
+    "curva-lm"
+   ],
+   "tipo": "abbina",
+   "consegna": "Abbina ogni termine del mercato del lavoro e del modello IS-LM alla definizione che meglio lo descrive.",
+   "coppie": [
+    [
+     "Disoccupazione frizionale",
+     "Cambio di lavoro volontario o formazione"
+    ],
+    [
+     "Disoccupazione strutturale",
+     "Discrepanza tra domanda e offerta di lavoro"
+    ],
+    [
+     "Curva IS",
+     "Equilibrio nel mercato dei beni, pendenza negativa"
+    ],
+    [
+     "Curva LM",
+     "Equilibrio nel mercato della moneta, pendenza positiva"
+    ]
+   ]
+  }
+ ],
+ "mappa": {
+  "testo": "Moneta, inflazione, disoccupazione e IS-LM",
+  "nota": "dal mercato monetario al quadro generale",
+  "figli": [
+   {
+    "testo": "La moneta",
+    "nota": "mezzo di pagamento accettato",
+    "figli": [
+     {
+      "testo": "Moneta",
+      "nota": "legale e fiduciaria",
+      "concetto": "moneta",
+      "figli": [
+       {
+        "testo": "Funzioni",
+        "nota": "scambio, conto, riserva di valore, pagamenti differiti"
+       },
+       {
+        "testo": "Motivi per detenerla",
+        "nota": "transazionale, precauzionale, diversificazione"
+       },
+       {
+        "testo": "Domanda di moneta",
+        "nota": "decrescente nel tasso",
+        "concetto": "domanda-di-moneta"
+       },
+       {
+        "testo": "Tasso di interesse",
+        "nota": "prezzo della moneta",
+        "concetto": "tasso-di-interesse"
+       }
+      ]
+     },
+     {
+      "testo": "La banca centrale",
+      "nota": "offerta di moneta verticale",
+      "figli": [
+       {
+        "testo": "Banca centrale europea",
+        "nota": "quattro funzioni",
+        "concetto": "banca-centrale-europea"
+       },
+       {
+        "testo": "Base monetaria",
+        "nota": "contante più riserve",
+        "concetto": "base-monetaria"
+       },
+       {
+        "testo": "Moltiplicatore monetario",
+        "nota": "offerta per ogni euro di base",
+        "concetto": "moltiplicatore-monetario"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La politica monetaria",
+    "nota": "leve della banca centrale",
+    "figli": [
+     {
+      "testo": "Politica monetaria",
+      "nota": "controlla moneta e tassi",
+      "concetto": "politica-monetaria",
+      "figli": [
+       {
+        "testo": "Riserva obbligatoria",
+        "nota": "1% nell'area euro",
+        "concetto": "riserva-obbligatoria"
+       },
+       {
+        "testo": "Tassi ufficiali della BCE",
+        "nota": "depositi, principale, marginale",
+        "concetto": "tassi-ufficiali-della-bce"
+       },
+       {
+        "testo": "Operazioni di mercato aperto",
+        "nota": "compra e vende titoli",
+        "concetto": "operazioni-di-mercato-aperto",
+        "figli": [
+         {
+          "testo": "Quantitative easing",
+          "nota": "acquisti su larga scala",
+          "concetto": "quantitative-easing"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'inflazione",
+    "nota": "aumento generale dei prezzi",
+    "figli": [
+     {
+      "testo": "Inflazione",
+      "nota": "deflazione e iper-inflazione",
+      "concetto": "inflazione",
+      "figli": [
+       {
+        "testo": "Teoria quantitativa",
+        "nota": "P × Q = M × V",
+        "concetto": "teoria-quantitativa-della-moneta",
+        "figli": [
+         {
+          "testo": "Milton Friedman",
+          "nota": "fenomeno monetario",
+          "concetto": "milton-friedman"
+         }
+        ]
+       },
+       {
+        "testo": "Equazione di Fisher",
+        "nota": "n = r + i",
+        "concetto": "equazione-di-fisher"
+       },
+       {
+        "testo": "Obiettivo di inflazione",
+        "nota": "2% nel medio termine",
+        "concetto": "obiettivo-di-inflazione"
+       },
+       {
+        "testo": "Regola di Taylor",
+        "nota": "tasso in base a inflazione e crescita",
+        "concetto": "regola-di-taylor"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La disoccupazione",
+    "nota": "mercato del lavoro dinamico",
+    "figli": [
+     {
+      "testo": "Tasso di disoccupazione",
+      "nota": "disoccupati su forza lavoro",
+      "concetto": "tasso-di-disoccupazione",
+      "figli": [
+       {
+        "testo": "Disoccupazione frizionale",
+        "nota": "cambio di lavoro",
+        "concetto": "disoccupazione-frizionale"
+       },
+       {
+        "testo": "Disoccupazione strutturale",
+        "nota": "discrepanza domanda-offerta",
+        "concetto": "disoccupazione-strutturale"
+       },
+       {
+        "testo": "Tasso naturale",
+        "nota": "livello di lungo periodo",
+        "concetto": "tasso-naturale-di-disoccupazione"
+       },
+       {
+        "testo": "Isteresi",
+        "nota": "calo temporaneo, effetto duraturo",
+        "concetto": "isteresi"
+       }
+      ]
+     },
+     {
+      "testo": "Curva di Phillips",
+      "nota": "inflazione contro disoccupazione",
+      "concetto": "curva-di-phillips"
+     }
+    ]
+   },
+   {
+    "testo": "Il modello IS-LM",
+    "nota": "equilibrio generale di breve periodo",
+    "figli": [
+     {
+      "testo": "Modello IS-LM",
+      "nota": "incrocio di IS e LM",
+      "concetto": "modello-is-lm",
+      "figli": [
+       {
+        "testo": "Curva IS",
+        "nota": "mercato dei beni, pendenza negativa",
+        "concetto": "curva-is"
+       },
+       {
+        "testo": "Curva LM",
+        "nota": "mercato della moneta, pendenza positiva",
+        "concetto": "curva-lm"
+       },
+       {
+        "testo": "Politica monetaria espansiva",
+        "nota": "LM in basso"
+       },
+       {
+        "testo": "Politica fiscale espansiva",
+        "nota": "IS a destra"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

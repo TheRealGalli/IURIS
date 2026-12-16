@@ -1,0 +1,2058 @@
+{
+  "id": "u26",
+  "ordine": 26,
+  "titolo": "IRES: componenti negativi",
+  "capitolo": "Singoli tributi, cap. XIX §§ 11-12",
+  "pagine": [
+    158,
+    166
+  ],
+  "abstract": "Come si determinano i costi deducibili dal reddito d'impresa: previa imputazione al conto economico, competenza e inerenza, poi le singole categorie (lavoro, interessi passivi, imposte, minusvalenze, perdite, ammortamenti, accantonamenti, patent box) e il rapporto con i principi contabili internazionali e la derivazione rafforzata.",
+  "note": "Aggiornato: dal 2025 le spese di trasferta in Italia e quelle di rappresentanza si deducono solo se pagate con strumenti tracciabili (l. n. 207/2024). I valori indicati sono quelli del TUIR vigente a dicembre 2026; dal 1° gennaio 2027 le stesse regole si leggono nel nuovo testo unico delle imposte sui redditi (d.lgs. n. 117/2026).",
+  "noteRedazione": [
+    "Pagine IURIS 158-166 (testo g14), che riscrivono le pp. 158-166 dell'ossatura (dispensa sui singoli tributi, cap. XIX §§ 11-12, aggiornata al 2023-2025) e integrano il Compendio Tesauro (extra 2126-2134, confronto) e il riassunto Uricchio (extra 1066-1072, confronto).",
+    "Verifica sul testo vigente della raccolta Norme/tuir (dicembre 2026): artt. 83, 92, 93, 95, 96, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110. Nessun agg-NN del piano è assegnato a questo blocco.",
+    "Correzioni: il riassunto Uricchio (extra 1066, p. 64) dice che marchi, brevetti, opere dell'ingegno e avviamento si ammortizzano in un diciottesimo; l'art. 103, comma 1, TUIR vigente porta a 50 per cento il costo di opere dell'ingegno e brevetti e riserva il diciottesimo ai marchi e all'avviamento (art. 103, comma 3). La fonte (p. 165) sull'avviamento e sui marchi è corretta.",
+    "Correzioni: la dispensa (p. 165) riporta la maggiorazione patent box del 110 per cento; è corretta dopo la l. n. 234/2021 (dal 90 per cento del d.l. n. 146/2021). La dispensa (p. 161) limita la deduzione di vitto e alloggio in trasferta senza cifre: sono state aggiunte quelle dell'art. 95, comma 3, TUIR. Il testo di p. 165 sulle spese di studio e ricerca (deducibili subito o in cinque quote, Tesauro) non figura più nell'art. 108, comma 1, TUIR vigente: è stato omesso.",
+    "Dubbio: l'esame di costi da reato richiama l'art. 14, comma 4-bis, l. n. 537/1993, sostituito dall'art. 8, comma 1, d.l. n. 16/2012 (Corte cost. ord. n. 190/2012; ricerca web del 15 dicembre 2026): la norma non è nella raccolta Norme e il testo esatto non è stato riletto su Normattiva. Per la deducibilità dei costi delle operazioni soggettivamente inesistenti la fonte rinvia a una Cassazione del 2019 non identificata: la regola è data senza estremi.",
+    "Il patent box è descritto sulla base di ricerche web (l. n. 234/2021, risposta n. 413/2022 dell'Agenzia): testo vigente a dicembre 2026 dell'art. 6 d.l. n. 146/2021 non riletto su Normattiva; durata quinquennale dell'opzione e beni agevolati (software protetto da copyright, brevetti, disegni e modelli) da riscontrare.",
+    "La voce spese-di-rappresentanza, assegnata dal piano a u26-l1, è definita in u26-l3 perché il testo (p. 165) sta nella terza lezione; i lavori in corso (p. 158) rinviano alla voce lavori-in-corso-su-ordinazione del blocco g13.",
+    "Verifica (dicembre 2026): testo IURIS e unità riletti contro le pp. 158-166 e le pagine extra, e tutte le norme contro il TUIR vigente della raccolta Norme/tuir (Normattiva, 15 dicembre 2026). Corretti: tracciabilità delle spese di trasferta e di rappresentanza dal 2025 (artt. 95, comma 3-bis, 108, comma 2, e 109, comma 5-bis, TUIR, l. n. 207/2024, art. 1, commi 81-83); riferimento al d.lgs. n. 192/2024 per gli artt. 92 e 93 TUIR; criterio di valutazione delle opere infrannuali e ultrannuali; interpello e soggetti IAS nella regola dei trentasei mesi (art. 109, commi 3-quinquies e 3-sexies, TUIR); perdita di beni e coordinamento delle perdite su crediti con le svalutazioni (art. 106, comma 2, TUIR) nel testo IURIS; relazione falsa tra spese di rappresentanza e spese pluriennali; sequenza dell'ordina u26-q029.",
+    "Correzione della fonte (p. 166): l'avviamento dei soggetti IAS non si ammortizza in bilancio ma è sottoposto a impairment test (IAS 36); fiscalmente vale il diciottesimo dell'art. 103, comma 3-bis, TUIR. Patent box (art. 6 d.l. n. 146/2021, maggiorazione 110 per cento, opzione quinquennale): non riletto su Normattiva, confermato solo da documenti dell'Agenzia delle entrate (circolare n. 5/E del 2023)."
+  ],
+  "lezioni": [
+    {
+      "id": "u26-l1",
+      "titolo": "Componenti negativi, inerenza e strumenti finanziari",
+      "pagine": [
+        158,
+        160
+      ],
+      "minuti": 42,
+      "sintesi": "### Le regole generali dei componenti negativi\nLe norme sul [[reddito-d-impresa|reddito d'impresa]] non elencano ogni costo che può abbassare il reddito: perciò i [[componenti-negativi|componenti negativi]] non nominati dalla legge sono comunque deducibili se rispettano le condizioni generali. Sono tre: il costo deve essere iscritto nel conto economico ([[principio-di-previa-imputazione|previa imputazione]]), deve appartenere all'esercizio giusto ([[principio-di-competenza|competenza]]) e deve avere un legame con l'attività ([[principio-di-inerenza|inerenza]]). A queste regole si aggiunge un divieto: non si deducono i costi di beni e servizi usati per commettere un delitto non colposo ([[costi-da-reato|costi da reato]]). Accanto alle regole generali, la legge detta norme speciali per singole categorie, che derogano al codice civile o ai criteri generali.\n\n### La previa imputazione e le sue deroghe\nL'art. 109, comma 4, [[tuir|TUIR]] stabilisce che le spese e gli altri [[componenti-negativi|componenti negativi]] non si deducono se non risultano dal conto economico dell'esercizio di [[principio-di-competenza|competenza]]. È un corollario del [[principio-di-derivazione|principio di derivazione]]: il reddito si ottiene partendo dall'utile o dalla perdita di bilancio e correggendolo con le [[variazioni-fiscali|variazioni fiscali]]. Una fattura per materie prime mai contabilizzata non si può dedurre, anche se la spesa è reale. La regola serve a rendere il reddito imponibile verificabile sul bilancio, riducendo gli spazi di discrezionalità dell'impresa. La regola vale pure per i costi stimati, come ammortamenti e svalutazioni: se la stima di bilancio supera il limite fiscale, l'eccedenza è ripresa a tassazione con una [[variazioni-fiscali|variazione in aumento]].\n\n| Deroga | Contenuto | Esempio |\n|---|---|---|\n| Rinvio di deduzione | Si deduce un costo già imputato in un esercizio precedente, quando la legge aveva rinviato la deduzione | Quota di un costo non deducibile nell'anno di competenza e deducibile in un anno successivo |\n| Deduzione per legge | La legge ammette la deduzione di un costo che non passa dal conto economico | Compensi ai promotori e ai soci fondatori |\n| Costi specifici | Spese e oneri riferiti a ricavi imponibili non contabilizzati sono deducibili se provati da elementi certi e precisi | Costo di produzione di ricavi che concorrono al reddito pur non risultando a bilancio |\n\nLa terza deroga mostra che l'indeducibilità assoluta riguarda solo i costi generali: un costo specifico, collegato a ricavi che entrano nel reddito, resta deducibile se l'impresa dimostra in modo pieno la sua esistenza e il suo importo.\n\n### La competenza e il momento di imputazione\nPer le imprese vale la [[principio-di-competenza|competenza]] ([[principio-di-competenza|principio di competenza]], art. 109, comma 1, [[tuir|TUIR]]), mentre per il lavoro autonomo e il capitale prevale il [[principio-di-cassa|principio di cassa]]. Un costo appartiene all'anno in cui si verifica il fatto giuridico, non a quello del pagamento. La regola ha però un'eccezione: se in quell'anno l'esistenza del componente non è ancora certa o l'importo non è determinabile in modo obiettivo, il componente si imputa all'anno in cui queste condizioni si realizzano ([[certezza-e-oggettiva-determinabilita|certezza e oggettiva determinabilità]]). L'imputazione per competenza risponde a un'esigenza di certezza e di controllo: i criteri sono oggettivi e facili da verificare, e lasciano poco spazio alle scelte discrezionali. Il comma 2 precisa il momento: per i beni mobili la consegna o la spedizione, per immobili e aziende la stipula dell'atto o, se successivo, l'effetto traslativo; per i servizi l'ultimazione della prestazione; per i contratti con corrispettivi periodici (locazione, mutuo, assicurazione) la maturazione di ciascun corrispettivo.\n\n### Costi da reato e operazioni soggettivamente inesistenti\nI [[costi-da-reato|costi da reato]] sono indeducibili quando riguardano beni o servizi direttamente impiegati per compiere un delitto non colposo per il quale il pubblico ministero ha esercitato l'azione penale (art. 14, comma 4-bis, l. n. 537/1993, come sostituito dall'art. 8, comma 1, d.l. n. 16/2012). La regola tocca le sole imposte sui redditi e non i delitti colposi. Il costo dell'operazione soggettivamente inesistente, in cui il bene o il servizio esiste davvero ma il fornitore reale non è chi ha emesso la fattura, non diventa indeducibile per questo solo fatto: lo diventa se manca uno dei requisiti ordinari di effettività, [[principio-di-inerenza|inerenza]], [[principio-di-competenza|competenza]], certezza e determinabilità, o se rientra nel divieto dei [[costi-da-reato|costi da reato]].\n\n### L'inerenza e i suoi limiti\nL'[[principio-di-inerenza|inerenza]] richiede un nesso funzionale tra la spesa e la vita dell'impresa: conta che la spesa sia riferibile a un'attività potenzialmente produttiva di reddito, non che generi subito un ricavo. Le spese personali dell'imprenditore e della sua famiglia, o quelle di una società estranee all'attività sociale, sono indeducibili; lo sono le sanzioni, anche quando sorgono da un'attività che ha prodotto reddito. Non conta la forma giuridica del negozio: anche un atto gratuito può essere inerente se serve all'impresa. Il giudizio è qualitativo, ma una spesa sproporzionata o antieconomica è indeducibile per l'eccedenza: un compenso di consulenza pagato a un valore palesemente superiore a quello di mercato, per esempio, è deducibile solo fino alla misura congrua. Gli uffici possono contestare una spesa estranea all'impresa, ma non sindacare le scelte imprenditoriali di merito. Nei gruppi il costo sopportato nell'interesse di più società si ripartisce tra quelle che ne traggono vantaggio.\nPer l'art. 109, comma 5, [[tuir|TUIR]] le spese (non gli [[interessi-passivi|interessi passivi]]) sono deducibili se riferite ad attività o beni che producono ricavi imponibili o esclusi, come in larga parte i [[dividendi-delle-societa|dividendi]], e indeducibili se riferite solo ad attività esenti, come le [[plusvalenze-patrimoniali|plusvalenze]] da [[participation-exemption|participation exemption]]. Le spese generali comuni ad attività imponibili ed esenti si deducono in proporzione ai ricavi imponibili o esclusi rispetto al totale dei ricavi e proventi.\n\n### Spese a inerenza attenuata e strumenti finanziari assimilati\nPer alcune spese la legge tiene conto dell'[[principio-di-inerenza|inerenza]] in modo forfettario: i costi di alberghi e ristoranti, escluse le trasferte dei dipendenti, sono deducibili al 75 per cento (art. 109, comma 5, [[tuir|TUIR]]); ammortamenti, canoni e spese delle apparecchiature terminali di comunicazione elettronica ad uso pubblico all'80 per cento (art. 102, comma 9, TUIR). Gli [[strumenti-finanziari-similari|strumenti finanziari assimilati alle azioni]], che danno diritto a partecipare ai risultati dell'emittente, producono proventi tassati come [[dividendi-delle-societa|dividendi]]; di conseguenza la loro remunerazione è indeducibile per la quota che dipende, direttamente o indirettamente, dal risultato economico dell'emittente, di altre società del gruppo o dell'affare finanziato (art. 109, comma 9, lettera a), TUIR). Se invece il rendimento è prestabilito, la remunerazione resta deducibile, perché manca la partecipazione agli utili.\n\n### Lavori in corso, sovrapprezzi e azioni proprie\nI [[lavori-in-corso-su-ordinazione|lavori in corso su ordinazione]] rientrano tra le [[rimanenze-di-magazzino|rimanenze]]. Quelli di durata infrannuale si valutano in base alle spese sostenute nell'esercizio; le opere ultrannuali (art. 93 [[tuir|TUIR]]) si valutano invece sui corrispettivi pattuiti, perché il corrispettivo di un'opera in esecuzione è un ricavo economicamente maturato e non una speranza di vendita. La riforma fiscale (d.lgs. n. 192/2024) ha ridotto il doppio binario tra bilancio e fisco: le imprese che in bilancio usano la percentuale di completamento la applicano anche al reddito (art. 92, comma 6, TUIR), e quelle che valutano le [[rimanenze-di-magazzino|rimanenze]] al costo e imputano i corrispettivi alla consegna fanno lo stesso (art. 93, comma 6, TUIR). I sovrapprezzi di emissione, cioè quanto i sottoscrittori pagano oltre il valore nominale delle azioni, e gli interessi di conguaglio sono apporti simili ai conferimenti e non sono reddito della società; la loro distribuzione riduce il costo fiscale della partecipazione dei soci. L'annullamento di azioni proprie non produce sopravvenienze, attive o passive.",
+      "puntiChiave": [
+        "I componenti negativi non nominati dalla legge sono deducibili se risultano dal conto economico, appartengono all'esercizio di competenza e sono inerenti all'attività.",
+        "Previa imputazione (art. 109, comma 4, TUIR): senza iscrizione a conto economico non c'è deduzione, salvo tre deroghe, e le stime eccedenti il limite fiscale sono riprese a tassazione.",
+        "La terza deroga rende indeducibili in modo assoluto solo i costi generali: i costi specifici di ricavi tassati si deducono se provati da elementi certi e precisi.",
+        "Competenza: un costo appartiene all'esercizio del fatto giuridico (consegna, stipula, ultimazione, maturazione), purché certo e determinabile in modo obiettivo.",
+        "Inerenza: nesso funzionale con l'attività, giudizio qualitativo, indeducibili spese personali, sanzioni e costi sproporzionati o antieconomici per l'eccedenza.",
+        "Costi riferiti ad attività esenti indeducibili; spese generali miste ripartite in proporzione ai ricavi imponibili o esclusi sul totale.",
+        "Alberghi e ristoranti deducibili al 75 per cento, telefonia ad uso pubblico all'80 per cento.",
+        "La remunerazione dei titoli che partecipano ai risultati dell'emittente è indeducibile per quella parte, in simmetria con i dividendi."
+      ],
+      "memoria": [
+        {
+          "voce": "art. 109, comma 4, TUIR",
+          "dettaglio": "previa imputazione al conto economico e tre deroghe"
+        },
+        {
+          "voce": "art. 109, comma 1, TUIR",
+          "dettaglio": "competenza, con certezza e determinabilità obiettiva"
+        },
+        {
+          "voce": "art. 109, comma 5, TUIR",
+          "dettaglio": "inerenza, spese generali in proporzione, alberghi e ristoranti al 75 per cento"
+        },
+        {
+          "voce": "art. 102, comma 9, TUIR",
+          "dettaglio": "apparecchiature di comunicazione elettronica all'80 per cento"
+        },
+        {
+          "voce": "art. 109, comma 9, lettera a), TUIR",
+          "dettaglio": "indeducibile la remunerazione che partecipa ai risultati dell'emittente"
+        },
+        {
+          "voce": "art. 92, comma 6, TUIR e art. 93, comma 6, TUIR",
+          "dettaglio": "lavori in corso, percentuale di completamento"
+        }
+      ],
+      "concetti": [
+        "componenti-negativi",
+        "costi-da-reato",
+        "strumenti-finanziari-similari",
+        "principio-di-previa-imputazione",
+        "principio-di-competenza",
+        "principio-di-inerenza",
+        "lavori-in-corso-su-ordinazione",
+        "rimanenze-di-magazzino",
+        "principio-di-derivazione",
+        "certezza-e-oggettiva-determinabilita"
+      ]
+    },
+    {
+      "id": "u26-l2",
+      "titolo": "Costo del lavoro, interessi passivi, minusvalenze e perdite",
+      "pagine": [
+        161,
+        163
+      ],
+      "minuti": 44,
+      "sintesi": "### Il costo del lavoro\nIl [[costo-del-lavoro-deducibile|costo del lavoro]] dipendente è deducibile per intero, anche quando assume la forma di liberalità in denaro o in natura a favore dei lavoratori (art. 95, comma 1, [[tuir|TUIR]]); fanno eccezione le spese per opere e servizi di utilità sociale dell'art. 100 [[tuir|TUIR]]. I [[fringe-benefit|fringe benefit]] seguono il trattamento del dipendente: si deducono nella stessa misura in cui costituiscono reddito per lui, mentre altri benefici hanno limiti propri. Un esempio chiarisce il rapporto con il reddito del lavoratore: se la società mette a disposizione di un dipendente un'abitazione, il canone si deduce solo fino alla somma che il dipendente deve dichiarare come reddito. Per le trasferte fuori dal comune, vitto e alloggio sono deducibili fino a 180,76 euro al giorno, che salgono a 258,23 euro per l'estero (art. 95, comma 3, TUIR, testo vigente a dicembre 2026). Dal 2025 le spese di vitto, alloggio e trasporto con taxi o noleggio con conducente sostenute in Italia per le trasferte, e i relativi rimborsi analitici, si deducono soltanto se pagate con strumenti tracciabili, come bonifico o carta (art. 95, comma 3-bis, TUIR e art. 109, comma 5-bis, TUIR, introdotti dalla l. n. 207/2024): prima bastava la documentazione della spesa. I compensi degli amministratori si deducono nell'anno in cui sono pagati, per non dedurre importi non ancora percepiti, e devono di regola essere stati deliberati dall'assemblea. I compensi in forma di quota degli utili, anche ai promotori e ai soci fondatori, e le partecipazioni agli utili di dipendenti e associati in partecipazione si deducono per [[principio-di-competenza|competenza]], anche senza imputazione a conto economico, perché la quota si calcola solo dopo aver determinato l'utile.\n\n### Gli interessi passivi e il limite del ROL\nIl capitale di debito produce [[interessi-passivi|interessi passivi]], deducibili, mentre quello di rischio produce [[dividendi-delle-societa|dividendi]], che sono utile e non costo: la differenza spingeva le imprese a indebitarsi anziché capitalizzarsi, contro la neutralità fiscale delle scelte di finanziamento. L'art. 96 [[tuir|TUIR]] contrasta la sottocapitalizzazione senza guardare all'[[principio-di-inerenza|inerenza]], che per gli interessi non conta.\n\n| Passaggio | Regola |\n|---|---|\n| 1. Compensazione | Gli interessi passivi si deducono fino all'importo degli interessi attivi del periodo e di quelli riportati |\n| 2. Eccedenza | L'eccedenza è deducibile entro il 30 per cento del ROL del periodo, poi del ROL riportato, dal più remoto |\n| 3. Riporto degli interessi | L'eccedenza indeducibile si porta avanti senza limiti di tempo |\n| 4. Riporto del ROL | Il 30 per cento di ROL non usato si riporta nei cinque periodi successivi |\n\nIl risultato operativo lordo è il saldo tra valore e costi della produzione (voci A e B dell'art. 2425 c.c.), esclusi gli ammortamenti e i canoni di leasing di beni strumentali. Un esempio numerico: se in un anno un'impresa ha [[interessi-passivi|interessi passivi]] per 100, interessi attivi per 20 e un ROL di 200, deduce 20 per compensazione e, sugli 80 di eccedenza, fino a 60 (il 30 per cento di 200); i restanti 20 si riportano senza limiti di tempo. Il limite non vale per gli interessi di prestiti per progetti infrastrutturali pubblici a lungo termine, alle condizioni dell'art. 96, commi 8 e seguenti, TUIR, né per intermediari finanziari e assicurazioni, che hanno regole proprie. Nel [[consolidato-nazionale|consolidato nazionale]] l'eccedenza di una società riduce il reddito del gruppo se altre società hanno ROL o interessi attivi non usati: le holding industriali, con ROL nullo, si avvalgono così di quello delle controllate.\n\n### Imposte, contributi e oneri di utilità sociale\nLe imposte sui redditi non sono deducibili, perché sono una conseguenza del reddito e non un costo di produzione; non lo sono nemmeno quelle con rivalsa, anche facoltativa (art. 99, comma 1, [[tuir|TUIR]]). Le altre imposte, come registro, bollo e IMU, si deducono per cassa. L'[[irap|IRAP]] è indeducibile, salvo la parte relativa al [[costo-del-lavoro-deducibile|costo del lavoro]] e a una quota forfettaria degli interessi. L'[[iva|IVA]] normalmente non è un costo: si scomputa dall'imposta dovuta sulle vendite e si addebita ai clienti con la [[rivalsa-iva|rivalsa]]; diventa costo deducibile quando l'imposta sugli acquisti non è detraibile o quella sulle vendite non è recuperata. I contributi sindacali e di categoria si deducono se dovuti per delibera formale. Gli oneri di utilità sociale (art. 100 TUIR) sono erogazioni a vantaggio di terzi, perciò non inerenti, ma incentivate dal legislatore per favorire i destinatari: le spese per opere e servizi volontari a favore dei dipendenti (educazione, istruzione, ricreazione, assistenza sociale e sanitaria, culto) sono deducibili fino al 5 per mille delle spese per lavoro dipendente, se i destinatari sono tutti i dipendenti o categorie, se le finalità sono quelle indicate e nel limite quantitativo.\n\n### Minusvalenze patrimoniali e sopravvenienze passive\nLe [[minusvalenze-patrimoniali|minusvalenze patrimoniali]], simmetriche alle [[plusvalenze-patrimoniali|plusvalenze]], si deducono solo se realizzate con cessione a titolo oneroso o risarcimento (art. 101, comma 1, [[tuir|TUIR]]), per la differenza negativa rispetto al costo fiscalmente riconosciuto. Se riguardano partecipazioni con i requisiti della [[participation-exemption|participation exemption]] sono indeducibili; se non li hanno, rilevano solo per la parte che supera i [[dividendi-delle-societa|dividendi]] esclusi percepiti nei trentasei mesi precedenti (art. 109, comma 3-bis, TUIR); la regola, nata contro l'acquisto di partecipazioni solo per incassarne i dividendi e poi cederle in perdita, si può disapplicare con interpello e non vale per chi applica gli IAS. Le [[sopravvenienze-passive|sopravvenienze passive]], speculari alle [[sopravvenienze-attive|sopravvenienze attive]], nascono dal mancato conseguimento di ricavi già tassati, da spese o perdite a fronte di ricavi già tassati e dalla sopravvenuta insussistenza di attività iscritte in bilancio (art. 101, comma 4, TUIR).\n\n### Perdite di beni e perdite su crediti\nLa perdita di un bene dell'impresa si deduce per il costo non ammortizzato se risulta da elementi certi e precisi (art. 101, comma 5, [[tuir|TUIR]]). Le [[perdite-su-crediti|perdite su crediti]] dipendono dall'inesigibilità e si deducono, in presenza di elementi certi e precisi, anche rinunciando al credito o cedendolo; la cessione conta se pro soluto o se il prezzo è congruo. Gli elementi si presumono per crediti di modesta entità (fino a 5.000 euro per le imprese maggiori e 2.500 euro per le altre nel testo vigente a dicembre 2026) scaduti da sei mesi, per crediti prescritti e per crediti cancellati in base ai principi contabili. La deduzione è sempre ammessa se il debitore è assoggettato a [[procedure-concorsuali-e-imposte|procedure concorsuali]], ha un accordo di ristrutturazione omologato o un piano attestato. La perdita è deducibile solo per quanto supera gli [[accantonamenti-fiscali|accantonamenti]] già dedotti, così che il costo non sia dedotto due volte. Per i crediti di modesta entità e per quelli verso debitori in procedura concorsuale, con accordo di ristrutturazione o piano attestato, la deduzione può slittare all'esercizio in cui la perdita è imputata a bilancio, purché non oltre l'anno in cui secondo i principi contabili il credito andava cancellato (art. 101, comma 5-bis, TUIR). Le perdite attribuite per trasparenza dalle società di persone si usano solo contro gli utili della stessa società (art. 101, comma 6, TUIR).",
+      "puntiChiave": [
+        "Il costo del lavoro dipendente è deducibile per intero, anche se liberalità; i fringe benefit si deducono come reddito del lavoratore; i compensi degli amministratori si deducono per cassa.",
+        "Le partecipazioni agli utili di amministratori, dipendenti e associati si deducono anche senza imputazione a conto economico.",
+        "Interessi passivi (art. 96 TUIR): compensazione con gli attivi, poi deducibilità entro il 30 per cento del ROL, con riporto illimitato degli interessi e quinquennale del ROL.",
+        "Nel consolidato nazionale l'eccedenza di interessi di una società usa il ROL e gli interessi attivi delle altre.",
+        "Imposte sui redditi e imposte con rivalsa indeducibili; altre imposte per cassa; IRAP solo per il costo del lavoro; IVA indetraibile deducibile come costo.",
+        "Oneri di utilità sociale per i dipendenti: deducibili fino al 5 per mille delle spese per lavoro dipendente.",
+        "Minusvalenze deducibili solo se realizzate; quelle su partecipazioni in participation exemption sono indeducibili, le altre sono ridotte dei dividendi esclusi dei trentasei mesi.",
+        "Perdite su crediti: elementi certi e precisi, modesta entità con sei mesi dalla scadenza, prescrizione, cancellazione o procedura concorsuale."
+      ],
+      "memoria": [
+        {
+          "voce": "art. 95, comma 3, TUIR",
+          "dettaglio": "vitto e alloggio in trasferta, 180,76 euro in Italia e 258,23 euro all'estero"
+        },
+        {
+          "voce": "art. 96 TUIR",
+          "dettaglio": "interessi passivi deducibili fino agli attivi e poi entro il 30 per cento del ROL"
+        },
+        {
+          "voce": "art. 99 TUIR",
+          "dettaglio": "indeducibili le imposte sui redditi e quelle con rivalsa"
+        },
+        {
+          "voce": "art. 100, comma 1, TUIR",
+          "dettaglio": "opere e servizi per i dipendenti entro il 5 per mille"
+        },
+        {
+          "voce": "art. 101, comma 5, TUIR",
+          "dettaglio": "perdite su crediti, 5.000 euro e 2.500 euro, sei mesi"
+        },
+        {
+          "voce": "art. 109, comma 3-bis, TUIR",
+          "dettaglio": "minusvalenze e dividendi dei trentasei mesi"
+        }
+      ],
+      "concetti": [
+        "costo-del-lavoro-deducibile",
+        "interessi-passivi",
+        "minusvalenze-patrimoniali",
+        "perdite-su-crediti",
+        "sopravvenienze-passive",
+        "fringe-benefit",
+        "participation-exemption",
+        "consolidato-nazionale",
+        "procedure-concorsuali-e-imposte"
+      ]
+    },
+    {
+      "id": "u26-l3",
+      "titolo": "Ammortamenti, accantonamenti e principi contabili",
+      "pagine": [
+        164,
+        166
+      ],
+      "minuti": 43,
+      "sintesi": "### L'ammortamento dei beni materiali\nL'[[ammortamento-fiscale|ammortamento]] ripartisce il costo di un bene usato per più esercizi su quelli in cui contribuisce ai ricavi, ricostituendo il valore del bene che si consuma. Ai fini fiscali si ammortizzano solo i beni materiali strumentali che subiscono logorio fisico o economico: un terreno non si ammortizza. Il valore di partenza è il costo storico, che per l'art. 110 [[tuir|TUIR]] comprende gli oneri accessori di diretta imputazione ma non gli [[interessi-passivi|interessi passivi]] né le spese generali, salvo eccezioni. Il codice civile ammortizza secondo la residua possibilità di utilizzo; il fisco ammette quote non superiori a quelle ottenute con i coefficienti del decreto ministeriale, per categorie di beni omogenee, ridotti a metà nel primo esercizio, e la deduzione parte dall'anno di entrata in funzione (art. 102, commi 1 e 2, [[tuir|TUIR]]).\nL'[[ammortamento-fiscale|ammortamento]] di bilancio maggiore di quello fiscale genera una [[variazioni-fiscali|variazione in aumento]]; quello minore non viene dedotto per effetto della [[principio-di-previa-imputazione|previa imputazione]], e la differenza si recupera negli esercizi successivi. Se il bene esce dal ciclo produttivo prima di essere ammortizzato del tutto, il costo residuo è deducibile (art. 102, comma 4, TUIR). Un esempio: per un macchinario di 100.000 euro con coefficiente del 10 per cento, la quota fiscale del primo anno è di 5.000 euro (metà del 10 per cento), poi di 10.000 euro all'anno; se il bilancio ne imputa 12.000, i 2.000 eccedenti sono ripresi a tassazione.\n\n| Voce | Regola |\n|---|---|\n| Beni con costo unitario fino a 516,46 euro | Deduzione integrale nell'esercizio (art. 102, comma 5 TUIR) |\n| Manutenzioni non capitalizzate | Deducibili fino al 5 per cento del costo complessivo dei beni ammortizzabili; eccedenza in cinque quote costanti (art. 102, comma 6 TUIR) |\n| Contratti di manutenzione periodici | Deducibili per competenza |\n| Beni devolvibili alla fine della concessione | Ammortamento finanziario in quote costanti sulla durata della concessione (art. 104 TUIR) |\n\n### L'ammortamento dei beni immateriali, il patent box e le spese pluriennali\nL'art. 103 [[tuir|TUIR]] limita l'[[ammortamento-fiscale|ammortamento]] degli immateriali: opere dell'ingegno, brevetti, processi, formule ed esperienze industriali o scientifiche fino al 50 per cento del costo; marchi e avviamento iscritti in bilancio a un diciottesimo, cioè in diciotto anni. Il [[patent-box|patent box]] è un regime facoltativo per titolari di [[reddito-d-impresa|reddito d'impresa]], che incentiva la ricerca e lo sviluppo e il mantenimento in Italia dei beni immateriali: oggi consiste in una maggiorazione fiscale del 110 per cento dei costi agevolabili (d.l. n. 146/2021 e l. n. 234/2021), con esclusione dei marchi. Le [[spese-pluriennali|spese relative a più esercizi]] sono deducibili nella quota imputabile a ciascun esercizio (art. 108, comma 1, TUIR), secondo la [[principio-di-competenza|competenza]]. Le [[spese-di-rappresentanza|spese di rappresentanza]], che promuovono il nome dell'impresa, sono deducibili nel periodo di sostenimento se inerenti secondo il decreto ministeriale, entro limiti in proporzione ai ricavi dell'esercizio precedente: 1,5 per cento fino a 10 milioni di euro, 0,6 per cento da 10 a 50 milioni, 0,4 per cento oltre 50 milioni (art. 108, comma 2, TUIR, testo vigente a dicembre 2026). Sono comunque deducibili i beni gratuiti di valore unitario fino a 50 euro; si può chiedere un [[interpello|interpello]] per sapere se una spesa è di rappresentanza o di pubblicità. Dal 2025, inoltre, le spese di rappresentanza si deducono soltanto se pagate con strumenti tracciabili (art. 108, comma 2, TUIR, come modificato dalla l. n. 207/2024).\n\n### Gli accantonamenti\nI fondi per rischi coprono costi o perdite futuri incerti nell'esistenza o nell'importo e il bilancio li impone per prudenza. Gli [[accantonamenti-fiscali|accantonamenti]] sono però deducibili solo nei casi previsti dalla legge (art. 107, comma 4, [[tuir|TUIR]]): le fattispecie sono tipiche e nominative, e i fondi prudenziali diversi restano indeducibili. L'[[ammortamento-fiscale|ammortamento]] ripartisce un costo già sostenuto; l'[[accantonamenti-fiscali|accantonamento]] anticipa un costo futuro.\n\n| Accantonamento | Disciplina |\n|---|---|\n| Svalutazione dei crediti commerciali | Fino allo 0,50 per cento dei crediti ogni anno, finché il totale non raggiunge il 5 per cento (art. 106, comma 1 TUIR) |\n| TFR e previdenza del personale | Nei limiti delle quote maturate; debito certo, non fondo rischi (art. 105 TUIR) |\n| Manutenzione ciclica di navi e aeromobili | Fino al 5 per cento del costo del bene (art. 107, comma 1 TUIR) |\n\nSe un fondo è stato dedotto, il costo sostenuto non si deduce una seconda volta nella parte coperta; i fondi tassati, costituiti con accantonamenti non dedotti, non limitano la deduzione del costo quando è sostenuto. L'accantonamento al TFR non è un fondo rischi perché rappresenta un debito certo già maturato, che potrà crescere in futuro ma che per la parte maturata è certo nell'esistenza e nell'importo.\n\n### Principi contabili internazionali e derivazione rafforzata\nI [[principi-contabili-internazionali|principi contabili internazionali]] ([[principi-contabili-internazionali|IAS]]/IFRS) sono obbligatori per società quotate, società con [[strumenti-finanziari-similari|strumenti finanziari]] diffusi tra il pubblico, banche, intermediari finanziari e assicurazioni; si fondano sulla prevalenza della sostanza sulla forma e valutano molte attività e passività al *fair value*. La distanza dalle regole del codice civile si vede in alcuni casi: tra le [[spese-pluriennali|spese pluriennali]] si capitalizzano solo quelle di sviluppo; le [[rimanenze-di-magazzino|rimanenze]] si valutano al minore tra costo e valore netto di realizzo, con il FIFO o il costo medio ponderato e senza il LIFO; gli strumenti finanziari si valutano al costo o al *fair value*; l'avviamento non si ammortizza in bilancio, ma si sottopone ogni anno alla verifica della riduzione di valore (*impairment test*, prova di perdita di valore). Sul piano fiscale, marchi e avviamento dei soggetti IAS restano deducibili in un diciottesimo all'anno (art. 103, comma 3-bis, TUIR). Per questi soggetti vale la [[derivazione-rafforzata|derivazione rafforzata]] (art. 83, comma 1, [[tuir|TUIR]]): contano i criteri di qualificazione, imputazione temporale e classificazione dei principi contabili, anche in deroga alle norme del TUIR. Qualificare è trovare lo schema giuridico dell'operazione, classificare è individuare la voce di provento o onere, imputare è fissare il periodo di maturazione economica. La regola vale anche per chi usa il codice civile e i principi OIC, escluse le microimprese che non hanno scelto il bilancio ordinario o abbreviato. Non si applicano certezza, determinabilità e momento di imputazione dell'art. 109, commi 1 e 2, TUIR, e nemmeno la [[principio-di-previa-imputazione|previa imputazione]]. I criteri contabili non possono comunque produrre doppie deduzioni o doppie imposizioni.",
+      "puntiChiave": [
+        "Ammortamento fiscale solo per beni strumentali che si logorano; quota non oltre i coefficienti ministeriali, dimezzata nel primo esercizio, dalla data di entrata in funzione.",
+        "Ammortamento eccedente non dedotto e ripreso; quota non imputata a bilancio non dedotta e recuperata negli anni successivi.",
+        "Beni fino a 516,46 euro dedotti subito; manutenzioni non capitalizzate entro il 5 per cento con eccedenza in cinque quote.",
+        "Ammortamento finanziario per i beni gratuitamente devolvibili alla fine della concessione.",
+        "Immateriali: opere dell'ingegno e brevetti 50 per cento, marchi e avviamento un diciottesimo.",
+        "Patent box: opzione, maggiorazione del 110 per cento dei costi agevolabili, marchi esclusi.",
+        "Spese di rappresentanza deducibili entro 1,5, 0,6 e 0,4 per cento dei ricavi per scaglioni fino a 10, 50 milioni e oltre.",
+        "Accantonamenti deducibili solo se previsti dalla legge: svalutazione crediti 0,50 per cento fino al 5 per cento, TFR e previdenza, manutenzione ciclica di navi e aeromobili.",
+        "IAS e OIC adopter: derivazione rafforzata, criteri di qualificazione, imputazione e classificazione dei principi contabili anche in deroga al TUIR."
+      ],
+      "memoria": [
+        {
+          "voce": "art. 102, comma 5, TUIR",
+          "dettaglio": "beni sotto 516,46 euro dedotti subito"
+        },
+        {
+          "voce": "art. 102, comma 6, TUIR",
+          "dettaglio": "manutenzioni entro il 5 per cento, eccedenza in cinque anni"
+        },
+        {
+          "voce": "art. 103 TUIR",
+          "dettaglio": "opere dell'ingegno e brevetti 50 per cento; marchi e avviamento un diciottesimo"
+        },
+        {
+          "voce": "art. 104 TUIR",
+          "dettaglio": "ammortamento finanziario dei beni devolvibili"
+        },
+        {
+          "voce": "art. 106, comma 1, TUIR",
+          "dettaglio": "svalutazione crediti 0,50 per cento fino al 5 per cento"
+        },
+        {
+          "voce": "art. 108, comma 2, TUIR",
+          "dettaglio": "spese di rappresentanza 1,5, 0,6 e 0,4 per cento dei ricavi"
+        },
+        {
+          "voce": "art. 83, comma 1, TUIR",
+          "dettaglio": "derivazione rafforzata"
+        }
+      ],
+      "concetti": [
+        "ammortamento-fiscale",
+        "accantonamenti-fiscali",
+        "patent-box",
+        "principi-contabili-internazionali",
+        "spese-pluriennali",
+        "spese-di-rappresentanza",
+        "derivazione-rafforzata",
+        "principio-di-previa-imputazione"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "componenti-negativi",
+      "nome": "Componenti negativi del reddito d'impresa",
+      "tipo": "concetto",
+      "alias": [
+        "componenti negativi",
+        "costi deducibili",
+        "costi e spese d'impresa"
+      ],
+      "breve": "Costi, spese, perdite e oneri sottratti ai ricavi per ottenere il reddito d'impresa, se rispettano le regole generali.",
+      "definizione": "I componenti negativi sono i costi, le spese, le perdite e gli altri oneri che l'impresa sottrae dai ricavi per determinare il reddito imponibile. Anche quelli non nominati dalla legge sono deducibili, purché rispettino tre regole generali: risultino dal conto economico dell'esercizio (previa imputazione), appartengano all'esercizio di competenza e siano inerenti all'attività esercitata (artt. 109 ss. TUIR). Si aggiunge il divieto di dedurre i costi da reato. Accanto alle regole generali operano norme speciali per categorie di costi (lavoro, interessi, imposte, ammortamenti, accantonamenti), che derogano al codice civile o ai criteri generali. Il tema corrisponde alla tassazione del reddito netto, e non del solo incasso.",
+      "pagine": [
+        158,
+        160
+      ]
+    },
+    {
+      "id": "spese-di-rappresentanza",
+      "nome": "Spese di rappresentanza",
+      "tipo": "concetto",
+      "alias": [
+        "spese di rappresentanza",
+        "spese promozionali"
+      ],
+      "breve": "Spese per promuovere il nome dell'impresa, deducibili nell'esercizio se inerenti e entro percentuali dei ricavi.",
+      "definizione": "Le spese di rappresentanza sono i costi sostenuti per far conoscere e apprezzare il nome e l'immagine dell'impresa, con effetto solo indiretto sulle vendite: a differenza della pubblicità, non offrono un ritorno commerciale diretto. Sono deducibili nel periodo d'imposta di sostenimento se rispondono ai requisiti di inerenza fissati con decreto ministeriale e fino a un limite proporzionale ai ricavi dell'esercizio precedente: 1,5 per cento fino a 10 milioni di euro, 0,6 per cento da 10 a 50 milioni, 0,4 per cento oltre (art. 108, comma 2, TUIR, testo vigente a dicembre 2026). Sono sempre deducibili i beni gratuiti di valore unitario fino a 50 euro. Dal 2025 la deduzione richiede il pagamento con strumenti tracciabili (l. n. 207/2024).",
+      "pagine": [
+        165,
+        165
+      ]
+    },
+    {
+      "id": "strumenti-finanziari-similari",
+      "nome": "Strumenti finanziari assimilati alle azioni",
+      "tipo": "concetto",
+      "alias": [
+        "strumenti finanziari similari alle azioni",
+        "titoli che partecipano ai risultati"
+      ],
+      "breve": "Titoli che partecipano ai risultati dell'emittente: proventi tassati come dividendi, remunerazione indeducibile.",
+      "definizione": "Gli strumenti finanziari assimilati alle azioni sono titoli e strumenti che attribuiscono al possessore una remunerazione legata, direttamente o indirettamente, ai risultati economici della società emittente, di altre società del gruppo o dell'affare per cui sono emessi. Per il possessore i proventi sono tassati come dividendi; per l'emittente la remunerazione non è deducibile per la quota che partecipa ai risultati (art. 109, comma 9, lettera a), TUIR), in coerenza con la natura di capitale di rischio. Se la remunerazione dipende dai risultati solo nell'esistenza e non nell'importo, come in un titolo con rendimento prestabilito, resta deducibile, perché manca una vera partecipazione agli utili.",
+      "pagine": [
+        160,
+        160
+      ]
+    },
+    {
+      "id": "costi-da-reato",
+      "nome": "Costi da reato",
+      "tipo": "concetto",
+      "alias": [
+        "costi da reato",
+        "costi di beni utilizzati per un delitto"
+      ],
+      "breve": "Costi di beni e servizi usati per commettere un delitto non colposo con azione penale esercitata: indeducibili.",
+      "definizione": "I costi da reato sono le spese relative a beni e servizi direttamente utilizzati per compiere atti o attività che costituiscono un delitto non colposo, per il quale il pubblico ministero ha esercitato l'azione penale. Non sono deducibili dal reddito d'impresa (art. 14, comma 4-bis, l. n. 537/1993, come sostituito dall'art. 8, comma 1, d.l. n. 16/2012). Il divieto riguarda le imposte sui redditi, non si estende ai delitti colposi e va tenuto distinto dalla mancanza di inerenza: opera per decisione del legislatore, a prescindere dal valore economico del costo. La regola non cancella la deducibilità dei costi di operazioni soggettivamente inesistenti, se rispettano i requisiti ordinari.",
+      "pagine": [
+        159,
+        159
+      ]
+    },
+    {
+      "id": "interessi-passivi",
+      "nome": "Deducibilità degli interessi passivi",
+      "tipo": "concetto",
+      "alias": [
+        "interessi passivi",
+        "limite del ROL",
+        "art. 96 TUIR"
+      ],
+      "breve": "Interessi passivi deducibili fino agli interessi attivi e, per l'eccedenza, entro il 30 per cento del risultato operativo lordo.",
+      "definizione": "La deducibilità degli interessi passivi è regolata dall'art. 96 TUIR, che sottrae questi oneri alla regola dell'inerenza e li sottopone a un limite quantitativo contro la sottocapitalizzazione. Gli interessi passivi e gli oneri finanziari assimilati sono deducibili fino all'importo degli interessi attivi e dei proventi finanziari del periodo e di quelli riportati; l'eccedenza si deduce entro il 30 per cento del risultato operativo lordo della gestione caratteristica, del periodo e riportato. La parte indeducibile si riporta senza limiti di tempo, il ROL non usato per cinque periodi. Regole speciali valgono per progetti infrastrutturali pubblici, intermediari finanziari, assicurazioni e consolidato nazionale.",
+      "pagine": [
+        161,
+        161
+      ]
+    },
+    {
+      "id": "costo-del-lavoro-deducibile",
+      "nome": "Deduzione del costo del lavoro",
+      "tipo": "concetto",
+      "alias": [
+        "costo del lavoro",
+        "spese per prestazioni di lavoro"
+      ],
+      "breve": "Costi del personale dipendente, deducibili per intero, con limiti per trasferte, benefici in natura e compensi degli amministratori.",
+      "definizione": "Le spese per prestazioni di lavoro dipendente sono deducibili per intero, compresi i compensi in denaro o in natura erogati a titolo di liberalità (art. 95 TUIR), con l'eccezione delle spese per opere e servizi di utilità sociale (art. 100 TUIR). I fringe benefit si deducono nella misura in cui sono reddito per il dipendente; per vitto e alloggio in trasferta valgono limiti giornalieri di 180,76 euro in Italia e 258,23 euro all'estero, e dal 2025 quelle sostenute in Italia si deducono solo se pagate con strumenti tracciabili. I compensi degli amministratori, deliberati dall'assemblea, si deducono nell'esercizio del pagamento; le partecipazioni agli utili di amministratori, promotori, dipendenti e associati si deducono anche senza imputazione a conto economico.",
+      "pagine": [
+        161,
+        161
+      ]
+    },
+    {
+      "id": "minusvalenze-patrimoniali",
+      "nome": "Minusvalenze patrimoniali",
+      "tipo": "concetto",
+      "alias": [
+        "minusvalenze",
+        "minusvalenza"
+      ],
+      "breve": "Differenza negativa tra realizzo e costo fiscale di un bene: deducibile solo se realizzata.",
+      "definizione": "La minusvalenza patrimoniale è la differenza negativa tra il valore di realizzo di un bene relativo all'impresa e il suo costo fiscalmente riconosciuto, cioè il costo di acquisto al netto delle quote di ammortamento. Si deduce solo se realizzata, con cessione a titolo oneroso o risarcimento (art. 101, comma 1, TUIR); la svalutazione contabile non basta. È simmetrica alla plusvalenza. Se deriva da partecipazioni che soddisfano i requisiti della participation exemption è indeducibile; se deriva da partecipazioni prive di quei requisiti è deducibile, ma non rileva fino a concorrenza dei dividendi esclusi percepiti nei trentasei mesi precedenti (art. 109, comma 3-bis, TUIR), salvo interpello disapplicativo.",
+      "pagine": [
+        162,
+        162
+      ]
+    },
+    {
+      "id": "perdite-su-crediti",
+      "nome": "Perdite su crediti",
+      "tipo": "concetto",
+      "alias": [
+        "perdite su crediti",
+        "inesigibilità del credito"
+      ],
+      "breve": "Perdite dovute all'insolvenza del debitore, deducibili se risultano da elementi certi e precisi o se il debitore è in procedura concorsuale.",
+      "definizione": "Le perdite su crediti sono le perdite che l'impresa subisce quando un credito diventa inesigibile per l'insolvenza del debitore. Si deducono se risultano da elementi certi e precisi (art. 101, comma 5, TUIR), che la legge presume per i crediti di modesta entità scaduti da sei mesi (fino a 5.000 euro per le imprese maggiori e 2.500 euro per le altre, testo vigente a dicembre 2026), per i crediti prescritti e per quelli cancellati dal bilancio secondo i principi contabili. Sono sempre deducibili se il debitore è soggetto a procedura concorsuale, a accordo di ristrutturazione omologato o a piano attestato. La cessione del credito dà perdita se è pro soluto o se il prezzo è congruo. La perdita eccedente quanto già dedotto con le svalutazioni è deducibile.",
+      "pagine": [
+        163,
+        163
+      ]
+    },
+    {
+      "id": "sopravvenienze-passive",
+      "nome": "Sopravvenienze passive",
+      "tipo": "concetto",
+      "alias": [
+        "sopravvenienze passive"
+      ],
+      "breve": "Componenti negativi speculari alle sopravvenienze attive: mancati ricavi o oneri riferiti a ricavi già tassati.",
+      "definizione": "Le sopravvenienze passive sono componenti negativi che nascono da fatti riferiti a esercizi precedenti e sono speculari alle sopravvenienze attive. L'art. 101, comma 4, TUIR le individua in tre ipotesi: il mancato conseguimento di ricavi o proventi che avevano concorso a formare il reddito di anni passati; il sostenimento di spese, perdite o oneri a fronte di ricavi o proventi già tassati in anni passati; la sopravvenuta insussistenza di attività già iscritte in bilancio. Sono deducibili nell'esercizio in cui si verificano. Non rientrano nel concetto le minusvalenze, che riguardano la cessione dei beni, né le perdite su crediti, che hanno una disciplina propria.",
+      "pagine": [
+        162,
+        162
+      ]
+    },
+    {
+      "id": "ammortamento-fiscale",
+      "nome": "Ammortamento dei beni d'impresa",
+      "tipo": "istituto",
+      "alias": [
+        "ammortamento",
+        "quote di ammortamento",
+        "ammortamento finanziario"
+      ],
+      "breve": "Ripartizione del costo di beni usati per più esercizi, con quote massime fissate da coefficienti ministeriali.",
+      "definizione": "L'ammortamento fiscale è la ripartizione del costo di un bene durevole sugli esercizi in cui contribuisce alla produzione dei ricavi, in applicazione del principio di correlazione. Per i beni materiali strumentali (art. 102 TUIR) la quota annua non può superare quella derivante dai coefficienti del decreto ministeriale, dimezzata nel primo esercizio, e decorre dall'entrata in funzione del bene. Per gli immateriali l'art. 103 TUIR fissa limiti diversi: fino al 50 per cento del costo per brevetti e opere dell'ingegno, un diciottesimo per marchi e avviamento. I beni gratuitamente devolvibili alla fine della concessione seguono l'ammortamento finanziario (art. 104 TUIR). L'ammortamento ripartisce un costo già sostenuto, mentre l'accantonamento anticipa un costo futuro.",
+      "pagine": [
+        164,
+        165
+      ]
+    },
+    {
+      "id": "accantonamenti-fiscali",
+      "nome": "Accantonamenti",
+      "tipo": "concetto",
+      "alias": [
+        "accantonamenti",
+        "fondi rischi",
+        "fondi per rischi e oneri"
+      ],
+      "breve": "Somme destinate a coprire costi futuri incerti: deducibili solo nei casi previsti dalla legge, con quote e limiti.",
+      "definizione": "Gli accantonamenti sono somme appostate in bilancio per far fronte a costi, perdite o oneri futuri che sono probabili ma incerti nell'esistenza o nell'importo; il bilancio li richiede per il principio di prudenza. Per l'art. 107, comma 4, TUIR non sono deducibili accantonamenti diversi da quelli espressamente previsti dalla legge: la deduzione è tipica e nominativa. Sono ammessi la svalutazione dei crediti (0,50 per cento annuo, fino al 5 per cento dei crediti), il TFR e la previdenza del personale nei limiti delle quote maturate, la manutenzione ciclica di navi e aeromobili. Se un fondo è stato dedotto, il costo sostenuto non si deduce una seconda volta; i fondi tassati non incidono sulla deduzione successiva del costo.",
+      "pagine": [
+        165,
+        166
+      ]
+    },
+    {
+      "id": "patent-box",
+      "nome": "Patent box",
+      "tipo": "istituto",
+      "alias": [
+        "patent box",
+        "cassetta dei brevetti",
+        "regime opzionale per beni immateriali"
+      ],
+      "breve": "Regime facoltativo che maggiora del 110 per cento i costi di ricerca e sviluppo su beni immateriali agevolati.",
+      "definizione": "Il patent box è un regime facoltativo riservato ai titolari di reddito d'impresa, destinato a incentivare la ricerca e lo sviluppo e a mantenere in Italia i beni immateriali, evitandone la ricollocazione all'estero. Dal 2021 consiste in una maggiorazione fiscale dei costi agevolabili e non più in una tassazione ridotta del reddito dei beni: il d.l. n. 146/2021 l'ha introdotto e la l. n. 234/2021 ha portato la maggiorazione al 110 per cento, escludendo i marchi. Sono agevolabili le spese per il personale, i beni strumentali, la consulenza, i materiali e la protezione dei diritti sui beni immateriali, come software protetto, brevetti, disegni e modelli. L'opzione ha durata quinquennale.",
+      "pagine": [
+        165,
+        165
+      ]
+    },
+    {
+      "id": "principi-contabili-internazionali",
+      "nome": "Principi contabili internazionali (IAS/IFRS)",
+      "tipo": "fonte",
+      "alias": [
+        "IAS",
+        "IFRS",
+        "IAS/IFRS",
+        "principi IAS"
+      ],
+      "breve": "Standard contabili internazionali recepiti dall'Unione, obbligatori per quotate, banche e assicurazioni; sostanza sulla forma e fair value.",
+      "definizione": "I principi contabili internazionali (IAS/IFRS) sono standard di redazione del bilancio recepiti dal diritto dell'Unione europea (reg. (CE) n. 1606/2002) e obbligatori per le società quotate, quelle con strumenti finanziari diffusi tra il pubblico, le banche, gli intermediari finanziari e le imprese di assicurazione. Si basano sulla prevalenza della sostanza sulla forma e valutano molte attività e passività al fair value, il valore equo di solito pari al valore di mercato. Producono effetti fiscali tramite la derivazione rafforzata: per chi li applica contano, anche in deroga al TUIR, i criteri di qualificazione, imputazione temporale e classificazione che essi dettano (art. 83, comma 1, TUIR).",
+      "pagine": [
+        166,
+        166
+      ]
+    },
+    {
+      "id": "spese-pluriennali",
+      "nome": "Spese relative a più esercizi",
+      "tipo": "concetto",
+      "alias": [
+        "spese pluriennali",
+        "costi pluriennali"
+      ],
+      "breve": "Spese che producono utilità in più esercizi, deducibili nella quota imputabile a ciascun esercizio secondo la competenza.",
+      "definizione": "Le spese relative a più esercizi sono i costi la cui utilità si estende oltre l'anno in cui sono sostenuti, come le spese di impianto o di sviluppo. Per l'art. 108, comma 1, TUIR sono deducibili nel limite della quota imputabile a ciascun esercizio, in applicazione del principio di competenza. Le spese delle imprese di nuova costituzione, comprese quelle di impianto, si deducono a partire dall'esercizio in cui si conseguono i primi ricavi (art. 108, comma 4, TUIR). La norma speciale sulle spese di studio e ricerca, deducibili subito o in cinque quote, non compare più nel testo vigente dell'articolo. Per chi applica gli IAS si capitalizzano solo le spese di sviluppo.",
+      "pagine": [
+        165,
+        165
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "principio-di-previa-imputazione",
+      "a": "componenti-negativi",
+      "tipo": "influenza",
+      "etichetta": "condiziona la deduzione dei"
+    },
+    {
+      "da": "principio-di-previa-imputazione",
+      "a": "principio-di-derivazione",
+      "tipo": "parte-di",
+      "etichetta": "è un corollario del"
+    },
+    {
+      "da": "principio-di-competenza",
+      "a": "componenti-negativi",
+      "tipo": "influenza",
+      "etichetta": "fissa l'esercizio dei"
+    },
+    {
+      "da": "principio-di-competenza",
+      "a": "principio-di-cassa",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "principio-di-inerenza",
+      "a": "componenti-negativi",
+      "tipo": "influenza",
+      "etichetta": "limita la deduzione dei"
+    },
+    {
+      "da": "principio-di-inerenza",
+      "a": "interessi-passivi",
+      "tipo": "contrasta",
+      "etichetta": "non si applica agli"
+    },
+    {
+      "da": "costi-da-reato",
+      "a": "componenti-negativi",
+      "tipo": "influenza",
+      "etichetta": "esclude dalla deduzione certi"
+    },
+    {
+      "da": "costi-da-reato",
+      "a": "principio-di-inerenza",
+      "tipo": "contrasta",
+      "etichetta": "opera a prescindere dall'"
+    },
+    {
+      "da": "strumenti-finanziari-similari",
+      "a": "dividendi-delle-societa",
+      "tipo": "collegato",
+      "etichetta": "è tassato come i"
+    },
+    {
+      "da": "strumenti-finanziari-similari",
+      "a": "componenti-negativi",
+      "tipo": "influenza",
+      "etichetta": "rende indeducibile parte dei"
+    },
+    {
+      "da": "costo-del-lavoro-deducibile",
+      "a": "componenti-negativi",
+      "tipo": "esempio-di",
+      "etichetta": "è una categoria dei"
+    },
+    {
+      "da": "fringe-benefit",
+      "a": "costo-del-lavoro-deducibile",
+      "tipo": "parte-di",
+      "etichetta": "è una componente del"
+    },
+    {
+      "da": "interessi-passivi",
+      "a": "componenti-negativi",
+      "tipo": "esempio-di",
+      "etichetta": "è una categoria dei"
+    },
+    {
+      "da": "interessi-passivi",
+      "a": "consolidato-nazionale",
+      "tipo": "influenza",
+      "etichetta": "si compensano nel"
+    },
+    {
+      "da": "minusvalenze-patrimoniali",
+      "a": "plusvalenze-patrimoniali",
+      "tipo": "contrasta",
+      "etichetta": "sono speculari alle"
+    },
+    {
+      "da": "minusvalenze-patrimoniali",
+      "a": "participation-exemption",
+      "tipo": "contrasta",
+      "etichetta": "sono escluse se vale la"
+    },
+    {
+      "da": "minusvalenze-patrimoniali",
+      "a": "componenti-negativi",
+      "tipo": "esempio-di",
+      "etichetta": "sono una categoria dei"
+    },
+    {
+      "da": "perdite-su-crediti",
+      "a": "accantonamenti-fiscali",
+      "tipo": "influenza",
+      "etichetta": "si coordinano con gli"
+    },
+    {
+      "da": "procedure-concorsuali-e-imposte",
+      "a": "perdite-su-crediti",
+      "tipo": "causa",
+      "etichetta": "rendono deducibili le"
+    },
+    {
+      "da": "sopravvenienze-passive",
+      "a": "sopravvenienze-attive",
+      "tipo": "contrasta",
+      "etichetta": "sono speculari alle"
+    },
+    {
+      "da": "sopravvenienze-passive",
+      "a": "componenti-negativi",
+      "tipo": "esempio-di",
+      "etichetta": "sono una categoria dei"
+    },
+    {
+      "da": "ammortamento-fiscale",
+      "a": "componenti-negativi",
+      "tipo": "esempio-di",
+      "etichetta": "è una categoria dei"
+    },
+    {
+      "da": "ammortamento-fiscale",
+      "a": "accantonamenti-fiscali",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dagli"
+    },
+    {
+      "da": "ammortamento-fiscale",
+      "a": "spese-pluriennali",
+      "tipo": "influenza",
+      "etichetta": "ripartisce le"
+    },
+    {
+      "da": "accantonamenti-fiscali",
+      "a": "componenti-negativi",
+      "tipo": "esempio-di",
+      "etichetta": "sono una categoria tipica dei"
+    },
+    {
+      "da": "patent-box",
+      "a": "ires",
+      "tipo": "influenza",
+      "etichetta": "riduce la base imponibile dell'"
+    },
+    {
+      "da": "patent-box",
+      "a": "ammortamento-fiscale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "principi-contabili-internazionali",
+      "a": "derivazione-rafforzata",
+      "tipo": "causa",
+      "etichetta": "è il presupposto della"
+    },
+    {
+      "da": "principi-contabili-internazionali",
+      "a": "principio-di-derivazione",
+      "tipo": "influenza",
+      "etichetta": "rafforza il"
+    },
+    {
+      "da": "derivazione-rafforzata",
+      "a": "principio-di-previa-imputazione",
+      "tipo": "contrasta",
+      "etichetta": "esclude la"
+    },
+    {
+      "da": "spese-pluriennali",
+      "a": "principio-di-competenza",
+      "tipo": "influenza",
+      "etichetta": "attuano la"
+    },
+    {
+      "da": "spese-di-rappresentanza",
+      "a": "spese-pluriennali",
+      "tipo": "contrasta",
+      "etichetta": "si distinguono dalle"
+    },
+    {
+      "da": "spese-di-rappresentanza",
+      "a": "principio-di-inerenza",
+      "tipo": "influenza",
+      "etichetta": "si deducono se rispettano l'"
+    },
+    {
+      "da": "spese-di-rappresentanza",
+      "a": "interpello",
+      "tipo": "collegato",
+      "etichetta": "si qualificano con l'"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-principi-contabili-internazionali",
+      "anno": 2002,
+      "data": "19 luglio 2002",
+      "titolo": "Regolamento europeo sui principi contabili internazionali",
+      "descrizione": "Il regolamento (CE) n. 1606/2002 impone alle società quotate europee di redigere il bilancio consolidato secondo gli IAS/IFRS e consente agli Stati di estendere l'obbligo ad altre imprese: da qui deriva la derivazione rafforzata italiana, per cui il reddito segue i criteri contabili di qualificazione e imputazione.",
+      "tipo": "legge",
+      "pagine": [
+        158,
+        166
+      ],
+      "concetti": [
+        "principi-contabili-internazionali",
+        "derivazione-rafforzata"
+      ]
+    },
+    {
+      "id": "ev-ammortamento-fiscale",
+      "anno": 1988,
+      "data": "31 dicembre 1988",
+      "titolo": "Decreto sui coefficienti di ammortamento",
+      "descrizione": "Il decreto del Ministro delle finanze del 31 dicembre 1988 fissa per categorie di beni omogenee e per settori produttivi i coefficienti massimi di ammortamento deducibili: ancora oggi l'art. 102 TUIR rinvia a questo decreto per stabilire quanto del costo di un bene materiale può essere dedotto ogni anno.",
+      "tipo": "legge",
+      "pagine": [
+        158,
+        166
+      ],
+      "concetti": [
+        "ammortamento-fiscale"
+      ]
+    },
+    {
+      "id": "ev-spese-di-rappresentanza",
+      "anno": 2008,
+      "data": "19 novembre 2008",
+      "titolo": "Decreto sulle spese di rappresentanza",
+      "descrizione": "Il decreto del Ministro dell'economia del 19 novembre 2008 stabilisce i requisiti di inerenza e congruità che le spese di rappresentanza devono rispettare per essere deducibili e distingue tali spese dalla pubblicità: da allora la deduzione dipende dalla natura della spesa oltre che dalle soglie percentuali sui ricavi.",
+      "tipo": "legge",
+      "pagine": [
+        158,
+        166
+      ],
+      "concetti": [
+        "spese-di-rappresentanza",
+        "principio-di-inerenza"
+      ]
+    },
+    {
+      "id": "ev-costi-da-reato",
+      "anno": 2012,
+      "data": "2 marzo 2012",
+      "titolo": "Nuova disciplina dei costi da reato",
+      "descrizione": "Il decreto-legge n. 16/2012 sostituisce la norma sui costi da reato e limita l'indeducibilità ai costi di beni e servizi direttamente usati per commettere un delitto non colposo per cui è stata esercitata l'azione penale, escludendo le contravvenzioni e i delitti colposi dal divieto.",
+      "tipo": "legge",
+      "pagine": [
+        158,
+        166
+      ],
+      "concetti": [
+        "costi-da-reato",
+        "principio-di-inerenza"
+      ]
+    },
+    {
+      "id": "ev-interessi-passivi",
+      "anno": 2018,
+      "data": "29 novembre 2018",
+      "titolo": "Decreto sulla limitazione degli interessi passivi",
+      "descrizione": "Il d.lgs. n. 142/2018, che attua la direttiva europea antielusione, riscrive l'art. 96 TUIR: gli interessi passivi sono deducibili fino agli interessi attivi e, per l'eccedenza, entro il 30 per cento del risultato operativo lordo, con riporto delle eccedenze e del ROL non usato.",
+      "tipo": "legge",
+      "pagine": [
+        158,
+        166
+      ],
+      "concetti": [
+        "interessi-passivi"
+      ]
+    },
+    {
+      "id": "ev-patent-box",
+      "anno": 2021,
+      "data": "21 ottobre 2021",
+      "titolo": "Nuovo patent box",
+      "descrizione": "Il decreto-legge n. 146/2021 sostituisce il vecchio patent box, basato sulla tassazione agevolata del reddito derivante dai beni immateriali, con una maggiorazione fiscale dei costi di ricerca e sviluppo sostenuti dall'impresa: il vantaggio si ottiene sui costi e non più sui redditi.",
+      "tipo": "legge",
+      "pagine": [
+        158,
+        166
+      ],
+      "concetti": [
+        "patent-box"
+      ]
+    },
+    {
+      "id": "ev-patent-box-maggiorazione",
+      "anno": 2021,
+      "data": "30 dicembre 2021",
+      "titolo": "Maggiorazione del patent box al 110 per cento",
+      "descrizione": "La legge n. 234/2021 porta al 110 per cento la maggiorazione dei costi agevolabili del patent box, che nel decreto-legge n. 146/2021 era più bassa, ed esclude i marchi d'impresa dai beni agevolabili: l'agevolazione è così concentrata su software, brevetti, disegni e modelli.",
+      "tipo": "legge",
+      "pagine": [
+        158,
+        166
+      ],
+      "concetti": [
+        "patent-box"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u26-q001",
+      "lezione": "u26-l1",
+      "livello": "base",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "componenti-negativi",
+        "principio-di-previa-imputazione",
+        "principio-di-competenza",
+        "principio-di-inerenza"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nella determinazione del reddito d'impresa ai fini IRES, quali condizioni generali deve rispettare un costo non previsto espressamente dalla legge per essere deducibile?",
+      "risposta": "Anche un costo che il TUIR non nomina è deducibile se rispetta tre regole generali: deve risultare dal conto economico dell'esercizio, cioè essere stato contabilizzato; deve appartenere all'esercizio di competenza; deve essere inerente all'attività d'impresa. A queste si aggiunge il divieto di dedurre i costi di beni e servizi usati per commettere un delitto non colposo, che opera come limite esterno."
+    },
+    {
+      "id": "u26-q002",
+      "lezione": "u26-l1",
+      "livello": "medio",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "principio-di-previa-imputazione",
+        "principio-di-derivazione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES, che cosa prevede la regola della previa imputazione al conto economico e perché è un corollario del principio di derivazione?",
+      "risposta": "Per l'art. 109, comma 4, TUIR le spese e gli altri componenti negativi non sono deducibili se non risultano imputati al conto economico dell'esercizio di competenza. Il reddito imponibile si ottiene correggendo l'utile o la perdita di bilancio: un costo non contabilizzato non entra nel punto di partenza e perciò non può essere dedotto, anche se la spesa è reale. Vale anche per i costi stimati: la parte che supera il limite fiscale si riprende a tassazione."
+    },
+    {
+      "id": "u26-q003",
+      "lezione": "u26-l1",
+      "livello": "avanzato",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "principio-di-previa-imputazione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES, quali sono le tre deroghe alla previa imputazione a conto economico e che cosa ne ricava la terza sui costi generali e specifici?",
+      "risposta": "Si deducono anche senza iscrizione a conto economico i componenti già imputati in un esercizio precedente la cui deduzione era stata rinviata dalla legge, quelli che la legge dichiara deducibili pur non imputabili a conto economico, e le spese specificamente afferenti a ricavi tassati che risultano da elementi certi e precisi. Quest'ultima mostra che il divieto è assoluto solo per i costi generali, mentre i costi specifici si deducono con prova piena."
+    },
+    {
+      "id": "u26-q004",
+      "lezione": "u26-l1",
+      "livello": "medio",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "principio-di-competenza",
+        "certezza-e-oggettiva-determinabilita"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa, in quale esercizio concorre alla formazione del reddito un componente di cui nell'anno di competenza non è ancora certa l'esistenza o determinabile l'importo?",
+      "risposta": "Per il principio di competenza (art. 109, comma 1, TUIR) ricavi e costi appartengono all'esercizio in cui si verifica il fatto giuridico. Se però in quell'anno non è ancora certa l'esistenza del componente o non è determinabile in modo obiettivo il suo ammontare, esso concorre al reddito nell'esercizio in cui queste condizioni si realizzano: certezza e oggettiva determinabilità temperano la competenza, per evitare stime discrezionali."
+    },
+    {
+      "id": "u26-q005",
+      "lezione": "u26-l1",
+      "livello": "base",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "principio-di-inerenza"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa, che cosa significa che un costo è inerente e quali spese ne restano escluse per la mancanza di un nesso con l'attività?",
+      "risposta": "Un costo è inerente se è legato da un nesso funzionale alla vita dell'impresa, cioè se si riferisce a un'attività potenzialmente idonea a produrre reddito, senza che serva un ricavo immediato. Sono escluse le spese personali dell'imprenditore e dei familiari, quelle di una società estranee all'attività sociale e le sanzioni, anche quando derivano da attività redditizia. Il giudizio è qualitativo, ma una spesa antieconomica è indeducibile per l'eccedenza."
+    },
+    {
+      "id": "u26-q006",
+      "lezione": "u26-l1",
+      "livello": "medio",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "principio-di-inerenza"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel reddito d'impresa IRES, come si deducono le spese generali che servono sia ad attività imponibili sia ad attività esenti?",
+      "opzioni": [
+        "Per intero, perché sono sempre costi generali dell'impresa",
+        "In proporzione ai ricavi imponibili sul totale dei ricavi",
+        "Non si deducono, perché riguardano anche attività esenti",
+        "Soltanto nell'esercizio in cui sono pagate, per cassa"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'art. 109, comma 5, TUIR ripartisce le spese miste in base al rapporto tra i ricavi che concorrono al reddito, o che ne sono esclusi, e il totale dei ricavi e proventi. La deduzione integrale varrebbe solo per spese riferite ad attività imponibili; l'indeducibilità totale solo per quelle riferite solo ad attività esenti; il criterio di cassa riguarda le imposte, non le spese generali."
+    },
+    {
+      "id": "u26-q007",
+      "lezione": "u26-l1",
+      "livello": "base",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "principio-di-competenza"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel reddito d'impresa, a quale momento si considera sostenuta la spesa di acquisto di un bene immobile ai fini della competenza?",
+      "opzioni": [
+        "Alla stipula dell'atto o all'effetto traslativo",
+        "Alla data in cui il corrispettivo è pagato al venditore",
+        "Alla data della consegna o della spedizione del bene",
+        "All'ultimazione della prestazione di servizi collegata"
+      ],
+      "corretta": 0,
+      "spiegazione": "Per gli immobili e le aziende l'art. 109, comma 2, TUIR guarda alla stipula dell'atto o, se diversa e successiva, alla data dell'effetto traslativo o costitutivo di un diritto reale. Il pagamento è irrilevante per la competenza; consegna e spedizione valgono per i beni mobili; l'ultimazione per i servizi."
+    },
+    {
+      "id": "u26-q008",
+      "lezione": "u26-l1",
+      "livello": "avanzato",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "strumenti-finanziari-similari"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel reddito d'impresa IRES, quale tra le seguenti remunerazioni di titoli emessi da una società resta deducibile per l'emittente?",
+      "opzioni": [
+        "Un interesse a tasso prestabilito, senza legame con i risultati",
+        "Una quota fissa degli utili dell'esercizio dell'emittente",
+        "Una partecipazione ai risultati dell'affare finanziato",
+        "Un compenso variabile con il risultato economico del gruppo"
+      ],
+      "corretta": 0,
+      "spiegazione": "L'art. 109, comma 9, lettera a), TUIR esclude la deduzione della sola parte che partecipa ai risultati economici dell'emittente, di società del gruppo o dell'affare finanziato; un titolo con rendimento prestabilito non fa partecipare agli utili e il compenso resta deducibile, mentre le altre ipotesi sono assimilate alla distribuzione di dividendi."
+    },
+    {
+      "id": "u26-q009",
+      "lezione": "u26-l1",
+      "livello": "medio",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "principio-di-previa-imputazione"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel reddito d'impresa IRES, un costo specifico di produzione di ricavi tassati, non contabilizzato in bilancio, è deducibile se l'impresa dimostra la sua esistenza con elementi certi e precisi.",
+      "vero": true,
+      "spiegazione": "È vero: l'art. 109, comma 4, TUIR ammette tra le deroghe alla previa imputazione le spese e gli oneri specificamente afferenti a ricavi o proventi che concorrono al reddito pur non risultando a conto economico, se emergono da elementi certi e precisi. L'indeducibilità assoluta resta solo per i costi generali, non riferibili a un ricavo determinato."
+    },
+    {
+      "id": "u26-q010",
+      "lezione": "u26-l1",
+      "livello": "medio",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "costi-da-reato"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel reddito d'impresa IRES, sono indeducibili i costi di beni e servizi usati per commettere qualunque reato, compresi i delitti colposi e le contravvenzioni, dal momento in cui è commesso il fatto.",
+      "vero": false,
+      "spiegazione": "È falso: il divieto riguarda i costi direttamente utilizzati per compiere un delitto non colposo per il quale il pubblico ministero ha esercitato l'azione penale. Restano fuori i delitti colposi e le contravvenzioni, che seguono le regole ordinarie di inerenza, e il divieto non scatta dal solo fatto ma dall'esercizio dell'azione penale."
+    },
+    {
+      "id": "u26-q011",
+      "lezione": "u26-l1",
+      "livello": "medio",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "principio-di-inerenza"
+      ],
+      "tipo": "completa",
+      "testo": "Per l'art. 109, comma 5, TUIR, le spese e gli altri componenti negativi, diversi dagli interessi passivi, sono deducibili se e nella misura in cui si riferiscono ad attività o beni da cui derivano ricavi o proventi imponibili o {{esclusi}} dal reddito.",
+      "spiegazione": "La legge ammette la deduzione dei costi di attività i cui proventi sono esclusi dal reddito, come in larga parte i dividendi, mentre nega quella dei costi riferiti ad attività esenti, come le plusvalenze in participation exemption; gli interessi passivi seguono una disciplina propria."
+    },
+    {
+      "id": "u26-q012",
+      "lezione": "u26-l1",
+      "livello": "medio",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "principio-di-inerenza",
+        "principio-di-competenza"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli dei limiti generali alla deduzione dei costi nel reddito d'impresa: previa imputazione, competenza e inerenza, con le principali deroghe e limitazioni.",
+      "traccia": "Un costo non previsto dalla legge è deducibile se rispetta tre regole.\n\nLa **previa imputazione** impone che il costo risulti dal conto economico dell'esercizio di competenza (art. 109, comma 4, TUIR), come conseguenza della derivazione del reddito dal bilancio. Le stime eccedenti il limite fiscale si riprendono a tassazione. Tre deroghe consentono la deduzione senza iscrizione: rinvio di deduzione, deducibilità per legge e costi specifici di ricavi tassati provati con elementi certi e precisi.\n\nLa **competenza** colloca il costo nell'esercizio del fatto giuridico: consegna o spedizione per i beni mobili, stipula per gli immobili, ultimazione per i servizi, maturazione per i corrispettivi periodici; se manca certezza o determinabilità, si rinvia.\n\nL'**inerenza** è il nesso funzionale con l'attività; escludono la deduzione spese personali, sanzioni e costi sproporzionati. I costi di attività esenti sono indeducibili e le spese miste si ripartiscono in proporzione ai ricavi. Per esempio, il costo di consulenza riferito a una plusvalenza esente è indeducibile. Alcune spese hanno un'inerenza attenuata e forfettaria: alberghi e ristoranti si deducono al 75 per cento.",
+      "punti": [
+        {
+          "testo": "La previa imputazione richiede che il costo risulti dal conto economico",
+          "chiavi": [
+            "imputazione",
+            "conto economico",
+            "109"
+          ]
+        },
+        {
+          "testo": "Le deroghe consentono di dedurre senza iscrizione i costi specifici provati con elementi certi e precisi",
+          "chiavi": [
+            "deroghe",
+            "certi e precisi"
+          ]
+        },
+        {
+          "testo": "La competenza colloca il costo nell'esercizio del fatto giuridico",
+          "chiavi": [
+            "competenza",
+            "consegna",
+            "stipula"
+          ]
+        },
+        {
+          "testo": "L'inerenza è un nesso funzionale con l'attività e esclude spese personali e sanzioni",
+          "chiavi": [
+            "inerenza",
+            "nesso",
+            "sanzion"
+          ]
+        },
+        {
+          "testo": "Le spese miste si deducono in proporzione ai ricavi imponibili o esclusi",
+          "chiavi": [
+            "proporzione",
+            "ricavi",
+            "75"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u26-q013",
+      "lezione": "u26-l1",
+      "livello": "avanzato",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "costi-da-reato",
+        "principio-di-inerenza"
+      ],
+      "tipo": "aperta",
+      "domanda": "Illustri l'inerenza nel reddito d'impresa: nozione, spese escluse e limiti, in particolare i costi da reato e le operazioni soggettivamente inesistenti.",
+      "traccia": "L'**inerenza** è un nesso funzionale tra la spesa e l'attività: non serve un ricavo immediato, basta che la spesa sia riferibile a un'attività potenzialmente produttiva di reddito. Il giudizio è qualitativo, ma una spesa sproporzionata o antieconomica è indeducibile per l'eccedenza.\n\nSono escluse le spese personali dell'imprenditore e dei familiari, quelle di una società estranee all'oggetto sociale e le sanzioni, anche quando derivano da un'attività che ha prodotto reddito. Non conta la forma giuridica del negozio: anche un atto gratuito può essere inerente se serve all'impresa. Nei gruppi il costo sopportato nell'interesse di più società si ripartisce tra quelle che ne traggono vantaggio.\n\nI **costi da reato** sono invece indeducibili per scelta del legislatore: riguardano beni e servizi direttamente impiegati per compiere un delitto non colposo per cui il pubblico ministero ha esercitato l'azione penale. Il costo di un'operazione soggettivamente inesistente non è indeducibile solo per questo, se rispetta effettività, inerenza, competenza, certezza e determinabilità.",
+      "punti": [
+        {
+          "testo": "L'inerenza è un nesso funzionale con l'attività e non richiede un ricavo immediato",
+          "chiavi": [
+            "nesso",
+            "funzionale"
+          ]
+        },
+        {
+          "testo": "Sono escluse spese personali e sanzioni e i costi antieconomici lo sono per l'eccedenza",
+          "chiavi": [
+            "personal",
+            "sanzion",
+            "antieconomic"
+          ]
+        },
+        {
+          "testo": "La forma del negozio non conta e un atto gratuito può essere inerente",
+          "chiavi": [
+            "forma",
+            "gratuito"
+          ]
+        },
+        {
+          "testo": "I costi da reato riguardano delitti non colposi con azione penale esercitata",
+          "chiavi": [
+            "delitt",
+            "azione penale"
+          ]
+        },
+        {
+          "testo": "Le operazioni soggettivamente inesistenti restano deducibili se rispettano i requisiti ordinari",
+          "chiavi": [
+            "soggettivamente",
+            "effettivit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u26-q014",
+      "lezione": "u26-l1",
+      "livello": "medio",
+      "pagine": [
+        158,
+        160
+      ],
+      "concetti": [
+        "principio-di-competenza",
+        "principio-di-inerenza"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nel reddito d'impresa IRES, abbina ogni tipo di spesa o contratto al criterio che ne determina la deducibilità o l'esercizio di competenza.",
+      "coppie": [
+        [
+          "Cessione di bene mobile",
+          "consegna o spedizione"
+        ],
+        [
+          "Cessione di immobile",
+          "stipula dell'atto"
+        ],
+        [
+          "Prestazione di servizi",
+          "ultimazione della prestazione"
+        ],
+        [
+          "Contratto con corrispettivi periodici",
+          "maturazione di ciascun corrispettivo"
+        ],
+        [
+          "Alberghi e ristoranti",
+          "deducibili al 75 per cento"
+        ]
+      ]
+    },
+    {
+      "id": "u26-q015",
+      "lezione": "u26-l2",
+      "livello": "base",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "costo-del-lavoro-deducibile",
+        "fringe-benefit"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES, come si deducono le spese per il personale dipendente e come si trattano i fringe benefit rispetto al reddito del lavoratore?",
+      "risposta": "Le spese per prestazioni di lavoro dipendente sono deducibili per intero, anche se hanno forma di liberalità in denaro o in natura (art. 95, comma 1, TUIR), salvo le spese per opere e servizi di utilità sociale dell'art. 100 TUIR. I fringe benefit si deducono nella stessa misura in cui costituiscono reddito per il dipendente, mentre altri hanno limiti propri, come i canoni dei fabbricati dati in uso."
+    },
+    {
+      "id": "u26-q016",
+      "lezione": "u26-l2",
+      "livello": "medio",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "costo-del-lavoro-deducibile"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES, quando si deducono i compensi degli amministratori di società e come si trattano quelli corrisposti sotto forma di partecipazione agli utili?",
+      "risposta": "I compensi degli amministratori sono deducibili nell'esercizio in cui sono corrisposti (art. 95, comma 5, TUIR), per non dedurre somme non percepite, e di regola devono essere stati deliberati in anticipo dall'assemblea. Quelli erogati come partecipazione agli utili si deducono anche senza imputazione a conto economico, perché la quota si calcola solo dopo aver determinato l'utile dell'esercizio: è una deroga alla previa imputazione."
+    },
+    {
+      "id": "u26-q017",
+      "lezione": "u26-l2",
+      "livello": "base",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "interessi-passivi"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES, come funziona il limite di deducibilità degli interessi passivi dell'art. 96 TUIR rispetto agli interessi attivi e al risultato operativo lordo?",
+      "risposta": "Gli interessi passivi sono deducibili fino all'importo degli interessi attivi del periodo e di quelli riportati. L'eccedenza è deducibile entro il 30 per cento del risultato operativo lordo della gestione caratteristica, prima quello del periodo e poi quello riportato dal più remoto. La parte indeducibile si riporta senza limiti di tempo e il ROL non usato si riporta per cinque periodi."
+    },
+    {
+      "id": "u26-q018",
+      "lezione": "u26-l2",
+      "livello": "avanzato",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "interessi-passivi",
+        "consolidato-nazionale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES di un gruppo in consolidato nazionale, in che modo l'eccedenza di interessi passivi di una società può essere compensata con quella di altre società?",
+      "risposta": "L'eccedenza di interessi passivi indeducibile di una società può ridurre il reddito complessivo del gruppo se altre società consolidate hanno ROL non utilizzato o eccedenze di interessi attivi, esclusi i periodi anteriori all'ingresso nel consolidato (art. 96, comma 14, TUIR). Così le holding industriali, con ROL nullo o negativo, usano il ROL delle altre società."
+    },
+    {
+      "id": "u26-q019",
+      "lezione": "u26-l2",
+      "livello": "medio",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "perdite-su-crediti"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES, quando risultano elementi certi e precisi per dedurre una perdita su crediti e quali sono le soglie di modesta entità?",
+      "risposta": "Gli elementi si presumono sussistenti quando il credito è di modesta entità e sono passati sei mesi dalla scadenza: fino a 5.000 euro per le imprese di maggiore dimensione e 2.500 euro per le altre nel testo vigente a dicembre 2026. Valgono anche per il credito prescritto e per la cancellazione dal bilancio secondo i principi contabili; il debitore in procedura concorsuale rende la perdita deducibile in ogni caso."
+    },
+    {
+      "id": "u26-q020",
+      "lezione": "u26-l2",
+      "livello": "medio",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "minusvalenze-patrimoniali",
+        "participation-exemption"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel reddito d'impresa IRES, quale regime si applica alla minusvalenza realizzata con la cessione di una partecipazione che soddisfa i requisiti della participation exemption?",
+      "opzioni": [
+        "È deducibile per intero, nell'esercizio della cessione",
+        "È deducibile al netto dei dividendi percepiti nei trentasei mesi",
+        "È deducibile solo nei cinque esercizi successivi alla cessione",
+        "È indeducibile, come la plusvalenza esente"
+      ],
+      "corretta": 3,
+      "spiegazione": "Le minusvalenze su partecipazioni in participation exemption sono indeducibili, in simmetria con l'esenzione delle plusvalenze (art. 101, comma 1, TUIR). La deduzione ridotta dei dividendi dei trentasei mesi vale per le partecipazioni prive dei requisiti, non per queste; non esiste un differimento quinquennale."
+    },
+    {
+      "id": "u26-q021",
+      "lezione": "u26-l2",
+      "livello": "base",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "sopravvenienze-passive"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel reddito d'impresa IRES, quale tra i seguenti fatti genera una sopravvenienza passiva?",
+      "opzioni": [
+        "La cessione di un macchinario a un prezzo inferiore al suo costo fiscale",
+        "Spese a fronte di ricavi già tassati in anni passati",
+        "La perdita fisica di un bene strumentale per furto o distruzione",
+        "Il pagamento di un debito scaduto da più anni, già iscritto in bilancio"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'art. 101, comma 4, TUIR considera sopravvenienze passive anche il sostenimento di spese, perdite od oneri a fronte di ricavi che hanno concorso al reddito in esercizi precedenti. La cessione sotto costo è minusvalenza; la perdita fisica del bene è perdita di beni; il pagamento di un debito già iscritto non incide sul reddito."
+    },
+    {
+      "id": "u26-q022",
+      "lezione": "u26-l2",
+      "livello": "avanzato",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "perdite-su-crediti"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel reddito d'impresa IRES, quando la cessione di un credito a un prezzo inferiore al valore fiscale dà luogo a una perdita deducibile?",
+      "opzioni": [
+        "Sempre, perché il creditore ha subito un danno economico effettivo",
+        "Mai, perché la cessione non prova l'inesigibilità del credito",
+        "Solo se il cessionario è una banca o un intermediario finanziario",
+        "Se è pro soluto o se il prezzo è congruo"
+      ],
+      "corretta": 3,
+      "spiegazione": "La perdita da cessione rileva se la cessione è pro soluto, senza garanzia di solvenza del debitore, oppure se si dimostra la congruità del prezzo; la sola differenza di valore non basta, né è richiesto un cessionario qualificato. Con la cessione pro solvendo il creditore resta esposto e la perdita non è definitiva."
+    },
+    {
+      "id": "u26-q023",
+      "lezione": "u26-l2",
+      "livello": "medio",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "interessi-passivi"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel reddito d'impresa IRES, gli interessi passivi sono deducibili solo se inerenti all'attività, come tutti gli altri componenti negativi.",
+      "vero": false,
+      "spiegazione": "È falso: gli interessi passivi sono sottratti alla regola dell'inerenza e hanno una disciplina propria, l'art. 96 TUIR, che li limita in funzione degli interessi attivi e del 30 per cento del ROL per contrastare la sottocapitalizzazione. L'art. 109, comma 5, TUIR esclude espressamente gli interessi dalla regola sulle spese riferite ad attività produttive."
+    },
+    {
+      "id": "u26-q024",
+      "lezione": "u26-l2",
+      "livello": "medio",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "costo-del-lavoro-deducibile"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel reddito d'impresa IRES, i contributi dovuti ad associazioni sindacali e di categoria sono deducibili nell'esercizio in cui sono corrisposti, se dovuti in base a formale deliberazione dell'associazione.",
+      "vero": true,
+      "spiegazione": "È vero: l'art. 99, comma 3, TUIR ammette la deduzione per cassa dei contributi a sindacati e associazioni di categoria, purché siano effettivamente dovuti in forza di una delibera formale dell'associazione e siano corrisposti nell'esercizio."
+    },
+    {
+      "id": "u26-q025",
+      "lezione": "u26-l2",
+      "livello": "base",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "minusvalenze-patrimoniali"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel reddito d'impresa IRES, la minusvalenza patrimoniale è deducibile già quando il bene viene svalutato in bilancio, anche se non è ancora stato ceduto.",
+      "vero": false,
+      "spiegazione": "È falso: la minusvalenza si deduce solo quando è realizzata, cioè con la cessione a titolo oneroso o con un risarcimento (art. 101, comma 1, TUIR). La svalutazione contabile del bene non basta, perché il minor valore non è ancora definitivo e il costo fiscale resta quello d'acquisto al netto degli ammortamenti."
+    },
+    {
+      "id": "u26-q026",
+      "lezione": "u26-l2",
+      "livello": "medio",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "interessi-passivi"
+      ],
+      "tipo": "completa",
+      "testo": "Per l'art. 96 TUIR, l'eccedenza degli interessi passivi sugli interessi attivi è deducibile entro il 30 per cento del {{risultato operativo lordo}} della gestione caratteristica.",
+      "spiegazione": "L'indicatore combina valore e costi della produzione, esclusi ammortamenti e canoni di leasing di beni strumentali; la quota non utilizzata di questo limite si riporta per cinque periodi d'imposta e gli interessi indeducibili senza limiti di tempo."
+    },
+    {
+      "id": "u26-q027",
+      "lezione": "u26-l2",
+      "livello": "medio",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "interessi-passivi",
+        "consolidato-nazionale"
+      ],
+      "tipo": "aperta",
+      "domanda": "Illustri la disciplina IRES della deducibilità degli interessi passivi: ratio del limite, meccanismo di compensazione e riporti, ruolo del consolidato nazionale.",
+      "traccia": "La ratio dell'**art. 96 TUIR** è contrastare la sottocapitalizzazione: il capitale di debito produce interessi deducibili, quello di rischio dividendi non deducibili, e la differenza spingeva all'indebitamento.\n\nGli interessi passivi sono deducibili fino all'importo degli **interessi attivi** del periodo e di quelli riportati. L'eccedenza è deducibile entro il **30 per cento del ROL**, cioè del risultato operativo lordo della gestione caratteristica (valore e costi della produzione, esclusi ammortamenti e canoni di leasing), usando prima quello del periodo e poi quello riportato dal più remoto.\n\nGli interessi indeducibili si portano avanti senza limiti di tempo; il ROL non usato si riporta per cinque periodi. Il limite non si applica ai prestiti per progetti infrastrutturali pubblici a lungo termine, né a intermediari finanziari e assicurazioni.\n\nNel **consolidato nazionale** l'eccedenza di una società riduce il reddito di gruppo se altre società hanno ROL o interessi attivi non usati, a vantaggio delle holding con ROL nullo.",
+      "punti": [
+        {
+          "testo": "Il limite contrasta la sottocapitalizzazione e l'asimmetria tra interessi e dividendi",
+          "chiavi": [
+            "sottocapitalizzazione",
+            "dividend"
+          ]
+        },
+        {
+          "testo": "Gli interessi passivi sono deducibili fino agli interessi attivi",
+          "chiavi": [
+            "attivi",
+            "compensazione"
+          ]
+        },
+        {
+          "testo": "L'eccedenza è deducibile entro il 30 per cento del ROL",
+          "chiavi": [
+            "30",
+            "rol"
+          ]
+        },
+        {
+          "testo": "Gli interessi indeducibili si riportano senza limiti e il ROL non usato per cinque periodi",
+          "chiavi": [
+            "riport",
+            "cinque"
+          ]
+        },
+        {
+          "testo": "Nel consolidato l'eccedenza può usare il ROL delle altre società",
+          "chiavi": [
+            "consolidat",
+            "holding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u26-q028",
+      "lezione": "u26-l2",
+      "livello": "avanzato",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "perdite-su-crediti",
+        "minusvalenze-patrimoniali"
+      ],
+      "tipo": "aperta",
+      "domanda": "Confronti le minusvalenze patrimoniali e le perdite su crediti nel reddito d'impresa: presupposto della deduzione, prova richiesta, casi particolari e coordinamento con gli accantonamenti.",
+      "traccia": "La **minusvalenza** è la differenza negativa tra il prezzo di realizzo e il costo fiscale, cioè il costo di acquisto al netto degli ammortamenti: si deduce solo se realizzata con cessione onerosa o risarcimento (art. 101, comma 1, TUIR). Per le partecipazioni in participation exemption è indeducibile; per le altre non rileva fino a concorrenza dei dividendi esclusi percepiti nei trentasei mesi precedenti.\n\nLa **perdita su crediti** dipende dall'insolvenza del debitore e si deduce se risulta da elementi certi e precisi (art. 101, comma 5, TUIR). Sono presunti per i crediti di modesta entità scaduti da sei mesi, per quelli prescritti e per la cancellazione in bilancio. La cessione dà perdita se pro soluto o con prezzo congruo.\n\nÈ sempre deducibile se il debitore è in procedura concorsuale, ha un accordo di ristrutturazione omologato o un piano attestato. La perdita è dedotta solo per l'eccedenza rispetto alle svalutazioni e agli accantonamenti già dedotti, per evitare una doppia deduzione.",
+      "punti": [
+        {
+          "testo": "La minusvalenza si deduce solo se realizzata con cessione onerosa o risarcimento",
+          "chiavi": [
+            "realizzata",
+            "cessione"
+          ]
+        },
+        {
+          "testo": "Le minusvalenze su partecipazioni in participation exemption sono indeducibili",
+          "chiavi": [
+            "participation",
+            "indeducib"
+          ]
+        },
+        {
+          "testo": "La perdita su crediti richiede elementi certi e precisi",
+          "chiavi": [
+            "certi e precisi",
+            "101"
+          ]
+        },
+        {
+          "testo": "I crediti di modesta entità scaduti da sei mesi sono presunti inesigibili",
+          "chiavi": [
+            "modesta",
+            "sei mesi"
+          ]
+        },
+        {
+          "testo": "La perdita si deduce solo per l'eccedenza sugli accantonamenti già dedotti",
+          "chiavi": [
+            "eccedenza",
+            "accantonament"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u26-q029",
+      "lezione": "u26-l2",
+      "livello": "medio",
+      "pagine": [
+        161,
+        163
+      ],
+      "concetti": [
+        "interessi-passivi"
+      ],
+      "tipo": "ordina",
+      "consegna": "Nel reddito d'impresa IRES, metti in ordine i passaggi con cui si determina la deducibilità degli interessi passivi di un esercizio secondo l'art. 96 TUIR.",
+      "elementi": [
+        "Compensazione degli interessi passivi con gli interessi attivi del periodo e riportati",
+        "Deduzione dell'eccedenza entro il 30 per cento del ROL del periodo",
+        "Uso del 30 per cento del ROL riportato, dal più remoto",
+        "Riporto ai periodi successivi degli interessi ancora indeducibili"
+      ],
+      "spiegazione": "Prima si compensano interessi passivi e attivi (art. 96, comma 1, TUIR), poi l'eccedenza si deduce entro il 30 per cento del ROL dell'anno e, dopo, di quello riportato dal più remoto (comma 2); ciò che resta indeducibile si porta avanti senza limiti di tempo (comma 5). Il ROL non usato si riporta a sua volta per cinque periodi."
+    },
+    {
+      "id": "u26-q030",
+      "lezione": "u26-l3",
+      "livello": "base",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "ammortamento-fiscale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES, quali beni si ammortizzano ai fini fiscali e con quali limiti di quota per i beni materiali strumentali?",
+      "risposta": "Si ammortizzano soltanto i beni materiali strumentali all'attività che subiscono logorio fisico o economico: un terreno non si ammortizza. La quota annua non può superare quella ottenuta con i coefficienti del decreto del Ministro dell'economia, fissati per categorie di beni omogenee, ed è ridotta alla metà nel primo esercizio; la deduzione parte dall'anno di entrata in funzione del bene (art. 102, commi 1 e 2, TUIR)."
+    },
+    {
+      "id": "u26-q031",
+      "lezione": "u26-l3",
+      "livello": "base",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "ammortamento-fiscale",
+        "principio-di-previa-imputazione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES, che cosa accade se la quota di ammortamento imputata a bilancio è superiore o inferiore a quella fiscalmente ammessa?",
+      "risposta": "Se l'ammortamento di bilancio supera quello fiscale, l'eccedenza non è deducibile ed è ripresa a tassazione con una variazione in aumento. Se è inferiore, la quota non imputata al conto economico non è deducibile in quell'anno per la previa imputazione e la differenza si recupera negli esercizi successivi. Se il bene esce dal ciclo produttivo prima del completo ammortamento, il costo residuo è deducibile."
+    },
+    {
+      "id": "u26-q032",
+      "lezione": "u26-l3",
+      "livello": "medio",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "ammortamento-fiscale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES, quali regole speciali valgono per i beni di costo unitario modesto e per le spese di manutenzione non capitalizzate dell'art. 102 TUIR?",
+      "risposta": "I beni con costo unitario non superiore a 516,46 euro si deducono integralmente nell'esercizio di acquisto (comma 5). Le spese di manutenzione, riparazione, ammodernamento e trasformazione non capitalizzate si deducono fino al 5 per cento del costo complessivo dei beni ammortizzabili all'inizio dell'esercizio; l'eccedenza è deducibile in quote costanti nei cinque esercizi successivi (comma 6). I canoni periodici di manutenzione si deducono per competenza."
+    },
+    {
+      "id": "u26-q033",
+      "lezione": "u26-l3",
+      "livello": "medio",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "ammortamento-fiscale",
+        "patent-box"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES, come si ammortizzano brevetti, opere dell'ingegno, marchi e avviamento e che differenza c'è con il patent box?",
+      "risposta": "Brevetti, opere dell'ingegno, processi e formule si ammortizzano fino al 50 per cento del costo; marchi e avviamento iscritto in bilancio in un diciottesimo, cioè in diciotto anni (art. 103 TUIR). Il patent box non ripartisce un costo, ma maggiora fiscalmente del 110 per cento i costi di ricerca e sviluppo su beni immateriali agevolati, esclusi i marchi, se si esercita l'opzione."
+    },
+    {
+      "id": "u26-q034",
+      "lezione": "u26-l3",
+      "livello": "medio",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "accantonamenti-fiscali"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel reddito d'impresa IRES, quando un accantonamento a un fondo rischi è deducibile e in che cosa si distingue dall'ammortamento?",
+      "risposta": "Gli accantonamenti sono deducibili solo nei casi previsti dalla legge (art. 107, comma 4, TUIR): sono tipici e nominativi, e i fondi prudenziali diversi restano indeducibili. L'ammortamento ripartisce su più anni un costo già sostenuto, mentre l'accantonamento anticipa un costo futuro incerto nell'esistenza o nell'importo, e per questo la legge è più restrittiva."
+    },
+    {
+      "id": "u26-q035",
+      "lezione": "u26-l3",
+      "livello": "base",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "principi-contabili-internazionali",
+        "derivazione-rafforzata"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel reddito d'impresa IRES, che cosa significa derivazione rafforzata per chi redige il bilancio secondo gli IAS?",
+      "opzioni": [
+        "Il reddito si calcola ignorando il bilancio e applicando solo il TUIR",
+        "Le imposte si calcolano sul valore equo delle azioni emesse",
+        "Valgono i criteri contabili di imputazione e classificazione",
+        "Tutti i costi si deducono per cassa nell'anno del pagamento"
+      ],
+      "corretta": 2,
+      "spiegazione": "L'art. 83, comma 1, TUIR dà rilievo fiscale ai criteri di qualificazione, imputazione temporale e classificazione dei principi contabili, anche in deroga alle altre norme. Non si ignora il bilancio, ma lo si fa pesare di più; il fair value è un criterio di valutazione e il principio di cassa non c'entra."
+    },
+    {
+      "id": "u26-q036",
+      "lezione": "u26-l3",
+      "livello": "base",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "spese-di-rappresentanza"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel reddito d'impresa IRES, entro quale limite sono deducibili le spese di rappresentanza sui ricavi fino a 10 milioni di euro nel testo vigente a dicembre 2026?",
+      "opzioni": [
+        "Allo 0,4 per cento dei ricavi della gestione caratteristica",
+        "Allo 0,6 per cento dei ricavi della gestione caratteristica",
+        "Al 5 per mille delle spese per lavoro dipendente",
+        "All'1,5 per cento dei ricavi della gestione caratteristica"
+      ],
+      "corretta": 3,
+      "spiegazione": "L'art. 108, comma 2, TUIR fissa tre aliquote sui ricavi dell'esercizio precedente: 1,5 per cento fino a 10 milioni, 0,6 per cento da 10 a 50 milioni, 0,4 per cento oltre 50 milioni. Il 5 per mille riguarda le spese di utilità sociale per i dipendenti dell'art. 100 TUIR."
+    },
+    {
+      "id": "u26-q037",
+      "lezione": "u26-l3",
+      "livello": "medio",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "accantonamenti-fiscali"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel reddito d'impresa IRES, quale limite vale per la svalutazione dei crediti commerciali nel testo vigente a dicembre 2026?",
+      "opzioni": [
+        "Si deduce il 5 per cento annuo, fino allo 0,50 per cento dei crediti",
+        "Si deduce lo 0,50 per cento annuo, fino al 5 per cento",
+        "Si deduce per intero ogni svalutazione risultante a bilancio",
+        "Non si deduce mai finché il credito non è perso, in nessun caso"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'art. 106, comma 1, TUIR ammette la svalutazione dei crediti nel limite dello 0,50 per cento annuo del valore dei crediti e non oltre il tetto del 5 per cento complessivo con gli accantonamenti. Le alternative invertono le percentuali, ammettono la deduzione piena o la rinviano alla perdita definitiva."
+    },
+    {
+      "id": "u26-q038",
+      "lezione": "u26-l3",
+      "livello": "medio",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "principi-contabili-internazionali"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel reddito d'impresa IRES, la derivazione rafforzata si applica anche alle microimprese che non hanno scelto di redigere il bilancio in forma ordinaria o abbreviata.",
+      "vero": false,
+      "spiegazione": "È falso: l'art. 83, comma 1, TUIR la riserva ai soggetti IAS e a chi redige il bilancio secondo il codice civile e i principi OIC, escludendo le microimprese che non hanno optato per il bilancio ordinario o abbreviato. Queste restano soggette alle regole ordinarie di imputazione e qualificazione del TUIR."
+    },
+    {
+      "id": "u26-q039",
+      "lezione": "u26-l3",
+      "livello": "base",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "ammortamento-fiscale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel reddito d'impresa IRES, per i beni gratuitamente devolvibili alla fine di una concessione è consentito l'ammortamento finanziario in quote costanti, in luogo dell'ammortamento ordinario.",
+      "vero": true,
+      "spiegazione": "È vero: l'art. 104 TUIR consente la deduzione di quote costanti di ammortamento finanziario, ottenute dividendo il costo del bene, al netto dei contributi del concedente, per gli anni di durata della concessione, frazioni comprese; la quota si adegua se cambiano la durata o il costo."
+    },
+    {
+      "id": "u26-q040",
+      "lezione": "u26-l3",
+      "livello": "medio",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "ammortamento-fiscale"
+      ],
+      "tipo": "completa",
+      "testo": "Per l'art. 103 TUIR, il costo dei marchi d'impresa e dell'avviamento iscritto in bilancio è ammortizzabile in misura non superiore a un {{diciottesimo}} per esercizio.",
+      "spiegazione": "La regola equivale a un ammortamento in diciotto anni, più lento di quello previsto per i brevetti e le opere dell'ingegno, che si ammortizzano fino al 50 per cento del costo."
+    },
+    {
+      "id": "u26-q041",
+      "lezione": "u26-l3",
+      "livello": "avanzato",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "ammortamento-fiscale",
+        "spese-pluriennali"
+      ],
+      "esame": [
+        "selicato"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli degli ammortamenti nel reddito d'impresa: nozione, regole per i beni materiali, immateriali e devolvibili e rapporto con la previa imputazione.",
+      "traccia": "L'**ammortamento** ripartisce il costo di un bene usato per più esercizi su quelli in cui contribuisce ai ricavi, secondo il principio di correlazione. Tra i beni materiali si ammortizzano ai fini fiscali solo quelli strumentali che si logorano: un terreno, per esempio, no.\n\nPer i beni materiali (art. 102 TUIR) la quota non supera quella ottenuta con i coefficienti ministeriali, ridotta a metà nel primo esercizio; la deduzione decorre dall'entrata in funzione. Se l'ammortamento di bilancio supera il fiscale, l'eccedenza è ripresa; se è inferiore, la differenza si recupera in seguito. Il costo residuo di un bene eliminato è deducibile. I beni fino a 516,46 euro si deducono subito; le manutenzioni entro il 5 per cento, con eccedenza in cinque anni.\n\nPer gli immateriali (art. 103 TUIR) brevetti e opere dell'ingegno fino al 50 per cento, marchi e avviamento in un diciottesimo. I beni devolvibili alla fine della concessione, come un'autostrada o un impianto, si ammortizzano in via finanziaria, in quote costanti sulla durata della concessione (art. 104 TUIR), con adeguamento se la durata o il costo cambiano.",
+      "punti": [
+        {
+          "testo": "L'ammortamento ripartisce il costo di un bene su più esercizi in base alla correlazione",
+          "chiavi": [
+            "ripart",
+            "correlazione"
+          ]
+        },
+        {
+          "testo": "Si ammortizzano solo i beni strumentali e quota non oltre i coefficienti ministeriali",
+          "chiavi": [
+            "strumental",
+            "coefficient"
+          ]
+        },
+        {
+          "testo": "La quota è ridotta a metà nel primo esercizio e parte dall'entrata in funzione",
+          "chiavi": [
+            "metà",
+            "funzione"
+          ]
+        },
+        {
+          "testo": "Beni fino a 516,46 euro dedotti subito e manutenzioni entro il 5 per cento",
+          "chiavi": [
+            "516",
+            "5 per cento"
+          ]
+        },
+        {
+          "testo": "Brevetti 50 per cento marchi e avviamento un diciottesimo",
+          "chiavi": [
+            "50",
+            "diciottesimo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u26-q042",
+      "lezione": "u26-l3",
+      "livello": "avanzato",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "accantonamenti-fiscali",
+        "perdite-su-crediti"
+      ],
+      "esame": [
+        "selicato"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli degli accantonamenti nel reddito d'impresa: ratio, principio di tipicità, principali fondi deducibili e rapporto con l'ammortamento.",
+      "traccia": "Gli **accantonamenti** sono somme appostate in bilancio per costi o perdite futuri probabili ma incerti nell'esistenza o nell'importo: il bilancio li impone per prudenza, il fisco no.\n\nPer l'art. 107, comma 4, TUIR non sono ammessi accantonamenti diversi da quelli previsti: le fattispecie sono **tipiche e nominative**, e i fondi prudenziali diversi sono indeducibili. Sono deducibili la **svalutazione dei crediti** commerciali (0,50 per cento annuo, fino al 5 per cento dei crediti, art. 106 TUIR), il **TFR** e la previdenza del personale nei limiti delle quote maturate (art. 105 TUIR), che non è un fondo rischi ma un debito certo, e la manutenzione ciclica di navi e aeromobili (art. 107, comma 1 TUIR).\n\nSe il fondo è stato dedotto, il costo sostenuto non si deduce una seconda volta nella parte coperta; i fondi tassati non incidono. Diversamente dall'**ammortamento**, che ripartisce un costo già sostenuto, l'accantonamento anticipa un costo futuro.",
+      "punti": [
+        {
+          "testo": "Gli accantonamenti coprono costi futuri incerti e sono deducibili solo se previsti dalla legge",
+          "chiavi": [
+            "107",
+            "previst"
+          ]
+        },
+        {
+          "testo": "La svalutazione dei crediti è deducibile fino allo 0,50 per cento annuo e al 5 per cento complessivo",
+          "chiavi": [
+            "0",
+            "50",
+            "106"
+          ]
+        },
+        {
+          "testo": "TFR e previdenza sono deducibili nelle quote maturate perché debito certo",
+          "chiavi": [
+            "105",
+            "maturat"
+          ]
+        },
+        {
+          "testo": "Il fondo dedotto impedisce di dedurre il costo sostenuto",
+          "chiavi": [
+            "doppia",
+            "fondo"
+          ]
+        },
+        {
+          "testo": "L'ammortamento ripartisce un costo già sostenuto mentre l'accantonamento anticipa un costo futuro",
+          "chiavi": [
+            "anticipa",
+            "sostenuto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u26-q043",
+      "lezione": "u26-l3",
+      "livello": "medio",
+      "pagine": [
+        164,
+        166
+      ],
+      "concetti": [
+        "ammortamento-fiscale",
+        "accantonamenti-fiscali",
+        "patent-box"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nel reddito d'impresa IRES, abbina ogni componente negativo o agevolazione alla regola di deducibilità che la disciplina nel testo vigente a dicembre 2026.",
+      "coppie": [
+        [
+          "Beni con costo unitario fino a 516,46 euro",
+          "deduzione integrale nell'esercizio"
+        ],
+        [
+          "Brevetti e opere dell'ingegno",
+          "ammortamento fino al 50 per cento"
+        ],
+        [
+          "Marchi e avviamento",
+          "ammortamento in un diciottesimo"
+        ],
+        [
+          "Svalutazione dei crediti",
+          "0,50 per cento annuo fino al 5 per cento"
+        ],
+        [
+          "Patent box",
+          "maggiorazione del 110 per cento dei costi"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "IRES: componenti negativi del reddito d'impresa",
+    "concetto": "componenti-negativi",
+    "figli": [
+      {
+        "testo": "Regole generali",
+        "nota": "tre condizioni più il divieto dei costi da reato",
+        "concetto": "reddito-d-impresa",
+        "figli": [
+          {
+            "testo": "Previa imputazione",
+            "nota": "art. 109, comma 4: deve risultare dal conto economico",
+            "concetto": "principio-di-previa-imputazione",
+            "figli": [
+              {
+                "testo": "Derivazione dal bilancio",
+                "nota": "si parte dall'utile civilistico",
+                "concetto": "principio-di-derivazione"
+              },
+              {
+                "testo": "Rinvio di deduzione",
+                "nota": "costo già imputato, deduzione differita"
+              },
+              {
+                "testo": "Deduzione per legge",
+                "nota": "compensi ai promotori e ai soci fondatori"
+              },
+              {
+                "testo": "Costi specifici provati",
+                "nota": "ricavi tassati con elementi certi e precisi",
+                "figli": [
+                  {
+                    "testo": "Costi generali",
+                    "nota": "restano indeducibili"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Competenza",
+            "nota": "l'esercizio del fatto giuridico",
+            "concetto": "principio-di-competenza",
+            "figli": [
+              {
+                "testo": "Principio di cassa",
+                "nota": "vale per lavoro autonomo e capitale",
+                "concetto": "principio-di-cassa"
+              },
+              {
+                "testo": "Certezza e determinabilità",
+                "nota": "se manca, si rinvia l'imputazione",
+                "concetto": "certezza-e-oggettiva-determinabilita"
+              },
+              {
+                "testo": "Momento dell'imputazione",
+                "nota": "consegna, stipula, ultimazione, maturazione"
+              }
+            ]
+          },
+          {
+            "testo": "Inerenza",
+            "nota": "nesso funzionale con l'attività",
+            "concetto": "principio-di-inerenza",
+            "figli": [
+              {
+                "testo": "Spese a inerenza attenuata",
+                "nota": "alberghi e ristoranti 75%, telefonia 80%"
+              },
+              {
+                "testo": "Spese generali miste",
+                "nota": "in proporzione ai ricavi imponibili"
+              }
+            ]
+          },
+          {
+            "testo": "Costi da reato",
+            "nota": "delitto non colposo con azione penale",
+            "concetto": "costi-da-reato"
+          }
+        ]
+      },
+      {
+        "testo": "Strumenti finanziari assimilati",
+        "nota": "remunerazione indeducibile come utile",
+        "concetto": "strumenti-finanziari-similari",
+        "figli": [
+          {
+            "testo": "Dividendi",
+            "nota": "proventi tassati allo stesso modo",
+            "concetto": "dividendi-delle-societa"
+          }
+        ]
+      },
+      {
+        "testo": "Categorie di costi",
+        "figli": [
+          {
+            "testo": "Costo del lavoro",
+            "nota": "deducibile per intero",
+            "concetto": "costo-del-lavoro-deducibile",
+            "figli": [
+              {
+                "testo": "Fringe benefit",
+                "nota": "come reddito del dipendente",
+                "concetto": "fringe-benefit"
+              },
+              {
+                "testo": "Compensi degli amministratori",
+                "nota": "per cassa, deliberati"
+              }
+            ]
+          },
+          {
+            "testo": "Interessi passivi",
+            "nota": "art. 96 TUIR",
+            "concetto": "interessi-passivi",
+            "figli": [
+              {
+                "testo": "Limite del 30% del ROL",
+                "nota": "oltre gli interessi attivi"
+              },
+              {
+                "testo": "Riporto delle eccedenze",
+                "nota": "senza limiti di tempo"
+              },
+              {
+                "testo": "Consolidato nazionale",
+                "nota": "uso del ROL del gruppo",
+                "concetto": "consolidato-nazionale"
+              }
+            ]
+          },
+          {
+            "testo": "Imposte e oneri",
+            "figli": [
+              {
+                "testo": "IRAP",
+                "nota": "solo la parte sul lavoro",
+                "concetto": "irap"
+              },
+              {
+                "testo": "IVA",
+                "nota": "costo solo se indetraibile",
+                "concetto": "iva"
+              },
+              {
+                "testo": "Oneri di utilità sociale",
+                "nota": "fino al 5 per mille"
+              }
+            ]
+          },
+          {
+            "testo": "Minusvalenze",
+            "nota": "deducibili se realizzate",
+            "concetto": "minusvalenze-patrimoniali",
+            "figli": [
+              {
+                "testo": "Plusvalenze",
+                "nota": "componente positivo speculare",
+                "concetto": "plusvalenze-patrimoniali"
+              },
+              {
+                "testo": "Participation exemption",
+                "nota": "minusvalenze indeducibili",
+                "concetto": "participation-exemption"
+              }
+            ]
+          },
+          {
+            "testo": "Sopravvenienze passive",
+            "nota": "art. 101, comma 4",
+            "concetto": "sopravvenienze-passive",
+            "figli": [
+              {
+                "testo": "Sopravvenienze attive",
+                "nota": "speculari",
+                "concetto": "sopravvenienze-attive"
+              }
+            ]
+          },
+          {
+            "testo": "Perdite",
+            "figli": [
+              {
+                "testo": "Perdite di beni",
+                "nota": "costo non ammortizzato"
+              },
+              {
+                "testo": "Perdite su crediti",
+                "nota": "elementi certi e precisi",
+                "concetto": "perdite-su-crediti",
+                "figli": [
+                  {
+                    "testo": "Procedure concorsuali",
+                    "nota": "deduzione sempre ammessa",
+                    "concetto": "procedure-concorsuali-e-imposte"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Costi di più esercizi",
+        "figli": [
+          {
+            "testo": "Ammortamento",
+            "nota": "ripartisce il costo del bene",
+            "concetto": "ammortamento-fiscale",
+            "figli": [
+              {
+                "testo": "Beni materiali",
+                "nota": "coefficienti, metà nel primo anno",
+                "figli": [
+                  {
+                    "testo": "Beni fino a 516,46 euro",
+                    "nota": "deduzione integrale"
+                  },
+                  {
+                    "testo": "Manutenzioni",
+                    "nota": "5% del costo, eccedenza in cinque anni"
+                  },
+                  {
+                    "testo": "Ammortamento finanziario",
+                    "nota": "beni devolvibili"
+                  }
+                ]
+              },
+              {
+                "testo": "Beni immateriali",
+                "nota": "brevetti 50%, marchi e avviamento 1/18"
+              }
+            ]
+          },
+          {
+            "testo": "Patent box",
+            "nota": "maggiorazione del 110%",
+            "concetto": "patent-box"
+          },
+          {
+            "testo": "Spese pluriennali",
+            "nota": "quota imputabile all'esercizio",
+            "concetto": "spese-pluriennali",
+            "figli": [
+              {
+                "testo": "Spese di rappresentanza",
+                "nota": "limiti in proporzione ai ricavi",
+                "concetto": "spese-di-rappresentanza",
+                "figli": [
+                  {
+                    "testo": "Interpello",
+                    "nota": "qualificazione della spesa",
+                    "concetto": "interpello"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Accantonamenti",
+        "nota": "deducibili solo se previsti",
+        "concetto": "accantonamenti-fiscali",
+        "figli": [
+          {
+            "testo": "Svalutazione dei crediti",
+            "nota": "0,50% fino al 5%"
+          },
+          {
+            "testo": "TFR e previdenza",
+            "nota": "quote maturate"
+          },
+          {
+            "testo": "Navi e aeromobili",
+            "nota": "manutenzione ciclica, 5%"
+          }
+        ]
+      },
+      {
+        "testo": "Principi contabili",
+        "figli": [
+          {
+            "testo": "IAS/IFRS",
+            "nota": "sostanza sulla forma e fair value",
+            "concetto": "principi-contabili-internazionali",
+            "figli": [
+              {
+                "testo": "Derivazione rafforzata",
+                "nota": "criteri contabili anche in deroga al TUIR",
+                "concetto": "derivazione-rafforzata"
+              },
+              {
+                "testo": "Microimprese",
+                "nota": "escluse salvo scelta del bilancio ordinario"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -16,6 +16,10 @@ export interface MateriaInfo {
   };
   /** versione dei contenuti e materie da cui migrare i progressi (senza tabelle) */
   migrazione?: Migrazione;
+  /** Atto di cui la materia porta il testo (norme.json): Costituzione o Codice civile. */
+  atto?: 'cost' | 'cc';
+  /** La materia ha un testo negli Originali (dalla tabella delle materie); assente nei manifest vecchi = sì. */
+  originali?: boolean;
 }
 /** Tabella di migrazione degli id: `"uguali"` = stessi id; `"tabella"` = c'è, ma si legge in corso.json (nel manifest);
  *  altrimenti vecchio id → nuovo id (`null` = scartato). */
@@ -183,6 +187,9 @@ export interface Corso {
   grafo?: Record<string, [number, number]>;
   /** testo di un atto normativo, articolo per articolo (norme.json) */
   norme?: Norme;
+  /** raccolte di norme condivise mostrate nella sezione Norme (campo `norme` della tabella delle materie): solo i
+   *  rimandi; il testo è in content/_norme/<id>/, gli articoli citati in content/<materia>/raccolte/<id>.json */
+  raccolte?: RaccoltaMateria[];
   /** schemi d'insieme per la vista Quadro della Mappa (quadro.json) */
   quadro?: { schemi: SchemaQuadro[] };
   /** tracce d'esame dei docenti (esame.json), legate a lezioni, voci e domande */
@@ -200,8 +207,17 @@ export interface TracciaEsame {
   domande: string[];
 }
 
+/** Una raccolta (codice penale, TFUE…) nella materia: articolo → lezioni e domande che lo citano con la sigla. */
+export interface RaccoltaMateria {
+  id: string; nome: string; sigla: string; articoli: number; unita?: 'comma'; inVigoreDal?: string;
+  lezioni: Record<string, string[]>; domande: Record<string, string[]>;
+}
 export interface Articolo {
-  n: string; tema?: string; commi: string[]; modificato?: boolean; abrogato?: boolean; disposizione?: boolean;
+  n: string;
+  /** nota su un articolo abrogato («Articolo abrogato dalla l. …») */
+  nota?: string;
+  /** disposizione di provenienza (testi unici, trattati UE: «ex articolo 3 TCE») */
+  ex?: string; tema?: string; commi: string[]; modificato?: boolean; abrogato?: boolean; disposizione?: boolean;
   /** serie con numerazione propria (le preleggi): non si confonde con gli articoli dell'atto */
   serie?: string;
   /** testo che l'articolo aveva prima di essere abrogato, quando è noto */
@@ -213,6 +229,12 @@ export interface Norme {
   nome?: string;
   atto: string; sigla: string; aggiornamento: string; articoli: number;
   fonte?: { titolo: string; url: string };
+  /** raccolte condivise (Norme/<id>/): id, titolo ufficiale, data del testo, avvisi sulla vigenza */
+  id?: string; titolo?: string; vigenzaAl?: string; inVigoreDal?: string; avviso?: string;
+  /** i commi hanno già il numero nel testo («1.», «1-bis.»): l'elenco non li numera di nuovo */
+  commiNumerati?: boolean;
+  /** legge di un solo articolo divisa per commi (l. 76/2016): ogni voce è un comma */
+  unita?: 'comma'; nota?: string;
   /** atto breve (Costituzione): tutto il testo è qui */
   gruppi?: GruppoNorme[];
   /** atto lungo (Codice civile): un file per libro, scaricato quando serve */

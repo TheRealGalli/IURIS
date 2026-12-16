@@ -1,0 +1,2224 @@
+{
+  "id": "u04",
+  "ordine": 4,
+  "titolo": "I costi di produzione",
+  "capitolo": "cap. 9 (§§ 47–57)",
+  "pagine": [
+    28,
+    38
+  ],
+  "abstract": "L'unità costruisce la teoria dei costi: costi fissi e variabili, costo totale, medio e marginale di breve periodo e il loro legame con la produttività; nel lungo periodo isocosto e combinazione ottima dei fattori, rendimenti di scala, economie e diseconomie di scala e curva del costo medio di lungo periodo come inviluppo delle curve di breve periodo.",
+  "note": "I rendimenti di scala si leggono sul costo medio: crescenti quando cala all'aumentare della produzione, decrescenti quando sale. Non confonderli con la produttività marginale decrescente, che riguarda un solo input con gli altri fissi.",
+  "noteRedazione": [
+    "Pagine 28-38 del testo IURIS (riscrittura delle pp. 28-38 di fonte.txt; PDF pp. 34-44). Grafici e formule resi a parole con assi, pendenza e punti di equilibrio; tabella dei costi ricopiata dal PDF (q da 0 a 3; CF 12; CV 0, 10, 16, 25; CT 12, 22, 28, 37; CMg 10, 6, 9) e rielaborata nei calcoli; esempio isocosto C = 500, w = 20, r = 50 dalla fonte; slide su cause di economie e diseconomie di scala dal PDF (p. 43).",
+    "p. 28 (fonte): la funzione d'esempio è q = √(K·L), non «q = k·L»; con K = 5 si ha L = q²/5 e per q = 10 servono 20 ore di lavoro (la fonte scrive 10 nella riga di sintesi, ma il suo stesso calcolo dà 100/5 = 20). Corretto nel testo.",
+    "p. 28 (fonte): il costo totale di breve periodo è somma di costi fissi e costi variabili («di breve e di lungo periodo» nel testo originale è un lapsus); corretto. Costo fisso medio e costo variabile medio: la fonte scrive «CVME dal rapporto tra i CME e q»; è CV diviso q.",
+    "p. 30 (fonte): «l'imprenditore non andrà mai a produrre al di sopra del costo medio totale» è un'imprecisione di verso (il prezzo non può restare sotto il costo medio totale, altrimenti c'è perdita); nel testo si dice che il prezzo, uguale al costo marginale, deve stare sopra il costo medio perché l'impresa produca con utile. La regola di chiusura di breve periodo (prezzo sotto il costo variabile medio) si studia nell'unità 8, *Concorrenza perfetta ed efficienza paretiana*.",
+    "p. 35 (fonte): il legame tra rendimenti di scala e «produttività marginale maggiore o minore di 1» è impreciso (dipende dalle unità di misura); il testo lo spiega con il costo medio: se i rendimenti sono crescenti il costo medio diminuisce, se decrescenti aumenta, se costanti non cambia. Le curve del costo totale della fonte (retta di pendenza 1, curve sopra e sotto) sono descritte in modo qualitativo; si assume prezzi dei fattori costanti e assenza di costi fissi nel lungo periodo.",
+    "p. 38 (fonte): l'esempio della spesa pro capite dei Comuni italiani (minimo intorno ai 10.000 abitanti) è un dato del grafico della fonte, privo di data e di unità; reso in forma prudente, senza cifre di spesa né esempi di singoli Comuni, e dichiarato illustrativo.",
+    "Esempi numerici nostri: CMe = CF ÷ q + m con CF = 100 e m = 2 (q = 50 dà 4); costo totale con K = 5, w = 10, r = 40 (CT = 200 + 2q², minimo del costo medio a q = 10); media dei voti presa dalla nota della fonte (26, 30, 20 e il nono esame). Nessun dato reale inventato.",
+    "Voci citate di altri blocchi: massimizzazione-del-profitto, concorrenza-perfetta, curva-di-offerta (g1/g4), isoquanto, saggio-marginale-di-sostituzione-tecnica, produttivita-media, produttivita-marginale, funzione-di-produzione, breve-e-lungo-periodo, fattori-fissi-e-variabili (u03), ricavo-marginale, profitto (g3).",
+    "Verifica (dicembre 2026): testo IURIS pp. 28-38 riletto contro fonte.txt e il PDF (pp. 34-44: tabella dei costi, isocosto C = 500, slide su economie e diseconomie, curva CMeLP); ricalcolati tutti gli esempi. Corretti: costo medio a q = 5 nell'esempio CT = 200 + 2q² (50, non 45) e formulazione del costo marginale (≈ 4q); «un'isocosto» → «un isocosto»; economie di scala non più sinonimo stretto di rendimenti crescenti (ne sono la causa tecnologica) in testo, sintesi, voci e u04-q042; verso delle relazioni economie/diseconomie → curva CMeLP e rendimenti → economie; chiusure fuori tema delle tracce u04-q014, q026, q027, q040; chiavi di una sola lettera; aggiunti due titoletti in u04-l2; «in concorrenza perfetta» sulla regola P = CMg. Nessuna norma giuridica nel blocco; esempio dei Comuni lasciato senza data come da piano."
+  ],
+  "lezioni": [
+    {
+      "id": "u04-l1",
+      "titolo": "I costi di breve periodo: totale, medio e marginale",
+      "pagine": [
+        28,
+        30
+      ],
+      "minuti": 40,
+      "sintesi": "### Da che cosa dipendono i costi\nPer decidere quanto produrre non basta conoscere la [[funzione-di-produzione|funzione di produzione]]: l'impresa deve sapere anche quanto costa fabbricare ogni unità. I costi dipendono dagli input in due modi. Dipendono dalla loro **produttività**: più un input rende, meno ne serve per ottenere un certo output e minori sono i costi. E dipendono dal loro **prezzo**: più è alto, maggiore è il costo ([[prezzi-dei-fattori-produttivi|prezzi dei fattori produttivi]]). In [[concorrenza-perfetta|concorrenza perfetta]] i prezzi sono un dato per l'impresa, che sceglie le quantità di input in modo da minimizzare la spesa: il costo diventa allora una funzione dell'output che vuole produrre.\n\n### I costi di breve periodo: fissi e variabili\nNel [[breve-e-lungo-periodo|breve periodo]] alcuni input sono fissi e altri variabili. Ne derivano due categorie di costo. I [[costi-fissi|costi fissi]] (CF) sono legati ai fattori che non si possono cambiare: sono dovuti anche se non si produce nulla. I [[costi-variabili|costi variabili]] (CV) sono quelli degli altri fattori e crescono con la produzione. Il [[costo-totale|costo totale]] è la loro somma: CT = CF + CV. Nel lungo periodo, invece, restano soltanto costi variabili.\nUn esempio con q = √(K · L) e capitale fisso K = 5: si ha q = √(5L), cioè L = q² ÷ 5. Per produrre q = 10 servono 100 ÷ 5 = 20 ore di lavoro. Il costo del lavoro si ricava moltiplicando le ore per il salario.\n\n### La forma del costo totale\nLa funzione di [[costo-totale|costo totale]] è speculare alla [[funzione-di-produzione|funzione di produzione]] perché dipende dalla stessa [[tecnologia-di-produzione|tecnologia]], e ha anch'essa forma di sigmoide. Sul grafico, con q in orizzontale e il costo in verticale, i [[costi-fissi|costi fissi]] sono una retta orizzontale tratteggiata, i [[costi-variabili|costi variabili]] una curva che parte dall'origine, e il costo totale una curva identica ma spostata in alto del costo fisso: non parte dall'origine perché, con produzione nulla, il costo è già pari ai costi fissi.\nNel primo tratto, dove la [[produttivita-marginale|produttività marginale]] cresce, ogni unità di output richiede meno input, quindi il costo cresce meno che proporzionalmente. Dopo il flesso la [[legge-della-produttivita-marginale-decrescente|produttività marginale decresce]]: ottenere una unità in più richiede più input e il costo cresce più che proporzionalmente. Il flesso del costo cade sulla stessa quantità del flesso della funzione di produzione.\n\n### Costo medio e costo marginale\nIl [[costo-medio|costo medio]] è il [[costo-totale|costo totale]] diviso per le unità prodotte: CMe = CT ÷ q. Il [[costo-marginale|costo marginale]] è la variazione del costo per una unità in più: CMg = ΔCT ÷ Δq. Se la produzione cresce di 1.000 unità e il costo di 40 euro, una unità in più costa 40 ÷ 1.000 = 0,04 euro. I costi marginali sono soltanto variabili, perché i [[costi-fissi|costi fissi]] non cambiano. Si scompone il medio in [[costo-variabile-medio|costo fisso medio]] (CFMe = CF ÷ q) e costo variabile medio (CVMe = CV ÷ q).\n| q | CF | CV | CT | CFMe | CVMe | CMe | CMg |\n|---|---|---|---|---|---|---|---|\n| 0 | 12 | 0 | 12 | – | – | – | – |\n| 1 | 12 | 10 | 22 | 12 | 10 | 22 | 10 |\n| 2 | 12 | 16 | 28 | 6 | 8 | 14 | 6 |\n| 3 | 12 | 25 | 37 | 4 | circa 8,3 | circa 12,3 | 9 |\nProducendo zero unità si spendono già 12 (i costi fissi). Il costo marginale passa da 10 a 6 e poi a 9: è decrescente e poi crescente, cioè ha forma a «U», specularmente alla [[produttivita-marginale|produttività marginale]], che prima sale e poi scende.\n\n### La relazione tra medie e marginali\nIl [[costo-medio|costo medio]] decresce finché non raggiunge il [[costo-marginale|costo marginale]], poi cresce. Vale la [[relazione-tra-medie-e-marginali|relazione tra medie e marginali]]: se CMg > CMe il costo medio sale; se CMg < CMe scende; se CMg = CMe il costo medio è al minimo. Il costo fisso medio è sempre decrescente, perché i [[costi-fissi|costi fissi]] si ammortizzano su più unità; il [[costo-variabile-medio|costo variabile medio]] ha forma a «U».\nPer ricordarlo: il costo medio è la media dei voti di otto esami e il costo marginale è il voto del nono. Con media 26 e voto 30 la media sale a circa 26,44; con voto 20 scende a circa 25,33; con voto 26 resta 26.\n\n### Un esempio completo\nSi supponga K = 5 fisso con costo del capitale r = 40 e salario w = 10. Il costo fisso è 5 · 40 = 200. Poiché L = q² ÷ 5, il costo del lavoro è 10 · q² ÷ 5 = 2q², quindi CT = 200 + 2q². Il costo medio è CMe = 200 ÷ q + 2q, mentre il costo marginale, per variazioni piccole della quantità, vale circa 4q. Il costo medio scende finché sta sopra il marginale e tocca il minimo quando le due curve si incontrano: 200 ÷ q + 2q = 4q porta a q = 10, dove CMe = 20 + 20 = 40 e CMg = 40. Sotto 10 unità il costo marginale (per esempio 20 a q = 5) sta sotto il medio (50 a q = 5, cioè 200 ÷ 5 + 2 · 5), che quindi scende; sopra 10 il marginale supera il medio, che risale. L'esempio, costruito apposta, mostra che il minimo del costo medio coincide con l'incrocio con il costo marginale.\n\n### Quando conviene produrre\nUn'impresa che vende a un prezzo inferiore al [[costo-medio|costo medio]] totale va in perdita. Per massimizzare il [[profitto|profitto]] l'impresa in concorrenza perfetta pareggia prezzo e [[costo-marginale|costo marginale]]: se il prezzo supera il minimo del costo medio, produce nel tratto in cui il costo marginale, uguale al prezzo, sta sopra il costo medio, e ogni unità lascia un utile. La regola di chiusura di [[breve-e-lungo-periodo|breve periodo]] si precisa nell'unità 8, *Concorrenza perfetta ed efficienza paretiana*.",
+      "puntiChiave": [
+        "I costi dipendono dalla produttività degli input (più rendono, meno costa) e dal loro prezzo (più è alto, più costa).",
+        "Costo totale di breve periodo CT = CF + CV: parte dal costo fisso, non dall'origine; nel lungo periodo ci sono soltanto costi variabili.",
+        "Il costo totale è speculare alla produzione: cresce meno che proporzionalmente prima del flesso, più che proporzionalmente dopo.",
+        "Costo medio CMe = CT ÷ q; costo marginale CMg = ΔCT ÷ Δq, che riguarda solo i costi variabili.",
+        "CMg ha forma a «U»: decresce e poi cresce, in senso opposto alla produttività marginale.",
+        "Se CMg > CMe il costo medio sale, se CMg < CMe scende, se CMg = CMe è al minimo.",
+        "Il costo fisso medio decresce sempre; il costo variabile medio ha forma a «U».",
+        "Il prezzo, uguale al costo marginale, deve superare il minimo del costo medio perché l'impresa produca con utile."
+      ],
+      "memoria": [
+        {
+          "voce": "CT",
+          "dettaglio": "CF + CV; non parte dall'origine"
+        },
+        {
+          "voce": "CMe",
+          "dettaglio": "CT ÷ q"
+        },
+        {
+          "voce": "CMg",
+          "dettaglio": "ΔCT ÷ Δq, solo costi variabili"
+        },
+        {
+          "voce": "CMg > CMe",
+          "dettaglio": "il costo medio sale"
+        },
+        {
+          "voce": "CMg = CMe",
+          "dettaglio": "il costo medio è al minimo"
+        },
+        {
+          "voce": "q = √(K·L) con K = 5",
+          "dettaglio": "L = q² ÷ 5; per q = 10 servono 20 ore"
+        }
+      ],
+      "concetti": [
+        "costi-fissi",
+        "costi-variabili",
+        "costo-totale",
+        "costo-medio",
+        "costo-marginale",
+        "costo-variabile-medio",
+        "relazione-tra-medie-e-marginali",
+        "prezzi-dei-fattori-produttivi",
+        "produttivita-marginale",
+        "legge-della-produttivita-marginale-decrescente",
+        "fattori-fissi-e-variabili",
+        "breve-e-lungo-periodo"
+      ]
+    },
+    {
+      "id": "u04-l2",
+      "titolo": "Isocosto e combinazione ottima dei fattori",
+      "pagine": [
+        31,
+        32
+      ],
+      "minuti": 27,
+      "sintesi": "### I costi di lungo periodo\nI costi di [[breve-e-lungo-periodo|lungo periodo]] si distinguono da quelli di breve per due ragioni. Nel lungo periodo non esistono [[costi-irrecuperabili|spese irrecuperabili]], cioè già sostenute e non più recuperabili, come quelle per un impianto fisso: l'impresa ha il tempo di cambiare. E l'impresa può scegliere la combinazione di input con cui produrre l'output voluto.\nPoiché mira al [[profitto|profitto]], l'impresa deve scegliere la combinazione che minimizza il [[costo-totale|costo totale]]: il mix **economicamente efficiente** è il processo produttivo che dà l'output desiderato al costo più basso possibile. Per trovarlo servono due strumenti: l'[[isoquanto|isoquanto]], che dice quali combinazioni dànno lo stesso output, e l'[[isocosto|isocosto]], che dice quali combinazioni costano lo stesso.\n\n### L'isocosto\nL'[[isocosto|isocosto]] è la curva che rappresenta le infinite combinazioni di due [[fattori-produttivi|fattori produttivi]] con lo stesso costo di produzione; di solito è una retta. Più è lontana dall'origine, più alto è il costo. Con due input variabili, lavoro L e capitale K, il [[costo-totale|costo totale]] è CT = wL + rK, dove w è il salario e r il costo del capitale, cioè il tasso di interesse ([[prezzi-dei-fattori-produttivi|prezzi dei fattori]]). Fissato un costo CT0, si ottiene sul piano (L, K) la retta di isocosto.\n| Elemento | Valore | Significato |\n|---|---|---|\n| Intercetta sull'asse del lavoro | L = CT0 ÷ w | Tutto il costo va al lavoro |\n| Intercetta sull'asse del capitale | K = CT0 ÷ r | Tutto il costo va al capitale |\n| Pendenza (valore assoluto) | w ÷ r | Capitale acquistabile in più per ogni unità di lavoro ceduta |\nIsolando K si ha K = −(w ÷ r) · L + CT0 ÷ r: il coefficiente angolare, in valore assoluto, è w ÷ r. Se il salario aumenta la retta diventa più ripida e il lavoro acquistabile si riduce; se aumenta il costo del capitale accade il contrario. Un isocosto più alto equivale a un costo maggiore, uno più basso a un costo minore.\n\n### Un esempio numerico di isocosto\nCon w = 20 e r = 50 la pendenza è 20 ÷ 50 = 0,4. Rinunciando a una unità di lavoro si risparmiano 20 euro, con cui si comprano 0,4 unità di capitale. Con CT0 = 500 l'equazione è 500 = 20L + 50K: con L = 0 si ha K = 500 ÷ 50 = 10; con K = 0 si ha L = 500 ÷ 20 = 25. La retta scende da 10 sull'asse del capitale a 25 su quello del lavoro.\n\n### La combinazione ottima dei fattori\nLa [[combinazione-ottima-dei-fattori|combinazione ottima dei fattori]] si trova nel **punto di tangenza** tra l'[[isocosto|isocosto]] e l'[[isoquanto|isoquanto]]: lì si ottiene l'output voluto al costo minimo, cioè si massimizza il [[profitto|profitto]] minimizzando il costo. Nel punto E del grafico l'isoquanto, convesso e decrescente, è sfiorato dalla retta di isocosto, e a E corrispondono le quantità ottime L* e K*.\nNel punto di tangenza le due pendenze coincidono: il [[saggio-marginale-di-sostituzione-tecnica|saggio marginale di sostituzione tecnica]] è uguale al rapporto tra i prezzi, SMST = PMgL ÷ PMgK = w ÷ r. Si può scrivere anche PMgL ÷ w = PMgK ÷ r: l'ultimo euro speso su ciascun input produce lo stesso output addizionale. Il criterio di scelta è l'uguaglianza delle [[produttivita-marginale|produttività marginali]] ponderate con i prezzi: se non valesse, converrebbe spostare spesa verso il fattore che rende di più per euro.\n\n### La condizione di ottimo in cifre\nPer vedere che cosa significa la condizione, si usino ancora w = 20 e r = 50: se PMgL ÷ w = PMgK ÷ r = 0,4, allora PMgL = 8 e PMgK = 20, e il loro rapporto, 8 ÷ 20 = 0,4, coincide con il rapporto tra i prezzi, w ÷ r = 0,4. Se invece il lavoro rendesse di più per euro, per esempio PMgL ÷ w = 0,5 contro PMgK ÷ r = 0,4, l'impresa sostituirebbe capitale con lavoro: la produttività marginale del lavoro scenderebbe, quella del capitale salirebbe, e la scelta tornerebbe verso l'uguaglianza. Un aumento del salario rende il lavoro relativamente più caro, la retta più ripida e il punto di tangenza si sposta verso più capitale e meno lavoro.",
+      "puntiChiave": [
+        "Nel lungo periodo non esistono spese irrecuperabili e l'impresa sceglie il mix di input.",
+        "Il mix economicamente efficiente dà l'output voluto al costo minimo.",
+        "L'isocosto è la retta delle combinazioni di due fattori con lo stesso costo: CT = wL + rK.",
+        "Le intercette dell'isocosto sono CT0 ÷ w sull'asse del lavoro e CT0 ÷ r su quello del capitale.",
+        "La pendenza dell'isocosto in valore assoluto è w ÷ r: se sale il salario, la retta è più ripida.",
+        "La combinazione ottima è il punto di tangenza tra isocosto e isoquanto.",
+        "Nell'ottimo SMST = w ÷ r, cioè PMgL ÷ w = PMgK ÷ r."
+      ],
+      "memoria": [
+        {
+          "voce": "Isocosto",
+          "dettaglio": "CT = wL + rK"
+        },
+        {
+          "voce": "Pendenza",
+          "dettaglio": "w ÷ r in valore assoluto"
+        },
+        {
+          "voce": "Intercette",
+          "dettaglio": "L = CT0 ÷ w, K = CT0 ÷ r"
+        },
+        {
+          "voce": "w = 20 e r = 50, CT0 = 500",
+          "dettaglio": "L = 25 e K = 10"
+        },
+        {
+          "voce": "Ottimo",
+          "dettaglio": "SMST = w ÷ r"
+        },
+        {
+          "voce": "PMgL ÷ w",
+          "dettaglio": "uguale a PMgK ÷ r"
+        }
+      ],
+      "concetti": [
+        "isocosto",
+        "combinazione-ottima-dei-fattori",
+        "prezzi-dei-fattori-produttivi",
+        "costi-irrecuperabili",
+        "isoquanto",
+        "saggio-marginale-di-sostituzione-tecnica",
+        "produttivita-marginale",
+        "breve-e-lungo-periodo",
+        "costo-totale"
+      ]
+    },
+    {
+      "id": "u04-l3",
+      "titolo": "I rendimenti di scala",
+      "pagine": [
+        33,
+        35
+      ],
+      "minuti": 27,
+      "sintesi": "### Variare tutti gli input insieme\nI [[rendimenti-di-scala|rendimenti di scala]] misurano come cambia l'output quando cambiano le quantità di tutti i fattori nella stessa proporzione, per esempio quando li si raddoppia. «Di scala» vuol dire proprio questo: tutti gli input crescono nella stessa misura. Ci si chiede se l'output risulti doppio, più che doppio o meno che doppio.\n| Caso | Che cosa accade all'output | Costo medio |\n|---|---|---|\n| Rendimenti costanti | Cresce nella stessa proporzione degli input | Invariato |\n| Rendimenti crescenti | Cresce più che proporzionalmente | Diminuisce |\n| Rendimenti decrescenti | Cresce meno che proporzionalmente | Aumenta |\n\n### Il legame con il costo medio\nI [[rendimenti-di-scala|rendimenti di scala]] riguardano anche il [[costo-medio|costo medio]], il costo per unità di output. Se i rendimenti sono crescenti, un aumento della produzione fa scendere il costo unitario: per raddoppiare l'output bastano meno del doppio degli input e il [[costo-totale|costo totale]], numeratore del rapporto CT ÷ q, cresce più lentamente di q. Se sono decrescenti, per raddoppiare l'output servono più del doppio degli input e il costo medio sale. Se sono costanti, numeratore e denominatore crescono allo stesso ritmo e il costo medio non cambia. Si presuppone che i [[prezzi-dei-fattori-produttivi|prezzi dei fattori]] restino costanti. L'analisi riguarda dunque il rapporto tra quantità e costo totale, e quindi il costo unitario.\n\n### La dimensione ottimale dell'impresa\nLo studio dei rendimenti permette di individuare la [[dimensione-ottimale-dell-impresa|dimensione ottimale dell'impresa]]: la quantità che minimizza i costi medi. Solo dopo l'impresa valuta se il mercato possa assorbire quella quantità e, se necessario, si adegua.\n\n### Rendimenti costanti\nCon rendimenti costanti il [[costo-totale|costo totale]] di [[breve-e-lungo-periodo|lungo periodo]] cresce in proporzione alla quantità: il grafico con q in orizzontale e CT in verticale è una semiretta uscente dall'origine, che nelle unità del disegno ha pendenza 1. Il [[costo-medio|costo medio]] resta invariato e la produttività è costante: ogni unità di input rende sempre lo stesso output. I grafici della produzione, con q in verticale e il lavoro o il capitale in orizzontale, mostrano semirette dall'origine.\n\n### Rendimenti decrescenti e crescenti\nCon rendimenti **decrescenti** i costi totali crescono più che proporzionalmente rispetto alla quantità: la curva di CT si inclina sempre di più, e ogni unità di output in più richiede maggiori oneri. Nei grafici della produzione le curve si appiattiscono: raddoppiando gli input l'output cresce meno del doppio. Con rendimenti **crescenti** i costi aumentano meno che proporzionalmente: la curva di CT cresce sempre più lentamente e nei grafici della produzione la curva diventa più ripida all'aumentare degli input, con output più che doppio per input doppi.\n\n### Un esempio con tre funzioni\nPer capire il significato dei tre casi si possono confrontare tre funzioni di produzione costruite a titolo d'esempio, raddoppiando sia il lavoro sia il capitale. Con q = √(K · L) il raddoppio dà √(2K · 2L) = √(4KL) = 2q: l'output raddoppia, rendimenti costanti. Con q = K · L il raddoppio dà (2K) · (2L) = 4q: l'output quadruplica, rendimenti crescenti. Con q = (K · L)^¼, cioè la radice quarta del prodotto, il raddoppio dà 4^¼ q, circa 1,41 q: l'output cresce meno del doppio, rendimenti decrescenti.\n\n### Da non confondere con la produttività marginale\nLa produttività marginale decrescente descrive che cosa accade aumentando un solo input a parità degli altri, quindi nel breve periodo. I rendimenti di scala descrivono che cosa accade aumentando tutti gli input insieme, quindi nel lungo periodo. Una funzione può avere rendimenti costanti e produttività marginali decrescenti: è il caso di q = √(K · L), dove ogni fattore, preso da solo, rende sempre meno, ma raddoppiandoli entrambi l'output raddoppia. I due fenomeni sono perciò indipendenti, anche se si presentano nello stesso grafico.",
+      "puntiChiave": [
+        "I rendimenti di scala misurano la variazione dell'output quando tutti gli input crescono nella stessa proporzione.",
+        "Rendimenti costanti: l'output cresce come gli input e il costo medio non cambia.",
+        "Rendimenti crescenti: l'output cresce più che proporzionalmente e il costo medio diminuisce.",
+        "Rendimenti decrescenti: l'output cresce meno che proporzionalmente e il costo medio aumenta.",
+        "Il costo totale con rendimenti costanti è una semiretta uscente dall'origine.",
+        "Con rendimenti crescenti il costo totale cresce meno che proporzionalmente alla quantità.",
+        "La dimensione ottimale dell'impresa è la quantità che minimizza i costi medi."
+      ],
+      "memoria": [
+        {
+          "voce": "Costanti",
+          "dettaglio": "input doppi, output doppio"
+        },
+        {
+          "voce": "Crescenti",
+          "dettaglio": "output più che doppio, costo medio giù"
+        },
+        {
+          "voce": "Decrescenti",
+          "dettaglio": "output meno che doppio, costo medio su"
+        },
+        {
+          "voce": "CT con rendimenti costanti",
+          "dettaglio": "semiretta dall'origine"
+        },
+        {
+          "voce": "Dimensione ottimale",
+          "dettaglio": "costo medio minimo"
+        }
+      ],
+      "concetti": [
+        "rendimenti-di-scala",
+        "dimensione-ottimale-dell-impresa",
+        "costo-medio",
+        "costo-totale",
+        "produttivita-marginale",
+        "economie-di-scala",
+        "diseconomie-di-scala"
+      ]
+    },
+    {
+      "id": "u04-l4",
+      "titolo": "Economie di scala e costo medio di lungo periodo",
+      "pagine": [
+        36,
+        38
+      ],
+      "minuti": 34,
+      "sintesi": "### Economie e diseconomie di scala\nUn bene prodotto nel [[breve-e-lungo-periodo|lungo periodo]] presenta [[economie-di-scala|economie di scala]] quando il [[costo-medio|costo medio]] di lungo periodo diminuisce all'aumentare della quantità. Se il costo medio cresce si hanno [[diseconomie-di-scala|diseconomie di scala]]; se resta uguale, rendimenti costanti. Spesso si parla di economie di scala come sinonimo di [[rendimenti-di-scala|rendimenti di scala]] crescenti; in senso stretto questi ne sono soltanto la causa tecnologica, come si vede tra le cause.\nIn un'impresa con economie di scala il costo medio parte molto alto, perché pesano i [[costi-fissi|costi fissi]], e poi scende avvicinandosi al [[costo-marginale|costo marginale]]. Se il costo marginale è costante e pari a m, vale CT = CF + m · q e il costo medio è CMe = CT ÷ q = CF ÷ q + m. Il termine CF ÷ q tende a zero al crescere di q e il costo medio si avvicina a m dall'alto. Esempio: con CF = 100 e m = 2, a q = 50 si ha CMe = 100 ÷ 50 + 2 = 4, a q = 100 si ha 3; si scende verso 2 senza mai raggiungerlo. Sul grafico il [[costo-totale|costo totale]] è una retta di pendenza m che parte dall'altezza del costo fisso, e sotto di essa il costo medio scende e si appiattisce verso la retta orizzontale di valore m.\n\n### Economie di scala variabili\nSe il [[costo-marginale|costo marginale]] non è costante ma cresce con le quantità, il [[costo-medio|costo medio]] ha forma a «U»: decresce ([[economie-di-scala|economie di scala]]), è tagliato dalla curva del costo marginale nel proprio punto di minimo e poi cresce ([[diseconomie-di-scala|diseconomie di scala]]). Nel grafico in basso la curva del costo marginale sale più rapidamente di quella del costo medio e la incrocia nel minimo.\n\n### Le cause\nLe [[economie-di-scala|economie di scala]] possono avere cause tecnologiche, cioè [[rendimenti-di-scala|rendimenti di scala]] crescenti, oppure cause di altro tipo. Alcune operano **a livello di impianto**: specializzazione e divisione del lavoro, indivisibilità (certi macchinari esistono solo in dimensioni intere), maggiore efficienza dei macchinari grandi, prodotti congiunti, produzione a stadi successivi, economie di organizzazione. Altre operano **a livello di impresa**: costi comuni, economie finanziarie, economie di scopo o di varietà.\nLe diseconomie hanno cause di gestione e coordinamento (un sistema informativo complesso diventa difficile da governare), di peggioramento delle relazioni industriali tra datore di lavoro e lavoratori, e di alienazione dei lavoratori quando il lavoro diventa ripetitivo. Un'impresa gode o soffre di economie e diseconomie secondo le condizioni tecnologiche, di mercato e organizzative.\n| | Economie di scala | Diseconomie di scala |\n|---|---|---|\n| Costo medio | Diminuisce con l'output | Aumenta con l'output |\n| Cause tipiche | Specializzazione, macchinari grandi, costi comuni | Coordinamento difficile, relazioni industriali, alienazione |\n\n### La curva di costo medio di lungo periodo\nLa [[curva-di-costo-medio-di-lungo-periodo|curva di costo medio di lungo periodo]] può essere decrescente (economie), crescente (diseconomie) o costante. Per costruirla si immagina che l'impresa compri un macchinario: ne risulta una curva di costo medio di [[breve-e-lungo-periodo|breve periodo]] a «U». Raggiunto il minimo ha sfruttato tutte le economie di quell'impianto; allora compra un secondo impianto, che genera una nuova curva a «U». Se il mercato lo consente ne costruisce un terzo, ma con la [[tecnologia-di-produzione|tecnologia]] disponibile i costi medi tornano a salire, per esempio perché la manutenzione di tutti gli impianti richiede competenze rare.\nIl [[costo-medio|costo medio]] di lungo periodo è l'**inviluppo** delle curve di breve periodo, cioè la curva che le avvolge dal basso toccando ciascuna. Ne risultano tre tratti: [[economie-di-scala|economie di scala]], costi medi costanti, diseconomie. Nel grafico la curva ha una «U» con il fondo piatto fra due quantità q1 e q2: a sinistra di q1 economie, tra q1 e q2 costi costanti, a destra di q2 diseconomie. Il tratto piatto indica la [[dimensione-ottimale-dell-impresa|dimensione ottimale]] che garantisce i costi più bassi.\n\n### Un esempio: i Comuni italiani\nConfrontando la spesa per abitante dei Comuni italiani, il livello più basso si trova intorno a 10.000 abitanti; i Comuni più piccoli e i più grandi spendono di più per abitante. Il grafico ha forma di «U», con la media nazionale come linea tratteggiata sotto le colonne alte. Il dato proviene da un grafico senza data: illustra la forma della curva, non una soglia valida ovunque.\n\n### Perché l'inviluppo sta sotto\nOgni curva di breve periodo è legata a un impianto che non si può cambiare. Nel lungo periodo l'impresa sceglie per ciascuna quantità l'impianto con il costo medio più basso: per questo la curva di lungo periodo non sta mai sopra le curve di breve e ne tocca una, alla quantità in cui quell'impianto è il più conveniente. Nel tratto discendente il contatto avviene a sinistra del minimo di ciascuna curva di breve: un impianto sfruttato sotto il suo ottimo è meno costoso di uno più grande. Solo nel punto di minimo della curva di lungo periodo l'impianto prescelto è anche al suo minimo.\n\n### Che cosa implicano per il mercato\nQuando le economie di scala sono forti rispetto alla dimensione del mercato, una sola grande impresa produce a costi medi più bassi di molte piccole, perché ognuna di queste non sfrutterebbe i vantaggi della scala. Al contrario, se le diseconomie compaiono presto, il mercato si ripartisce tra molte imprese di dimensioni medie. Per questo il tratto della curva in cui il costo medio è minimo orienta la struttura dell'industria, ma lo si deve confrontare con la dimensione della domanda.",
+      "puntiChiave": [
+        "Economie di scala: il costo medio di lungo periodo diminuisce all'aumentare della quantità; diseconomie: aumenta.",
+        "Con costo marginale costante m, CMe = CF ÷ q + m e si avvicina a m dall'alto.",
+        "Con costo marginale crescente il costo medio ha forma a «U» e il costo marginale lo taglia nel minimo.",
+        "Le economie di scala nascono da specializzazione, indivisibilità, macchinari grandi, costi comuni, economie finanziarie e di scopo.",
+        "Le diseconomie nascono da problemi di coordinamento, relazioni industriali peggiori e alienazione dei lavoratori.",
+        "Il costo medio di lungo periodo è l'inviluppo delle curve di costo medio di breve periodo.",
+        "La curva ha tre tratti: economie, costi costanti, diseconomie; il tratto piatto dà la dimensione ottimale."
+      ],
+      "memoria": [
+        {
+          "voce": "CMe",
+          "dettaglio": "CF ÷ q + m con costo marginale costante"
+        },
+        {
+          "voce": "CF = 100 e m = 2",
+          "dettaglio": "a q = 50 il costo medio è 4"
+        },
+        {
+          "voce": "Costo medio di lungo periodo",
+          "dettaglio": "inviluppo delle curve di breve periodo"
+        },
+        {
+          "voce": "q1 e q2",
+          "dettaglio": "estremi del tratto a costi costanti"
+        },
+        {
+          "voce": "Dimensione ottimale",
+          "dettaglio": "dove il costo medio è minimo"
+        },
+        {
+          "voce": "Comuni italiani",
+          "dettaglio": "minimo di spesa per abitante intorno ai 10.000 abitanti"
+        }
+      ],
+      "concetti": [
+        "economie-di-scala",
+        "diseconomie-di-scala",
+        "curva-di-costo-medio-di-lungo-periodo",
+        "dimensione-ottimale-dell-impresa",
+        "costo-medio",
+        "costo-marginale",
+        "costi-fissi",
+        "rendimenti-di-scala",
+        "breve-e-lungo-periodo"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "costi-fissi",
+      "nome": "Costi fissi",
+      "tipo": "concetto",
+      "alias": [
+        "costo fisso",
+        "CF"
+      ],
+      "breve": "Costi legati ai fattori fissi, sostenuti in misura invariata qualunque sia la produzione, anche nulla; esistono solo nel breve periodo.",
+      "definizione": "Costi che l'impresa sostiene per i fattori produttivi fissi e che restano invariati al variare della quantità prodotta, anche quando la produzione è nulla: per questo il costo totale di breve periodo non parte dall'origine ma dal livello dei costi fissi. Esistono soltanto nel breve periodo, perché nel lungo tutti i fattori diventano variabili e quindi anche i costi. Non rientrano nel costo marginale, dato che per definizione non cambiano, mentre il costo fisso medio, cioè CF ÷ q, decresce sempre al crescere delle quantità, perché si ripartisce su un numero maggiore di unità (si ammortizza).",
+      "pagine": [
+        28,
+        28
+      ]
+    },
+    {
+      "id": "costi-variabili",
+      "nome": "Costi variabili",
+      "tipo": "concetto",
+      "alias": [
+        "costo variabile",
+        "CV"
+      ],
+      "breve": "Costi dei fattori variabili, che crescono con la quantità prodotta; nel lungo periodo sono gli unici costi dell'impresa.",
+      "definizione": "Costi dei fattori produttivi variabili, come il lavoro e l'energia, che cambiano al variare della quantità prodotta e partono da zero quando non si produce. Insieme ai costi fissi formano il costo totale di breve periodo (CT = CF + CV); nel lungo periodo sono gli unici costi, perché si ipotizza che l'investimento iniziale sia ammortizzato. Sono i soli a entrare nel costo marginale. La loro curva ha lo stesso andamento a sigmoide del costo totale, perché dipende dalla produttività marginale dei fattori: sale meno che proporzionalmente finché la produttività cresce e più che proporzionalmente dopo il flesso.",
+      "pagine": [
+        28,
+        28
+      ]
+    },
+    {
+      "id": "costo-totale",
+      "nome": "Costo totale",
+      "tipo": "concetto",
+      "alias": [
+        "costo totale di produzione",
+        "CT"
+      ],
+      "breve": "Spesa complessiva per produrre una data quantità: nel breve periodo è CF + CV, nel lungo soltanto costi variabili.",
+      "definizione": "Spesa complessiva che l'impresa sostiene per produrre una data quantità di output. Nel breve periodo è la somma di costi fissi e costi variabili, CT = CF + CV; nel lungo periodo ci sono soltanto costi variabili. Ha una forma a sigmoide speculare a quella della funzione di produzione, perché dipende dalla stessa tecnologia, e con produzione nulla vale quanto i costi fissi, quindi non parte dall'origine. Il suo flesso cade alla stessa quantità del flesso della funzione di produzione. Da esso si ricavano il costo medio, dividendolo per le quantità, e il costo marginale, come sua variazione.",
+      "pagine": [
+        28,
+        28
+      ]
+    },
+    {
+      "id": "costo-medio",
+      "nome": "Costo medio",
+      "tipo": "concetto",
+      "alias": [
+        "costo unitario",
+        "costo medio totale",
+        "CMe"
+      ],
+      "breve": "Costo totale diviso per le unità prodotte; ha forma a U e il costo marginale lo taglia nel suo minimo.",
+      "definizione": "Rapporto tra il costo totale e la quantità prodotta, CMe = CT ÷ q, cioè il costo per unità di output. Ha un andamento a «U»: decresce finché non raggiunge il costo marginale e poi cresce, e il minimo è proprio il punto in cui le due curve si incrociano. Si scompone in costo fisso medio e costo variabile medio; si distingue in costo medio di breve periodo e di lungo periodo. L'impresa non può rimanere stabilmente con un prezzo inferiore al costo medio totale, altrimenti va in perdita. Con i rendimenti di scala il costo medio cala, resta costante o sale.",
+      "pagine": [
+        29,
+        29
+      ]
+    },
+    {
+      "id": "costo-marginale",
+      "nome": "Costo marginale",
+      "tipo": "concetto",
+      "alias": [
+        "costo marginale di produzione",
+        "CMg"
+      ],
+      "breve": "Variazione del costo totale per una unità in più di output; riguarda solo i costi variabili e ha forma a U.",
+      "definizione": "Variazione del costo totale dovuta a un incremento unitario della produzione: CMg = ΔCT ÷ Δq. Riguarda soltanto i costi variabili, perché i costi fissi per definizione non cambiano; per questo non si distingue tra breve e lungo periodo. Ha un andamento a «U», opposto a quello della produttività marginale: prima decresce, poi, passato il flesso della funzione di costo, cresce, perché la legge della produttività marginale decrescente rende sempre più costoso ottenere una unità in più. In concorrenza perfetta l'impresa sceglie la quantità in cui il prezzo pareggia il costo marginale.",
+      "pagine": [
+        29,
+        29
+      ]
+    },
+    {
+      "id": "costo-variabile-medio",
+      "nome": "Costo variabile medio e costo fisso medio",
+      "tipo": "concetto",
+      "alias": [
+        "costo variabile medio",
+        "costo fisso medio",
+        "CVMe",
+        "CFMe"
+      ],
+      "breve": "Le due componenti del costo medio: costo variabile per unità (CV ÷ q) e costo fisso per unità (CF ÷ q).",
+      "definizione": "Le due parti in cui si scompone il costo medio. Il **costo fisso medio** (CFMe = CF ÷ q) è il costo fisso per unità prodotta ed è sempre decrescente, perché al crescere delle quantità i costi fissi si ammortizzano su più unità. Il **costo variabile medio** (CVMe = CV ÷ q) è il costo variabile per unità e ha un andamento a «U» simile a quello del costo medio totale: la distanza tra le due curve è proprio il costo fisso medio, che si riduce all'aumentare della produzione. Nella tabella dei costi con CF = 12 e q = 3 il costo fisso medio vale 4 e quello variabile circa 8,3.",
+      "pagine": [
+        29,
+        30
+      ]
+    },
+    {
+      "id": "relazione-tra-medie-e-marginali",
+      "nome": "Relazione tra grandezze medie e marginali",
+      "tipo": "concetto",
+      "alias": [
+        "medie e marginali",
+        "relazione tra media e marginale"
+      ],
+      "breve": "Una grandezza media sale se la marginale sta sopra di essa, scende se sta sotto, è al minimo o al massimo quando le due coincidono.",
+      "definizione": "Regola matematica sempre vera: una grandezza media cresce quando la corrispondente grandezza marginale le è superiore, decresce quando le è inferiore e resta ferma, al suo estremo, quando le due coincidono. Per i costi: se CMg è maggiore di CMe il costo medio è crescente, se è minore è decrescente, se coincide il costo medio è al minimo. Per le produttività: la produttività media è massima dove coincide con la marginale. Un'immagine la chiarisce: la media dei voti di otto esami sale se il nono voto è più alto della media, scende se è più basso, resta uguale se coincide.",
+      "pagine": [
+        30,
+        30
+      ]
+    },
+    {
+      "id": "costi-irrecuperabili",
+      "nome": "Costi irrecuperabili",
+      "tipo": "concetto",
+      "alias": [
+        "spese irrecuperabili",
+        "costi sommersi",
+        "sunk cost"
+      ],
+      "breve": "Spese già sostenute che non si possono recuperare; esistono nel breve periodo, non nel lungo.",
+      "definizione": "Spese già sostenute che non possono più essere recuperate, come l'acquisto di un impianto specifico che non si può rivendere. Rilevano nel breve periodo, quando l'impresa è vincolata ai fattori fissi e ai costi che ne derivano; nel lungo periodo, invece, non esistono spese irrecuperabili perché l'impresa ha il tempo di adeguare gli impianti e di scegliere liberamente la combinazione di input. È una delle due ragioni per cui i costi di lungo periodo si distinguono da quelli di breve; l'altra è la libertà di scegliere il mix di fattori.",
+      "pagine": [
+        30,
+        30
+      ]
+    },
+    {
+      "id": "prezzi-dei-fattori-produttivi",
+      "nome": "Prezzi dei fattori produttivi (salario e costo del capitale)",
+      "tipo": "concetto",
+      "alias": [
+        "salario e costo del capitale",
+        "prezzo dei fattori",
+        "w e r"
+      ],
+      "breve": "Costo unitario dei fattori: w per il lavoro (salario) e r per il capitale (tasso di interesse); con la produttività determinano i costi.",
+      "definizione": "Costi unitari dei fattori produttivi: il prezzo di una unità di lavoro, cioè il salario w, e il prezzo di una unità di capitale, cioè il costo del capitale r, che si identifica con il tasso di interesse. Insieme alla produttività degli input determinano i costi di produzione: più il prezzo è alto, più cresce la spesa. In concorrenza perfetta sono un dato per l'impresa. Il loro rapporto w ÷ r è la pendenza dell'isocosto e, nel punto ottimo, è uguale al saggio marginale di sostituzione tecnica: se il salario sale rispetto al capitale, conviene sostituire lavoro con capitale.",
+      "pagine": [
+        28,
+        31
+      ]
+    },
+    {
+      "id": "isocosto",
+      "nome": "Isocosto",
+      "tipo": "concetto",
+      "alias": [
+        "retta di isocosto",
+        "curva di isocosto",
+        "isocosti"
+      ],
+      "breve": "Curva, di solito una retta, delle combinazioni di due fattori con lo stesso costo totale: CT = wL + rK; pendenza w ÷ r.",
+      "definizione": "Curva che rappresenta le infinite combinazioni di due fattori produttivi dalle quali risulta uno stesso costo di produzione, di solito una retta: con lavoro L e capitale K il costo totale è CT = wL + rK. Più è lontana dall'origine, maggiore è il costo. Le intercette con gli assi sono CT0 ÷ w per il lavoro e CT0 ÷ r per il capitale; la pendenza, in valore assoluto, è w ÷ r e dice quanto capitale in più si può comprare cedendo una unità di lavoro a parità di spesa. È l'analogo, sul versante dei costi, dell'isoquanto sul versante della produzione.",
+      "pagine": [
+        30,
+        31
+      ]
+    },
+    {
+      "id": "combinazione-ottima-dei-fattori",
+      "nome": "Combinazione ottima dei fattori produttivi",
+      "tipo": "concetto",
+      "alias": [
+        "combinazione ottima",
+        "mix ottimo di input",
+        "mix economicamente efficiente"
+      ],
+      "breve": "Mix di fattori che dà l'output voluto al costo minimo: punto di tangenza tra isoquanto e isocosto, dove SMST = w ÷ r.",
+      "definizione": "Combinazione di fattori produttivi che permette di ottenere l'output desiderato al costo minimo possibile. Si trova nel punto di tangenza tra un isoquanto e la retta di isocosto: lì le due curve hanno la stessa pendenza e il saggio marginale di sostituzione tecnica uguaglia il rapporto tra i prezzi dei fattori, SMST = w ÷ r, ovvero PMgL ÷ w = PMgK ÷ r. Il criterio di scelta è dunque l'uguaglianza delle produttività marginali ponderate con i prezzi: se non valesse, converrebbe spostare spesa verso il fattore che rende di più per ogni euro speso.",
+      "pagine": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "rendimenti-di-scala",
+      "nome": "Rendimenti di scala",
+      "tipo": "concetto",
+      "alias": [
+        "rendimenti di scala costanti",
+        "rendimenti di scala crescenti",
+        "rendimenti di scala decrescenti"
+      ],
+      "breve": "Variazione dell'output quando tutti gli input aumentano nella stessa proporzione: più, meno o altrettanto che proporzionale.",
+      "definizione": "Misura della variazione dell'output quando tutti gli input crescono nella stessa proporzione (si dice «di scala» proprio per questo). Sono **costanti** se l'output cresce nella stessa proporzione, **crescenti** se cresce più che proporzionalmente, **decrescenti** se meno che proporzionalmente. Si leggono sul costo medio, a prezzi dei fattori invariati: con rendimenti crescenti il costo medio diminuisce, con costanti non cambia, con decrescenti aumenta. Nel grafico del costo totale in funzione dell'output il caso costante è una semiretta dall'origine; il crescente è una curva che cresce sempre più lentamente, il decrescente una curva che si inclina sempre di più.",
+      "pagine": [
+        33,
+        35
+      ]
+    },
+    {
+      "id": "economie-di-scala",
+      "nome": "Economie di scala",
+      "tipo": "concetto",
+      "alias": [
+        "economia di scala"
+      ],
+      "breve": "Situazione in cui il costo medio di lungo periodo diminuisce all'aumentare della quantità prodotta.",
+      "definizione": "Situazione in cui il costo medio di lungo periodo diminuisce all'aumentare della quantità prodotta. Se nascono dalla sola tecnologia, a prezzi dei fattori costanti, corrispondono ai rendimenti di scala crescenti. Il costo medio parte alto perché pesano i costi fissi e poi scende avvicinandosi al costo marginale: con costo marginale costante m si ha CMe = CF ÷ q + m. Hanno cause tecnologiche (rendimenti crescenti) o di altro tipo: a livello di impianto, specializzazione, indivisibilità e macchinari più efficienti; a livello di impresa, costi comuni, economie finanziarie ed economie di scopo. Sono il tratto discendente della curva di costo medio di lungo periodo.",
+      "pagine": [
+        36,
+        37
+      ]
+    },
+    {
+      "id": "diseconomie-di-scala",
+      "nome": "Diseconomie di scala",
+      "tipo": "concetto",
+      "alias": [
+        "diseconomia di scala"
+      ],
+      "breve": "Situazione in cui il costo medio di lungo periodo aumenta all'aumentare della quantità prodotta.",
+      "definizione": "Situazione in cui il costo medio di lungo periodo aumenta all'aumentare della quantità prodotta. Possono riflettere rendimenti di scala decrescenti, ma le cause tipiche sono di tipo organizzativo e umano: problemi di gestione e di coordinamento, perché un'impresa grande con un sistema informativo complesso è più difficile da governare; peggioramento delle relazioni industriali tra datore di lavoro e lavoratori; alienazione dei lavoratori quando il lavoro diventa ripetitivo oltre una certa dimensione. Sono il tratto ascendente della curva di costo medio di lungo periodo, a destra della dimensione ottimale, mentre le economie ne sono il tratto discendente.",
+      "pagine": [
+        36,
+        37
+      ]
+    },
+    {
+      "id": "curva-di-costo-medio-di-lungo-periodo",
+      "nome": "Curva di costo medio di lungo periodo",
+      "tipo": "concetto",
+      "alias": [
+        "CMeLP",
+        "costo medio di lungo periodo"
+      ],
+      "breve": "Inviluppo delle curve di costo medio di breve periodo: decrescente con economie, piatta con costi costanti, crescente con diseconomie.",
+      "definizione": "Curva che mostra il costo medio minimo con cui si può produrre ogni quantità quando tutti i fattori sono variabili. Si costruisce come **inviluppo** delle curve di costo medio di breve periodo, una per ogni impianto, e ha di norma tre tratti: decrescente, quando ci sono economie di scala; piatta, con costi medi costanti e rendimenti costanti; crescente, quando prevalgono le diseconomie. Il tratto piatto, tra due quantità q1 e q2, individua la dimensione ottimale dell'impresa. La sua forma a «U» con il fondo piatto riassume come la dimensione incide sui costi unitari.",
+      "pagine": [
+        37,
+        38
+      ]
+    },
+    {
+      "id": "dimensione-ottimale-dell-impresa",
+      "nome": "Dimensione ottimale dell'impresa",
+      "tipo": "concetto",
+      "alias": [
+        "dimensione ottimale",
+        "scala ottimale"
+      ],
+      "breve": "Quantità prodotta che minimizza il costo medio; si legge sul tratto piatto della curva di costo medio di lungo periodo.",
+      "definizione": "Quantità che minimizza i costi medi, cioè la dimensione che esaurisce le economie di scala prima che subentrino le diseconomie. Si individua con l'analisi dei rendimenti di scala e si legge sulla curva di costo medio di lungo periodo: è il tratto piatto, a costi medi minimi e costanti. È un criterio tecnico; solo in un secondo momento l'impresa verifica se il mercato possa assorbire quella quantità e, se necessario, si adegua. Un esempio illustrativo è la spesa per abitante dei Comuni italiani, che ha un minimo intorno ai 10.000 abitanti e cresce sia per i più piccoli sia per i più grandi.",
+      "pagine": [
+        33,
+        38
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "costi-fissi",
+      "a": "costo-totale",
+      "tipo": "parte-di",
+      "etichetta": "è una componente del"
+    },
+    {
+      "da": "costi-variabili",
+      "a": "costo-totale",
+      "tipo": "parte-di",
+      "etichetta": "è una componente del"
+    },
+    {
+      "da": "costi-fissi",
+      "a": "costi-variabili",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dai"
+    },
+    {
+      "da": "costo-medio",
+      "a": "costo-totale",
+      "tipo": "interpreta",
+      "etichetta": "è il costo totale per unità di"
+    },
+    {
+      "da": "costo-marginale",
+      "a": "costo-totale",
+      "tipo": "interpreta",
+      "etichetta": "è la variazione del"
+    },
+    {
+      "da": "costo-medio",
+      "a": "costo-marginale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "costo-variabile-medio",
+      "a": "costo-medio",
+      "tipo": "parte-di",
+      "etichetta": "è una componente del"
+    },
+    {
+      "da": "costi-fissi",
+      "a": "costo-variabile-medio",
+      "tipo": "causa",
+      "etichetta": "genera il costo fisso medio"
+    },
+    {
+      "da": "relazione-tra-medie-e-marginali",
+      "a": "costo-medio",
+      "tipo": "interpreta",
+      "etichetta": "spiega l'andamento del"
+    },
+    {
+      "da": "relazione-tra-medie-e-marginali",
+      "a": "produttivita-media",
+      "tipo": "interpreta",
+      "etichetta": "spiega il massimo della"
+    },
+    {
+      "da": "legge-della-produttivita-marginale-decrescente",
+      "a": "costo-totale",
+      "tipo": "causa",
+      "etichetta": "rende più ripido il"
+    },
+    {
+      "da": "costi-irrecuperabili",
+      "a": "breve-e-lungo-periodo",
+      "tipo": "collegato",
+      "etichetta": "esistono solo nel breve periodo"
+    },
+    {
+      "da": "costi-irrecuperabili",
+      "a": "costi-fissi",
+      "tipo": "collegato",
+      "etichetta": "si sovrappone in parte ai"
+    },
+    {
+      "da": "prezzi-dei-fattori-produttivi",
+      "a": "costo-totale",
+      "tipo": "causa",
+      "etichetta": "determinano il"
+    },
+    {
+      "da": "prezzi-dei-fattori-produttivi",
+      "a": "isocosto",
+      "tipo": "causa",
+      "etichetta": "fissano la pendenza dell'"
+    },
+    {
+      "da": "isocosto",
+      "a": "costo-totale",
+      "tipo": "interpreta",
+      "etichetta": "mostra combinazioni dello stesso"
+    },
+    {
+      "da": "isocosto",
+      "a": "isoquanto",
+      "tipo": "collegato",
+      "etichetta": "si confronta con l'"
+    },
+    {
+      "da": "combinazione-ottima-dei-fattori",
+      "a": "isocosto",
+      "tipo": "interpreta",
+      "etichetta": "giace sull'"
+    },
+    {
+      "da": "combinazione-ottima-dei-fattori",
+      "a": "isoquanto",
+      "tipo": "interpreta",
+      "etichetta": "è tangente all'"
+    },
+    {
+      "da": "combinazione-ottima-dei-fattori",
+      "a": "massimizzazione-del-profitto",
+      "tipo": "causa",
+      "etichetta": "è condizione della"
+    },
+    {
+      "da": "combinazione-ottima-dei-fattori",
+      "a": "breve-e-lungo-periodo",
+      "tipo": "collegato",
+      "etichetta": "si sceglie liberamente nel lungo"
+    },
+    {
+      "da": "saggio-marginale-di-sostituzione-tecnica",
+      "a": "prezzi-dei-fattori-produttivi",
+      "tipo": "interpreta",
+      "etichetta": "nell'ottimo uguaglia i"
+    },
+    {
+      "da": "rendimenti-di-scala",
+      "a": "costo-medio",
+      "tipo": "causa",
+      "etichetta": "determinano l'andamento del"
+    },
+    {
+      "da": "rendimenti-di-scala",
+      "a": "economie-di-scala",
+      "tipo": "causa",
+      "etichetta": "se crescenti generano le"
+    },
+    {
+      "da": "diseconomie-di-scala",
+      "a": "rendimenti-di-scala",
+      "tipo": "esempio-di",
+      "etichetta": "è il caso decrescente dei"
+    },
+    {
+      "da": "economie-di-scala",
+      "a": "diseconomie-di-scala",
+      "tipo": "contrasta",
+      "etichetta": "si oppone alle"
+    },
+    {
+      "da": "costi-fissi",
+      "a": "economie-di-scala",
+      "tipo": "causa",
+      "etichetta": "alimentano le"
+    },
+    {
+      "da": "economie-di-scala",
+      "a": "curva-di-costo-medio-di-lungo-periodo",
+      "tipo": "parte-di",
+      "etichetta": "sono il tratto discendente della"
+    },
+    {
+      "da": "diseconomie-di-scala",
+      "a": "curva-di-costo-medio-di-lungo-periodo",
+      "tipo": "parte-di",
+      "etichetta": "sono il tratto ascendente della"
+    },
+    {
+      "da": "curva-di-costo-medio-di-lungo-periodo",
+      "a": "costo-medio",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "dimensione-ottimale-dell-impresa",
+      "a": "curva-di-costo-medio-di-lungo-periodo",
+      "tipo": "interpreta",
+      "etichetta": "si legge sul tratto piatto della"
+    },
+    {
+      "da": "dimensione-ottimale-dell-impresa",
+      "a": "rendimenti-di-scala",
+      "tipo": "interpreta",
+      "etichetta": "si individua con l'analisi dei"
+    },
+    {
+      "da": "dimensione-ottimale-dell-impresa",
+      "a": "costo-medio",
+      "tipo": "interpreta",
+      "etichetta": "è il punto di minimo del"
+    },
+    {
+      "da": "rendimenti-di-scala",
+      "a": "produttivita-marginale",
+      "tipo": "contrasta",
+      "etichetta": "non si confondono con la"
+    },
+    {
+      "da": "costi-variabili",
+      "a": "costo-marginale",
+      "tipo": "causa",
+      "etichetta": "determinano il"
+    }
+  ],
+  "eventi": [],
+  "domande": [
+    {
+      "id": "u04-q001",
+      "lezione": "u04-l1",
+      "livello": "base",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "costi-fissi",
+        "costi-variabili",
+        "costo-totale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra costi fissi e costi variabili di breve periodo e come si scrive il costo totale? Quanto vale il costo con produzione nulla?",
+      "risposta": "I costi fissi sono legati ai fattori che non si possono cambiare e sono dovuti anche se non si produce; i costi variabili riguardano gli altri fattori e crescono con la quantità. Il costo totale è la loro somma: CT = CF + CV. Con produzione nulla il costo variabile è zero e il costo totale è pari ai costi fissi, perciò la curva non parte dall'origine ma dall'altezza del costo fisso."
+    },
+    {
+      "id": "u04-q002",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "costo-totale",
+        "funzione-di-produzione",
+        "legge-della-produttivita-marginale-decrescente"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché il costo totale di breve periodo ha forma a sigmoide, speculare a quella della funzione di produzione, e dove si colloca il suo flesso?",
+      "risposta": "Il costo dipende dalla stessa tecnologia della produzione. Nel primo tratto la produttività marginale cresce: ogni unità di output richiede meno input e il costo cresce meno che proporzionalmente. Dopo il flesso la produttività marginale decresce, ottenere una unità in più richiede più input e il costo cresce più che proporzionalmente. Il flesso del costo cade sulla stessa quantità del flesso della funzione di produzione."
+    },
+    {
+      "id": "u04-q003",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "costo-medio",
+        "costo-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono il costo medio e il costo marginale di un'impresa e perché il costo marginale riguarda soltanto i costi variabili?",
+      "risposta": "Il costo medio è il costo totale diviso per le unità prodotte, CMe = CT ÷ q, cioè il costo per unità. Il costo marginale è la variazione del costo totale dovuta a una unità in più di produzione, CMg = ΔCT ÷ Δq. Riguarda soltanto i costi variabili perché i costi fissi, per definizione, non cambiano al variare della produzione e quindi il loro contributo marginale è sempre zero."
+    },
+    {
+      "id": "u04-q004",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "costo-marginale",
+        "costo-medio",
+        "costo-variabile-medio"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Con costi fissi pari a 12, il costo totale è 28 per 2 unità e 37 per 3 unità. Quanto valgono il costo marginale della terza unità e il costo medio con tre unità?",
+      "risposta": "Il costo marginale è la variazione del costo totale per una unità in più: 37 meno 28 fa 9. Il costo medio con tre unità è il costo totale diviso la quantità: 37 diviso 3 fa circa 12,3, somma di costo fisso medio (12 diviso 3, cioè 4) e costo variabile medio (25 diviso 3, circa 8,3). Poiché il costo marginale, 9, sta sotto il medio, il costo medio sta ancora scendendo."
+    },
+    {
+      "id": "u04-q005",
+      "lezione": "u04-l1",
+      "livello": "avanzato",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "relazione-tra-medie-e-marginali",
+        "costo-medio",
+        "costo-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quale relazione lega costo medio e costo marginale e dove si trova il minimo del costo medio? Si usi l'esempio della media dei voti.",
+      "risposta": "Se il costo marginale è maggiore del costo medio, il costo medio cresce; se è minore, decresce; se coincide, il costo medio è al minimo. È come la media dei voti di otto esami e il voto del nono: con media 26 e voto 30 la media sale a circa 26,44, con 20 scende a circa 25,33, con 26 resta 26. Il minimo del costo medio sta dunque nel punto in cui il costo marginale lo taglia."
+    },
+    {
+      "id": "u04-q006",
+      "lezione": "u04-l1",
+      "livello": "avanzato",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "costo-marginale",
+        "legge-della-produttivita-marginale-decrescente",
+        "produttivita-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché il costo marginale ha forma a «U» e come si collega alla legge della produttività marginale decrescente?",
+      "risposta": "Il costo marginale va in senso opposto alla produttività marginale. Quando questa cresce, ottenere una unità in più richiede meno input e il costo marginale decresce; dopo il flesso la legge della produttività marginale decrescente fa sì che ogni unità in più richieda più input, quindi il costo marginale cresce. Ne risulta una curva prima discendente e poi ascendente, cioè a «U», mentre la produttività marginale è concava."
+    },
+    {
+      "id": "u04-q007",
+      "lezione": "u04-l1",
+      "livello": "base",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "costo-totale",
+        "costi-fissi"
+      ],
+      "tipo": "multipla",
+      "domanda": "Con produzione nulla, quanto vale il costo totale di breve periodo di un'impresa con costi fissi pari a 12?",
+      "opzioni": [
+        "Zero, perché l'impresa non produce alcuna unità",
+        "Dodici, pari ai costi fissi già dovuti",
+        "Dodici più il costo variabile medio unitario",
+        "Il costo marginale della prima unità prodotta"
+      ],
+      "corretta": 1,
+      "spiegazione": "Anche senza produrre l'impresa deve pagare gli input fissi, quindi il costo totale parte dal livello dei costi fissi, 12, e non dall'origine. Zero sarebbe corretto solo senza costi fissi; il costo variabile medio e il costo marginale riguardano la produzione di unità, che qui è nulla."
+    },
+    {
+      "id": "u04-q008",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "relazione-tra-medie-e-marginali",
+        "costo-medio",
+        "costo-marginale"
+      ],
+      "tipo": "multipla",
+      "domanda": "Se il costo marginale è superiore al costo medio, che cosa accade al costo medio quando la produzione aumenta?",
+      "opzioni": [
+        "Diminuisce, perché la nuova unità costa meno della media",
+        "Resta invariato, perché la media non dipende dal marginale",
+        "Aumenta, perché la nuova unità costa più della media",
+        "Si azzera, perché il costo marginale prevale su quello medio"
+      ],
+      "corretta": 2,
+      "spiegazione": "Se l'unità aggiuntiva costa più della media, trascina verso l'alto la media: è la regola generale tra grandezze medie e marginali, come il voto del nono esame sopra la media. Il costo medio non resta fermo, a meno che i due valori coincidano, e non si azzera mai."
+    },
+    {
+      "id": "u04-q009",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "costo-marginale",
+        "costo-totale"
+      ],
+      "tipo": "multipla",
+      "domanda": "La produzione di un'impresa cresce di 1.000 unità e il costo totale aumenta di 40 euro. Quanto costa produrre una unità in più, in media?",
+      "opzioni": [
+        "40 euro per ciascuna unità aggiuntiva",
+        "25 euro per ciascuna unità aggiuntiva",
+        "0,40 euro per ciascuna unità aggiuntiva",
+        "0,04 euro per ciascuna unità aggiuntiva"
+      ],
+      "corretta": 3,
+      "spiegazione": "Il costo marginale è la variazione del costo totale divisa per la variazione della quantità: 40 diviso 1.000 fa 0,04 euro. Le altre cifre confondono il numeratore con il rapporto, oppure invertono la divisione, oppure spostano la virgola di un ordine di grandezza."
+    },
+    {
+      "id": "u04-q010",
+      "lezione": "u04-l1",
+      "livello": "base",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "costo-variabile-medio",
+        "costi-fissi"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il costo fisso medio è sempre decrescente, perché i costi fissi si ripartiscono su un numero crescente di unità prodotte e quindi si ammortizzano.",
+      "vero": true,
+      "spiegazione": "Il costo fisso medio è CF ÷ q: con CF costante, all'aumentare di q il rapporto cala, e non cresce mai. Questo spiega perché il costo medio totale parte alto e scende all'inizio, mentre il costo variabile medio ha forma a «U» e la sua distanza dal medio totale è proprio il costo fisso medio."
+    },
+    {
+      "id": "u04-q011",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "costo-marginale",
+        "costi-fissi"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il costo marginale di breve periodo comprende anche i costi fissi, perché questi sono dovuti per ogni unità in più che l'impresa decide di produrre.",
+      "vero": false,
+      "spiegazione": "I costi fissi non variano al variare della produzione, quindi non contribuiscono al costo marginale: questo riguarda soltanto i costi variabili. Il costo marginale riferito ai costi fissi sarebbe sempre zero, ed è il motivo per cui non si distingue tra breve e lungo periodo, a differenza del costo medio."
+    },
+    {
+      "id": "u04-q012",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "relazione-tra-medie-e-marginali",
+        "costo-medio"
+      ],
+      "tipo": "completa",
+      "testo": "Per la relazione tra medie e marginali, se il costo marginale è {{superiore}} al costo medio, quest'ultimo cresce all'aumentare della produzione; se è inferiore, il costo medio diminuisce.",
+      "spiegazione": "Vale per ogni coppia di grandezza media e marginale: la media sale quando la marginale le sta sopra, scende quando sta sotto e tocca il minimo quando i due valori sono uguali. È la regola che fissa il minimo del costo medio nel punto d'incrocio con il costo marginale."
+    },
+    {
+      "id": "u04-q013",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "costo-totale",
+        "costo-medio",
+        "costo-marginale",
+        "costi-fissi"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri come dal costo totale di breve periodo si ricavano costo medio e costo marginale, con un esempio numerico.",
+      "traccia": "Nel breve periodo il **costo totale** è CT = CF + CV: i costi fissi sono dovuti anche senza produrre, quelli variabili crescono con la quantità. Da esso si ricava il **costo medio** CMe = CT ÷ q, costo per unità, e il **costo marginale** CMg = ΔCT ÷ Δq, variazione del costo per una unità in più, che riguarda soltanto i costi variabili.\n\nEsempio con CF = 12: con q = 1 si ha CV = 10 e CT = 22, quindi CMe = 22 e CMg = 10; con q = 2 si ha CT = 28, CMe = 14 e CMg = 6; con q = 3 si ha CT = 37, CMe circa 12,3 e CMg = 9. Il costo medio si scompone in costo fisso medio (CF ÷ q) e costo variabile medio (CV ÷ q).\n\nIl costo marginale scende da 10 a 6 e poi risale a 9: ha forma a «U», specularmente alla produttività marginale che prima cresce e poi cala. Il risultato pratico è che, osservando come cresce il costo marginale rispetto al medio, si capisce subito se l'impresa sta ancora abbassando il costo per unità o se produrre di più lo sta già facendo aumentare.",
+      "punti": [
+        {
+          "testo": "Il costo totale di breve periodo è CT uguale a CF più CV",
+          "chiavi": [
+            "cf",
+            "cv"
+          ]
+        },
+        {
+          "testo": "Il costo medio è il costo totale diviso la quantità prodotta",
+          "chiavi": [
+            "diviso",
+            "quantit"
+          ]
+        },
+        {
+          "testo": "Il costo marginale è la variazione del costo per una unità in più, solo variabile",
+          "chiavi": [
+            "variazione",
+            "variabil"
+          ]
+        },
+        {
+          "testo": "Con CF 12 il costo marginale passa da 10 a 6 a 9",
+          "chiavi": [
+            "12",
+            "10",
+            "6",
+            "9"
+          ]
+        },
+        {
+          "testo": "Il costo marginale ha forma a U, opposta alla produttività marginale",
+          "chiavi": [
+            "forma a u",
+            "opposta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u04-q014",
+      "lezione": "u04-l1",
+      "livello": "avanzato",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "relazione-tra-medie-e-marginali",
+        "costo-medio",
+        "costo-marginale"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi il rapporto tra costo medio e costo marginale e perché il minimo del costo medio sta nel loro punto d'incontro.",
+      "traccia": "Il costo medio **decresce** finché il costo marginale gli sta sotto, cresce quando gli sta sopra e raggiunge il minimo quando i due coincidono: è la **relazione tra medie e marginali**. Se CMg è maggiore di CMe la nuova unità costa più della media e la trascina verso l'alto; se è minore la abbassa; se è uguale la lascia ferma.\n\nL'immagine è quella dei voti: con media 26 su otto esami, un nono voto di 30 la porta a circa 26,44, un voto di 20 a circa 25,33, un voto di 26 la lascia a 26.\n\nPer questo la curva del costo marginale taglia quella del costo medio nel punto di minimo. Il costo fisso medio è sempre decrescente, il costo variabile medio ha forma a «U»; per l'impresa, il prezzo uguale al costo marginale deve stare sopra il minimo del costo medio perché ogni unità lasci un utile. In sintesi, guardando se il costo marginale sta sopra o sotto il costo medio si capisce subito se un aumento della produzione abbassa o alza il costo per unità.",
+      "punti": [
+        {
+          "testo": "Il costo medio decresce se il marginale gli sta sotto e cresce se gli sta sopra",
+          "chiavi": [
+            "decresc",
+            "cresce"
+          ]
+        },
+        {
+          "testo": "Il minimo del costo medio è dove il marginale lo taglia",
+          "chiavi": [
+            "minimo",
+            "taglia"
+          ]
+        },
+        {
+          "testo": "Con media 26 e nono voto 30 la media sale a circa 26,44",
+          "chiavi": [
+            "26",
+            "44"
+          ]
+        },
+        {
+          "testo": "Il costo fisso medio è decrescente, il variabile medio ha forma a U",
+          "chiavi": [
+            "fisso medio",
+            "variabile medio"
+          ]
+        },
+        {
+          "testo": "Il prezzo uguale al costo marginale deve superare il minimo del costo medio",
+          "chiavi": [
+            "prezzo",
+            "utile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u04-q015",
+      "lezione": "u04-l1",
+      "livello": "base",
+      "pagine": [
+        28,
+        30
+      ],
+      "concetti": [
+        "costo-totale",
+        "costo-medio",
+        "costo-marginale",
+        "costo-variabile-medio"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascuna misura di costo di breve periodo alla formula con cui si calcola a partire dalle quantità prodotte.",
+      "coppie": [
+        [
+          "Costo totale",
+          "CF + CV"
+        ],
+        [
+          "Costo medio",
+          "CT ÷ q"
+        ],
+        [
+          "Costo marginale",
+          "ΔCT ÷ Δq"
+        ],
+        [
+          "Costo fisso medio",
+          "CF ÷ q"
+        ],
+        [
+          "Costo variabile medio",
+          "CV ÷ q"
+        ]
+      ]
+    },
+    {
+      "id": "u04-q016",
+      "lezione": "u04-l2",
+      "livello": "base",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "costi-irrecuperabili",
+        "breve-e-lungo-periodo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché nel lungo periodo non esistono spese irrecuperabili e in che cosa i costi di lungo periodo si distinguono da quelli di breve?",
+      "risposta": "Le spese irrecuperabili sono quelle già sostenute e non più recuperabili, legate a input che l'impresa non può cambiare in breve tempo. Nel lungo periodo l'impresa ha il tempo di adeguare gli impianti, quindi non esistono. I costi di lungo periodo si distinguono da quelli di breve per due ragioni: l'assenza di spese irrecuperabili e la possibilità di scegliere liberamente il mix di input."
+    },
+    {
+      "id": "u04-q017",
+      "lezione": "u04-l2",
+      "livello": "base",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "isocosto",
+        "prezzi-dei-fattori-produttivi"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è l'isocosto e quale espressione assume il costo totale con due fattori variabili, lavoro e capitale?",
+      "risposta": "L'isocosto è la curva che rappresenta le infinite combinazioni di due fattori produttivi che danno lo stesso costo di produzione; di solito è una retta, e più è lontana dall'origine più è alto il costo. Con lavoro L e capitale K il costo totale è CT = wL + rK, dove w è il salario e r il costo del capitale, cioè il tasso di interesse."
+    },
+    {
+      "id": "u04-q018",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "isocosto"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Un'impresa ha un costo totale di 500 euro, un salario di 20 euro e un costo del capitale di 50 euro. Quali sono le intercette dell'isocosto?",
+      "risposta": "Se tutto il costo va al lavoro, K = 0 e L = CT ÷ w = 500 ÷ 20 = 25 unità di lavoro. Se tutto va al capitale, L = 0 e K = CT ÷ r = 500 ÷ 50 = 10 unità di capitale. La retta di equazione 500 = 20L + 50K scende da 10 sull'asse del capitale a 25 su quello del lavoro, e unisce tutte le combinazioni che costano 500 euro."
+    },
+    {
+      "id": "u04-q019",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "isocosto",
+        "prezzi-dei-fattori-produttivi"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa indica la pendenza della retta di isocosto e come cambia la retta se il salario aumenta mentre il costo del capitale resta invariato?",
+      "risposta": "La pendenza in valore assoluto è w ÷ r e indica di quante unità di capitale in più l'impresa può dotarsi rinunciando a una unità di lavoro, senza cambiare la spesa: con w = 20 e r = 50 vale 0,4. Se il salario aumenta, il rapporto cresce, la retta diventa più ripida e la quantità di lavoro acquistabile si riduce."
+    },
+    {
+      "id": "u04-q020",
+      "lezione": "u04-l2",
+      "livello": "avanzato",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "combinazione-ottima-dei-fattori",
+        "saggio-marginale-di-sostituzione-tecnica"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché la combinazione ottima di fattori si trova nel punto di tangenza tra isocosto e isoquanto e quale condizione vale in quel punto?",
+      "risposta": "Nel punto di tangenza l'impresa ottiene l'output voluto, quello dell'isoquanto, con la retta di isocosto più bassa possibile, cioè al costo minimo. Lì le due curve hanno la stessa pendenza, quindi il saggio marginale di sostituzione tecnica è uguale al rapporto tra i prezzi: PMgL ÷ PMgK = w ÷ r, ovvero PMgL ÷ w = PMgK ÷ r: l'ultimo euro speso rende lo stesso su entrambi i fattori."
+    },
+    {
+      "id": "u04-q021",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "isocosto",
+        "prezzi-dei-fattori-produttivi"
+      ],
+      "tipo": "multipla",
+      "domanda": "Con salario w pari a 20 e costo del capitale r pari a 50, quanto vale la pendenza dell'isocosto in valore assoluto?",
+      "opzioni": [
+        "2,5, cioè il rapporto tra r e w",
+        "70, cioè la somma dei due prezzi",
+        "0,4, cioè il rapporto tra w e r",
+        "1.000, cioè il prodotto dei due prezzi"
+      ],
+      "corretta": 2,
+      "spiegazione": "La pendenza dell'isocosto in valore assoluto è w ÷ r: 20 diviso 50 fa 0,4. Il valore 2,5 si ottiene invertendo il rapporto; somma e prodotto dei prezzi non hanno alcun significato per la pendenza, che dipende dal prezzo relativo dei fattori."
+    },
+    {
+      "id": "u04-q022",
+      "lezione": "u04-l2",
+      "livello": "avanzato",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "combinazione-ottima-dei-fattori",
+        "saggio-marginale-di-sostituzione-tecnica"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel punto di ottimo del produttore, a quale rapporto è uguale il saggio marginale di sostituzione tecnica?",
+      "opzioni": [
+        "Al rapporto tra le quantità di lavoro e di capitale",
+        "Al rapporto tra i prezzi dei fattori, w su r",
+        "Al rapporto tra il costo medio e il costo marginale",
+        "Al rapporto tra l'output e il costo totale sostenuto"
+      ],
+      "corretta": 1,
+      "spiegazione": "Nel punto di tangenza la pendenza dell'isoquanto, cioè l'SMST, coincide con quella dell'isocosto, w ÷ r. Le quantità dei fattori non fissano il saggio, e costo medio e marginale o il rapporto tra output e costo non c'entrano con la condizione di tangenza."
+    },
+    {
+      "id": "u04-q023",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "isocosto",
+        "prezzi-dei-fattori-produttivi"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Se il costo del capitale aumenta mentre il salario resta invariato, la retta di isocosto diventa meno inclinata, perché il rapporto tra salario e costo del capitale diminuisce.",
+      "vero": true,
+      "spiegazione": "La pendenza in valore assoluto è w ÷ r: se r cresce a parità di w, il rapporto cala e la retta si appiattisce. Il lavoro acquistabile con la stessa spesa resta uguale all'intercetta CT ÷ w, mentre il capitale acquistabile, CT ÷ r, si riduce."
+    },
+    {
+      "id": "u04-q024",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "combinazione-ottima-dei-fattori",
+        "isocosto"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel punto di ottimo la retta di isocosto interseca l'isoquanto in due punti, perché solo così l'impresa minimizza il costo totale dell'output voluto.",
+      "vero": false,
+      "spiegazione": "Nel punto di ottimo l'isocosto è tangente all'isoquanto, cioè lo tocca in un solo punto. Se lo intersecasse in due punti, esisterebbe una retta di isocosto più bassa che tocca ancora l'isoquanto, e quindi una combinazione di costo minore per lo stesso output."
+    },
+    {
+      "id": "u04-q025",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "combinazione-ottima-dei-fattori"
+      ],
+      "tipo": "completa",
+      "testo": "Nel punto di {{tangenza}} tra isocosto e isoquanto le due curve hanno la stessa pendenza, e l'impresa ottiene l'output voluto al costo minimo, minimizzando la spesa per i fattori.",
+      "spiegazione": "Il punto di tangenza è la combinazione ottima dei fattori: lì il saggio marginale di sostituzione tecnica è uguale al rapporto tra i prezzi, e nessuna combinazione alternativa dello stesso output costa di meno."
+    },
+    {
+      "id": "u04-q026",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "isocosto",
+        "prezzi-dei-fattori-produttivi"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi come si costruisce la retta di isocosto, che cosa indicano intercette e pendenza e come cambiano al variare dei prezzi.",
+      "traccia": "Con due fattori variabili il costo totale è CT = wL + rK. Fissato un costo CT0, si cercano le intercette: se tutto il costo va al lavoro, L = CT0 ÷ w; se tutto va al capitale, K = CT0 ÷ r. Unendo i due punti si ottiene una **retta di isocosto**, più alta per costi maggiori.\n\nIsolando K si ha K = −(w ÷ r) · L + CT0 ÷ r: la **pendenza**, in valore assoluto, è w ÷ r e indica quante unità di capitale in più si comprano rinunciando a una unità di lavoro, a spesa invariata. Se il salario sale la retta diventa più ripida; se sale il costo del capitale diventa più piatta.\n\nEsempio con CT0 = 500, w = 20 e r = 50: L = 25 e K = 10, pendenza 0,4. Rinunciando a una unità di lavoro si risparmiano 20 euro, con cui si comprano 0,4 unità di capitale. L'isocosto è lo strumento che, insieme all'isoquanto, permette di trovare la combinazione di fattori che dà l'output voluto al costo minimo.",
+      "punti": [
+        {
+          "testo": "Il costo totale con due fattori è CT uguale a wL più rK",
+          "chiavi": [
+            "wl",
+            "rk"
+          ]
+        },
+        {
+          "testo": "Le intercette sono CT0 diviso w sull'asse del lavoro e CT0 diviso r su quello del capitale",
+          "chiavi": [
+            "intercett",
+            "ct0"
+          ]
+        },
+        {
+          "testo": "La pendenza in valore assoluto è w diviso r",
+          "chiavi": [
+            "pendenza",
+            "rapporto"
+          ]
+        },
+        {
+          "testo": "Se il salario aumenta la retta diventa più ripida",
+          "chiavi": [
+            "salario",
+            "ripida"
+          ]
+        },
+        {
+          "testo": "Con 500, 20 e 50 si ha L uguale a 25 e K uguale a 10",
+          "chiavi": [
+            "500",
+            "25",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u04-q027",
+      "lezione": "u04-l2",
+      "livello": "avanzato",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "combinazione-ottima-dei-fattori",
+        "saggio-marginale-di-sostituzione-tecnica",
+        "isoquanto"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri come l'impresa sceglie la combinazione ottima di lavoro e capitale nel lungo periodo e quale condizione vale nell'ottimo.",
+      "traccia": "Nel lungo periodo l'impresa vuole l'output voluto al **costo minimo**. Ha a disposizione l'isoquanto, che dice quali combinazioni producono quell'output, e le rette di isocosto, che dicono quali combinazioni costano lo stesso: sceglie la retta più bassa che tocca ancora l'isoquanto.\n\nQuesto avviene nel **punto di tangenza**, dove isoquanto, convesso e decrescente, e isocosto hanno la stessa pendenza: il saggio marginale di sostituzione tecnica è uguale al rapporto tra i prezzi, PMgL ÷ PMgK = w ÷ r. Equivale a PMgL ÷ w = PMgK ÷ r: l'ultimo euro speso su ciascun fattore dà lo stesso output addizionale.\n\nSe l'uguaglianza non valesse, converrebbe spostare spesa verso il fattore che rende di più per euro, finché si ripristina. Se poi il salario aumenta rispetto al costo del capitale, l'isocosto diventa più ripido e il punto di tangenza si sposta verso più capitale e meno lavoro: l'impresa sostituisce il fattore diventato relativamente più caro.",
+      "punti": [
+        {
+          "testo": "L'impresa sceglie la retta di isocosto più bassa che tocca l'isoquanto",
+          "chiavi": [
+            "isocosto",
+            "isoquanto"
+          ]
+        },
+        {
+          "testo": "La combinazione ottima è il punto di tangenza tra isocosto e isoquanto",
+          "chiavi": [
+            "tangenza"
+          ]
+        },
+        {
+          "testo": "Nell'ottimo l'SMST è uguale al rapporto w su r",
+          "chiavi": [
+            "smst",
+            "prezzi"
+          ]
+        },
+        {
+          "testo": "Equivale a PMgL su w uguale a PMgK su r",
+          "chiavi": [
+            "pmgl",
+            "pmgk"
+          ]
+        },
+        {
+          "testo": "Se la condizione non vale conviene spostare spesa verso il fattore più produttivo per euro",
+          "chiavi": [
+            "spostare",
+            "euro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u04-q028",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        31,
+        32
+      ],
+      "concetti": [
+        "isocosto",
+        "prezzi-dei-fattori-produttivi"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine i passaggi con cui si costruisce e si legge la retta di isocosto di un'impresa con due fattori variabili.",
+      "elementi": [
+        "Scrivere il costo totale come CT = wL + rK",
+        "Fissare un livello di costo CT0",
+        "Calcolare le intercette CT0 ÷ w e CT0 ÷ r",
+        "Unire i due punti con una retta",
+        "Leggere la pendenza w ÷ r"
+      ],
+      "spiegazione": "Si parte dall'espressione del costo, si fissa il livello di spesa, si trovano i due punti estremi con ogni risorsa dedicata a un solo fattore, si traccia la retta e solo allora se ne legge la pendenza."
+    },
+    {
+      "id": "u04-q029",
+      "lezione": "u04-l3",
+      "livello": "base",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "rendimenti-di-scala",
+        "costo-medio"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa misurano i rendimenti di scala e in che cosa differiscono dalla variazione dell'output dovuta all'aumento di un solo input?",
+      "risposta": "Misurano come cambia l'output quando tutti gli input aumentano nella stessa proporzione, per esempio raddoppiano: si chiede se l'output sia doppio, più che doppio o meno che doppio. «Di scala» vuol dire proprio che tutti gli input crescono insieme. Se aumenta un solo input, lasciando fermi gli altri, si studia invece la produttività marginale decrescente, che è un fenomeno diverso."
+    },
+    {
+      "id": "u04-q030",
+      "lezione": "u04-l3",
+      "livello": "medio",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "rendimenti-di-scala"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si distinguono i rendimenti di scala costanti, crescenti e decrescenti quando l'impresa aumenta tutti gli input nella stessa proporzione?",
+      "risposta": "Sono costanti se l'output cresce nella stessa proporzione degli input, per esempio raddoppia se gli input raddoppiano. Sono crescenti se l'output cresce più che proporzionalmente, per esempio più che raddoppia. Sono decrescenti se cresce meno che proporzionalmente, per esempio meno che raddoppia. La distinzione si legge anche sul costo medio: cala, resta uguale o sale."
+    },
+    {
+      "id": "u04-q031",
+      "lezione": "u04-l3",
+      "livello": "medio",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "rendimenti-di-scala",
+        "costo-medio",
+        "costo-totale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché i rendimenti di scala crescenti comportano un costo medio decrescente? Si ragioni sul rapporto tra costo totale e quantità prodotta.",
+      "risposta": "Con rendimenti crescenti, per raddoppiare l'output bastano meno del doppio degli input, quindi il costo totale, che è il numeratore del costo medio CT ÷ q, cresce più lentamente della quantità q, che è il denominatore. Il rapporto diminuisce e il costo medio scende. Il ragionamento vale a prezzi dei fattori costanti, e si capovolge nel caso dei rendimenti decrescenti."
+    },
+    {
+      "id": "u04-q032",
+      "lezione": "u04-l3",
+      "livello": "avanzato",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "rendimenti-di-scala",
+        "costo-totale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come appare il costo totale di lungo periodo in funzione dell'output con rendimenti di scala costanti, crescenti e decrescenti? Si descrivano le curve.",
+      "risposta": "Con rendimenti costanti il costo totale è una semiretta uscente dall'origine, che nelle unità del disegno ha pendenza 1: il costo cresce in proporzione alla quantità. Con rendimenti crescenti cresce meno che proporzionalmente e la curva cresce sempre più lentamente. Con rendimenti decrescenti cresce più che proporzionalmente e la curva si inclina sempre di più: ogni unità in più richiede maggiori oneri."
+    },
+    {
+      "id": "u04-q033",
+      "lezione": "u04-l3",
+      "livello": "avanzato",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "dimensione-ottimale-dell-impresa",
+        "costo-medio"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è la dimensione ottimale dell'impresa e perché l'impresa deve verificare in un secondo momento se il mercato può assorbire quella quantità?",
+      "risposta": "È la quantità che minimizza i costi medi, individuata con l'analisi dei rendimenti di scala: esaurisce le economie di scala prima che subentrino le diseconomie. Si tratta però di un criterio tecnico, dal lato dei costi: occorre poi verificare se il mercato, cioè la domanda, sia in grado di assorbire quella quantità e, se non lo è, l'impresa si adegua."
+    },
+    {
+      "id": "u04-q034",
+      "lezione": "u04-l3",
+      "livello": "base",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "rendimenti-di-scala",
+        "costo-medio"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un'impresa raddoppia tutti gli input e l'output risulta più che doppio. Quali rendimenti di scala presenta, a prezzi dei fattori costanti?",
+      "opzioni": [
+        "Costanti, con costo medio invariato",
+        "Decrescenti, con costo medio in aumento",
+        "Crescenti, con costo medio in diminuzione",
+        "Nulli, perché l'output resta sempre uguale"
+      ],
+      "corretta": 2,
+      "spiegazione": "Un output più che doppio per input doppi indica rendimenti crescenti, e il costo per unità diminuisce perché il costo totale cresce meno della quantità. Costanti avrebbero output esattamente doppio, decrescenti meno che doppio, e nulli non sono una categoria sensata."
+    },
+    {
+      "id": "u04-q035",
+      "lezione": "u04-l3",
+      "livello": "medio",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "rendimenti-di-scala",
+        "costo-medio"
+      ],
+      "tipo": "multipla",
+      "domanda": "Con rendimenti di scala decrescenti, che cosa accade al costo medio quando la produzione aumenta?",
+      "opzioni": [
+        "Diminuisce, perché l'output cresce più degli input",
+        "Resta costante, perché gli input crescono in proporzione",
+        "Si azzera, perché diminuiscono i costi fissi",
+        "Aumenta, perché servono più che proporzionalmente più input"
+      ],
+      "corretta": 3,
+      "spiegazione": "Con rendimenti decrescenti per aumentare l'output servono input in misura più che proporzionale, quindi il costo totale cresce più della quantità e il costo medio sale. Le altre risposte attribuiscono al caso i risultati dei rendimenti crescenti o costanti, oppure parlano dei soli costi fissi."
+    },
+    {
+      "id": "u04-q036",
+      "lezione": "u04-l3",
+      "livello": "avanzato",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "dimensione-ottimale-dell-impresa"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale delle seguenti descrive la dimensione ottimale dell'impresa nell'analisi dei costi di lungo periodo?",
+      "opzioni": [
+        "La quantità con il costo medio più basso",
+        "La quantità con il ricavo totale massimo",
+        "La quantità con il costo marginale nullo",
+        "La quantità con i costi fissi maggiori"
+      ],
+      "corretta": 0,
+      "spiegazione": "La dimensione ottimale è la quantità che minimizza i costi medi: è l'obiettivo dell'analisi dei rendimenti di scala. Il ricavo dipende dal mercato, un costo marginale nullo non è un obiettivo, e i costi fissi grandi non rendono ottima la dimensione."
+    },
+    {
+      "id": "u04-q037",
+      "lezione": "u04-l3",
+      "livello": "medio",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "rendimenti-di-scala",
+        "costo-medio"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Con rendimenti di scala costanti il costo medio non cambia all'aumentare della produzione, perché costo totale e quantità prodotta crescono nella stessa proporzione.",
+      "vero": true,
+      "spiegazione": "Con rendimenti costanti, a prezzi dei fattori invariati, raddoppiare l'output richiede il doppio degli input e quindi il doppio del costo: il rapporto CT ÷ q resta lo stesso. Il costo totale è allora una semiretta uscente dall'origine e la produttività marginale è costante."
+    },
+    {
+      "id": "u04-q038",
+      "lezione": "u04-l3",
+      "livello": "medio",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "rendimenti-di-scala"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Si parla di rendimenti di scala quando l'impresa aumenta un solo input e lascia fermi gli altri, osservando come cambia di conseguenza l'output ottenuto.",
+      "vero": false,
+      "spiegazione": "I rendimenti di scala riguardano l'aumento di tutti gli input nella stessa proporzione. Quando se ne aumenta uno solo, con gli altri fissi, entra in gioco la produttività marginale decrescente, che è un fenomeno diverso e ha come effetto una funzione di produzione concava oltre il flesso."
+    },
+    {
+      "id": "u04-q039",
+      "lezione": "u04-l3",
+      "livello": "medio",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "rendimenti-di-scala",
+        "costo-medio"
+      ],
+      "tipo": "completa",
+      "testo": "Se i rendimenti di scala sono {{crescenti}}, un aumento della produzione fa diminuire il costo medio, perché il costo totale cresce meno che proporzionalmente alla quantità prodotta.",
+      "spiegazione": "Con rendimenti crescenti l'output cresce più degli input, quindi per aumentare la quantità si spende meno che proporzionalmente e il costo per unità, cioè il costo medio, diminuisce. È il caso delle economie di scala."
+    },
+    {
+      "id": "u04-q040",
+      "lezione": "u04-l3",
+      "livello": "medio",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "rendimenti-di-scala",
+        "costo-medio",
+        "dimensione-ottimale-dell-impresa"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi i tre tipi di rendimenti di scala e il loro legame con il costo medio e con la dimensione ottimale dell'impresa.",
+      "traccia": "I **rendimenti di scala** misurano la variazione dell'output quando tutti gli input aumentano nella stessa proporzione. Sono **costanti** se l'output cresce nella stessa proporzione, **crescenti** se cresce più che proporzionalmente, **decrescenti** se cresce meno.\n\nSi leggono sul **costo medio**, a prezzi dei fattori costanti: con rendimenti crescenti il costo totale cresce meno della quantità e il costo medio diminuisce; con rendimenti costanti il costo medio non cambia e il costo totale è una semiretta dall'origine; con decrescenti il costo totale cresce più della quantità e il costo medio sale.\n\nLa **dimensione ottimale dell'impresa** è la quantità che minimizza i costi medi; solo dopo l'impresa verifica se il mercato la può assorbire. I rendimenti di scala vanno tenuti distinti dalla produttività marginale decrescente: questa riguarda l'aumento di un solo input con gli altri fissi, quelli l'aumento di tutti gli input insieme nel lungo periodo.",
+      "punti": [
+        {
+          "testo": "I rendimenti di scala riguardano l'aumento di tutti gli input nella stessa proporzione",
+          "chiavi": [
+            "tutti",
+            "proporzione"
+          ]
+        },
+        {
+          "testo": "Con rendimenti crescenti il costo medio diminuisce",
+          "chiavi": [
+            "crescenti",
+            "diminuisce"
+          ]
+        },
+        {
+          "testo": "Con rendimenti costanti il costo totale è una semiretta dall'origine",
+          "chiavi": [
+            "semiretta"
+          ]
+        },
+        {
+          "testo": "Con rendimenti decrescenti il costo medio aumenta",
+          "chiavi": [
+            "decrescenti",
+            "aumenta"
+          ]
+        },
+        {
+          "testo": "La dimensione ottimale minimizza il costo medio ma va verificata sul mercato",
+          "chiavi": [
+            "minimizza",
+            "mercato"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u04-q041",
+      "lezione": "u04-l3",
+      "livello": "medio",
+      "pagine": [
+        33,
+        35
+      ],
+      "concetti": [
+        "rendimenti-di-scala",
+        "costo-medio",
+        "dimensione-ottimale-dell-impresa"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun caso di rendimenti di scala o la nozione collegata al comportamento del costo medio e del costo totale di lungo periodo.",
+      "coppie": [
+        [
+          "Rendimenti costanti",
+          "Costo medio invariato e costo totale a semiretta"
+        ],
+        [
+          "Rendimenti crescenti",
+          "Costo medio in calo e costo totale sempre più lento"
+        ],
+        [
+          "Rendimenti decrescenti",
+          "Costo medio in aumento e costo totale sempre più ripido"
+        ],
+        [
+          "Dimensione ottimale",
+          "Quantità che minimizza il costo medio"
+        ]
+      ]
+    },
+    {
+      "id": "u04-q042",
+      "lezione": "u04-l4",
+      "livello": "base",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "economie-di-scala",
+        "diseconomie-di-scala",
+        "curva-di-costo-medio-di-lungo-periodo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono le economie di scala e le diseconomie di scala e come si distinguono sul costo medio di lungo periodo?",
+      "risposta": "Si hanno economie di scala quando all'aumentare della quantità prodotta il costo medio di lungo periodo diminuisce; diseconomie di scala quando il costo medio aumenta; rendimenti costanti quando resta uguale. I rendimenti di scala crescenti sono la causa tecnologica delle economie di scala. Sul grafico sono, rispettivamente, il tratto discendente, quello ascendente e il tratto piatto della curva di costo medio di lungo periodo."
+    },
+    {
+      "id": "u04-q043",
+      "lezione": "u04-l4",
+      "livello": "medio",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "economie-di-scala",
+        "costo-medio",
+        "costi-fissi"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Con costi fissi di 100 euro e costo marginale costante di 2 euro, quanto vale il costo medio producendo 50 unità? Si mostri la formula.",
+      "risposta": "Con costo marginale costante m il costo totale è CT = CF + m · q e il costo medio è CMe = CF ÷ q + m. Con CF = 100, m = 2 e q = 50 si ha 100 ÷ 50 + 2 = 4 euro; con q = 100 sarebbe 3 euro. Il costo medio scende verso il valore di m senza raggiungerlo, perché il peso del costo fisso per unità tende a zero ma non si annulla: sono le economie di scala."
+    },
+    {
+      "id": "u04-q044",
+      "lezione": "u04-l4",
+      "livello": "medio",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "economie-di-scala"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono le principali cause delle economie di scala a livello di impianto e a livello di impresa?",
+      "risposta": "A livello di impianto: specializzazione e divisione del lavoro, indivisibilità (certi macchinari esistono solo in dimensioni intere), maggiore efficienza dei macchinari grandi, prodotti congiunti, produzione a stadi successivi, economie di organizzazione. A livello di impresa: costi comuni, economie finanziarie ed economie di scopo, cioè i risparmi che si hanno producendo più beni insieme. Possono anche avere cause tecnologiche, come rendimenti crescenti di scala."
+    },
+    {
+      "id": "u04-q045",
+      "lezione": "u04-l4",
+      "livello": "medio",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "diseconomie-di-scala"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono le cause tipiche delle diseconomie di scala in un'impresa che diventa molto grande?",
+      "risposta": "Le cause sono di tipo organizzativo e umano: problemi di gestione e di coordinamento, perché con l'aumento di dimensioni e complessità l'impresa, per esempio il suo sistema informativo, è più difficile da governare; peggioramento delle relazioni industriali tra datore di lavoro e lavoratori o sindacati; alienazione dei lavoratori, quando il lavoro diventa ripetitivo e noioso oltre una certa dimensione."
+    },
+    {
+      "id": "u04-q046",
+      "lezione": "u04-l4",
+      "livello": "avanzato",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "curva-di-costo-medio-di-lungo-periodo",
+        "dimensione-ottimale-dell-impresa"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché la curva di costo medio di lungo periodo è l'inviluppo delle curve di breve periodo e quali tre tratti presenta?",
+      "risposta": "Ogni impianto ha una curva di costo medio di breve periodo a «U»; l'impresa può passare a un impianto più grande, che ne genera un'altra. La curva di lungo periodo è l'inviluppo, cioè la curva che le avvolge dal basso toccandole. Ha tre tratti: economie di scala (costi medi decrescenti), costi medi costanti con rendimenti costanti e infine diseconomie (costi crescenti). Il tratto piatto indica la dimensione ottimale."
+    },
+    {
+      "id": "u04-q047",
+      "lezione": "u04-l4",
+      "livello": "base",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "economie-di-scala",
+        "costo-marginale",
+        "costo-medio"
+      ],
+      "tipo": "multipla",
+      "domanda": "Se il costo marginale non è costante ma cresce con la quantità, quale forma assume il costo medio?",
+      "opzioni": [
+        "Una retta orizzontale di valore sempre costante",
+        "Sempre crescente fin dall'origine degli assi",
+        "Sempre decrescente fino ad annullarsi del tutto",
+        "Una «U»: prima decresce, poi cresce"
+      ],
+      "corretta": 3,
+      "spiegazione": "Il costo medio decresce finché il costo marginale, crescente, gli sta sotto, poi, dopo l'incrocio nel punto di minimo, cresce: le economie di scala cedono il posto alle diseconomie. Una retta o una curva sempre crescente o decrescente non terrebbero conto dell'incrocio con il costo marginale."
+    },
+    {
+      "id": "u04-q048",
+      "lezione": "u04-l4",
+      "livello": "medio",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "curva-di-costo-medio-di-lungo-periodo",
+        "dimensione-ottimale-dell-impresa"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale situazione descrive il tratto piatto, tra le quantità q1 e q2, della curva di costo medio di lungo periodo?",
+      "opzioni": [
+        "Economie di scala crescenti, con costo medio sempre decrescente",
+        "Costi medi costanti e minimi, con rendimenti di scala costanti",
+        "Diseconomie di scala, con costo medio sempre crescente",
+        "Costo marginale nullo, perché l'impresa non produce più"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il fondo piatto della «U» è il tratto in cui il costo medio è minimo e costante: l'impresa ha esaurito le economie e non ha ancora le diseconomie. A sinistra di q1 il costo medio scende, a destra di q2 sale; il costo marginale non è nullo."
+    },
+    {
+      "id": "u04-q049",
+      "lezione": "u04-l4",
+      "livello": "avanzato",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "dimensione-ottimale-dell-impresa"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel confronto tra i Comuni italiani per spesa pro capite, in quale fascia di popolazione si trova il costo medio più basso?",
+      "opzioni": [
+        "Circa 10.000 abitanti, con spesa più alta ai lati",
+        "Sotto i 500 abitanti, con spesa minima",
+        "Sopra i 100.000 abitanti, nelle città grandi",
+        "In ogni classe la spesa è sostanzialmente uguale"
+      ],
+      "corretta": 0,
+      "spiegazione": "L'esempio mostra una curva a «U»: il minimo della spesa per abitante è nei Comuni intorno ai 10.000 abitanti, mentre sia i più piccoli sia i più grandi spendono di più per abitante. Il dato è illustrativo e privo di data, e non fissa una soglia valida ovunque."
+    },
+    {
+      "id": "u04-q050",
+      "lezione": "u04-l4",
+      "livello": "medio",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "economie-di-scala",
+        "costo-medio",
+        "costo-marginale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Con costo marginale costante il costo medio diminuisce al crescere della produzione e si avvicina al costo marginale dall'alto, senza mai eguagliarlo.",
+      "vero": true,
+      "spiegazione": "Con CMe = CF ÷ q + m il primo termine diminuisce e tende a zero, ma non si annulla finché c'è un costo fisso: il costo medio scende verso m restando sempre sopra di esso. È il caso tipico di economie di scala dovute ai costi fissi."
+    },
+    {
+      "id": "u04-q051",
+      "lezione": "u04-l4",
+      "livello": "medio",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "economie-di-scala"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Le economie di scala nascono soltanto da cause tecnologiche e non da cause organizzative o finanziarie dell'impresa, come i costi comuni e le economie di scopo.",
+      "vero": false,
+      "spiegazione": "Le cause tecnologiche, cioè i rendimenti di scala crescenti, sono solo una parte: ci sono anche cause di impianto, come specializzazione e macchinari grandi, e cause a livello di impresa, come costi comuni, economie finanziarie ed economie di scopo, che non sono tecnologiche in senso stretto."
+    },
+    {
+      "id": "u04-q052",
+      "lezione": "u04-l4",
+      "livello": "medio",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "curva-di-costo-medio-di-lungo-periodo"
+      ],
+      "tipo": "completa",
+      "testo": "La curva di costo medio di lungo periodo è l'{{inviluppo}} delle curve di costo medio di breve periodo, una per ogni impianto, e ha di norma una forma a «U» con il fondo piatto.",
+      "spiegazione": "Ogni impianto dà una curva a «U» di breve periodo; l'impresa sceglie in ogni tratto l'impianto che dà il costo più basso, così la curva di lungo periodo avvolge dal basso tutte le altre. Il fondo piatto indica la dimensione con costi medi minimi e costanti."
+    },
+    {
+      "id": "u04-q053",
+      "lezione": "u04-l4",
+      "livello": "medio",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "curva-di-costo-medio-di-lungo-periodo",
+        "economie-di-scala",
+        "diseconomie-di-scala"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri come si costruisce la curva di costo medio di lungo periodo e quali tratti presenta, spiegando il ruolo di economie e diseconomie.",
+      "traccia": "L'impresa compra un primo macchinario: ne risulta una curva di costo medio di breve periodo a «U». Raggiunto il minimo ha sfruttato tutte le economie di quell'impianto; può allora comprare un secondo impianto, che genera una nuova curva a «U», e se il mercato lo permette un terzo, con il quale i costi medi tornano a salire.\n\nLa curva di lungo periodo è l'**inviluppo** delle curve di breve periodo e ha tre tratti: **economie di scala**, con costi medi decrescenti; costi medi costanti, con rendimenti costanti; **diseconomie di scala**, con costi crescenti.\n\nNel grafico è una «U» con il fondo piatto fra q1 e q2: il tratto piatto indica la dimensione ottimale, che garantisce i costi più bassi. Per questo il costo medio di lungo periodo sta sempre sotto o al più sulle curve di breve, perché nel lungo periodo l'impresa può scegliere l'impianto più adatto a ogni quantità invece di restare vincolata a uno solo.",
+      "punti": [
+        {
+          "testo": "L'impresa parte da un impianto con una curva a U di breve periodo",
+          "chiavi": [
+            "impianto",
+            "breve"
+          ]
+        },
+        {
+          "testo": "La curva di lungo periodo è l'inviluppo delle curve di breve periodo",
+          "chiavi": [
+            "inviluppo"
+          ]
+        },
+        {
+          "testo": "Ha tre tratti: economie, costi costanti, diseconomie",
+          "chiavi": [
+            "tre",
+            "economie",
+            "diseconomie"
+          ]
+        },
+        {
+          "testo": "Il tratto piatto tra q1 e q2 dà la dimensione ottimale",
+          "chiavi": [
+            "piatto",
+            "dimensione"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u04-q054",
+      "lezione": "u04-l4",
+      "livello": "avanzato",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "economie-di-scala",
+        "diseconomie-di-scala",
+        "costi-fissi",
+        "costo-medio"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi che cosa sono economie e diseconomie di scala, con le cause principali e l'esempio del costo medio con costo marginale costante.",
+      "traccia": "Si hanno **economie di scala** quando il costo medio di lungo periodo diminuisce all'aumentare dell'output, **diseconomie di scala** quando aumenta. Con costo marginale costante m, CT = CF + m · q e CMe = CF ÷ q + m: il costo medio parte alto per i costi fissi e si avvicina a m dall'alto; ad esempio con CF = 100 e m = 2 vale 4 a 50 unità e 3 a 100.\n\nLe economie hanno cause tecnologiche e non tecnologiche: a livello di impianto specializzazione, indivisibilità, macchinari grandi; a livello di impresa costi comuni, economie finanziarie e di scopo.\n\nLe diseconomie nascono da problemi di coordinamento e di gestione, peggioramento delle relazioni industriali e alienazione dei lavoratori. Le economie di scala e le diseconomie di scala non si escludono: la stessa impresa può attraversarle in successione man mano che cresce, e il minimo del costo medio segna proprio il passaggio dall'una all'altra.",
+      "punti": [
+        {
+          "testo": "Economie di scala: il costo medio diminuisce con l'output, diseconomie: aumenta",
+          "chiavi": [
+            "diminuisce",
+            "aumenta"
+          ]
+        },
+        {
+          "testo": "Con costo marginale costante CMe è CF diviso q più m",
+          "chiavi": [
+            "cf",
+            "costante"
+          ]
+        },
+        {
+          "testo": "Le economie nascono da specializzazione, macchinari grandi, costi comuni ed economie di scopo",
+          "chiavi": [
+            "specializzazione",
+            "costi comuni"
+          ]
+        },
+        {
+          "testo": "Le diseconomie nascono da coordinamento, relazioni industriali e alienazione",
+          "chiavi": [
+            "coordinamento",
+            "alienazione"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u04-q055",
+      "lezione": "u04-l4",
+      "livello": "medio",
+      "pagine": [
+        36,
+        38
+      ],
+      "concetti": [
+        "curva-di-costo-medio-di-lungo-periodo"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine i passaggi con cui si costruisce la curva di costo medio di lungo periodo partendo dall'acquisto del primo impianto.",
+      "elementi": [
+        "Acquisto del primo macchinario e sua curva a U",
+        "Minimo del costo medio del primo impianto",
+        "Acquisto del secondo impianto e nuova curva a U",
+        "Terzo impianto con costi medi di nuovo crescenti",
+        "Tracciato dell'inviluppo delle curve di breve periodo"
+      ],
+      "spiegazione": "Si parte dal primo impianto e dal minimo della sua curva, poi si aggiunge il secondo impianto con la sua curva, quindi un terzo con costi che risalgono e infine si traccia la curva di lungo periodo che avvolge tutte le curve di breve periodo."
+    }
+  ],
+  "mappa": {
+    "testo": "I costi di produzione",
+    "figli": [
+      {
+        "testo": "I costi di breve periodo",
+        "figli": [
+          {
+            "testo": "Da che cosa dipendono i costi",
+            "nota": "produttività e prezzo degli input",
+            "figli": [
+              {
+                "testo": "Prezzi dei fattori",
+                "nota": "w è il salario, r il costo del capitale",
+                "concetto": "prezzi-dei-fattori-produttivi"
+              },
+              {
+                "testo": "Produttività marginale",
+                "nota": "più rendono gli input, meno costa produrre",
+                "concetto": "produttivita-marginale"
+              },
+              {
+                "testo": "Concorrenza perfetta",
+                "nota": "i prezzi dei fattori sono un dato",
+                "concetto": "concorrenza-perfetta"
+              }
+            ]
+          },
+          {
+            "testo": "Fattori fissi e variabili",
+            "nota": "nel breve periodo almeno uno è fisso",
+            "concetto": "fattori-fissi-e-variabili",
+            "figli": [
+              {
+                "testo": "Costi fissi",
+                "nota": "dovuti anche senza produrre",
+                "concetto": "costi-fissi"
+              },
+              {
+                "testo": "Costi variabili",
+                "nota": "seguono la produzione",
+                "concetto": "costi-variabili"
+              }
+            ]
+          },
+          {
+            "testo": "Costo totale",
+            "nota": "CT = CF + CV, forma a sigmoide",
+            "concetto": "costo-totale",
+            "figli": [
+              {
+                "testo": "Funzione di produzione",
+                "nota": "il costo ne è speculare",
+                "concetto": "funzione-di-produzione"
+              },
+              {
+                "testo": "Legge della produttività marginale decrescente",
+                "nota": "fa salire il costo oltre il flesso",
+                "concetto": "legge-della-produttivita-marginale-decrescente"
+              }
+            ]
+          },
+          {
+            "testo": "Costo medio",
+            "nota": "CT ÷ q, forma a U",
+            "concetto": "costo-medio",
+            "figli": [
+              {
+                "testo": "Costo fisso medio e variabile medio",
+                "nota": "CF ÷ q e CV ÷ q",
+                "concetto": "costo-variabile-medio"
+              }
+            ]
+          },
+          {
+            "testo": "Costo marginale",
+            "nota": "ΔCT ÷ Δq, solo costi variabili",
+            "concetto": "costo-marginale"
+          },
+          {
+            "testo": "Relazione tra medie e marginali",
+            "nota": "se CMg supera CMe, il medio sale",
+            "concetto": "relazione-tra-medie-e-marginali",
+            "figli": [
+              {
+                "testo": "Produttività media",
+                "nota": "massima dove uguaglia la marginale",
+                "concetto": "produttivita-media"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "I costi di lungo periodo",
+        "figli": [
+          {
+            "testo": "Breve e lungo periodo",
+            "nota": "nel lungo tutto si può cambiare",
+            "concetto": "breve-e-lungo-periodo",
+            "figli": [
+              {
+                "testo": "Costi irrecuperabili",
+                "nota": "non esistono nel lungo periodo",
+                "concetto": "costi-irrecuperabili"
+              }
+            ]
+          },
+          {
+            "testo": "Isocosto",
+            "nota": "CT = wL + rK, di solito una retta",
+            "concetto": "isocosto",
+            "figli": [
+              {
+                "testo": "Intercette",
+                "nota": "L = CT0 ÷ w e K = CT0 ÷ r"
+              },
+              {
+                "testo": "Pendenza",
+                "nota": "w ÷ r in valore assoluto"
+              },
+              {
+                "testo": "Esempio con w = 20 e r = 50",
+                "nota": "con 500: L = 25 e K = 10"
+              }
+            ]
+          },
+          {
+            "testo": "Combinazione ottima",
+            "nota": "tangenza tra isocosto e isoquanto",
+            "concetto": "combinazione-ottima-dei-fattori",
+            "figli": [
+              {
+                "testo": "Isoquanto",
+                "nota": "combinazioni con lo stesso output",
+                "concetto": "isoquanto"
+              },
+              {
+                "testo": "Saggio di sostituzione tecnica",
+                "nota": "nell'ottimo è uguale a w ÷ r",
+                "concetto": "saggio-marginale-di-sostituzione-tecnica"
+              },
+              {
+                "testo": "Massimizzazione del profitto",
+                "nota": "si minimizza il costo dell'output",
+                "concetto": "massimizzazione-del-profitto"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "I rendimenti di scala",
+        "figli": [
+          {
+            "testo": "Rendimenti di scala",
+            "nota": "tutti gli input crescono nella stessa proporzione",
+            "concetto": "rendimenti-di-scala",
+            "figli": [
+              {
+                "testo": "Rendimenti costanti",
+                "nota": "output proporzionale, costo medio invariato"
+              },
+              {
+                "testo": "Rendimenti crescenti",
+                "nota": "più che proporzionale, costo medio in calo"
+              },
+              {
+                "testo": "Rendimenti decrescenti",
+                "nota": "meno che proporzionale, costo medio in aumento"
+              }
+            ]
+          },
+          {
+            "testo": "Dimensione ottimale",
+            "nota": "costo medio minimo",
+            "concetto": "dimensione-ottimale-dell-impresa"
+          }
+        ]
+      },
+      {
+        "testo": "Economie e diseconomie di scala",
+        "figli": [
+          {
+            "testo": "Economie di scala",
+            "nota": "il costo medio cala con l'output",
+            "concetto": "economie-di-scala",
+            "figli": [
+              {
+                "testo": "Costo marginale costante",
+                "nota": "CMe = CF ÷ q + m"
+              },
+              {
+                "testo": "Cause a livello di impianto",
+                "nota": "specializzazione, macchinari grandi"
+              },
+              {
+                "testo": "Cause a livello di impresa",
+                "nota": "costi comuni, economie di scopo"
+              }
+            ]
+          },
+          {
+            "testo": "Diseconomie di scala",
+            "nota": "il costo medio cresce con l'output",
+            "concetto": "diseconomie-di-scala",
+            "figli": [
+              {
+                "testo": "Cause delle diseconomie",
+                "nota": "coordinamento, relazioni industriali, alienazione"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "La curva di lungo periodo",
+        "figli": [
+          {
+            "testo": "Curva di costo medio di lungo periodo",
+            "nota": "inviluppo delle curve di breve",
+            "concetto": "curva-di-costo-medio-di-lungo-periodo",
+            "figli": [
+              {
+                "testo": "Un impianto dopo l'altro",
+                "nota": "ogni impianto ha una curva a U"
+              },
+              {
+                "testo": "Tre tratti",
+                "nota": "economie, costi costanti, diseconomie"
+              },
+              {
+                "testo": "Esempio dei Comuni italiani",
+                "nota": "spesa per abitante minima verso i 10.000 abitanti"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

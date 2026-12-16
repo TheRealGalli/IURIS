@@ -1,0 +1,6 @@
+# Diritto del lavoro · d1 · blocco g15 (u26, u27)
+- `oltre-15.json`: 13 voci su 17 (76%), mediana 150 parole; 2 collegamenti nuovi (contratto-di-formazione-e-lavoro→lavoro-pubblico-contrattualizzato, contratto-di-inserimento→apprendistato).
+- `lavoro/parziali/g15-schede-inverse.json`: 13 schede (76%).
+- Verificati in rete: Normattiva (l. n. 297/1982 art. 1; artt. 42-45 d.lgs. n. 81/2015; art. 86 d.lgs. n. 276/2003; art. 1 l. n. 92/2012; art. 118 l. n. 388/2000; art. 8 d.lgs. n. 252/2005; l. n. 845/1978 art. 1; r.d.l. n. 1825/1924 titolo), lavoro.gov.it (adesione automatica, tirocini, Garanzia giovani 2017), EUR-Lex (raccomandazioni 2013 e 2020), INPS (Fondo di garanzia).
+- Non verificati su fonte ufficiale: art. 2120 c.c. letto solo tramite la l. n. 297/1982 (pagina del codice troncata); disciplina transitoria della l. n. 297/1982 (nel testo solo l'entrata in vigore 1° giugno 1982); art. 9 r.d.l. n. 1825/1924; data di lancio italiano di Garanzia giovani (maggio 2014, dall'unità); estensione ai 25-29 anni da fonte regionale; nuove linee guida Stato-Regioni sui tirocini dopo l. n. 234/2021 (non trovate: ultima intesa 25 maggio 2017).
+- Cancello `--stadio oltre`: VERDE, 0 errori, 0 avvisi.

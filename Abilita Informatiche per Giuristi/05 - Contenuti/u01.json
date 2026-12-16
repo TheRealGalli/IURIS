@@ -1,0 +1,2266 @@
+{
+  "id": "u01",
+  "ordine": 1,
+  "titolo": "Il computer, il sistema operativo e le reti",
+  "capitolo": "Hardware, software, sicurezza e reti",
+  "pagine": [
+    1,
+    4
+  ],
+  "abstract": "Come è fatto e come funziona un computer: la macchina di von Neumann, il processore e le memorie, il sistema binario, il sistema operativo con i suoi processi e il file system, i virus e le difese, le reti di calcolatori e il World Wide Web. È la base tecnica che serve a capire tutto il resto del corso.",
+  "note": "Aggiornato: Internet Explorer è stato ritirato da Microsoft nel 2022; oggi i browser più usati sono Chrome, Edge, Firefox e Safari. Il quiz d'esame chiede spesso le sigle (CPU, ALU, RAM, GPU, LAN) e le differenze tra coppie di istituti vicini (hub e switch, circuito e pacchetto).",
+  "noteRedazione": [
+    "Pagine IURIS 1–4 (testo g1), che riscrivono le pp. 1–4 della dispensa (hardware, sistema operativo, sicurezza, reti) con le integrazioni dal quiz d'esame (pp. 1001–1002): hub e switch, ritrasmissione del solo pacchetto corrotto, misure di frequenza e di memoria, gerarchia di ricerca dei dati.",
+    "p. 1: la dispensa mette l'ENIAC dentro la «macchina di von Neumann»; l'ENIAC era a notazione decimale e programmato a mano, la macchina a programma memorizzato e binaria è l'architettura di von Neumann (First Draft of a Report on the EDVAC, 1945: anno non nella dispensa, da manuale). Il testo li distingue. I dischi a memoria flash (SSD) sono un'aggiunta da manuale.",
+    "p. 3: la dispensa scrive che i cavalli di Troia «si riproducono»; un trojan non si replica da solo (si presenta come programma utile): nel testo e nelle voci è corretto. La dispensa colloca il gestore dei processi nel kernel: mantenuto.",
+    "p. 3: quiz «memoria virtuale» (cache, RAM, hard disk): in senso tecnico stretto la memoria virtuale estende la RAM usando spazio sul disco; il quiz indica la gerarchia di ricerca del dato (dispensa p. 3). Risposta mantenuta con la precisazione.",
+    "p. 4: la dispensa scrive «Client/Service» e «Netscape e Explorer»: corretti in client/server e in browser storici. Il CERN come luogo della proposta di Berners-Lee (1989) e il ritiro di Internet Explorer (15 giugno 2022) sono da manuale, non nella dispensa. HTTPS è un'aggiunta da manuale.",
+    "Quiz del blocco coperti per questa unità: esame-quiz-34, 45–59, 61 (vedi resoconto). Nessun agg-NN del piano riguarda l'unità.",
+    "Verifica (dicembre 2026): riletti testo IURIS, sintesi, voci e domande contro le pp. 1–4 della dispensa e i quiz; corretto Mosaic «primo programma di navigazione» (il primo browser, WorldWideWeb, è di Berners-Lee, 1990; Mosaic, 1993, è il primo browser grafico di larga diffusione: storia del web sul sito del CERN); riformulata u01-q023 senza rimando al quesito d'esame."
+  ],
+  "lezioni": [
+    {
+      "id": "u01-l1",
+      "titolo": "Architettura del computer e memorie",
+      "pagine": [
+        1,
+        1
+      ],
+      "minuti": 35,
+      "sintesi": "### Che cos'è un sistema informatico\nUn [[sistema-informatico|sistema informatico]] è l'insieme delle parti che collaborano per elaborare e per memorizzare informazioni. Per capirlo bisogna tenere separati due piani. Il primo è l'**[[sistema-informatico|hardware]]**, cioè i componenti fisici: [[processore-cpu|processore]], memorie, schede, periferiche. Il secondo è il **software**, cioè i programmi che il sistema esegue. Senza software l'hardware è una scatola inerte; senza hardware il software non ha dove girare. Il corso parte da qui perché le regole giuridiche sull'informatica (documento informatico, firma, privacy, reati) si applicano a oggetti che bisogna saper descrivere.\n\n### Dall'ENIAC alla macchina di von Neumann\nI primi calcolatori elettronici, come l'ENIAC costruito negli Stati Uniti, funzionavano con tubi a vuoto e relè, calcolavano in notazione decimale e si programmavano a mano: bisognava collegare cavi e azionare migliaia di interruttori. Cambiare programma significava rimontare la macchina. L'[[architettura-di-von-neumann|architettura di von Neumann]] rovescia l'impostazione: è una **macchina a programma memorizzato**, in cui le istruzioni stanno nella memoria insieme ai dati, e opera in aritmetica binaria. Cambiare programma vuol dire soltanto caricarne un altro in memoria.\n\nL'architettura ha cinque elementi: il [[processore-cpu|processore]] ([[processore-cpu|CPU]]), che esegue i programmi; la [[memoria-centrale|memoria centrale]], che contiene programmi e dati in uso; le periferiche di input, da cui entrano i dati; le periferiche di output, che mostrano i risultati; il **bus di sistema**, il canale che collega tutti gli altri. Il funzionamento è sincrono, cioè scandito da un orologio di sistema: a ogni intervallo la [[processore-cpu|CPU]] legge dalla memoria, elabora e invia il risultato verso le unità di output attraverso il bus. Il bus è quindi la via comune su cui viaggiano dati, indirizzi e segnali di controllo: se è lento, rallenta l'intera macchina.\n\n### Il processore e le sue parti\nIl [[processore-cpu|processore]] è un circuito con milioni di transistor racchiusi in un involucro, il *package*. Esegue le istruzioni con quattro attività ripetute: carica l'istruzione nei **registri**, carica gli eventuali dati che l'istruzione richiede, svolge l'operazione, ne riscrive il risultato in memoria. Dentro il [[processore-cpu|processore]] lavorano tre elementi.\n\n| Elemento | Funzione |\n|---|---|\n| Unità di controllo (*control unit*) | trasferisce le informazioni tra memoria e processore e comanda le altre parti |\n| Registri | piccole memorie interne che conservano per poco tempo i dati arrivati dalla [[memoria-centrale|RAM]] |\n| [[unita-aritmetico-logica|ALU]] (unità aritmetico-logica) | esegue i calcoli aritmetici e le operazioni logiche, sotto il comando dell'unità di controllo |\n\nTutte le operazioni sono sincronizzate dal **clock**: a ogni scatto parte un segnale, e il tempo tra uno scatto e il successivo è il ciclo di clock. Le prestazioni di una CPU dipendono dal repertorio di istruzioni, dalla dimensione dei registri e dalla frequenza del clock, misurata in hertz (oggi in gigahertz, GHz). Contano però anche la quantità di [[memoria-centrale|memoria centrale]] e la velocità del bus: un processore velocissimo con poca RAM resta lento, perché passa il tempo ad aspettare i dati. È il motivo per cui non basta guardare i gigahertz per giudicare un computer.\n\n### Le memorie: centrale, cache e di massa\nLe memorie sono organizzate in livelli, dal più veloce e piccolo al più lento e capiente.\n\n| Memoria | Caratteristiche | Funzione |\n|---|---|---|\n| [[memoria-centrale|Memoria centrale]] (RAM) | molto veloce, volatile: perde i dati senza alimentazione | contiene programmi e dati in uso |\n| [[memoria-centrale|Memoria centrale]] ([[memoria-centrale|ROM]]) | si può solo leggere, non volatile | conserva istruzioni fisse, come il BIOS |\n| [[memoria-cache|Memoria cache]] | temporanea, complessa, molto veloce | tiene i dati richiesti più spesso e accelera il passaggio verso la CPU |\n| [[memoria-di-massa|Memoria di massa]] | permanente, grande capacità, più lenta | archivia dati e programmi che il processore usa solo indirettamente |\n\nLa memoria centrale si può immaginare come una serie di celle, ciascuna con un contenuto: per modificare un dato bisogna indicare in quale cella si trova. La [[memoria-di-massa|memoria di massa]] usa due tecnologie. La **magnetica** registra i dati con impulsi elettrici su dischi o nastri: sono memorie magnetiche l'[[memoria-di-massa|hard disk]] e il floppy disk. L'**ottica** usa un laser che incide piccoli solchi su CD e DVD, che si leggono e, con la masterizzazione, si scrivono. Il floppy disk ha capacità ridotta (1,44 MB) e tempi di accesso lunghi; l'hard disk raggiunge velocità elevate; oggi lo affiancano i dischi a memoria flash (SSD).\n\nLa ragione di questa gerarchia è insieme economica e fisica: le memorie più veloci costano molto e hanno poca capienza, quelle capienti sono lente. Si tiene quindi poco dato nella memoria veloce vicina al processore (la [[memoria-cache|cache]]), un'area di lavoro media nella RAM e un grande archivio lento nel disco, così da avere velocità dove serve e capienza dove basta.\n\n### Scheda video, GPU e BIOS\nLa [[scheda-video-e-gpu|scheda video]] elabora le immagini destinate al monitor. Può essere dotata di **[[scheda-video-e-gpu|GPU]]** (*graphics processing unit*), un'unità di elaborazione specializzata nei calcoli grafici, che alleggerisce il processore centrale; senza GPU le immagini passano direttamente dalla CPU. Se la memoria propria della scheda non basta, si ricorre a una **memoria condivisa**, che sottrae una parte della memoria centrale.\n\nIl **BIOS** è un insieme di istruzioni contenuto nella ROM della scheda madre. All'accensione avvia il **POST**, un controllo di integrità dell'hardware; poi carica il sistema operativo. È il motivo per cui, appena si preme il pulsante di accensione, il computer sa che cosa fare anche se la memoria di massa non è ancora stata letta.\n\n### Come si leggono le misure\nLe grandezze non vanno confuse: la frequenza del processore si esprime in hertz (una CPU da 4 GHz); la capacità delle memorie in byte e multipli (16 GB di RAM, 2 TB di hard disk). Un enunciato come «CPU da 4 GHz, 16 GB di RAM, 2 TB di disco» è coerente; scambiare le unità lo rende privo di senso.",
+      "puntiChiave": [
+        "Il sistema informatico è l'insieme di hardware (componenti fisici) e software (programmi) che collaborano per elaborare e memorizzare informazioni.",
+        "La macchina di von Neumann è a programma memorizzato e binaria: CPU, memoria centrale, periferiche di input e di output, bus di sistema; l'ENIAC era decimale e programmato a mano.",
+        "Il processore carica l'istruzione nei registri, carica i dati, esegue l'operazione, memorizza il risultato; l'unità di controllo coordina e l'ALU calcola.",
+        "Le prestazioni della CPU dipendono da istruzioni, registri e frequenza di clock (in hertz), ma anche da RAM e velocità del bus.",
+        "La RAM è veloce e volatile, la ROM si legge soltanto ed è non volatile; la cache accelera il passaggio dei dati più usati verso la CPU.",
+        "La memoria di massa è permanente: magnetica (hard disk, floppy) o ottica (CD, DVD con laser).",
+        "La GPU è il processore specializzato nei calcoli grafici della scheda video; il BIOS, nella ROM, esegue il POST e carica il sistema operativo."
+      ],
+      "memoria": [
+        {
+          "voce": "CPU",
+          "dettaglio": "unità di elaborazione; contiene unità di controllo, registri e ALU"
+        },
+        {
+          "voce": "ALU",
+          "dettaglio": "unità aritmetico-logica, contenuta nella CPU"
+        },
+        {
+          "voce": "RAM",
+          "dettaglio": "memoria centrale veloce e volatile"
+        },
+        {
+          "voce": "ROM",
+          "dettaglio": "memoria centrale di sola lettura, non volatile"
+        },
+        {
+          "voce": "Hard disk",
+          "dettaglio": "memoria di massa magnetica"
+        },
+        {
+          "voce": "CD e DVD",
+          "dettaglio": "memoria di massa ottica (laser)"
+        },
+        {
+          "voce": "Misure",
+          "dettaglio": "frequenza in hertz (GHz), memoria in byte (GB, TB)"
+        }
+      ],
+      "concetti": [
+        "sistema-informatico",
+        "architettura-di-von-neumann",
+        "processore-cpu",
+        "unita-aritmetico-logica",
+        "memoria-centrale",
+        "memoria-cache",
+        "memoria-di-massa",
+        "scheda-video-e-gpu"
+      ]
+    },
+    {
+      "id": "u01-l2",
+      "titolo": "Software, sistema operativo e sicurezza informatica",
+      "pagine": [
+        2,
+        3
+      ],
+      "minuti": 36,
+      "sintesi": "### Scheda madre, periferiche e sistema binario\nLa **scheda madre** raccoglie i circuiti del sistema e coordina l'attività dei componenti. Li governa un insieme di circuiti detto *chipset*, formato da northbridge e southbridge: il primo gestisce i dispositivi veloci (RAM, CPU, scheda video), il secondo le unità di ingresso e di uscita, e fa da intermediario. Le **periferiche** permettono ai dati di entrare e di uscire: sono dispositivi di ingresso la tastiera, il mouse, lo scanner e la webcam; di uscita il monitor e le stampanti (ad impatto, ad aghi, a getto d'inchiostro, laser).\n\nIl computer lavora con circuiti che distinguono solo due livelli di tensione, alto e basso. Per questo si usa il [[sistema-binario|sistema binario]]: ogni cifra, detta *bit*, vale 0 o 1. Otto bit formano un *byte*; le unità successive crescono di 1024 volte alla volta.\n\n| Unità | Valore |\n|---|---|\n| Byte | 8 bit |\n| Kilobyte (KB) | 1024 byte |\n| Megabyte (MB) | 1024 KB |\n| Gigabyte (GB) | 1024 MB |\n| Terabyte (TB) | 1024 GB |\n\n### Software operativo e applicativo\nIl software è l'insieme dei programmi che il calcolatore può eseguire, e si divide in due categorie. Il [[software-operativo-e-applicativo|software operativo]] gestisce l'intero sistema e dialoga con l'hardware connesso; il [[software-operativo-e-applicativo|software applicativo]] serve a funzioni specifiche, come i programmi per l'ufficio o la posta elettronica. Il rapporto è gerarchico: un'applicazione parla con la macchina soltanto tramite il [[sistema-operativo|sistema operativo]]. Windows, per esempio, è un software operativo; un programma di videoscrittura è un'applicazione.\n\n### Il sistema operativo: kernel e shell\nIl [[sistema-operativo|sistema operativo]] gestisce le risorse hardware e software e le mette a disposizione dei programmi applicativi; inoltre mette la macchina in comunicazione con la persona, rendendo semplici operazioni complesse. Ha due parti, indipendenti ma cooperanti.\n\n| Parte | Dove sta | Che cosa fa |\n|---|---|---|\n| [[kernel-e-shell|Kernel]] | nel nucleo, a contatto con la macchina fisica | governa processore, memoria e dispositivi di ingresso e uscita |\n| [[kernel-e-shell|Shell]] | all'esterno, vicina all'utente | riceve e interpreta i comandi; è un'interfaccia grafica (GUI, a finestre) o a riga di comando |\n\n### Multitasking, programmi e processi\nUn sistema **monotasking** esegue un programma alla volta; un sistema [[multitasking|multitasking]] ne svolge più insieme, e oggi lo sono quasi tutti. Va distinto il **programma**, insieme statico di istruzioni da eseguire in ordine, dal [[processo-informatico|processo]], entità dinamica: il programma in esecuzione, a cui il sistema assegna una porzione di memoria, i dati da elaborare e le variabili. Ogni programma avviato genera un [[processo-informatico|processo]]; in un sistema [[multitasking|multitasking]] più [[processo-informatico|processi]] coesistono. Il Task Manager (si apre con CTRL+ALT+CANC) elenca i processi attivi e serve, quando il sistema si blocca, per chiudere quello che dà problemi.\n\n### Gerarchia a strati, processi e memoria\nLa risorsa principale è il processore, perciò il [[sistema-operativo|sistema operativo]] costruisce una gerarchia di macchine virtuali, in cui ogni strato usa le risorse di quello sottostante. Dal basso verso l'alto: macchina fisica reale; gestore dei processi (il [[kernel-e-shell|kernel]]), che divide la CPU simulando un sistema con più processori; gestore della memoria, che assegna la RAM; gestore delle periferiche; [[file-system|file system]]; applicazioni. Il gestore dei processi è il più importante e il più vicino alla macchina fisica. La struttura a strati ha una ragione pratica: ogni livello nasconde a quello superiore i dettagli dell'hardware e gli offre una macchina semplificata, per cui un programma applicativo non deve sapere come è fatto il disco o quanti processori ci sono.\n\nIl tempo che la CPU dedica a ogni programma è il *[[multitasking|time slice]]*: allo scadere, il sistema salva il contesto del processo e passa al successivo. Il nuovo processo entra nella coda di *Ready*, da cui passa a *Running*, lo stato di esecuzione; se gli serve una periferica o un dato esterno, finisce nella coda di *Waiting*. Anche la ricerca dei dati è a livelli: la CPU cerca nella cache, poi nella memoria centrale, poi nella memoria di massa. Questa catena è talvolta chiamata «memoria virtuale» in senso lato; in senso tecnico stretto la memoria virtuale estende la RAM sul disco.\n\n### Il file system\nNella memoria di massa i dati si organizzano in **file**, e la parte del sistema operativo che li gestisce è il [[file-system|file system]]: dà a ogni file un nome e una posizione. I file stanno in contenitori virtuali: il più grande è la radice, che contiene le directory (cartelle).\n\n### Sicurezza informatica: virus e malware\nLa causa principale dei malfunzionamenti è il [[virus-informatico|virus informatico]], che si rende invisibile, aggira le protezioni, corrompe i dati e si diffonde in rete. Il *trigger* è la condizione che fa scattare l'azione; il *payload* è l'azione vera e propria. **Malware** indica tutti i programmi dannosi (*malicious software*). Un [[virus-informatico|virus]] infetta altri programmi inserendovi una propria copia.\n\n| Tipo | Come agisce |\n|---|---|\n| Virus macro | colpisce i file di applicazioni che usano le macro |\n| Virus polimorfo | ha una parte cifrata (il virus) e una che la decifra e la esegue |\n| Virus stealth | usa tecniche per eludere gli antivirus |\n| Retrovirus | attacca gli antivirus per neutralizzarli |\n| [[virus-informatico|Worm]] | si diffonde in rete da solo, senza agganciarsi ad altri programmi: non è considerato un virus |\n| Cavallo di Troia | si presenta come programma utile ma opera di nascosto per fare danni |\n\nPer difendersi servono due strumenti. L'[[antivirus-e-firewall|antivirus]] cerca i virus in due modi: consultando un archivio dei virus noti e con la ricerca euristica, che intercetta quelli non ancora conosciuti; il *behavior blocker* blocca le azioni tipiche dei programmi malevoli. Il [[antivirus-e-firewall|firewall]], hardware o software, si colloca tra internet e la rete locale: filtra tutti i pacchetti in transito e blocca quelli pericolosi.",
+      "puntiChiave": [
+        "Il sistema binario usa due livelli di tensione: il bit vale 0 o 1, otto bit formano un byte e ogni multiplo vale 1024 volte il precedente.",
+        "Il software operativo gestisce l'hardware; il software applicativo svolge funzioni specifiche e dialoga con la macchina solo tramite il sistema operativo.",
+        "Il sistema operativo ha il kernel (nucleo, a contatto con la macchina) e la shell (interfaccia verso l'utente, grafica o a riga di comando).",
+        "Il programma è statico; il processo è il programma in esecuzione; il multitasking permette di eseguire più processi insieme.",
+        "I processi si alternano così: coda di Ready, Running per un time slice, ritorno in Ready, oppure Waiting se serve una periferica o un dato esterno.",
+        "La gerarchia a strati ha in basso la macchina fisica e il gestore dei processi, poi memoria, periferiche, file system e applicazioni.",
+        "Il file system gestisce la memoria di massa associando a ogni file un nome e una posizione, in directory a partire dalla radice.",
+        "Virus, worm e cavalli di Troia sono malware; l'antivirus usa archivio ed euristica, il firewall filtra i pacchetti tra internet e rete locale."
+      ],
+      "memoria": [
+        {
+          "voce": "Bit e byte",
+          "dettaglio": "8 bit = 1 byte; 1024 byte = 1 KB"
+        },
+        {
+          "voce": "Windows",
+          "dettaglio": "esempio di software operativo"
+        },
+        {
+          "voce": "Kernel",
+          "dettaglio": "nucleo del sistema operativo, a contatto con la macchina"
+        },
+        {
+          "voce": "Time slice",
+          "dettaglio": "intervallo di CPU assegnato a ogni processo (sistema multitasking)"
+        },
+        {
+          "voce": "Stati del processo",
+          "dettaglio": "Ready, Running, Waiting"
+        },
+        {
+          "voce": "Task Manager",
+          "dettaglio": "CTRL+ALT+CANC, elenco dei processi"
+        },
+        {
+          "voce": "Antivirus",
+          "dettaglio": "archivio dei virus noti e ricerca euristica"
+        }
+      ],
+      "concetti": [
+        "sistema-binario",
+        "software-operativo-e-applicativo",
+        "sistema-operativo",
+        "kernel-e-shell",
+        "multitasking",
+        "processo-informatico",
+        "file-system",
+        "virus-informatico",
+        "antivirus-e-firewall"
+      ]
+    },
+    {
+      "id": "u01-l3",
+      "titolo": "Reti di calcolatori e World Wide Web",
+      "pagine": [
+        4,
+        4
+      ],
+      "minuti": 35,
+      "sintesi": "### Che cos'è una rete di calcolatori\nUna [[rete-di-calcolatori|rete di calcolatori]] è una struttura in cui più dispositivi autonomi, collegati tra loro, possono condividere dati e risorse. È autonomo ogni apparato in grado di elaborare per conto proprio, anche quando scambia informazioni con gli altri. Quattro sono i caratteri della [[rete-di-calcolatori|rete]]: ogni dispositivo è autonomo; le unità sono connesse per scambiare informazioni; il collegamento usa mezzi fisici, come i cavi, oppure il wireless; i singoli computer sono i nodi, detti anche *host*.\n\n### Estensione e topologia\nPer estensione geografica si distinguono tre tipi di [[rete-di-calcolatori|rete]], tutti compresi nella [[rete-di-calcolatori|rete di calcolatori]] in senso generale: la **LAN** (rete locale) connette apparati in ambienti piccoli e circoscritti; la **MAN** (rete metropolitana) estende la LAN a un'area urbana; la **WAN** (rete geografica) collega macchine non vicine tramite canali di comunicazione.\n\nLa classificazione per [[topologie-di-rete|topologia]] descrive come la rete è costruita.\n\n| [[topologie-di-rete|Topologia]] | Come è fatta | Come viaggiano i dati |\n|---|---|---|\n| Anello | un solo cavo forma un percorso chiuso che unisce i computer | il segnale percorre l'anello; si usa il [[protocolli-di-accesso|token ring]] |\n| Bus | un cavo unico a cui sono collegati tutti i nodi | le informazioni raggiungono tutti, ma solo il destinatario le elabora (*broadcast*) |\n| Stella | tutti i computer fanno capo a un dispositivo centrale | il dispositivo centrale smista i dati: un [[topologie-di-rete|hub]] o uno [[topologie-di-rete|switch]] |\n\nNella stella il nodo centrale può essere di due tipi. L'**[[topologie-di-rete|hub]]** ripete il messaggio a tutti gli host collegati; lo **[[topologie-di-rete|switch]]** lo inoltra soltanto all'host destinatario, e per questo è più efficiente. Entrambi si usano nelle [[rete-di-calcolatori|reti]] a stella; lo switch è il dispositivo tipico delle [[rete-di-calcolatori|reti]] a stella moderne.\n\n### I protocolli di accesso\nI [[protocolli-di-accesso|protocolli di accesso]] stabiliscono chi può trasmettere, quali regole valgono in ricezione e come comportarsi se due messaggi entrano in collisione. Nelle reti ad anello vale il **[[protocolli-di-accesso|token ring]]**: un *token*, un gruppo di bit con informazioni di controllo, circola sull'anello e solo l'host che lo possiede può trasmettere. Nelle reti a bus, come Ethernet, si usa il **[[protocolli-di-accesso|CSMA/CD]]**: ogni messaggio va a tutti i computer del bus e ciascuno trattiene solo quelli indirizzati a sé; prima di inviare, un computer aspetta che il bus sia libero; se avviene una collisione, dopo un intervallo ogni computer coinvolto ritenta.\n\n### Peer to peer e client/server\nLe due impostazioni si confrontano così.\n\n| | Peer to peer | [[modello-client-server|Client/server]] |\n|---|---|---|\n| Ruoli | tutti i nodi hanno pari ruolo | un computer chiede (client), un altro risponde (server) |\n| Risorse | condivise da ogni nodo | messe a disposizione dal server |\n| Se un computer si ferma | diventano indisponibili solo le sue risorse | se si ferma il server, il servizio non è raggiungibile |\n| Controllo | nessuno al centro | il server supervisiona e può applicare politiche di protezione |\n\nNelle reti *peer to peer* tutti i nodi condividono dati e risorse, e la condivisione può riguardare una grande quantità di materiali. Nel [[modello-client-server|modello client/server]] un computer interroga per ricevere informazioni (client) e un altro le fornisce (server): il server assume un ruolo di supervisione e può applicare politiche di protezione, per esempio limitando chi può leggere o modificare certi dati.\n\n### Commutazione di circuito e di pacchetto\nLe [[reti-a-commutazione|reti a commutazione]] collegano macchine non vicine: i dati passano di nodo in nodo. Nella commutazione di circuito si riserva un percorso fisso per tutta la comunicazione, come nel sistema telefonico. Nella commutazione di pacchetto il messaggio è diviso in piccoli blocchi, i pacchetti, ciascuno con l'indirizzo di destinazione; non c'è un percorso prestabilito e i pacchetti possono seguire strade diverse. Se un pacchetto arriva corrotto, si ritrasmette solo quello. Per collegare due computer in segmenti di rete diversi a commutazione di pacchetto serve il **router**. Il vantaggio della commutazione di pacchetto è l'uso efficiente dei collegamenti: la stessa linea è condivisa da molte comunicazioni e non resta occupata da una sola, anche quando questa tace.\n\n### Il World Wide Web\nIl [[world-wide-web|World Wide Web]] nasce nel 1989: [[tim-berners-lee|Tim Berners-Lee]], al CERN, ideò uno strumento per far scambiare materiale scientifico ai ricercatori di università diverse. Il progetto si fonda sul concetto di **ipertesto**: un insieme di documenti uniti da collegamenti (link) che possono trovarsi su computer diversi della rete e formano una ragnatela, in inglese *web*. Chi legge un documento può così passare con un clic a un altro, ovunque si trovi.\n\nIl primo browser in assoluto, WorldWideWeb, lo scrive lo stesso Berners-Lee al CERN nel 1990; nel 1993 compare Mosaic, il primo browser grafico di larga diffusione, che rende il web accessibile a tutti e ne favorisce la diffusione. Dopo Mosaic vennero Netscape e Internet Explorer, quest'ultimo ritirato nel 2022; oggi i browser più usati sono Chrome, Edge, Firefox e Safari.\n\n### Browser, HTTP e motori di ricerca\nIl **browser** è il programma che permette di navigare. La navigazione è un collegamento tra due computer remoti secondo il modello client/server: il browser, che fa da client, chiede una pagina a un server, che la invia, e provvede a ricomporla sullo schermo. I dati viaggiano con il protocollo **HTTP**, oggi di norma nella versione cifrata HTTPS, che protegge la comunicazione da intercettazioni. I **motori di ricerca**, come Google, consentono di cercare qualsiasi informazione in rete: si inseriscono parole chiave in un'interfaccia grafica e il motore restituisce un elenco di pagine pertinenti. Web e internet non sono sinonimi: internet è l'insieme delle reti fisiche collegate, il web è uno dei servizi che le usano.",
+      "puntiChiave": [
+        "La rete di calcolatori collega dispositivi autonomi, detti nodi o host, per condividere dati e risorse con cavi o wireless.",
+        "Per estensione le reti sono LAN (locale), MAN (metropolitana) e WAN (geografica).",
+        "Le topologie sono anello (token ring), bus (broadcast, CSMA/CD) e stella (dispositivo centrale: hub o switch).",
+        "L'hub ripete il messaggio a tutti gli host; lo switch lo inoltra solo al destinatario.",
+        "Il token ring consente di trasmettere solo a chi possiede il token; il CSMA/CD gestisce le collisioni sul bus attendendo che sia libero.",
+        "Il modello client/server distingue chi chiede e chi risponde; nelle reti peer to peer ogni nodo condivide risorse.",
+        "La commutazione di circuito riserva un percorso fisso; quella di pacchetto divide il messaggio in pacchetti che viaggiano anche per vie diverse e si ritrasmettono uno per uno.",
+        "Il Web nasce nel 1989 con Tim Berners-Lee sull'idea di ipertesto; Mosaic (1993) è il primo browser e i dati viaggiano via HTTP."
+      ],
+      "memoria": [
+        {
+          "voce": "LAN, MAN, WAN",
+          "dettaglio": "locale, metropolitana, geografica"
+        },
+        {
+          "voce": "Token ring",
+          "dettaglio": "protocollo delle reti ad anello"
+        },
+        {
+          "voce": "CSMA/CD",
+          "dettaglio": "protocollo del bus Ethernet con rilevazione delle collisioni"
+        },
+        {
+          "voce": "Switch",
+          "dettaglio": "inoltra solo al destinatario, nelle reti a stella"
+        },
+        {
+          "voce": "Router",
+          "dettaglio": "collega segmenti di rete a commutazione di pacchetto"
+        },
+        {
+          "voce": "1989",
+          "dettaglio": "nascita del World Wide Web (Berners-Lee)"
+        },
+        {
+          "voce": "1993",
+          "dettaglio": "Mosaic, primo browser"
+        }
+      ],
+      "concetti": [
+        "rete-di-calcolatori",
+        "topologie-di-rete",
+        "protocolli-di-accesso",
+        "modello-client-server",
+        "reti-a-commutazione",
+        "world-wide-web",
+        "tim-berners-lee"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "sistema-informatico",
+      "nome": "Sistema informatico",
+      "tipo": "concetto",
+      "alias": [
+        "computer",
+        "elaboratore"
+      ],
+      "breve": "Insieme di hardware e software che collaborano per elaborare e memorizzare informazioni.",
+      "definizione": "Insieme delle parti che collaborano per elaborare e memorizzare informazioni, formato da due piani distinti: l'hardware, cioè i componenti fisici (processore, memorie, schede, periferiche), e il software, cioè l'insieme dei programmi eseguiti dal sistema. Senza software la macchina resta inerte, senza hardware i programmi non hanno dove funzionare. È il punto di partenza della materia, perché le norme sul documento informatico, sulla firma elettronica, sulla protezione dei dati e sui reati informatici si applicano a oggetti che occorre saper descrivere. Si distingue dal semplice computer perché comprende anche programmi e, nelle reti, le connessioni.",
+      "pagine": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "architettura-di-von-neumann",
+      "nome": "Architettura di von Neumann",
+      "tipo": "concetto",
+      "alias": [
+        "macchina di von Neumann",
+        "macchina a programma memorizzato"
+      ],
+      "breve": "Modello di calcolatore a programma memorizzato e aritmetica binaria: CPU, memoria, input, output, bus.",
+      "definizione": "Modello di calcolatore elettronico descritto dal matematico John von Neumann a metà degli anni Quaranta del XX secolo d.C., fondato su due idee: le istruzioni stanno in memoria insieme ai dati (macchina a programma memorizzato) e il calcolo avviene in aritmetica binaria. Si compone di un processore (CPU), di una memoria centrale, di periferiche di input e di output e di un bus di sistema che collega gli elementi; il funzionamento è sincrono, scandito da un orologio. Si distingue dai calcolatori come l'ENIAC, decimali e programmati a mano con cavi e interruttori: per cambiare programma basta qui caricarne un altro in memoria. È ancora la base dei computer attuali.",
+      "pagine": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "processore-cpu",
+      "nome": "Processore (CPU)",
+      "tipo": "concetto",
+      "alias": [
+        "CPU",
+        "unità centrale di elaborazione",
+        "processore"
+      ],
+      "breve": "Circuito che esegue i programmi contenuti nella memoria centrale; comprende unità di controllo, registri e ALU.",
+      "definizione": "Circuito integrato con milioni di transistor, racchiuso in un involucro detto package, che esegue i programmi contenuti nella memoria centrale. Ripete quattro attività: carica l'istruzione nei registri, carica i dati richiesti, svolge l'operazione, ne memorizza il risultato. Al suo interno lavorano l'unità di controllo, che coordina il trasferimento delle informazioni, i registri, piccole memorie interne, e l'ALU, che calcola. Tutto è scandito dal clock, il cui ciclo sincronizza le parti. Le prestazioni dipendono da repertorio di istruzioni, dimensione dei registri e frequenza di clock (in hertz), ma anche da memoria centrale e velocità del bus.",
+      "pagine": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "unita-aritmetico-logica",
+      "nome": "Unità aritmetico-logica (ALU)",
+      "tipo": "concetto",
+      "alias": [
+        "ALU"
+      ],
+      "breve": "Circuito del processore che esegue i calcoli aritmetici e le operazioni logiche, comandato dall'unità di controllo.",
+      "definizione": "Circuito contenuto nel processore che esegue i calcoli aritmetici e le operazioni logiche, come i confronti, sui dati caricati nei registri. Lavora sotto la direzione dell'unità di controllo, che stabilisce quale operazione compiere e dove trasferire il risultato, ed è sincronizzata dal clock come le altre parti. Non va confusa con la CPU: ne è soltanto una parte, come lo sono l'unità di controllo e i registri. Il significato di ALU (unità aritmetico-logica contenuta nella CPU) è una delle domande tipiche dell'esame scritto di informatica.",
+      "pagine": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "memoria-centrale",
+      "nome": "Memoria centrale (RAM e ROM)",
+      "tipo": "concetto",
+      "alias": [
+        "RAM",
+        "ROM",
+        "memoria principale"
+      ],
+      "breve": "Memoria direttamente accessibile al processore, fatta di celle: la RAM è veloce e volatile, la ROM è di sola lettura.",
+      "definizione": "Memoria direttamente usata dal processore per programmi e dati in esecuzione, immaginabile come una serie di celle: per cambiare un dato bisogna indicare la posizione della cella. Ha due tipi. La RAM è molto veloce ma volatile, perché conserva l'informazione solo finché c'è alimentazione; la ROM può essere soltanto letta e mantiene i dati anche a macchina spenta, per cui contiene istruzioni fisse come il BIOS. Si distingue dalla memoria cache, più piccola e veloce, e dalla memoria di massa, permanente ma lenta. Quantità e velocità della memoria centrale incidono sulle prestazioni complessive.",
+      "pagine": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "memoria-cache",
+      "nome": "Memoria cache",
+      "tipo": "concetto",
+      "alias": [
+        "cache"
+      ],
+      "breve": "Memoria temporanea e veloce che trattiene i dati usati più spesso e accelera il loro passaggio dalla memoria centrale alla CPU.",
+      "definizione": "Memoria temporanea, complessa, collocata tra la memoria centrale e il processore, che conserva i dati ai quali si accede con maggiore frequenza. Serve a velocizzare il trasferimento verso la CPU: se il dato richiesto è già in cache, non occorre andarlo a prendere nella RAM. Nella ricerca dei dati è il primo livello consultato: se il dato manca si passa alla memoria centrale e poi alla memoria di massa. Si distingue dalla RAM per velocità e capienza (più veloce, più piccola) e dalla memoria di massa perché non è permanente. Con RAM e disco forma la gerarchia di memorie.",
+      "pagine": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "memoria-di-massa",
+      "nome": "Memoria di massa",
+      "tipo": "concetto",
+      "alias": [
+        "memoria secondaria"
+      ],
+      "breve": "Memoria permanente e capiente (magnetica o ottica) i cui dati il processore usa solo indirettamente.",
+      "definizione": "Memoria caratterizzata dalla possibilità di conservare una grande quantità di dati in modo permanente; il processore può sfruttarne il contenuto solo indirettamente, dopo averlo caricato in RAM. Si basa su due tecnologie. La magnetica registra i dati con impulsi elettrici su dischi o nastri: sono memorie magnetiche l'hard disk, molto veloce, e il floppy disk, di capacità bassa (1,44 MB) e accesso lento. L'ottica usa un laser che incide solchi su CD o DVD, che oltre a essere letti si scrivono con la masterizzazione. Oggi si usano anche dischi a memoria flash (SSD). Dei dati su di essa si occupa il file system.",
+      "pagine": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "scheda-video-e-gpu",
+      "nome": "Scheda video e GPU",
+      "tipo": "concetto",
+      "alias": [
+        "scheda grafica",
+        "GPU",
+        "acceleratore grafico"
+      ],
+      "breve": "Dispositivo che elabora le immagini per il monitor; la GPU è il processore specializzato nei calcoli grafici.",
+      "definizione": "La scheda video è il dispositivo che elabora le immagini trasferite sul monitor. Può essere dotata di GPU (*graphics processing unit*), un acceleratore grafico, cioè un processore specifico per le elaborazioni grafiche che alleggerisce il processore centrale; se non c'è, le immagini passano direttamente dalla CPU. Quando la memoria propria della scheda non basta, può usare parte della memoria centrale: si parla allora di scheda a memoria condivisa. Si distingue dalla CPU per la specializzazione: la GPU lavora solo sulla grafica, mentre la CPU esegue i programmi in generale.",
+      "pagine": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "sistema-binario",
+      "nome": "Sistema binario, bit e byte",
+      "tipo": "concetto",
+      "alias": [
+        "bit",
+        "byte",
+        "codice binario"
+      ],
+      "breve": "Sistema di numerazione a due cifre (0 e 1) usato dai circuiti del computer; otto bit formano un byte.",
+      "definizione": "Sistema di numerazione che usa due sole cifre, 0 e 1, perché i circuiti del computer distinguono due livelli di tensione, alto e basso. Ogni cifra è un bit; otto bit formano un byte, e le unità superiori crescono di 1024 volte: 1 kilobyte (KB) = 1024 byte, 1 megabyte (MB) = 1024 KB, 1 gigabyte (GB) = 1024 MB, 1 terabyte (TB) = 1024 GB. Le misure vanno tenute distinte: la capacità di RAM e dischi si esprime in byte e multipli, la frequenza del processore in hertz. È il linguaggio di base su cui si fondano la memoria, i programmi e la cifratura dei dati.",
+      "pagine": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "software-operativo-e-applicativo",
+      "nome": "Software operativo e software applicativo",
+      "tipo": "concetto",
+      "alias": [
+        "software di base",
+        "applicazione"
+      ],
+      "breve": "Software operativo: gestisce il sistema e l'hardware; software applicativo: programmi per funzioni specifiche.",
+      "definizione": "Le due categorie in cui si divide il software. Il software operativo gestisce l'intero sistema interagendo con le componenti hardware collegate: l'esempio principale è il sistema operativo, come Windows. Il software applicativo comprende i programmi per funzioni particolari, come le suite per l'ufficio (Office, OpenOffice) o la ricezione della posta elettronica. Il rapporto è gerarchico: l'applicazione non parla con la macchina direttamente ma tramite il sistema operativo, che le fornisce l'accesso alle risorse. Si distingue dall'hardware, che è la parte fisica del sistema informatico, mentre qui si tratta di programmi.",
+      "pagine": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "sistema-operativo",
+      "nome": "Sistema operativo",
+      "tipo": "concetto",
+      "alias": [
+        "SO",
+        "OS"
+      ],
+      "breve": "Software che gestisce le risorse hardware e software, le offre ai programmi e rende facile l'uso della macchina.",
+      "definizione": "Principale software operativo, che gestisce le risorse hardware e software e ne dà l'accesso ai programmi applicativi, mettendo inoltre la macchina in comunicazione con la persona, che può compiere con facilità operazioni complesse. Si compone di kernel e shell. Organizza una struttura a strati di macchine virtuali, in cui ogni livello usa le risorse del livello sottostante: macchina fisica, gestore dei processi, gestore della memoria, gestore delle periferiche, file system, applicazioni. Lo strato più importante, il gestore dei processi, è il più vicino alla macchina fisica. Windows ne è un esempio.",
+      "pagine": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "kernel-e-shell",
+      "nome": "Kernel e shell",
+      "tipo": "concetto",
+      "alias": [
+        "kernel",
+        "shell",
+        "nucleo"
+      ],
+      "breve": "Le due parti del sistema operativo: il kernel governa direttamente le risorse, la shell riceve i comandi dell'utente.",
+      "definizione": "Le due componenti del sistema operativo. Il kernel è il nucleo: gestisce direttamente risorse come processore, memoria e dispositivi di input e output ed è a diretto contatto con la macchina fisica. La shell è l'interfaccia esterna, vicina all'utente, che accetta e interpreta i comandi: è spesso un'interfaccia grafica (GUI, a finestre), ma può essere a riga di comando (prompt dei comandi). Le due parti interagiscono ma sono indipendenti: si può cambiare la shell senza toccare il kernel. Il kernel, nella gerarchia a strati, coincide con il gestore dei processi.",
+      "pagine": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "multitasking",
+      "nome": "Multitasking e time slice",
+      "tipo": "concetto",
+      "alias": [
+        "time slice",
+        "monotasking"
+      ],
+      "breve": "Capacità del sistema operativo di eseguire più processi insieme dividendo il tempo della CPU in intervalli (time slice).",
+      "definizione": "Capacità del sistema operativo di eseguire più programmi contemporaneamente: oggi quasi tutti i sistemi lo sono, mentre un sistema monotasking esegue i programmi uno alla volta. La CPU è condivisa tra i processi con intervalli di tempo detti time slice: allo scadere, il sistema salva il contesto del processo e passa al successivo. Il sistema simula così più processori su uno solo. Si distingue dal monotasking per la presenza di più processi coesistenti; il time slice è il concetto tipico del multitasking e l'esame lo collega direttamente a questo tipo di sistema.",
+      "pagine": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "processo-informatico",
+      "nome": "Processo (programma in esecuzione)",
+      "tipo": "concetto",
+      "alias": [
+        "processo",
+        "processi"
+      ],
+      "breve": "Entità dinamica formata da un programma in esecuzione; passa tra gli stati Ready, Running e Waiting.",
+      "definizione": "Programma in esecuzione: un'entità dinamica cui il sistema operativo assegna uno spazio di memoria, i dati da elaborare e le variabili. Si distingue dal programma, che è un insieme statico di istruzioni da eseguire in ordine; ogni programma avviato lancia un processo, e in un sistema multitasking più processi coesistono. Il suo ciclo è: nella coda di Ready il processo attende il turno, in Running è eseguito per un time slice e poi torna in Ready; se gli serve una periferica o un dato esterno passa in coda di Waiting. Il Task Manager elenca i processi attivi. Non è il processo giudiziario.",
+      "pagine": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "file-system",
+      "nome": "File system",
+      "tipo": "concetto",
+      "alias": [
+        "file",
+        "gestione della memoria di massa"
+      ],
+      "breve": "Parte del sistema operativo che gestisce i file nella memoria di massa, con nome e posizione, in directory.",
+      "definizione": "Parte del sistema operativo che si occupa della gestione dei file nella memoria di massa. Il file è l'unità in cui i dati sono organizzati; il file system associa a ciascuno un nome identificativo e una posizione sul supporto. I dati sono raccolti in contenitori virtuali: il più grande è la radice, che contiene contenitori più piccoli, le directory (cartelle). Nella gerarchia a strati del sistema operativo occupa uno dei livelli superiori, sopra il gestore delle periferiche. Si distingue dalla memoria di massa, che è il supporto fisico, perché è il software che ne organizza il contenuto.",
+      "pagine": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "virus-informatico",
+      "nome": "Virus informatico e malware",
+      "tipo": "concetto",
+      "alias": [
+        "virus",
+        "malware",
+        "worm",
+        "cavallo di Troia"
+      ],
+      "breve": "Programma dannoso che si diffonde infettando altri programmi o la rete; malware è ogni software nocivo.",
+      "definizione": "Programma capace di infettare altri programmi inserendovi una propria copia, di rendersi invisibile, di eludere le protezioni, di corrompere i dati e di diffondersi in rete. Ha un trigger, la condizione che fa scattare l'azione, e un payload, l'azione dannosa. Malware è il termine generale per ogni programma dannoso. Tra i virus si contano i virus macro, polimorfi, stealth e i retrovirus, che attaccano gli antivirus. I worm si diffondono da soli in rete e non sono considerati virus; i cavalli di Troia si presentano come programmi utili ma agiscono di nascosto. È la principale causa di malfunzionamenti.",
+      "pagine": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "antivirus-e-firewall",
+      "nome": "Antivirus e firewall",
+      "tipo": "concetto",
+      "alias": [
+        "antivirus",
+        "firewall",
+        "behavior blocker"
+      ],
+      "breve": "Difese: l'antivirus cerca e blocca i virus (archivio ed euristica), il firewall filtra i pacchetti tra internet e rete locale.",
+      "definizione": "Strumenti di difesa del sistema. L'antivirus rileva i virus in due modi: consulta un archivio dei virus più noti e compie una ricerca euristica, che mira a intercettare virus non ancora conosciuti; il behavior blocker protegge da azioni tipiche dei programmi malevoli. Il firewall, hardware o software, si pone tra internet e una rete locale e filtra tutti i pacchetti in transito, bloccando quelli pericolosi. Si distinguono perché l'antivirus lavora sui programmi e sui file della macchina, mentre il firewall controlla il traffico di rete in entrata e in uscita.",
+      "pagine": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "rete-di-calcolatori",
+      "nome": "Rete di calcolatori",
+      "tipo": "concetto",
+      "alias": [
+        "rete",
+        "LAN",
+        "MAN",
+        "WAN",
+        "host"
+      ],
+      "breve": "Struttura di dispositivi autonomi collegati per condividere dati e risorse; per estensione è LAN, MAN o WAN.",
+      "definizione": "Struttura di più dispositivi autonomi interconnessi che possono scambiarsi informazioni e condividere dati o risorse. Un dispositivo è autonomo se può elaborare per conto proprio. Il collegamento usa mezzi fisici, come i cavi, o il wireless, e i singoli computer sono i nodi o host. Per estensione geografica si classifica in LAN (rete locale, in ambienti piccoli), MAN (rete metropolitana, estensione urbana della LAN) e WAN (rete geografica, che collega macchine non vicine con canali di comunicazione). Si distingue dal singolo computer perché lo scopo è la condivisione.",
+      "pagine": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "topologie-di-rete",
+      "nome": "Topologie di rete (anello, bus, stella)",
+      "tipo": "concetto",
+      "alias": [
+        "anello",
+        "bus",
+        "stella",
+        "hub",
+        "switch"
+      ],
+      "breve": "Modi in cui è costruita una rete: ad anello, a bus o a stella (con hub o switch al centro).",
+      "definizione": "Classificazione che descrive come è realizzata la rete. Nella rete ad anello un unico cavo forma un percorso chiuso lungo cui viaggia il segnale; nella rete a bus un cavo unico collega tutti i nodi e le informazioni raggiungono tutti i computer ma solo il destinatario le elabora (broadcast); nella rete a stella tutti i computer fanno capo a un dispositivo centrale che smista i dati. Questo può essere un hub, che distribuisce i messaggi a tutti gli host collegati, o uno switch, che li inoltra solo all'host destinatario. Si distingue dalla classificazione per estensione (LAN, MAN, WAN).",
+      "pagine": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "protocolli-di-accesso",
+      "nome": "Protocolli di accesso (token ring e CSMA/CD)",
+      "tipo": "concetto",
+      "alias": [
+        "token ring",
+        "CSMA/CD",
+        "Ethernet"
+      ],
+      "breve": "Regole che stabiliscono chi può trasmettere e come gestire le collisioni: token ring per l'anello, CSMA/CD per il bus.",
+      "definizione": "Regole che, nella comunicazione tra host, disciplinano l'assegnazione dei permessi di trasmissione, le modalità di ricezione e il comportamento in caso di collisioni. Nel token ring, protocollo delle reti ad anello, circola un token, un gruppo di bit con informazioni di controllo, e solo l'host che lo possiede può trasmettere. Nel CSMA/CD, usato da Ethernet sul bus, ogni messaggio va a tutti i computer e ciascuno trattiene solo i propri; chi vuole inviare attende che il bus sia libero e, se avviene una collisione, dopo un intervallo ritenta. Il primo evita le collisioni, il secondo le rileva e le corregge.",
+      "pagine": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "modello-client-server",
+      "nome": "Modello client/server e reti peer to peer",
+      "tipo": "concetto",
+      "alias": [
+        "client/server",
+        "peer to peer",
+        "P2P"
+      ],
+      "breve": "Il client chiede, il server risponde e supervisiona; nelle reti peer to peer ogni nodo condivide le proprie risorse.",
+      "definizione": "Il modello client/server prevede due ruoli: un computer, il client, interroga per ricevere informazioni; un altro, il server, fornisce le risposte, assume un ruolo di supervisore e può applicare politiche di protezione. È il modello su cui si fonda la navigazione sul web. Nelle reti peer to peer, invece, i nodi hanno pari ruolo e condividono molti dati e risorse: se un host si ferma, diventano indisponibili solo le risorse condivise da quella macchina. Si distinguono per la presenza o meno di un supervisore centrale: il server nel primo caso, nessuno nel secondo.",
+      "pagine": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "reti-a-commutazione",
+      "nome": "Reti a commutazione di circuito e di pacchetto",
+      "tipo": "concetto",
+      "alias": [
+        "commutazione di circuito",
+        "commutazione di pacchetto",
+        "router"
+      ],
+      "breve": "Reti che collegano macchine lontane: nella commutazione di circuito il percorso è fisso, in quella di pacchetto no.",
+      "definizione": "Reti che mettono in comunicazione macchine non vicine, con dati che passano di nodo in nodo. Nella commutazione di circuito a ogni comunicazione è riservato un percorso per tutta la durata, come nel sistema telefonico. Nella commutazione di pacchetto il messaggio è diviso in piccoli blocchi, i pacchetti, ciascuno con l'indirizzo di destinazione; non c'è un percorso prestabilito, i pacchetti possono viaggiare per vie diverse e, se uno arriva corrotto, si ritrasmette solo quello. Per collegare due computer in segmenti di rete diversi a commutazione di pacchetto serve il router.",
+      "pagine": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "world-wide-web",
+      "nome": "World Wide Web",
+      "tipo": "concetto",
+      "alias": [
+        "web",
+        "WWW",
+        "ipertesto",
+        "browser",
+        "HTTP"
+      ],
+      "breve": "Sistema di documenti collegati da link ipertestuali su computer diversi, consultabile con un browser tramite il protocollo HTTP.",
+      "definizione": "Insieme di documenti uniti da collegamenti ipertestuali (link) che possono stare su computer diversi della rete e formano una ragnatela, il web. Nasce nel 1989 per far scambiare materiale scientifico ai ricercatori. Si consulta con un browser, programma che ricostruisce la pagina richiesta nel modello client/server, mentre i dati viaggiano con il protocollo HTTP (oggi di norma HTTPS, cifrato); il primo browser grafico di larga diffusione fu Mosaic (1993). I motori di ricerca, come Google, trovano informazioni da parole chiave. Non coincide con internet, che è la rete fisica: il web è uno dei servizi che vi si appoggiano.",
+      "pagine": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "tim-berners-lee",
+      "nome": "Tim Berners-Lee",
+      "tipo": "persona",
+      "alias": [],
+      "breve": "Informatico britannico che nel 1989, al CERN, ideò il World Wide Web basato sull'ipertesto.",
+      "definizione": "Informatico britannico che nel 1989 ideò, al CERN di Ginevra, uno strumento per consentire ai ricercatori delle università di scambiarsi materiale scientifico. Nel progetto usò il concetto di ipertesto, cioè di documenti collegati tra loro da link, anche situati su computer diversi della rete: da qui il World Wide Web. Scrisse anche il primo browser (1990); la diffusione di massa fu favorita nel 1993 da Mosaic, il primo browser grafico di successo. Si distingue da chi inventò internet, la rete fisica di computer: egli creò il servizio di documenti collegati che vi si appoggia, cioè il web.",
+      "pagine": [
+        4,
+        4
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "architettura-di-von-neumann",
+      "a": "sistema-informatico",
+      "tipo": "esempio-di",
+      "etichetta": "è il modello di un"
+    },
+    {
+      "da": "processore-cpu",
+      "a": "architettura-di-von-neumann",
+      "tipo": "parte-di",
+      "etichetta": "è un elemento della"
+    },
+    {
+      "da": "memoria-centrale",
+      "a": "architettura-di-von-neumann",
+      "tipo": "parte-di",
+      "etichetta": "è un elemento della"
+    },
+    {
+      "da": "unita-aritmetico-logica",
+      "a": "processore-cpu",
+      "tipo": "parte-di",
+      "etichetta": "è una parte del"
+    },
+    {
+      "da": "memoria-cache",
+      "a": "processore-cpu",
+      "tipo": "influenza",
+      "etichetta": "accelera l'accesso ai dati del"
+    },
+    {
+      "da": "memoria-cache",
+      "a": "memoria-centrale",
+      "tipo": "contrasta",
+      "etichetta": "è più veloce e piccola della"
+    },
+    {
+      "da": "memoria-di-massa",
+      "a": "memoria-centrale",
+      "tipo": "contrasta",
+      "etichetta": "è permanente, a differenza della"
+    },
+    {
+      "da": "memoria-centrale",
+      "a": "processore-cpu",
+      "tipo": "influenza",
+      "etichetta": "fornisce dati e istruzioni al"
+    },
+    {
+      "da": "scheda-video-e-gpu",
+      "a": "processore-cpu",
+      "tipo": "contrasta",
+      "etichetta": "alleggerisce il lavoro del"
+    },
+    {
+      "da": "memoria-di-massa",
+      "a": "file-system",
+      "tipo": "collegato",
+      "etichetta": "è organizzata dal"
+    },
+    {
+      "da": "scheda-video-e-gpu",
+      "a": "sistema-informatico",
+      "tipo": "parte-di",
+      "etichetta": "è un componente del"
+    },
+    {
+      "da": "software-operativo-e-applicativo",
+      "a": "sistema-informatico",
+      "tipo": "parte-di",
+      "etichetta": "è una delle due parti del"
+    },
+    {
+      "da": "sistema-binario",
+      "a": "architettura-di-von-neumann",
+      "tipo": "influenza",
+      "etichetta": "è il modo di calcolare dell'"
+    },
+    {
+      "da": "sistema-binario",
+      "a": "memoria-centrale",
+      "tipo": "influenza",
+      "etichetta": "misura la capacità della"
+    },
+    {
+      "da": "sistema-operativo",
+      "a": "software-operativo-e-applicativo",
+      "tipo": "esempio-di",
+      "etichetta": "è il principale esempio di"
+    },
+    {
+      "da": "kernel-e-shell",
+      "a": "sistema-operativo",
+      "tipo": "parte-di",
+      "etichetta": "sono le due parti del"
+    },
+    {
+      "da": "multitasking",
+      "a": "sistema-operativo",
+      "tipo": "parte-di",
+      "etichetta": "è una capacità del"
+    },
+    {
+      "da": "processo-informatico",
+      "a": "multitasking",
+      "tipo": "parte-di",
+      "etichetta": "coesiste con altri nel"
+    },
+    {
+      "da": "processo-informatico",
+      "a": "processore-cpu",
+      "tipo": "influenza",
+      "etichetta": "si divide il tempo del"
+    },
+    {
+      "da": "file-system",
+      "a": "sistema-operativo",
+      "tipo": "parte-di",
+      "etichetta": "è una parte del"
+    },
+    {
+      "da": "virus-informatico",
+      "a": "sistema-operativo",
+      "tipo": "contrasta",
+      "etichetta": "danneggia il"
+    },
+    {
+      "da": "antivirus-e-firewall",
+      "a": "virus-informatico",
+      "tipo": "contrasta",
+      "etichetta": "combatte il"
+    },
+    {
+      "da": "antivirus-e-firewall",
+      "a": "rete-di-calcolatori",
+      "tipo": "influenza",
+      "etichetta": "filtra il traffico della"
+    },
+    {
+      "da": "virus-informatico",
+      "a": "rete-di-calcolatori",
+      "tipo": "influenza",
+      "etichetta": "si diffonde attraverso la"
+    },
+    {
+      "da": "topologie-di-rete",
+      "a": "rete-di-calcolatori",
+      "tipo": "parte-di",
+      "etichetta": "descrive la struttura della"
+    },
+    {
+      "da": "protocolli-di-accesso",
+      "a": "topologie-di-rete",
+      "tipo": "influenza",
+      "etichetta": "regola il traffico delle"
+    },
+    {
+      "da": "modello-client-server",
+      "a": "rete-di-calcolatori",
+      "tipo": "parte-di",
+      "etichetta": "è un modello di lavoro della"
+    },
+    {
+      "da": "reti-a-commutazione",
+      "a": "rete-di-calcolatori",
+      "tipo": "parte-di",
+      "etichetta": "è un modo di inoltro nella"
+    },
+    {
+      "da": "modello-client-server",
+      "a": "world-wide-web",
+      "tipo": "influenza",
+      "etichetta": "è il modello su cui si basa il"
+    },
+    {
+      "da": "tim-berners-lee",
+      "a": "world-wide-web",
+      "tipo": "crea",
+      "etichetta": "ha ideato il"
+    },
+    {
+      "da": "world-wide-web",
+      "a": "rete-di-calcolatori",
+      "tipo": "esempio-di",
+      "etichetta": "è un servizio della"
+    },
+    {
+      "da": "scheda-video-e-gpu",
+      "a": "memoria-centrale",
+      "tipo": "collegato",
+      "etichetta": "può usare in condivisione la"
+    },
+    {
+      "da": "sistema-operativo",
+      "a": "processore-cpu",
+      "tipo": "influenza",
+      "etichetta": "gestisce l'uso del"
+    },
+    {
+      "da": "kernel-e-shell",
+      "a": "processo-informatico",
+      "tipo": "influenza",
+      "etichetta": "il kernel gestisce il"
+    },
+    {
+      "da": "rete-di-calcolatori",
+      "a": "sistema-informatico",
+      "tipo": "evolve-in",
+      "etichetta": "è l'evoluzione in rete del"
+    },
+    {
+      "da": "virus-informatico",
+      "a": "software-operativo-e-applicativo",
+      "tipo": "esempio-di",
+      "etichetta": "è un software dannoso del"
+    },
+    {
+      "da": "processore-cpu",
+      "a": "sistema-informatico",
+      "tipo": "parte-di",
+      "etichetta": "è il cuore del"
+    },
+    {
+      "da": "memoria-centrale",
+      "a": "sistema-informatico",
+      "tipo": "parte-di",
+      "etichetta": "è un componente del"
+    },
+    {
+      "da": "memoria-di-massa",
+      "a": "sistema-informatico",
+      "tipo": "parte-di",
+      "etichetta": "è un componente del"
+    },
+    {
+      "da": "sistema-operativo",
+      "a": "sistema-informatico",
+      "tipo": "parte-di",
+      "etichetta": "è il principale software del"
+    },
+    {
+      "da": "unita-aritmetico-logica",
+      "a": "sistema-binario",
+      "tipo": "influenza",
+      "etichetta": "calcola in"
+    },
+    {
+      "da": "processo-informatico",
+      "a": "sistema-operativo",
+      "tipo": "parte-di",
+      "etichetta": "è gestito dal"
+    },
+    {
+      "da": "antivirus-e-firewall",
+      "a": "sistema-operativo",
+      "tipo": "influenza",
+      "etichetta": "protegge il"
+    },
+    {
+      "da": "protocolli-di-accesso",
+      "a": "rete-di-calcolatori",
+      "tipo": "parte-di",
+      "etichetta": "regola le trasmissioni della"
+    },
+    {
+      "da": "tim-berners-lee",
+      "a": "rete-di-calcolatori",
+      "tipo": "influenza",
+      "etichetta": "ha fatto crescere l'uso della"
+    },
+    {
+      "da": "sistema-binario",
+      "a": "sistema-informatico",
+      "tipo": "parte-di",
+      "etichetta": "è il linguaggio di base del"
+    },
+    {
+      "da": "processo-informatico",
+      "a": "software-operativo-e-applicativo",
+      "tipo": "parte-di",
+      "etichetta": "è un programma in esecuzione del"
+    },
+    {
+      "da": "file-system",
+      "a": "software-operativo-e-applicativo",
+      "tipo": "parte-di",
+      "etichetta": "appartiene al"
+    },
+    {
+      "da": "multitasking",
+      "a": "processore-cpu",
+      "tipo": "influenza",
+      "etichetta": "divide il tempo del"
+    },
+    {
+      "da": "sistema-binario",
+      "a": "memoria-di-massa",
+      "tipo": "influenza",
+      "etichetta": "misura la capacità della"
+    },
+    {
+      "da": "virus-informatico",
+      "a": "memoria-di-massa",
+      "tipo": "influenza",
+      "etichetta": "corrompe i dati della"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-architettura-von-neumann",
+      "anno": 1945,
+      "data": "1945",
+      "titolo": "Architettura di von Neumann",
+      "descrizione": "Il matematico John von Neumann descrive in un rapporto del 1945 sul calcolatore EDVAC una macchina in cui programma e dati risiedono nella stessa memoria e il calcolo è binario. Rispetto a macchine come l'ENIAC, programmate con cavi e interruttori, cambiare programma diventa questione di software e non di cablaggio, ed è lo schema su cui si basano i computer attuali.",
+      "tipo": "opera",
+      "pagine": [
+        1,
+        4
+      ],
+      "concetti": [
+        "architettura-di-von-neumann",
+        "sistema-binario"
+      ]
+    },
+    {
+      "id": "ev-world-wide-web",
+      "anno": 1989,
+      "data": "1989",
+      "titolo": "Nascita del World Wide Web",
+      "descrizione": "Nel 1989 Tim Berners-Lee propone al CERN un sistema di documenti ipertestuali collegati da link tra computer diversi, per far condividere materiale scientifico ai ricercatori. Nasce così il web, servizio che usa il modello client/server e il protocollo HTTP e che, con i browser, rende internet utilizzabile da chiunque e non solo dagli specialisti.",
+      "tipo": "altro",
+      "pagine": [
+        1,
+        4
+      ],
+      "concetti": [
+        "world-wide-web",
+        "tim-berners-lee"
+      ]
+    },
+    {
+      "id": "ev-mosaic",
+      "anno": 1993,
+      "data": "1993",
+      "titolo": "Mosaic, il primo browser grafico di successo",
+      "descrizione": "Nel 1993 compare Mosaic, il primo browser grafico di larga diffusione (il primo in assoluto, WorldWideWeb, era stato scritto da Berners-Lee al CERN nel 1990). Ricostruisce in tempo reale le pagine richieste da un server e le mostra con immagini e collegamenti, rendendo il web semplice da usare. Ne favorisce la progressiva diffusione e apre la strada ai browser successivi, come Netscape e Internet Explorer.",
+      "tipo": "opera",
+      "pagine": [
+        1,
+        4
+      ],
+      "concetti": [
+        "world-wide-web"
+      ]
+    },
+    {
+      "id": "ev-ritiro-internet-explorer",
+      "anno": 2022,
+      "data": "15 giugno 2022",
+      "titolo": "Ritiro di Internet Explorer",
+      "descrizione": "Il 15 giugno 2022 Microsoft ritira Internet Explorer, il browser che con Netscape aveva seguito Mosaic, e lo sostituisce con Edge. Oggi i browser più usati sono Chrome, Edge, Firefox e Safari: chi legge materiali più vecchi trova cenni a Explorer come a un browser storico e non più in uso.",
+      "tipo": "altro",
+      "pagine": [
+        1,
+        4
+      ],
+      "concetti": [
+        "world-wide-web"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u01-q001",
+      "lezione": "u01-l1",
+      "livello": "base",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "sistema-informatico"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è un sistema informatico e da quali due componenti essenziali è formato? Fai un esempio per ciascuna.",
+      "risposta": "Un sistema informatico è l'insieme delle parti che collaborano per elaborare e memorizzare informazioni. È formato dall'hardware, cioè dalle componenti fisiche come il processore, le memorie, le schede e le periferiche, e dal software, cioè dall'insieme dei programmi eseguiti dal sistema, come un sistema operativo o un programma di videoscrittura. Le due parti non possono fare a meno l'una dell'altra: senza programmi la macchina resta inerte, senza componenti fisici i programmi non hanno dove girare."
+    },
+    {
+      "id": "u01-q002",
+      "lezione": "u01-l1",
+      "livello": "medio",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "architettura-di-von-neumann",
+        "sistema-binario"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali elementi compongono l'architettura di von Neumann e che cosa la distingue da una macchina come l'ENIAC, programmata a mano con cavi e interruttori?",
+      "risposta": "L'architettura di von Neumann è composta da un processore, da una memoria centrale che contiene programma e dati, da periferiche di input, da periferiche di output e da un bus di sistema che collega tutto, con funzionamento sincrono scandito da un orologio. La differenza sta nel programma memorizzato e nel calcolo binario: l'ENIAC operava in notazione decimale e per cambiare programma bisognava ricollegare cavi e interruttori, mentre qui basta caricare un altro programma nella memoria."
+    },
+    {
+      "id": "u01-q003",
+      "lezione": "u01-l1",
+      "livello": "medio",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "processore-cpu",
+        "unita-aritmetico-logica"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali attività svolge il processore per eseguire un programma e quale funzione hanno al suo interno unità di controllo, registri e ALU?",
+      "risposta": "Il processore ripete quattro attività: carica l'istruzione nei registri, carica gli eventuali dati richiesti, svolge l'operazione e memorizza il risultato. L'unità di controllo trasferisce le informazioni tra memoria e processore e comanda le altre parti; i registri sono piccole memorie interne che conservano temporaneamente i dati arrivati dalla RAM; l'ALU esegue i calcoli aritmetici e le operazioni logiche sotto il comando dell'unità di controllo. Il clock sincronizza il tutto."
+    },
+    {
+      "id": "u01-q004",
+      "lezione": "u01-l1",
+      "livello": "avanzato",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "memoria-centrale",
+        "memoria-cache",
+        "memoria-di-massa"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In un computer, che differenza c'è tra memoria centrale, memoria cache e memoria di massa quanto a velocità, durata dei dati e funzione?",
+      "risposta": "La memoria centrale (RAM) è molto veloce ma volatile: conserva i dati solo finché c'è alimentazione e contiene programmi e dati in uso. La cache è ancora più veloce e piccola, temporanea, e trattiene i dati richiesti più spesso per accelerarne il passaggio verso il processore. La memoria di massa, magnetica o ottica, è permanente e capiente ma più lenta, e il processore ne usa il contenuto solo indirettamente, dopo averlo caricato in RAM. Insieme formano una gerarchia che bilancia costo, velocità e capienza."
+    },
+    {
+      "id": "u01-q005",
+      "lezione": "u01-l1",
+      "livello": "base",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "memoria-di-massa"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale tra i seguenti dispositivi di un computer è una memoria di massa a tecnologia magnetica?",
+      "opzioni": [
+        "Un CD scritto con la masterizzazione laser",
+        "Un hard disk fisso collocato nel computer",
+        "La RAM che conserva i dati temporanei",
+        "Una ROM saldata sulla scheda madre"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'hard disk registra i dati con impulsi elettrici su dischi magnetici ed è una memoria di massa a tecnologia magnetica. Il CD usa invece un laser che incide solchi, quindi è una memoria ottica; la RAM e la ROM sono memorie centrali e non di massa, e non sono memorie magnetiche."
+    },
+    {
+      "id": "u01-q006",
+      "lezione": "u01-l1",
+      "livello": "base",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "memoria-di-massa"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale tra questi supporti di memorizzazione di un computer è una memoria di massa a tecnologia ottica?",
+      "opzioni": [
+        "Un hard disk di grande capacità",
+        "Un floppy disk da 1,44 megabyte",
+        "Un CD-ROM o un DVD-ROM",
+        "La memoria cache del processore"
+      ],
+      "corretta": 2,
+      "spiegazione": "Le memorie ottiche registrano i dati con un laser che crea piccoli solchi, come avviene su CD e DVD. L'hard disk e il floppy disk sono invece memorie magnetiche, mentre la cache è una memoria temporanea interna al processore e non è un supporto di massa."
+    },
+    {
+      "id": "u01-q007",
+      "lezione": "u01-l1",
+      "livello": "medio",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "scheda-video-e-gpu"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "In informatica, che cos'è la GPU di una scheda video?",
+      "opzioni": [
+        "Un'unità di elaborazione specifica per i calcoli grafici",
+        "La memoria permanente su cui si salvano le immagini",
+        "Il circuito che coordina le periferiche di input",
+        "Il programma che avvia il computer all'accensione"
+      ],
+      "corretta": 0,
+      "spiegazione": "La GPU (*graphics processing unit*) è un processore dedicato alle elaborazioni grafiche e alleggerisce la CPU. Non è una memoria permanente, non coordina le periferiche (compito del chipset) e non avvia il computer: questo è il compito del BIOS."
+    },
+    {
+      "id": "u01-q008",
+      "lezione": "u01-l1",
+      "livello": "base",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "unita-aritmetico-logica",
+        "processore-cpu"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cosa si intende per ALU in un computer?",
+      "opzioni": [
+        "La memoria che conserva i dati più usati",
+        "L'unità aritmetico-logica contenuta nella CPU",
+        "Il dispositivo che smista i dati nella rete",
+        "L'insieme delle istruzioni che avviano il sistema"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'ALU è l'unità aritmetico-logica, il circuito della CPU che esegue i calcoli aritmetici e le operazioni logiche sotto il comando dell'unità di controllo. La memoria dei dati più usati è la cache, lo smistamento dei dati in rete spetta a hub e switch, e le istruzioni di avvio sono il BIOS."
+    },
+    {
+      "id": "u01-q009",
+      "lezione": "u01-l1",
+      "livello": "medio",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "architettura-di-von-neumann",
+        "processore-cpu",
+        "memoria-centrale"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quali elementi, fra i seguenti, fanno parte della macchina di von Neumann?",
+      "opzioni": [
+        "CPU e memoria centrale, con i collegamenti",
+        "Soltanto hard disk e scheda video",
+        "Soltanto monitor, tastiera e stampante",
+        "Router, switch e modem della rete"
+      ],
+      "corretta": 0,
+      "spiegazione": "La macchina di von Neumann comprende la CPU, la memoria centrale, le periferiche di input e di output e il bus di sistema. Hard disk e scheda video non sono elementi di base di quel modello; le periferiche da sole non bastano a descriverlo; router e switch riguardano le reti."
+    },
+    {
+      "id": "u01-q010",
+      "lezione": "u01-l1",
+      "livello": "base",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "processore-cpu"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cos'è la CPU di un computer?",
+      "opzioni": [
+        "Il disco su cui sono registrati i file",
+        "La memoria in cui si conservano i programmi",
+        "La scheda che gestisce lo schermo",
+        "L'unità che elabora ed esegue i programmi"
+      ],
+      "corretta": 3,
+      "spiegazione": "La CPU è l'unità di elaborazione, il processore che esegue le istruzioni dei programmi con l'aiuto di unità di controllo, registri e ALU. Il disco e la memoria conservano i dati, e la scheda video gestisce le immagini: sono altre componenti del sistema informatico."
+    },
+    {
+      "id": "u01-q011",
+      "lezione": "u01-l1",
+      "livello": "medio",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "processore-cpu",
+        "memoria-centrale",
+        "memoria-di-massa"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale delle seguenti descrizioni di un computer usa correttamente le unità di misura?",
+      "opzioni": [
+        "CPU da 16 GB, RAM da 4 GHz, disco da 2 TB",
+        "CPU da 4 GHz, RAM da 16 GB, disco da 2 TB",
+        "CPU da 2 TB, RAM da 16 GHz, disco da 4 GB",
+        "CPU da 4 GB, RAM da 2 TB, disco da 16 GHz"
+      ],
+      "corretta": 1,
+      "spiegazione": "La frequenza di clock del processore si misura in hertz (GHz), mentre la capacità di RAM e dischi si misura in byte e multipli (GB, TB). Le altre descrizioni attribuiscono ai componenti unità sbagliate: una RAM non ha frequenza in GB e un disco non si misura in GHz."
+    },
+    {
+      "id": "u01-q012",
+      "lezione": "u01-l1",
+      "livello": "medio",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "memoria-centrale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La RAM è una memoria centrale molto veloce che conserva i dati anche quando il computer è spento, mentre la ROM perde il contenuto senza alimentazione.",
+      "vero": false,
+      "spiegazione": "È falso: la RAM è volatile e perde i dati quando manca l'alimentazione, mentre la ROM si può solo leggere e li conserva anche a computer spento. L'errore sta nello scambio delle due caratteristiche; la RAM resta comunque molto veloce, ed è la memoria in cui sono caricati i programmi in uso."
+    },
+    {
+      "id": "u01-q013",
+      "lezione": "u01-l1",
+      "livello": "base",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "architettura-di-von-neumann"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nell'architettura di von Neumann le istruzioni del programma sono conservate in memoria insieme ai dati, e il calcolo avviene in aritmetica binaria.",
+      "vero": true,
+      "spiegazione": "È vero: la macchina a programma memorizzato conserva programma e dati nella stessa memoria e opera con numeri binari. Questa è la differenza decisiva rispetto alle prime macchine decimali programmate a mano con cavi e interruttori, come l'ENIAC."
+    },
+    {
+      "id": "u01-q014",
+      "lezione": "u01-l1",
+      "livello": "base",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "memoria-cache"
+      ],
+      "tipo": "completa",
+      "testo": "La memoria {{cache}} è una memoria temporanea che trattiene i dati richiesti più spesso e velocizza il loro passaggio dalla memoria centrale al processore.",
+      "spiegazione": "La cache sta tra la memoria centrale e la CPU: se il dato richiesto vi si trova già, non serve andarlo a prendere nella RAM. È il primo livello consultato nella ricerca dei dati."
+    },
+    {
+      "id": "u01-q015",
+      "lezione": "u01-l1",
+      "livello": "medio",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "processore-cpu",
+        "memoria-centrale",
+        "memoria-cache",
+        "memoria-di-massa"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli dell'hardware di un computer: come è organizzata l'architettura di von Neumann, che cosa fa il processore e quali memorie si distinguono.",
+      "traccia": "L'hardware di un computer si descrive partendo dall'architettura di von Neumann: una macchina a programma memorizzato e binaria, formata da processore, memoria centrale, periferiche di input e di output e bus di sistema, con funzionamento sincrono scandito da un orologio.\n\nIl processore (CPU) esegue i programmi in quattro passi: carica l'istruzione nei registri, carica i dati, svolge l'operazione e memorizza il risultato. L'unità di controllo coordina i trasferimenti, i registri conservano per poco tempo i dati, l'ALU compie i calcoli aritmetici e logici; il clock sincronizza le operazioni e la sua frequenza si misura in hertz.\n\nLe memorie sono organizzate a livelli: la memoria centrale, con la RAM veloce e volatile e la ROM di sola lettura; la cache, che accelera il passaggio dei dati usati più spesso; la memoria di massa, permanente, magnetica (hard disk) od ottica (CD e DVD). La scheda video, con la GPU, elabora le immagini; il BIOS esegue il POST e carica il sistema operativo.",
+      "punti": [
+        {
+          "testo": "L'architettura di von Neumann tiene programma e dati nella stessa memoria e calcola in binario",
+          "chiavi": [
+            "programma memorizzato",
+            "binari"
+          ]
+        },
+        {
+          "testo": "Il processore carica l'istruzione, carica i dati, esegue l'operazione e ne memorizza il risultato",
+          "chiavi": [
+            "carica",
+            "registri",
+            "risultato"
+          ]
+        },
+        {
+          "testo": "L'ALU esegue i calcoli aritmetici e logici sotto il comando dell'unità di controllo",
+          "chiavi": [
+            "alu",
+            "aritmetic",
+            "controllo"
+          ]
+        },
+        {
+          "testo": "La RAM è veloce e volatile, mentre la ROM si legge soltanto e non perde i dati",
+          "chiavi": [
+            "volatil",
+            "ram",
+            "rom"
+          ]
+        },
+        {
+          "testo": "La cache trattiene i dati più usati e ne accelera il passaggio verso la CPU",
+          "chiavi": [
+            "cache",
+            "velocizz",
+            "frequenz"
+          ]
+        },
+        {
+          "testo": "La memoria di massa è permanente: magnetica come l'hard disk oppure ottica come CD e DVD",
+          "chiavi": [
+            "permanent",
+            "magnetic",
+            "ottic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u01-q016",
+      "lezione": "u01-l1",
+      "livello": "medio",
+      "pagine": [
+        1,
+        1
+      ],
+      "concetti": [
+        "processore-cpu",
+        "memoria-centrale",
+        "memoria-cache",
+        "memoria-di-massa",
+        "scheda-video-e-gpu"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nell'hardware di un computer, abbina ogni componente alla sua funzione principale all'interno del sistema informatico.",
+      "coppie": [
+        [
+          "CPU",
+          "esegue i programmi"
+        ],
+        [
+          "RAM",
+          "contiene programmi e dati in uso, ma è volatile"
+        ],
+        [
+          "Cache",
+          "accelera i dati più usati verso il processore"
+        ],
+        [
+          "Hard disk",
+          "conserva i dati in modo permanente"
+        ],
+        [
+          "GPU",
+          "elabora le immagini per il monitor"
+        ]
+      ]
+    },
+    {
+      "id": "u01-q017",
+      "lezione": "u01-l2",
+      "livello": "base",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "sistema-operativo",
+        "software-operativo-e-applicativo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra software operativo e software applicativo e che rapporto esiste fra i due?",
+      "risposta": "Il software operativo gestisce l'intero sistema dialogando con l'hardware connesso; il suo principale esempio è il sistema operativo, come Windows. Il software applicativo comprende i programmi per funzioni specifiche, come la videoscrittura o la posta elettronica. Il rapporto è gerarchico: l'applicazione non comunica direttamente con la macchina, ma passa attraverso il sistema operativo, che le fornisce l'accesso alle risorse hardware e software."
+    },
+    {
+      "id": "u01-q018",
+      "lezione": "u01-l2",
+      "livello": "medio",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "kernel-e-shell"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono il kernel e la shell di un sistema operativo e che differenza c'è tra le due parti?",
+      "risposta": "Il kernel è il nucleo del sistema operativo e gestisce direttamente le risorse, come il processore, la memoria e i dispositivi di ingresso e uscita, a contatto con la macchina fisica. La shell è la parte esterna, vicina all'utente, che riceve e interpreta i comandi: può essere un'interfaccia grafica a finestre oppure una riga di comando. Le due parti interagiscono, ma sono indipendenti, per cui si può cambiare l'una senza toccare l'altra."
+    },
+    {
+      "id": "u01-q019",
+      "lezione": "u01-l2",
+      "livello": "medio",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "multitasking",
+        "processo-informatico"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa distingue un programma da un processo in informatica e che cosa vuol dire che un sistema è multitasking?",
+      "risposta": "Il programma è un insieme statico di istruzioni da eseguire in ordine; il processo è un'entità dinamica, cioè il programma in esecuzione, a cui il sistema assegna uno spazio di memoria e i dati da elaborare. Un sistema multitasking può eseguire più processi insieme, condividendo la CPU con intervalli di tempo (time slice); un sistema monotasking esegue invece un programma alla volta. Oggi quasi tutti i sistemi operativi sono multitasking."
+    },
+    {
+      "id": "u01-q020",
+      "lezione": "u01-l2",
+      "livello": "avanzato",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "virus-informatico",
+        "antivirus-e-firewall"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra virus e worm, e come si difendono dai malware l'antivirus e il firewall?",
+      "risposta": "Il virus infetta altri programmi inserendovi una propria copia; il worm si diffonde in rete da solo, senza agganciarsi ad altri programmi, e per questo non è considerato un virus. L'antivirus cerca il malware consultando un archivio dei virus noti e con la ricerca euristica, che intercetta i virus ancora sconosciuti. Il firewall, hardware o software, sta tra internet e la rete locale e filtra i pacchetti in transito, bloccando quelli pericolosi."
+    },
+    {
+      "id": "u01-q021",
+      "lezione": "u01-l2",
+      "livello": "medio",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "sistema-operativo",
+        "processo-informatico"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come è strutturato a strati il sistema operativo e perché il gestore dei processi è lo strato più importante?",
+      "risposta": "Il sistema operativo organizza una gerarchia di macchine virtuali, in cui ogni strato sfrutta le risorse di quello sottostante: dal basso la macchina fisica reale, il gestore dei processi, il gestore della memoria, il gestore delle periferiche, il file system e le applicazioni. Il gestore dei processi (il kernel) è il più importante perché lavora a stretto contatto con la macchina fisica e condivide la CPU tra i processi in esecuzione, simulando una macchina con più processori."
+    },
+    {
+      "id": "u01-q022",
+      "lezione": "u01-l2",
+      "livello": "base",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "software-operativo-e-applicativo",
+        "sistema-operativo"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Tra i seguenti programmi, quale può essere considerato un software operativo?",
+      "opzioni": [
+        "Un programma di videoscrittura per l'ufficio",
+        "Un programma per ricevere la posta elettronica",
+        "Un programma per creare presentazioni multimediali",
+        "Il sistema operativo Windows del computer"
+      ],
+      "corretta": 3,
+      "spiegazione": "Windows è un sistema operativo, cioè il principale software operativo, che gestisce le risorse della macchina. Videoscrittura, posta elettronica e presentazioni sono software applicativo: programmi per funzioni specifiche che si appoggiano al sistema operativo."
+    },
+    {
+      "id": "u01-q023",
+      "lezione": "u01-l2",
+      "livello": "avanzato",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "memoria-cache",
+        "memoria-centrale",
+        "memoria-di-massa"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quali memorie formano la catena in cui il sistema operativo cerca un dato richiesto dalla CPU, chiamata talvolta memoria virtuale in senso lato?",
+      "opzioni": [
+        "Cache, RAM e hard disk",
+        "Soltanto RAM e BIOS",
+        "Soltanto cache e ROM",
+        "Registri, scheda video e stampante"
+      ],
+      "corretta": 0,
+      "spiegazione": "La risposta indica la gerarchia in cui il sistema operativo cerca il dato richiesto: prima la cache, poi la memoria centrale (RAM), infine la memoria di massa (hard disk). In senso tecnico stretto la memoria virtuale estende la RAM usando spazio su disco, ma la risposta attesa è la catena cache, RAM, disco."
+    },
+    {
+      "id": "u01-q024",
+      "lezione": "u01-l2",
+      "livello": "base",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "file-system",
+        "memoria-di-massa"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cos'è il file system di un sistema operativo?",
+      "opzioni": [
+        "La parte che gestisce la memoria di massa",
+        "Il circuito che calcola le operazioni aritmetiche",
+        "Il programma che protegge dai virus in rete",
+        "L'insieme dei file temporanei della memoria cache"
+      ],
+      "corretta": 0,
+      "spiegazione": "Il file system è la parte del sistema operativo che si occupa dei file nella memoria di massa, dando a ciascuno un nome e una posizione e organizzandoli in directory. Il calcolo spetta all'ALU, la protezione dai virus all'antivirus, e la cache è una memoria diversa."
+    },
+    {
+      "id": "u01-q025",
+      "lezione": "u01-l2",
+      "livello": "medio",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "processo-informatico",
+        "multitasking"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "In un sistema multitasking, come si alternano i processi nel ciclo di esecuzione?",
+      "opzioni": [
+        "Resta in Running fino alla fine del programma, senza mai cedere la CPU",
+        "Waiting, poi Ready; scaduto il tempo passa a Running e termina sempre",
+        "Ready, poi Running; a fine intervallo di nuovo Ready, o Waiting se attende dati",
+        "Running, poi Waiting a ogni intervallo; da Waiting torna subito a Running senza coda"
+      ],
+      "corretta": 2,
+      "spiegazione": "Il processo pronto attende in Ready, passa a Running per un time slice e poi, scaduto l'intervallo, torna in Ready; se gli servono dati esterni (per esempio una periferica) passa in Waiting. Le altre opzioni descrivono un ciclo senza alternanza o con passaggi non previsti, come il ritorno diretto da Waiting a Running."
+    },
+    {
+      "id": "u01-q026",
+      "lezione": "u01-l2",
+      "livello": "base",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "multitasking"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "A quale tipo di sistema operativo si riferisce il time slice, cioè l'intervallo di CPU assegnato a ciascun processo?",
+      "opzioni": [
+        "A un sistema monotasking",
+        "A un sistema multitasking",
+        "A una rete peer to peer",
+        "A un sistema client/server"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il time slice è l'intervallo di tempo che la CPU dedica a ogni programma e permette di dividere il processore tra più processi: è tipico dei sistemi multitasking. Un sistema monotasking esegue un programma alla volta, mentre peer to peer e client/server riguardano le reti."
+    },
+    {
+      "id": "u01-q027",
+      "lezione": "u01-l2",
+      "livello": "avanzato",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "sistema-operativo",
+        "kernel-e-shell"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nella struttura a strati del sistema operativo, quale livello è il più vicino alla macchina fisica?",
+      "opzioni": [
+        "Il file system dei dati",
+        "Il gestore delle periferiche",
+        "Il gestore dei processi",
+        "Le applicazioni dell'utente"
+      ],
+      "corretta": 2,
+      "spiegazione": "Dal basso verso l'alto si trovano la macchina fisica reale, il gestore dei processi (il kernel), il gestore della memoria, il gestore delle periferiche, il file system e le applicazioni. Il gestore dei processi è dunque il più vicino alla macchina fisica ed è la macchina virtuale più importante."
+    },
+    {
+      "id": "u01-q028",
+      "lezione": "u01-l2",
+      "livello": "base",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "virus-informatico"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "I cavalli di Troia sono programmi che si diffondono da soli attraverso la rete senza che l'utente li esegua, proprio come i worm.",
+      "vero": false,
+      "spiegazione": "È falso: i cavalli di Troia si presentano come programmi utili e operano di nascosto per produrre effetti dannosi, ma non si propagano da soli, mentre sono i worm a diffondersi autonomamente in rete. L'errore sta nell'attribuire al cavallo di Troia la diffusione autonoma."
+    },
+    {
+      "id": "u01-q029",
+      "lezione": "u01-l2",
+      "livello": "medio",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "processo-informatico"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il processo in informatica è un'entità dinamica, formata da un programma in esecuzione cui il sistema assegna uno spazio di memoria.",
+      "vero": true,
+      "spiegazione": "È vero: il programma è un insieme statico di istruzioni, il processo è il programma in esecuzione e il sistema gli assegna memoria, dati e variabili. Non va confuso con il processo giudiziario: qui si parla di un termine tecnico dell'informatica."
+    },
+    {
+      "id": "u01-q030",
+      "lezione": "u01-l2",
+      "livello": "base",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "sistema-binario"
+      ],
+      "tipo": "completa",
+      "testo": "Nel sistema {{binario}} ogni cifra, detta bit, può valere soltanto 0 oppure 1, e otto bit formano un byte.",
+      "spiegazione": "I circuiti del computer riconoscono due soli livelli di tensione, alto e basso, a cui corrispondono 1 e 0. Un byte vale otto bit; il kilobyte vale 1024 byte."
+    },
+    {
+      "id": "u01-q031",
+      "lezione": "u01-l2",
+      "livello": "medio",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "sistema-operativo",
+        "kernel-e-shell",
+        "processo-informatico",
+        "multitasking"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli del sistema operativo: che cosa fa, come è strutturato e come gestisce i processi.",
+      "traccia": "Il sistema operativo è il principale software operativo: gestisce le risorse hardware e software, le mette a disposizione dei programmi applicativi e rende semplice l'uso della macchina. Si compone di kernel, il nucleo a contatto con la macchina fisica, e di shell, l'interfaccia verso l'utente, grafica o a riga di comando; le due parti sono indipendenti.\n\nÈ organizzato in una gerarchia di macchine virtuali: dal basso macchina fisica, gestore dei processi, gestore della memoria, gestore delle periferiche, file system e applicazioni. Il gestore dei processi è il più importante perché lavora a contatto con la CPU.\n\nIn un sistema multitasking più processi, cioè più programmi in esecuzione, si dividono la CPU con intervalli detti time slice: il processo pronto sta in Ready, passa a Running, torna in Ready a fine intervallo oppure va in Waiting se gli serve una periferica o un dato esterno. Il file system gestisce i file della memoria di massa.",
+      "punti": [
+        {
+          "testo": "Il sistema operativo gestisce le risorse e le mette a disposizione dei programmi applicativi",
+          "chiavi": [
+            "risorse",
+            "applicativ"
+          ]
+        },
+        {
+          "testo": "Il kernel è il nucleo a contatto con la macchina, la shell l'interfaccia verso l'utente",
+          "chiavi": [
+            "kernel",
+            "nucleo",
+            "shell"
+          ]
+        },
+        {
+          "testo": "La struttura a strati ha in basso la macchina fisica e il gestore dei processi",
+          "chiavi": [
+            "strati",
+            "macchina fisica",
+            "processi"
+          ]
+        },
+        {
+          "testo": "Il time slice è l'intervallo di CPU assegnato a ciascun processo in un sistema multitasking",
+          "chiavi": [
+            "time slice",
+            "intervall",
+            "multitasking"
+          ]
+        },
+        {
+          "testo": "Un processo pronto sta in Ready, passa a Running e va in Waiting se attende dati",
+          "chiavi": [
+            "ready",
+            "running",
+            "waiting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u01-q032",
+      "lezione": "u01-l2",
+      "livello": "medio",
+      "pagine": [
+        2,
+        3
+      ],
+      "concetti": [
+        "sistema-operativo"
+      ],
+      "tipo": "ordina",
+      "consegna": "Nella struttura a strati di un sistema operativo, ordina i livelli dal più vicino alla macchina fisica al più alto.",
+      "elementi": [
+        "Macchina fisica reale",
+        "Gestore dei processi",
+        "Gestore della memoria",
+        "Gestore delle periferiche",
+        "File system",
+        "Applicazioni"
+      ],
+      "spiegazione": "Ogni strato sfrutta le risorse di quello sottostante: la macchina fisica è alla base, il gestore dei processi condivide la CPU, poi vengono memoria, periferiche e file system, e in alto le applicazioni dell'utente."
+    },
+    {
+      "id": "u01-q033",
+      "lezione": "u01-l3",
+      "livello": "base",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "rete-di-calcolatori"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è una rete di calcolatori e in che cosa si distinguono LAN, MAN e WAN?",
+      "risposta": "Una rete di calcolatori è una struttura di più dispositivi autonomi, collegati con cavi o in modalità wireless, che possono condividere dati e risorse; i singoli computer sono i nodi o host. Per estensione geografica la LAN è la rete locale, in ambienti piccoli e circoscritti; la MAN è l'estensione urbana della rete locale; la WAN è la rete geografica, che collega macchine non vicine tramite canali di comunicazione."
+    },
+    {
+      "id": "u01-q034",
+      "lezione": "u01-l3",
+      "livello": "medio",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "topologie-di-rete"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono le tre principali topologie di rete e come viaggiano le informazioni in ciascuna?",
+      "risposta": "Nella rete ad anello i computer sono uniti da un cavo che forma un percorso chiuso e il segnale ne percorre l'anello. Nella rete a bus un cavo unico collega tutti i nodi: le informazioni raggiungono tutti i computer ma solo il destinatario le elabora (broadcast). Nella rete a stella tutti i computer fanno capo a un dispositivo centrale che smista i dati, cioè un hub o uno switch."
+    },
+    {
+      "id": "u01-q035",
+      "lezione": "u01-l3",
+      "livello": "avanzato",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "protocolli-di-accesso"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono i protocolli di accesso e come funzionano il token ring e il CSMA/CD?",
+      "risposta": "I protocolli di accesso stabiliscono chi può trasmettere, come si riceve e che cosa fare in caso di collisioni. Nel token ring, protocollo delle reti ad anello, un gruppo di bit chiamato token circola sull'anello e solo l'host che lo possiede può trasmettere. Nel CSMA/CD di Ethernet, per il bus, ogni messaggio va a tutti i computer e ciascuno trattiene i propri; si trasmette quando il bus è libero e, dopo una collisione, ogni computer coinvolto ritenta dopo un intervallo."
+    },
+    {
+      "id": "u01-q036",
+      "lezione": "u01-l3",
+      "livello": "medio",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "world-wide-web",
+        "tim-berners-lee"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come e quando nasce il World Wide Web e che ruolo hanno l'ipertesto, il browser e il protocollo HTTP?",
+      "risposta": "Il web nasce nel 1989, quando Tim Berners-Lee, al CERN, ideò uno strumento per permettere ai ricercatori di scambiarsi materiale scientifico. Si fonda sull'ipertesto, cioè su documenti collegati da link che possono stare su computer diversi della rete. Il browser (il primo lo scrisse Berners-Lee nel 1990, ma la diffusione arrivò nel 1993 con Mosaic, il primo browser grafico di successo) compone al momento la pagina richiesta; i dati viaggiano con il protocollo HTTP, oggi di norma nella versione cifrata HTTPS."
+    },
+    {
+      "id": "u01-q037",
+      "lezione": "u01-l3",
+      "livello": "medio",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "modello-client-server",
+        "reti-a-commutazione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra il modello client/server e le reti peer to peer, e a che cosa serve il router?",
+      "risposta": "Nel modello client/server un computer interroga per ricevere informazioni (client) e un altro le fornisce (server), che ha un ruolo di supervisione e può applicare politiche di protezione. Nelle reti peer to peer i nodi hanno pari ruolo e condividono dati e risorse: se un host si ferma, diventano indisponibili solo le sue risorse. Il router serve a collegare due computer che appartengono a segmenti di rete diversi a commutazione di pacchetto."
+    },
+    {
+      "id": "u01-q038",
+      "lezione": "u01-l3",
+      "livello": "medio",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "reti-a-commutazione"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Qual è la differenza tra reti a commutazione di circuito e a commutazione di pacchetto?",
+      "opzioni": [
+        "La prima riserva un percorso; la seconda divide il messaggio in pacchetti indipendenti",
+        "La prima divide il messaggio in pacchetti; la seconda riserva un percorso per ogni comunicazione",
+        "La prima si usa soltanto nelle reti locali, la seconda soltanto nelle reti geografiche",
+        "Entrambe riservano un percorso fisso, ma la seconda ritrasmette sempre l'intero messaggio"
+      ],
+      "corretta": 0,
+      "spiegazione": "Nella commutazione di circuito a ogni comunicazione è riservato un percorso per tutta la durata, come nel telefono; in quella di pacchetto il messaggio è diviso in pacchetti con l'indirizzo di destinazione, che possono viaggiare per vie diverse, e se uno arriva corrotto si ritrasmette soltanto quello. Le altre risposte invertono o confondono i due modelli."
+    },
+    {
+      "id": "u01-q039",
+      "lezione": "u01-l3",
+      "livello": "medio",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "topologie-di-rete"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Qual è la differenza tra hub e switch nelle reti a stella?",
+      "opzioni": [
+        "Entrambi inoltrano il messaggio solo all'host destinatario, in modo identico",
+        "L'hub inoltra solo al destinatario, lo switch ripete a tutti gli host",
+        "L'hub ripete il messaggio a tutti, lo switch solo al destinatario",
+        "Nessuno dei due dispositivi si usa nelle reti a stella"
+      ],
+      "corretta": 2,
+      "spiegazione": "Hub e switch sono dispositivi centrali delle reti a stella. L'hub ripete i messaggi a tutti gli host collegati (broadcast), lo switch li inoltra soltanto all'host di destinazione, ed è perciò più efficiente. Le altre opzioni invertono i ruoli o negano l'uso nelle reti a stella."
+    },
+    {
+      "id": "u01-q040",
+      "lezione": "u01-l3",
+      "livello": "base",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "protocolli-di-accesso",
+        "topologie-di-rete"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cos'è il token ring?",
+      "opzioni": [
+        "Il protocollo di accesso delle reti ad anello",
+        "Il dispositivo centrale delle reti a stella",
+        "Il protocollo usato dal bus Ethernet",
+        "Il programma che filtra i pacchetti in rete"
+      ],
+      "corretta": 0,
+      "spiegazione": "Il token ring è il protocollo di accesso delle reti ad anello: solo l'host che possiede il token, un gruppo di bit con informazioni di controllo, può trasmettere. Il bus Ethernet usa invece il CSMA/CD; il dispositivo della stella è hub o switch; il filtro dei pacchetti è il firewall."
+    },
+    {
+      "id": "u01-q041",
+      "lezione": "u01-l3",
+      "livello": "base",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "topologie-di-rete"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "In quale tipo di rete si utilizza lo switch?",
+      "opzioni": [
+        "Nelle reti ad anello con token",
+        "Nelle reti a stella",
+        "Nelle reti a commutazione di circuito",
+        "Nelle reti peer to peer senza dispositivi"
+      ],
+      "corretta": 1,
+      "spiegazione": "Lo switch è il dispositivo centrale delle reti a stella: smista i dati dai computer collegati inoltrandoli solo al destinatario. Non è l'elemento caratteristico dell'anello, che usa il token, né delle reti telefoniche a commutazione di circuito."
+    },
+    {
+      "id": "u01-q042",
+      "lezione": "u01-l3",
+      "livello": "medio",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "topologie-di-rete"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "In una rete a bus un solo cavo collega tutti i nodi e le informazioni raggiungono tutti i computer, ma solo il destinatario le elabora.",
+      "vero": true,
+      "spiegazione": "È vero: nella rete a bus il messaggio viaggia sul cavo unico fino a raggiungere tutti i computer (modalità broadcast), ma lo elabora soltanto il destinatario. È la topologia su cui opera il CSMA/CD."
+    },
+    {
+      "id": "u01-q043",
+      "lezione": "u01-l3",
+      "livello": "base",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "world-wide-web"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il primo programma di navigazione sul web è stato Internet Explorer, introdotto nel 1989 insieme alla nascita del World Wide Web.",
+      "vero": false,
+      "spiegazione": "È falso: il web nasce nel 1989 con Tim Berners-Lee, il primo browser lo scrive lo stesso Berners-Lee nel 1990 e il primo browser grafico di larga diffusione, Mosaic, compare nel 1993; Netscape e Internet Explorer sono venuti dopo, e Explorer è stato poi ritirato da Microsoft nel 2022."
+    },
+    {
+      "id": "u01-q044",
+      "lezione": "u01-l3",
+      "livello": "base",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "modello-client-server"
+      ],
+      "tipo": "completa",
+      "testo": "Nel modello {{client/server}} un computer interroga la rete per ricevere informazioni e un altro computer, che supervisiona e può proteggere i dati, fornisce le risposte.",
+      "spiegazione": "Il client chiede e il server risponde; il server può applicare politiche di protezione. È il modello su cui si basa la navigazione sul web, mentre nelle reti peer to peer tutti i nodi hanno pari ruolo."
+    },
+    {
+      "id": "u01-q045",
+      "lezione": "u01-l3",
+      "livello": "medio",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "rete-di-calcolatori",
+        "topologie-di-rete",
+        "reti-a-commutazione",
+        "world-wide-web"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri come sono classificate e come funzionano le reti di calcolatori e come è nato il World Wide Web.",
+      "traccia": "Una rete di calcolatori collega dispositivi autonomi, detti nodi o host, che condividono dati e risorse con cavi o in modalità wireless. Per estensione geografica si distinguono LAN, MAN e WAN.\n\nPer topologia le reti sono ad anello, con il protocollo token ring, a bus, con il broadcast e il protocollo CSMA/CD di Ethernet, e a stella, con un dispositivo centrale: l'hub ripete il messaggio a tutti, lo switch lo inoltra soltanto al destinatario. Nel modello client/server un computer chiede e uno risponde e supervisiona; nelle reti peer to peer ogni nodo condivide le proprie risorse.\n\nLa commutazione può essere di circuito, con percorso riservato, o di pacchetto, con messaggi divisi in pacchetti che possono viaggiare per vie diverse e si ritrasmettono uno per uno; il router collega i segmenti. Il web nasce nel 1989 con Tim Berners-Lee e l'ipertesto; Mosaic, nel 1993, è il primo browser e i dati viaggiano con il protocollo HTTP.",
+      "punti": [
+        {
+          "testo": "Le reti si classificano per estensione in LAN, MAN e WAN e per topologia",
+          "chiavi": [
+            "lan",
+            "man",
+            "wan",
+            "topologia"
+          ]
+        },
+        {
+          "testo": "L'hub ripete il messaggio a tutti gli host, lo switch solo al destinatario",
+          "chiavi": [
+            "hub",
+            "switch",
+            "destinatario"
+          ]
+        },
+        {
+          "testo": "Il token ring consente di trasmettere soltanto all'host che possiede il token",
+          "chiavi": [
+            "token",
+            "anello"
+          ]
+        },
+        {
+          "testo": "La commutazione di pacchetto divide il messaggio in pacchetti che possono seguire percorsi diversi",
+          "chiavi": [
+            "pacchett",
+            "percors",
+            "commutazione"
+          ]
+        },
+        {
+          "testo": "Il web nasce nel 1989 con Tim Berners-Lee e si basa sull'ipertesto",
+          "chiavi": [
+            "1989",
+            "berners",
+            "ipertesto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u01-q046",
+      "lezione": "u01-l3",
+      "livello": "base",
+      "pagine": [
+        4,
+        4
+      ],
+      "concetti": [
+        "rete-di-calcolatori",
+        "topologie-di-rete",
+        "protocolli-di-accesso"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nelle reti di calcolatori, abbina ogni sigla o termine tecnico al suo significato corretto in informatica.",
+      "coppie": [
+        [
+          "LAN",
+          "rete locale in ambienti piccoli"
+        ],
+        [
+          "WAN",
+          "rete geografica tra macchine lontane"
+        ],
+        [
+          "Anello",
+          "un cavo forma un percorso chiuso"
+        ],
+        [
+          "Token ring",
+          "protocollo dell'anello con il token"
+        ],
+        [
+          "CSMA/CD",
+          "protocollo del bus con gestione delle collisioni"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Il computer, il sistema operativo e le reti",
+    "concetto": "sistema-informatico",
+    "figli": [
+      {
+        "testo": "L'hardware",
+        "figli": [
+          {
+            "testo": "Macchina di von Neumann",
+            "concetto": "architettura-di-von-neumann",
+            "figli": [
+              {
+                "testo": "Programma memorizzato e binario"
+              },
+              {
+                "testo": "ENIAC, decimale e a cavi"
+              }
+            ]
+          },
+          {
+            "testo": "Processore",
+            "nota": "unità di controllo, registri, ALU, clock",
+            "concetto": "processore-cpu",
+            "figli": [
+              {
+                "testo": "Calcoli aritmetici e logici",
+                "concetto": "unita-aritmetico-logica"
+              },
+              {
+                "testo": "Prestazioni in hertz"
+              }
+            ]
+          },
+          {
+            "testo": "Memorie",
+            "figli": [
+              {
+                "testo": "Memoria centrale",
+                "nota": "RAM volatile, ROM di sola lettura",
+                "concetto": "memoria-centrale"
+              },
+              {
+                "testo": "Cache",
+                "nota": "dati più usati",
+                "concetto": "memoria-cache"
+              },
+              {
+                "testo": "Memoria di massa",
+                "nota": "magnetica o ottica",
+                "concetto": "memoria-di-massa"
+              }
+            ]
+          },
+          {
+            "testo": "Scheda video",
+            "nota": "GPU",
+            "concetto": "scheda-video-e-gpu"
+          },
+          {
+            "testo": "BIOS e POST"
+          },
+          {
+            "testo": "Bus di sistema"
+          },
+          {
+            "testo": "Periferiche di input e output"
+          }
+        ]
+      },
+      {
+        "testo": "Il software e il sistema operativo",
+        "figli": [
+          {
+            "testo": "Sistema binario",
+            "nota": "bit, byte, multipli di 1024",
+            "concetto": "sistema-binario"
+          },
+          {
+            "testo": "Software operativo e applicativo",
+            "concetto": "software-operativo-e-applicativo"
+          },
+          {
+            "testo": "Sistema operativo",
+            "concetto": "sistema-operativo",
+            "figli": [
+              {
+                "testo": "Kernel e shell",
+                "concetto": "kernel-e-shell"
+              },
+              {
+                "testo": "Multitasking",
+                "nota": "time slice",
+                "concetto": "multitasking"
+              },
+              {
+                "testo": "Processo",
+                "nota": "Ready, Running, Waiting",
+                "concetto": "processo-informatico"
+              },
+              {
+                "testo": "File system",
+                "nota": "file, directory",
+                "concetto": "file-system"
+              },
+              {
+                "testo": "Struttura a strati"
+              },
+              {
+                "testo": "Gestore dei processi"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "La sicurezza",
+        "figli": [
+          {
+            "testo": "Virus e malware",
+            "concetto": "virus-informatico",
+            "figli": [
+              {
+                "testo": "Virus macro, polimorfo, stealth"
+              },
+              {
+                "testo": "Worm e cavalli di Troia"
+              }
+            ]
+          },
+          {
+            "testo": "Antivirus e firewall",
+            "concetto": "antivirus-e-firewall",
+            "figli": [
+              {
+                "testo": "Archivio ed euristica"
+              },
+              {
+                "testo": "Filtro dei pacchetti"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Le reti",
+        "figli": [
+          {
+            "testo": "Rete di calcolatori",
+            "nota": "LAN, MAN, WAN",
+            "concetto": "rete-di-calcolatori",
+            "figli": [
+              {
+                "testo": "Nodi e host"
+              }
+            ]
+          },
+          {
+            "testo": "Topologie",
+            "concetto": "topologie-di-rete",
+            "figli": [
+              {
+                "testo": "Anello"
+              },
+              {
+                "testo": "Bus"
+              },
+              {
+                "testo": "Stella con hub o switch"
+              }
+            ]
+          },
+          {
+            "testo": "Protocolli di accesso",
+            "concetto": "protocolli-di-accesso",
+            "figli": [
+              {
+                "testo": "Token ring"
+              },
+              {
+                "testo": "CSMA/CD"
+              }
+            ]
+          },
+          {
+            "testo": "Client/server e peer to peer",
+            "concetto": "modello-client-server"
+          },
+          {
+            "testo": "Commutazione",
+            "nota": "circuito o pacchetto",
+            "concetto": "reti-a-commutazione",
+            "figli": [
+              {
+                "testo": "Router"
+              }
+            ]
+          },
+          {
+            "testo": "World Wide Web",
+            "concetto": "world-wide-web",
+            "figli": [
+              {
+                "testo": "Tim Berners-Lee",
+                "concetto": "tim-berners-lee"
+              },
+              {
+                "testo": "Browser e HTTP"
+              },
+              {
+                "testo": "Motori di ricerca"
+              },
+              {
+                "testo": "Ipertesto e link"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

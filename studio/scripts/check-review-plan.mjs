@@ -717,7 +717,14 @@ try {
   });
 
   const catalogoLetture = JSON.parse(await readFile(new URL('../src/lib/letture-catalogo.json', import.meta.url), 'utf8'));
-  for (const slug of ['diritto-romano', 'filosofia-del-diritto', 'filosofia-del-diritto-ssg', 'diritto-costituzionale', 'diritto-privato', 'filosofia-del-diritto-mz', 'storia-del-diritto-italiano']) {
+  // Le sette materie storiche più un campione delle altre del manifest (al massimo 8, a rotazione sul giorno):
+  // il controllo non cresce con il numero di materie.
+  const STORICHE = ['diritto-romano', 'filosofia-del-diritto', 'filosofia-del-diritto-ssg', 'diritto-costituzionale', 'diritto-privato', 'filosofia-del-diritto-mz', 'storia-del-diritto-italiano'];
+  const manifestMaterie = JSON.parse(await readFile(new URL('../public/content/manifest.json', import.meta.url), 'utf8')).materie.filter((m) => m.disponibile).map((m) => m.slug);
+  const nuove = manifestMaterie.filter((s) => !STORICHE.includes(s)).sort();
+  const giro = new Date().getDate() % Math.max(1, nuove.length);
+  const campione = [...nuove.slice(giro), ...nuove.slice(0, giro)].slice(0, 8);
+  for (const slug of [...STORICHE.filter((s) => manifestMaterie.includes(s)), ...campione]) {
     const corso = JSON.parse(await readFile(new URL(`../public/content/${slug}/corso.json`, import.meta.url), 'utf8'));
     if (catalogoLetture.some((d) => d.materia === slug)) check(`Studio reale Originali ${slug}: tutte le lezioni da sezioni complete, nessun titolo scambiato per testo`, () => {
       const idx = indicizza(corso), p = read(`sezioni-${slug}`);

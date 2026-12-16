@@ -84,6 +84,12 @@ export default function LezioneView({ id }: { id: string }) {
             <BadgeEsame fonti={tracce.map((t) => t.fonte)} />
           </div>
           {articoli.length > 0 && <ArticoliLezione articoli={articoli} sigla={idx.corso.norme?.sigla} nome={idx.corso.norme?.nome ?? idx.corso.norme?.atto} />}
+          {(idx.corso.raccolte ?? []).map((r) => {
+            // articoli delle raccolte condivise (codice penale, TFUE…) citati in questa lezione con la sigla
+            const nr = Object.keys(r.lezioni).filter((n) => r.lezioni[n].includes(l.id))
+              .sort((a, b) => parseInt(a, 10) - parseInt(b, 10) || a.localeCompare(b));
+            return nr.length ? <ArticoliLezione key={r.id} articoli={nr} sigla={r.sigla} nome={r.nome} raccolta={r.id} comma={r.unita === 'comma'} /> : null;
+          })}
 
           {u.ricostruita && (
             <div className="card-flat small" style={{ background: 'var(--gold-soft)', marginBottom: 24 }}>
@@ -166,15 +172,15 @@ export default function LezioneView({ id }: { id: string }) {
 }
 
 /** Articoli dell'atto della materia citati nella lezione: una riga di testo sotto le etichette, apribile se sono molti. */
-function ArticoliLezione({ articoli, sigla, nome }: { articoli: string[]; sigla?: string; nome?: string }) {
+function ArticoliLezione({ articoli, sigla, nome, raccolta, comma }: { articoli: string[]; sigla?: string; nome?: string; raccolta?: string; comma?: boolean }) {
   const [tutti, setTutti] = useState(false);
   const MAX = 8;
   const visibili = tutti ? articoli : articoli.slice(0, MAX);
   return (
     <div className="lezione-articoli" data-tour="articoli-lezione">
-      <span className="lezione-articoli-label">{nome ?? 'Articoli'}{articoli.length > 1 ? ` · ${articoli.length} articoli` : ''}</span>
+      <span className="lezione-articoli-label">{nome ?? 'Articoli'}{articoli.length > 1 ? ` · ${articoli.length} ${comma ? 'commi' : 'articoli'}` : ''}</span>
       <span className="lezione-articoli-elenco">
-        {visibili.map((n, i) => <span key={n}>{i > 0 && <span className="lezione-articoli-sep"> · </span>}<a href={href(`/norme/${n}`)} title="Apri il testo dell'articolo">art. {n}{sigla ? ` ${sigla}` : ''}</a></span>)}
+        {visibili.map((n, i) => <span key={n}>{i > 0 && <span className="lezione-articoli-sep"> · </span>}<a href={href(raccolta ? `/norme/${raccolta}/${n}` : `/norme/${n}`)} data-atto={raccolta} title="Apri il testo dell'articolo">{comma ? `comma ${n}` : `art. ${n}`}{sigla ? ` ${sigla}` : ''}</a></span>)}
         {articoli.length > MAX && <button type="button" className="lezione-articoli-altri" onClick={() => setTutti((x) => !x)} aria-expanded={tutti}>{tutti ? 'mostra meno' : `+ altri ${articoli.length - MAX}`}</button>}
       </span>
     </div>

@@ -12,7 +12,20 @@ const PATHS: Record<string, ReactNode> = {
   'materia-istituzioni': <><path d="M12 4v16M7 20h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0L5 7ZM19 7l-3 6a3 3 0 0 0 6 0l-3-6Z" /></>,
   'materia-storia': <><path d="M7 3h10M7 21h10M8 3v3.5c0 2 4 3.5 4 5.5s-4 3.5-4 5.5V21M16 3v3.5c0 2-4 3.5-4 5.5s4 3.5 4 5.5V21" /></>,
   'materia-informatica': <><rect x="3.5" y="4.5" width="17" height="11.5" rx="1.5" /><path d="M8 20h8M12 16v4M9 9l-2 1.5L9 12M15 9l2 1.5-2 1.5" /></>,
-  'materia-inglese': <><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3.2 3 3.2 15 0 18M12 3c-3.2 3-3.2 15 0 18" /></>,
+  // fumetto con due righe di testo: la lingua (il globo è di Diritto internazionale, nello stesso anno)
+  'materia-inglese': <><path d="M4 4.5h16v11.5H10l-4.5 4v-4H4V4.5Z" /><path d="M8 8.5h8M8 12h5" /></>,
+  // Materie degli anni successivi: un'icona per area (campo `area` della tabella delle materie)
+  'materia-penale': <><circle cx="7" cy="15.5" r="4" /><circle cx="17" cy="15.5" r="4" /><path d="m4.6 12.3 1.2-2.8h2.4l1.2 2.8M19.4 12.3l-1.2-2.8h-2.4l-1.2 2.8" /><ellipse cx="10.7" cy="7.5" rx="1.7" ry="1.1" /><ellipse cx="13.3" cy="7.5" rx="1.7" ry="1.1" /></>,
+  'materia-processuale': <><rect x="10.5" y="2.2" width="6" height="10" rx="1.2" transform="rotate(45 13.5 7.2)" /><path d="m11.2 11.6-7.4 7.4M12 21h9" /></>,
+  'materia-lavoro': <><rect x="3" y="7" width="18" height="13" rx="2" /><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12.5h18M10.5 12.5v2h3v-2" /></>,
+  'materia-commerciale': <><path d="M3 7l2-4h14l2 4v1a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0V7ZM5 11v9h14v-9M10 20v-5h4v5" /></>,
+  'materia-ecclesiastico': <><path d="M12 2v5M10 4h4M5 21V11l7-4 7 4v10M3 21h18M10 21v-4a2 2 0 0 1 4 0v4" /></>,
+  'materia-internazionale': <><circle cx="12" cy="10" r="6" /><path d="M6 10h12M12 4c2.2 2 2.2 10 0 12M12 4c-2.2 2-2.2 10 0 12M18.4 3.6A9 9 0 0 1 5.6 16.4M12 19v3M8 22h8" /></>,
+  'materia-economia': <><ellipse cx="9" cy="6.5" rx="6" ry="2.5" /><path d="M3 6.5v4c0 1.4 2.7 2.5 6 2.5M15 6.5V11" /><ellipse cx="15" cy="14" rx="6" ry="2.5" /><path d="M9 14v4c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-4" /></>,
+  'materia-amministrativo': <><path d="M9.5 3h5v4.5l-1 1.5v3h5.5a2 2 0 0 1 2 2V17H3v-3a2 2 0 0 1 2-2h5.5V9l-1-1.5V3ZM5 20.5h14" /></>,
+  'materia-tributario': <><path d="M6 3h12v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5L6 21V3ZM9.5 14.5l5-5" /><circle cx="9.8" cy="9.8" r=".9" /><circle cx="14.2" cy="14.2" r=".9" /></>,
+  'materia-agrario': <><path d="M12 21V8M12 12.5c-2.8 0-4.5-1.8-4.5-4.5 2.8 0 4.5 1.8 4.5 4.5ZM12 12.5c2.8 0 4.5-1.8 4.5-4.5-2.8 0-4.5 1.8-4.5 4.5ZM12 17.5c-2.8 0-4.5-1.8-4.5-4.5 2.8 0 4.5 1.8 4.5 4.5ZM12 17.5c2.8 0 4.5-1.8 4.5-4.5-2.8 0-4.5 1.8-4.5 4.5ZM12 8c-1.6-1.2-1.6-3.8 0-5 1.6 1.2 1.6 3.8 0 5Z" /></>,
+  'materia-comparato': <><rect x="3" y="3.5" width="10" height="13" rx="1" /><path d="M13 7.5h7a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1v-3.5M6 7.5h4M6 10.5h4M6 13.5h2M15.5 11.5h2.5M15.5 14.5h2.5M13.5 17.5h4.5" /></>,
   menu: <><path d="M4 6h16M4 12h16M4 18h16" /></>,
   filtri: <><path d="M4 7h16M4 17h16" /><circle cx="9" cy="7" r="2" fill="var(--surface)" /><circle cx="15" cy="17" r="2" fill="var(--surface)" /></>,
   info: <><circle cx="12" cy="12" r="9" /><path d="M12 11v6M12 7h.01" /></>,
@@ -60,6 +73,9 @@ const PATHS: Record<string, ReactNode> = {
   togli: <><circle cx="12" cy="12" r="9" /><path d="M8 12h8" /></>,
   avviso: <><path d="M10.3 4.2 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0Z" /><path d="M12 9.5v4M12 17.2h.01" /></>,
 };
+
+/** L'icona esiste (per le icone scritte nella tabella delle materie). */
+export const iconaEsiste = (n: string) => n in PATHS;
 
 export function Icon({ n, size = 18, stroke = 1.8 }: { n: keyof typeof PATHS | string; size?: number; stroke?: number }) {
   return (

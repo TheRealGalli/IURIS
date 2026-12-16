@@ -209,6 +209,17 @@ for (const [nome, motore] of [['Chromium', chromium], ['WebKit', webkit]]) {
     await lezione.click();
     await p.waitForFunction((h) => location.hash === h, dove); await pronto(p);
     verifica(await pref(p) === 'diritto-costituzionale', `${nome}: la lezione di costituzionale non cambia materia`);
+    // materie di più anni: all'inizio si cerca nell'anno della materia aperta, le altre solo con «Cerca in tutte le materie»
+    await p.keyboard.press('Control+K');
+    await dialogo(p).waitFor();
+    if (await p.locator('.cerca-tutte').count()) {
+      const scaricati = new Set(indici.map((u) => u.split('/').pop())).size;
+      await p.locator('.cerca-tutte').click();
+      await scrivi(p, 'norma');
+      verifica(new Set(indici.map((u) => u.split('/').pop())).size > scaricati, `${nome}: «Cerca in tutte le materie» non carica le altre materie`);
+      verifica(await p.locator('.cerca-tutte').count() === 0, `${nome}: «Cerca in tutte le materie» resta dopo il clic`);
+    }
+    await p.keyboard.press('Escape');
     verifica(problemi.length === 0, `${nome}: errori nel browser: ${problemi.join('; ')}`);
     await ctx.close();
 

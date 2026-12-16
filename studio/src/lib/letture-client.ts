@@ -44,7 +44,12 @@ function htmlSicuro(html: string): HTMLDivElement {
 }
 
 export interface BloccoPronto extends BloccoTesto { html: string; markdown: string; notaRevisione?: string; notaAggiornamento?: string }
-const SUFFISSO = '(?:[- ]?(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies))?';
+// suffissi fino a quelli dei testi unici più rimaneggiati (come SUFFISSI di citazioni.ts), i più lunghi prima;
+// «416-bis.1», «518.1»: numerazione dopo il punto
+const SUFFISSI = ('bis ter quater quinquies sexies septies octies novies nonies decies undecies duodecies terdecies quaterdecies '
+  + 'quinquiesdecies quindecies sexiesdecies septiesdecies octiesdecies noviesdecies duodevicies undevicies vicies semelvicies '
+  + 'unvicies bisvicies duovicies tervicies quatervicies semel viciessemel viciesbis bisdecies').split(' ').sort((a, b) => b.length - a.length).join('|');
+const SUFFISSO = `(?:[- ]?(?:${SUFFISSI}))?(?:\\.\\d{1,2}(?![\\d.]))?`;
 const NUMERO = `\\d{1,4}${SUFFISSO}(?![\\d/])`;
 const CITAZIONE = new RegExp(`\\b(artt?\\.?\\s*)(${NUMERO}(?:(?:\\s*[–-]\\s*|\\s*,\\s*|\\s+e\\s+)${NUMERO})*)`, 'gi');
 const ALTRO_ATTO = /\b(?:Cost\b|Costituzione|legge\s+(?:n\.\s*)?\d|l\.\s*(?:cost\.\s*|fall|n\.\s*)?\d?|d\.\s?lgs|d\.\s?l\.|d\.P\.R|r\.d\.|TUE|TFUE|TUEL|TUB|TUF|T\.U|CEDU|Convenzione|Trattat|Carta dei diritti|regolament|Statuto|preleggi|disp\.\s*(?:prel|att|trans)|c\.\s?p\.|cod\.\s*(?:pen|proc|nav|cons|strad)|codice\s+(?:penale|di procedura|della navigazione|del consumo|della strada))/i;
@@ -59,12 +64,18 @@ const CIVILE = /^.{0,30}?(?:c\.\s?c\b|cod\.\s*civ|codice civile)/i;
 interface AttoCorso { slug: string; inCorso: boolean }
 const attiCorso = (): { costituzione?: AttoCorso; codice?: AttoCorso } =>
   (globalThis as { __iurisAtti?: { costituzione?: AttoCorso; codice?: AttoCorso } }).__iurisAtti ?? {};
+/** Raccolte di norme condivise (codice penale, TFUE…): il riconoscitore delle sigle lo mette su globalThis atti.ts. */
+type RiconosciAtto = (dopo: string) => { atto: { id: string; sigla: string; unita?: 'comma' }; comma?: string; fine: number } | null;
+const riconosciAtto = (): RiconosciAtto | undefined => (globalThis as { __iurisRiconosci?: RiconosciAtto }).__iurisRiconosci;
+const chiaveNumero = (t: string) => t.toLowerCase().replace(/^(\d+)[- ]?([a-z]+)/, '$1-$2');
 const DOPO_COST = /^\s*(?:,?\s*(?:comma|co\.|c\.)\s*\d+\s*,?)?\s*(?:Cost\b|della\s+Costituzione)/i;
 
 /** Collegamento a un articolo: `materia` solo se l'atto sta in un'altra materia (del corso, o `fuori` dal corso). */
-function linkArticolo(testo: string, chiave: string, titolo: string, atto?: AttoCorso): HTMLAnchorElement {
+function linkArticolo(testo: string, chiave: string, titolo: string, atto?: AttoCorso, raccolta?: string): HTMLAnchorElement {
   const link = document.createElement('a');
-  link.className = 'ax'; link.href = `#/norme/${chiave}`; link.dataset.art = chiave; link.title = titolo;
+  link.className = 'ax'; link.href = raccolta ? `#/norme/${raccolta}/${chiave}` : `#/norme/${chiave}`; link.dataset.art = chiave; link.title = titolo;
+  // raccolta condivisa (content/_norme/<id>): si apre nella materia in cui si è, nessun cambio di materia
+  if (raccolta) link.dataset.atto = raccolta;
   if (atto) { link.dataset.materia = atto.slug; if (!atto.inCorso) link.dataset.fuori = '1'; }
   link.textContent = testo;
   return link;
@@ -98,7 +109,8 @@ function collegaArticoli(root: HTMLElement, norme?: Norme): void {
   // l'atto dell'altra materia: mai quello della materia aperta
   const altraCost = !norme || civile ? atti.costituzione : undefined;
   const altroCodice = !civile ? atti.codice : undefined;
-  if (!norme && !altraCost && !altroCodice) return;
+  const ric = riconosciAtto();
+  if (!norme && !altraCost && !altroCodice && !ric) return;
   // senza «art» nel testo non c'è nessuna citazione: niente albero da percorrere
   if (!/art/i.test(root.textContent ?? '')) return;
   const { noti, serie } = articoliNoti(norme);
@@ -113,6 +125,24 @@ function collegaArticoli(root: HTMLElement, norme?: Norme): void {
       const prima = sigla ? dopo.slice(0, sigla[0].length - sigla[0].match(/(?:c\.\s?c\b|cod\.\s*civ|codice civile)$/i)![0].length) : dopo;
       const preleggi = /^.{0,12}?(?:disp\.\s*prel|(?:delle\s+)?preleggi)/i.test(dopo);
       const altro = ALTRO_ATTO.test(civile ? prima : dopo.replace(/\bCost\b\.?|Costituzione/gi, ''));
+      // raccolte condivise: «art. 575 c.p.», «artt. 2 e 3 St. lav.», «art. 267 TFUE», «art. 1, comma 20, l. n. 76/2016»
+      const r = ric?.(raw.slice(m.index! + m[0].length, m.index! + m[0].length + 90));
+      if (r) {
+        const id = r.atto.id, titolo = (n: string) => `Apri ${r.atto.unita === 'comma' ? `il comma ${n} dell'art. 1` : `l'art. ${n}`} ${r.atto.sigla}`;
+        if (r.atto.unita === 'comma') {
+          const da = r.comma ? raw.indexOf(r.comma, m.index! + m[0].length) : -1;
+          if (da >= fine) { pezzi.push(raw.slice(fine, da), linkArticolo(r.comma!, r.comma!, titolo(r.comma!), undefined, id)); fine = da + r.comma!.length; }
+          continue;
+        }
+        let pos = m.index! + m[1].length, primo = true;
+        for (const t of m[2].matchAll(new RegExp(NUMERO, 'gi'))) {
+          const n = chiaveNumero(t[0]), da = primo ? m.index! : pos + t.index!, a = pos + t.index! + t[0].length;
+          primo = false;
+          if (da < fine) continue;
+          pezzi.push(raw.slice(fine, da), linkArticolo(raw.slice(da, a), n, titolo(n), undefined, id)); fine = a;
+        }
+        continue;
+      }
       // da un'altra materia: «art. 3 Cost.» apre la Costituzione della materia costituzionale del corso
       if (altraCost && DOPO_COST.test(dopo)) {
         let pos = m.index! + m[1].length, primo = true;
@@ -154,11 +184,13 @@ function collegaArticoli(root: HTMLElement, norme?: Norme): void {
 }
 
 /** HTML di una sintesi o di una definizione (già reso da renderMd) con le citazioni di articoli collegate. */
-export function collegaArticoliHtml(html: string, norme?: Norme): string {
+export function collegaArticoliHtml(html: string, norme?: Norme, opzioni?: { soloScheda?: boolean }): string {
   if (!/\bartt?\./i.test(html)) return html;
   const root = document.createElement('div');
   root.innerHTML = html;
   collegaArticoli(root, norme);
+  // nelle domande l'articolo si legge nella scheda, senza lasciare l'allenamento
+  if (opzioni?.soloScheda) root.querySelectorAll<HTMLElement>('a.ax').forEach((a) => { a.dataset.fuori = '1'; });
   return root.innerHTML;
 }
 
@@ -180,7 +212,7 @@ export function preparaBlocchi(sezione: SezioneLettura, concetti: Map<string, Co
 }
 function preparaBlocchiOra(sezione: SezioneLettura, concetti: Map<string, Concetto>, norme?: Norme): BloccoPronto[] {
   return sezione.blocchi.map((b: BloccoLettura) => {
-    const html = htmlSicuro(renderMd(b.markdown, concetti));
+    const html = htmlSicuro(renderMd(b.markdown, concetti, { grezzo: true }));
     collegaArticoli(html, norme);
     return { id: b.id, pagina: b.pagina, testo: html.textContent ?? '', html: html.innerHTML,
       markdown: b.markdown, concetti: b.concetti ?? [], notaRevisione: b.notaRevisione, notaAggiornamento: b.notaAggiornamento };

@@ -135,6 +135,8 @@ try {
   assert.equal(esameLib.prof('S.R. Alessandrì'), 'prof. Alessandrì');
   assert.equal(esameLib.prof('Maria De Luca'), 'prof. De Luca');
   assert.equal(esameLib.prof('Starace'), 'prof. Starace');
+  assert.equal(esameLib.prof('Maria Luisa Lo Giacco'), 'prof. Lo Giacco');
+  assert.equal(esameLib.prof('Paola Francesca Rizzi'), 'prof. Rizzi');
   {
     const q = (id, esame) => ({ id, tipo: 'aperta', esame });
     const finto = { corso: { domande: [q('a', ['x']), q('b', ['y']), q('c', ['x', 'y']), q('d', undefined), q('e', ['z'])] },

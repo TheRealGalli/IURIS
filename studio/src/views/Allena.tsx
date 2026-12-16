@@ -113,6 +113,12 @@ export default function Allena({ query }: { query: URLSearchParams }) {
     } else if (modo === 'inverse' && c) {
       const q = idx.schedeInverse.find((q) => q.inversa === c && !fuoriProgramma(p, q.id));
       setSessione(q ? { titolo: 'Schede inverse', domande: [q], registra: true } : null);
+    } else if (query.get('art')?.includes(':')) {
+      // domande che citano un articolo di una raccolta condivisa («codice-penale:575»), dalla sezione Norme
+      const [rid, n] = query.get('art')!.split(':');
+      const r = idx.corso.raccolte?.find((x) => x.id === rid);
+      const qs = nelProgramma(p, (r?.domande[n] ?? []).map((id) => idx.domandaById.get(id)).filter((q): q is Domanda => !!q));
+      setSessione(qs.length ? { titolo: `${r!.unita === 'comma' ? `Art. 1, comma ${n}` : `Art. ${n}`} ${r!.sigla}`, domande: shuffle(qs), registra: true } : null);
     } else if (query.get('art') && idx.corso.norme) {
       // domande che citano un articolo, aperte dalla sezione Norme
       const n = query.get('art');

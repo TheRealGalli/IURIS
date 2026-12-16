@@ -1,4 +1,4 @@
-import { Component, lazy, Suspense, useEffect, useState, type CSSProperties, type ReactNode } from 'react';
+import { Component, lazy, Suspense, useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react';
 import { caricaCorso, CorsoContext, fetchManifest, useCorso, type Indice } from './lib/data';
 import { href, useRotta, vai } from './lib/router';
 import { ripassoDiOggi } from './lib/srs';
@@ -9,13 +9,15 @@ import { finisciDemo, iniziaDemo, leggiPref, scriviPref, usePref, useProgresso }
 import type { Manifest, MateriaInfo } from './lib/types';
 import { Icon } from './components/ui';
 import GrigliaMaterie from './components/GrigliaMaterie';
-import { CORSI, corsoDi, corsoDisponibile, descriviCorso, linkMateriale, materieDelCorso, type CorsoDiStudio } from './data/corsi';
+import { CORSI, corsoDi, corsoDisponibile, descriviCorso, docenteDi, gruppiDelCorso, linkMateriale, materieDelCorso, stessoGruppo, type CorsoDiStudio } from './data/corsi';
 import IurisMascot from './components/IurisMascot';
 import { MobileHeader, MobileMenu, MobileTabs } from './components/MobileChrome';
 import { MobileNavigation, useCompact } from './components/MobileSheet';
 import Oggi from './views/Oggi';
 import Percorso from './views/Percorso';
 import LezioneView from './views/Lezione';
+// registro degli atti delle raccolte di norme (codice penale, TFUE…): collega le citazioni «art. 575 c.p.» nei testi
+import { attoById } from './lib/atti';
 // Le viste più pesanti (mappe con d3, cronologia, allenamento) si scaricano alla prima apertura,
 // e subito dopo l'avvio, a browser libero: la prima schermata arriva prima, soprattutto sul telefono.
 const carica = {
@@ -56,8 +58,12 @@ const TABS = ['', 'percorso', 'allena', 'mappa', 'progressi'];
 /** La sezione con il testo dell'atto (Costituzione, un giorno il Codice civile) compare solo nelle materie che ce l'hanno
  *  e prende il nome dall'atto; non sta nella barra in basso (si apre da Altro). */
 const FACOLTATIVE = ['norme'];
-const navDi = (idx: Indice | null) => NAV.filter((n) => !FACOLTATIVE.includes(n.key) || !!idx?.corso.norme)
-  .map((n) => (n.key === 'norme' ? { ...n, label: idx?.corso.norme?.nome ?? n.label } : n));
+/** Originali solo se la materia ne ha (campo `originali` del manifest; assente nei manifest vecchi = sì). */
+/** Norme: l'atto della materia (Costituzione, Codice civile) e/o le raccolte condivise che dichiara (codice penale…);
+ *  il nome è quello dell'atto della materia, o dell'unica raccolta, altrimenti «Norme». */
+const navDi = (idx: Indice | null, materia?: MateriaInfo) => NAV.filter((n) => (!FACOLTATIVE.includes(n.key) || !!idx?.corso.norme || !!idx?.corso.raccolte?.length)
+  && (n.key !== 'originali' || materia?.originali !== false))
+  .map((n) => (n.key === 'norme' ? { ...n, label: idx?.corso.norme?.nome ?? (idx?.corso.raccolte?.length === 1 ? idx.corso.raccolte[0].nome : n.label) } : n));
 
 export default function App() {
   const [manifest, setManifest] = useState<Manifest | null>(null);
@@ -80,7 +86,8 @@ export default function App() {
   const materie = delCorso.length ? delCorso : manifest.materie;
   const disponibili = materie.filter((m) => m.disponibile);
   const materia = materie.find((m) => m.slug === pref.materia) ?? disponibili[0] ?? materie[0];
-  impostaMaterieCorso(disponibili.map((m) => m.slug), manifest.materie.filter((m) => m.disponibile).map((m) => m.slug));
+  impostaMaterieCorso(disponibili.map((m) => m.slug), manifest.materie.filter((m) => m.disponibile).map((m) => m.slug),
+    Object.fromEntries(manifest.materie.filter((m) => m.atto).map((m) => [m.slug, m.atto])));
   return <Guscio manifest={manifest} materie={materie} corso={corso} materia={materia} />;
 }
 
@@ -93,7 +100,13 @@ function Guscio({ manifest, materie, corso, materia }: { manifest: Manifest; mat
   useEffect(() => setMobilePanel(null), [rotta.hash]);
   const [indiceCaricato, setIdx] = useState<Indice | null>(null);
   // Una materia appena scelta non deve renderizzare neppure per un fotogramma i dati della precedente.
-  const idx = indiceCaricato?.corso.materia.slug === materia.slug ? indiceCaricato : null;
+  // Il docente mostrato (Percorso, schede) è quello della classe scelta (tabella delle materie), non quello di materia.json,
+  // che per le materie comuni a più classi nomina un solo docente.
+  const idx = useMemo(() => {
+    const i = indiceCaricato?.corso.materia.slug === materia.slug ? indiceCaricato : null;
+    const d = i ? docenteDi(corso, materia.slug) : undefined;
+    return i && d && d !== i.corso.materia.docente ? { ...i, corso: { ...i.corso, materia: { ...i.corso.materia, docente: d } } } : i;
+  }, [indiceCaricato, materia.slug, corso]);
   const [err, setErr] = useState<string | null>(null);
   const [cerca, setCerca] = useState(false);
   const [faseDemo, setFaseDemo] = useState<'idle' | 'starting' | 'running' | 'closing'>('idle');
@@ -136,7 +149,7 @@ function Guscio({ manifest, materie, corso, materia }: { manifest: Manifest; mat
   // prima di partire la pagina ricorda dov'era, così «indietro» nel browser riporta nello stesso punto.
   useEffect(() => {
     const apri = (e: MouseEvent) => {
-      const a = (e.target as Element | null)?.closest?.('a.ax, a[data-materia]') as HTMLAnchorElement | null;
+      const a = (e.target as Element | null)?.closest?.('a.ax, a[data-materia], a[data-atto]') as HTMLAnchorElement | null;
       if (!a || e.metaKey || e.ctrlKey) return;
       // atto di una materia fuori dal corso scelto: si legge nella scheda, non si cambia materia
       if (a.dataset.fuori) { e.preventDefault(); return; }
@@ -177,7 +190,7 @@ function Guscio({ manifest, materie, corso, materia }: { manifest: Manifest; mat
   if (faseDemo === 'starting' || faseDemo === 'closing') contenuto = null;
   else if (rotta.parti[0] === 'backup') contenuto = <Suspense fallback={null}><Backup materie={manifest.materie} materia={materia.slug} /></Suspense>;
   else if (rotta.parti[0] === 'demo') contenuto = <div className="empty faint">Preparazione della visita guidata…</div>;
-  else if (rotta.parti[0] === 'altro') contenuto = <Altro corso={corso} nav={navDi(idx)} />;
+  else if (rotta.parti[0] === 'altro') contenuto = <Altro corso={corso} nav={navDi(idx, materia)} />;
   else if (!materia.disponibile) contenuto = <InPreparazione m={materia} />;
   else if (err) contenuto = <div className="empty"><h3>Errore</h3><p>{err}</p></div>;
   else if (!idx) contenuto = <div className="empty faint">Caricamento del corso…</div>;
@@ -192,14 +205,13 @@ function Guscio({ manifest, materie, corso, materia }: { manifest: Manifest; mat
         </a>
         <SceltaCorso corso={corso} />
         <div className="materia-switch">
-          <div className="nav-label">Materie</div>
-          <GrigliaMaterie corso={corso} materie={materie} selezionata={materia.slug} onSelect={scegliMateria} />
+          <GrigliaMaterie etichetta="Materie" corso={corso} materie={materie} selezionata={materia.slug} onSelect={scegliMateria} />
         </div>
-        <div className="side-studio"><NavLaterale nav={navDi(idx)} pronto={!!idx} /></div>
+        <div className="side-studio"><NavLaterale nav={navDi(idx, materia)} pronto={!!idx} /></div>
         <div className="side-foot">
           <div className="side-cerca">
             <button type="button" className={`search-btn${cerca ? ' on' : ''}`} onClick={() => setCerca(true)} aria-haspopup="dialog" aria-keyshortcuts="Meta+K Control+K /"
-              title="Cerca in tutte le materie del corso">
+              title="Cerca nelle materie del corso">
               <Icon n="cerca" /> Cerca <kbd>{SCORCIATOIA}</kbd>
             </button>
           </div>
@@ -220,16 +232,20 @@ function Guscio({ manifest, materie, corso, materia }: { manifest: Manifest; mat
           <span className="brand-name">IURIS</span>
           <button className="btn btn-sm btn-ghost" onClick={() => setCerca(true)} aria-label="Cerca"><Icon n="cerca" /></button>
           <select className="select" value={materia.slug} onChange={(e) => scegliMateria(e.target.value)}>
-            {materie.map((m) => <option key={m.slug} value={m.slug}>{m.breve ?? m.nome}</option>)}
-            {(corso.inArrivo ?? []).map((m) => <option key={m.nome} disabled>{m.nome} · in arrivo</option>)}
+            {gruppiDelCorso(corso, materie).map((g) => <optgroup key={g.chiave} label={g.titolo}>
+              {g.voci.map((m) => m.materia
+                ? <option key={m.slug} value={m.slug}>{m.materia.breve ?? m.nome}</option>
+                : <option key={m.slug} value={`in-arrivo:${m.slug}`} disabled>{m.nome} · in arrivo</option>)}
+            </optgroup>)}
           </select>
         </header>
         <main className={`main${lettore ? ' main-reader' : ''}`}>{contenuto}</main>
       </div>
-      {compact ? <MobileTabs items={navDi(idx)} section={sezioneAttiva(rotta.parti)} path={rotta.hash} onMenu={() => setMobilePanel('menu')} /> : <TabBar />}
-      {compact && <MobileMenu panel={mobilePanel} onClose={() => setMobilePanel(null)} onStudy={() => setMobilePanel('study')} corso={corso} materie={materie} materia={materia} items={navDi(idx)} section={sezioneAttiva(rotta.parti)} onMateria={scegliMateria} />}
+      {compact ? <MobileTabs items={navDi(idx, materia)} section={sezioneAttiva(rotta.parti)} path={rotta.hash} onMenu={() => setMobilePanel('menu')} /> : <TabBar senzaOriginali={materia.originali === false} />}
+      {compact && <MobileMenu panel={mobilePanel} onClose={() => setMobilePanel(null)} onStudy={() => setMobilePanel('study')} corso={corso} materie={materie} materia={materia} items={navDi(idx, materia)} section={sezioneAttiva(rotta.parti)} onMateria={scegliMateria} />}
       {faseDemo === 'running' && idx && <Suspense fallback={null}><Tour idx={idx} onClose={chiudiDemo} /></Suspense>}
-      {cerca && !demo && <Suspense fallback={null}><Cerca materie={materie.filter((m) => m.disponibile)} corrente={materia.slug} onClose={() => setCerca(false)} /></Suspense>}
+      {cerca && !demo && <Suspense fallback={null}><Cerca materie={materie.filter((m) => m.disponibile)} corrente={materia.slug} ambito={stessoGruppo(corso, materia.slug)}
+        nomeAmbito={gruppiDelCorso(corso, materie).find((g) => g.voci.some((v) => v.slug === materia.slug))?.titolo} onClose={() => setCerca(false)} /></Suspense>}
     </div>
   );
   // Il Provider c'è sempre (anche con idx nullo): se comparisse e sparisse, il cambio di materia dopo un ripristino
@@ -305,12 +321,12 @@ function BadgeRipasso() {
 }
 
 /** Barra in basso: cinque voci sul telefono; su iPad in verticale compaiono anche Originali, Cronologia e Glossario. */
-function TabBar() {
+function TabBar({ senzaOriginali = false }: { senzaOriginali?: boolean }) {
   const rotta = useRotta();
   const att = sezioneAttiva(rotta.parti);
   const ridotta = !TABS.includes(att);
   const extra = (k: string) => !TABS.includes(k);
-  const voci = [...NAV.filter((n) => n.key !== 'progressi' && !FACOLTATIVE.includes(n.key)), NAV.find((n) => n.key === 'progressi')!];
+  const voci = [...NAV.filter((n) => n.key !== 'progressi' && !FACOLTATIVE.includes(n.key) && !(senzaOriginali && n.key === 'originali')), NAV.find((n) => n.key === 'progressi')!];
   return (
     <nav className="tabbar" aria-label="Sezioni" style={{ '--tab-n': voci.length } as CSSProperties}>
       {voci.map((n) => {
@@ -360,7 +376,11 @@ function Rotte() {
     case 'concetto': return <ConcettoView id={id} />;
     case 'allena': return <Allena query={query} />;
     case 'progressi': return <Progressi />;
-    case 'norme': return idx.corso.norme ? <Norme id={id} /> : <Assente />;
+    // /norme/<n>: atto della materia; /norme/<raccolta>[/<n>]: raccolta condivisa (anche non dichiarata, da una citazione)
+    case 'norme':
+      if (id && attoById.has(id)) return <Norme key={id} raccolta={id} id={parti[2]} />;
+      if (idx.corso.norme) return <Norme id={id} />;
+      return idx.corso.raccolte?.length ? <Norme key={idx.corso.raccolte[0].id} raccolta={idx.corso.raccolte[0].id} /> : <Assente />;
     case 'originali': return <OriginaliBoundary key={slug} slug={slug}><Suspense fallback={<div className="empty faint">Apertura degli originali…</div>}><Originali /></Suspense></OriginaliBoundary>;
     default: return <div className="empty"><h3>Pagina non trovata</h3><a className="btn" href={href('/')}>Torna a Oggi</a></div>;
   }

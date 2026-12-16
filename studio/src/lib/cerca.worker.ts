@@ -1,5 +1,5 @@
 // Web Worker della ricerca generale: scarica gli indici delle materie (una volta sola) e cerca senza bloccare la pagina.
-import { cerca, preparaMateria, type FileIndice, type MateriaIndicizzata } from './cerca-motore';
+import { cerca, preparaMateria, unisciRaccolte, type FileIndice, type MateriaIndicizzata } from './cerca-motore';
 
 export type Richiesta =
   | { tipo: 'carica'; materie: { slug: string; url: string }[] }
@@ -7,6 +7,16 @@ export type Richiesta =
 
 const materie = new Map<string, MateriaIndicizzata>();
 const inCorso = new Set<string>();
+/** Indici scaricati insieme al massimo: con molte materie (tutte quelle del corso) arrivano poche per volta,
+ *  nell'ordine chiesto, e ognuna è cercabile appena pronta. */
+const INSIEME = 3;
+const coda: { slug: string; url: string }[] = [];
+function avanza() {
+  while (inCorso.size < INSIEME && coda.length) {
+    const x = coda.shift()!;
+    void carica(x.slug, x.url).finally(avanza);
+  }
+}
 const ctx = self as unknown as { postMessage(m: unknown): void; onmessage: ((e: MessageEvent<Richiesta>) => void) | null };
 
 async function carica(slug: string, url: string) {
@@ -15,7 +25,7 @@ async function carica(slug: string, url: string) {
   try {
     const r = await fetch(url);
     if (!r.ok) throw new Error(`indice non trovato (${r.status})`);
-    const file = (await r.json()) as FileIndice;
+    const file = await unisciRaccolte((await r.json()) as FileIndice, url);
     materie.set(slug, preparaMateria(file));
     ctx.postMessage({ tipo: 'pronta', slug });
   } catch (e) {
@@ -26,8 +36,9 @@ async function carica(slug: string, url: string) {
 ctx.onmessage = (e) => {
   const m = e.data;
   if (m.tipo === 'carica') {
-    // tutte insieme, chieste nell'ordine dato (prima la materia aperta): ognuna è cercabile appena arriva
-    for (const x of m.materie) void carica(x.slug, x.url);
+    // nell'ordine dato (prima la materia aperta), poche alla volta: ognuna è cercabile appena arriva
+    for (const x of m.materie) if (!materie.has(x.slug) && !inCorso.has(x.slug) && !coda.some((c) => c.slug === x.slug)) coda.push(x);
+    avanza();
   } else if (m.tipo === 'cerca') {
     const inizio = performance.now();
     const pronte = m.materie.map((s) => materie.get(s)).filter((x): x is MateriaIndicizzata => !!x);

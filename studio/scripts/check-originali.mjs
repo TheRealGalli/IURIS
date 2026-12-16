@@ -1,5 +1,6 @@
 // Moduli reali del lettore, con storage isolato dai progressi personali.
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
 
@@ -88,28 +89,18 @@ try {
     assert(lib.originaliMateria('diritto-romano').every((d) => !d.file), 'Romano: nessun PDF pubblicato');
     assert.equal(doc.id, 'romano-iuris-v1', 'Romano: il primo originale è il testo IURIS');
     assert(doc.testoFonte && doc.testoMarkdown && doc.pagine === 250, 'Romano: testo IURIS di 250 pagine, solo testo');
-    // Filosofia A-L: un solo testo scritto da IURIS (Incampo alle pp. 1–100, Moro alle pp. 101–131, Cotta alle pp. 132–161),
-    // al posto dei tre PDF degli appunti.
-    assert.equal(lib.originaliMateria('filosofia-del-diritto').length, 1, 'Filosofia A-L: testo IURIS');
-    assert(lib.originaliMateria('filosofia-del-diritto').every((d) => d.id === 'filosofia-al-iuris-v1' && !d.file && d.testoFonte && d.testoMarkdown && d.pagine === 161), 'Filosofia A-L: testo IURIS di 161 pagine, solo testo, nessun PDF');
-    // Filosofia SSG: un solo testo scritto da IURIS (lezioni del corso alle pp. 1–192, Incampo alle pp. 193–221), al posto
-    // delle sbobinature e del riassunto di Incampo in PDF.
-    assert.equal(lib.originaliMateria('filosofia-del-diritto-ssg').length, 1, 'Filosofia SSG: testo IURIS');
-    assert(lib.originaliMateria('filosofia-del-diritto-ssg').every((d) => d.id === 'filosofia-ssg-iuris-v1' && !d.file && d.testoFonte && d.testoMarkdown && d.pagine === 221), 'Filosofia SSG: testo IURIS di 221 pagine, solo testo, nessun PDF');
-    // Costituzionale (unica per le tre classi): solo il testo scritto da IURIS, nessun PDF o riassunto di terzi.
-    assert.equal(lib.originaliMateria('diritto-costituzionale').length, 1, 'Costituzionale: testo IURIS');
-    assert(lib.originaliMateria('diritto-costituzionale').every((d) => d.id === 'costituzionale-iuris-v1' && !d.file && d.testoFonte), 'Costituzionale: solo testo, nessun PDF');
+    // Gli altri documenti come in scripts/attese-originali.json (una riga per documento): stessa materia, stesse pagine,
+    // solo testo IURIS dove non c'è un PDF pubblicato. Costituzionale è una materia sola (Martines confluita).
+    const attese = JSON.parse(readFileSync(new URL('./attese-originali.json', import.meta.url), 'utf8')).documenti;
+    for (const a of attese) {
+      const docs = lib.originaliMateria(a.materia);
+      const d = docs.find((x) => x.id === a.id);
+      assert(d, `${a.materia}: manca l'Originale ${a.id}`);
+      assert.equal(d.pagine, a.pagine, `${a.id}: pagine`);
+      assert.equal(!!d.file, a.pdf, `${a.id}: PDF o solo testo`);
+      if (!a.pdf) assert(d.testoFonte, `${a.id}: un documento solo testo indica il testo di partenza`);
+    }
     assert.equal(lib.originaliMateria('diritto-costituzionale-martines').length, 0, 'la materia Martines è confluita in diritto-costituzionale');
-    // Privato (unico per le tre classi): solo il testo scritto da IURIS, stessa numerazione della dispensa che ha sostituito.
-    assert.equal(lib.originaliMateria('diritto-privato').length, 1, 'Privato: testo IURIS');
-    assert(lib.originaliMateria('diritto-privato').every((d) => d.id === 'privato-iuris-v1' && !d.file && d.testoFonte && d.testoMarkdown && d.pagine === 238), 'Privato: testo IURIS di 238 pagine, solo testo, nessun PDF');
-    // Filosofia M-Z: un solo testo scritto da IURIS (Barberis alle pp. 1–56, Schauer alle pp. 57–132), al posto dei due
-    // riassunti; nessun PDF (quelli di partenza portano i dati di chi li ha scaricati).
-    assert.equal(lib.originaliMateria('filosofia-del-diritto-mz').length, 1, 'Filosofia M-Z: testo IURIS');
-    assert(lib.originaliMateria('filosofia-del-diritto-mz').every((d) => d.id === 'filosofia-mz-iuris-v1' && !d.file && d.testoFonte && d.testoMarkdown && d.pagine === 132), 'Filosofia M-Z: testo IURIS di 132 pagine, solo testo, nessun PDF');
-    // Storia del diritto italiano (comune alle tre classi): un solo testo scritto da IURIS, parte generale alle pp. 1–126 e parte speciale sul Regno di Napoli alle pp. 127–171.
-    assert.equal(lib.originaliMateria('storia-del-diritto-italiano').length, 1, 'Storia del diritto italiano: testo IURIS');
-    assert(lib.originaliMateria('storia-del-diritto-italiano').every((d) => d.id === 'storia-italiano-iuris-v1' && !d.file && d.testoFonte && d.testoMarkdown && d.pagine === 171), 'Storia del diritto italiano: testo IURIS di 171 pagine, solo testo, nessun PDF');
     assert.equal(lib.paginaValida(-3, doc.pagine), 1);
     assert.equal(lib.paginaValida(99999, doc.pagine), doc.pagine);
     assert.equal(lib.paginaValida(NaN, doc.pagine), 1);

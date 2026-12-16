@@ -11,6 +11,9 @@ import { fileURLToPath } from 'node:url';
 import { forceCenter, forceCollide, forceLink, forceManyBody, forceSimulation, forceX, forceY } from 'd3-force';
 import { domandeDellaTraccia, idCorsi, idsNoti, idsNuoviOltre, validateEsame, validateGlossario, validateOltre, validateSchedeInverse, validateUnit } from './validate-content.mjs';
 import { spaceGraphNodes } from './graph-layout.mjs';
+import { controllaCatalogo, leggiCatalogo, slugDi } from './lib/catalogo-materie.mjs';
+import { gruppiDi, leggiRaccolte, pubblicabile, registroDi } from './lib/atti.mjs';
+import { citazioniNelTesto, riconoscitore } from '../src/lib/citazioni.ts';
 
 const studioRoot = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const iurisRoot = path.dirname(studioRoot);
@@ -19,10 +22,7 @@ const CONTENUTI = '05 - Contenuti';
 
 // `piani/`: istruzioni per chi prepara le materie, non è una materia.
 const SKIP = new Set(['studio', 'node_modules', '.git', 'piani']);
-const slug = (s) =>
-  s.trim().toLowerCase()
-    .normalize('NFD').replace(/[̀-ͯ]/g, '')
-    .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const slug = slugDi;
 const links = (s) => [...(s || '').matchAll(/\[\[([^\]|]+)(?:\|[^\]]*)?\]\]/g)].map((m) => m[1].trim());
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 /** pagine distinte coperte dalle lezioni; con più fonti (PDF diversi) la stessa pagina conta una volta per fonte */
@@ -361,6 +361,43 @@ function buildCorso(materiaDir, materiaSlug, nomeCartella) {
     corso.norme = norme;
   }
 
+  // Raccolte di norme condivise (Norme/<id>/) che la materia mostra nella sezione Norme: campo `norme` della sua riga in
+  // src/data/catalogo-materie.json. In corso.json solo i rimandi (articolo → lezioni e domande che lo citano con la
+  // sigla: «art. 575 c.p.»); gli articoli citati, per esteso, in content/<materia>/raccolte/<id>.json (il «programma»),
+  // il testo intero in content/_norme/<id>/, scaricato solo quando si apre la raccolta.
+  const idsRaccolte = righe.get(materiaSlug)?.norme ?? [];
+  if (idsRaccolte.length) {
+    const perAtto = new Map(idsRaccolte.map((id) => [id, { lezioni: {}, domande: {} }]));
+    const segnaR = (testo, campo, id) => {
+      for (const c of citazioniNelTesto(testo, RICONOSCI)) {
+        const r = perAtto.get(c.atto.id);
+        if (!r) continue;
+        const lista = (r[campo][c.n] ??= []);
+        if (!lista.includes(id)) lista.push(id);
+      }
+    };
+    for (const l of lezioni) segnaR([l.sintesi, ...(l.puntiChiave ?? []), ...(l.memoria ?? []).map((x) => `${x.voce} ${x.dettaglio}`)].join('\n'), 'lezioni', l.id);
+    for (const q of domande) segnaR([q.domanda, q.risposta, q.affermazione, q.spiegazione, q.testo, q.traccia, ...(q.opzioni ?? [])].filter(Boolean).join('\n'), 'domande', q.id);
+    corso.raccolte = [];
+    corso.normeFile ??= [];
+    for (const id of idsRaccolte) {
+      const r = RACCOLTE.get(id);
+      if (!r) { avvisi.push(`raccolta di norme «${id}» inesistente`); continue; }
+      const { lezioni: perLez, domande: perDom } = perAtto.get(id);
+      const programma = [];
+      const noti = new Set();
+      for (const { libro, gruppi } of gruppiDi(r)) for (const g of gruppi) for (const a of g.articoli) {
+        noti.add(a.n);
+        if (perLez[a.n] || perDom[a.n]) programma.push({ ...a, gruppo: g.titolo, libro: Math.max(libro, 0), lezioni: perLez[a.n] ?? [], domande: perDom[a.n] ?? [] });
+      }
+      for (const n of new Set([...Object.keys(perLez), ...Object.keys(perDom)])) if (!noti.has(n)) avvisi.push(`citato l'art. ${n} ${r.norme.sigla}, che nella raccolta non c'è`);
+      corso.raccolte.push({ id, nome: r.norme.nome, sigla: r.norme.sigla, articoli: r.norme.articoli,
+        ...(r.norme.unita ? { unita: r.norme.unita } : {}), ...(r.norme.inVigoreDal ? { inVigoreDal: r.norme.inVigoreDal } : {}),
+        lezioni: perLez, domande: perDom });
+      corso.normeFile.push([`raccolte/${id}.json`, { id, programma }]);
+    }
+  }
+
   // esame.json: tracce d'esame dei docenti, legate a lezioni, voci e domande aperte (vedi CONTENUTI.md).
   // Un file mancante o sbagliato non ferma il sync: si avvisa e si pubblica ciò che è valido.
   const conEsame = domande.filter((q) => Array.isArray(q.esame) && q.esame.length);
@@ -435,7 +472,8 @@ function buildCorso(materiaDir, materiaSlug, nomeCartella) {
     };
     segna(programma.facoltative, domande, 'domande', 'facoltativa');
     segna(programma.vociSecondarie, corso.concetti, 'voci', 'secondaria');
-    segna(programma.dateSecondarie, corso.eventi, 'date', 'secondaria');
+    // le date `minore`/`doppioneDi` sono già fuori dalla cronologia: in dateSecondarie non sono un errore (brief-chiusura le mette in entrambi)
+    segna((programma.dateSecondarie ?? []).filter((x) => !fuoriCronologia.has(x)), corso.eventi, 'date', 'secondaria');
     const esame = domande.filter((q) => q.facoltativa && q.esame);
     if (esame.length) throw new Error(`programma.json mette da parte ${esame.length} domande d'esame dei docenti: ${esame.slice(0, 6).map((q) => q.id).join(', ')}`);
     // essenziali: le domande che un docente chiede all'orale; entrano per prime nel ripasso (solo l'ordine, mai le scadenze).
@@ -468,36 +506,95 @@ function buildCorso(materiaDir, materiaSlug, nomeCartella) {
   return { corso, stats, avvisi };
 }
 
+// Tabella unica delle materie (src/data/catalogo-materie.json): entra nel manifest solo una cartella elencata lì con
+// `stato: "pronta"`. Una cartella con unità ma assente dalla tabella o ancora «in-arrivo» resta fuori con un avviso:
+// una materia scritta a metà non rompe build e controlli. Il colore viene dalla tabella.
+const catalogo = leggiCatalogo();
+const erroriCatalogo = controllaCatalogo(catalogo);
+if (erroriCatalogo.length) {
+  for (const e of erroriCatalogo) console.error(`[sync] ERRORE ${e}`);
+  process.exit(1);
+}
+const righe = new Map(catalogo.map((m) => [m.slug, m]));
+
+// Raccolte di norme condivise (Norme/<id>/, vedi scripts/lib/atti.mjs): pubblicate in public/content/_norme/<id>/ a ogni
+// sync (anche con --solo), con il registro degli atti per l'app in src/lib/atti.json (riscritto solo se cambia).
+const RACCOLTE = new Map(leggiRaccolte().map((r) => [r.id, r]));
+const REGISTRO = registroDi([...RACCOLTE.values()]);
+const RICONOSCI = riconoscitore(REGISTRO);
+function pubblicaRaccolte() {
+  const base = path.join(outRoot, '_norme');
+  fs.rmSync(base, { recursive: true, force: true });
+  for (const r of RACCOLTE.values()) {
+    const { norme, file } = pubblicabile(r);
+    fs.mkdirSync(path.join(base, r.id), { recursive: true });
+    fs.writeFileSync(path.join(base, r.id, 'norme.json'), JSON.stringify(norme));
+    for (const [f, dati] of file) {
+      fs.mkdirSync(path.dirname(path.join(base, r.id, f)), { recursive: true });
+      fs.writeFileSync(path.join(base, r.id, f), JSON.stringify(dati));
+    }
+  }
+  const fileRegistro = path.join(studioRoot, 'src', 'lib', 'atti.json');
+  const testo = `${JSON.stringify(REGISTRO, null, 1)}\n`;
+  if (!fs.existsSync(fileRegistro) || fs.readFileSync(fileRegistro, 'utf8') !== testo) fs.writeFileSync(fileRegistro, testo);
+  console.log(`[sync] ${RACCOLTE.size} raccolte di norme in public/content/_norme`);
+}
+// --solo <slug>: ricostruisce una materia sola, le altre restano come nell'ultimo sync.
+const iSolo = process.argv.indexOf('--solo');
+const solo = iSolo > 0 ? process.argv[iSolo + 1] : null;
+if (iSolo > 0 && !righe.has(solo)) { console.error(`[sync] --solo: «${solo ?? ''}» non è nella tabella delle materie`); process.exit(1); }
+
 // La cartella di uscita non si svuota prima: se una materia ha un errore (per esempio mentre qualcuno la sta
 // modificando) le altre vengono aggiornate, quella resta com'era nell'ultimo sync riuscito e lo script esce con errore.
 fs.mkdirSync(outRoot, { recursive: true });
+pubblicaRaccolte();
 const manifest = { generatedAt: new Date().toISOString(), materie: [] };
 const precedente = (() => { try { return readJson(path.join(outRoot, 'manifest.json')).materie ?? []; } catch { return []; } })();
 const falliti = [];
+const fuori = [];
+const viste = new Set();
+const tienePrecedente = (s) => {
+  const vecchia = precedente.find((m) => m.slug === s);
+  if (vecchia && fs.existsSync(path.join(outRoot, s, 'corso.json'))) manifest.materie.push({ ...vecchia, colore: righe.get(s)?.colore ?? vecchia.colore });
+};
 
 for (const entry of fs.readdirSync(iurisRoot, { withFileTypes: true })) {
-  if (!entry.isDirectory() || SKIP.has(entry.name) || entry.name.startsWith('.')) continue;
+  if (!entry.isDirectory() || SKIP.has(entry.name) || entry.name.startsWith('.') || entry.name.startsWith('_')) continue;
   const materiaDir = path.join(iurisRoot, entry.name);
   const materiaSlug = slug(entry.name);
-  const fontiDir = path.join(materiaDir, '00 - Appunti e fonti');
-  const fonti = fs.existsSync(fontiDir) ? fs.readdirSync(fontiDir).filter((f) => !f.startsWith('.')) : [];
-
-  // Materia in preparazione (cartella pronta, ancora nessuna unità): resta fuori dal manifest finché non ha
-  // contenuti; nell'app la annunciano gli `inArrivo` dei corsi (src/data/corsi.ts).
+  const riga = righe.get(materiaSlug);
   const contenutiDir = path.join(materiaDir, CONTENUTI);
-  if (!fs.existsSync(contenutiDir) || !fs.readdirSync(contenutiDir).some((f) => /^u\d+\.json$/.test(f))) {
-    console.log(`[sync] ${entry.name.trim()}: in preparazione, nessuna unità`);
+  const haUnita = fs.existsSync(contenutiDir) && fs.readdirSync(contenutiDir).some((f) => /^u\d+\.json$/.test(f));
+  if (riga) viste.add(materiaSlug);
+
+  // Materia in preparazione (cartella pronta, ancora nessuna unità) o non ancora «pronta» nella tabella: resta fuori
+  // dal manifest; nell'app la annunciano le righe «in-arrivo» della tabella.
+  if (!riga) {
+    if (haUnita) fuori.push(`${entry.name.trim()}: ha unità ma non è nella tabella delle materie (src/data/catalogo-materie.json): resta fuori`);
     continue;
   }
+  if (riga.stato !== 'pronta') {
+    if (haUnita) fuori.push(`${entry.name.trim()}: ha unità ma nella tabella è ancora «${riga.stato}»: resta fuori`);
+    else console.log(`[sync] ${entry.name.trim()}: in arrivo, nessuna unità`);
+    continue;
+  }
+  if (!haUnita) {
+    fuori.push(`${entry.name.trim()}: «pronta» nella tabella ma senza unità in «${CONTENUTI}»: resta fuori`);
+    continue;
+  }
+  if (riga.cartella !== entry.name) fuori.push(`${entry.name}: nella tabella la cartella è scritta «${riga.cartella}»`);
+  if (solo && materiaSlug !== solo) { tienePrecedente(materiaSlug); continue; }
+  const fontiDir = path.join(materiaDir, '00 - Appunti e fonti');
+  const fonti = fs.existsSync(fontiDir) ? fs.readdirSync(fontiDir).filter((f) => !f.startsWith('.')) : [];
   let esito;
   try { esito = buildCorso(materiaDir, materiaSlug, entry.name.trim()); }
   catch (e) {
     falliti.push(`${entry.name.trim()}: ${e.message}`);
-    const vecchia = precedente.find((m) => m.slug === materiaSlug);
-    if (vecchia && fs.existsSync(path.join(outRoot, materiaSlug, 'corso.json'))) manifest.materie.push(vecchia);
+    tienePrecedente(materiaSlug);
     continue;
   }
   const { corso, stats, avvisi } = esito;
+  corso.materia.colore = riga.colore;
   fs.rmSync(path.join(outRoot, materiaSlug), { recursive: true, force: true });
   fs.mkdirSync(path.join(outRoot, materiaSlug), { recursive: true });
   for (const [file, dati] of corso.normeFile ?? []) {
@@ -507,10 +604,14 @@ for (const entry of fs.readdirSync(iurisRoot, { withFileTypes: true })) {
   }
   delete corso.normeFile;
   fs.writeFileSync(path.join(outRoot, materiaSlug, 'corso.json'), JSON.stringify(corso));
+  // Atto di cui la materia porta il testo (norme.json): la Costituzione e il Codice civile si cercano così, non dallo slug.
+  const atto = corso.norme?.sigla === 'Cost.' ? 'cost' : corso.norme?.sigla === 'c.c.' ? 'cc' : undefined;
   manifest.materie.push({
     slug: materiaSlug, nome: corso.materia.nome, breve: corso.materia.breve ?? corso.materia.nome,
-    colore: corso.materia.colore ?? null, disponibile: true, fonti,
+    colore: riga.colore, disponibile: true, fonti,
     file: `content/${materiaSlug}/corso.json`, stats,
+    ...(atto ? { atto } : {}),
+    originali: riga.originali === true,
     // Nel manifest solo la descrizione (le tabelle stanno in corso.json): serve all'avvio per la materia scelta
     // e per fondere le materie confluite.
     ...(corso.migrazione ? { migrazione: { versione: corso.migrazione.versione, da: corso.migrazione.da.map((d) => ({ ...d,
@@ -519,11 +620,15 @@ for (const entry of fs.readdirSync(iurisRoot, { withFileTypes: true })) {
   console.log(`[sync] ${corso.materia.nome}: ${stats.unita} unità, ${stats.lezioni} lezioni, ${stats.pagine} pagine, ${stats.concetti} concetti, ${stats.domande} domande`);
   for (const a of avvisi) console.warn(`[sync]   avviso: ${a}`);
 }
+for (const m of catalogo) if (m.stato === 'pronta' && !viste.has(m.slug)) fuori.push(`${m.slug}: «pronta» nella tabella ma la cartella «${m.cartella}» non esiste`);
+for (const f of fuori) console.warn(`[sync] avviso: ${f}`);
 
 manifest.materie.sort((a, b) => Number(b.disponibile) - Number(a.disponibile) || a.nome.localeCompare(b.nome, 'it'));
 // materie tolte o tornate «in preparazione»: la loro cartella non deve restare pubblicata
 for (const d of fs.readdirSync(outRoot, { withFileTypes: true })) {
-  if (d.isDirectory() && !manifest.materie.some((m) => m.slug === d.name)) fs.rmSync(path.join(outRoot, d.name), { recursive: true, force: true });
+  // le cartelle con «_» davanti non sono materie (_norme: raccolte di norme condivise); «cerca» è l'indice della ricerca
+  // (indice-cerca.mjs): toglierla lasciava la ricerca «non disponibile» nel server di sviluppo fino alla build
+  if (d.isDirectory() && !d.name.startsWith('_') && d.name !== 'cerca' && !manifest.materie.some((m) => m.slug === d.name)) fs.rmSync(path.join(outRoot, d.name), { recursive: true, force: true });
 }
 fs.writeFileSync(path.join(outRoot, 'manifest.json'), JSON.stringify(manifest, null, 2));
 console.log(`[sync] ${manifest.materie.length} materie in public/content`);

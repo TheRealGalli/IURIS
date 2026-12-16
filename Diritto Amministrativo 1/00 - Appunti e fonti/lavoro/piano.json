@@ -1,0 +1,5771 @@
+{
+ "versione": 1,
+ "materia": {
+  "slug": "diritto-amministrativo-1",
+  "cartella": "Diritto Amministrativo 1",
+  "nome": "Diritto amministrativo 1",
+  "anno": 3,
+  "genere": "positivo",
+  "testoIuris": "amministrativo-1-iuris.txt"
+ },
+ "fonti": [
+  {
+   "id": "casetta",
+   "file": "testo/casetta-riassunto.txt",
+   "pdf": "~/Desktop/pdf /3 anno/Riassunto Diritto Amministrativo Casetta.pdf",
+   "descrizione": "Riassunto del manuale di E. Casetta, Manuale di diritto amministrativo, capp. I-VIII (parte sostanziale); edizione di circa il 2012-13: cita la l. n. 190/2012 e il d.lgs. n. 33/2013, ignora tutto ciò che viene dopo",
+   "pagine": 153,
+   "parole": 127563,
+   "uso": "ossatura",
+   "aggiornataAl": 2013
+  },
+  {
+   "id": "casetta-giustizia",
+   "file": "testo/casetta-riassunto.txt",
+   "pdf": "~/Desktop/pdf /3 anno/Riassunto Diritto Amministrativo Casetta.pdf",
+   "descrizione": "Capp. IX-XI dello stesso riassunto (giustizia amministrativa, processo amministrativo, giurisdizioni speciali e ricorsi amministrativi): materia di Diritto amministrativo 2, qui solo per cenni (extra pp. 1001-1078)",
+   "pagine": 78,
+   "parole": null,
+   "uso": "confronto",
+   "aggiornataAl": 2013
+  }
+ ],
+ "ossatura": {
+  "pagine": 153,
+  "parole": 127563,
+  "concordanza": [
+   {
+    "iuris": [
+     1,
+     153
+    ],
+    "fonte": "casetta",
+    "pagine": [
+     2,
+     154
+    ]
+   }
+  ],
+  "note": "iuris = pagina del PDF meno 1 (copertina esclusa); i capp. IX-XI (PDF pp. 155-232, con l'inizio del cap. IX dalla fine di PDF p. 154) sono in extra.txt come pp. 1001-1078. Per non spezzare i temi tra unità, ai confini il testo è stato spostato tra pagine vicine (nuova sezione in testa alla pagina dopo, o coda in fondo alla pagina prima): inizio cap. II (p. 6→7), §4.3 (p. 11→10), §4.5 (p. 16→15), cap. III (p. 19→20), §6 (p. 24→23), §9 (p. 30→31), §15 (p. 34→35), §17 (p. 39→40), §20 (p. 47→48), cap. IV (p. 54→55), §9 (p. 62→61), cap. V (p. 72→71), §7 (p. 77→78), §9 (p. 81→82), §14 (p. 86→87), cap. VI (p. 92→91), §8 (p. 98→99), §10.8 (p. 108→107), cap. VII (p. 112→113), §5 (p. 118→119), §14 (p. 125→124), §19 (p. 129→130), cap. VIII §3 (p. 140→139), §11 (p. 148→147). Errori OCR corretti nella pulizia (affern1ata, 200l, ven1re, 1. n/AAAA per l. n/AAAA). La fonte è ferma al 2012-13: gli aggiornamenti coprono riforme dal 2014 al 2026."
+ },
+ "unita": [
+  {
+   "id": "u01",
+   "ordine": 1,
+   "titolo": "La pubblica amministrazione e il suo diritto",
+   "capitolo": "cap. I",
+   "pagine": [
+    1,
+    6
+   ],
+   "blocco": "g1",
+   "lezioni": [
+    {
+     "id": "u01-l1",
+     "titolo": "Nozione di pubblica amministrazione, riforme e amministrazione digitale",
+     "pagine": [
+      1,
+      2
+     ]
+    },
+    {
+     "id": "u01-l2",
+     "titolo": "Il diritto amministrativo: nascita e caratteri",
+     "pagine": [
+      3,
+      4
+     ]
+    },
+    {
+     "id": "u01-l3",
+     "titolo": "La scienza del diritto amministrativo e il diritto amministrativo europeo",
+     "pagine": [
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u02",
+   "ordine": 2,
+   "titolo": "L'amministrazione nella Costituzione: legalità e imparzialità",
+   "capitolo": "cap. II, §§ 1-4.2",
+   "pagine": [
+    7,
+    10
+   ],
+   "blocco": "g1",
+   "lezioni": [
+    {
+     "id": "u02-l1",
+     "titolo": "Indirizzo politico e amministrazione nella Costituzione",
+     "pagine": [
+      7,
+      8
+     ]
+    },
+    {
+     "id": "u02-l2",
+     "titolo": "Legalità, tipicità e imparzialità",
+     "pagine": [
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u03",
+   "ordine": 3,
+   "titolo": "Buon andamento, trasparenza e prevenzione della corruzione",
+   "capitolo": "cap. II, §§ 4.3-4.4",
+   "pagine": [
+    11,
+    15
+   ],
+   "blocco": "g2",
+   "lezioni": [
+    {
+     "id": "u03-l1",
+     "titolo": "Buon andamento, efficienza e performance",
+     "pagine": [
+      11,
+      12
+     ]
+    },
+    {
+     "id": "u03-l2",
+     "titolo": "Anticorruzione e trasparenza",
+     "pagine": [
+      13,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u04",
+   "ordine": 4,
+   "titolo": "Altri principi: tutela, bilancio, sussidiarietà",
+   "capitolo": "cap. II, §§ 4.5-7",
+   "pagine": [
+    16,
+    19
+   ],
+   "blocco": "g2",
+   "lezioni": [
+    {
+     "id": "u04-l1",
+     "titolo": "Tutela contro l'amministrazione ed equilibrio di bilancio",
+     "pagine": [
+      16,
+      17
+     ]
+    },
+    {
+     "id": "u04-l2",
+     "titolo": "Sussidiarietà, decentramento e amministrazione come potere dello Stato",
+     "pagine": [
+      18,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u05",
+   "ordine": 5,
+   "titolo": "Gli enti pubblici",
+   "capitolo": "cap. III, §§ 1-5",
+   "pagine": [
+    20,
+    23
+   ],
+   "blocco": "g3",
+   "lezioni": [
+    {
+     "id": "u05-l1",
+     "titolo": "Nozione, indici e regime degli enti pubblici",
+     "pagine": [
+      20,
+      21
+     ]
+    },
+    {
+     "id": "u05-l2",
+     "titolo": "Classificazione degli enti pubblici",
+     "pagine": [
+      22,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u06",
+   "ordine": 6,
+   "titolo": "Rapporti tra enti, organismi di diritto pubblico e società pubbliche",
+   "capitolo": "cap. III, §§ 6-8",
+   "pagine": [
+    24,
+    30
+   ],
+   "blocco": "g3",
+   "lezioni": [
+    {
+     "id": "u06-l1",
+     "titolo": "Relazioni tra enti e organismo di diritto pubblico",
+     "pagine": [
+      24,
+      25
+     ]
+    },
+    {
+     "id": "u06-l2",
+     "titolo": "Le società a partecipazione pubblica",
+     "pagine": [
+      26,
+      28
+     ]
+    },
+    {
+     "id": "u06-l3",
+     "titolo": "Società miste, poteri speciali e fondazioni",
+     "pagine": [
+      29,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u07",
+   "ordine": 7,
+   "titolo": "Vicende degli enti, principi di organizzazione e organi",
+   "capitolo": "cap. III, §§ 9-14",
+   "pagine": [
+    31,
+    34
+   ],
+   "blocco": "g4",
+   "lezioni": [
+    {
+     "id": "u07-l1",
+     "titolo": "Vicende degli enti, privatizzazioni e principi di organizzazione",
+     "pagine": [
+      31,
+      32
+     ]
+    },
+    {
+     "id": "u07-l2",
+     "titolo": "L'organo: imputazione e classificazioni",
+     "pagine": [
+      33,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u08",
+   "ordine": 8,
+   "titolo": "Relazioni tra organi e controlli",
+   "capitolo": "cap. III, §§ 15-16",
+   "pagine": [
+    35,
+    39
+   ],
+   "blocco": "g4",
+   "lezioni": [
+    {
+     "id": "u08-l1",
+     "titolo": "Gerarchia, direzione, coordinamento e controllo",
+     "pagine": [
+      35,
+      36
+     ]
+    },
+    {
+     "id": "u08-l2",
+     "titolo": "I controlli della Corte dei conti, i controlli interni e le relazioni tra organi",
+     "pagine": [
+      37,
+      39
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u09",
+   "ordine": 9,
+   "titolo": "Uffici, lavoro pubblico e dirigenza",
+   "capitolo": "cap. III, §§ 17-19",
+   "pagine": [
+    40,
+    47
+   ],
+   "blocco": "g5",
+   "lezioni": [
+    {
+     "id": "u09-l1",
+     "titolo": "Uffici, rapporto di servizio e privatizzazione del pubblico impiego",
+     "pagine": [
+      40,
+      41
+     ]
+    },
+    {
+     "id": "u09-l2",
+     "titolo": "Accesso, valutazione e disciplina dei dipendenti pubblici",
+     "pagine": [
+      42,
+      44
+     ]
+    },
+    {
+     "id": "u09-l3",
+     "titolo": "La dirigenza pubblica",
+     "pagine": [
+      45,
+      47
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "ordine": 10,
+   "titolo": "Formazioni sociali e beni pubblici",
+   "capitolo": "cap. III, §§ 20-26",
+   "pagine": [
+    48,
+    54
+   ],
+   "blocco": "g6",
+   "lezioni": [
+    {
+     "id": "u10-l1",
+     "titolo": "Formazioni sociali; beni pubblici e demanio",
+     "pagine": [
+      48,
+      49
+     ]
+    },
+    {
+     "id": "u10-l2",
+     "titolo": "Patrimonio indisponibile, federalismo demaniale e valorizzazione",
+     "pagine": [
+      50,
+      52
+     ]
+    },
+    {
+     "id": "u10-l3",
+     "titolo": "Diritti demaniali, usi civici, uso dei beni e beni culturali",
+     "pagine": [
+      53,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u11",
+   "ordine": 11,
+   "titolo": "L'amministrazione statale",
+   "capitolo": "cap. IV, §§ 1-8",
+   "pagine": [
+    55,
+    61
+   ],
+   "blocco": "g7",
+   "lezioni": [
+    {
+     "id": "u11-l1",
+     "titolo": "Governo, ministeri e agenzie",
+     "pagine": [
+      55,
+      56
+     ]
+    },
+    {
+     "id": "u11-l2",
+     "titolo": "Consiglio di Stato, Corte dei conti, CNEL e aziende autonome",
+     "pagine": [
+      57,
+      58
+     ]
+    },
+    {
+     "id": "u11-l3",
+     "titolo": "Autorità indipendenti, enti pubblici economici e amministrazione periferica",
+     "pagine": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u12",
+   "ordine": 12,
+   "titolo": "Regioni ed enti locali",
+   "capitolo": "cap. IV, §§ 9-18",
+   "pagine": [
+    62,
+    71
+   ],
+   "blocco": "g8",
+   "lezioni": [
+    {
+     "id": "u12-l1",
+     "titolo": "Le regioni: funzioni amministrative, rapporti con lo Stato e finanza",
+     "pagine": [
+      62,
+      64
+     ]
+    },
+    {
+     "id": "u12-l2",
+     "titolo": "Organizzazione regionale e comune",
+     "pagine": [
+      65,
+      67
+     ]
+    },
+    {
+     "id": "u12-l3",
+     "titolo": "Provincia, controlli e finanza degli enti locali",
+     "pagine": [
+      68,
+      69
+     ]
+    },
+    {
+     "id": "u12-l4",
+     "titolo": "Partecipazione, forme associative e città metropolitane",
+     "pagine": [
+      70,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u13",
+   "ordine": 13,
+   "titolo": "Le situazioni giuridiche soggettive",
+   "capitolo": "cap. V, §§ 1-6",
+   "pagine": [
+    72,
+    77
+   ],
+   "blocco": "g9",
+   "lezioni": [
+    {
+     "id": "u13-l1",
+     "titolo": "Potere, diritto soggettivo e interesse legittimo",
+     "pagine": [
+      72,
+      74
+     ]
+    },
+    {
+     "id": "u13-l2",
+     "titolo": "Interessi diffusi, altre situazioni e produzione degli effetti",
+     "pagine": [
+      75,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u14",
+   "ordine": 14,
+   "titolo": "Poteri autorizzatori e concessori",
+   "capitolo": "cap. V, §§ 7-8",
+   "pagine": [
+    78,
+    81
+   ],
+   "blocco": "g9",
+   "lezioni": [
+    {
+     "id": "u14-l1",
+     "titolo": "Autorizzazioni e liberalizzazione",
+     "pagine": [
+      78,
+      79
+     ]
+    },
+    {
+     "id": "u14-l2",
+     "titolo": "Le concessioni",
+     "pagine": [
+      80,
+      81
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u15",
+   "ordine": 15,
+   "titolo": "Poteri ablatori, sanzionatori e altri poteri",
+   "capitolo": "cap. V, §§ 9-13",
+   "pagine": [
+    82,
+    86
+   ],
+   "blocco": "g10",
+   "lezioni": [
+    {
+     "id": "u15-l1",
+     "titolo": "Espropriazione e sanzioni amministrative",
+     "pagine": [
+      82,
+      83
+     ]
+    },
+    {
+     "id": "u15-l2",
+     "titolo": "Ordinanze, pianificazione e certezze pubbliche",
+     "pagine": [
+      84,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u16",
+   "ordine": 16,
+   "titolo": "Discrezionalità e fonti del diritto amministrativo",
+   "capitolo": "cap. V, §§ 14-22",
+   "pagine": [
+    87,
+    91
+   ],
+   "blocco": "g10",
+   "lezioni": [
+    {
+     "id": "u16-l1",
+     "titolo": "Tempo, norme d'azione e discrezionalità",
+     "pagine": [
+      87,
+      88
+     ]
+    },
+    {
+     "id": "u16-l2",
+     "titolo": "Le fonti del diritto amministrativo",
+     "pagine": [
+      89,
+      91
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u17",
+   "ordine": 17,
+   "titolo": "Il procedimento amministrativo: principi, fasi e termini",
+   "capitolo": "cap. VI, §§ 1-7",
+   "pagine": [
+    92,
+    98
+   ],
+   "blocco": "g11",
+   "lezioni": [
+    {
+     "id": "u17-l1",
+     "titolo": "Il procedimento e la legge n. 241 del 1990",
+     "pagine": [
+      92,
+      94
+     ]
+    },
+    {
+     "id": "u17-l2",
+     "titolo": "Rapporti tra procedimenti e iniziativa",
+     "pagine": [
+      95,
+      96
+     ]
+    },
+    {
+     "id": "u17-l3",
+     "titolo": "Il dovere di concludere e il termine",
+     "pagine": [
+      97,
+      98
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u18",
+   "ordine": 18,
+   "titolo": "Responsabile del procedimento, istruttoria e partecipazione",
+   "capitolo": "cap. VI, §§ 8-10.6",
+   "pagine": [
+    99,
+    104
+   ],
+   "blocco": "g12",
+   "lezioni": [
+    {
+     "id": "u18-l1",
+     "titolo": "Responsabile del procedimento e comunicazione di avvio",
+     "pagine": [
+      99,
+      100
+     ]
+    },
+    {
+     "id": "u18-l2",
+     "titolo": "L'istruttoria e la conferenza di servizi istruttoria",
+     "pagine": [
+      101,
+      102
+     ]
+    },
+    {
+     "id": "u18-l3",
+     "titolo": "La partecipazione al procedimento",
+     "pagine": [
+      103,
+      104
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u19",
+   "ordine": 19,
+   "titolo": "Il diritto di accesso",
+   "capitolo": "cap. VI, § 10.7",
+   "pagine": [
+    105,
+    107
+   ],
+   "blocco": "g12",
+   "lezioni": [
+    {
+     "id": "u19-l1",
+     "titolo": "Accesso documentale, accesso civico e protezione dei dati",
+     "pagine": [
+      105,
+      107
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u20",
+   "ordine": 20,
+   "titolo": "Accertamenti, pareri, efficacia e semplificazione",
+   "capitolo": "cap. VI, §§ 10.8-13",
+   "pagine": [
+    108,
+    112
+   ],
+   "blocco": "g13",
+   "lezioni": [
+    {
+     "id": "u20-l1",
+     "titolo": "Accertamenti, valutazioni tecniche e pareri",
+     "pagine": [
+      108,
+      110
+     ]
+    },
+    {
+     "id": "u20-l2",
+     "titolo": "Fase integrativa dell'efficacia e semplificazione",
+     "pagine": [
+      111,
+      112
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u21",
+   "ordine": 21,
+   "titolo": "Conferenza di servizi, silenzio e SCIA",
+   "capitolo": "cap. VII, §§ 1-4",
+   "pagine": [
+    113,
+    118
+   ],
+   "blocco": "g13",
+   "lezioni": [
+    {
+     "id": "u21-l1",
+     "titolo": "Concerto, intesa e conferenza di servizi decisoria",
+     "pagine": [
+      113,
+      115
+     ]
+    },
+    {
+     "id": "u21-l2",
+     "titolo": "Il silenzio e la SCIA",
+     "pagine": [
+      116,
+      118
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u22",
+   "ordine": 22,
+   "titolo": "Il provvedimento e la sua invalidità",
+   "capitolo": "cap. VII, §§ 5-13",
+   "pagine": [
+    119,
+    124
+   ],
+   "blocco": "g14",
+   "lezioni": [
+    {
+     "id": "u22-l1",
+     "titolo": "Atto e provvedimento: caratteri ed elementi",
+     "pagine": [
+      119,
+      120
+     ]
+    },
+    {
+     "id": "u22-l2",
+     "titolo": "Nullità e annullabilità",
+     "pagine": [
+      121,
+      122
+     ]
+    },
+    {
+     "id": "u22-l3",
+     "titolo": "Vizi di legittimità, motivazione e merito",
+     "pagine": [
+      123,
+      124
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u23",
+   "ordine": 23,
+   "titolo": "Autotutela, efficacia ed esecutorietà",
+   "capitolo": "cap. VII, §§ 14-18",
+   "pagine": [
+    125,
+    129
+   ],
+   "blocco": "g14",
+   "lezioni": [
+    {
+     "id": "u23-l1",
+     "titolo": "Autotutela: annullamento d'ufficio, convalida e altre figure",
+     "pagine": [
+      125,
+      127
+     ]
+    },
+    {
+     "id": "u23-l2",
+     "titolo": "Efficacia, revoca, esecutività ed esecutorietà",
+     "pagine": [
+      128,
+      129
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u24",
+   "ordine": 24,
+   "titolo": "Accordi e contratti della pubblica amministrazione",
+   "capitolo": "cap. VII, §§ 19-22; cap. VIII, §§ 1-2.6",
+   "pagine": [
+    130,
+    139
+   ],
+   "blocco": "g15",
+   "lezioni": [
+    {
+     "id": "u24-l1",
+     "titolo": "Gli accordi tra amministrazione e privati",
+     "pagine": [
+      130,
+      131
+     ]
+    },
+    {
+     "id": "u24-l2",
+     "titolo": "Accordi tra amministrazioni e contratti pubblici",
+     "pagine": [
+      132,
+      133
+     ]
+    },
+    {
+     "id": "u24-l3",
+     "titolo": "La scelta del contraente: determina, bando e procedure",
+     "pagine": [
+      134,
+      135
+     ]
+    },
+    {
+     "id": "u24-l4",
+     "titolo": "Aggiudicazione, procedura negoziata e stipulazione",
+     "pagine": [
+      136,
+      137
+     ]
+    },
+    {
+     "id": "u24-l5",
+     "titolo": "Esecuzione, concessioni e sorte del contratto",
+     "pagine": [
+      138,
+      139
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u25",
+   "ordine": 25,
+   "titolo": "Obbligazioni e responsabilità della pubblica amministrazione",
+   "capitolo": "cap. VIII, §§ 3-10",
+   "pagine": [
+    140,
+    147
+   ],
+   "blocco": "g16",
+   "lezioni": [
+    {
+     "id": "u25-l1",
+     "titolo": "Obbligazioni da fatti leciti e responsabilità dei dipendenti",
+     "pagine": [
+      140,
+      141
+     ]
+    },
+    {
+     "id": "u25-l2",
+     "titolo": "Responsabilità diretta e risarcimento degli interessi legittimi",
+     "pagine": [
+      142,
+      143
+     ]
+    },
+    {
+     "id": "u25-l3",
+     "titolo": "Responsabilità contrattuale, da contatto e amministrativa",
+     "pagine": [
+      144,
+      145
+     ]
+    },
+    {
+     "id": "u25-l4",
+     "titolo": "La giurisdizione della Corte dei conti e la responsabilità contabile",
+     "pagine": [
+      146,
+      147
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u26",
+   "ordine": 26,
+   "titolo": "Servizi pubblici e adempimento delle obbligazioni pubbliche",
+   "capitolo": "cap. VIII, §§ 11-13",
+   "pagine": [
+    148,
+    153
+   ],
+   "blocco": "g17",
+   "lezioni": [
+    {
+     "id": "u26-l1",
+     "titolo": "Il servizio pubblico e i servizi pubblici locali",
+     "pagine": [
+      148,
+      150
+     ]
+    },
+    {
+     "id": "u26-l2",
+     "titolo": "Liberalizzazione, diritti degli utenti e pagamenti della pubblica amministrazione",
+     "pagine": [
+      151,
+      153
+     ]
+    }
+   ]
+  }
+ ],
+ "blocchi": [
+  {
+   "id": "g1",
+   "pagine": [
+    1,
+    10
+   ],
+   "unita": [
+    "u01",
+    "u02"
+   ],
+   "parole": 8258,
+   "integrare": [],
+   "note": ""
+  },
+  {
+   "id": "g2",
+   "pagine": [
+    11,
+    19
+   ],
+   "unita": [
+    "u03",
+    "u04"
+   ],
+   "parole": 7375,
+   "integrare": [],
+   "note": ""
+  },
+  {
+   "id": "g3",
+   "pagine": [
+    20,
+    30
+   ],
+   "unita": [
+    "u05",
+    "u06"
+   ],
+   "parole": 9373,
+   "integrare": [],
+   "note": "sopra l'obiettivo (2 unità: enti pubblici e società pubbliche); dividere darebbe un blocco di 3.638 parole"
+  },
+  {
+   "id": "g4",
+   "pagine": [
+    31,
+    39
+   ],
+   "unita": [
+    "u07",
+    "u08"
+   ],
+   "parole": 7255,
+   "integrare": [],
+   "note": ""
+  },
+  {
+   "id": "g5",
+   "pagine": [
+    40,
+    47
+   ],
+   "unita": [
+    "u09"
+   ],
+   "parole": 6983,
+   "integrare": [],
+   "note": ""
+  },
+  {
+   "id": "g6",
+   "pagine": [
+    48,
+    54
+   ],
+   "unita": [
+    "u10"
+   ],
+   "parole": 5738,
+   "integrare": [],
+   "note": "sotto l'obiettivo: unire u10 a u09 o a u11 supererebbe 10.000 parole"
+  },
+  {
+   "id": "g7",
+   "pagine": [
+    55,
+    61
+   ],
+   "unita": [
+    "u11"
+   ],
+   "parole": 6609,
+   "integrare": [],
+   "note": ""
+  },
+  {
+   "id": "g8",
+   "pagine": [
+    62,
+    71
+   ],
+   "unita": [
+    "u12"
+   ],
+   "parole": 8663,
+   "integrare": [],
+   "note": "sopra l'obiettivo: regioni ed enti locali in una sola unità (cap. IV §§ 9-18)"
+  },
+  {
+   "id": "g9",
+   "pagine": [
+    72,
+    81
+   ],
+   "unita": [
+    "u13",
+    "u14"
+   ],
+   "parole": 7768,
+   "integrare": [
+    {
+     "fonte": "casetta-giustizia",
+     "pagine": [
+      1001,
+      1005
+     ],
+     "temi": "cenni sulla tutela dell'interesse legittimo e sul riparto di giurisdizione (u13)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "g10",
+   "pagine": [
+    82,
+    91
+   ],
+   "unita": [
+    "u15",
+    "u16"
+   ],
+   "parole": 8849,
+   "integrare": [],
+   "note": "sopra l'obiettivo: poteri ablatori e altri poteri con discrezionalità e fonti"
+  },
+  {
+   "id": "g11",
+   "pagine": [
+    92,
+    98
+   ],
+   "unita": [
+    "u17"
+   ],
+   "parole": 5147,
+   "integrare": [],
+   "note": "sotto l'obiettivo: u17 da sola (u18+u19 formano già g12)"
+  },
+  {
+   "id": "g12",
+   "pagine": [
+    99,
+    107
+   ],
+   "unita": [
+    "u18",
+    "u19"
+   ],
+   "parole": 7886,
+   "integrare": [
+    {
+     "fonte": "casetta-giustizia",
+     "pagine": [
+      1066,
+      1069
+     ],
+     "temi": "cenno al rito speciale dell'accesso (art. 116 c.p.a.) (u19)"
+    }
+   ],
+   "note": "u19 (accesso) ha 3 pagine: unità corta ma tema d'esame autonomo"
+  },
+  {
+   "id": "g13",
+   "pagine": [
+    108,
+    118
+   ],
+   "unita": [
+    "u20",
+    "u21"
+   ],
+   "parole": 8547,
+   "integrare": [
+    {
+     "fonte": "casetta-giustizia",
+     "pagine": [
+      1066,
+      1069
+     ],
+     "temi": "cenno al rito contro il silenzio (artt. 31 e 117 c.p.a.) (u21)"
+    }
+   ],
+   "note": "sopra l'obiettivo: chiude il cap. VI e apre il cap. VII (conferenza, silenzio, SCIA)"
+  },
+  {
+   "id": "g14",
+   "pagine": [
+    119,
+    129
+   ],
+   "unita": [
+    "u22",
+    "u23"
+   ],
+   "parole": 9050,
+   "integrare": [
+    {
+     "fonte": "casetta-giustizia",
+     "pagine": [
+      1076,
+      1078
+     ],
+     "temi": "cenni ai ricorsi amministrativi accanto all'autotutela (u23)"
+    },
+    {
+     "fonte": "casetta-giustizia",
+     "pagine": [
+      1032,
+      1035
+     ],
+     "temi": "azione di annullamento e altre azioni, solo per i vizi del provvedimento (u22)"
+    }
+   ],
+   "note": "sopra l'obiettivo: provvedimento, invalidità e autotutela insieme"
+  },
+  {
+   "id": "g15",
+   "pagine": [
+    130,
+    139
+   ],
+   "unita": [
+    "u24"
+   ],
+   "parole": 8628,
+   "integrare": [
+    {
+     "fonte": "casetta-giustizia",
+     "pagine": [
+      1066,
+      1071
+     ],
+     "temi": "cenno al rito degli appalti e all'inefficacia del contratto (u24)"
+    }
+   ],
+   "note": "accordi (cap. VII §§ 19-22) e contratti pubblici (cap. VIII §§ 1-2.6): il codice è ora il d.lgs. n. 36/2023"
+  },
+  {
+   "id": "g16",
+   "pagine": [
+    140,
+    147
+   ],
+   "unita": [
+    "u25"
+   ],
+   "parole": 6569,
+   "integrare": [
+    {
+     "fonte": "casetta-giustizia",
+     "pagine": [
+      1009,
+      1020
+     ],
+     "temi": "giudice ordinario e pubblica amministrazione, riparto e azione risarcitoria (u25)"
+    },
+    {
+     "fonte": "casetta-giustizia",
+     "pagine": [
+      1072,
+      1074
+     ],
+     "temi": "giudizio di responsabilità e giudizio di conto (u25)"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "g17",
+   "pagine": [
+    148,
+    153
+   ],
+   "unita": [
+    "u26"
+   ],
+   "parole": 4865,
+   "integrare": [
+    {
+     "fonte": "casetta-giustizia",
+     "pagine": [
+      1011,
+      1012
+     ],
+     "temi": "esecuzione forzata contro la pubblica amministrazione (u26)"
+    },
+    {
+     "fonte": "casetta-giustizia",
+     "pagine": [
+      1060,
+      1063
+     ],
+     "temi": "giudizio di ottemperanza, cenno (u26)"
+    }
+   ],
+   "note": "sotto l'obiettivo: ultima unità (servizi pubblici e adempimento delle obbligazioni pubbliche)"
+  }
+ ],
+ "voci": [
+  {
+   "id": "pubblica-amministrazione",
+   "nome": "Pubblica amministrazione",
+   "tipo": "organo",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "amministrazione-in-senso-oggettivo-e-soggettivo",
+   "nome": "Amministrazione in senso oggettivo e soggettivo",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riforma-bassanini",
+   "nome": "Riforma Bassanini",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "codice-dell-amministrazione-digitale",
+   "nome": "Codice dell'amministrazione digitale (CAD)",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "posta-elettronica-certificata",
+   "nome": "Posta elettronica certificata (PEC)",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "domicilio-digitale",
+   "nome": "Domicilio digitale",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "agenzia-per-l-italia-digitale",
+   "nome": "Agenzia per l'Italia digitale (AgID)",
+   "tipo": "organo",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "diritto-amministrativo",
+   "nome": "Diritto amministrativo",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "stato-a-regime-amministrativo",
+   "nome": "Stato a regime amministrativo",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "stato-di-diritto",
+   "nome": "Stato di diritto",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "leggi-di-unificazione-amministrativa",
+   "nome": "Leggi di unificazione amministrativa (1865)",
+   "tipo": "norma",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "attivita-di-diritto-privato-della-pa",
+   "nome": "Attività di diritto privato della pubblica amministrazione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "scienza-del-diritto-amministrativo",
+   "nome": "Scienza del diritto amministrativo",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "gian-domenico-romagnosi",
+   "nome": "Gian Domenico Romagnosi",
+   "tipo": "persona",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "storia-del-diritto-italiano",
+   "nota": ""
+  },
+  {
+   "id": "vittorio-emanuele-orlando",
+   "nome": "Vittorio Emanuele Orlando",
+   "tipo": "persona",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "santi-romano",
+   "nome": "Santi Romano",
+   "tipo": "persona",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "oreste-ranelletti",
+   "nome": "Oreste Ranelletti",
+   "tipo": "persona",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "diritto-amministrativo-europeo",
+   "nome": "Diritto amministrativo europeo",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "esecuzione-indiretta-del-diritto-ue",
+   "nome": "Esecuzione indiretta del diritto dell'Unione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u01",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "indirizzo-politico",
+   "nome": "Indirizzo politico",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "separazione-politica-amministrazione",
+   "nome": "Separazione tra politica e amministrazione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "spoil-system",
+   "nome": "Spoil system",
+   "tipo": "istituto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "alta-amministrazione",
+   "nome": "Alta amministrazione",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "funzionario-pubblico",
+   "nome": "Funzionario pubblico",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "principio-di-legalita",
+   "nome": "Principio di legalità",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "legalita-formale-e-sostanziale",
+   "nome": "Legalità formale e sostanziale",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-tipicita-dei-provvedimenti",
+   "nome": "Tipicità e nominatività dei provvedimenti amministrativi",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riserva-di-legge",
+   "nome": "Riserva di legge",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "riserva-relativa",
+   "nome": "Riserva relativa di legge",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "buon-andamento-e-imparzialita",
+   "nome": "Buon andamento e imparzialità",
+   "tipo": "concetto",
+   "blocco": "g1",
+   "unita": "u02",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "efficienza-efficacia-economicita",
+   "nome": "Efficacia, efficienza ed economicità",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "amministrazione-di-risultato",
+   "nome": "Amministrazione di risultato",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ciclo-della-performance",
+   "nome": "Ciclo di gestione della performance",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riforma-brunetta",
+   "nome": "Riforma Brunetta",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "piano-integrato-di-attivita-e-organizzazione",
+   "nome": "Piano integrato di attività e organizzazione (PIAO)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-di-pubblicita",
+   "nome": "Principio di pubblicità dell'azione amministrativa",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "comunicazione-istituzionale",
+   "nome": "Comunicazione istituzionale",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legge-anticorruzione",
+   "nome": "Legge anticorruzione (l. n. 190/2012)",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "anac",
+   "nome": "Autorità nazionale anticorruzione (ANAC)",
+   "tipo": "organo",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "piano-anticorruzione",
+   "nome": "Piano triennale di prevenzione della corruzione",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabile-della-prevenzione-della-corruzione",
+   "nome": "Responsabile della prevenzione della corruzione e della trasparenza (RPCT)",
+   "tipo": "organo",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "whistleblowing",
+   "nome": "Segnalazione di illeciti (whistleblowing)",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "trasparenza-amministrativa",
+   "nome": "Trasparenza amministrativa",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "decreto-trasparenza",
+   "nome": "Decreto trasparenza (d.lgs. n. 33/2013)",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "accesso-civico",
+   "nome": "Accesso civico semplice",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "inconferibilita-e-incompatibilita",
+   "nome": "Inconferibilità e incompatibilità degli incarichi",
+   "tipo": "istituto",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "codice-di-comportamento",
+   "nome": "Codice di comportamento dei dipendenti pubblici",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u03",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "azionabilita-delle-situazioni-giuridiche",
+   "nome": "Azionabilità delle situazioni giuridiche contro la pubblica amministrazione",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riserva-di-amministrazione",
+   "nome": "Riserva di amministrazione",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "equilibrio-di-bilancio",
+   "nome": "Equilibrio di bilancio",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "legge-243-2012",
+   "nome": "Legge sull'equilibrio di bilancio (l. n. 243/2012)",
+   "tipo": "norma",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sostenibilita-del-debito-pubblico",
+   "nome": "Sostenibilità del debito pubblico",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sussidiarieta",
+   "nome": "Sussidiarietà",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "sussidiarieta-orizzontale",
+   "nome": "Sussidiarietà orizzontale",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "differenziazione-e-adeguatezza",
+   "nome": "Differenziazione e adeguatezza",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "decentramento-burocratico",
+   "nome": "Decentramento burocratico",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "decentramento-istituzionale",
+   "nome": "Decentramento istituzionale",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "amministrazione-come-potere-dello-stato",
+   "nome": "Pubblica amministrazione come potere dello Stato",
+   "tipo": "concetto",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "conflitto-tra-poteri-dello-stato",
+   "nome": "Conflitto fra poteri dello Stato",
+   "tipo": "procedura",
+   "blocco": "g2",
+   "unita": "u04",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "ente-pubblico",
+   "nome": "Ente pubblico",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "persona-giuridica",
+   "nome": "Persona giuridica",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "indici-di-pubblicita-dell-ente",
+   "nome": "Indici di pubblicità dell'ente",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "regime-giuridico-degli-enti-pubblici",
+   "nome": "Regime giuridico degli enti pubblici",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legge-sul-parastato",
+   "nome": "Legge sul parastato (l. n. 70/1975)",
+   "tipo": "norma",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "autarchia",
+   "nome": "Autarchia",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "classificazione-degli-enti-pubblici",
+   "nome": "Classificazione degli enti pubblici",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ente-territoriale",
+   "nome": "Ente territoriale",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "enti-pubblici-associativi",
+   "nome": "Enti pubblici associativi",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "enti-ad-autonomia-funzionale",
+   "nome": "Enti ad autonomia funzionale",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "enti-strumentali",
+   "nome": "Enti strumentali",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "enti-pubblici-non-economici",
+   "nome": "Enti pubblici non economici",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "azienda-sanitaria-locale",
+   "nome": "Azienda sanitaria locale (ASL)",
+   "tipo": "organo",
+   "blocco": "g3",
+   "unita": "u05",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "relazioni-tra-enti-pubblici",
+   "nome": "Relazioni tra enti pubblici",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "avvalimento-di-uffici",
+   "nome": "Avvalimento di uffici",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "delega-di-funzioni-amministrative",
+   "nome": "Delega di funzioni amministrative",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "consorzi-tra-enti-pubblici",
+   "nome": "Consorzi tra enti pubblici",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "organismo-di-diritto-pubblico",
+   "nome": "Organismo di diritto pubblico",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "impresa-pubblica",
+   "nome": "Impresa pubblica",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "societa-a-partecipazione-pubblica",
+   "nome": "Società a partecipazione pubblica",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "testo-unico-societa-partecipate",
+   "nome": "Testo unico in materia di società a partecipazione pubblica (d.lgs. n. 175/2016)",
+   "tipo": "norma",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "societa-in-house",
+   "nome": "Società in house",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "controllo-analogo",
+   "nome": "Controllo analogo",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "spending-review",
+   "nome": "Revisione della spesa (spending review)",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "societa-miste",
+   "nome": "Società miste pubblico-private",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "gara-a-doppio-oggetto",
+   "nome": "Gara a doppio oggetto",
+   "tipo": "procedura",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "golden-power",
+   "nome": "Poteri speciali dello Stato (golden share e golden power)",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "enti-di-diritto-privato-in-controllo-pubblico",
+   "nome": "Enti di diritto privato in controllo pubblico",
+   "tipo": "concetto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "fondazione-di-partecipazione",
+   "nome": "Fondazione di partecipazione",
+   "tipo": "istituto",
+   "blocco": "g3",
+   "unita": "u06",
+   "riuso": "diritto-privato",
+   "nota": ""
+  },
+  {
+   "id": "vicende-degli-enti-pubblici",
+   "nome": "Costituzione ed estinzione degli enti pubblici",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ipab",
+   "nome": "Istituzioni pubbliche di assistenza e beneficenza (IPAB)",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "privatizzazione-degli-enti-pubblici",
+   "nome": "Privatizzazione degli enti pubblici",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "privatizzazione-formale-e-sostanziale",
+   "nome": "Privatizzazione formale e sostanziale",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principi-di-organizzazione",
+   "nome": "Principi di organizzazione amministrativa",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riserva-di-legge-sull-organizzazione",
+   "nome": "Riserva di legge sull'organizzazione dei pubblici uffici",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "organo",
+   "nome": "Organo",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "rapporto-organico",
+   "nome": "Rapporto organico",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "funzionario-di-fatto",
+   "nome": "Funzionario di fatto",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "esercizio-privato-di-pubbliche-funzioni",
+   "nome": "Esercizio privato di funzioni e servizi pubblici",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "classificazione-degli-organi",
+   "nome": "Classificazione degli organi",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "organi-collegiali",
+   "nome": "Organi collegiali",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "competenza-amministrativa",
+   "nome": "Competenza amministrativa",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u07",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "gerarchia-amministrativa",
+   "nome": "Gerarchia amministrativa",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "rapporto-di-direzione",
+   "nome": "Rapporto di direzione",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "coordinamento-amministrativo",
+   "nome": "Coordinamento amministrativo",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "dovere-di-rimostranza",
+   "nome": "Ordine illegittimo e dovere di rimostranza",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "controlli-amministrativi",
+   "nome": "Controlli amministrativi",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "controllo-di-legittimita",
+   "nome": "Controllo di legittimità",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "controllo-di-merito",
+   "nome": "Controllo di merito",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "controllo-preventivo-della-corte-dei-conti",
+   "nome": "Controllo preventivo di legittimità della Corte dei conti",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "controllo-di-ragioneria",
+   "nome": "Controllo di ragioneria",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "controllo-sulla-gestione",
+   "nome": "Controllo successivo sulla gestione",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "giudizio-di-parificazione",
+   "nome": "Giudizio di parificazione del rendiconto",
+   "tipo": "procedura",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "controlli-interni",
+   "nome": "Controlli interni",
+   "tipo": "concetto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sezione-delle-autonomie",
+   "nome": "Sezione delle autonomie della Corte dei conti",
+   "tipo": "organo",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "delega-tra-organi",
+   "nome": "Delega di competenza tra organi",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sostituzione-e-avocazione",
+   "nome": "Sostituzione e avocazione",
+   "tipo": "istituto",
+   "blocco": "g4",
+   "unita": "u08",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ufficio",
+   "nome": "Ufficio",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "rapporto-di-servizio",
+   "nome": "Rapporto di servizio",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ufficio-relazioni-con-il-pubblico",
+   "nome": "Ufficio per le relazioni con il pubblico (URP)",
+   "tipo": "organo",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "privatizzazione-del-pubblico-impiego",
+   "nome": "Privatizzazione del pubblico impiego",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "testo-unico-pubblico-impiego",
+   "nome": "Testo unico sul pubblico impiego (d.lgs. n. 165/2001)",
+   "tipo": "norma",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "aran",
+   "nome": "ARAN",
+   "tipo": "organo",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "contrattazione-collettiva-nel-lavoro-pubblico",
+   "nome": "Contrattazione collettiva nel lavoro pubblico",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "concorso-pubblico",
+   "nome": "Concorso pubblico",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "dotazione-organica",
+   "nome": "Dotazione organica e fabbisogni di personale",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "progressione-di-carriera",
+   "nome": "Progressioni di carriera nel pubblico impiego",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "organismo-indipendente-di-valutazione",
+   "nome": "Organismo indipendente di valutazione (OIV)",
+   "tipo": "organo",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "valutazione-della-performance",
+   "nome": "Valutazione della performance individuale",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-disciplinare-del-dipendente-pubblico",
+   "nome": "Responsabilità disciplinare del dipendente pubblico",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "mobilita-nel-pubblico-impiego",
+   "nome": "Mobilità nel pubblico impiego",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "dirigenza-pubblica",
+   "nome": "Dirigenza pubblica",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "fasce-della-dirigenza",
+   "nome": "Ruoli e fasce della dirigenza",
+   "tipo": "concetto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "incarico-dirigenziale",
+   "nome": "Incarico dirigenziale",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "incarichi-dirigenziali-esterni",
+   "nome": "Incarichi dirigenziali a soggetti esterni",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-dirigenziale",
+   "nome": "Responsabilità dirigenziale",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "incarichi-di-collaborazione-esterna",
+   "nome": "Incarichi di collaborazione esterna",
+   "tipo": "istituto",
+   "blocco": "g5",
+   "unita": "u09",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "formazioni-sociali",
+   "nome": "Formazioni sociali",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "ordinamento-sportivo",
+   "nome": "Ordinamento sportivo",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "terzo-settore",
+   "nome": "Terzo settore",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "beni-pubblici",
+   "nome": "Beni pubblici",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "beni-demaniali",
+   "nome": "Beni demaniali",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": "diritto-privato",
+   "nota": ""
+  },
+  {
+   "id": "demanio-necessario-e-accidentale",
+   "nome": "Demanio necessario e accidentale",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "demanio-marittimo",
+   "nome": "Demanio marittimo",
+   "tipo": "istituto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "patrimonio-indisponibile",
+   "nome": "Patrimonio indisponibile",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "patrimonio-disponibile",
+   "nome": "Patrimonio disponibile",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "autotutela-demaniale",
+   "nome": "Autotutela sui beni demaniali",
+   "tipo": "istituto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sdemanializzazione",
+   "nome": "Sdemanializzazione",
+   "tipo": "procedura",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "federalismo-demaniale",
+   "nome": "Federalismo demaniale (d.lgs. n. 85/2010)",
+   "tipo": "istituto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "agenzia-del-demanio",
+   "nome": "Agenzia del demanio",
+   "tipo": "organo",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "dismissione-del-patrimonio-pubblico",
+   "nome": "Dismissione e valorizzazione del patrimonio immobiliare pubblico",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "diritti-demaniali-su-cose-altrui",
+   "nome": "Diritti demaniali su cose altrui",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "usi-civici",
+   "nome": "Usi civici",
+   "tipo": "istituto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": "storia-del-diritto-italiano",
+   "nota": ""
+  },
+  {
+   "id": "uso-dei-beni-pubblici",
+   "nome": "Uso generale, speciale ed eccezionale dei beni pubblici",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "beni-culturali",
+   "nome": "Beni culturali",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "codice-dei-beni-culturali",
+   "nome": "Codice dei beni culturali e del paesaggio",
+   "tipo": "norma",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "beni-privati-di-interesse-pubblico",
+   "nome": "Beni privati di interesse pubblico",
+   "tipo": "concetto",
+   "blocco": "g6",
+   "unita": "u10",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "governo",
+   "nome": "Governo",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "ministri",
+   "nome": "Ministri",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "ministeri",
+   "nome": "Ministeri",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "presidenza-del-consiglio",
+   "nome": "Presidenza del Consiglio dei ministri",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "agenzie-amministrative",
+   "nome": "Agenzie amministrative",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "comitati-interministeriali",
+   "nome": "Comitati interministeriali",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "avvocatura-dello-stato",
+   "nome": "Avvocatura dello Stato",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "ragioneria-generale-dello-stato",
+   "nome": "Ragioneria generale dello Stato",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "consiglio-di-stato",
+   "nome": "Consiglio di Stato",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "corte-dei-conti",
+   "nome": "Corte dei conti",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "cnel",
+   "nome": "CNEL",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "organi-ausiliari",
+   "nome": "Organi ausiliari",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "aziende-autonome",
+   "nome": "Aziende autonome dello Stato",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "autorita-amministrative-indipendenti",
+   "nome": "Autorità amministrative indipendenti",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "autorita-garante-della-concorrenza-e-del-mercato",
+   "nome": "Autorità garante della concorrenza e del mercato",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "agcom",
+   "nome": "Autorità per le garanzie nelle comunicazioni",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "difensore-civico",
+   "nome": "Difensore civico",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "ente-pubblico-economico",
+   "nome": "Ente pubblico economico",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": null,
+   "nota": "stesso id di Diritto commerciale 1 (Lavoro usa enti-pubblici-economici)"
+  },
+  {
+   "id": "ordini-e-collegi-professionali",
+   "nome": "Ordini e collegi professionali",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "camere-di-commercio",
+   "nome": "Camere di commercio",
+   "tipo": "organo",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "amministrazione-statale-periferica",
+   "nome": "Amministrazione statale periferica",
+   "tipo": "concetto",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": null,
+   "nota": "non l'amministrazione periferica del principe (storia del diritto italiano): uffici statali di oggi sul territorio"
+  },
+  {
+   "id": "prefetto",
+   "nome": "Prefetto",
+   "tipo": "magistratura",
+   "blocco": "g7",
+   "unita": "u11",
+   "riuso": "storia-del-diritto-italiano",
+   "nota": ""
+  },
+  {
+   "id": "riforma-del-titolo-v",
+   "nome": "Riforma del Titolo V",
+   "tipo": "norma",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "regioni",
+   "nome": "Regioni",
+   "tipo": "organo",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "parallelismo-delle-funzioni",
+   "nome": "Parallelismo delle funzioni",
+   "tipo": "concetto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "potere-sostitutivo",
+   "nome": "Potere sostitutivo del Governo",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "sistema-delle-conferenze",
+   "nome": "Conferenza Stato-Regioni",
+   "tipo": "organo",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "leale-collaborazione",
+   "nome": "Leale collaborazione",
+   "tipo": "concetto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "federalismo-fiscale",
+   "nome": "Federalismo fiscale",
+   "tipo": "concetto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "autonomia-differenziata",
+   "nome": "Autonomia differenziata",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "forma-di-governo-regionale",
+   "nome": "Forma di governo regionale",
+   "tipo": "concetto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "statuto-regionale",
+   "nome": "Statuto regionale ordinario",
+   "tipo": "fonte",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "enti-locali",
+   "nome": "Enti locali",
+   "tipo": "organo",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "testo-unico-enti-locali",
+   "nome": "Testo unico degli enti locali (TUEL)",
+   "tipo": "norma",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "comune",
+   "nome": "Comune",
+   "tipo": "organo",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "sindaco",
+   "nome": "Sindaco",
+   "tipo": "organo",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "consiglio-dell-ente-locale",
+   "nome": "Consiglio comunale e provinciale",
+   "tipo": "organo",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "giunta-comunale",
+   "nome": "Giunta comunale",
+   "tipo": "organo",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "segretario-comunale",
+   "nome": "Segretario comunale",
+   "tipo": "organo",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "provincia",
+   "nome": "Provincia",
+   "tipo": "organo",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "legge-delrio",
+   "nome": "Legge Delrio (l. n. 56/2014)",
+   "tipo": "norma",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "controlli-sugli-enti-locali",
+   "nome": "Controlli sugli atti e sugli organi degli enti locali",
+   "tipo": "concetto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "scioglimento-dei-consigli-locali",
+   "nome": "Scioglimento dei consigli comunali e provinciali",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "dissesto-finanziario",
+   "nome": "Dissesto finanziario degli enti locali",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "tributi-propri",
+   "nome": "Tributi ed entrate propri",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "partecipazione-negli-enti-locali",
+   "nome": "Istituti di partecipazione negli enti locali",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "statuto-ente-locale",
+   "nome": "Statuto dell’ente locale",
+   "tipo": "fonte",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "unione-di-comuni",
+   "nome": "Unione di comuni",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "convenzioni-tra-enti-locali",
+   "nome": "Convenzioni tra enti locali",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "fusione-di-comuni",
+   "nome": "Fusione di comuni",
+   "tipo": "istituto",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "citta-metropolitane",
+   "nome": "Città metropolitane",
+   "tipo": "organo",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "comunita-montane",
+   "nome": "Comunità montane",
+   "tipo": "organo",
+   "blocco": "g8",
+   "unita": "u12",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "situazioni-giuridiche-soggettive",
+   "nome": "Situazioni giuridiche soggettive",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "status",
+   "nome": "Status",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": "diritto-privato",
+   "nota": "qui gli status pubblici (cittadino, dipendente pubblico)"
+  },
+  {
+   "id": "capacita-giuridica",
+   "nome": "Capacità giuridica",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "potere-amministrativo",
+   "nome": "Potere amministrativo",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "diritto-soggettivo",
+   "nome": "Diritto soggettivo",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "interesse-legittimo",
+   "nome": "Interesse legittimo",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "interessi-oppositivi-e-pretensivi",
+   "nome": "Interessi legittimi oppositivi e pretensivi",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "interessi-diffusi",
+   "nome": "Interessi diffusi",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "interesse-collettivo",
+   "nome": "Interesse collettivo",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "diritto-affievolito",
+   "nome": "Diritto affievolito",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "diritti-indegradabili",
+   "nome": "Diritti indegradabili",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "situazioni-di-derivazione-europea",
+   "nome": "Situazioni giuridiche di derivazione europea",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "direttiva-servizi",
+   "nome": "Direttiva 2006/123/CE sui servizi nel mercato interno",
+   "tipo": "norma",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-del-giusto-procedimento",
+   "nome": "Principio del giusto procedimento",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u13",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "autorizzazione-amministrativa",
+   "nome": "Autorizzazione amministrativa",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "approvazione-amministrativa",
+   "nome": "Approvazione (atto di controllo)",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "autorizzazione-integrata-ambientale",
+   "nome": "Autorizzazione integrata ambientale (AIA)",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "liberalizzazione-delle-attivita-economiche",
+   "nome": "Liberalizzazione delle attività economiche",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "liberta-di-iniziativa-economica",
+   "nome": "Libertà di iniziativa economica",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u14",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "concessione-amministrativa",
+   "nome": "Concessione amministrativa",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "concessioni-traslative-e-costitutive",
+   "nome": "Concessioni traslative e costitutive",
+   "tipo": "concetto",
+   "blocco": "g9",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "concessione-di-beni-pubblici",
+   "nome": "Concessione di beni pubblici",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "concessione-di-servizi-pubblici",
+   "nome": "Concessione di servizi pubblici",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sovvenzioni-e-contributi",
+   "nome": "Sovvenzioni, contributi e vantaggi economici",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "permesso-di-costruire",
+   "nome": "Permesso di costruire",
+   "tipo": "istituto",
+   "blocco": "g9",
+   "unita": "u14",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "poteri-ablatori",
+   "nome": "Poteri ablatori",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "espropriazione-per-pubblica-utilita",
+   "nome": "Espropriazione per pubblica utilità",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": "diritto-privato",
+   "nota": ""
+  },
+  {
+   "id": "testo-unico-espropriazioni",
+   "nome": "Testo unico sulle espropriazioni (d.P.R. n. 327/2001)",
+   "tipo": "norma",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "occupazione-acquisitiva",
+   "nome": "Occupazione acquisitiva",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "acquisizione-sanante",
+   "nome": "Acquisizione sanante",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "requisizione",
+   "nome": "Requisizione",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sanzione-amministrativa",
+   "nome": "Sanzione amministrativa",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legge-689-1981",
+   "nome": "Legge n. 689/1981 (modifiche al sistema penale)",
+   "tipo": "norma",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ordinanze-di-necessita-e-urgenza",
+   "nome": "Ordinanze di necessità e urgenza",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pianificazione-amministrativa",
+   "nome": "Programmazione e pianificazione amministrativa",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "pianificazione-urbanistica",
+   "nome": "Pianificazione urbanistica",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "certezze-pubbliche",
+   "nome": "Certezze pubbliche",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "certificati-amministrativi",
+   "nome": "Certificati amministrativi",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "autocertificazione",
+   "nome": "Dichiarazioni sostitutive (autocertificazione)",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "testo-unico-documentazione-amministrativa",
+   "nome": "Testo unico sulla documentazione amministrativa (d.P.R. n. 445/2000)",
+   "tipo": "norma",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "atti-amministrativi-generali",
+   "nome": "Atti amministrativi generali",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u15",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "inesauribilita-del-potere",
+   "nome": "Inesauribilità del potere amministrativo",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "norme-di-azione-e-di-relazione",
+   "nome": "Norme di azione e norme di relazione",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "discrezionalita-amministrativa",
+   "nome": "Discrezionalità amministrativa",
+   "tipo": "istituto",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": "filosofia-del-diritto",
+   "nota": "riuso da filosofia del diritto: qui è l'istituto tecnico (ponderazione degli interessi)"
+  },
+  {
+   "id": "discrezionalita-tecnica",
+   "nome": "Discrezionalità tecnica",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "merito-amministrativo",
+   "nome": "Merito amministrativo",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "attivita-vincolata",
+   "nome": "Attività vincolata",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "carenza-di-potere",
+   "nome": "Carenza di potere",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "fonti-del-diritto-amministrativo",
+   "nome": "Fonti del diritto amministrativo",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "regolamento",
+   "nome": "Regolamenti dell'esecutivo",
+   "tipo": "fonte",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "regolamenti-indipendenti",
+   "nome": "Regolamenti indipendenti",
+   "tipo": "fonte",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "delegificazione",
+   "nome": "Delegificazione",
+   "tipo": "procedura",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "legge-400-1988",
+   "nome": "Legge sulla Presidenza del Consiglio (l. n. 400/1988)",
+   "tipo": "norma",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "testo-unico",
+   "nome": "Testo unico",
+   "tipo": "fonte",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "circolare-amministrativa",
+   "nome": "Circolare amministrativa",
+   "tipo": "concetto",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "regolamento-ente-locale",
+   "nome": "Regolamento dell’ente locale",
+   "tipo": "fonte",
+   "blocco": "g10",
+   "unita": "u16",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "procedimento-amministrativo",
+   "nome": "Procedimento amministrativo",
+   "tipo": "procedura",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "legge-241-1990",
+   "nome": "Legge sul procedimento amministrativo (l. n. 241/1990)",
+   "tipo": "norma",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principi-dell-attivita-amministrativa",
+   "nome": "Principi generali dell'attività amministrativa",
+   "tipo": "concetto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "divieto-di-aggravamento",
+   "nome": "Divieto di aggravamento del procedimento",
+   "tipo": "concetto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "fasi-del-procedimento",
+   "nome": "Fasi del procedimento",
+   "tipo": "concetto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "rapporti-tra-procedimenti",
+   "nome": "Rapporti tra procedimenti",
+   "tipo": "concetto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "iniziativa-del-procedimento",
+   "nome": "Iniziativa del procedimento",
+   "tipo": "concetto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "istanza",
+   "nome": "Istanza del privato",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "proposta-amministrativa",
+   "nome": "Proposta (atto di iniziativa)",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "dovere-di-concludere-il-procedimento",
+   "nome": "Dovere di concludere il procedimento",
+   "tipo": "concetto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "termine-del-procedimento",
+   "nome": "Termine di conclusione del procedimento",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "titolare-del-potere-sostitutivo",
+   "nome": "Titolare del potere sostitutivo",
+   "tipo": "organo",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "inefficacia-degli-atti-tardivi",
+   "nome": "Inefficacia degli atti tardivi",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "indennizzo-da-ritardo",
+   "nome": "Indennizzo da ritardo",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "danno-da-ritardo",
+   "nome": "Danno da ritardo",
+   "tipo": "istituto",
+   "blocco": "g11",
+   "unita": "u17",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabile-del-procedimento",
+   "nome": "Responsabile del procedimento",
+   "tipo": "organo",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "unita-organizzativa",
+   "nome": "Unità organizzativa responsabile",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "conflitto-di-interessi-nel-procedimento",
+   "nome": "Conflitto di interessi nel procedimento",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "comunicazione-di-avvio-del-procedimento",
+   "nome": "Comunicazione di avvio del procedimento",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "preavviso-di-rigetto",
+   "nome": "Comunicazione dei motivi ostativi (preavviso di rigetto)",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "istruttoria-procedimentale",
+   "nome": "Istruttoria procedimentale",
+   "tipo": "procedura",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "principio-inquisitorio",
+   "nome": "Principio inquisitorio",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ponderazione-degli-interessi",
+   "nome": "Ponderazione degli interessi",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "conferenza-di-servizi-istruttoria",
+   "nome": "Conferenza di servizi istruttoria",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "partecipazione-procedimentale",
+   "nome": "Partecipazione al procedimento",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "intervento-nel-procedimento",
+   "nome": "Intervento nel procedimento",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "procedimenti-esclusi-dalla-partecipazione",
+   "nome": "Procedimenti esclusi dalla partecipazione",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "interessi-procedimentali",
+   "nome": "Interessi procedimentali",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "controinteressato",
+   "nome": "Controinteressato",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u18",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "diritto-di-accesso",
+   "nome": "Diritto di accesso ai documenti amministrativi",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u19",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "documento-amministrativo",
+   "nome": "Documento amministrativo",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u19",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "esclusioni-dal-diritto-di-accesso",
+   "nome": "Casi di esclusione dall'accesso",
+   "tipo": "concetto",
+   "blocco": "g12",
+   "unita": "u19",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "accesso-difensivo",
+   "nome": "Accesso difensivo",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u19",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "accesso-civico-generalizzato",
+   "nome": "Accesso civico generalizzato",
+   "tipo": "istituto",
+   "blocco": "g12",
+   "unita": "u19",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "commissione-per-l-accesso",
+   "nome": "Commissione per l'accesso ai documenti amministrativi",
+   "tipo": "organo",
+   "blocco": "g12",
+   "unita": "u19",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "rito-dell-accesso",
+   "nome": "Rito dell'accesso",
+   "tipo": "procedura",
+   "blocco": "g12",
+   "unita": "u19",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "codice-privacy",
+   "nome": "Codice in materia di protezione dei dati personali",
+   "tipo": "norma",
+   "blocco": "g12",
+   "unita": "u19",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "regolamento-generale-protezione-dati",
+   "nome": "Regolamento generale sulla protezione dei dati (GDPR)",
+   "tipo": "norma",
+   "blocco": "g12",
+   "unita": "u19",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "garante-privacy",
+   "nome": "Garante per la protezione dei dati personali",
+   "tipo": "organo",
+   "blocco": "g12",
+   "unita": "u19",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "accertamento-amministrativo",
+   "nome": "Accertamento amministrativo",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u20",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "valutazioni-tecniche",
+   "nome": "Valutazioni tecniche",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u20",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ispezioni-e-inchieste",
+   "nome": "Ispezioni e inchieste",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u20",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "parere",
+   "nome": "Parere",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u20",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "pareri-obbligatori-e-vincolanti",
+   "nome": "Pareri obbligatori, facoltativi e vincolanti",
+   "tipo": "concetto",
+   "blocco": "g13",
+   "unita": "u20",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "funzione-consultiva",
+   "nome": "Funzione consultiva",
+   "tipo": "concetto",
+   "blocco": "g13",
+   "unita": "u20",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "nulla-osta",
+   "nome": "Nulla osta",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u20",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "fase-integrativa-dell-efficacia",
+   "nome": "Fase integrativa dell'efficacia",
+   "tipo": "concetto",
+   "blocco": "g13",
+   "unita": "u20",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "atti-recettizi",
+   "nome": "Atti recettizi",
+   "tipo": "concetto",
+   "blocco": "g13",
+   "unita": "u20",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "semplificazione-amministrativa",
+   "nome": "Semplificazione amministrativa",
+   "tipo": "concetto",
+   "blocco": "g13",
+   "unita": "u20",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "concerto-e-intesa",
+   "nome": "Concerto e intesa",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "conferenza-di-servizi-decisoria",
+   "nome": "Conferenza di servizi decisoria",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "conferenza-semplificata",
+   "nome": "Conferenza semplificata",
+   "tipo": "procedura",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "conferenza-simultanea",
+   "nome": "Conferenza simultanea",
+   "tipo": "procedura",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "opposizione-delle-amministrazioni-sensibili",
+   "nome": "Opposizione delle amministrazioni preposte a interessi sensibili",
+   "tipo": "procedura",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "silenzio-assenso-tra-amministrazioni",
+   "nome": "Silenzio assenso tra amministrazioni",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "silenzio-amministrativo",
+   "nome": "Silenzio amministrativo",
+   "tipo": "concetto",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "silenzio-assenso",
+   "nome": "Silenzio assenso",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "silenzio-inadempimento",
+   "nome": "Silenzio inadempimento",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "silenzio-rigetto",
+   "nome": "Silenzio rigetto",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "scia",
+   "nome": "Segnalazione certificata di inizio attività (SCIA)",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "dichiarazione-di-inizio-attivita",
+   "nome": "Dichiarazione di inizio attività (DIA)",
+   "tipo": "istituto",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "tutela-del-terzo-nella-scia",
+   "nome": "Tutela del terzo contro la SCIA",
+   "tipo": "concetto",
+   "blocco": "g13",
+   "unita": "u21",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "atto-amministrativo",
+   "nome": "Atto amministrativo",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "provvedimento-amministrativo",
+   "nome": "Provvedimento amministrativo",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "autoritativita-del-provvedimento",
+   "nome": "Autoritatività del provvedimento",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "elementi-essenziali-del-provvedimento",
+   "nome": "Elementi essenziali del provvedimento",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "clausole-accessorie-del-provvedimento",
+   "nome": "Clausole accessorie del provvedimento",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "forma-del-provvedimento",
+   "nome": "Forma del provvedimento e documento informatico",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "firma-digitale",
+   "nome": "Firma digitale",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "nullita-del-provvedimento",
+   "nome": "Nullità del provvedimento amministrativo",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "difetto-assoluto-di-attribuzione",
+   "nome": "Difetto assoluto di attribuzione",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "elusione-del-giudicato",
+   "nome": "Violazione o elusione del giudicato",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "annullabilita-del-provvedimento",
+   "nome": "Annullabilità del provvedimento amministrativo",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "illegittimita-originaria-sopravvenuta-derivata",
+   "nome": "Illegittimità originaria, sopravvenuta e derivata",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "vizi-non-invalidanti",
+   "nome": "Vizi non invalidanti",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "vizi-di-legittimita",
+   "nome": "Vizi di legittimità",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "violazione-di-legge",
+   "nome": "Violazione di legge",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "incompetenza",
+   "nome": "Incompetenza",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "eccesso-di-potere",
+   "nome": "Eccesso di potere",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "figure-sintomatiche",
+   "nome": "Figure sintomatiche dell'eccesso di potere",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "motivazione-del-provvedimento",
+   "nome": "Motivazione del provvedimento",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "motivazione-per-relationem",
+   "nome": "Motivazione per relationem",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "vizi-di-merito",
+   "nome": "Vizi di merito",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u22",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "autotutela-amministrativa",
+   "nome": "Autotutela amministrativa",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": "non l'autotutela privata del 1° anno (diritto privato)"
+  },
+  {
+   "id": "provvedimenti-di-secondo-grado",
+   "nome": "Provvedimenti di secondo grado",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "annullamento-d-ufficio",
+   "nome": "Annullamento d'ufficio",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "convalida-del-provvedimento",
+   "nome": "Convalida del provvedimento",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "atto-confermativo",
+   "nome": "Conferma e atto meramente confermativo",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ratifica-del-provvedimento",
+   "nome": "Ratifica del provvedimento",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "inoppugnabilita",
+   "nome": "Inoppugnabilità",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "acquiescenza",
+   "nome": "Acquiescenza",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "efficacia-del-provvedimento",
+   "nome": "Efficacia del provvedimento",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "retroattivita-del-provvedimento",
+   "nome": "Retroattività del provvedimento",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sospensione-del-provvedimento",
+   "nome": "Sospensione del provvedimento",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "proroga-del-provvedimento",
+   "nome": "Proroga del provvedimento",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "revoca-del-provvedimento",
+   "nome": "Revoca del provvedimento amministrativo",
+   "tipo": "istituto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "esecutivita",
+   "nome": "Esecutività del provvedimento",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "esecutorieta",
+   "nome": "Esecutorietà del provvedimento",
+   "tipo": "concetto",
+   "blocco": "g14",
+   "unita": "u23",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "accordi-amministrativi",
+   "nome": "Accordi amministrativi",
+   "tipo": "concetto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "accordi-integrativi-e-sostitutivi",
+   "nome": "Accordi integrativi e sostitutivi del provvedimento",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "recesso-dall-accordo",
+   "nome": "Recesso unilaterale dall'accordo",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "giurisdizione-esclusiva",
+   "nome": "Giurisdizione esclusiva",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "contratti-di-programma",
+   "nome": "Contratti di programma",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "accordi-tra-pubbliche-amministrazioni",
+   "nome": "Accordi tra pubbliche amministrazioni",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "accordo-di-programma",
+   "nome": "Accordo di programma",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "obbligazioni-pubbliche",
+   "nome": "Obbligazioni pubbliche",
+   "tipo": "concetto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "contratti-pubblici",
+   "nome": "Contratti pubblici",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "evidenza-pubblica",
+   "nome": "Procedimento a evidenza pubblica",
+   "tipo": "procedura",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "codice-dei-contratti-pubblici",
+   "nome": "Codice dei contratti pubblici (d.lgs. n. 36/2023)",
+   "tipo": "norma",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "soglie-di-rilevanza-europea",
+   "nome": "Soglie di rilevanza europea",
+   "tipo": "concetto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "determina-a-contrarre",
+   "nome": "Determina a contrarre",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "appalto-pubblico",
+   "nome": "Appalto pubblico",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "stazione-appaltante",
+   "nome": "Stazione appaltante",
+   "tipo": "concetto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "centrali-di-committenza",
+   "nome": "Centrali di committenza (Consip)",
+   "tipo": "organo",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "bando-di-gara",
+   "nome": "Bando di gara",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "procedura-aperta",
+   "nome": "Procedura aperta",
+   "tipo": "procedura",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "procedura-ristretta",
+   "nome": "Procedura ristretta",
+   "tipo": "procedura",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "aggiudicazione",
+   "nome": "Aggiudicazione",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "criteri-di-aggiudicazione",
+   "nome": "Criteri di aggiudicazione",
+   "tipo": "concetto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "procedura-negoziata",
+   "nome": "Procedura negoziata",
+   "tipo": "procedura",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "affidamento-diretto",
+   "nome": "Affidamento diretto",
+   "tipo": "procedura",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "raggruppamento-temporaneo-di-imprese",
+   "nome": "Raggruppamento temporaneo di imprese",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "avvalimento-nei-contratti-pubblici",
+   "nome": "Avvalimento nei contratti pubblici",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "stand-still",
+   "nome": "Termine dilatorio (stand still)",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "esecuzione-del-contratto-pubblico",
+   "nome": "Esecuzione del contratto pubblico",
+   "tipo": "procedura",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "contratti-di-concessione",
+   "nome": "Contratti di concessione",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "partenariato-pubblico-privato",
+   "nome": "Partenariato pubblico-privato",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "finanza-di-progetto",
+   "nome": "Finanza di progetto (project financing)",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "settori-speciali",
+   "nome": "Settori speciali",
+   "tipo": "concetto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "inefficacia-del-contratto",
+   "nome": "Inefficacia del contratto dopo l'annullamento dell'aggiudicazione",
+   "tipo": "istituto",
+   "blocco": "g15",
+   "unita": "u24",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "gestione-di-affari-altrui",
+   "nome": "Gestione di affari altrui",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": "diritto-privato",
+   "nota": ""
+  },
+  {
+   "id": "arricchimento-senza-causa",
+   "nome": "Arricchimento senza causa",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": "diritto-privato",
+   "nota": ""
+  },
+  {
+   "id": "pagamento-dell-indebito",
+   "nome": "Pagamento dell’indebito",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": "diritto-privato",
+   "nota": ""
+  },
+  {
+   "id": "debiti-fuori-bilancio",
+   "nome": "Debiti fuori bilancio",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-dei-pubblici-dipendenti",
+   "nome": "Responsabilità dei pubblici dipendenti",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-civile-della-pa",
+   "nome": "Responsabilità civile della pubblica amministrazione",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-diretta-della-pa",
+   "nome": "Responsabilità diretta della pubblica amministrazione",
+   "tipo": "concetto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "danno-ingiusto",
+   "nome": "Danno ingiusto",
+   "tipo": "concetto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": "diritto-privato",
+   "nota": ""
+  },
+  {
+   "id": "colpa-dell-apparato",
+   "nome": "Colpa dell'apparato",
+   "tipo": "concetto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "risarcimento-degli-interessi-legittimi",
+   "nome": "Risarcimento del danno da lesione di interessi legittimi",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sentenza-500-1999",
+   "nome": "Sentenza delle Sezioni Unite n. 500/1999",
+   "tipo": "opera",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "sentenza-204-2004",
+   "nome": "Sentenza della Corte costituzionale n. 204/2004",
+   "tipo": "opera",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-dello-stato-per-violazione-del-diritto-ue",
+   "nome": "Responsabilità dello Stato per violazione del diritto dell'Unione",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-contrattuale-della-pa",
+   "nome": "Responsabilità contrattuale della pubblica amministrazione",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-precontrattuale",
+   "nome": "Responsabilità precontrattuale",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": "diritto-privato",
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-da-contatto-sociale",
+   "nome": "Responsabilità da contatto sociale qualificato",
+   "tipo": "concetto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-amministrativa",
+   "nome": "Responsabilità amministrativa per danno erariale",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "danno-erariale",
+   "nome": "Danno erariale",
+   "tipo": "concetto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "colpa-grave",
+   "nome": "Colpa grave nella responsabilità amministrativa",
+   "tipo": "concetto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "giurisdizione-contabile",
+   "nome": "Giurisdizione della Corte dei conti",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "procura-contabile",
+   "nome": "Procura della Corte dei conti",
+   "tipo": "organo",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "potere-riduttivo",
+   "nome": "Potere riduttivo dell'addebito",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "danno-all-immagine",
+   "nome": "Danno all'immagine della pubblica amministrazione",
+   "tipo": "concetto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "responsabilita-contabile",
+   "nome": "Responsabilità contabile",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "agente-contabile",
+   "nome": "Agente contabile",
+   "tipo": "concetto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "giudizio-di-conto",
+   "nome": "Giudizio di conto",
+   "tipo": "procedura",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riforma-della-responsabilita-amministrativa",
+   "nome": "Riforma della responsabilità amministrativa (l. n. 1/2026)",
+   "tipo": "norma",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": "l. 7 gennaio 2026, n. 1: assente nella fonte, entra come aggiornamento"
+  },
+  {
+   "id": "scudo-erariale",
+   "nome": "Scudo erariale",
+   "tipo": "istituto",
+   "blocco": "g16",
+   "unita": "u25",
+   "riuso": null,
+   "nota": "limite della responsabilità al dolo per le condotte attive (art. 21 d.l. n. 76/2020): vigenza dopo il 31 dicembre 2025 da trattare con prudenza (dubbi)"
+  },
+  {
+   "id": "servizio-pubblico",
+   "nome": "Servizio pubblico",
+   "tipo": "concetto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "concezione-soggettiva-e-oggettiva-del-servizio-pubblico",
+   "nome": "Concezione soggettiva e oggettiva del servizio pubblico",
+   "tipo": "concetto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "servizi-pubblici-locali",
+   "nome": "Servizi pubblici locali di rilevanza economica",
+   "tipo": "istituto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "riordino-dei-servizi-pubblici-locali",
+   "nome": "Riordino dei servizi pubblici locali (d.lgs. n. 201/2022)",
+   "tipo": "norma",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "affidamento-dei-servizi-pubblici-locali",
+   "nome": "Affidamento dei servizi pubblici locali",
+   "tipo": "procedura",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ambiti-territoriali-ottimali",
+   "nome": "Ambiti territoriali ottimali",
+   "tipo": "concetto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "servizio-universale",
+   "nome": "Servizio universale",
+   "tipo": "concetto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "liberalizzazione-dei-servizi-pubblici",
+   "nome": "Liberalizzazione dei servizi pubblici",
+   "tipo": "concetto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "servizi-pubblici-essenziali",
+   "nome": "Servizi pubblici essenziali",
+   "tipo": "concetto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": "diritto-costituzionale",
+   "nota": ""
+  },
+  {
+   "id": "carta-dei-servizi",
+   "nome": "Carta dei servizi",
+   "tipo": "istituto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "azione-per-l-efficienza",
+   "nome": "Azione per l'efficienza delle amministrazioni (class action pubblica)",
+   "tipo": "istituto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "ritardi-di-pagamento-della-pa",
+   "nome": "Ritardi di pagamento della pubblica amministrazione",
+   "tipo": "istituto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "certificazione-dei-crediti",
+   "nome": "Certificazione dei crediti verso la pubblica amministrazione",
+   "tipo": "istituto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  },
+  {
+   "id": "esecuzione-forzata-contro-la-pa",
+   "nome": "Esecuzione forzata contro la pubblica amministrazione",
+   "tipo": "concetto",
+   "blocco": "g17",
+   "unita": "u26",
+   "riuso": null,
+   "nota": ""
+  }
+ ],
+ "fontiEsame": [],
+ "tracce": [],
+ "aggiornamenti": [
+  {
+   "id": "agg-01",
+   "blocco": "g1",
+   "pagine": [
+    1,
+    2
+   ],
+   "tema": "Amministrazione digitale",
+   "prima": "la fonte (2012-13) descrive i primi passi del CAD e della posta elettronica certificata",
+   "oggi": "il Codice dell'amministrazione digitale (d.lgs. n. 82/2005), riscritto dai d.lgs. nn. 179/2016 e 217/2017 e dal d.l. n. 76/2020, prevede identità digitale SPID e CIE per accedere ai servizi, domicilio digitale, pagamenti con pagoPA e l'app IO; l'art. 3-bis l. n. 241/1990 (d.l. n. 76/2020) dice ora che le amministrazioni «agiscono» con strumenti informatici e telematici",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 7 marzo 2005, n. 82 (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-02",
+   "blocco": "g1",
+   "pagine": [
+    1,
+    2
+   ],
+   "tema": "Riforma Madia",
+   "prima": "la fonte si ferma alle riforme 2009-2012 (Brunetta, spending review)",
+   "oggi": "la l. n. 124/2015 (riforma Madia) ha delegato il Governo a riordinare amministrazione digitale, conferenza di servizi, SCIA, trasparenza, società partecipate, servizi pubblici locali e lavoro pubblico; i decreti attuativi (2016-2017) sono citati nelle unità di ciascun tema",
+   "fonte": {
+    "titolo": "Normattiva, l. 7 agosto 2015, n. 124",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2015-08-07;124"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-03",
+   "blocco": "g2",
+   "pagine": [
+    11,
+    12
+   ],
+   "tema": "PIAO",
+   "prima": "ogni amministrazione adotta piani separati: performance, prevenzione della corruzione, fabbisogni di personale, lavoro agile",
+   "oggi": "dal 2022 le amministrazioni con più di 50 dipendenti adottano entro il 31 gennaio il Piano integrato di attività e organizzazione (PIAO, art. 6 d.l. n. 80/2021), che assorbe piano della performance, piano anticorruzione e trasparenza, fabbisogni di personale e lavoro agile",
+   "fonte": {
+    "titolo": "Normattiva, d.l. 9 giugno 2021, n. 80, art. 6",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2021-06-09;80~art6"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-04",
+   "blocco": "g2",
+   "pagine": [
+    11,
+    12
+   ],
+   "tema": "Valutazione della performance dopo il 2017",
+   "prima": "la valutazione è quella della riforma Brunetta (d.lgs. n. 150/2009), con le fasce di merito",
+   "oggi": "il d.lgs. n. 74/2017 ha rivisto il d.lgs. n. 150/2009 (obiettivi generali e specifici, ruolo degli OIV e dei cittadini); la l. 2 luglio 2026, n. 119 (in vigore dal 19 luglio 2026) limita i punteggi più alti al 30% dei valutati di ogni categoria e coinvolge anche collegi di dirigenti e utenti",
+   "fonte": {
+    "titolo": "Normattiva, l. 2 luglio 2026, n. 119",
+    "url": "https://www.normattiva.it/eli/id/2026/07/04/26G00139/ORIGINAL"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-05",
+   "blocco": "g2",
+   "pagine": [
+    13,
+    15
+   ],
+   "tema": "ANAC",
+   "prima": "la fonte presenta la l. n. 190/2012 appena approvata, con la CIVIT come autorità anticorruzione",
+   "oggi": "dal d.l. n. 90/2014 (art. 19) l'Autorità nazionale anticorruzione (ANAC) assorbe la CIVIT e l'Autorità di vigilanza sui contratti pubblici: adotta il Piano nazionale anticorruzione e vigila su trasparenza, incarichi e appalti",
+   "fonte": {
+    "titolo": "Normattiva, d.l. 24 giugno 2014, n. 90, art. 19",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-06-24;90~art19"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-06",
+   "blocco": "g2",
+   "pagine": [
+    13,
+    15
+   ],
+   "tema": "Trasparenza e accesso civico generalizzato",
+   "prima": "la trasparenza è pubblicazione obbligatoria di dati; l'accesso civico (d.lgs. n. 33/2013) riguarda solo i dati da pubblicare",
+   "oggi": "il d.lgs. n. 97/2016 ha riscritto il d.lgs. n. 33/2013: chiunque può chiedere dati e documenti ulteriori senza motivare (accesso civico generalizzato, art. 5, comma 2, d.lgs. n. 33/2013), salvi i limiti dell'art. 5-bis; i piani anticorruzione comprendono la trasparenza",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 25 maggio 2016, n. 97",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2016-05-25;97"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-07",
+   "blocco": "g2",
+   "pagine": [
+    13,
+    15
+   ],
+   "tema": "Segnalazione di illeciti",
+   "prima": "la tutela del dipendente che segnala illeciti è l'art. 54-bis d.lgs. n. 165/2001 introdotto dalla l. n. 190/2012",
+   "oggi": "il d.lgs. n. 24/2023 (attuazione della direttiva (UE) 2019/1937) disciplina in un unico testo le segnalazioni nel settore pubblico e privato: canali interni, canale esterno presso l'ANAC, divieto di ritorsioni",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 10 marzo 2023, n. 24",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-10;24"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-08",
+   "blocco": "g2",
+   "pagine": [
+    13,
+    15
+   ],
+   "tema": "Codice di comportamento",
+   "prima": "la fonte annuncia il nuovo codice di comportamento previsto dalla l. n. 190/2012",
+   "oggi": "il codice è il d.P.R. n. 62/2013, modificato dal d.P.R. n. 81/2023 (uso delle tecnologie e dei social media, formazione sull'etica pubblica)",
+   "fonte": {
+    "titolo": "Normattiva, d.P.R. 13 giugno 2023, n. 81",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2023-06-13;81"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-09",
+   "blocco": "g2",
+   "pagine": [
+    16,
+    17
+   ],
+   "tema": "Nuove regole di bilancio europee",
+   "prima": "l'equilibrio di bilancio si lega al Fiscal compact e alle regole europee del 2011-2012",
+   "oggi": "dal 2024 le regole europee sono riformate: il regolamento (UE) 2024/1263 fonda la sorveglianza su piani strutturali di bilancio di medio termine e su un percorso della spesa netta; restano l'art. 81 Cost. e la l. n. 243/2012",
+   "fonte": {
+    "titolo": "EUR-Lex, regolamento (UE) 2024/1263",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj"
+   },
+   "verificato": false
+  },
+  {
+   "id": "agg-10",
+   "blocco": "g3",
+   "pagine": [
+    26,
+    30
+   ],
+   "tema": "Testo unico sulle società partecipate",
+   "prima": "le società pubbliche sono regolate da norme sparse (finanziarie 2007-2008, spending review)",
+   "oggi": "il d.lgs. n. 175/2016 (TUSP) regola costituzione, acquisto e gestione delle partecipazioni: le amministrazioni possono tenere solo società strettamente necessarie ai loro fini (art. 4), razionalizzano ogni anno le partecipazioni (art. 20); le società in house devono svolgere oltre l'80% del fatturato per gli enti soci (art. 16); l'affidamento in house è ora disciplinato dall'art. 7 d.lgs. n. 36/2023",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 19 agosto 2016, n. 175",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2016-08-19;175"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-11",
+   "blocco": "g3",
+   "pagine": [
+    29,
+    30
+   ],
+   "tema": "Poteri speciali (golden power)",
+   "prima": "la fonte descrive la golden share e la sua riforma del 2012",
+   "oggi": "i poteri speciali del d.l. n. 21/2012 (difesa, sicurezza nazionale, energia, trasporti, comunicazioni) sono stati estesi più volte, anche al 5G e alle tecnologie critiche; il Governo può vietare acquisti o porre condizioni",
+   "fonte": {
+    "titolo": "Normattiva, d.l. 15 marzo 2012, n. 21",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2012-03-15;21"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-12",
+   "blocco": "g4",
+   "pagine": [
+    37,
+    39
+   ],
+   "tema": "Controlli della Corte dei conti dopo il PNRR",
+   "prima": "controllo preventivo di legittimità e controllo successivo sulla gestione come nella l. n. 20/1994",
+   "oggi": "il d.l. n. 77/2021 (art. 22) ha introdotto il controllo concomitante sui piani e programmi del PNRR; la l. 7 gennaio 2026, n. 1 estende il controllo preventivo ai contratti finanziati dal PNRR e dal PNC e prevede pareri della Corte su casi di valore pari o superiore a 1 milione di euro",
+   "fonte": {
+    "titolo": "Normattiva, l. 7 gennaio 2026, n. 1",
+    "url": "https://www.normattiva.it/eli/id/2026/01/07/25G00211/ORIGINAL"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-13",
+   "blocco": "g5",
+   "pagine": [
+    40,
+    44
+   ],
+   "tema": "Lavoro pubblico dopo la riforma Madia",
+   "prima": "dotazioni organiche, disciplina e valutazione come dopo il d.lgs. n. 150/2009",
+   "oggi": "il d.lgs. n. 75/2017 ha modificato il d.lgs. n. 165/2001: piano triennale dei fabbisogni al posto della dotazione organica rigida, procedimento disciplinare più rapido, licenziamento per false presenze, superamento del precariato; il reclutamento passa per il portale inPA (art. 35-ter d.lgs. n. 165/2001)",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 25 maggio 2017, n. 75",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2017-05-25;75"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-14",
+   "blocco": "g5",
+   "pagine": [
+    45,
+    47
+   ],
+   "tema": "Dirigenza pubblica",
+   "prima": "dirigenza in due fasce, incarichi a termine e passaggio alla prima fascia dopo cinque anni",
+   "oggi": "la riforma della dirigenza della l. n. 124/2015 non è mai entrata in vigore (Corte cost. n. 251/2016, mancata intesa con le Regioni); la l. 2 luglio 2026, n. 119 riserva il 50% dei posti di prima fascia ai dirigenti di seconda fascia con almeno 5 anni nel ruolo, mediante selezione comparativa, e il 30% dei posti di seconda fascia allo sviluppo di carriera dei funzionari interni",
+   "fonte": {
+    "titolo": "Normattiva, l. 2 luglio 2026, n. 119",
+    "url": "https://www.normattiva.it/eli/id/2026/07/04/26G00139/ORIGINAL"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-15",
+   "blocco": "g6",
+   "pagine": [
+    53,
+    54
+   ],
+   "tema": "Usi civici e domini collettivi",
+   "prima": "gli usi civici sono descritti secondo la l. n. 1766/1927",
+   "oggi": "la l. n. 168/2017 riconosce i domini collettivi come ordinamenti giuridici primari delle comunità originarie; i beni di uso civico sono inalienabili, indivisibili, inusucapibili e con vincolo paesaggistico",
+   "fonte": {
+    "titolo": "Normattiva, l. 20 novembre 2017, n. 168",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-11-20;168"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-16",
+   "blocco": "g7",
+   "pagine": [
+    55,
+    56
+   ],
+   "tema": "Nomi dei ministeri",
+   "prima": "i ministeri sono quelli del d.lgs. n. 300/1999 come modificato fino al 2012",
+   "oggi": "i ministeri sono stati più volte riordinati: con il d.l. n. 173/2022 sono diventati, tra gli altri, Ministero delle imprese e del made in Italy, dell'ambiente e della sicurezza energetica, dell'agricoltura, della sovranità alimentare e delle foreste, dell'istruzione e del merito",
+   "fonte": {
+    "titolo": "Normattiva, d.l. 11 novembre 2022, n. 173",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-11-11;173"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-17",
+   "blocco": "g8",
+   "pagine": [
+    62,
+    64
+   ],
+   "tema": "Autonomia differenziata",
+   "prima": "l'art. 116, terzo comma, Cost. non è ancora attuato",
+   "oggi": "la l. n. 86/2024 ne ha dettato la procedura; la Corte costituzionale (sent. n. 192/2024) ne ha dichiarato illegittime diverse parti e ha chiesto al Parlamento di riscriverle, e il referendum abrogativo è stato dichiarato inammissibile (sent. n. 10/2025)",
+   "fonte": {
+    "titolo": "Normattiva, l. 26 giugno 2024, n. 86",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-06-26;86"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-18",
+   "blocco": "g8",
+   "pagine": [
+    68,
+    71
+   ],
+   "tema": "Province e città metropolitane (legge Delrio)",
+   "prima": "la fonte descrive le province del TUEL e il loro riordino annunciato nel 2011-2012 e le città metropolitane mai partite",
+   "oggi": "la l. n. 56/2014 fa delle province enti di secondo grado (presidente e consiglio eletti da sindaci e consiglieri comunali, senza giunta) e istituisce dal 1 gennaio 2015 le città metropolitane (il sindaco del capoluogo ne è sindaco); la riforma costituzionale che sopprimeva le province è stata respinta al referendum del 4 dicembre 2016",
+   "fonte": {
+    "titolo": "Normattiva, l. 7 aprile 2014, n. 56",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-04-07;56"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-19",
+   "blocco": "g9",
+   "pagine": [
+    78,
+    79
+   ],
+   "tema": "Regimi delle attività private",
+   "prima": "autorizzazioni, DIA e SCIA sono individuate caso per caso dalle leggi di settore",
+   "oggi": "il d.lgs. n. 222/2016 (tabella A) indica per ogni attività commerciale ed edilizia se è libera, soggetta a comunicazione, a SCIA, a SCIA con silenzio assenso o ad autorizzazione",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 25 novembre 2016, n. 222",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2016-11-25;222"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-20",
+   "blocco": "g10",
+   "pagine": [
+    82,
+    83
+   ],
+   "tema": "Acquisizione sanante",
+   "prima": "dopo la sentenza della Corte costituzionale n. 293/2010 la fonte segnala il vuoto sull'occupazione acquisitiva",
+   "oggi": "l'art. 42-bis d.P.R. n. 327/2001 (introdotto dal d.l. n. 98/2011) consente all'amministrazione che usa un bene senza titolo di acquisirlo con un provvedimento motivato, pagando il valore venale e un indennizzo per il pregiudizio non patrimoniale; l'occupazione acquisitiva non esiste più",
+   "fonte": {
+    "titolo": "Normattiva, d.P.R. 8 giugno 2001, n. 327, art. 42-bis",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2001-06-08;327~art42bis"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-21",
+   "blocco": "g11",
+   "pagine": [
+    92,
+    94
+   ],
+   "tema": "Collaborazione e buona fede",
+   "prima": "i principi dell'art. 1 l. n. 241/1990 sono economicità, efficacia, imparzialità, pubblicità e trasparenza",
+   "oggi": "il d.l. n. 76/2020 ha aggiunto all'art. 1 il comma 2-bis: i rapporti tra cittadino e pubblica amministrazione «sono improntati ai principi della collaborazione e della buona fede»",
+   "fonte": {
+    "titolo": "Normattiva, l. n. 241/1990, art. 1 (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art1"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-22",
+   "blocco": "g11",
+   "pagine": [
+    97,
+    98
+   ],
+   "tema": "Termini e inefficacia degli atti tardivi",
+   "prima": "termine generale di 30 giorni e potere sostitutivo appena introdotto (2012)",
+   "oggi": "restano 30 giorni (fino a 90, o 180 con decreto); il comma 8-bis dell'art. 2 l. n. 241/1990 (d.l. n. 76/2020 e d.l. n. 77/2021) rende inefficaci gli atti di assenso, i dinieghi e i divieti adottati dopo la scadenza dei termini nei casi di silenzio e di SCIA, salvo l'annullamento d'ufficio; i commi 9-bis-9-quater regolano il titolare del potere sostitutivo",
+   "fonte": {
+    "titolo": "Normattiva, l. n. 241/1990, art. 2 (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art2"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-23",
+   "blocco": "g12",
+   "pagine": [
+    99,
+    100
+   ],
+   "tema": "Preavviso di rigetto",
+   "prima": "la comunicazione dei motivi ostativi interrompe i termini del procedimento",
+   "oggi": "dal 17 luglio 2020 (d.l. n. 76/2020) il preavviso sospende i termini (non li interrompe); dopo un annullamento giudiziale l'amministrazione non può addurre motivi nuovi che poteva indicare prima; non si applica ai concorsi né ai procedimenti previdenziali",
+   "fonte": {
+    "titolo": "Normattiva, l. n. 241/1990, art. 10-bis (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art10bis"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-24",
+   "blocco": "g12",
+   "pagine": [
+    105,
+    107
+   ],
+   "tema": "Accesso civico generalizzato e protezione dei dati",
+   "prima": "accesso documentale (artt. 22 ss. l. n. 241/1990) e codice privacy (d.lgs. n. 196/2003)",
+   "oggi": "accanto all'accesso documentale c'è l'accesso civico generalizzato (art. 5, comma 2, d.lgs. n. 33/2013, dal d.lgs. n. 97/2016), aperto a chiunque; la protezione dei dati è regolata dal regolamento (UE) 2016/679 (GDPR) e dal codice privacy come modificato dal d.lgs. n. 101/2018",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 10 agosto 2018, n. 101",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2018-08-10;101"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-25",
+   "blocco": "g13",
+   "pagine": [
+    113,
+    115
+   ],
+   "tema": "Silenzio assenso tra amministrazioni",
+   "prima": "la fonte non conosce l'art. 17-bis l. n. 241/1990",
+   "oggi": "l'art. 17-bis (l. n. 124/2015): se un'amministrazione deve dare assenso, concerto o nulla osta a un atto di un'altra e tace per 30 giorni (90 per ambiente, paesaggio, beni culturali e salute), l'assenso si intende acquisito",
+   "fonte": {
+    "titolo": "Normattiva, l. n. 241/1990, art. 17-bis",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art17bis"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-26",
+   "blocco": "g13",
+   "pagine": [
+    113,
+    115
+   ],
+   "tema": "Conferenza di servizi",
+   "prima": "conferenza sempre in riunione, con regole del 2010 sul dissenso",
+   "oggi": "il d.lgs. n. 127/2016 ha riscritto gli artt. 14-14-quinquies: conferenza semplificata in via telematica e senza riunione come regola, simultanea solo se necessaria, rappresentante unico, silenzio come assenso senza condizioni, opposizione delle amministrazioni preposte a interessi sensibili al Consiglio dei ministri; il d.l. n. 19/2026 (conv. l. n. 50/2026) ha ridotto i termini per le determinazioni a 30 giorni (60 per gli interessi sensibili)",
+   "fonte": {
+    "titolo": "Normattiva, l. n. 241/1990, art. 14-bis (testo vigente dal 21 aprile 2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art14bis"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-27",
+   "blocco": "g13",
+   "pagine": [
+    116,
+    118
+   ],
+   "tema": "Silenzio assenso",
+   "prima": "silenzio assenso dell'art. 20 l. n. 241/1990 nel testo del 2005",
+   "oggi": "restano le esclusioni (beni culturali e paesaggio, ambiente, difesa, sicurezza, immigrazione, salute, atti richiesti dall'UE); l'atto tardivo è inefficace (art. 2, comma 8-bis); dal d.l. n. 19/2026 il silenzio non vale se la domanda non è arrivata all'amministrazione competente o manca di elementi essenziali, e l'attestazione dell'accoglimento è rilasciata d'ufficio in via telematica",
+   "fonte": {
+    "titolo": "Normattiva, l. n. 241/1990, art. 20 (testo vigente dal 21 aprile 2026)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art20"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-28",
+   "blocco": "g13",
+   "pagine": [
+    116,
+    118
+   ],
+   "tema": "SCIA",
+   "prima": "la SCIA del 2010 sostituisce la DIA; tutela del terzo appena regolata (art. 19, comma 6-ter)",
+   "oggi": "i d.lgs. nn. 126 e 222/2016 hanno introdotto moduli unificati, SCIA unica e SCIA condizionata (art. 19-bis); l'amministrazione ha 60 giorni (30 in edilizia) per vietare o chiedere di conformare l'attività; scaduto il termine può intervenire solo alle condizioni dell'annullamento d'ufficio (art. 21-nonies), come ribadito dal d.l. n. 19/2026; il terzo sollecita le verifiche e poi agisce con l'azione contro il silenzio (art. 31 c.p.a.)",
+   "fonte": {
+    "titolo": "Normattiva, l. n. 241/1990, art. 19 (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art19"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-29",
+   "blocco": "g14",
+   "pagine": [
+    121,
+    124
+   ],
+   "tema": "Vizi non invalidanti",
+   "prima": "il provvedimento con vizi formali non è annullabile se il contenuto non poteva essere diverso",
+   "oggi": "dal d.l. n. 76/2020 la seconda parte dell'art. 21-octies, comma 2 (mancata comunicazione di avvio) non si applica alla violazione dell'art. 10-bis: il diniego senza preavviso di rigetto resta annullabile",
+   "fonte": {
+    "titolo": "Normattiva, l. n. 241/1990, art. 21-octies (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21octies"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-30",
+   "blocco": "g14",
+   "pagine": [
+    125,
+    127
+   ],
+   "tema": "Termine per l'annullamento d'ufficio",
+   "prima": "annullamento d'ufficio entro un «termine ragionevole», senza limite fisso",
+   "oggi": "per i provvedimenti di autorizzazione o che attribuiscono vantaggi economici il termine è di massimo 18 mesi (l. n. 124/2015), poi 12 (d.l. n. 77/2021) e dal 18 dicembre 2025 sei mesi (l. 2 dicembre 2025, n. 182); oltre il termine si può annullare solo se il provvedimento si basa su false rappresentazioni o dichiarazioni mendaci accertate con sentenza",
+   "fonte": {
+    "titolo": "Normattiva, l. n. 241/1990, art. 21-nonies (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21nonies"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-31",
+   "blocco": "g14",
+   "pagine": [
+    128,
+    129
+   ],
+   "tema": "Revoca",
+   "prima": "la revoca è possibile per sopravvenuti motivi di interesse pubblico, mutamento della situazione o nuova valutazione dell'interesse",
+   "oggi": "dalla l. n. 164/2014 la nuova valutazione dell'interesse pubblico originario non basta per revocare autorizzazioni o vantaggi economici, e il mutamento della situazione di fatto deve essere «non prevedibile» al momento dell'adozione",
+   "fonte": {
+    "titolo": "Normattiva, l. n. 241/1990, art. 21-quinquies (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21quinquies"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-32",
+   "blocco": "g15",
+   "pagine": [
+    132,
+    139
+   ],
+   "tema": "Nuovo codice dei contratti pubblici",
+   "prima": "contratti regolati dal d.lgs. n. 163/2006 e dal regolamento d.P.R. n. 207/2010",
+   "oggi": "il d.lgs. n. 163/2006 è stato sostituito dal d.lgs. n. 50/2016 e poi dal d.lgs. n. 36/2023 (efficace dal 1 luglio 2023), che si apre con i principi del risultato, della fiducia e dell'accesso al mercato (artt. 1-3), rende digitale tutto il ciclo dell'appalto e alza le soglie per affidamenti diretti e procedure negoziate; il correttivo d.lgs. n. 209/2024 ha rivisto revisione dei prezzi, equo compenso e digitalizzazione",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 31 marzo 2023, n. 36 (testo vigente)",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-33",
+   "blocco": "g15",
+   "pagine": [
+    138,
+    139
+   ],
+   "tema": "Correttivo al codice dei contratti",
+   "prima": "il codice del 2023 nel testo originario",
+   "oggi": "il d.lgs. 31 dicembre 2024, n. 209, in vigore dal 31 dicembre 2024, ha modificato il codice su revisione dei prezzi (art. 60), equo compenso dei professionisti (art. 41), tutele dei lavoratori e digitalizzazione",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 31 dicembre 2024, n. 209",
+    "url": "https://www.normattiva.it/eli/id/2024/12/31/24G00231/ORIGINAL"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-34",
+   "blocco": "g16",
+   "pagine": [
+    140,
+    141
+   ],
+   "tema": "Abuso d'ufficio",
+   "prima": "l'art. 323 c.p. punisce il pubblico ufficiale che viola norme di legge o di regolamento per procurare un vantaggio o un danno",
+   "oggi": "la l. n. 114/2024 ha abrogato l'art. 323 c.p.; la Corte costituzionale (sent. n. 95/2025) ha ritenuto infondate o inammissibili le questioni sull'abrogazione",
+   "fonte": {
+    "titolo": "Normattiva, l. 9 agosto 2024, n. 114",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-08-09;114"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-35",
+   "blocco": "g16",
+   "pagine": [
+    144,
+    147
+   ],
+   "tema": "Riforma della responsabilità amministrativa",
+   "prima": "colpa grave secondo la giurisprudenza, potere riduttivo discrezionale; processo regolato da norme sparse",
+   "oggi": "il processo contabile è nel codice di giustizia contabile (d.lgs. n. 174/2016); la l. 7 gennaio 2026, n. 1 (in vigore dal 22 gennaio 2026) definisce la colpa grave (violazione manifesta di norme, travisamento del fatto), la esclude se si è seguita la giurisprudenza prevalente o pareri competenti o se l'atto è stato vistato dalla Corte, e limita l'addebito, fuori del dolo, al 30% del danno e comunque a due annualità della retribuzione lorda; il limite al dolo per le condotte attive (art. 21 d.l. n. 76/2020, «scudo erariale») è stato prorogato fino al 31 dicembre 2025",
+   "fonte": {
+    "titolo": "Normattiva, l. 7 gennaio 2026, n. 1",
+    "url": "https://www.normattiva.it/eli/id/2026/01/07/25G00211/ORIGINAL"
+   },
+   "verificato": "2026-12-15"
+  },
+  {
+   "id": "agg-36",
+   "blocco": "g17",
+   "pagine": [
+    148,
+    150
+   ],
+   "tema": "Servizi pubblici locali",
+   "prima": "dopo il referendum del 2011 e la sentenza n. 199/2012 la disciplina dei servizi locali è incerta",
+   "oggi": "il d.lgs. n. 201/2022 riordina i servizi pubblici locali di rilevanza economica: affidamento con gara, a società mista o in house (questo con motivazione rafforzata), relazione sulla scelta, contratti di servizio e controlli; restano le discipline di settore per acqua, rifiuti, gas, energia e trasporti",
+   "fonte": {
+    "titolo": "Normattiva, d.lgs. 23 dicembre 2022, n. 201",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-12-23;201"
+   },
+   "verificato": "2026-12-15"
+  }
+ ],
+ "classi": {
+  "uniba-lmg-1-al": {
+   "docente": "Agostino Meale",
+   "inProgramma": "tutto",
+   "note": "Manuale a scelta: A. Romano (a cura di), Casetta parte I, Scoca o AA.VV. Istituzioni. Il programma chiede anche beni pubblici, performance e PIAO, principi dei contratti pubblici (d.lgs. n. 36/2023): coperti con gli aggiornamenti. Esame unico con Amministrativo 2 (18 CFU) o separato; le 41 tracce di Meale riguardano il processo (Amministrativo 2)."
+  },
+  "uniba-lmg-1-mz": {
+   "docente": "Giuseppe Andrea Primerano",
+   "inProgramma": "tutto",
+   "note": "Manuali: Romano (3ª ed. 2025), Casetta-Fracchia (28ª ed. 2026, parte I), Scoca (8ª ed. 2025, parti 1-8) o Clarich (7ª ed. 2026). Il programma insiste su privatizzazioni e società pubbliche (u06, u07)."
+  },
+  "uniba-ssg-1": {
+   "docente": "Giuseppe Andrea Primerano",
+   "inProgramma": "tutto",
+   "note": "«Diritto amministrativo», 9 CFU, solo la parte sostanziale; scheda uguale a M-Z. A SSG non c'è Amministrativo 2."
+  }
+ },
+ "colore": "#2e7d5b",
+ "dubbi": [
+  "fonte ferma al 2012-13: un'edizione recente del manuale (Casetta-Fracchia 2026) permetterebbe un confronto; gli aggiornamenti coprono le riforme note",
+  "nessuna traccia d'esame per Amministrativo 1: le 41 tracce di Meale sono del processo amministrativo (Amministrativo 2)",
+  "capp. IX-XI (extra pp. 1001-1078) sono la fonte naturale di un futuro Diritto amministrativo 2",
+  "agg-35: lo «scudo erariale» (art. 21 d.l. n. 76/2020) risulta prorogato al 31 dicembre 2025 (d.l. n. 68/2025); proroghe successive o assorbimento nella l. n. 1/2026 non verificati",
+  "agg-09: regolamento (UE) 2024/1263 non riletto su EUR-Lex (pagina con verifica anti-robot)",
+  "agg-17: sentenze della Corte costituzionale n. 192/2024 e n. 10/2025 non rilette sul sito della Corte (verifica anti-robot); fonte citata: la l. n. 86/2024 su Normattiva",
+  "A-L chiede PIAO e principi dei contratti pubblici, assenti nella fonte: vanno scritti dagli aggiornamenti (agg-03, agg-32)"
+ ]
+}

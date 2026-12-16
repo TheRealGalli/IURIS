@@ -1,0 +1,62 @@
+## Per Carlo (da decidere)
+- [programma M-Z] La parte speciale di Leandro si studia sul suo libro, che non abbiamo: 3 tracce restano senza fonte (esame-leandro-28, 29, 30), e «Compensazione e regolamento europeo 1» e «Se non avessimo avuto l'art. 17» sono collegate per ipotesi all'art. 17 del reg. Roma I (compensazione). Proposta: procurare l'indice del libro o il programma di Leandro; finché manca, si lascia così.
+- [programma A-L] Le pagine escluse dal programma riguardano la XII edizione del Conforti-Iovane e non si possono far corrispondere alla dispensa sulla vecchia edizione. Proposta: la classe studia tutta l'ossatura, salvo un programma ufficiale con i titoli dei paragrafi.
+- [traccia] esame-leandro-27 «Responsabilità extra-contrattuale dello Stato» è ambigua: oggi è collegata all'immunità per gli atti iure imperii (u08-l5, u08-q068); potrebbe invece riguardare la legge applicabile agli illeciti (Roma II). Proposta: lasciarla così e chiedere a chi ha fatto l'esame con Leandro.
+- [traccia] esame-leandro-08 (contrabbando di armi in alto mare): la risposta (fuori dai casi dell'art. 110 della Convenzione di Montego Bay; servono il consenso dello Stato di bandiera o un'autorizzazione del Consiglio di sicurezza, esempio Libia) è un'interpretazione nostra. Proposta: tenerla, segnalandola a chi ha gli appunti del corso.
+- [fonte] Il saggio di Castellaneta sulla CEDU è un libro protetto: serve solo come traccia dei temi di u13-l3 e u10-l2, mai frasi copiate. Proposta: nessuna azione, è un promemoria.
+- [integrazione] docente SSG: nella tabella delle materie c'è solo il cognome «Ingravallo» (nell'app «Ingravallo» in testa al Percorso). Proposta: completare con il nome quando è noto.
+
+## Aperti (fatti non riscontrati)
+Riscontro del 15 dicembre 2026: nessun fatto datato 2024-2026 resta senza fonte. Restano dati anteriori scritti da manuale, a basso rischio, non riletti su fonte primaria:
+- u06-l3: OCSE a 38 membri non letto sul sito dell'OCSE (403); scritto «dato dell'inizio 2026; la Romania è in via di adesione». Ricontrollare prima della pubblicazione se la Romania è entrata.
+- u06-l3: OSCE a 57 Stati partecipanti; u06-l1/l2: maggioranza qualificata 55%/65%, euro 1999/2002, accordo SEE.
+- u12-l2: UNMIK ancora in carica secondo i rapporti del Segretario generale 2025-2026 (non riletti).
+- u11-l4: legge n. 1263/1926 (conv. r.d.l. n. 1621/1925) dichiarata illegittima per l'accertamento della reciprocità affidato all'esecutivo: numero della sentenza non identificato (135/1963 o 329/1992?); il testo non lo dà. Date del documento di strategia USA (20 settembre 2002) e della Guerra del Golfo (17 gennaio 1991).
+- u12-l1: Peacebuilding Commission (20 dicembre 2005, ris. AG 60/180 e CdS 1645).
+- u05: Namibia 1971, sospensione del Consiglio di amministrazione fiduciaria (1994), Costituzione UNIDO in vigore dal 21 giugno 1985.
+- u03-l2: ammissione dell'Italia all'ONU (14 dicembre 1955) e domanda del 1947; u04-l4: Sudeti 1938 scritto senza luogo (l'accordo è quello di Monaco).
+- u08 e u09 (g4-g5): nota Stimson (7 gennaio 1932), Convenzione sulla diversità biologica (22 maggio 1992), Kampala (11 giugno 2010), Protocollo di Madrid sull'Antartide (4 ottobre 1991, in vigore dal 14 gennaio 1998), Solange II (22 ottobre 1986); Convenzione europea sull'immunità degli Stati (1972): l'Italia non risulta parte.
+- u10 (g5): sentt. n. 269/2017, 20 e 63/2019, 115/2018 riassunte da commenti dottrinali (cortecostituzionale.it bloccato); art. 41 l. n. 234/2012 e art. 8 l. n. 131/2003 descritti solo in generale.
+- u13-u14 (g7): entrata in vigore di Aja 1996 (2002) e 2000 (2009), Ottawa 1988 (1995), Vienna vendita 1980 (1° gennaio 1988), Roma 1980 (1° aprile 1991), Bruxelles 1968 (1° febbraio 1973), Lugano 2007 (1° gennaio 2010); date di ev-arbitrato-internazionale (29 luglio 1899) e ev-corte-permanente (13 dicembre 1920); membri della Conferenza dell'Aja e di Unidroit resi con «oltre ottanta» e «più di sessanta».
+- u15 (g8): numeri d'articolo del reg. (UE) n. 1215/2012 e sentenze Tatry, Gasser, Handte, Tessili, Car Trim da manuale (EUR-Lex non leggibile dagli strumenti); accordo CE-Danimarca (19 ottobre 2005), Protocollo di Lussemburgo (3 giugno 1971).
+- u17 (g9): autorità italiane designate per il reg. (UE) n. 1215/2012 (comunicazioni dell'art. 75 non lette); data di Pellegrini c. Italia (20 luglio 2001); Corte cost. degli anni Ottanta citate senza numero; «soluzione di giunta» letta come disgiunta; motivi di opposizione del procedimento rapido contraddittori nella fonte.
+- oltre (g1-g6): artt. 1 e 3 della Convenzione di Montevideo letti tramite documenti ILC/ONU; Patti lateranensi (11 febbraio 1929); artt. 16 e 34 Conv. Vienna 1978 e art. 102 Carta ONU; Naulilaa (1928), Canale di Corfù (9 aprile 1949); Carta ONU artt. 39-54 e sentenza Nicaragua letti da repertori.
+- [coordinatore, non un fatto] voce `onu`: nome «ONU» (dal piano), in Storia del diritto italiano «Organizzazione delle Nazioni Unite»: uniformare nel piano.
+
+## Chiusi stanotte
+- [g7] Protocollo n. 16 CEDU: l'Italia l'ha firmato il 2 ottobre 2013 e non l'ha ratificato (banca dati dei trattati olandese, novembre 2025): ora «non lo ha ratificato» dappertutto.
+- [g7] agg-17: rinvii pregiudiziali al Tribunale dal 1° ottobre 2024 (reg. (UE, Euratom) 2024/2019) confermati dal comunicato della Corte di giustizia n. 154/24; aggiunta la classificazione tariffaria tra le sei materie.
+- [g7] agg-18: misure provvisorie della CIG (Ucraina c. Russia 2022; Sudafrica c. Israele 26 gennaio, 28 marzo, 24 maggio 2024) confermate su icj-cij.org.
+- [g8] agg-19 e agg-21: Bruxelles I bis applicabile dal 10 gennaio 2015, exequatur abolito; Bruxelles II ter dal 1° agosto 2022: confermati sul portale e-Justice.
+- [g9] date dei regolamenti «a memoria»: Roma I (contratti dal 17 dicembre 2009), Roma II (11 gennaio 2009), successioni (17 agosto 2015), regimi patrimoniali (29 gennaio 2019): confermate (e-Justice, testo dei regolamenti).
+- [g9] agg-24 e agg-25: artt. 13-19, 57, 64-67, 73, 74 l. n. 218/1995 confermati sul testo vigente di Norme/l-218-1995 (art. 67, comma 1-bis, rinvia all'art. 30 d.lgs. n. 150/2011).
+- [g7] traccia Castellaneta «riforma L.238»: refuso per l. n. 218/1995, risolto nel testo.
+- [g7, g9] tracce su Roma I artt. 3-4, art. 57 l. n. 218/1995 e norme di applicazione necessaria (art. 17 l. n. 218/1995, art. 9 Roma I): coperte con agg-22, agg-23, agg-24; il testo dell'art. 57 è confermato.
+- [g1] agg-06 e principi generali: conclusioni CDI su consuetudine (2018), ius cogens (2022) e principi generali (12 conclusioni in seconda lettura il 27 aprile 2026, legal.un.org): confermate.
+- [g1] accordo Regno Unito-Mauritius sulle Chagos: firmato il 22 maggio 2025 (gov.uk); non risulta in vigore, il testo dice solo «firmato»: corretto così.
+- [g1] LaGrand 2001 come prima affermazione di diritti individuali davanti alla CIG; frammentazione chiusa nel 2006 con rapporto e conclusioni: dati di manuale coerenti, nessun intervento.
+- [g1] art. 300 TCE reso con art. 216 TFUE: corretto (l'art. 218 TFUE regola la procedura).
+- [g3] agg-02, agg-04: 27 Stati UE, 193 membri ONU, 46 Consiglio d'Europa (Russia fuori dal 16 marzo 2022): dati stabili, confermati.
+- [g3] OMC: 166 membri, Timor Est dal 30 agosto 2024 (wto.org); 631 richieste di consultazioni a fine 2024 (wto.org): confermati.
+- [g3] accordo di Samoa: firmato il 15 novembre 2023, applicato in via provvisoria dal 1° gennaio 2024, entrata in vigore piena legata alle ratifiche: confermato.
+- [g3] parere sull'adesione dell'Unione alla CEDU chiesto il 21 novembre 2025 (parere 1/25): confermato.
+- [g3] Parlamento europeo a 720 seggi dopo le elezioni del 6-9 giugno 2024; NATO a 32 con la Svezia (7 marzo 2024): confermati.
+- [g4] Convenzione ONU 2004 sulle immunità: 25 parti, non in vigore (ne servono 30), adesione italiana 6 maggio 2013 (treaties.un.org): confermata.
+- [g4] Germania c. Italia (2022): ricorso del 29 aprile 2022, procedimento sospeso con ordinanza del 17 dicembre 2024 (icj-cij.org): confermato.
+- [g4] agg-08, sent. Corte cost. n. 238/2014 (22 ottobre 2014): illegittimi l'art. 3 l. n. 5/2013 e l'art. 1 l. n. 848/1957 limitatamente all'esecuzione dell'art. 94 della Carta ONU per la sentenza CIG del 2012: dispositivo noto, letto su giurcost.org in fase oltre.
+- [g4] parere CIG sul clima del 23 luglio 2025 (icj-cij.org, caso 187): confermato.
+- [g4] Convenzione di Vienna del 1975 sulla rappresentanza: 34 parti, ne servono 35, non in vigore (treaties.un.org): confermato.
+- [g2] Convenzione di Vienna del 1983: non in vigore, 9 strumenti su 15 (soglia per tutti gli Stati, non solo per quelli di nuova indipendenza); evento u04 corretto in «aperta alla firma l'8 aprile 1983» (adottata il 7).
+- [g2] Convenzione di Vienna del 1969: 119 parti, in vigore dal 27 gennaio 1980 (treaties.un.org): confermato.
+- [g2] ev-legge-costituzionale-3-2001 doppio tra u03 e u10 e confini g2/g3, g4/g5, pp. 55/56: sistemati in chiusura.
+- [g5] zona economica esclusiva: d.P.R. 26 settembre 2025, n. 193 (GU n. 294 del 19 dicembre 2025), in vigore dal 3 gennaio 2026, Tirreno, Ionio e parte dell'Adriatico (Normattiva): confermato.
+- [g5] parti della Convenzione di Montego Bay: 173 con l'Unione europea (treaties.un.org, dicembre 2026); «più di 170» è giusto; Autorità dei fondi marini a 172 membri a febbraio 2026 coerente.
+- [g5] accordo BBNJ: adottato il 19 giugno 2023, in vigore dal 17 gennaio 2026 (treaties.un.org): confermato.
+- [g5] citazioni testuali di art. 10, comma 1, art. 117, comma 9, e art. 120, comma 2, Cost.: coincidono con il testo vigente della Costituzione.
+- [g6] articoli del 2001 sulla responsabilità: nel 2025 la Sesta Commissione ha istituito un gruppo di lavoro su convenzione o altra azione (ris. 80/159 del 15 dicembre 2025), senza decidere un trattato: confermato.
+- [g4, u07] confini delle lezioni diversi dal piano (u07-l1 pp. 56-58, u07-l2 p. 59): lasciati così in chiusura (avviso del cancello).
+- [g4, g7] relazioni differite verso corte-internazionale-di-giustizia e `g1-collegamenti-differiti.json`: applicate in chiusura.
+- [app] `pagine.py` che nasconde pagine come «[riquadro illeggibile]»: questione dello strumento, segnalata al coordinatore nel resoconto di verifica g4.
+- [chiusura] id `norme-secondarie` uguale a una voce di Filosofia del diritto con altro significato: le voci sono per materia, non è un errore; id lasciato com'è.
+- [g8] Lugano 2007: parti Unione, Danimarca, Islanda, Norvegia, Svizzera; il Liechtenstein non è parte: il testo è giusto.
+- [generale] Erga omnes: la frase sull'allegato III del rapporto CDI 2025 ora dice che è una proposta di studio del tema (oltre-03).

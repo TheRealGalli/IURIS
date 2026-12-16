@@ -1,0 +1,1689 @@
+{
+  "id": "u04",
+  "ordine": 4,
+  "titolo": "Crittografia, firma digitale e documento informatico",
+  "capitolo": "Capitolo 4",
+  "pagine": [
+    10,
+    13
+  ],
+  "abstract": "Come si proteggono e si firmano i documenti in forma elettronica. L'unità spiega gli obiettivi della sicurezza informatica, la crittografia simmetrica, asimmetrica e ibrida, i certificati digitali e le autorità che li rilasciano, la funzione di hash e il procedimento della firma digitale, fino al valore del documento informatico nel Codice dell'amministrazione digitale e nel regolamento europeo eIDAS. Serve all'esame scritto, che chiede come si usano le chiavi, che cosa garantiscono hash e firma e quale efficacia ha un documento firmato.",
+  "note": "Aggiornato: oggi le firme elettroniche sono di tre tipi (semplice, avanzata, qualificata) e il valore del documento dipende dalla firma (art. 20 d.lgs. n. 82/2005); le autorità di certificazione sono prestatori di servizi fiduciari qualificati vigilati dall'AgID.",
+  "noteRedazione": [
+    "Pagine IURIS 10-13 (testo IURIS g2), che riscrivono le pp. 10-13 dell'ossatura: pp. 10-12 della dispensa (crittografia e firma digitale), p. 13 pagina di aggiornamento compilata sulle fonti ufficiali.",
+    "Integrazioni da extra.txt: i quesiti del quiz su cifratura, certificati, hash e firma (tracce esame-quiz-01...07, 15...19, 38) sono diventati domande con esame quiz; sintesi scritta perché bastino a rispondere.",
+    "agg-05 (p. 13): CAD (d.lgs. n. 82/2005) con art. 20, commi 1-bis e 1-ter; regolamento eIDAS (reg. (UE) n. 910/2014, applicabile dal 1 luglio 2016) con firma semplice, avanzata, qualificata; reg. (UE) 2024/1183 (portafoglio europeo di identità digitale, in vigore dal 20 maggio 2024); IT-Wallet (art. 64-quater CAD, 2024). Fonti: Normattiva, d.lgs. n. 82/2005; EUR-Lex, reg. (UE) 2024/1183 (verificate dal piano il 15 dicembre 2026).",
+    "Quiz: il file dà per esame-quiz-19 la risposta «l'hash del documento viene generato con chiave privata del mittente», sbagliata: l'hash si genera dal documento e poi si cifra con la chiave privata (p. 12); la domanda usa la formulazione corretta. Per esame-quiz-38 il file dice che l'algoritmo è il numero degli spostamenti: sbagliato, la dispensa (p. 10) dice che l'algoritmo è la traslazione dell'alfabeto e il numero dei posti è la chiave; la domanda chiede di distinguerli. Nel quiz n. 4 «causale» è refuso per «casuale», nel n. 5 «registrato» per «riservato».",
+    "Date degli eventi: regolamento eIDAS adottato il 23 luglio 2014 e applicabile dal 1 luglio 2016; reg. (UE) 2024/1183 dell'11 aprile 2024; CAD del 7 marzo 2005; AgID istituita dal d.l. n. 83/2012 (giugno 2012: giorno non riportato nella fonte, indicato solo il mese). Non riletto sul testo ufficiale il giorno dell'adozione del regolamento eIDAS (23 luglio 2014, da manuale).",
+    "Il cifrario di Cesare non ha un evento: l'epoca d'uso è solo «si ritiene». Le regole sulla vita dei certificati (CRL e CSL) sono quelle della dispensa; il riferimento tecnico oggi sono le Linee guida AgID, non riletto."
+  ],
+  "lezioni": [
+    {
+      "id": "u04-l1",
+      "titolo": "Sicurezza dei dati, cifratura e certificati digitali",
+      "pagine": [
+        10,
+        11
+      ],
+      "minuti": 40,
+      "sintesi": "### Il documento elettronico e la sicurezza\n\nUn documento non esiste più soltanto su carta: può nascere e circolare in forma elettronica, e il diritto ha riconosciuto a questa forma immateriale piena rilevanza giuridica. Sono validi gli atti, i dati e i documenti che le pubbliche amministrazioni e i privati formano con strumenti informatici o telematici, e sono validi anche il loro archivio e la loro trasmissione. Un [[documento-informatico|documento informatico]] sottoscritto con [[firma-digitale|firma digitale]] vale quanto uno cartaceo firmato a mano. Ma perché la fiducia sia giustificata servono tecniche che garantiscano chi ha scritto il documento, che nessuno lo abbia cambiato e che solo chi deve possa leggerlo: è il campo della sicurezza informatica e della [[crittografia|crittografia]].\n\nCon il termine sicurezza si indica l'insieme delle misure che assicurano a ciascun utente i servizi che gli spettano. Le informazioni a cui ha diritto devono essere disponibili in ogni momento e, se il sistema si guasta, deve poter ripartire in tempi brevi.\n\n### I quattro obiettivi\n\nUn sistema sicuro persegue quattro [[obiettivi-della-sicurezza-informatica|obiettivi]], da ricordare con il significato esatto:\n\n| Obiettivo | Che cosa garantisce | Esempio |\n|---|---|---|\n| Confidenzialità | Solo chi deve può leggere l'informazione | Un messaggio cifrato |\n| Autenticazione | Gli utenti si identificano in modo sicuro | Dimostrare chi è il mittente |\n| Integrità | Il documento in rete non è alterato | Nessuna modifica durante il viaggio |\n| Non ripudio | Chi ha firmato non può negarlo | Un contratto firmato digitalmente |\n\n### Crittologia, algoritmo e chiave\n\nLa crittologia è la scienza che studia come mantenere segreti i messaggi per chi non ne è il destinatario. Si divide in [[crittografia|crittografia]], che cifra i messaggi, e crittoanalisi, che studia come decifrare quelli resi segreti. Ogni sistema crittografico si regge su due elementi: l'**algoritmo**, cioè il metodo che rende incomprensibile il testo a chi non possiede la chiave, e la **chiave**, il dato che permette di cifrare e decifrare. Un buon sistema ha un algoritmo pubblico, perché più è diffuso e controllato più è difficile che nasconda falle sfruttabili per violarlo (*crack*), e tutto il segreto affidato alla chiave, che varia da persona a persona e va custodita.\n\nIl più antico esempio è il [[cifrario-di-cesare|cifrario di Cesare]], che si ritiene usato da Giulio Cesare: ogni lettera è sostituita da quella che si trova tre posti più avanti nell'alfabeto. L'algoritmo è lo scorrimento (traslazione) dell'alfabeto; il numero di posti è la chiave, necessaria per tornare al testo in chiaro. Non vanno confusi: si può usare lo stesso algoritmo con chiavi diverse, per esempio cinque posti invece di tre.\n\n### Crittografia simmetrica e asimmetrica\n\nLa [[crittografia-simmetrica|crittografia simmetrica]], o a chiave privata, usa una sola chiave per cifrare e decifrare, perciò mittente e destinatario devono conoscerla entrambi; il cifrario di Cesare ne è un esempio. Ha tre svantaggi: la velocità dei processori permette di provare tutte le chiavi possibili finché si trova quella giusta; la chiave va trasmessa e, poiché ogni canale è ritenuto insicuro, la sua distribuzione è la principale causa di violazione; se la chiave si perde o finisce in mani non autorizzate bisogna crearne un'altra, distribuirla e cifrare daccapo ogni messaggio.\n\nLa [[crittografia-asimmetrica|crittografia asimmetrica]], o a chiave pubblica, usa invece due chiavi, una per cifrare e una per decifrare. Una si diffonde ed è la chiave pubblica; l'altra resta segreta ed è la chiave privata. Ogni utente ha la propria coppia, e le chiavi pubbliche sono raccolte in archivi consultabili da tutti. Se il mittente cifra con la chiave pubblica del destinatario, solo costui può leggere con la sua chiave privata: è garantita la **riservatezza**, ma non l'identità del mittente, perché la chiave pubblica la conoscono tutti. Se invece il mittente cifra con la propria chiave privata, chiunque con la sua chiave pubblica può decifrare e quindi sa che solo lui può aver scritto: è garantita l'**autenticazione**, ma non la riservatezza.\n\n| | Per la riservatezza | Per l'autenticazione |\n|---|---|---|\n| Chi cifra | Il mittente | Il mittente |\n| Con quale chiave | Pubblica del destinatario | Privata del mittente |\n| Chi decifra | Il destinatario | Chiunque |\n| Con quale chiave | Privata del destinatario | Pubblica del mittente |\n\nPer avere entrambe si fanno entrambe le operazioni: x cifra con la propria chiave privata e poi con la chiave pubblica di y; y fa il percorso inverso. Così si ottengono anche integrità e non ripudio, ma con documenti lunghi il procedimento diventa lento.\n\n### La cifratura ibrida\n\nI sistemi asimmetrici sono sicuri, perché violare le chiavi richiederebbe anni di calcolo, ma cifrare è lento; quelli simmetrici sono rapidi ma le chiavi si violano facilmente, soprattutto mentre si distribuiscono. La [[cifratura-ibrida|cifratura ibrida]] unisce i vantaggi: si genera una chiave simmetrica casuale, con essa si cifra il documento, poi si cifra la chiave simmetrica con la chiave pubblica del destinatario. Il destinatario riceve un pacchetto con il messaggio cifrato e la chiave simmetrica cifrata: apre la seconda con la propria chiave privata e con la chiave così ottenuta apre il primo.\n\n### I certificati digitali e le autorità\n\nIl [[certificato-digitale|certificato digitale]] è un documento elettronico che associa una chiave pubblica a una persona fisica o giuridica. Equivale a una carta d'identità: contiene la chiave pubblica del titolare, i suoi dati anagrafici, il periodo di validità, il nome dell'autorità emittente e la firma digitale di quest'ultima. Serve a garantire l'identità e a cifrare e sottoscrivere comunicazioni. Si ottiene da un'[[autorita-di-certificazione|autorità di certificazione]], che controlla l'identità del richiedente e poi lo rilascia, e che fa da garante terzo del legame tra la persona e la sua chiave.\n\nLe autorità pubblicano periodicamente due elenchi di certificati non più validi, che andrebbero sempre consultati per verificarne uno ([[revoca-e-sospensione-dei-certificati|revoca e sospensione]]): la **[[revoca-e-sospensione-dei-certificati|CRL]]** elenca i certificati revocati per vari motivi, come lo smarrimento o la compromissione della chiave; la **[[revoca-e-sospensione-dei-certificati|CSL]]** quelli sospesi per un certo tempo, che al termine possono essere riattivati o revocati.",
+      "puntiChiave": [
+        "La sicurezza informatica ha quattro obiettivi: confidenzialità, autenticazione, integrità dei dati e non ripudio.",
+        "La crittologia comprende la crittografia (cifrare) e la crittoanalisi (decifrare); ogni sistema ha un algoritmo, di norma pubblico, e una chiave, che resta segreta.",
+        "Nel cifrario di Cesare l'algoritmo è la traslazione dell'alfabeto e la chiave è il numero dei posti.",
+        "La crittografia simmetrica usa una sola chiave per cifrare e decifrare; il suo punto debole è la distribuzione della chiave.",
+        "La crittografia asimmetrica usa una coppia di chiavi: per la riservatezza si cifra con la chiave pubblica del destinatario, per l'autenticazione con la chiave privata del mittente.",
+        "La cifratura ibrida cifra il documento con una chiave simmetrica casuale e cifra questa con la chiave pubblica del destinatario.",
+        "Il certificato digitale lega una chiave pubblica a una persona e contiene dati anagrafici, validità, autorità emittente e sua firma.",
+        "Le autorità pubblicano la CRL (certificati revocati) e la CSL (certificati sospesi, riattivabili)."
+      ],
+      "memoria": [
+        {
+          "voce": "Quattro obiettivi",
+          "dettaglio": "confidenzialità, autenticazione, integrità, non ripudio"
+        },
+        {
+          "voce": "Cifrario di Cesare",
+          "dettaglio": "algoritmo = traslazione, chiave = numero di posti (tre nell'esempio)"
+        },
+        {
+          "voce": "Riservatezza",
+          "dettaglio": "cifro con la chiave pubblica del destinatario"
+        },
+        {
+          "voce": "Autenticazione",
+          "dettaglio": "cifro con la chiave privata del mittente"
+        },
+        {
+          "voce": "Cifratura ibrida",
+          "dettaglio": "chiave simmetrica casuale cifrata con la chiave pubblica del destinatario"
+        },
+        {
+          "voce": "Certificato digitale",
+          "dettaglio": "chiave pubblica, dati anagrafici, validità, autorità e sua firma"
+        },
+        {
+          "voce": "CRL e CSL",
+          "dettaglio": "revocati e sospesi"
+        }
+      ],
+      "concetti": [
+        "obiettivi-della-sicurezza-informatica",
+        "crittografia",
+        "cifrario-di-cesare",
+        "crittografia-simmetrica",
+        "crittografia-asimmetrica",
+        "cifratura-ibrida",
+        "certificato-digitale",
+        "autorita-di-certificazione",
+        "revoca-e-sospensione-dei-certificati"
+      ]
+    },
+    {
+      "id": "u04-l2",
+      "titolo": "Hash, firma digitale e valore del documento informatico",
+      "pagine": [
+        12,
+        13
+      ],
+      "minuti": 40,
+      "sintesi": "### La firma digitale: a che cosa serve\n\nLa [[firma-digitale|firma digitale]] permette di verificare con certezza l'identità del mittente e l'integrità di ciò che si riceve. Estende ai documenti elettronici le prerogative legali già riconosciute agli atti della pubblica amministrazione: un documento firmato digitalmente può anche essere pubblico, ma rispetto a un qualsiasi altro documento elettronico ha in più la garanzia di integrità, l'autenticazione dell'autore e quindi il non ripudio. Non cifra il documento per renderlo segreto: la riservatezza è un altro problema, che si risolve cifrando con la chiave pubblica del destinatario.\n\n### L'hash o impronta del documento\n\nCifrare con la chiave privata un documento intero sarebbe lento. Per questo si cifra non il documento, ma una stringa di lettere e numeri che ne deriva, la [[funzione-di-hash|funzione di hash]] o [[funzione-di-hash|impronta]] (*fingerprint*). L'[[funzione-di-hash|hash]] ha tre qualità: è **coerente** (lo stesso messaggio produce sempre la stessa [[funzione-di-hash|impronta]]), sembra **casuale** (non lascia indovinare il contenuto) ed è **non invertibile** (dall'[[funzione-di-hash|impronta]] non si risale al messaggio). Poiché è univoco, anche una modifica minima, come uno spazio in più tra due parole, ne cambia il valore: perciò l'[[funzione-di-hash|hash]] garantisce che il documento non sia stato alterato nel viaggio. Il mittente genera l'[[funzione-di-hash|impronta]] e la manda con il documento e con l'indicazione dell'algoritmo usato; il destinatario ne calcola una propria e la confronta con quella ricevuta.\n\n### Il procedimento di firma e di verifica\n\nLa firma digitale in senso stretto è l'**[[funzione-di-hash|hash]] cifrato con la chiave privata del mittente**. Si procede così: dal documento in chiaro si ricava l'hash; lo si cifra con la chiave privata del mittente e si ottiene la firma; si invia un pacchetto con il documento in chiaro, la firma e il [[certificato-digitale|certificato digitale]] del mittente. Il destinatario apre il certificato e controlla l'autorità emittente e il titolare, ne estrae la chiave pubblica, con essa decifra la firma e ottiene l'hash inviato, poi calcola l'hash del documento ricevuto e lo confronta con il primo. Se coincidono, il documento è integro (l'hash non è cambiato) e proviene dal titolare della chiave privata (solo lui poteva cifrare quella firma).\n\n| Passaggio | Chi lo compie | Strumento |\n|---|---|---|\n| Calcolo dell'impronta | Mittente | Funzione di hash |\n| Cifratura dell'impronta | Mittente | Chiave privata |\n| Verifica del certificato | Destinatario | [[autorita-di-certificazione|Autorità di certificazione]] |\n| Decifrazione della firma | Destinatario | Chiave pubblica del mittente |\n| Confronto delle impronte | Destinatario | Nuovo calcolo dell'hash |\n\n### Documento informatico e firme elettroniche oggi\n\nOggi la materia fa capo al d.lgs. n. 82/2005, il [[codice-dell-amministrazione-digitale|Codice dell'amministrazione digitale]] (CAD), da leggere con il [[regolamento-eidas|regolamento eIDAS]], reg. (UE) n. 910/2014, applicabile dal 1° luglio 2016, che regola in tutta l'Unione l'identificazione elettronica e i servizi fiduciari (firme, sigilli, marche temporali, recapito certificato, autenticazione dei siti). Le [[firme-elettroniche|firme elettroniche]] sono di tre specie, a forza crescente:\n\n| Firma | Caratteristiche | Effetto |\n|---|---|---|\n| Semplice | Qualsiasi dato elettronico associato al documento per firmarlo | Liberamente valutata dal giudice |\n| Avanzata | Legata solo al firmatario, lo identifica, creata con dati sotto il suo esclusivo controllo, rivela ogni modifica | Efficacia della [[scrittura-privata|scrittura privata]] |\n| Qualificata | Avanzata, con dispositivo qualificato e certificato qualificato di un prestatore qualificato | Equivale alla firma autografa in tutta l'Unione |\n\nLa firma digitale del CAD è una particolare firma qualificata fondata sulle chiavi asimmetriche.\n\nPer capire perché il sistema regge basta un esempio: se qualcuno modifica una sola virgola del documento dopo la firma, l'hash che il destinatario ricalcola non coincide più con quello contenuto nella firma e la verifica fallisce; se qualcuno prova a cambiare anche l'hash allegato, non può rifirmarlo perché non possiede la chiave privata. Il destinatario non deve mai fidarsi dell'impronta che trova nel pacchetto, ma ricalcolarla: è il confronto tra due impronte, una ricavata dalla firma e una calcolata da sé, a dare la prova.\n\n### Il valore probatorio\n\nIl valore del documento dipende dalla firma (art. 20 d.lgs. n. 82/2005). Con firma digitale, altra firma qualificata o firma avanzata, oppure se è formato dopo l'identificazione informatica dell'autore con un procedimento fissato dall'[[agenzia-per-l-italia-digitale|AgID]] che ne garantisca sicurezza, integrità e immodificabilità, il documento rispetta la forma scritta e ha l'efficacia della [[scrittura-privata|scrittura privata]] (art. 2702 c.c.). Negli altri casi decide liberamente il giudice, tenendo conto di quelle caratteristiche. Il valore probatorio non è quindi automatico per ogni file con una firma: dipende dal tipo di firma, e una firma semplice, come un nome scritto in fondo a un messaggio, può essere considerata dal giudice come prova, ma senza l'efficacia piena dell'art. 2702 c.c. L'uso di un dispositivo di firma qualificata o digitale si presume riconducibile al titolare, salvo prova contraria (art. 20, comma 1-ter, d.lgs. n. 82/2005).\n\n### AgID e portafoglio europeo\n\nLe regole tecniche sono nelle Linee guida dell'[[agenzia-per-l-italia-digitale|Agenzia per l'Italia digitale]] ([[agenzia-per-l-italia-digitale|AgID]]), nata nel 2012 con il d.l. n. 83/2012 al posto di DigitPA, a sua volta erede del CNIPA. L'[[agenzia-per-l-italia-digitale|AgID]] tiene l'elenco dei prestatori di servizi fiduciari qualificati e li vigila: sono le attuali [[autorita-di-certificazione|autorità di certificazione]].\n\nIl reg. (UE) 2024/1183 ([[regolamento-eidas|eIDAS]] 2), dell'11 aprile 2024, ha introdotto il [[portafoglio-europeo-di-identita-digitale|portafoglio europeo di identità digitale]]: un'applicazione dove si conservano l'identità e attestati come patente e titoli di studio, decidendo quali dati mostrare. Ogni Stato deve offrirne uno entro la fine del 2026 e firmare con esso in modo qualificato, per usi non professionali, è gratuito. In Italia è IT-Wallet (art. 64-quater d.lgs. n. 82/2005), accessibile dall'app IO.",
+      "puntiChiave": [
+        "La firma digitale non cifra il documento: cifra con la chiave privata del mittente l'hash del documento.",
+        "L'hash è coerente, apparentemente casuale e non invertibile; una modifica minima cambia l'impronta.",
+        "Il destinatario decifra la firma con la chiave pubblica del mittente e confronta l'hash ricevuto con quello calcolato da sé.",
+        "La firma digitale garantisce integrità dei dati e identità del mittente; non garantisce la riservatezza.",
+        "Le firme elettroniche sono semplice, avanzata e qualificata; la firma digitale è una firma qualificata.",
+        "Con firma digitale, qualificata o avanzata il documento informatico ha l'efficacia della scrittura privata (art. 2702 c.c.); negli altri casi decide il giudice.",
+        "L'AgID emana le Linee guida e vigila sui prestatori di servizi fiduciari qualificati.",
+        "Il portafoglio europeo di identità digitale deve essere offerto da ogni Stato entro la fine del 2026; in Italia è IT-Wallet."
+      ],
+      "memoria": [
+        {
+          "voce": "Firma digitale",
+          "dettaglio": "hash cifrato con la chiave privata del mittente"
+        },
+        {
+          "voce": "Proprietà dell'hash",
+          "dettaglio": "coerenza, apparente casualità, non invertibilità"
+        },
+        {
+          "voce": "art. 20 d.lgs. n. 82/2005",
+          "dettaglio": "valore probatorio del documento informatico"
+        },
+        {
+          "voce": "art. 2702 c.c.",
+          "dettaglio": "efficacia della scrittura privata"
+        },
+        {
+          "voce": "Reg. (UE) n. 910/2014",
+          "dettaglio": "eIDAS, applicabile dal 1 luglio 2016"
+        },
+        {
+          "voce": "Reg. (UE) 2024/1183",
+          "dettaglio": "portafoglio europeo, in vigore dal 20 maggio 2024"
+        },
+        {
+          "voce": "art. 64-quater d.lgs. n. 82/2005",
+          "dettaglio": "IT-Wallet"
+        }
+      ],
+      "concetti": [
+        "funzione-di-hash",
+        "firma-digitale",
+        "documento-informatico",
+        "firme-elettroniche",
+        "regolamento-eidas",
+        "codice-dell-amministrazione-digitale",
+        "agenzia-per-l-italia-digitale",
+        "portafoglio-europeo-di-identita-digitale",
+        "scrittura-privata"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "obiettivi-della-sicurezza-informatica",
+      "nome": "Obiettivi della sicurezza informatica",
+      "tipo": "concetto",
+      "alias": [
+        "obiettivi della sicurezza",
+        "confidenzialità",
+        "non ripudio"
+      ],
+      "breve": "I quattro scopi di un sistema sicuro: riservatezza, identificazione, integrità dei dati e non ripudio.",
+      "definizione": "Insieme dei quattro risultati che un sistema di sicurezza informatica deve garantire a ogni utente. La **confidenzialità** assicura la riservatezza delle informazioni mediante tecniche crittografiche; l'**autenticazione** permette agli utenti di identificarsi in modo sicuro; l'**integrità dei dati** garantisce che un documento non sia alterato mentre transita in rete; il **non ripudio** impedisce a chi ha firmato di negarlo poi. Alla sicurezza appartiene anche la disponibilità: le informazioni devono essere accessibili in ogni momento e il sistema deve ripartire presto dopo un guasto. Gli strumenti che li realizzano sono la crittografia, i certificati, l'hash e la firma digitale.",
+      "pagine": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "crittografia",
+      "nome": "Crittografia",
+      "tipo": "concetto",
+      "alias": [
+        "crittologia",
+        "crittoanalisi",
+        "cifratura"
+      ],
+      "breve": "Parte della crittologia che cifra i messaggi perché restino segreti per chi non è il destinatario.",
+      "definizione": "Settore della crittologia, la scienza che studia come tenere segreti i messaggi a chi non ne è destinatario, dedicato alla **cifratura**; l'altro settore, la crittoanalisi, studia invece come decifrare i messaggi cifrati. Ogni sistema crittografico si regge su due componenti: l'**algoritmo**, il metodo che rende il testo incomprensibile a chi non ha la chiave, e la **chiave**, il dato che permette di cifrare e di decifrare. L'algoritmo è di norma pubblico, perché la diffusione ne favorisce il controllo e riduce le falle sfruttabili per violarlo; la segretezza è affidata alla chiave, che cambia da soggetto a soggetto. I sistemi si dividono in simmetrici e asimmetrici.",
+      "pagine": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "cifrario-di-cesare",
+      "nome": "Cifrario di Cesare",
+      "tipo": "concetto",
+      "alias": [
+        "cifratura di Cesare"
+      ],
+      "breve": "Antico sistema di cifratura che sostituisce ogni lettera con quella tre posti più avanti nell'alfabeto.",
+      "definizione": "Uno dei sistemi di cifratura più antichi, che si ritiene sia stato usato da Giulio Cesare. Per cifrare, ogni lettera del testo in chiaro è sostituita da quella che si trova tre posti più avanti nell'alfabeto. L'**algoritmo** è dunque la traslazione (lo scorrimento) dell'alfabeto in avanti, mentre il **numero dei posti** è la **chiave**: va conosciuta per decifrare e risalire al testo in chiaro. Poiché la stessa chiave serve a cifrare e a decifrare, è un esempio di crittografia simmetrica. È molto semplice e oggi facile da violare, ma si studia perché mostra bene la distinzione fra algoritmo e chiave, due cose che non vanno confuse.",
+      "pagine": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "crittografia-simmetrica",
+      "nome": "Crittografia simmetrica",
+      "tipo": "concetto",
+      "alias": [
+        "chiave privata",
+        "cifratura simmetrica"
+      ],
+      "breve": "Sistema di cifratura che usa una sola chiave, la stessa per cifrare e per decifrare.",
+      "definizione": "Sistema di cifratura detto anche a chiave privata, nel quale una sola chiave serve sia a cifrare sia a decifrare il messaggio: deve quindi essere nota al mittente e al destinatario. È molto rapido ed efficiente, e il cifrario di Cesare ne è un esempio. Ha tre svantaggi: la crescente velocità dei processori permette di provare tutte le chiavi finché si trova quella giusta; la **trasmissione della chiave** è la principale causa di violazione, perché ogni canale è considerato insicuro; se la chiave si perde o passa a soggetti non autorizzati occorre generarne una nuova, ridistribuirla e cifrare di nuovo tutti i messaggi. Si contrappone alla crittografia asimmetrica.",
+      "pagine": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "crittografia-asimmetrica",
+      "nome": "Crittografia asimmetrica",
+      "tipo": "concetto",
+      "alias": [
+        "chiave pubblica",
+        "cifratura asimmetrica"
+      ],
+      "breve": "Sistema di cifratura con una coppia di chiavi, una pubblica e una privata, che garantisce riservatezza e autenticazione.",
+      "definizione": "Sistema di cifratura detto anche a chiave pubblica, fondato su una coppia di chiavi diverse: con una si cifra, con l'altra si decifra. A ogni utente spetta una **chiave pubblica**, raccolta in archivi consultabili da tutti, e una **chiave privata**, tenuta segreta. Se il mittente cifra con la chiave pubblica del destinatario si ottiene la **riservatezza**, perché solo il destinatario può decifrare con la propria chiave privata; se cifra con la propria chiave privata si ottiene l'**autenticazione**, perché chiunque può decifrare con la sua chiave pubblica e sa che solo lui può aver cifrato. È sicura ma lenta con documenti lunghi, perciò si usa insieme alla simmetrica.",
+      "pagine": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "cifratura-ibrida",
+      "nome": "Cifratura ibrida",
+      "tipo": "concetto",
+      "alias": [
+        "sistema ibrido"
+      ],
+      "breve": "Cifratura che usa una chiave simmetrica casuale per il documento e la cifra con la chiave pubblica del destinatario.",
+      "definizione": "Sistema che combina crittografia simmetrica e asimmetrica per unire velocità e sicurezza. Il mittente genera una **chiave simmetrica casuale**, con la quale cifra il documento (operazione rapida anche per testi lunghi), e poi cifra la chiave simmetrica con la **chiave pubblica del destinatario**. Il destinatario riceve un pacchetto con due parti, il messaggio cifrato in modo simmetrico e la chiave simmetrica cifrata: con la propria chiave privata ricava la chiave simmetrica e con questa decifra il messaggio. Si ricorre ai sistemi ibridi perché la sola cifratura asimmetrica è molto lenta con documenti lunghi e la sola simmetrica espone la chiave durante la distribuzione.",
+      "pagine": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "certificato-digitale",
+      "nome": "Certificato digitale",
+      "tipo": "istituto",
+      "alias": [
+        "certificato di chiave pubblica",
+        "certificati digitali"
+      ],
+      "breve": "Documento elettronico che associa una chiave pubblica a una persona e ne garantisce l'identità.",
+      "definizione": "Documento elettronico che associa una chiave pubblica a una persona fisica o giuridica e ne garantisce l'identità, come una carta d'identità: contiene i dati anagrafici del titolare, il periodo di validità del certificato, l'identificativo dell'autorità emittente e la sua firma digitale, oltre alla chiave pubblica del titolare. Si ottiene facendone richiesta a un'autorità di certificazione, che lo rilascia dopo aver verificato l'identità del richiedente, e viene inviato per posta elettronica. È usato per cifrare e sottoscrivere comunicazioni digitali e accompagna il documento firmato, perché il destinatario possa controllare chi è il firmatario e ricavarne la chiave pubblica.",
+      "pagine": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "autorita-di-certificazione",
+      "nome": "Autorità di certificazione",
+      "tipo": "organo",
+      "alias": [
+        "certification authority",
+        "prestatore di servizi fiduciari qualificato"
+      ],
+      "breve": "Soggetto che verifica l'identità del richiedente e rilascia i certificati digitali; oggi prestatore di servizi fiduciari.",
+      "definizione": "Soggetto che, dopo aver controllato l'identità di chi lo chiede, rilascia i certificati digitali e li firma, facendo da garante terzo del legame tra una persona e la sua chiave pubblica. Pubblica inoltre periodicamente gli elenchi dei certificati non più validi, revocati o sospesi. Con il regolamento eIDAS e il Codice dell'amministrazione digitale la figura è oggi quella del **prestatore di servizi fiduciari qualificato**, iscritto in un elenco tenuto dall'AgID e da questa vigilato: non basta dunque dichiararsi autorità, serve la qualifica. Il destinatario di un documento firmato controlla sempre l'autorità emittente del certificato prima di fidarsi della firma.",
+      "pagine": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "revoca-e-sospensione-dei-certificati",
+      "nome": "Revoca e sospensione dei certificati (CRL e CSL)",
+      "tipo": "istituto",
+      "alias": [
+        "CRL",
+        "CSL",
+        "certificati revocati",
+        "certificati sospesi"
+      ],
+      "breve": "Elenchi pubblicati dalle autorità: la CRL dei certificati revocati, la CSL di quelli sospesi.",
+      "definizione": "Le autorità di certificazione pubblicano periodicamente due elenchi di certificati che hanno perso validità, da consultare ogni volta che si verifica un certificato. La **CRL** elenca i certificati **revocati** per vari motivi, come lo smarrimento o la compromissione della chiave: la revoca è definitiva. La **CSL** elenca i certificati **sospesi** per un periodo di tempo: al termine della sospensione il certificato può essere riattivato oppure revocato. Senza questi elenchi un certificato smarrito o rubato continuerebbe ad apparire valido, e chi non li consulta rischia di fidarsi di una firma fatta con una chiave ormai compromessa.",
+      "pagine": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "funzione-di-hash",
+      "nome": "Funzione di hash (impronta)",
+      "tipo": "concetto",
+      "alias": [
+        "hash",
+        "impronta",
+        "fingerprint"
+      ],
+      "breve": "Funzione che ricava dal documento una stringa di lettere e numeri, la sua impronta, coerente, univoca e non invertibile.",
+      "definizione": "Funzione che ricava da un documento una stringa di lettere e numeri, detta **hash** o impronta (*fingerprint*), che lo rappresenta. Ha tre qualità: la **coerenza** (a messaggio uguale corrisponde la stessa impronta), l'**apparente casualità** (non lascia indovinare il contenuto) e la **non invertibilità** (dall'impronta non si risale al messaggio). Essendo univoca, anche una modifica minima del documento, come uno spazio in più, ne cambia il valore: perciò garantisce l'integrità dei dati. Il destinatario ricalcola l'hash e lo confronta con quello ricevuto. Non cifra il documento: è l'impronta, non il documento, a essere cifrata con la chiave privata per formare la firma digitale.",
+      "pagine": [
+        12,
+        12
+      ]
+    },
+    {
+      "id": "firma-digitale",
+      "nome": "Firma digitale",
+      "tipo": "istituto",
+      "alias": [
+        "firma elettronica qualificata digitale"
+      ],
+      "breve": "Particolare firma elettronica qualificata fondata sulle chiavi asimmetriche: hash del documento cifrato con la chiave privata.",
+      "definizione": "Tipo di firma elettronica qualificata fondata su chiavi crittografiche asimmetriche, che equivale alla firma autografa. Si ottiene calcolando l'**hash** del documento e cifrandolo con la **chiave privata** del mittente; al documento si uniscono la firma e il **certificato digitale**. Il destinatario verifica il certificato, decifra la firma con la chiave pubblica, e confronta l'hash ottenuto con quello che calcola sul documento ricevuto. Garantisce **integrità** dei dati e **identità** del mittente e quindi il non ripudio, ma non la riservatezza, che richiede una cifratura con la chiave pubblica del destinatario. Un documento firmato digitalmente ha la forma scritta e l'efficacia dell'art. 2702 c.c. (art. 20 d.lgs. n. 82/2005).",
+      "pagine": [
+        10,
+        12
+      ]
+    },
+    {
+      "id": "documento-informatico",
+      "nome": "Documento informatico",
+      "tipo": "istituto",
+      "alias": [
+        "documento elettronico",
+        "documento digitale"
+      ],
+      "breve": "Documento in forma elettronica, il cui valore probatorio dipende dalla firma (art. 20 d.lgs. n. 82/2005).",
+      "definizione": "Rappresentazione in forma elettronica di atti, fatti o dati giuridicamente rilevanti, che il diritto riconosce accanto al documento cartaceo. È disciplinato dal Codice dell'amministrazione digitale (d.lgs. n. 82/2005): l'art. 20 d.lgs. n. 82/2005 stabilisce che soddisfa il requisito della forma scritta e ha l'efficacia della scrittura privata (art. 2702 c.c.) se reca una firma digitale, un'altra firma qualificata o una firma avanzata, oppure è formato con un procedimento fissato dall'AgID dopo l'identificazione informatica dell'autore. Negli altri casi l'idoneità alla forma scritta e il valore probatorio sono liberamente valutati dal giudice, secondo sicurezza, integrità e immodificabilità.",
+      "pagine": [
+        12,
+        13
+      ]
+    },
+    {
+      "id": "firme-elettroniche",
+      "nome": "Firme elettroniche (semplice, avanzata, qualificata)",
+      "tipo": "istituto",
+      "alias": [
+        "firma elettronica semplice",
+        "firma elettronica avanzata",
+        "firma elettronica qualificata"
+      ],
+      "breve": "I tre livelli di firma del regolamento eIDAS: semplice, avanzata e qualificata, a efficacia crescente.",
+      "definizione": "Le firme elettroniche del regolamento eIDAS sono di tre livelli. La **semplice** è qualunque insieme di dati elettronici associato ad altri dati e usato dal firmatario per firmare. L'**avanzata** è connessa unicamente al firmatario, lo identifica, è creata con dati che egli controlla in modo esclusivo ed è collegata al documento così che ogni modifica successiva si riconosca. La **qualificata** è una firma avanzata creata con un dispositivo qualificato e basata su un certificato qualificato rilasciato da un prestatore di servizi fiduciari qualificato: ha in tutti gli Stati membri effetti equivalenti alla firma autografa. La firma digitale è una firma qualificata.",
+      "pagine": [
+        13,
+        13
+      ]
+    },
+    {
+      "id": "regolamento-eidas",
+      "nome": "Regolamento eIDAS (reg. (UE) n. 910/2014)",
+      "tipo": "norma",
+      "alias": [
+        "eIDAS",
+        "reg. (UE) n. 910/2014"
+      ],
+      "breve": "Regolamento europeo del 2014 su identificazione elettronica e servizi fiduciari, modificato nel 2024.",
+      "definizione": "Regolamento dell'Unione europea n. 910/2014, direttamente applicabile dal 1° luglio 2016, che disciplina in tutti gli Stati membri l'identificazione elettronica e i **servizi fiduciari**: firme elettroniche, sigilli elettronici, validazione temporale elettronica, servizi di recapito certificato e autenticazione dei siti web. Distingue tre livelli di firma (semplice, avanzata, qualificata) e attribuisce alla qualificata gli stessi effetti della firma autografa in tutta l'Unione. In Italia si coordina con il Codice dell'amministrazione digitale. È stato modificato dal reg. (UE) 2024/1183 (eIDAS 2, in vigore dal 20 maggio 2024), che ha introdotto il portafoglio europeo di identità digitale.",
+      "pagine": [
+        13,
+        13
+      ]
+    },
+    {
+      "id": "codice-dell-amministrazione-digitale",
+      "nome": "Codice dell'amministrazione digitale (CAD)",
+      "tipo": "norma",
+      "alias": [
+        "CAD",
+        "d.lgs. n. 82/2005"
+      ],
+      "breve": "D.lgs. n. 82/2005, il codice che disciplina documento informatico, firme, domicilio e identità digitale.",
+      "definizione": "Codice contenuto nel d.lgs. 7 marzo 2005, n. 82, più volte modificato, in particolare dai d.lgs. n. 179/2016 e n. 217/2017 e dal d.l. n. 76/2020, che disciplina l'amministrazione digitale. Regola il **documento informatico** e le firme (art. 20 d.lgs. n. 82/2005), il domicilio digitale (art. 3-bis d.lgs. n. 82/2005), la posta elettronica certificata (art. 48 d.lgs. n. 82/2005), l'identità digitale con SPID e CIE (artt. 64 e 66 d.lgs. n. 82/2005) e l'IT-Wallet (art. 64-quater d.lgs. n. 82/2005). Si coordina con il regolamento eIDAS, direttamente applicabile, e rimanda alle Linee guida dell'AgID per le regole tecniche. È la fonte primaria italiana su cui si valuta l'efficacia probatoria dei documenti elettronici.",
+      "pagine": [
+        13,
+        13
+      ]
+    },
+    {
+      "id": "agenzia-per-l-italia-digitale",
+      "nome": "Agenzia per l'Italia digitale (AgID)",
+      "tipo": "organo",
+      "alias": [
+        "AgID"
+      ],
+      "breve": "Agenzia nata nel 2012 che emana le Linee guida tecniche e vigila sui prestatori di servizi fiduciari.",
+      "definizione": "Agenzia pubblica istituita dal d.l. n. 83/2012 al posto di DigitPA, a sua volta erede del CNIPA, competente sull'attuazione dell'agenda digitale italiana. Emana le **Linee guida** che contengono le regole tecniche del Codice dell'amministrazione digitale, tiene l'elenco dei prestatori di servizi fiduciari qualificati e li vigila (sono le attuali autorità di certificazione), accredita i gestori dello SPID e iscrive i gestori della posta elettronica certificata nell'elenco che prima era di DigitPA. È anche, con l'ACN, una delle due autorità nazionali per l'intelligenza artificiale (art. 20 l. n. 132/2025).",
+      "pagine": [
+        13,
+        13
+      ]
+    },
+    {
+      "id": "portafoglio-europeo-di-identita-digitale",
+      "nome": "Portafoglio europeo di identità digitale (IT-Wallet)",
+      "tipo": "istituto",
+      "alias": [
+        "EU Digital Identity Wallet",
+        "IT-Wallet",
+        "eIDAS 2"
+      ],
+      "breve": "Applicazione in cui si conservano identità e attestati elettronici, introdotta dal reg. (UE) 2024/1183.",
+      "definizione": "Applicazione, introdotta dal reg. (UE) 2024/1183 dell'11 aprile 2024 (eIDAS 2, in vigore dal 20 maggio 2024), nella quale il cittadino conserva la propria identità digitale e attestati elettronici di attributi, come patente, titoli di studio e certificati, e decide quali dati mostrare a chi li chiede. Ogni Stato membro deve offrirne almeno uno entro la fine del 2026, e creare con esso firme elettroniche qualificate per uso non professionale è gratuito. In Italia l'art. 64-quater d.lgs. n. 82/2005 ha istituito IT-Wallet, un portafoglio pubblico disponibile nell'app IO accanto a soluzioni private accreditate dall'AgID, dove si possono avere tessera sanitaria, patente e Carta europea della disabilità.",
+      "pagine": [
+        13,
+        13
+      ]
+    },
+    {
+      "id": "scrittura-privata",
+      "nome": "Scrittura privata",
+      "tipo": "istituto",
+      "alias": [
+        "scrittura privata sottoscritta"
+      ],
+      "breve": "Documento sottoscritto dai privati che fa prova, se la firma è riconosciuta, della provenienza delle dichiarazioni (art. 2702 c.c.).",
+      "definizione": "Documento formato e sottoscritto da privati, senza l'intervento di un pubblico ufficiale. Per l'art. 2702 c.c. fa piena prova, fino a querela di falso, della provenienza delle dichiarazioni da chi l'ha sottoscritta, se colui contro il quale è prodotta ne riconosce la sottoscrizione o se questa è legalmente considerata come riconosciuta. Nel diritto dell'informatica rileva perché il documento informatico con firma digitale, altra firma qualificata o firma avanzata ha l'efficacia della scrittura privata (art. 20 d.lgs. n. 82/2005), mentre negli altri casi il giudice lo valuta liberamente. Si distingue dall'atto pubblico, redatto da un pubblico ufficiale.",
+      "pagine": [
+        13,
+        13
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "cifrario-di-cesare",
+      "a": "crittografia-simmetrica",
+      "tipo": "esempio-di",
+      "etichetta": "è un esempio di"
+    },
+    {
+      "da": "cifrario-di-cesare",
+      "a": "crittografia",
+      "tipo": "esempio-di",
+      "etichetta": "è il più antico esempio di"
+    },
+    {
+      "da": "crittografia-simmetrica",
+      "a": "crittografia",
+      "tipo": "parte-di",
+      "etichetta": "è un sistema di"
+    },
+    {
+      "da": "crittografia-asimmetrica",
+      "a": "crittografia",
+      "tipo": "parte-di",
+      "etichetta": "è un sistema di"
+    },
+    {
+      "da": "crittografia-simmetrica",
+      "a": "crittografia-asimmetrica",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "crittografia-simmetrica",
+      "a": "cifratura-ibrida",
+      "tipo": "evolve-in",
+      "etichetta": "si completa nella"
+    },
+    {
+      "da": "crittografia-asimmetrica",
+      "a": "cifratura-ibrida",
+      "tipo": "evolve-in",
+      "etichetta": "si completa nella"
+    },
+    {
+      "da": "crittografia",
+      "a": "obiettivi-della-sicurezza-informatica",
+      "tipo": "causa",
+      "etichetta": "realizza gli"
+    },
+    {
+      "da": "crittografia-asimmetrica",
+      "a": "obiettivi-della-sicurezza-informatica",
+      "tipo": "causa",
+      "etichetta": "realizza due degli"
+    },
+    {
+      "da": "firma-digitale",
+      "a": "obiettivi-della-sicurezza-informatica",
+      "tipo": "causa",
+      "etichetta": "garantisce due degli"
+    },
+    {
+      "da": "certificato-digitale",
+      "a": "crittografia-asimmetrica",
+      "tipo": "collegato",
+      "etichetta": "attesta la chiave pubblica della"
+    },
+    {
+      "da": "certificato-digitale",
+      "a": "firma-digitale",
+      "tipo": "collegato",
+      "etichetta": "accompagna la"
+    },
+    {
+      "da": "autorita-di-certificazione",
+      "a": "certificato-digitale",
+      "tipo": "crea",
+      "etichetta": "emette il"
+    },
+    {
+      "da": "autorita-di-certificazione",
+      "a": "revoca-e-sospensione-dei-certificati",
+      "tipo": "crea",
+      "etichetta": "pubblica gli elenchi di"
+    },
+    {
+      "da": "revoca-e-sospensione-dei-certificati",
+      "a": "certificato-digitale",
+      "tipo": "supera",
+      "etichetta": "toglie validità al"
+    },
+    {
+      "da": "funzione-di-hash",
+      "a": "firma-digitale",
+      "tipo": "parte-di",
+      "etichetta": "è un passaggio della"
+    },
+    {
+      "da": "funzione-di-hash",
+      "a": "crittografia",
+      "tipo": "collegato",
+      "etichetta": "si affianca alla"
+    },
+    {
+      "da": "firma-digitale",
+      "a": "crittografia-asimmetrica",
+      "tipo": "collegato",
+      "etichetta": "si fonda sulla"
+    },
+    {
+      "da": "firma-digitale",
+      "a": "firme-elettroniche",
+      "tipo": "esempio-di",
+      "etichetta": "è un tipo di"
+    },
+    {
+      "da": "firma-digitale",
+      "a": "documento-informatico",
+      "tipo": "causa",
+      "etichetta": "dà valore legale al"
+    },
+    {
+      "da": "firme-elettroniche",
+      "a": "documento-informatico",
+      "tipo": "causa",
+      "etichetta": "determinano il valore del"
+    },
+    {
+      "da": "documento-informatico",
+      "a": "scrittura-privata",
+      "tipo": "causa",
+      "etichetta": "ottiene l'efficacia della"
+    },
+    {
+      "da": "regolamento-eidas",
+      "a": "firme-elettroniche",
+      "tipo": "crea",
+      "etichetta": "definisce le"
+    },
+    {
+      "da": "codice-dell-amministrazione-digitale",
+      "a": "documento-informatico",
+      "tipo": "crea",
+      "etichetta": "disciplina il"
+    },
+    {
+      "da": "codice-dell-amministrazione-digitale",
+      "a": "regolamento-eidas",
+      "tipo": "collegato",
+      "etichetta": "si coordina con il"
+    },
+    {
+      "da": "agenzia-per-l-italia-digitale",
+      "a": "autorita-di-certificazione",
+      "tipo": "influenza",
+      "etichetta": "vigila sulle"
+    },
+    {
+      "da": "agenzia-per-l-italia-digitale",
+      "a": "codice-dell-amministrazione-digitale",
+      "tipo": "interpreta",
+      "etichetta": "detta le regole tecniche del"
+    },
+    {
+      "da": "regolamento-eidas",
+      "a": "portafoglio-europeo-di-identita-digitale",
+      "tipo": "crea",
+      "etichetta": "istituisce il"
+    },
+    {
+      "da": "agenzia-per-l-italia-digitale",
+      "a": "portafoglio-europeo-di-identita-digitale",
+      "tipo": "influenza",
+      "etichetta": "accredita le soluzioni del"
+    },
+    {
+      "da": "portafoglio-europeo-di-identita-digitale",
+      "a": "firme-elettroniche",
+      "tipo": "collegato",
+      "etichetta": "permette di creare le"
+    },
+    {
+      "da": "certificato-digitale",
+      "a": "obiettivi-della-sicurezza-informatica",
+      "tipo": "causa",
+      "etichetta": "garantisce l'autenticazione degli"
+    },
+    {
+      "da": "funzione-di-hash",
+      "a": "obiettivi-della-sicurezza-informatica",
+      "tipo": "causa",
+      "etichetta": "garantisce l'integrità degli"
+    },
+    {
+      "da": "autorita-di-certificazione",
+      "a": "crittografia-asimmetrica",
+      "tipo": "influenza",
+      "etichetta": "attesta le chiavi della"
+    },
+    {
+      "da": "firma-digitale",
+      "a": "scrittura-privata",
+      "tipo": "causa",
+      "etichetta": "dà l'efficacia della"
+    },
+    {
+      "da": "cifratura-ibrida",
+      "a": "obiettivi-della-sicurezza-informatica",
+      "tipo": "causa",
+      "etichetta": "realizza uno degli"
+    },
+    {
+      "da": "cifrario-di-cesare",
+      "a": "crittografia-asimmetrica",
+      "tipo": "contrasta",
+      "etichetta": "usa una chiave, a differenza della"
+    },
+    {
+      "da": "regolamento-eidas",
+      "a": "autorita-di-certificazione",
+      "tipo": "influenza",
+      "etichetta": "ha trasformato le"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-codice-dell-amministrazione-digitale",
+      "anno": 2005,
+      "data": "7 marzo 2005",
+      "titolo": "Codice dell'amministrazione digitale",
+      "descrizione": "Il d.lgs. n. 82/2005 raccoglie le regole sull'amministrazione digitale e disciplina il documento informatico e le firme elettroniche. Da allora il documento con firma digitale ha efficacia di scrittura privata e la carta smette di essere l'unica forma scritta, con effetti su processo, impresa e rapporti con la pubblica amministrazione.",
+      "tipo": "codificazione",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "codice-dell-amministrazione-digitale",
+        "documento-informatico"
+      ]
+    },
+    {
+      "id": "ev-agenzia-per-l-italia-digitale",
+      "anno": 2012,
+      "data": "giugno 2012",
+      "titolo": "Istituzione dell'Agenzia per l'Italia digitale",
+      "descrizione": "Il d.l. n. 83/2012 crea l'AgID al posto di DigitPA, erede a sua volta del CNIPA. L'agenzia emana le Linee guida con le regole tecniche del digitale, tiene l'elenco dei prestatori di servizi fiduciari qualificati e li vigila: da allora è l'autorità tecnica di riferimento per firme, PEC e identità digitale.",
+      "tipo": "istituzione",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "agenzia-per-l-italia-digitale"
+      ]
+    },
+    {
+      "id": "ev-regolamento-eidas",
+      "anno": 2014,
+      "data": "23 luglio 2014",
+      "titolo": "Regolamento eIDAS",
+      "descrizione": "Il reg. (UE) n. 910/2014 stabilisce regole comuni in tutta l'Unione per l'identificazione elettronica e i servizi fiduciari. Distingue la firma elettronica semplice, avanzata e qualificata e dà alla qualificata gli stessi effetti della firma autografa in ogni Stato membro, superando la frammentazione delle discipline nazionali.",
+      "tipo": "legge",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "regolamento-eidas",
+        "firme-elettroniche"
+      ]
+    },
+    {
+      "id": "ev-applicabilita-del-regolamento-eidas",
+      "anno": 2016,
+      "data": "1 luglio 2016",
+      "titolo": "Applicabilità del regolamento eIDAS",
+      "descrizione": "Dal 1° luglio 2016 il regolamento eIDAS si applica direttamente negli Stati membri senza bisogno di recepimento. In Italia le regole del Codice dell'amministrazione digitale sulle firme sono coordinate con esso e la firma digitale è ricondotta alla categoria della firma qualificata del regolamento.",
+      "tipo": "legge",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "regolamento-eidas",
+        "firma-digitale"
+      ]
+    },
+    {
+      "id": "ev-portafoglio-europeo-di-identita-digitale",
+      "anno": 2024,
+      "data": "11 aprile 2024",
+      "titolo": "Regolamento eIDAS 2 e portafoglio europeo di identità",
+      "descrizione": "Il reg. (UE) 2024/1183, in vigore dal 20 maggio 2024, modifica il regolamento del 2014 e introduce il portafoglio europeo di identità digitale: ogni Stato membro deve offrirne uno entro la fine del 2026. In Italia nasce IT-Wallet, nell'app IO, per conservare patente e tessera sanitaria.",
+      "tipo": "legge",
+      "pagine": [
+        10,
+        13
+      ],
+      "concetti": [
+        "portafoglio-europeo-di-identita-digitale",
+        "regolamento-eidas"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u04-q001",
+      "lezione": "u04-l1",
+      "livello": "base",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "certificato-digitale"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cosa contiene un certificato digitale, il documento elettronico rilasciato da un'autorità di certificazione a una persona?",
+      "opzioni": [
+        "Dati anagrafici e chiave pubblica dell'utente",
+        "La chiave privata e la password dell'utente",
+        "L'elenco dei documenti firmati dall'utente nel tempo",
+        "Il codice di accesso alla casella di posta"
+      ],
+      "corretta": 0,
+      "spiegazione": "Il certificato associa a una persona la sua chiave pubblica e ne riporta i dati anagrafici, il periodo di validità, l'autorità emittente e la firma di questa. La chiave privata invece non deve mai uscire dal titolare e non compare nel certificato; i documenti firmati e le password non vi hanno alcuna parte."
+    },
+    {
+      "id": "u04-q002",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "crittografia-asimmetrica"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un utente riceve un documento cifrato per garantire la riservatezza nella cifratura asimmetrica: con quale chiave lo decifra?",
+      "opzioni": [
+        "Con la chiave pubblica del mittente",
+        "Con la chiave privata del destinatario",
+        "Con la chiave pubblica del destinatario",
+        "Con la chiave privata del mittente"
+      ],
+      "corretta": 1,
+      "spiegazione": "Per la riservatezza il mittente cifra con la chiave pubblica del destinatario, e solo la chiave privata del destinatario, che egli custodisce, può decifrare. La chiave pubblica del destinatario la conoscono tutti e cifra soltanto; le chiavi del mittente servono invece per l'autenticazione, non per la riservatezza."
+    },
+    {
+      "id": "u04-q003",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "crittografia-asimmetrica"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Per inviare un documento che dia garanzia della propria identità, cioè l'autenticazione, come si usa la cifratura asimmetrica?",
+      "opzioni": [
+        "Si cifra con la chiave pubblica del destinatario",
+        "Si cifra con la chiave simmetrica del destinatario",
+        "Si cifra con la chiave privata del mittente",
+        "Si cifra con la chiave pubblica del mittente"
+      ],
+      "corretta": 2,
+      "spiegazione": "Cifrando con la propria chiave privata, che solo il mittente possiede, il documento può essere letto da chiunque con la chiave pubblica del mittente e prova chi lo ha scritto. Cifrare con la chiave pubblica del destinatario dà riservatezza, non autenticazione; la chiave pubblica del mittente serve a decifrare, non a cifrare."
+    },
+    {
+      "id": "u04-q004",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "cifratura-ibrida"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Per cifrare un documento con la cifratura ibrida, che unisce la crittografia simmetrica e quella asimmetrica, che cosa si fa?",
+      "opzioni": [
+        "Documento cifrato con la chiave pubblica del mittente, chiave privata allegata in chiaro",
+        "Chiave pubblica casuale per il documento, poi cifrata con la privata",
+        "Documento cifrato con la chiave privata del destinatario, trasmessa insieme al messaggio",
+        "Documento con chiave simmetrica casuale, chiave cifrata con la pubblica del destinatario"
+      ],
+      "corretta": 3,
+      "spiegazione": "Nella cifratura ibrida il documento è cifrato con una chiave simmetrica casuale, veloce, e poi questa chiave è cifrata con la chiave pubblica del destinatario, sicura. Le altre opzioni sono errate: la chiave privata non si allega né si invia, e la chiave per il documento è simmetrica, non pubblica."
+    },
+    {
+      "id": "u04-q005",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "crittografia-asimmetrica"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Per inviare un documento riservato a una persona, in che modo si usa la cifratura asimmetrica?",
+      "opzioni": [
+        "Si cifra il documento con la chiave pubblica del destinatario",
+        "Si cifra il documento con la chiave privata del mittente",
+        "Si cifra il documento con la chiave privata del destinatario",
+        "Si cifra il documento con la chiave pubblica del mittente"
+      ],
+      "corretta": 0,
+      "spiegazione": "La riservatezza richiede che solo il destinatario possa leggere: perciò si cifra con la sua chiave pubblica, e lui decifra con la privata. Cifrare con la chiave privata del mittente darebbe invece autenticazione ma non riservatezza, perché chiunque conosce la chiave pubblica corrispondente; la chiave privata del destinatario non è nota al mittente."
+    },
+    {
+      "id": "u04-q006",
+      "lezione": "u04-l1",
+      "livello": "base",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "crittografia-asimmetrica"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cosa caratterizza un sistema di cifratura asimmetrico?",
+      "opzioni": [
+        "Utilizza una sola chiave, la stessa per cifrare e decifrare",
+        "Utilizza due chiavi, una per cifrare e l'altra per decifrare",
+        "Utilizza un algoritmo segreto e non richiede alcuna chiave",
+        "Utilizza soltanto la traslazione dell'alfabeto di tre posti"
+      ],
+      "corretta": 1,
+      "spiegazione": "Un sistema asimmetrico adopera due chiavi diverse, una pubblica e una privata: con l'una si cifra e con l'altra si decifra. Il sistema con una sola chiave per cifrare e decifrare è quello simmetrico; il segreto è affidato alle chiavi e non all'algoritmo, e la traslazione dell'alfabeto è l'algoritmo del cifrario di Cesare."
+    },
+    {
+      "id": "u04-q007",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "crittografia-asimmetrica"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quando si riceve un documento cifrato per garantire l'identità del mittente, con quale chiave si decifra?",
+      "opzioni": [
+        "Con la chiave privata del destinatario",
+        "Con la chiave pubblica del destinatario",
+        "Con la chiave privata del mittente",
+        "Con la chiave pubblica del mittente"
+      ],
+      "corretta": 3,
+      "spiegazione": "Se il mittente ha cifrato con la propria chiave privata per farsi riconoscere, il documento si decifra con la sua chiave pubblica, che è accessibile a tutti: se la decifrazione riesce, il documento proviene davvero da lui. Le chiavi del destinatario servirebbero se si cercasse la riservatezza, e la chiave privata del mittente non è mai a disposizione degli altri."
+    },
+    {
+      "id": "u04-q008",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "cifrario-di-cesare",
+        "crittografia"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel cifrario di Cesare, che cosa sono l'algoritmo e la chiave?",
+      "opzioni": [
+        "Algoritmo: traslazione dell'alfabeto; chiave: numero dei posti",
+        "Algoritmo: numero degli spostamenti; chiave: traslazione dell'alfabeto",
+        "Algoritmo e chiave coincidono con la traslazione stessa",
+        "Algoritmo: segreto dei mittenti; chiave: pubblica per tutti"
+      ],
+      "corretta": 0,
+      "spiegazione": "L'algoritmo è il metodo, cioè lo scorrimento in avanti dell'alfabeto; la chiave è il dato che serve a decifrare, cioè il numero di posti di cui si scorre. Scambiare i due ruoli è l'errore tipico: l'algoritmo può essere pubblico, la chiave deve restare segreta."
+    },
+    {
+      "id": "u04-q009",
+      "lezione": "u04-l1",
+      "livello": "base",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "obiettivi-della-sicurezza-informatica"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono i quattro obiettivi di un sistema di sicurezza informatica e che cosa garantisce ciascuno di essi?",
+      "risposta": "La confidenzialità assicura la riservatezza delle informazioni con tecniche crittografiche; l'autenticazione permette agli utenti di identificarsi in modo sicuro; l'integrità dei dati garantisce che un documento non sia alterato mentre transita in rete; il non ripudio impedisce a chi ha firmato di negare poi di averlo fatto. Il sistema deve inoltre tenere le informazioni sempre disponibili e ripartire presto dopo un guasto."
+    },
+    {
+      "id": "u04-q010",
+      "lezione": "u04-l1",
+      "livello": "base",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "crittografia"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra crittografia e crittoanalisi nello studio della crittologia, e su quali due componenti si regge ogni sistema crittografico?",
+      "risposta": "La crittologia studia come tenere segreti i messaggi; la crittografia si occupa di cifrarli, la crittoanalisi di decifrare quelli resi segreti. Ogni sistema crittografico si regge sull'algoritmo, il metodo che rende il testo incomprensibile a chi non ha la chiave, e sulla chiave, il dato che consente di cifrare e decifrare. L'algoritmo è di norma pubblico; il segreto sta nella chiave."
+    },
+    {
+      "id": "u04-q011",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "crittografia-simmetrica"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono i tre svantaggi della crittografia simmetrica, che usa un'unica chiave per cifrare e decifrare?",
+      "risposta": "Primo, la velocità dei processori permette di provare tutte le chiavi possibili finché si trova quella giusta. Secondo, la chiave deve essere trasmessa e ogni canale è ritenuto insicuro, quindi la distribuzione è la principale causa di violazione. Terzo, se la chiave si perde o passa a soggetti non autorizzati bisogna crearne un'altra, ridistribuirla e cifrare di nuovo tutti i messaggi."
+    },
+    {
+      "id": "u04-q012",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "autorita-di-certificazione",
+        "certificato-digitale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è un'autorità di certificazione e che cosa deve fare prima di rilasciare un certificato digitale a chi lo chiede?",
+      "risposta": "È il soggetto che garantisce il legame tra una persona e la sua chiave pubblica: prima di rilasciare il certificato svolge verifiche sull'identità del richiedente, poi lo emette firmandolo con la propria firma digitale e lo invia all'utente per posta elettronica. Oggi è un prestatore di servizi fiduciari qualificato, iscritto in un elenco tenuto dall'AgID e da questa vigilato."
+    },
+    {
+      "id": "u04-q013",
+      "lezione": "u04-l1",
+      "livello": "medio",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "revoca-e-sospensione-dei-certificati"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Un certificato digitale sospeso dall'autorità che lo ha emesso, a differenza di uno revocato, può essere riattivato al termine della sospensione oppure revocato in via definitiva.",
+      "vero": true,
+      "spiegazione": "La CSL elenca i certificati sospesi per un periodo di tempo, che al termine possono essere riattivati oppure revocati; la CRL elenca invece i certificati revocati per smarrimento o compromissione della chiave, e la revoca è definitiva. Chi verifica un certificato dovrebbe consultare entrambi gli elenchi."
+    },
+    {
+      "id": "u04-q014",
+      "lezione": "u04-l1",
+      "livello": "avanzato",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "crittografia-asimmetrica"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nella crittografia asimmetrica, se il mittente cifra il documento con la chiave pubblica del destinatario, il destinatario è anche certo dell'identità del mittente che lo ha inviato.",
+      "vero": false,
+      "spiegazione": "La chiave pubblica del destinatario è nota a tutti, quindi chiunque potrebbe cifrare un documento con essa: si ottiene la riservatezza, perché solo il destinatario può decifrare, ma non l'autenticazione del mittente. Per avere anche questa il mittente deve prima cifrare con la propria chiave privata."
+    },
+    {
+      "id": "u04-q015",
+      "lezione": "u04-l1",
+      "livello": "base",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "crittografia-simmetrica"
+      ],
+      "tipo": "completa",
+      "testo": "Nella crittografia {{simmetrica}}, detta anche a chiave privata, una sola chiave serve sia a cifrare sia a decifrare il messaggio e per questo deve essere conosciuta dal mittente e dal destinatario.",
+      "spiegazione": "La cifratura simmetrica usa la stessa chiave nelle due operazioni; il suo punto debole è la distribuzione di quella chiave, mentre la cifratura asimmetrica usa due chiavi diverse e risolve il problema."
+    },
+    {
+      "id": "u04-q016",
+      "lezione": "u04-l1",
+      "livello": "avanzato",
+      "pagine": [
+        10,
+        11
+      ],
+      "concetti": [
+        "crittografia-asimmetrica",
+        "cifratura-ibrida"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Spieghi come si usano le chiavi nella cifratura asimmetrica per ottenere riservatezza e autenticazione, e perché in pratica si ricorre alla cifratura ibrida.",
+      "traccia": "La cifratura asimmetrica usa una coppia di chiavi: una pubblica, conosciuta da tutti, e una privata, segreta.\n\nPer la **riservatezza** il mittente cifra con la chiave pubblica del destinatario, e solo questi può decifrare con la propria chiave privata. Per l'**autenticazione** il mittente cifra con la propria chiave privata, e chiunque con la sua chiave pubblica verifica che il documento viene da lui.\n\nPer avere entrambe si fanno le due operazioni una dopo l'altra: si cifra prima con la chiave privata del mittente e poi con la chiave pubblica del destinatario, e il destinatario fa il percorso inverso. Si ottengono anche integrità e non ripudio. Il **certificato digitale**, rilasciato da un'autorità, lega la chiave pubblica al suo titolare, così che chi cifra o verifica sappia a chi appartiene.\n\nIl limite è la lentezza con documenti lunghi. Per questo si usa la **cifratura ibrida**: il documento si cifra con una chiave simmetrica casuale, veloce, e la sola chiave simmetrica si cifra con la chiave pubblica del destinatario, unendo velocità e sicurezza.",
+      "punti": [
+        {
+          "testo": "Per la riservatezza si cifra con la chiave pubblica del destinatario",
+          "chiavi": [
+            "riservatezza",
+            "pubblica del destinatario"
+          ]
+        },
+        {
+          "testo": "Per l'autenticazione si cifra con la chiave privata del mittente",
+          "chiavi": [
+            "autenticazione",
+            "privata del mittente"
+          ]
+        },
+        {
+          "testo": "Per avere entrambe le garanzie si compongono le due cifrature in sequenza",
+          "chiavi": [
+            "entrambe",
+            "sequenza"
+          ]
+        },
+        {
+          "testo": "La cifratura asimmetrica è lenta con documenti lunghi",
+          "chiavi": [
+            "lent",
+            "lunghi"
+          ]
+        },
+        {
+          "testo": "La cifratura ibrida cifra il documento con una chiave simmetrica casuale e questa con la chiave pubblica del destinatario",
+          "chiavi": [
+            "ibrida",
+            "simmetrica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u04-q017",
+      "lezione": "u04-l2",
+      "livello": "base",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "funzione-di-hash"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è la funzione di hash usata nella firma digitale e quali tre qualità deve avere l'impronta che produce?",
+      "risposta": "È una funzione che ricava dal documento una stringa di lettere e numeri, detta hash o impronta, che lo rappresenta. L'impronta deve essere coerente, perché a messaggio uguale corrisponde la stessa impronta; apparentemente casuale, per non lasciare indovinare il contenuto; e non invertibile, perché dall'impronta è impossibile risalire al messaggio originale."
+    },
+    {
+      "id": "u04-q018",
+      "lezione": "u04-l2",
+      "livello": "base",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "firma-digitale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa garantisce la firma digitale di un documento e che cosa invece non garantisce da sola?",
+      "risposta": "Garantisce l'integrità dei dati e l'identità del mittente, e quindi anche il non ripudio. Non garantisce la riservatezza: il documento resta leggibile da chiunque, perché la firma non lo cifra. Per avere anche riservatezza il documento deve essere cifrato con la chiave pubblica del destinatario, oppure con una cifratura ibrida."
+    },
+    {
+      "id": "u04-q019",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "firma-digitale",
+        "funzione-di-hash"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si genera la firma digitale e che cosa si invia al destinatario perché possa verificarla?",
+      "risposta": "Dal documento in chiaro si ricava l'hash, e lo si cifra con la chiave privata del mittente: il risultato è la firma. Si invia un pacchetto con il documento in chiaro, la firma e il certificato digitale del mittente, perché il destinatario possa controllare l'autorità emittente, ricavare la chiave pubblica del mittente e verificare la firma confrontando due impronte."
+    },
+    {
+      "id": "u04-q020",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "firme-elettroniche"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono i tre livelli di firma elettronica del regolamento eIDAS e a quale livello appartiene la firma digitale?",
+      "risposta": "Sono la firma elettronica semplice, qualsiasi dato elettronico associato al documento per firmare; l'avanzata, legata solo al firmatario, che lo identifica e rivela ogni modifica; e la qualificata, avanzata con dispositivo e certificato qualificati, equivalente alla firma autografa in tutta l'Unione. La firma digitale del Codice dell'amministrazione digitale è una particolare firma qualificata."
+    },
+    {
+      "id": "u04-q021",
+      "lezione": "u04-l2",
+      "livello": "base",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "funzione-di-hash"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cos'è l'hash di un documento, nella firma digitale?",
+      "opzioni": [
+        "Una copia compressa e ricostruibile del documento originale",
+        "Una stringa di cifre e lettere derivata dal documento",
+        "La chiave privata con cui il mittente firma",
+        "Il certificato rilasciato dall'autorità di certificazione"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'hash è la stringa che si ricava dal documento e lo rappresenta, per questo si chiama impronta. Non è una copia ricostruibile del documento, perché è non invertibile; non è la chiave privata, che serve a cifrarlo, né il certificato, che lega la chiave pubblica al titolare."
+    },
+    {
+      "id": "u04-q022",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "funzione-di-hash"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Se in un documento si inserisce uno spazio in più tra due parole e si genera di nuovo l'hash, che cosa succede rispetto alla prima impronta?",
+      "opzioni": [
+        "L'hash resta identico perché lo spazio non conta",
+        "L'hash diventa più corto di quello precedente",
+        "L'hash risulta diverso da quello della prima versione",
+        "L'hash viene ricalcolato con la chiave pubblica"
+      ],
+      "corretta": 2,
+      "spiegazione": "Poiché l'hash è univoco e dipende da ogni carattere, anche una modifica minima come uno spazio produce un'impronta diversa. Per questo l'hash garantisce l'integrità: se resta uguale, il documento è identico. Non cambia la lunghezza né dipende da una chiave: è solo il confronto delle impronte a svelare la modifica."
+    },
+    {
+      "id": "u04-q023",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "funzione-di-hash"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quali sono le proprietà dell'hash di un documento richieste per la firma digitale?",
+      "opzioni": [
+        "Coerenza e univocità, con apparente casualità",
+        "Segretezza e reversibilità, con completa prevedibilità",
+        "Casualità e reversibilità, con lunghezza variabile",
+        "Velocità e riservatezza, con cifratura simmetrica"
+      ],
+      "corretta": 0,
+      "spiegazione": "L'impronta è coerente (a documento uguale, impronta uguale) e univoca, e sembra casuale; inoltre non è invertibile, quindi non è reversibile. Non serve a rendere riservato il testo né dipende da una cifratura simmetrica o dalla velocità di calcolo."
+    },
+    {
+      "id": "u04-q024",
+      "lezione": "u04-l2",
+      "livello": "base",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "firma-digitale"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cosa garantisce la firma digitale?",
+      "opzioni": [
+        "Riservatezza del contenuto e velocità di trasmissione",
+        "Integrità dei dati e identità del mittente",
+        "Cancellazione dei virus e riservatezza del documento",
+        "Traslazione dell'alfabeto e chiave simmetrica condivisa"
+      ],
+      "corretta": 1,
+      "spiegazione": "La firma digitale assicura che il documento non è stato modificato (integrità) e che è stato firmato dal titolare della chiave privata (identità del mittente), da cui anche il non ripudio. Non protegge il contenuto dagli sguardi altrui e non ha a che fare con i virus o con il cifrario di Cesare."
+    },
+    {
+      "id": "u04-q025",
+      "lezione": "u04-l2",
+      "livello": "avanzato",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "firma-digitale",
+        "funzione-di-hash"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Come viene generata la firma digitale di un documento?",
+      "opzioni": [
+        "Il documento è cifrato con la chiave pubblica del destinatario del messaggio",
+        "La chiave privata del mittente è cifrata con l'hash del documento",
+        "L'hash del documento è cifrato con la chiave privata del mittente",
+        "L'hash è cifrato con la chiave pubblica del mittente"
+      ],
+      "corretta": 2,
+      "spiegazione": "La firma è l'hash del documento cifrato con la chiave privata del mittente: dal documento si ricava l'hash e poi lo si cifra, e la verifica avviene con la chiave pubblica. Cifrare con la chiave pubblica del destinatario darebbe riservatezza; la chiave privata non si cifra, e cifrare con la pubblica del mittente non prova nulla."
+    },
+    {
+      "id": "u04-q026",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "firma-digitale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il destinatario di un documento firmato digitalmente decifra la firma con la chiave pubblica del mittente e confronta l'hash ottenuto con quello che calcola da sé sul documento ricevuto.",
+      "vero": true,
+      "spiegazione": "La verifica funziona così: dalla firma decifrata ricava l'hash inviato, poi ricalcola l'hash sul documento ricevuto; se coincidono, il documento è integro e proviene dal titolare della chiave privata. Prima verifica anche il certificato del mittente, controllando autorità emittente e titolare."
+    },
+    {
+      "id": "u04-q027",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "documento-informatico",
+        "firme-elettroniche",
+        "scrittura-privata",
+        "codice-dell-amministrazione-digitale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Un documento informatico con una semplice firma elettronica ha l'efficacia di una scrittura privata, perché la firma identifica comunque chi lo ha scritto.",
+      "vero": false,
+      "spiegazione": "Solo la firma digitale, un'altra firma qualificata o una firma avanzata danno al documento la forma scritta e l'efficacia dell'art. 2702 c.c. (art. 20 d.lgs. n. 82/2005); con una firma semplice il giudice valuta liberamente l'idoneità alla forma scritta e il valore probatorio, secondo sicurezza, integrità e immodificabilità."
+    },
+    {
+      "id": "u04-q028",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "firma-digitale"
+      ],
+      "tipo": "completa",
+      "testo": "La firma digitale di un documento è costituita dal suo {{hash}} cifrato con la chiave privata del mittente, ed è poi verificata dal destinatario decifrandola con la chiave pubblica di quest'ultimo.",
+      "spiegazione": "La firma non cifra l'intero documento, ma la sua impronta: è l'hash a essere cifrato con la chiave privata. Per verificarla il destinatario usa la chiave pubblica del mittente e confronta l'impronta ricavata con quella che calcola sul documento."
+    },
+    {
+      "id": "u04-q029",
+      "lezione": "u04-l2",
+      "livello": "avanzato",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "firma-digitale",
+        "funzione-di-hash",
+        "documento-informatico"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Descriva come si genera e come si verifica la firma digitale di un documento e quale valore ha il documento informatico firmato.",
+      "traccia": "La firma digitale non cifra il documento ma la sua impronta. Il mittente ricava dal documento in chiaro l'**hash**, lo cifra con la propria chiave privata e ottiene la firma; invia poi un pacchetto con il documento in chiaro, la firma e il **certificato digitale**.\n\nIl destinatario controlla nel certificato l'autorità emittente e il titolare, ne ricava la chiave pubblica del mittente e con essa decifra la firma, ottenendo l'hash inviato. Calcola poi l'hash del documento ricevuto e lo confronta: se coincidono, il documento è integro e proviene davvero dal titolare della chiave privata.\n\nLa firma garantisce quindi integrità e identità, non riservatezza. Quanto al valore, il documento informatico con firma digitale, altra firma qualificata o firma avanzata soddisfa la forma scritta e ha l'efficacia della scrittura privata (art. 20 d.lgs. n. 82/2005 e art. 2702 c.c.); negli altri casi decide liberamente il giudice. Le regole tecniche sono nelle Linee guida dell'AgID, che vigila anche sui prestatori di servizi fiduciari qualificati che rilasciano i certificati.",
+      "punti": [
+        {
+          "testo": "La firma si ottiene cifrando con la chiave privata del mittente l'hash del documento",
+          "chiavi": [
+            "hash",
+            "privata"
+          ]
+        },
+        {
+          "testo": "Si invia il documento in chiaro con la firma e il certificato digitale",
+          "chiavi": [
+            "certificato",
+            "firma"
+          ]
+        },
+        {
+          "testo": "Il destinatario decifra la firma con la chiave pubblica del mittente e confronta due impronte",
+          "chiavi": [
+            "pubblica",
+            "confront"
+          ]
+        },
+        {
+          "testo": "La firma garantisce integrità e identità ma non riservatezza",
+          "chiavi": [
+            "integrit",
+            "riservatezza"
+          ]
+        },
+        {
+          "testo": "Con firma digitale o qualificata o avanzata il documento ha l'efficacia della scrittura privata",
+          "chiavi": [
+            "2702",
+            "scrittura privata"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u04-q030",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "firma-digitale"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine i passaggi con cui si firma e si verifica un documento con la firma digitale, dal calcolo dell'impronta al confronto finale.",
+      "elementi": [
+        "Il mittente calcola l'hash del documento",
+        "Il mittente cifra l'hash con la propria chiave privata",
+        "Il mittente invia documento, firma e certificato",
+        "Il destinatario ricava la chiave pubblica dal certificato",
+        "Il destinatario decifra la firma e confronta le impronte"
+      ],
+      "spiegazione": "L'ordine segue il procedimento: prima si ricava e si cifra l'impronta, poi si invia il pacchetto, e solo allora il destinatario verifica il certificato, decifra la firma e confronta l'hash ricevuto con quello calcolato."
+    },
+    {
+      "id": "u04-q031",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "obiettivi-della-sicurezza-informatica",
+        "certificato-digitale",
+        "revoca-e-sospensione-dei-certificati"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nella sicurezza informatica, abbina ciascun obiettivo o elenco di certificati alla sua descrizione corretta.",
+      "coppie": [
+        [
+          "Confidenzialità",
+          "solo chi deve può leggere l'informazione"
+        ],
+        [
+          "Integrità",
+          "il documento non è alterato in rete"
+        ],
+        [
+          "Non ripudio",
+          "chi ha firmato non può negarlo"
+        ],
+        [
+          "CRL",
+          "elenco dei certificati revocati"
+        ],
+        [
+          "CSL",
+          "elenco dei certificati sospesi"
+        ]
+      ]
+    },
+    {
+      "id": "u04-q032",
+      "lezione": "u04-l2",
+      "livello": "medio",
+      "pagine": [
+        12,
+        13
+      ],
+      "concetti": [
+        "firme-elettroniche",
+        "regolamento-eidas",
+        "portafoglio-europeo-di-identita-digitale",
+        "agenzia-per-l-italia-digitale",
+        "codice-dell-amministrazione-digitale"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascuna firma elettronica, strumento o ente del diritto vigente alla caratteristica che lo distingue.",
+      "coppie": [
+        [
+          "Firma semplice",
+          "qualsiasi dato elettronico associato al documento"
+        ],
+        [
+          "Firma avanzata",
+          "legata solo al firmatario e rivela ogni modifica"
+        ],
+        [
+          "Firma qualificata",
+          "dispositivo e certificato qualificati, equivale alla autografa"
+        ],
+        [
+          "Portafoglio europeo",
+          "app per identità e attestati elettronici"
+        ],
+        [
+          "AgID",
+          "emana le Linee guida e vigila sui prestatori qualificati"
+        ],
+        [
+          "Codice dell'amministrazione digitale",
+          "d.lgs. n. 82/2005 sul documento informatico"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Crittografia, firma e documento informatico",
+    "figli": [
+      {
+        "testo": "Sicurezza informatica",
+        "figli": [
+          {
+            "testo": "Quattro obiettivi",
+            "nota": "confidenzialità, autenticazione, integrità, non ripudio",
+            "concetto": "obiettivi-della-sicurezza-informatica"
+          }
+        ]
+      },
+      {
+        "testo": "Cifratura dei dati",
+        "figli": [
+          {
+            "testo": "Crittografia",
+            "nota": "algoritmo pubblico, chiave segreta",
+            "concetto": "crittografia",
+            "figli": [
+              {
+                "testo": "Cifrario di Cesare",
+                "nota": "algoritmo: traslazione, chiave: posti",
+                "concetto": "cifrario-di-cesare"
+              },
+              {
+                "testo": "Crittografia simmetrica",
+                "nota": "una sola chiave",
+                "concetto": "crittografia-simmetrica",
+                "figli": [
+                  {
+                    "testo": "Distribuzione della chiave",
+                    "nota": "punto debole principale"
+                  }
+                ]
+              },
+              {
+                "testo": "Crittografia asimmetrica",
+                "nota": "coppia di chiavi",
+                "concetto": "crittografia-asimmetrica"
+              },
+              {
+                "testo": "Cifratura ibrida",
+                "nota": "chiave simmetrica casuale",
+                "concetto": "cifratura-ibrida"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Certificati",
+        "figli": [
+          {
+            "testo": "Certificato digitale",
+            "nota": "chiave pubblica e dati del titolare",
+            "concetto": "certificato-digitale"
+          },
+          {
+            "testo": "Autorità di certificazione",
+            "nota": "oggi prestatore qualificato",
+            "concetto": "autorita-di-certificazione"
+          },
+          {
+            "testo": "Revoca e sospensione",
+            "concetto": "revoca-e-sospensione-dei-certificati",
+            "figli": [
+              {
+                "testo": "CRL",
+                "nota": "certificati revocati"
+              },
+              {
+                "testo": "CSL",
+                "nota": "certificati sospesi, riattivabili"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Hash e firma digitale",
+        "figli": [
+          {
+            "testo": "Funzione di hash",
+            "nota": "impronta del documento",
+            "concetto": "funzione-di-hash",
+            "figli": [
+              {
+                "testo": "Coerenza",
+                "nota": "stesso messaggio, stessa impronta"
+              },
+              {
+                "testo": "Casualità apparente",
+                "nota": "non rivela il contenuto"
+              },
+              {
+                "testo": "Non invertibilità",
+                "nota": "dall'impronta non si risale"
+              }
+            ]
+          },
+          {
+            "testo": "Firma digitale",
+            "nota": "hash cifrato con chiave privata",
+            "concetto": "firma-digitale",
+            "figli": [
+              {
+                "testo": "Verifica della firma",
+                "nota": "chiave pubblica e confronto delle impronte"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Documento informatico",
+        "figli": [
+          {
+            "testo": "Documento informatico",
+            "nota": "valore dipende dalla firma",
+            "concetto": "documento-informatico"
+          },
+          {
+            "testo": "Firme elettroniche",
+            "concetto": "firme-elettroniche",
+            "figli": [
+              {
+                "testo": "Firma semplice",
+                "nota": "libera valutazione del giudice"
+              },
+              {
+                "testo": "Firma avanzata",
+                "nota": "efficacia della scrittura privata"
+              },
+              {
+                "testo": "Firma qualificata",
+                "nota": "equivale alla firma autografa"
+              }
+            ]
+          },
+          {
+            "testo": "Scrittura privata",
+            "nota": "art. 2702 c.c.",
+            "concetto": "scrittura-privata"
+          }
+        ]
+      },
+      {
+        "testo": "Fonti e autorità",
+        "figli": [
+          {
+            "testo": "Codice dell'amministrazione digitale",
+            "concetto": "codice-dell-amministrazione-digitale"
+          },
+          {
+            "testo": "Regolamento eIDAS",
+            "concetto": "regolamento-eidas"
+          },
+          {
+            "testo": "AgID",
+            "concetto": "agenzia-per-l-italia-digitale"
+          },
+          {
+            "testo": "Portafoglio europeo",
+            "concetto": "portafoglio-europeo-di-identita-digitale"
+          }
+        ]
+      },
+      {
+        "testo": "Dove si usano",
+        "figli": [
+          {
+            "testo": "Posta elettronica certificata",
+            "nota": "ricevute firmate dal gestore",
+            "concetto": "posta-elettronica-certificata"
+          },
+          {
+            "testo": "Domicilio digitale",
+            "nota": "indirizzo PEC con valore legale",
+            "concetto": "domicilio-digitale"
+          },
+          {
+            "testo": "Identità digitale SPID",
+            "nota": "accesso ai servizi online",
+            "concetto": "spid"
+          },
+          {
+            "testo": "Blockchain",
+            "nota": "blocchi legati da hash",
+            "concetto": "blockchain"
+          },
+          {
+            "testo": "Protezione dei dati",
+            "nota": "sicurezza del trattamento",
+            "concetto": "regolamento-generale-protezione-dati"
+          }
+        ]
+      }
+    ]
+  }
+}

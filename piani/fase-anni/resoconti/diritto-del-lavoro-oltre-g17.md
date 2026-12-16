@@ -1,0 +1,5 @@
+# Diritto del lavoro · d1 · blocco g17 (u29)
+- `oltre-17.json`: 9 voci su 14 (64%), mediana 171 parole; nessun collegamento nuovo (il blocco ha già 33 relazioni su 14 voci). `g17-schede-inverse.json`: 8 schede (57%).
+- Verificati in rete: INPS (scheda e circolare 70/2023 sul Fondo di garanzia: tre mensilità nei dodici mesi, tetto 3 volte la CIGS, prescrizione di un anno, 60 giorni); Ispettorato nazionale del lavoro (d.lgs. n. 149/2015, operativo dal 1 gennaio 2017); nota INL 30 settembre 2022 e Cass. n. 26246/2022 (sezione lavoro); Cass. Sez. Un. n. 36197/2023 (pubblico impiego: termine in corso di rapporto); Treccani su arbitrato (artt. 806, 412, 412-quater, 808-ter c.p.c., art. 31 l. n. 183/2010); Camera/Gazzetta Ufficiale su art. 603-bis c.p. (pene 2011 e l. n. 199/2016); Gazzetta Ufficiale su art. 2751-bis n. 1 c.c.
+- Non verificati su fonte ufficiale (Normattiva serve solo il codice intero): testi letterali degli artt. 2964-2969 c.c., 414, 416, 421 c.p.c. (formulazioni di principio, da manuale); funzione alimentare del privilegio (dottrina).
+- Cancello oltre: VERDE, 0 errori, 0 avvisi.

@@ -171,7 +171,8 @@ export async function giroDispositivi() {
       corso = altri.filter((x) => x !== attuale).pop() ?? attuale;
       if (corso !== attuale) { await scelta.selectOption(corso); await pronto(pc); }
       assert.equal((await stato(pc)).pref.corso ?? attuale, corso);
-      materie = await pc.locator('header.topbar select.select option:not([disabled])').evaluateAll((o) => o.map((x) => x.value));
+      // al massimo cinque materie del corso (le prime, quelle del primo anno): il giro non cresce con le materie
+      materie = (await pc.locator('header.topbar select.select option:not([disabled])').evaluateAll((o) => o.map((x) => x.value))).slice(0, 5);
       assert(materie.length >= 1, 'il corso non ha materie');
       for (const m of materie) dati[m] = await corsoJson(pc, m);
     });

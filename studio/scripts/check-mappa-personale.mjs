@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Mappa personale nel browser (dist/): ~300 segni di prova per ognuno dei sette testi IURIS, Chromium e WebKit,
+ * Mappa personale nel browser (dist/): ~300 segni di prova per i sette testi IURIS del 1° anno e due delle materie nuove (a rotazione), Chromium e WebKit,
  * PC 1366×860, iPad Pro 11 e iPhone 16, tema chiaro e scuro.
  *
  * Controlla il layout a fasce: le schede della stessa sezione stanno sulla stessa riga (a capo dopo 3–4), titoli
@@ -39,7 +39,9 @@ const server = http.createServer((req, res) => {
 await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const BASE = `http://127.0.0.1:${server.address().port}/`;
 
-const CORSO = { 'diritto-romano': 'uniba-lmg-1-al', 'diritto-privato': 'uniba-lmg-1-al', 'diritto-costituzionale': 'uniba-lmg-1-al', 'filosofia-del-diritto': 'uniba-lmg-1-al', 'filosofia-del-diritto-mz': 'uniba-lmg-1-mz', 'filosofia-del-diritto-ssg': 'uniba-ssg-1', 'storia-del-diritto-italiano': 'uniba-lmg-1-al' };
+// Corso con cui aprire ogni materia: la prima classe che ha l'esame nella tabella delle materie (A-L prima di M-Z e SSG).
+const tabellaMaterie = JSON.parse(fs.readFileSync(path.join(qui, '..', 'src', 'data', 'catalogo-materie.json'), 'utf8')).materie;
+const CORSO = Object.fromEntries(tabellaMaterie.map((m) => [m.slug, Object.keys(m.classi ?? {})[0]]));
 const CONFIG = [
   { id: 'pc-chromium', motore: chromium, opz: { viewport: { width: 1366, height: 860 } }, pc: true },
   { id: 'pc-webkit', motore: webkit, opz: { viewport: { width: 1366, height: 860 } }, pc: true },
@@ -48,8 +50,15 @@ const CONFIG = [
 ].filter((c) => !process.env.CONFIG || process.env.CONFIG.split(',').includes(c.id));
 
 const tutti = await segniMappa();
-const documenti = Object.entries(tutti).filter(([, d]) => !process.env.MATERIE || process.env.MATERIE.split(',').includes(d.materia));
-assert.equal(Object.keys(tutti).length, 7, 'sette testi IURIS con segni di prova');
+// I sette testi IURIS del 1° anno sempre; delle materie nuove (anni 2–5) un campione di due a rotazione sul giorno,
+// così il giro nel browser non cresce con il numero di materie (MATERIE=… le sceglie a mano).
+const STORICI = ['romano-iuris-v1', 'privato-iuris-v1', 'costituzionale-iuris-v1', 'filosofia-al-iuris-v1', 'filosofia-mz-iuris-v1', 'filosofia-ssg-iuris-v1', 'storia-italiano-iuris-v1'];
+const nuovi = Object.keys(tutti).filter((id) => !STORICI.includes(id)).sort();
+const giro = new Date().getDate() % Math.max(1, nuovi.length);
+const scelti = new Set([...STORICI, ...[...nuovi.slice(giro), ...nuovi.slice(0, giro)].slice(0, 2)]);
+const documenti = Object.entries(tutti).filter(([id, d]) => (process.env.MATERIE ? process.env.MATERIE.split(',').includes(d.materia) : scelti.has(id)));
+for (const id of STORICI) assert(tutti[id], `${id}: testo IURIS con segni di prova`);
+for (const [, d] of documenti) assert(CORSO[d.materia], `${d.materia}: materia senza classi nella tabella delle materie`);
 for (const [id, d] of Object.entries(tutti)) assert(d.segni.length >= 280, `${id}: segni di prova ${d.segni.length}`);
 
 // Caso denso: 300 segni, ogni frase delle tre lezioni più lunghe di Romano (circa 100 parti segnate per lezione).

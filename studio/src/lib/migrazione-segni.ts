@@ -228,7 +228,7 @@ async function testiNuovi(doc: DocumentoLettura, tab: TabellaPronta, sezioni: Se
     const sezione = await caricaSezioneLettura(meta);
     for (const b of sezione.blocchi) {
       if (out.has(b.id)) continue;
-      const div = document.createElement('div'); div.innerHTML = renderMd(b.markdown);
+      const div = document.createElement('div'); div.innerHTML = renderMd(b.markdown, undefined, { grezzo: true });
       out.set(b.id, { id: b.id, pagina: b.pagina, testo: div.textContent ?? '' });
     }
   }

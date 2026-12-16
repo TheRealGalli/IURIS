@@ -3,11 +3,14 @@ import { CORSI } from '../data/corsi';
 import type { Indice } from './data';
 import type { Domanda, FonteEsame, TracciaEsame } from './types';
 
-/** «Michele Lobuono» → «prof. Lobuono»; «S.R. Alessandrì» → «prof. Alessandrì»; «Maria De Luca» → «prof. De Luca». */
+/** «Michele Lobuono» → «prof. Lobuono»; «S.R. Alessandrì» → «prof. Alessandrì»; «Maria De Luca» → «prof. De Luca»;
+ *  «Maria Luisa Lo Giacco» → «prof. Lo Giacco»; «Paola Francesca Rizzi» → «prof. Rizzi» (due nomi di battesimo). */
+const PARTICELLE = /^(?:de|di|da|del|della|dello|dei|degli|delle|lo|la|li|le|d'|dall'|dell')$/i;
 export function prof(docente: string): string {
   const parole = docente.trim().split(/\s+/);
-  const cognome = parole.slice(1).filter((x) => !/^[A-Z]\.(?:[A-Z]\.)*$/.test(x));
-  return `prof. ${(cognome.length ? cognome : parole.slice(-1)).join(' ')}`;
+  let i = parole.length - 1;
+  while (i > 0 && PARTICELLE.test(parole[i - 1])) i--;
+  return `prof. ${parole.slice(i).join(' ')}`;
 }
 
 /** La fonte è del docente che insegna la materia nel corso scelto? */

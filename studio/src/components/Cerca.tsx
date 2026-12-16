@@ -40,12 +40,21 @@ function Testo({ p }: { p: Pezzi }) {
 }
 
 /**
- * Ricerca generale: tutte le materie del corso scelto (prima quella aperta), in lezioni, glossario, Originali, domande,
- * cronologia e norme. Si apre da «Cerca» nella barra laterale, dalla lente sul telefono, con ⌘K / Ctrl+K o «/».
+ * Ricerca generale in lezioni, glossario, Originali, domande, cronologia e norme. Ambito iniziale: la materia aperta e
+ * le materie dello stesso anno (`ambito`); le altre materie del corso solo su richiesta («Cerca in tutte le materie»),
+ * perché ogni materia scarica il suo indice. Si apre da «Cerca» nella barra laterale, dalla lente sul telefono,
+ * con ⌘K / Ctrl+K o «/».
  */
-export default function Cerca({ materie, corrente, onClose }: { materie: MateriaInfo[]; corrente: string; onClose: () => void }) {
-  const ordinate = useMemo(() => [...materie.filter((m) => m.slug === corrente), ...materie.filter((m) => m.slug !== corrente)], [materie, corrente]);
+export default function Cerca({ materie, corrente, ambito, nomeAmbito, onClose }: {
+  materie: MateriaInfo[]; corrente: string; ambito?: string[]; nomeAmbito?: string; onClose: () => void;
+}) {
+  const [tutte, setTutte] = useState(false);
+  const vicine = useMemo(() => new Set([corrente, ...(ambito ?? materie.map((m) => m.slug))]), [ambito, materie, corrente]);
+  const fuoriAmbito = materie.filter((m) => !vicine.has(m.slug)).length;
+  const ordinate = useMemo(() => [...materie.filter((m) => m.slug === corrente), ...materie.filter((m) => m.slug !== corrente && vicine.has(m.slug)),
+    ...(tutte ? materie.filter((m) => !vicine.has(m.slug)) : [])], [materie, corrente, vicine, tutte]);
   const slugs = useMemo(() => ordinate.map((m) => m.slug), [ordinate]);
+  const ristretta = !tutte && fuoriAmbito > 0;
   const stato = useStatoRicerca();
   const [q, setQ] = useState('');
   const qr = useRitardato(q, 110);
@@ -58,6 +67,7 @@ export default function Cerca({ materie, corrente, onClose }: { materie: Materia
   const ultima = useRef(0);
   const lasciata = useRef(false);
   const chiudi = useRef<HTMLButtonElement>(null);
+  const allarga = useRef<HTMLButtonElement>(null);
   const pronte = slugs.filter((s) => stato[s] === 'pronta').length;
   const errori = slugs.filter((s) => stato[s] === 'errore');
   const interrogazione = useMemo(() => interpreta(qr), [qr]);
@@ -76,7 +86,7 @@ export default function Cerca({ materie, corrente, onClose }: { materie: Materia
     if (!interrogazione.valida || !pronte) { setEsito(null); return; }
     const mia = ++ultima.current;
     cercaNelCorso(qr, slugs, limiti).then((e) => { if (mia === ultima.current) setEsito(e); });
-  }, [qr, pronte, limiti, interrogazione.valida]);
+  }, [qr, pronte, limiti, interrogazione.valida, slugs.length]);
 
   const gruppi = useMemo(() => {
     const per = new Map<string, GruppoRisultati[]>();
@@ -125,9 +135,11 @@ export default function Cerca({ materie, corrente, onClose }: { materie: Materia
   const tasti = (e: KeyboardEvent) => {
     if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); onClose(); return; }
     if (e.key === 'Tab') {
-      // il fuoco resta nella finestra: campo e pulsante di chiusura
+      // il fuoco resta nella finestra: campo, «Cerca in tutte le materie» (se c'è) e pulsante di chiusura
       e.preventDefault();
-      (document.activeElement === input.current ? chiudi.current : input.current)?.focus();
+      const giro = [input.current, allarga.current, chiudi.current].filter((x): x is HTMLInputElement | HTMLButtonElement => !!x);
+      const i = giro.indexOf(document.activeElement as HTMLInputElement);
+      giro[(i + (e.shiftKey ? giro.length - 1 : 1)) % giro.length]?.focus();
       return;
     }
     if (e.target !== input.current) return;
@@ -143,7 +155,8 @@ export default function Cerca({ materie, corrente, onClose }: { materie: Materia
   const inAttesa = qr !== q || (interrogazione.valida && pronte > 0 && (esito?.q !== qr || (esito?.pronte.length ?? 0) < pronte));
   const preparando = pronte < slugs.length && errori.length < slugs.length - pronte;
   let messaggio: string;
-  if (!q.trim()) messaggio = preparando ? `Sto preparando la ricerca… ${pronte} di ${slugs.length} materie pronte` : `Cerca in ${slugs.length === 1 ? 'una materia' : `${slugs.length} materie`} del tuo corso`;
+  const dove = ristretta && nomeAmbito ? (nomeAmbito === 'Opzionali' ? 'tra le opzionali' : `del ${nomeAmbito.toLocaleLowerCase('it')}`) : 'del tuo corso';
+  if (!q.trim()) messaggio = preparando ? `Sto preparando la ricerca… ${pronte} di ${slugs.length} materie pronte` : `Cerca in ${slugs.length === 1 ? 'una materia' : `${slugs.length} materie`} ${dove}`;
   else if (!interrogazione.valida) messaggio = 'Scrivi almeno due lettere';
   else if (!pronte) messaggio = errori.length === slugs.length ? 'La ricerca non è disponibile: controlla la connessione e riprova' : 'Sto preparando la ricerca…';
   else if (inAttesa && !esito) messaggio = 'Cerco…';
@@ -155,13 +168,18 @@ export default function Cerca({ materie, corrente, onClose }: { materie: Materia
         <div className="cerca-testa">
           <Icon n="cerca" size={19} />
           <input ref={input} className="cerca-campo" type="search" enterKeyHint="search" autoComplete="off" autoCorrect="off" spellCheck={false}
-            placeholder="Cerca in lezioni, glossario, Originali, domande…" aria-label="Cerca in tutte le materie del corso"
+            placeholder="Cerca in lezioni, glossario, Originali, domande…" aria-label="Cerca nelle materie del corso"
             role="combobox" aria-expanded={opzioni.length > 0} aria-controls="cerca-elenco" aria-autocomplete="list"
             aria-activedescendant={attiva?.id} value={q} onChange={(e) => setQ(e.target.value)} />
           <button ref={chiudi} type="button" className="cerca-chiudi" onClick={onClose} aria-label="Chiudi la ricerca"><span className="cerca-esc">Esc</span><Icon n="x" size={18} /></button>
         </div>
-        <div className={`cerca-stato${preparando ? ' cerca-preparo' : ''}`} role="status" aria-live="polite">
-          {preparando && <span className="cerca-rotella" aria-hidden="true" />}{messaggio}
+        <div className="cerca-stato-riga">
+          <div className={`cerca-stato${preparando ? ' cerca-preparo' : ''}`} role="status" aria-live="polite">
+            {preparando && <span className="cerca-rotella" aria-hidden="true" />}{messaggio}
+          </div>
+          {ristretta && <button ref={allarga} type="button" className="cerca-tutte" onClick={() => { setTutte(true); input.current?.focus(); }}>
+            Cerca in tutte le materie <span className="faint">· altre {fuoriAmbito}</span>
+          </button>}
         </div>
         <div id="cerca-elenco" ref={elenco} className={`cerca-elenco${inAttesa && esito ? ' cerca-vecchi' : ''}`} role="listbox" aria-label="Risultati della ricerca">
           {!q.trim() && <Suggerimenti />}
@@ -170,7 +188,7 @@ export default function Cerca({ materie, corrente, onClose }: { materie: Materia
             return (
               <div key={m.slug} role="group" aria-label={`${m.breve ?? m.nome}: ${tot} risultati`} className="cerca-materia" style={{ '--materia': m.colore ?? 'var(--ink-3)' } as CSSProperties}>
                 <div className="cerca-materia-testa" aria-hidden="true">
-                  <span className="cerca-materia-icona"><Icon n={iconaMateria(m.nome)} size={16} /></span>
+                  <span className="cerca-materia-icona"><Icon n={iconaMateria(m.nome, m.slug)} size={16} /></span>
                   <b>{m.nome}</b>{m.slug === corrente && <span className="cerca-aperta-qui">aperta</span>}
                   <span className="cerca-conta">{tot.toLocaleString('it')}</span>
                 </div>
@@ -214,7 +232,7 @@ export default function Cerca({ materie, corrente, onClose }: { materie: Materia
 function Suggerimenti() {
   return (
     <div className="cerca-aiuto">
-      <p>Trova una parola o una frase <b>in tutte le materie del corso</b>: lezioni, glossario e approfondimenti, testo degli Originali, domande e tracce d'esame, cronologia, Costituzione e Codice civile.</p>
+      <p>Trova una parola o una frase <b>nelle materie del corso</b>: lezioni, glossario e approfondimenti, testo degli Originali, domande e tracce d'esame, cronologia, Costituzione e Codice civile.</p>
       <ul>
         <li><b>Accenti e maiuscole</b> non contano: <i>proprieta</i> trova «proprietà».</li>
         <li><b>Più parole</b> devono esserci tutte: <i>buona fede possesso</i>.</li>

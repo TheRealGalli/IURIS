@@ -1,0 +1,339 @@
+=== pagina 1 ===
+## Capitolo 1 · Il computer, il sistema operativo e le reti
+
+### Il sistema informatico e la macchina di von Neumann
+
+Un **sistema informatico** è l'insieme delle parti che lavorano insieme per elaborare e conservare informazioni. Ha due piani distinti: l'**hardware**, formato dai componenti fisici, e il **software**, formato dai programmi che la macchina esegue.
+
+I primi calcolatori elettronici, come l'ENIAC realizzato negli Stati Uniti, funzionavano con valvole a vuoto e relè, ragionavano in notazione decimale e si programmavano a mano, collegando cavi e azionando migliaia di interruttori. Con l'**architettura di von Neumann** nasce invece la macchina a programma memorizzato: le istruzioni risiedono in memoria insieme ai dati e il calcolo avviene in aritmetica binaria. L'architettura è composta da cinque elementi:
+
+• il processore (CPU), che interpreta le istruzioni dei programmi in memoria e le mette in atto;
+• una memoria centrale, che custodisce i dati e le istruzioni necessari all'esecuzione;
+• periferiche di input, attraverso cui entrano i dati da elaborare;
+• periferiche di output, che mostrano i risultati;
+• un bus di sistema, che collega tutti gli elementi tra loro.
+
+Le fasi si susseguono in modo sincrono, scandite da un orologio di sistema: a ogni intervallo la CPU legge dalla memoria, elabora e invia il risultato alle unità di output attraverso il bus.
+
+### Il processore
+
+Nei computer di oggi il **processore** è un circuito con milioni di transistor racchiusi in un involucro detto *package*. Il suo compito è eseguire i programmi caricati nella memoria centrale, ripetendo quattro attività: caricare l'istruzione nei registri, caricare gli eventuali dati richiesti, svolgere l'operazione e riscrivere il risultato in memoria.
+
+All'interno del processore opera l'**unità di controllo** (*control unit*), che trasferisce le informazioni tra memoria e processore e viceversa. I dati prelevati dalla RAM sono tenuti per breve tempo in piccole memorie interne, i **registri**. I calcoli aritmetici sono eseguiti da un circuito apposito, l'**ALU** (unità aritmetico-logica), che l'unità di controllo comanda.
+
+Tutte le operazioni sono sincronizzate dal **clock**: a ogni scatto parte un segnale, e il tempo tra uno scatto e il successivo è il ciclo di clock. Le prestazioni dipendono dal repertorio di istruzioni, dalla dimensione dei registri e dalla frequenza del clock, misurata in hertz (oggi in gigahertz), ma incidono anche la quantità di memoria centrale e la velocità del bus.
+
+### Le memorie
+
+La **memoria centrale** si immagina come una serie di celle, ciascuna con il proprio contenuto: per cambiare un dato occorre specificare in quale cella si trova. La **RAM** è molto veloce ma volatile, perché conserva l'informazione solo finché c'è alimentazione. La **ROM** si può soltanto leggere e mantiene i dati anche a macchina spenta.
+
+La **memoria cache** è una memoria temporanea, complessa, che accelera il passaggio dei dati dalla memoria centrale al processore trattenendo quelli richiesti più spesso. La **memoria di massa** conserva grandi quantità di dati in modo permanente, ma il processore non vi accede direttamente. Si basa su due tecnologie. Quella magnetica scrive impulsi elettrici su dischi o nastri (hard disk, floppy disk); quella ottica usa un laser che incide piccoli solchi su CD o DVD.
+
+Il floppy disk ha capacità ridotta (1,44 MB) e tempi di accesso lunghi; l'hard disk raggiunge velocità elevate; i CD si leggono e, tramite la masterizzazione, si scrivono. Oggi i dischi a memoria flash (SSD) affiancano gli hard disk magnetici.
+
+### Scheda video e BIOS
+
+La **scheda video** elabora le immagini destinate al monitor. Può avere una **GPU**, un acceleratore grafico, oppure no: in tal caso le immagini passano direttamente dal processore. Se la memoria propria è insufficiente, la scheda può usare una parte della memoria centrale (memoria condivisa).
+
+Il **BIOS** è un insieme di istruzioni residente nella ROM della scheda madre. All'accensione avvia la fase di **POST**, un controllo di integrità dell'hardware; a controllo concluso, carica il sistema operativo.
+
+=== pagina 2 ===
+### Scheda madre, periferiche e sistema binario
+
+La **scheda madre** raccoglie i circuiti del sistema e ne coordina l'attività. I singoli componenti sono governati dal *chipset*, composto dal northbridge e dal southbridge: il primo gestisce i dispositivi veloci (RAM, CPU, scheda video), il secondo le unità di ingresso e uscita, facendo da intermediario.
+
+Le **periferiche** permettono ai dati di entrare nella macchina e di uscirne. Sono dispositivi di ingresso la tastiera, il mouse, lo scanner e la webcam; sono dispositivi di uscita il monitor e le stampanti (ad impatto, ad aghi, a getto d'inchiostro, laser).
+
+I circuiti del computer distinguono solo due livelli di tensione, alto e basso. Per questo vale il **sistema binario**: ogni cifra, detta *bit*, vale 0 oppure 1. Otto bit formano un *byte*, e le unità successive si moltiplicano per 1024.
+
+| Unità | Valore |
+|---|---|
+| Byte | 8 bit |
+| Kilobyte (KB) | 1024 byte |
+| Megabyte (MB) | 1024 KB |
+| Gigabyte (GB) | 1024 MB |
+| Terabyte (TB) | 1024 GB |
+
+Le misure non vanno confuse: la frequenza del processore si esprime in hertz (per esempio 4 GHz), mentre la capacità di RAM e dischi si esprime in byte e multipli (16 GB di RAM, 2 TB di disco).
+
+### Software operativo e software applicativo
+
+Con **software** si intende tutto ciò che è fatto di programmi eseguibili dal calcolatore, e si divide in due categorie. Il software **operativo** governa l'intero sistema dialogando con l'hardware collegato; il software **applicativo** serve a compiti specifici, come i programmi per l'ufficio o la posta elettronica. Il rapporto è gerarchico: un'applicazione parla con la macchina solo tramite il sistema operativo.
+
+Il principale software operativo è il **sistema operativo**, per esempio Windows, che fa da ponte tra macchina e persona. Gestisce le risorse hardware e software mettendole a disposizione dei programmi applicativi e rende all'utente più semplici operazioni complesse.
+
+### Kernel e shell
+
+Il sistema operativo ha due parti. Il **kernel** è il nucleo: governa direttamente processore, memoria e dispositivi di ingresso e uscita, a contatto con la macchina fisica. La **shell** sta all'esterno, vicina all'utente, e ne riceve e interpreta i comandi. Spesso è un'interfaccia grafica (GUI, quella a finestre), ma può essere a riga di comando. Kernel e shell collaborano, ma sono indipendenti: si può cambiare l'una senza toccare l'altro, e il sistema continua a funzionare.
+
+### Multitasking, programmi e processi
+
+Un sistema **monotasking** esegue i programmi uno alla volta; uno **multitasking** ne svolge più insieme, ed è la scelta della quasi totalità dei sistemi attuali, che dividono l'uso della CPU tra i programmi.
+
+Il **programma** è un insieme statico di istruzioni da eseguire in ordine; il **processo** è un'entità dinamica, cioè un programma in esecuzione, a cui il sistema assegna uno spazio di memoria, i dati da elaborare e le variabili. Ogni programma avviato dà vita a un processo, e in un sistema multitasking più processi coesistono. Il Task Manager, richiamabile da Windows con la combinazione CTRL+ALT+CANC, mostra quali processi sono attivi: serve quando il sistema rallenta o si blocca, perché permette di chiudere il processo che causa il problema.
+
+=== pagina 3 ===
+### La struttura a strati del sistema operativo
+
+La risorsa principale della macchina è il processore. Il sistema operativo organizza perciò una gerarchia di macchine virtuali, in cui ogni strato sfrutta le risorse di quello sottostante. Dal basso verso l'alto troviamo:
+
+• la macchina fisica reale, con il suo processore e la sua memoria;
+• il gestore dei processi (il kernel), che divide la CPU tra i processi in esecuzione simulando una macchina con più processori;
+• il gestore della memoria, che assegna a ciascuno una quota di RAM;
+• il gestore delle periferiche, che offre ai livelli superiori l'illusione di una macchina in cui a ogni programma spettano un processore, una memoria e alcune periferiche;
+• il file system, che a sua volta simula una macchina virtuale;
+• le applicazioni, che girano ciascuna sulla propria macchina virtuale.
+
+Tra tutte, la macchina virtuale decisiva è quella dei processi, perché lavora a stretto contatto con l'hardware e ne sfrutta il processore.
+
+### La gestione dei processi e della memoria
+
+Il tempo che la CPU dedica a ciascun programma si chiama **time slice**. Quando scade, il sistema operativo ne memorizza lo stato (il contesto) e passa all'attenzione del processo successivo. Il processo pronto è messo nella coda di **Ready** e, quando tocca a lui, passa allo stato di **Running**, quello di esecuzione. Se per proseguire gli serve una periferica o un dato esterno, finisce in una coda di **Waiting**.
+
+Anche la ricerca dei dati segue una gerarchia. Quando la CPU chiede un dato, lo si cerca prima nella cache; se non c'è, nella memoria centrale; se manca ancora, nella memoria di massa. Questa catena è ciò che viene indicato come memoria virtuale, in senso lato; in senso tecnico stretto la memoria virtuale estende la RAM usando spazio su disco.
+
+### Il file system
+
+I dati della memoria di massa sono gestiti attraverso il **file**, mentre il **file system** è il componente del sistema operativo incaricato di questa gestione. Assegna a ogni file un nome identificativo e una posizione sul supporto. I dati sono organizzati in contenitori virtuali: il più ampio è la radice, che racchiude contenitori più piccoli, le directory (cartelle).
+
+### Sicurezza informatica: virus e malware
+
+La causa principale dei malfunzionamenti è il **virus informatico**, che attiva meccanismi per rendersi invisibile, aggira le protezioni, corrompe i dati e si diffonde in rete. Il *trigger* è la condizione che fa partire l'azione del virus; il *payload* è l'azione vera e propria. **Malware** è il termine per tutti i programmi dannosi (da *malicious software*).
+
+Un virus è un programma capace di infettarne altri, modificandoli in modo da inserirvi una propria copia. Se ne distinguono vari tipi:
+
+• il virus macro colpisce i file creati da applicazioni che usano le macro;
+• il virus polimorfo ha una parte cifrata (il virus vero e proprio) e una che la decifra e la esegue;
+• il virus stealth usa tecniche per sfuggire ai controlli degli antivirus;
+• il retrovirus attacca gli antivirus per neutralizzarli.
+
+I **worm** si propagano rapidamente in rete, ma non sono considerati virus perché non devono agganciarsi ad altri programmi: sono indipendenti. I **cavalli di Troia** sono invece programmi che operano di nascosto per produrre effetti dannosi; si presentano come software utile, ma sono in realtà strumenti di attacco.
+
+### Antivirus e firewall
+
+L'**antivirus** cerca i virus in due modi: consulta un archivio dei virus già noti e compie una ricerca euristica, che intercetta quelli non ancora conosciuti. Il *behavior blocker* protegge il sistema dalle azioni tipiche dei programmi malevoli. Il **firewall**, hardware o software, si colloca tra internet e la rete locale: filtra i pacchetti in transito e blocca quelli pericolosi.
+
+=== pagina 4 ===
+### Le reti di calcolatori
+
+Una **rete di calcolatori** è una struttura in cui più dispositivi autonomi, collegati tra loro, possono condividere dati e risorse. È autonomo qualunque apparato capace di elaborare per conto proprio, anche se scambia informazioni con gli altri.
+
+Quattro sono i tratti della rete: ogni dispositivo è autonomo; le singole unità sono connesse per scambiarsi informazioni; il collegamento usa mezzi fisici, come cavi, o il wireless; e i singoli computer sono chiamati nodi o host.
+
+### Classificazione per estensione e per topologia
+
+Le reti si classificano anzitutto per estensione geografica: la **LAN** è la rete locale, in ambienti piccoli e circoscritti; la **MAN** estende la LAN a livello urbano; la **WAN** è la rete geografica che collega macchine lontane tramite canali di comunicazione.
+
+La classificazione topologica descrive come la rete è costruita. Nella rete ad **anello** i computer sono uniti da un solo cavo ripiegato su se stesso in un circuito chiuso, lungo cui viaggia il segnale. Nella rete a **bus** un solo cavo collega tutti i nodi: le informazioni raggiungono tutti i computer, ma solo il destinatario le elabora (*broadcast*). Nella rete a **stella** tutti i computer fanno capo a un dispositivo centrale che smista i dati. In questo dispositivo ci sono due soluzioni: l'**hub** ripete i messaggi a tutti gli host collegati, lo **switch** li inoltra soltanto all'host destinatario.
+
+### I protocolli di accesso
+
+I **protocolli di accesso** stabiliscono, nella comunicazione tra host, chi può trasmettere, come si riceve e come comportarsi in caso di collisioni. Nelle reti ad anello si usa il *token ring*: un *token* è un gruppo di bit con informazioni di controllo che circola sull'anello, e solo l'host che lo possiede può trasmettere.
+
+La rete **Ethernet** usa il protocollo **CSMA/CD**, che rileva e corregge le collisioni dovute a messaggi inviati nello stesso momento. Ogni messaggio è trasmesso a tutti i computer del bus e ciascuno trattiene solo quelli indirizzati a sé. Per inviare, un computer attende che il bus sia libero; se avviene una collisione, dopo un intervallo ogni computer coinvolto riprova a comunicare.
+
+### Peer to peer e client/server
+
+Nelle reti **peer to peer** ogni nodo condivide dati e risorse: se un host si ferma, diventano indisponibili solo le risorse condivise da quella macchina. Nel modello **client/server** un computer chiede le informazioni (client) e un altro le fornisce (server); il server assume un ruolo di supervisione e può applicare politiche di protezione.
+
+### Commutazione di circuito e di pacchetto
+
+Le reti a commutazione collegano macchine non vicine: i dati passano di nodo in nodo lungo vari percorsi. Nella **commutazione di circuito** a ogni comunicazione è riservato un percorso (è il caso del sistema telefonico). Nella **commutazione di pacchetto** il messaggio è diviso in piccoli blocchi, i pacchetti, ciascuno con l'indirizzo di destinazione, e non esiste un percorso prestabilito: i pacchetti possono seguire strade diverse e, se uno arriva danneggiato, si ritrasmette solo quello. Per collegare due computer in segmenti di rete diversi a commutazione di pacchetto serve il **router**.
+
+### Il World Wide Web
+
+Il **World Wide Web** nasce nel 1989, quando Tim Berners-Lee, al CERN, progetta uno strumento per far scambiare materiale scientifico ai ricercatori. Si basa sull'**ipertesto**, un insieme di documenti uniti da collegamenti (*link*), che possono stare su computer diversi della rete e formano una ragnatela, il *web*. Il primo browser, WorldWideWeb, lo scrive lo stesso Berners-Lee nel 1990; nel 1993 compare Mosaic, il primo browser grafico di larga diffusione, che porta il web al grande pubblico.
+
+Il **browser** permette di navigare: il collegamento tra due computer remoti segue il modello client/server, e il browser compone al momento la pagina richiesta. Le informazioni viaggiano con il protocollo **HTTP**, oggi di regola nella versione cifrata HTTPS. Dopo Mosaic vennero Netscape e Internet Explorer, quest'ultimo ritirato da Microsoft nel 2022 e sostituito da Edge; oggi si usano anche Chrome, Firefox e Safari. I **motori di ricerca**, come Google, trovano informazioni a partire da parole chiave inserite in un'interfaccia grafica.
+
+=== pagina 5 ===
+## Capitolo 2 · Scrivere e presentare: Writer e Impress
+
+### La suite per l'ufficio e Writer
+
+**OpenOffice** è una suite di programmi per l'ufficio rilasciata con licenza di software libero e gratuita. Comprende un programma di videoscrittura, uno per le presentazioni, un foglio di calcolo, un programma di grafica e un gestore di database. Nel 2010 dal progetto originario, OpenOffice.org, è derivata LibreOffice, oggi la suite libera più diffusa; il progetto originario continua dal 2011 come Apache OpenOffice. Le due suite hanno gli stessi moduli e le stesse funzioni: quanto si descrive qui vale anche per Microsoft Word e PowerPoint.
+
+Il modulo di elaborazione testi, **Writer**, è un editor **WYSIWYG** (*what you see is what you get*): mostra sullo schermo ciò che verrà stampato. L'interfaccia è simile a quella degli altri programmi di videoscrittura. Al centro c'è l'area di inserimento, il foglio bianco con testo, immagini e oggetti; sopra, il righello, che regola tabulazioni e rientri; più in alto, la barra dei menu e la barra degli strumenti con le funzioni più usate.
+
+### La pagina e le modalità di visualizzazione
+
+In Writer l'area di inserimento è la **pagina**, composta da un'area di lavoro in cui si scrive, dai margini che ne fissano l'estensione, dalla riga di intestazione (nel margine superiore, dove si può inserire anche un'immagine) e dal piè di pagina (nel margine inferiore). Due le visualizzazioni: il layout di stampa mostra il documento come sarà stampato; il layout web lo mostra come apparirebbe in un browser, cioè come una pagina web senza divisione in pagine.
+
+I **caratteri non stampabili** svolgono funzioni di controllo e indicano un'azione particolare: premendo Invio, per esempio, si inserisce un carattere invisibile di a capo.
+
+### Gli elementi del documento
+
+Un documento si scompone in elementi: il **documento** stesso, formato da uno o più file; il **paragrafo**, il testo compreso tra due caratteri di a capo; la frase; la riga, la parte di testo che occupa la larghezza del foglio; la parola; il carattere, definito da tipo di font e dimensione.
+
+Le operazioni sui file cominciano dalla creazione (menu File, Nuovo documento, con un nome) e dal salvataggio. Il documento si stampa dalla barra degli strumenti, che però non offre l'anteprima di stampa, oppure dal menu.
+
+### Le operazioni di editing
+
+L'**editing** consiste nel selezionare blocchi di testo, spostarli, cancellarli. Le selezioni più comuni sono queste:
+
+• una parola, con il doppio clic sinistro;
+• una frase, con il triplo clic;
+• un paragrafo, con il quadruplo clic su una sua parola;
+• una porzione lunga, con un clic all'inizio e uno alla fine tenendo premuto MAIUSC;
+• più parole non vicine, selezionandole una a una con CTRL premuto;
+• una colonna di testo, trascinando il mouse con ALT premuto;
+• l'intero testo, con il comando Seleziona tutto del menu Modifica.
+
+**Copia** conserva una parte di documento da collocare altrove; **taglia** la conserva e insieme la elimina dalla posizione originaria; **incolla** la inserisce nel punto scelto. Con la copia si duplica, con il taglio si sposta. L'**incolla speciale** trasferisce il testo senza la formattazione originale.
+
+### I livelli di formattazione
+
+La formattazione è l'aspetto assunto dal testo, e opera su tre livelli.
+
+| Livello | Che cosa riguarda |
+|---|---|
+| Carattere | font, dimensione, stile (normale, grassetto, corsivo) |
+| Paragrafo | allineamento, margini, rientri, interlinea (singola, doppia, intermedia) |
+| Pagina | formato del foglio, orientamento, margini, intestazione e piè di pagina |
+
+La **giustificazione** è l'allineamento del paragrafo a entrambi i margini; l'interlinea doppia si imposta dal menu Formato, voce Paragrafo; il comando Formato pagina agisce su foglio, orientamento, margini, intestazione e piè di pagina, non sull'allineamento del testo.
+
+### Gli stili
+
+Lo **stile** è una raccolta di caratteristiche da applicare per cambiare l'aspetto del documento. Può essere di carattere (font, colore, aspetto), di paragrafo (allineamento, interlinea, rientri) o di pagina (tipo di foglio): quello di paragrafo riunisce quindi formattazioni di carattere e di paragrafo. Per crearne uno si dà un nome, si sceglie lo stile di paragrafo, si indica se è nuovo o derivato e si indica la categoria di appartenenza. Tra le operazioni di inserimento rientrano i caratteri di controllo, come le interruzioni.
+
+=== pagina 6 ===
+### Gli oggetti, le interruzioni e le didascalie
+
+Il menu Inserisci permette di aggiungere oggetti grafici (immagini, clipart, caselle di testo) e campi di testo dinamici, blocchi che si aggiornano da soli, come le didascalie e i numeri di pagina.
+
+Le **interruzioni** spostano il testo. Si inseriscono dal menu Inserisci, voce Interruzione manuale.
+
+| Interruzione | Effetto |
+|---|---|
+| Di riga | forza l'a capo dal punto scelto, senza creare un nuovo paragrafo |
+| Di colonna | porta il testo seguente nella colonna successiva |
+| Di pagina | porta il testo seguente all'inizio della pagina successiva |
+
+La **didascalia** è un'etichetta numerata che si associa a figure, disegni e tabelle e permette di richiamarli nel testo. È formata da una parte fissa iniziale (la categoria, predefinita come tabella o illustrazione), da un numero progressivo e da un testo descrittivo.
+
+### I modelli di documento
+
+Un **modello di documento** è un file di riferimento con gli elementi di formattazione necessari al proprio lavoro, come intestazioni e stili di pagina e di paragrafo. Si usa come base per altri documenti, che avranno aspetto simile.
+
+### Le presentazioni con Impress
+
+**Impress** è il modulo di OpenOffice (ora anche di LibreOffice) per le presentazioni multimediali, alternativa gratuita a Microsoft PowerPoint. L'interfaccia si apre premendo il pulsante Crea e comprende:
+
+• un'area di lavoro centrale, con la diapositiva corrente;
+• un riquadro delle diapositive a sinistra, per raggiungere in fretta le slide;
+• un pannello delle attività a destra, con le categorie Pagine master, Layout, Struttura tabella, Animazione personalizzata e Cambio diapositiva;
+• una barra di disegno in basso, con i pulsanti per gli oggetti grafici;
+• una fila di pulsanti per scegliere il tipo di vista;
+• la solita barra dei menu e la barra degli strumenti.
+
+Il pannello può essere chiuso e riaperto dal menu Visualizza. Una **presentazione** è un insieme di **diapositive** (pagine o slide), semplici o complesse, con testi, immagini e oggetti, che si guardano in più modalità dal menu Visualizza: la modalità normale mostra l'elenco a sinistra e la diapositiva corrente al centro; la modalità struttura permette di modificare solo i testi; la modalità di ordinamento serve a cambiare la sequenza delle diapositive.
+
+### Creare e organizzare le diapositive
+
+La presentazione si può creare da modello, cioè da lavori predefiniti, oppure vuota: in questo caso l'utente personalizza tutto e gestisce a mano ogni elemento grafico. Per aggiungere una diapositiva si usa la voce Nuova diapositiva, dal menu Inserisci o con il tasto destro nel riquadro delle diapositive.
+
+La **pagina master** è lo sfondo comune a tutte le diapositive: un'immagine grafica più un testo con formato e dimensioni stabiliti. Un master si applica con un clic a tutto l'insieme, oppure a poche diapositive selezionate. Il **layout** è invece la disposizione degli elementi testuali o grafici dentro la diapositiva; per i contenuti grafici c'è una barra con quattro pulsanti per altrettanti oggetti.
+
+### Transizioni, animazioni e interazioni
+
+Gli **effetti di transizione** riguardano il passaggio tra due diapositive consecutive e si impostano con la voce Cambio diapositiva. Il relativo pannello regola effetti come la velocità e la modalità di avanzamento: al clic oppure in automatico dopo un certo numero di secondi. La transizione agisce tra la diapositiva selezionata e quella precedente.
+
+L'**animazione personalizzata** si applica a un oggetto selezionato: gli si possono dare uno o più effetti di entrata (per esempio da destra), di uscita (per esempio in dissolvenza) o di enfasi, oppure percorsi di movimento come una rotazione.
+
+Per collocare su una diapositiva un pulsante che porti a un'altra si usa la funzione di **interazione**, che salta alla diapositiva voluta. Si traccia un rettangolo con la barra di disegno, vi si scrive con un doppio clic e si attiva il comando. Si possono anche collegare documenti esterni, avviare musica o eseguire programmi.
+
+=== pagina 7 ===
+## Capitolo 3 · Software libero, diritto d'autore e licenze
+
+### Il software nel diritto d'autore
+
+Il **programma per elaboratore** si definisce come un insieme di istruzioni, registrate su un qualunque supporto, che fanno compiere una funzione a un sistema di elaborazione elettronica. La legge italiana non ne dà una definizione: protegge i programmi «in qualsiasi forma espressi purché originali», vi comprende il materiale preparatorio ed esclude dalla tutela le idee e i principi su cui si basano. La dottrina lo riconduce ai beni immateriali, perché garantisce sia il diritto di essere riconosciuti autori della creazione sia il diritto di sfruttarla economicamente.
+
+La disciplina sta nella **legge sul diritto d'autore**, la l. n. 633/1941. I programmi sono protetti come opere letterarie (art. 2, n. 8, l. n. 633/1941; artt. 64-bis ss. l. n. 633/1941, inseriti dal d.lgs. n. 518/1992 per attuare la direttiva europea sul software, oggi dir. 2009/24/CE). La tutela nasce con la creazione: i diritti spettano all'autore originario o a chi li ha acquisiti per contratto.
+
+### La licenza d'uso e il registro dei programmi
+
+Lo strumento contrattuale che disciplina l'utilizzo di un programma è la **licenza**: il titolare dei diritti patrimoniali (licenziante) autorizza un altro soggetto (licenziatario) a compiere le attività che ricadono nei suoi diritti, come copiare, modificare, distribuire. Le licenze con cui si diffonde il software libero, detto anche open source, rappresentano un diverso modo di sviluppare e distribuire programmi, fondato sulla cessione volontaria di alcuni diritti patrimoniali dell'autore.
+
+Il **registro pubblico speciale per i programmi per elaboratore** è tenuto dalla SIAE (art. 103 l. n. 633/1941). La registrazione è facoltativa: serve soprattutto come prova. L'autore presenta il programma con una descrizione utile a identificarlo e una dichiarazione con titolo, nome e nazionalità dell'autore, nome e domicilio di chi lo ha pubblicato e ne chiede la registrazione, data e luogo di pubblicazione, più una riproduzione su supporto ottico. La SIAE rilascia un attestato di avvenuta registrazione.
+
+### Stallman, GNU e la Free Software Foundation
+
+**Richard Stallman** è l'iniziatore del software libero. Aveva diffuso gratuitamente per anni i suoi programmi per incoraggiare versioni migliorate e nel 1983 annunciò lo sviluppo di un sistema operativo distribuibile liberamente: **GNU**, acronimo ricorsivo di *GNU's not Unix*, un sistema compatibile con UNIX ma fatto soltanto di software libero. Nel 1985 fondò la **Free Software Foundation**, associazione senza scopo di lucro che sostiene il progetto GNU raccogliendo fondi.
+
+All'inizio degli anni Novanta **Linus Torvalds** si interessò al software libero e sviluppò il nucleo che completava il progetto GNU. Organizzò il lavoro in modo diverso da Stallman, affidando parti significative a programmatori volontari: venne aggiunto molto codice e il prodotto finale prese il nome di **Linux**.
+
+### L'open source e le quattro libertà
+
+La parola inglese *free* si prestava a un equivoco, perché indica sia la libertà sia la gratuità. Per mettere in luce che il pregio sta nella possibilità di migliorare e personalizzare il programma, si adottò l'espressione **open source**, cioè codice sorgente aperto alle modifiche e senza vincoli. Per coordinare i progetti, nel 1998 fu fondata la **Open Source Initiative**, di cui fu animatore Eric Raymond, con l'interesse a collaborare con le imprese.
+
+Per Stallman *free* indica libertà, quattro in particolare, dette **quattro libertà basilari**:
+
+• usare il programma per qualunque finalità;
+• esaminarne il funzionamento e adattarlo alle proprie esigenze;
+• diffondere copie, per dare una mano agli altri;
+• perfezionarlo e rendere pubblici i miglioramenti.
+
+Un programma è libero se garantisce tutte e quattro. Non deve però favorire la nascita di opere proprietarie partendo da prodotti liberi: per impedirlo Stallman ideò, con un uso particolare del diritto d'autore, il **copyleft**, che impone a ciò che è libero di restare tale. La diffusione dell'opera è presupposto perché sia libera, ma non basta distribuirla: l'assenza di vincoli permetterebbe a chiunque di modificarla e di rivenderla come software proprietario, rischio a cui il copyleft risponde.
+
+=== pagina 8 ===
+### Diritti morali, patrimoniali e licenza
+
+Per capire il copyleft occorre ricordare che il diritto italiano distingue i diritti **morali** dell'autore, inalienabili, dai diritti **patrimoniali**, che invece si possono cedere. L'ordinamento statunitense guarda soprattutto al profilo patrimoniale. Con la licenza d'uso, contratto di diritto privato, l'autore può trasferire a un altro soggetto alcuni di questi diritti.
+
+Il copyleft pretende che l'opera ridistribuita abbia la stessa licenza dell'opera di partenza, così da assicurare in modo permanente le libertà del software libero.
+
+### La GNU General Public License
+
+La **GPL** è la licenza principale con cui Stallman ha diffuso il copyleft. Nella versione 2 del 1991, con condizioni numerate da 0 a 12, non compare alcuna garanzia sul prodotto ceduto, a tutela dell'autore originario. Secondo l'art. 1 della GPL v2 si possono distribuire copie del programma non modificato anche a pagamento; secondo l'art. 2 della GPL v2 lo si può modificare e diffondere a propria volta. Fa eccezione solo il paese di destinazione le cui norme siano in contrasto con la licenza: per quel paese il titolare originario può escludere la distribuzione (art. 8 della GPL v2).
+
+Chi modifica e poi diffonde un programma coperto da GPL deve rilasciarlo alle condizioni della stessa licenza: è la **clausola di viralità**, che contagia ogni opera derivata e si propaga all'infinito. La versione oggi vigente è la GPL v3, del 29 giugno 2007, con condizioni in sezioni numerate da 0 a 17; la v2 è ancora usata da molti programmi, come il kernel Linux. Il principio del copyleft e la clausola di viralità non cambiano da una versione all'altra, e lo stesso vale per la LGPL, anch'essa oggi alla versione 3 (2007).
+
+### La LGPL
+
+La viralità può essere inaccettabile per chi produce software proprietario e vuole usare parti di programmi coperti da copyleft: se si impiegano librerie sotto GPL, l'intero pacchetto può essere considerato opera derivata, distribuibile solo con la GPL. Per risolvere il problema è nata la **LGPL**, per le librerie che si usano dentro programmi con licenza proprietaria.
+
+Il copyleft si applica solo alle librerie, che restano modificabili e vengono distribuite con la LGPL, mentre il resto può rimanere proprietario. Il prodotto finale è accompagnato da due licenze, la proprietaria e la LGPL per le librerie collegate. Si parla di **copyleft debole**, a differenza di quello forte della GPL.
+
+### Il software open source
+
+Le licenze open source sono di due tipi. Quelle **copyleft** impongono il rispetto delle libertà basilari e prevedono sanzioni giuridiche in caso contrario; quelle **non copyleft** permettono al licenziatario di trasformare l'opera ricevuta in un prodotto a diritti riservati.
+
+È della Open Source Initiative la **Open Source Definition**, un decalogo con gli standard che ogni licenza open source deve rispettare. Tra le regole, la libera distribuzione di programmi inclusi in raccolte più ampie e la disponibilità del codice sorgente anche per le modifiche non ufficiali, da raccogliere in **patch** separate dal codice sorgente originale dell'autore, a garanzia contro i malfunzionamenti del prodotto derivato. La patch è un software che corregge errori o punti deboli del programma principale.
+
+### La licenza per la documentazione: GFDL
+
+Stallman riteneva che ogni software dovesse avere un manuale. La Free Software Foundation creò allora un contratto di licenza per la documentazione: la **GNU Free Documentation License (GFDL)**. L'obiettivo iniziale era diffondere manuali liberi abbinati a software in copyleft; poi la GFDL fu usata per qualsiasi opera tecnico-funzionale. I due testi più rilevanti per la documentazione libera sono la GFDL, della FSF, per le opere tecnico-funzionali, e le licenze Creative Commons, per le opere artistico-espressive.
+
+=== pagina 9 ===
+### Opere derivate e collezioni
+
+Un'**opera derivata** è il frutto di un rifacimento sostanziale: i diritti sulle modifiche spettano a chi le ha prodotte, ma serve il permesso dell'autore originario, che ha il diritto esclusivo di modifica. Nei contenuti liberi l'autorizzazione è concessa dalla licenza stessa.
+
+Il diritto esclusivo di pubblicazione riguarda anche le **collezioni**, insiemi di opere intere, in forma originale, dotate di autonomia, e si può trasferire con una licenza. GFDL e Creative Commons le trattano come opere non derivate, ma in modo diverso: per la GFDL sono insiemi di opere sotto la stessa licenza e danno sempre un'opera GFDL; per le Creative Commons la collezione può contenere opere indipendenti, senza che l'intera raccolta abbia la stessa licenza.
+
+### Le regole della GFDL
+
+La **GFDL** è una forma di copyleft: consente copia e ridistribuzione, con o senza modifiche, purché ogni derivato resti libero. Il testo della licenza non si può modificare e va allegato integro a ogni opera derivata. La clausola di viralità tipica della GPL vale anche qui, per mantenere le libertà basilari nelle opere documentali.
+
+Una **sezione secondaria** è un capitolo staccato dal documento principale: se tolta, non cambia in modo significativo il documento. La **sezione secondaria invariante** deve invece restare inalterata nelle opere derivate, perché contiene riflessioni o contenuti ideologici di alcuni autori. Poiché quelle sezioni non si possono modificare, la libertà di modifica resta limitata e il copyleft è soltanto parziale.
+
+Per le opere documentali ciò che corrisponde al codice sorgente è la **copia trasparente**, versione modificabile con programmi di videoscrittura o editor grafici pubblici; le altre copie sono **opache**. I testi di copertina, brevi annotazioni che l'editore può collocare sul fronte e sul retro del volume, contano al massimo cinque parole quelli di copertina e venticinque quelli di retrocopertina. Chi distribuisce più di cento copie opache deve allegare a ciascuna una copia trasparente o indicare dove scaricarla in rete, così che l'opera resti modificabile da chiunque.
+
+### Le condizioni per le opere derivate e le raccolte
+
+Una versione modificata deve avere un titolo diverso dall'originale; indicare nel frontespizio autori originari, autori delle modifiche ed editori; conservare le note di copyright e tutte le sezioni invarianti; riportare la nota di licenza che consente di usare, modificare e ridistribuire; includere una copia inalterata della GFDL. Una **collezione** riunisce opere autonome non modificate, da cui si può estrarre un documento e distribuirlo da solo, nei termini della licenza e con una sua copia. Una **combinazione** è formata da documenti sotto GFDL modificati e fusi. Un **aggregato** è una raccolta di un'opera, o di suoi derivati, con documenti indipendenti sotto licenze diverse dalla GFDL, distribuiti sullo stesso supporto.
+
+### Le licenze Creative Commons
+
+**Creative Commons** è un'associazione senza scopo di lucro, fondata nel 2001, che promuove la condivisione delle opere artistico-espressive, allargando gli orizzonti della GFDL. Le sue licenze si compongono di quattro elementi:
+
+• **Attribution** (BY), obbligo di indicare l'autore originario;
+• **No Derivs** (ND), divieto di modificare l'opera;
+• **No Commercial** (NC), divieto di uso commerciale;
+• **Share Alike** (SA), obbligo di usare la stessa licenza.
+
+Il licenziante sceglie quali opzioni attivare sull'opera che distribuisce; solo l'attribuzione è un termine fisso. ND e SA si escludono a vicenda, perché la prima vieta le opere derivate e la seconda le ammette purché con la stessa licenza: perciò le combinazioni sono sei (BY, BY-SA, BY-ND, BY-NC, BY-NC-SA, BY-NC-ND). Le licenze vigenti sono quelle della versione 4.0 Internazionale; esiste anche lo strumento CC0, per rinunciare a tutti i diritti. Di ogni licenza esistono tre formati: il **Legal Code**, che è il contratto con le clausole, il **Commons Deed**, sintesi grafica senza valore legale di libertà e obblighi, e il **Digital Code**, righe di codice che i motori di ricerca possono individuare.
+
+La licenza meno restrittiva è la sola Attribuzione; tra quelle che contengono anche NC o ND, la BY-SA è la più liberale.

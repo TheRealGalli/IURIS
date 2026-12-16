@@ -204,12 +204,14 @@ IURIS/
 ```
 
 - Lo **slug** di una materia deriva dal nome della cartella (`Diritto Costituzionale` → `diritto-costituzionale`).
-- Una cartella materia entra nell'app solo quando `05 - Contenuti/` ha almeno un `uNN.json`: prima il sync la
-  salta («in preparazione»). Dal primo `uNN.json` la materia è nel manifest e `check-corsi` pretende che sia
-  in un corso e non più tra gli `inArrivo`: fai il passo 6 qui sotto insieme alla prima unità.
-- `.gitignore` pubblica solo cartelle elencate: per una nuova materia vanno aggiunte le tre righe
-  `!/<Materia>/`, `/<Materia>/*`, `!/<Materia>/05 - Contenuti/` (copia lo schema delle altre). I PDF sono esclusi
-  ovunque, tranne quelli elencati per `studio/public/originali/`.
+- **Tabella unica delle materie** `studio/src/data/catalogo-materie.json` (dal 15 dicembre 2026): per ogni materia
+  slug, cartella, nome, colore, `stato` e, per ogni classe, anno (o `opzionale`), semestre, CFU, docente. Da lì
+  derivano corsi, docenti, materie «in arrivo» e gruppi per anno dell'app (`corsi.ts` tiene a mano solo le tre classi).
+  Una cartella entra nel manifest solo se è nella tabella con `stato: "pronta"` e ha almeno un `uNN.json`; con unità
+  ma assente o «in-arrivo» il sync la salta con un avviso (una materia a metà non rompe build e controlli).
+- `.gitignore` ha una regola generale: di ogni cartella di primo livello si pubblica solo `05 - Contenuti/`
+  (eccezioni: `studio/`, `piani/`, `.github/` intere; `_fonti-anni/`, `volantino/` e cartelle nascoste fuori).
+  Una materia nuova non richiede righe. I PDF sono esclusi ovunque, tranne quelli elencati per `studio/public/originali/`.
 - L'app si pubblica su GitHub Pages dal ramo `main` (`.github/workflows/pages.yml`): tutto ciò che va in git
   finisce online. Niente dati personali di terzi (vedi la nota sul PDF di costituzionale nel suo piano).
 
@@ -232,22 +234,41 @@ IURIS/
 
 1. **Fonti** in `<Materia>/00 - Appunti e fonti/`. Testo per pagina in `00 - Appunti e fonti/testo/`
    (righe `=== pagina N ===`): comodo da leggere a blocchi di 8–12 pagine.
-2. **`05 - Contenuti/materia.json`**: nome, breve, docente, manuale, fonte (o `fonti` se i testi sono più d'uno),
-   pagine, `colore`. Il colore deve essere diverso da quello di tutte le altre materie e di quelle «in arrivo».
+2. **Riga nella tabella** `studio/src/data/catalogo-materie.json` (solo il coordinatore), con `stato: "in-arrivo"`:
+   lo slug deriva dalla cartella e non cambia più; colore `#rrggbb` diverso dalle altre materie della stessa classe;
+   `classi` con anno (o `"opzionale": true`), semestre, CFU, docente per ogni classe che ha l'esame. Il riquadro
+   compare subito, spento, nel gruppo del suo anno. **`05 - Contenuti/materia.json`**: nome (uguale alla tabella),
+   breve, docente, manuale, fonte (o `fonti`), pagine; il colore che conta è quello della tabella.
 3. **Unità** `uNN.json`, una per capitolo, nel formato di `studio/CONTENUTI.md`. Dopo ognuna:
    `node studio/scripts/validate-content.mjs "<Materia>/05 - Contenuti/uNN.json"` (gli avvisi non bloccano,
    gli errori sì). Ne basta una scritta bene per prendere il ritmo; poi le altre vanno più veloci.
-4. **Sync**: `cd studio && node scripts/sync-content.mjs` stampa le statistiche e gli id citati ma non definiti.
+4. **Sync**: `cd studio && node scripts/sync-content.mjs` (o `--solo <slug>`) stampa le statistiche e gli id citati
+   ma non definiti. Finché la riga è «in-arrivo» la materia resta fuori dal manifest.
 5. **`glossario.json`**: per ogni persona serve una `premessa` («Giurista italiano (1909–2004), …»), altrimenti
    la domanda di glossario «Chi era…?» parte con una frase vaga e `check-domande` la segnala. Vale anche per
    opere e voci la cui definizione comincia con «Citato…», «Negli appunti…».
-6. **Corso**: in `studio/src/data/corsi.ts` aggiungi lo slug alle `materie` del corso giusto e togli la materia da
-   `inArrivo` (in **tutti** i corsi che la elencano: un nome «in arrivo» uguale a una materia vera fa fallire
-   `check-corsi`). Aggiorna di conseguenza le attese in `studio/scripts/check-corsi.mjs`.
-7. **Originali** (testo integrale dei PDF, facoltativo ma utile): vedi sotto.
+6. **Pubblicazione**: quando le unità sono complete e validate, nella tabella `stato: "pronta"` (e `originali: true`
+   se ha un testo negli Originali), poi sync. `check-corsi` controlla per invarianti: niente da aggiornare lì.
+7. **Originali** (testo integrale dei PDF, facoltativo ma utile): vedi sotto; una riga per documento in
+   `studio/scripts/attese-originali.json`.
 8. **Controlli**: `cd studio && npm run build && npm run check:build`. Ci vogliono alcuni minuti
    (l'ultima parte prova l'app su 11 dispositivi con Playwright).
 9. Aggiorna la tabella delle materie in `README.md`.
+
+### Norme (codici, leggi, trattati oltre a c.c. e Cost.)
+
+- Le raccolte sono in `Norme/<id>/` (`norme.json` e `norme/<libro>.json` in git; `fonte/`, le pagine scaricate, no),
+  comuni a tutte le materie. Una materia le dichiara nella sua riga di `catalogo-materie.json`: `"norme": ["codice-penale", …]`.
+  Il sync le pubblica in `public/content/_norme/` e scrive il registro `src/lib/atti.json`; si caricano solo quando servono.
+- **Aggiungere una raccolta**: una riga nel `CATALOGO` di `studio/scripts/norme-normattiva.py` (o in `ATTI` di
+  `norme-ue.py`) con URN, sigla e citazioni in più (le forme «l. n. N/AAAA» si generano da sole; ogni sigla diversa da
+  quelle degli altri atti), poi `/usr/bin/python3 studio/scripts/norme-normattiva.py <id>`
+  e `node studio/scripts/check-norme.mjs <id>` (con `--rete` rilegge un campione sulla pagina ufficiale). Aggiornare un
+  testo: rilanciare lo stesso comando. Dettagli e vigenza: `piani/fase-anni/resoconti/norme.md`.
+- **Come si cita** nelle lezioni, voci e domande: sempre la sigla dopo il numero, come in `piani/fase-anni/brief.md` § 4
+  («art. 575 c.p.», «artt. 2 e 3 St. lav.», «art. 267 TFUE», «art. 21-octies l. n. 241/1990», «art. 4 d.lgs. n. 23/2015»,
+  «art. 1, comma 20, l. n. 76/2016»). Diventano da sole collegamenti (scheda al passaggio, `/norme/<id>/<n>` al clic);
+  un numero senza sigla resta della materia (c.c. in privato, Cost. in costituzionale). `check-norme.mjs --build` è in `check:build`.
 
 ### Qualità dei contenuti: cosa ha funzionato
 
@@ -305,8 +326,8 @@ IURIS/
    fondo a un testo (Romano, età regia alle pp. 236–250) si leggono così al loro posto senza rinumerare pagine e blocchi
    (`src/lib/ordine-sezioni.ts`). Nel codice, «sezione precedente/successiva» = ordine di lettura; confini e pagine
    condivise = ordine delle pagine (`sezioniPerPagine`).
-7. Aggiorna i conteggi in `scripts/check-estrazione-letture.mjs` (numero di PDF e di pagine, elenco delle materie),
-   `scripts/check-originali.mjs` e l'elenco delle materie in `scripts/check-review-plan.mjs`.
+7. Aggiungi la riga del documento in `scripts/attese-originali.json` (id, materia, pagine, pdf): i totali di
+   `check-estrazione-letture.mjs` e `check-originali.mjs` si calcolano da lì; `check-review-plan.mjs` legge il manifest.
 
 ## Progressi di chi studia: che cosa non si tocca
 

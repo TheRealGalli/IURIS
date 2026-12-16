@@ -1,0 +1,7 @@
+## piano
+- [generale] programma: il PDF si chiama «Diritto agrario dell'UE», ma il manuale (Germanò, Manuale di diritto agrario, 10ª ed. 2026) e la docente delle domande (Genovese) sono di Diritto agrario (II semestre, Cristallo e Genovese); Diritto agrario dell'Unione europea (I semestre, Canfora e Cristallo) usa Costato – Russo. La materia è intestata a Diritto agrario: va confermato.
+- [generale] programma: il riassunto copre solo la parte agroalimentare del manuale Germanò; mancano fonti del diritto agrario, proprietà fondiaria, contratti agrari, imprese e società agricole oltre la nozione, ambiente e territorio. L'impresa agricola è integrata con il riassunto del Buttaro (unità 7, lo stesso testo di Diritto commerciale 1). Da dire chiaramente nel programma della materia.
+- [u01-l2, u02-l1] aggiornamento: agg-03 (reg. (UE) 2019/1381 sulla trasparenza) non riletto su EUR-Lex, che blocca le richieste automatiche: formulazione prudente.
+- [u06-l1] aggiornamento: agg-13 (deleghe agli organismi di controllo, norma UNI CEI EN ISO/IEC 17065) non riletto sul testo del reg. (UE) 2017/625: formulazione prudente.
+- [u04-l1] aggiornamento: agg-09, proroga dei decreti italiani sull'origine fino al 31 dicembre 2026 letta su fonte camerale, non in Gazzetta Ufficiale; una nuova proroga dopo dicembre 2026 è possibile.
+- [u03-l3] aggiornamento: l. n. 172/2023 (carne coltivata e denominazioni di carne per prodotti vegetali): compatibilità con il diritto dell'Unione e con le nuove regole UE del 2026 sui nomi della carne non verificata.

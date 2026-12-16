@@ -1,0 +1,1482 @@
+{
+  "id": "u05",
+  "ordine": 5,
+  "titolo": "Posta elettronica, PEC e identità digitale",
+  "capitolo": "Capitolo 5",
+  "pagine": [
+    14,
+    16
+  ],
+  "abstract": "Come funziona la posta elettronica e che cosa la rende «certificata». L'unità spiega i protocolli SMTP e POP3, i tre punti del servizio PEC, le ricevute e la busta di trasporto, i casi di virus e di ritardo, il valore legale della PEC come una raccomandata con ricevuta di ritorno, e poi il domicilio digitale con i suoi indici (INAD, INI-PEC, IPA) e l'identità digitale (SPID, CIE, CNS). Serve all'esame scritto, che chiede ricevute, ritardi e natura della PEC.",
+  "note": "Aggiornato: la PEC è regolata dal d.P.R. n. 68/2005 e non dalla legge n. 16 del 2003; l'indirizzo PEC è oggi un domicilio digitale e i servizi online delle amministrazioni si usano solo con SPID, CIE o CNS.",
+  "noteRedazione": [
+    "Pagine IURIS 14-16 (testo IURIS g2), che riscrivono le pp. 14-16 dell'ossatura: pp. 12-14 della dispensa (posta elettronica e PEC) e p. 16 pagina di aggiornamento compilata sulle fonti ufficiali. La p. 15 contiene solo la fine del tema dei virus e dei ritardi (113 parole nella fonte).",
+    "agg-06 (pp. 14-15): PEC regolata dal d.P.R. 11 febbraio 2005, n. 68, emanato in base all'art. 27 l. n. 3/2003 e in vigore dal 13 maggio 2005, e dall'art. 48 d.lgs. n. 82/2005; elenco dei gestori tenuto dall'AgID (d.l. n. 83/2012) al posto di DigitPA; obbligo di PEC per le società dal 2008 (d.l. n. 185/2008). Fonte: Normattiva, d.P.R. n. 68/2005 (piano, 15 dicembre 2026).",
+    "agg-07 (pp. 15-16): domicilio digitale (art. 3-bis d.lgs. n. 82/2005), indici INI-PEC (art. 6-bis), IPA (art. 6-ter) e INAD (art. 6-quater); SPID (art. 64), CIE (art. 66), CNS; accesso ai servizi della PA solo con SPID, CIE o CNS dal 28 febbraio 2021 (art. 64, comma 3-bis, come modificato dal d.l. n. 76/2020); app IO (art. 64-bis) e pagoPA (art. 5). Fonte: Normattiva, d.lgs. n. 82/2005 (piano, 15 dicembre 2026).",
+    "Errore della fonte corretto (p. 14): «La PEC è stata istituita con la legge n. 16 del 2003»; la disciplina è del d.P.R. n. 68/2005.",
+    "Avvisi di ritardo (p. 15): la dispensa dice «12 o 24 ore»; secondo le regole tecniche (d.m. 2 novembre 2005, allegato tecnico) il gestore del mittente avvisa il mittente se manca la ricevuta di presa in carico entro 12 ore, e con un secondo avviso se non arriva entro le 24 ore dall'invio (l'art. 8 d.P.R. n. 68/2005 prevede che la mancata consegna sia comunicata al mittente entro 24 ore). Non riletto sul testo integrale del d.m.; la formulazione della sintesi è prudente.",
+    "Requisiti dei gestori (p. 14): capitale sociale non inferiore a un milione di euro e polizza assicurativa, come nella dispensa (non riletti sul d.P.R. n. 68/2005); conservazione del registro delle operazioni per almeno 30 mesi, come nella dispensa. Ray Tomlinson: 1971 primo messaggio, 1972 il simbolo chiocciola, come nella dispensa.",
+    "Quiz esame-quiz-60: il quesito originale propone come opzione un indirizzo completo con il simbolo chiocciola; per non scrivere indirizzi si chiede quale struttura sia valida (nome utente, chiocciola, nome del servizio, dominio), descritta a parole.",
+    "Eventi: d.l. n. 185/2008 del 29 novembre 2008 e d.l. n. 76/2020 del 16 luglio 2020 (date da manuale, non riportate nella fonte e non rilette su Normattiva); il 28 febbraio 2021 è nella fonte."
+  ],
+  "lezioni": [
+    {
+      "id": "u05-l1",
+      "titolo": "Posta elettronica e funzionamento della PEC",
+      "pagine": [
+        14,
+        14
+      ],
+      "minuti": 40,
+      "sintesi": "### La posta elettronica\n\nLa [[posta-elettronica|posta elettronica]] nasce nel 1971, quando l'ingegnere informatico [[ray-tomlinson|Ray Tomlinson]] ideò un sistema per far viaggiare messaggi da un computer all'altro. L'anno seguente adottò il simbolo della chiocciola per separare le parti dell'indirizzo e scrisse il primo programma di gestione, capace di elencare, leggere, archiviare e rispondere ai messaggi. I vantaggi sono i costi minimi, la rapidità di invio e la possibilità di accludere allegati. Per usarla servono un collegamento a internet e una casella con un indirizzo personale. Le funzioni tipiche sono: scrivere e ricevere messaggi di testo; inviare lo stesso messaggio a molti destinatari nello stesso istante; allegare più file; tenere rubriche; cifrare i messaggi in uscita.\n\n### L'indirizzo e i protocolli\n\nLa chiocciola separa il **nome dell'utente** dal **nome del servizio** presso cui si è registrato, per esempio un fornitore di posta gratuita; dopo il nome del servizio c'è un suffisso, come .it o .com, che indica lo Stato o il tipo di organizzazione del fornitore. Il servizio richiede strutture che gestiscano le caselle e smistino i messaggi, e lo smistamento avviene con due [[protocolli-smtp-e-pop3|protocolli]]: chi scrive consegna il messaggio al proprio fornitore, che lo passa al fornitore del destinatario secondo il protocollo **[[protocolli-smtp-e-pop3|SMTP]]**; chi legge con un programma di posta installato sul computer (*client*) scarica i messaggi dal server con il protocollo **[[protocolli-smtp-e-pop3|POP3]]**.\n\n| Modo di lettura | Vantaggi | Svantaggi |\n|---|---|---|\n| Accesso web | Nessuna installazione; si legge da qualsiasi luogo | Serve la connessione a internet |\n| Client di posta | Protezione dei messaggi, [[firma-digitale|firma digitale]] con certificati, lettura anche senza connessione | Va installato e configurato; i vecchi messaggi si leggono solo su quel computer |\n\n### La PEC: natura e fonte\n\nLa [[posta-elettronica-certificata|posta elettronica certificata]] ([[posta-elettronica-certificata|PEC]]) parifica la [[posta-elettronica|posta elettronica]] a una raccomandata, così che invio e ricezione abbiano valore legale e siano opponibili ai terzi. Spesso la si fa risalire alla legge n. 16 del 2003, ma è un errore: la disciplina è nel d.P.R. 11 febbraio 2005, n. 68, emanato in attuazione dell'art. 27 l. n. 3/2003 e in vigore dal 13 maggio 2005, e nell'art. 48 d.lgs. n. 82/2005. Dal 2008 le società che si costituiscono devono indicare l'indirizzo [[posta-elettronica-certificata|PEC]] nella domanda di iscrizione al registro delle imprese. A tutti gli effetti di legge vale come una raccomandata con [[ricevute-pec|ricevuta]] di ritorno: il messaggio si considera consegnato quando diventa accessibile dalla casella del destinatario, perciò entrambi devono avere un indirizzo [[posta-elettronica-certificata|PEC]]. Il [[gestore-pec|gestore]] firma elettronicamente ogni messaggio, e i [[gestore-pec|gestori]] sono iscritti in un elenco tenuto oggi dall'[[agenzia-per-l-italia-digitale|AgID]] (un tempo da DigitPA), che controlla un capitale sociale non inferiore a un milione di euro e un'assicurazione contro i rischi dell'attività.\n\n### I soggetti e i tre punti del servizio\n\nInteragiscono tre soggetti: il mittente, il destinatario e il [[gestore-pec|gestore]], che garantisce il recapito e l'integrità del messaggio. I messaggi viaggiano tra due domini certificati, ciascuno con un server in cui si distinguono tre punti.\n\n| Punto | Che cosa fa | [[ricevute-pec|Ricevuta]] o avviso |\n|---|---|---|\n| Accesso | Verifica l'utente e i virus | [[ricevute-pec|Ricevuta]] di accettazione (o avviso di mancata accettazione) |\n| Ricezione | Riceve il messaggio, controlla virus e integrità | [[ricevute-pec|Ricevuta]] di presa in carico |\n| Consegna | Verifica provenienza e correttezza, lo colloca nella casella | [[ricevute-pec|Ricevuta]] di avvenuta consegna (o avviso di [[mancata-consegna-pec|mancata consegna]]) |\n\n### Le fasi dell'invio e le ricevute\n\nIl messaggio passa dal punto di accesso del server di partenza, che controlla l'identità del mittente e i virus: se trova problemi lo respinge e avvisa della mancata accettazione. Altrimenti lo racchiude in una [[busta-di-trasporto|busta di trasporto]], che contiene anche i dati di certificazione, cioè l'ora dell'invio e la [[firma-digitale|firma digitale]] del [[gestore-pec|gestore]]. Il punto di ricezione verifica l'integrità della busta e manda al mittente la [[ricevute-pec|ricevuta]] di presa in carico, poi inoltra la busta al punto di consegna, che la colloca nella casella del destinatario. Nello stesso momento il [[gestore-pec|gestore]] di partenza riceve il certificato di avvenuta consegna. Al mittente arrivano dunque due [[ricevute-pec|ricevute]]: quella di accettazione e quella di consegna. Se la [[posta-elettronica-certificata|PEC]] è diretta a una casella ordinaria il messaggio parte regolarmente ma non arriva la [[ricevute-pec|ricevuta]] di consegna.\n\nIl vantaggio rispetto alla posta ordinaria è la prova: con un messaggio normale non si può dimostrare di averlo inviato né che sia arrivato, mentre le ricevute della [[posta-elettronica-certificata|PEC]], firmate dal [[gestore-pec|gestore]], attestano ora e momento di invio e di consegna. Ne deriva che la consegna non dipende dal fatto che il destinatario legga il messaggio, ma dal momento in cui questo è a sua disposizione nella casella.\n\n### I compiti dei gestori e il profilo probatorio\n\nI [[gestore-pec|gestori]] rilasciano le ricevute di accettazione e di consegna e conservano per almeno trenta mesi, in un registro informatico, la traccia delle operazioni svolte. Con la [[posta-elettronica-certificata|PEC]] il documento si considera inviato dal mittente quando è trasmesso e consegnato al destinatario quando è disponibile all'indirizzo che questi ha dichiarato; ricevute e [[busta-di-trasporto|buste]] sono firmate elettronicamente, per verificare provenienza, integrità e autenticità. La [[posta-elettronica-certificata|PEC]] certifica l'identità degli utenti ma non garantisce il contenuto né l'autenticità del messaggio: per questo serve in più una firma elettronica. Se trova un virus, il [[gestore-pec|gestore]] ferma il messaggio e ne avvisa il mittente.",
+      "puntiChiave": [
+        "La posta elettronica nasce con Ray Tomlinson nel 1971; il simbolo della chiocciola separa nome dell'utente e nome del servizio.",
+        "L'invio tra fornitori avviene con il protocollo SMTP; chi legge con un client scarica i messaggi con POP3, mentre l'accesso web non richiede installazione.",
+        "La PEC equivale a una raccomandata con ricevuta di ritorno ed è disciplinata dal d.P.R. n. 68/2005 e dall'art. 48 d.lgs. n. 82/2005, non dalla legge n. 16 del 2003.",
+        "Nell'invio agiscono mittente, destinatario e gestore; il gestore ha un punto di accesso, uno di ricezione e uno di consegna.",
+        "Il punto di accesso emette la ricevuta di accettazione, quello di ricezione la ricevuta di presa in carico, quello di consegna la ricevuta di avvenuta consegna.",
+        "La busta di trasporto contiene il messaggio con l'ora dell'invio e la firma digitale del gestore.",
+        "Il messaggio è consegnato quando è accessibile dalla casella del destinatario; verso una casella ordinaria non arriva la ricevuta di consegna.",
+        "La PEC certifica l'identità degli utenti ma non garantisce il contenuto: serve una firma elettronica."
+      ],
+      "memoria": [
+        {
+          "voce": "Tomlinson",
+          "dettaglio": "primo messaggio nel 1971, chiocciola nel 1972"
+        },
+        {
+          "voce": "Protocolli",
+          "dettaglio": "SMTP per l'invio, POP3 per scaricare la posta"
+        },
+        {
+          "voce": "d.P.R. n. 68/2005",
+          "dettaglio": "disciplina la PEC, in vigore dal 13 maggio 2005"
+        },
+        {
+          "voce": "Ricevute al mittente",
+          "dettaglio": "accettazione e avvenuta consegna"
+        },
+        {
+          "voce": "Presa in carico",
+          "dettaglio": "ricevuta del punto di ricezione al gestore del mittente"
+        },
+        {
+          "voce": "Registro delle operazioni",
+          "dettaglio": "conservato almeno 30 mesi"
+        },
+        {
+          "voce": "Requisiti dei gestori",
+          "dettaglio": "capitale non inferiore a un milione di euro e polizza assicurativa"
+        }
+      ],
+      "concetti": [
+        "posta-elettronica",
+        "ray-tomlinson",
+        "protocolli-smtp-e-pop3",
+        "posta-elettronica-certificata",
+        "gestore-pec",
+        "ricevute-pec",
+        "busta-di-trasporto"
+      ]
+    },
+    {
+      "id": "u05-l2",
+      "titolo": "Valore legale della PEC, domicilio digitale e identità digitale",
+      "pagine": [
+        15,
+        16
+      ],
+      "minuti": 35,
+      "sintesi": "### Virus nel messaggio e ritardi\n\nLa presenza di un virus nel testo o in un allegato può essere scoperta dal sistema del mittente o da quello del destinatario. Se la rileva il [[gestore-pec|gestore]] del mittente, questi deve fermarsi senza inoltrare il messaggio e darne avviso a chi lo ha spedito; se la rileva il server del destinatario, questo non può recapitare il messaggio e deve segnalarlo al server del mittente con una notifica. Sono casi di [[mancata-consegna-pec|mancata consegna]].\n\nUn altro caso è il ritardo. Se entro dodici ore dall'invio manca la [[ricevute-pec|ricevuta]] di presa in carico, il [[gestore-pec|gestore]] del mittente avvisa il mittente che il messaggio potrebbe non raggiungere il destinatario, con un avviso di [[mancata-consegna-pec|mancata consegna]] per superamento dei tempi; se passano altre dodici ore senza [[ricevute-pec|ricevuta]], parte un secondo avviso, entro le ventiquattro ore dall'invio (art. 8 d.P.R. n. 68/2005 e regole tecniche). Così i ritardi si **rilevano** al [[gestore-pec|gestore]] del mittente, perché è lui a non ricevere la [[ricevute-pec|ricevuta]] di presa in carico del [[gestore-pec|gestore]] del destinatario.\n\n| Caso | Chi lo scopre | Che cosa riceve il mittente |\n|---|---|---|\n| Problemi di identità o virus al punto di accesso | Il [[gestore-pec|gestore]] del mittente | Messaggio respinto e avviso di mancata accettazione |\n| Virus trovato dal server del destinatario | Il server del destinatario | Messaggio non consegnato; notifica al [[gestore-pec|gestore]] del mittente, che avvisa |\n| Manca la [[ricevute-pec|ricevuta]] di presa in carico | Il [[gestore-pec|gestore]] del mittente | Primo avviso dopo dodici ore, secondo entro le ventiquattro ore dall'invio |\n\nIl senso della regola è che il mittente non resti mai nel dubbio: con la posta tradizionale una raccomandata smarrita si scopre tardi, mentre la [[posta-elettronica-certificata|PEC]] segnala subito che qualcosa non ha funzionato, così che si possa rimediare con un nuovo invio o con un altro mezzo prima della scadenza di un termine.\n\n### Il valore legale della PEC\n\nLa [[posta-elettronica-certificata|PEC]] è regolata dal d.P.R. n. 68/2005 e dall'art. 48 d.lgs. n. 82/2005. Mandare un documento informatico via [[posta-elettronica-certificata|PEC]] equivale, se la legge non dispone altrimenti, a una notificazione per mezzo della posta, e data e ora di invio e di ricezione si possono opporre ai terzi se conformi alle regole tecniche. I [[gestore-pec|gestori]] sono iscritti nell'elenco dell'[[agenzia-per-l-italia-digitale|AgID]], che ha preso il posto di DigitPA. Il regolamento eIDAS prevede uno strumento europeo analogo, il servizio elettronico di recapito certificato qualificato, a cui la [[posta-elettronica-certificata|PEC]] si va conformando. Per il cittadino significa che la [[posta-elettronica-certificata|PEC]] non è soltanto una comodità: chi riceve un atto a un indirizzo [[posta-elettronica-certificata|PEC]] che risulta nei registri non può sostenere di non averlo mai visto, perché la legge si accontenta della messa a disposizione nella casella e il rischio di non aprirla grava su chi la possiede.\n\n### Il domicilio digitale e gli indici\n\nIl Codice dell'amministrazione digitale ha fatto dell'indirizzo [[posta-elettronica-certificata|PEC]] il [[domicilio-digitale|domicilio digitale]] (art. 3-bis d.lgs. n. 82/2005): l'indirizzo elettronico valido per le comunicazioni con valore legale, dove una persona riceve atti e comunicazioni. Devono averne uno le pubbliche amministrazioni, i professionisti iscritti ad albi o elenchi e le imprese iscritte al registro delle imprese; per il cittadino è facoltativo. I domicili sono raccolti in tre indici:\n\n| Indice | Chi vi compare | Riferimento |\n|---|---|---|\n| INI-[[posta-elettronica-certificata|PEC]] | Imprese e professionisti | Art. 6-bis d.lgs. n. 82/2005 |\n| [[indice-nazionale-domicili-digitali|IPA]] | Pubbliche amministrazioni | Art. 6-ter d.lgs. n. 82/2005 |\n| [[indice-nazionale-domicili-digitali|INAD]] | Cittadini che lo eleggono | Art. 6-quater d.lgs. n. 82/2005 |\n\nPer esempio, un'amministrazione che deve comunicare un atto a un'impresa cerca l'indirizzo nell'indice delle imprese e dei professionisti, mentre per scrivere a un'altra amministrazione usa l'indice delle pubbliche amministrazioni; con questi elenchi pubblici nessuno deve scambiarsi gli indirizzi per telefono o per lettera. Nell'[[indice-nazionale-domicili-digitali|indice INAD]] il cittadino può eleggere, modificare o cancellare il proprio domicilio, anche online: chi lo ha eletto riceve a quell'indirizzo le comunicazioni delle amministrazioni con valore legale.\n\n### L'identità digitale: SPID, CIE e CNS\n\nL'[[identita-digitale|identità digitale]] serve per accedere ai servizi online, pubblici e privati. Lo [[spid|SPID]] (art. 64 d.lgs. n. 82/2005) consiste in credenziali fornite da [[gestore-pec|gestori]] privati accreditati dall'[[agenzia-per-l-italia-digitale|AgID]], con tre livelli di sicurezza crescenti. La [[carta-d-identita-elettronica|carta d'identità elettronica]] ([[carta-d-identita-elettronica|CIE]], art. 66 d.lgs. n. 82/2005) è rilasciata dal Comune e prodotta dal Poligrafico e Zecca dello Stato: è un documento di riconoscimento con un microchip che permette anche di autenticarsi in rete. Esiste poi la Carta nazionale dei servizi (CNS). Dal 28 febbraio 2021 le amministrazioni aprono i servizi online solo a chi si identifica con [[spid|SPID]], [[carta-d-identita-elettronica|CIE]] o CNS (art. 64, comma 3-bis d.lgs. n. 82/2005, come modificato dal d.l. n. 76/2020), e l'art. 3-bis d.lgs. n. 82/2005 riconosce a chiunque il diritto di usare la propria [[identita-digitale|identità digitale]]. L'art. 64-bis d.lgs. n. 82/2005 prevede un punto di accesso unico ai servizi pubblici, l'app IO; i pagamenti passano da pagoPA (art. 5 d.lgs. n. 82/2005). [[spid|SPID]] e [[carta-d-identita-elettronica|CIE]], notificate alla Commissione europea, valgono anche per i servizi degli altri Stati membri per il riconoscimento reciproco dell'eIDAS. Lo schema da ricordare è questo: il [[domicilio-digitale|domicilio digitale]] serve a **ricevere** comunicazioni con valore legale, l'[[identita-digitale|identità digitale]] serve ad **accedere** ai servizi e a dimostrare chi si è; sono due strumenti diversi, anche se entrambi nascono nel Codice dell'amministrazione digitale.",
+      "puntiChiave": [
+        "Un virus nel messaggio impedisce l'invio (se lo trova il gestore del mittente) o la consegna (se lo trova quello del destinatario), con avviso al mittente.",
+        "Se manca la ricevuta di presa in carico, il gestore del mittente avvisa dopo dodici ore e di nuovo entro le ventiquattro ore dall'invio.",
+        "La PEC equivale a una notificazione per posta; data e ora sono opponibili ai terzi se rispettano le regole tecniche.",
+        "Il domicilio digitale (art. 3-bis d.lgs. n. 82/2005) è obbligatorio per PA, professionisti iscritti ad albi e imprese; facoltativo per i cittadini.",
+        "Gli indici dei domicili sono INI-PEC (imprese e professionisti), IPA (pubbliche amministrazioni) e INAD (cittadini).",
+        "L'identità digitale si prova con SPID (gestori privati accreditati dall'AgID), CIE (rilasciata dal Comune) o CNS.",
+        "Dal 28 febbraio 2021 i servizi online delle PA si usano solo con SPID, CIE o CNS; l'app IO è il punto di accesso unico e pagoPA la piattaforma dei pagamenti."
+      ],
+      "memoria": [
+        {
+          "voce": "Ritardo",
+          "dettaglio": "avviso dopo dodici ore e secondo avviso entro le ventiquattro ore dall'invio"
+        },
+        {
+          "voce": "art. 3-bis d.lgs. n. 82/2005",
+          "dettaglio": "domicilio digitale"
+        },
+        {
+          "voce": "art. 6-bis d.lgs. n. 82/2005, 6-ter, 6-quater d.lgs. n. 82/2005",
+          "dettaglio": "INI-PEC, IPA, INAD"
+        },
+        {
+          "voce": "art. 64 d.lgs. n. 82/2005",
+          "dettaglio": "SPID"
+        },
+        {
+          "voce": "art. 66 d.lgs. n. 82/2005",
+          "dettaglio": "CIE"
+        },
+        {
+          "voce": "28 febbraio 2021",
+          "dettaglio": "accesso ai servizi online delle PA solo con SPID, CIE o CNS"
+        },
+        {
+          "voce": "art. 64-bis d.lgs. n. 82/2005",
+          "dettaglio": "app IO, punto di accesso telematico"
+        }
+      ],
+      "concetti": [
+        "mancata-consegna-pec",
+        "domicilio-digitale",
+        "indice-nazionale-domicili-digitali",
+        "identita-digitale",
+        "spid",
+        "carta-d-identita-elettronica"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "posta-elettronica",
+      "nome": "Posta elettronica",
+      "tipo": "concetto",
+      "alias": [
+        "e-mail",
+        "electronic mail",
+        "email"
+      ],
+      "breve": "Servizio per scambiare messaggi con allegati tramite internet, con indirizzo personale e casella postale.",
+      "definizione": "Servizio che permette di scrivere, inviare e ricevere messaggi, anche con allegati, tramite una casella postale e un indirizzo personale, per mezzo di internet. L'indirizzo ha due parti, separate dal simbolo della chiocciola: il nome dell'utente e il nome del servizio presso cui è registrato, seguito da un suffisso come .it o .com. I vantaggi sono i costi minimi, la rapidità e gli allegati; le funzioni tipiche sono l'invio a più destinatari nello stesso momento, le rubriche e la possibilità di cifrare i messaggi. Si legge con accesso web, che non richiede installazione, o con un client di posta. Non ha valore legale se non è certificata.",
+      "pagine": [
+        14,
+        14
+      ]
+    },
+    {
+      "id": "ray-tomlinson",
+      "nome": "Ray Tomlinson",
+      "tipo": "persona",
+      "alias": [
+        "Tomlinson"
+      ],
+      "breve": "Ingegnere informatico americano che nel 1971 ideò la posta elettronica e scelse il simbolo della chiocciola.",
+      "definizione": "Ingegnere informatico americano al quale si attribuisce l'invenzione della posta elettronica: nel 1971 realizzò un progetto per inviare messaggi tra computer e nel 1972 scelse il simbolo della chiocciola per separare il nome dell'utente dal nome del servizio, e scrisse il primo programma di gestione della posta, capace di elencare, leggere, archiviare e rispondere ai messaggi. La sua scelta definì la forma degli indirizzi che usiamo ancora oggi. La data del 1971 e quella del 1972 sono quelle che si ricordano all'esame, insieme ai vantaggi del nuovo mezzo: costi minimi, rapidità di invio e possibilità di aggiungere allegati.",
+      "pagine": [
+        14,
+        14
+      ]
+    },
+    {
+      "id": "protocolli-smtp-e-pop3",
+      "nome": "Protocolli SMTP e POP3",
+      "tipo": "concetto",
+      "alias": [
+        "SMTP",
+        "POP3"
+      ],
+      "breve": "Regole con cui la posta viene inviata tra i fornitori (SMTP) e scaricata dal server sul computer dell'utente (POP3).",
+      "definizione": "I due protocolli, cioè insiemi di regole di comunicazione, che smistano la posta elettronica. **SMTP** regola l'invio: quando un utente scrive un messaggio, questo è consegnato al suo fornitore, che lo trasferisce al fornitore del destinatario secondo SMTP. **POP3** regola la ricezione con un client di posta installato sul computer: l'accesso al server avviene con POP3 e il programma scarica i messaggi sul computer, dove restano leggibili anche senza connessione, ma soltanto da quel computer. L'accesso via web, invece, non richiede alcuna installazione e funziona da qualsiasi luogo, purché ci sia una connessione a internet.",
+      "pagine": [
+        14,
+        14
+      ]
+    },
+    {
+      "id": "posta-elettronica-certificata",
+      "nome": "Posta elettronica certificata (PEC)",
+      "tipo": "istituto",
+      "alias": [
+        "PEC",
+        "posta certificata"
+      ],
+      "breve": "Posta elettronica con valore legale, equiparata alla raccomandata con ricevuta di ritorno (d.P.R. n. 68/2005).",
+      "definizione": "Servizio di posta elettronica che dà valore legale a invio e ricezione dei messaggi, rendendoli opponibili ai terzi. È disciplinata dal d.P.R. 11 febbraio 2005, n. 68, in vigore dal 13 maggio 2005, e dall'art. 48 d.lgs. n. 82/2005, e a tutti gli effetti di legge è equiparata alla raccomandata con ricevuta di ritorno. Il messaggio si considera consegnato quando è accessibile dalla casella del destinatario, perciò entrambi devono avere una casella PEC. Un gestore autorizzato firma messaggi e ricevute, garantendo provenienza e integrità; la PEC certifica l'identità degli utenti, ma non il contenuto del messaggio, per il quale serve una firma elettronica.",
+      "pagine": [
+        14,
+        14
+      ]
+    },
+    {
+      "id": "gestore-pec",
+      "nome": "Gestore di posta elettronica certificata",
+      "tipo": "organo",
+      "alias": [
+        "gestore PEC",
+        "gestori del servizio PEC",
+        "punto di accesso",
+        "punto di ricezione",
+        "punto di consegna"
+      ],
+      "breve": "Soggetto iscritto nell'elenco dell'AgID che garantisce recapito e integrità dei messaggi PEC con tre punti del servizio.",
+      "definizione": "Soggetto che offre il servizio di posta certificata, garantisce il recapito e l'integrità dei messaggi e firma elettronicamente messaggi e ricevute. È iscritto nell'elenco tenuto dall'AgID (un tempo da DigitPA), che verifica requisiti come un capitale sociale non inferiore a un milione di euro e una polizza assicurativa. Su ogni server ha tre punti: il **punto di accesso**, che controlla l'utente e i virus e rilascia la ricevuta di accettazione; il **punto di ricezione**, che riceve i messaggi, controlla i virus e rilascia la ricevuta di presa in carico; il **punto di consegna**, che verifica la provenienza, consegna nella casella e rilascia la ricevuta di avvenuta consegna. Conserva per almeno trenta mesi il registro delle operazioni.",
+      "pagine": [
+        14,
+        14
+      ]
+    },
+    {
+      "id": "ricevute-pec",
+      "nome": "Ricevute della PEC (accettazione, presa in carico, consegna)",
+      "tipo": "istituto",
+      "alias": [
+        "ricevuta di accettazione",
+        "ricevuta di presa in carico",
+        "ricevuta di avvenuta consegna"
+      ],
+      "breve": "Documenti elettronici firmati dai gestori che provano accettazione, presa in carico e consegna del messaggio PEC.",
+      "definizione": "Documenti elettronici firmati dai gestori che attestano le fasi dell'invio. La **ricevuta di accettazione** è emessa dal punto di accesso e arriva al mittente: prova che il messaggio è stato accettato dal suo gestore. La **ricevuta di presa in carico** è emessa dal punto di ricezione e arriva al gestore del mittente: attesta che il gestore del destinatario ha preso in carico la busta. La **ricevuta di avvenuta consegna** attesta che il messaggio è nella casella del destinatario ed è inviata al mittente. Al mittente giungono dunque due ricevute, accettazione e consegna; se il destinatario ha una casella ordinaria non arriva la seconda. Sono firmate elettronicamente per provare provenienza e integrità.",
+      "pagine": [
+        14,
+        14
+      ]
+    },
+    {
+      "id": "busta-di-trasporto",
+      "nome": "Busta di trasporto",
+      "tipo": "concetto",
+      "alias": [
+        "busta PEC"
+      ],
+      "breve": "Involucro firmato dal gestore che racchiude il messaggio PEC con ora di invio e dati di certificazione.",
+      "definizione": "Involucro nel quale il punto di accesso del gestore di partenza racchiude il messaggio che ha superato i controlli su identità del mittente e virus. Contiene, oltre al messaggio, i **dati di certificazione**: l'ora dell'invio e la firma digitale del gestore PEC di invio. È la busta, e non il semplice messaggio, a viaggiare tra i gestori: il punto di ricezione ne verifica l'integrità e, se tutto va bene, rilascia la ricevuta di presa in carico e la inoltra al punto di consegna, che ne esamina il contenuto e la colloca nella casella del destinatario. Anche le buste sono firmate elettronicamente, per garantire provenienza e integrità.",
+      "pagine": [
+        14,
+        14
+      ]
+    },
+    {
+      "id": "mancata-consegna-pec",
+      "nome": "Mancata consegna e ritardi della PEC",
+      "tipo": "istituto",
+      "alias": [
+        "avviso di mancata consegna",
+        "avviso di mancata accettazione"
+      ],
+      "breve": "Casi in cui la PEC non arriva: virus, mancata accettazione, ritardo; il mittente è sempre avvisato.",
+      "definizione": "Insieme dei casi in cui il messaggio PEC non è accettato o non arriva in tempo, e del relativo avviso al mittente. Se il punto di accesso trova un virus o un problema di identità, respinge il messaggio e avvisa della mancata accettazione. Se il virus è trovato dal gestore del mittente questi non inoltra il messaggio; se lo trova il server del destinatario non lo consegna e lo notifica al gestore del mittente. Per i **ritardi**, se manca la ricevuta di presa in carico entro dodici ore il gestore del mittente avvisa che il messaggio potrebbe non arrivare e, con altre dodici ore senza ricevuta, invia un secondo avviso entro le ventiquattro ore dall'invio.",
+      "pagine": [
+        15,
+        15
+      ]
+    },
+    {
+      "id": "domicilio-digitale",
+      "nome": "Domicilio digitale",
+      "tipo": "istituto",
+      "alias": [
+        "domicilio digitale",
+        "indirizzo PEC",
+        "art. 3-bis"
+      ],
+      "breve": "Indirizzo elettronico valido per le comunicazioni con valore legale (art. 3-bis d.lgs. n. 82/2005).",
+      "definizione": "Indirizzo elettronico valido ai fini delle comunicazioni elettroniche con valore legale, presso il quale una persona riceve atti e comunicazioni. È disciplinato dall'art. 3-bis d.lgs. n. 82/2005, che ha trasformato in domicilio l'indirizzo PEC. Ne devono avere uno le pubbliche amministrazioni, i professionisti iscritti ad albi o elenchi e le imprese iscritte al registro delle imprese; per i cittadini è facoltativo e si elegge nell'indice INAD. L'effetto è che le comunicazioni dell'amministrazione, inviate a quell'indirizzo, hanno valore legale. Non coincide con il domicilio civile, il luogo fisico dei propri affari, ma ne richiama la funzione di recapito certo.",
+      "pagine": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "indice-nazionale-domicili-digitali",
+      "nome": "Indici dei domicili digitali (INAD, INI-PEC, IPA)",
+      "tipo": "istituto",
+      "alias": [
+        "INAD",
+        "INI-PEC",
+        "IPA"
+      ],
+      "breve": "Elenchi dei domicili digitali: INI-PEC (imprese e professionisti), IPA (PA), INAD (cittadini).",
+      "definizione": "Elenchi pubblici nei quali sono raccolti i domicili digitali, distinti per categoria di soggetti. **INI-PEC** (art. 6-bis d.lgs. n. 82/2005) contiene i domicili di imprese e professionisti; **IPA** (art. 6-ter d.lgs. n. 82/2005), l'indice delle pubbliche amministrazioni; **INAD** (art. 6-quater d.lgs. n. 82/2005), l'indice nazionale dei domicili digitali delle persone fisiche e degli altri soggetti non obbligati a una PEC, nel quale il cittadino può eleggere, modificare o cancellare il proprio domicilio anche online. Chi lo ha eletto riceve dalle amministrazioni le comunicazioni con valore legale all'indirizzo indicato.",
+      "pagine": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "identita-digitale",
+      "nome": "Identità digitale",
+      "tipo": "concetto",
+      "alias": [
+        "identità digitale",
+        "credenziali digitali"
+      ],
+      "breve": "Insieme di credenziali con cui si accede online ai servizi pubblici e privati (SPID, CIE, CNS).",
+      "definizione": "Insieme di credenziali che servono per accedere online ai servizi pubblici e privati e permettono di dimostrare chi si è nell'ambiente digitale. In Italia gli strumenti sono lo SPID (art. 64 d.lgs. n. 82/2005), la carta d'identità elettronica (art. 66 d.lgs. n. 82/2005) e la Carta nazionale dei servizi. Dal 28 febbraio 2021 le pubbliche amministrazioni consentono l'accesso ai propri servizi in rete solo con SPID, CIE o CNS (art. 64, comma 3-bis d.lgs. n. 82/2005, come modificato dal d.l. n. 76/2020), e l'art. 3-bis d.lgs. n. 82/2005 riconosce a chiunque il diritto di usare la propria identità digitale. Il principio di riconoscimento reciproco del regolamento eIDAS fa valere SPID e CIE anche nei servizi degli altri Stati membri.",
+      "pagine": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "spid",
+      "nome": "Sistema pubblico di identità digitale (SPID)",
+      "tipo": "istituto",
+      "alias": [
+        "SPID"
+      ],
+      "breve": "Credenziali di accesso ai servizi online rilasciate da gestori privati accreditati dall'AgID, a tre livelli di sicurezza.",
+      "definizione": "Insieme di credenziali per l'accesso ai servizi online disciplinato dall'art. 64 d.lgs. n. 82/2005. Le credenziali sono rilasciate da **gestori privati accreditati dall'AgID** e hanno tre livelli di sicurezza crescente, in modo che il servizio richiesto possa pretendere una verifica più forte quando serve. Insieme alla CIE e alla CNS è uno dei tre strumenti con cui, dal 28 febbraio 2021, si accede ai servizi online delle pubbliche amministrazioni. Come la CIE, è un'identità digitale notificata alla Commissione europea: grazie al riconoscimento reciproco del regolamento eIDAS vale anche per accedere ai servizi pubblici degli altri Stati membri.",
+      "pagine": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "carta-d-identita-elettronica",
+      "nome": "Carta d'identità elettronica (CIE)",
+      "tipo": "istituto",
+      "alias": [
+        "CIE",
+        "CNS",
+        "Carta nazionale dei servizi"
+      ],
+      "breve": "Documento di riconoscimento con microchip, rilasciato dal Comune, che permette anche l'accesso online.",
+      "definizione": "Documento di riconoscimento previsto dall'art. 66 d.lgs. n. 82/2005, rilasciato dal Comune e prodotto dal Poligrafico e Zecca dello Stato, dotato di un microchip che permette anche di autenticarsi online: è quindi sia documento di identità fisico sia strumento di identità digitale. Insieme allo SPID e alla Carta nazionale dei servizi (CNS), altro strumento di accesso, è uno dei tre mezzi con cui dal 28 febbraio 2021 si accede ai servizi delle pubbliche amministrazioni (art. 64, comma 3-bis d.lgs. n. 82/2005). Notificata alla Commissione europea, la CIE consente l'accesso anche ai servizi degli altri Stati membri, in base al riconoscimento reciproco previsto dal regolamento eIDAS.",
+      "pagine": [
+        16,
+        16
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "protocolli-smtp-e-pop3",
+      "a": "posta-elettronica",
+      "tipo": "causa",
+      "etichetta": "rendono possibile la"
+    },
+    {
+      "da": "posta-elettronica",
+      "a": "ray-tomlinson",
+      "tipo": "crea",
+      "etichetta": "è stata ideata da"
+    },
+    {
+      "da": "posta-elettronica-certificata",
+      "a": "posta-elettronica",
+      "tipo": "evolve-in",
+      "etichetta": "è la versione legale della"
+    },
+    {
+      "da": "gestore-pec",
+      "a": "posta-elettronica-certificata",
+      "tipo": "crea",
+      "etichetta": "rende certificata la"
+    },
+    {
+      "da": "gestore-pec",
+      "a": "mancata-consegna-pec",
+      "tipo": "crea",
+      "etichetta": "emette gli avvisi di"
+    },
+    {
+      "da": "gestore-pec",
+      "a": "ricevute-pec",
+      "tipo": "crea",
+      "etichetta": "rilascia le"
+    },
+    {
+      "da": "gestore-pec",
+      "a": "busta-di-trasporto",
+      "tipo": "crea",
+      "etichetta": "firma la"
+    },
+    {
+      "da": "ricevute-pec",
+      "a": "mancata-consegna-pec",
+      "tipo": "causa",
+      "etichetta": "mancanti fanno scattare la"
+    },
+    {
+      "da": "busta-di-trasporto",
+      "a": "ricevute-pec",
+      "tipo": "causa",
+      "etichetta": "è seguita dalle"
+    },
+    {
+      "da": "protocolli-smtp-e-pop3",
+      "a": "posta-elettronica-certificata",
+      "tipo": "influenza",
+      "etichetta": "trasportano la"
+    },
+    {
+      "da": "mancata-consegna-pec",
+      "a": "posta-elettronica-certificata",
+      "tipo": "parte-di",
+      "etichetta": "è un caso della"
+    },
+    {
+      "da": "indice-nazionale-domicili-digitali",
+      "a": "domicilio-digitale",
+      "tipo": "parte-di",
+      "etichetta": "raccoglie i"
+    },
+    {
+      "da": "spid",
+      "a": "identita-digitale",
+      "tipo": "esempio-di",
+      "etichetta": "è uno strumento di"
+    },
+    {
+      "da": "carta-d-identita-elettronica",
+      "a": "identita-digitale",
+      "tipo": "esempio-di",
+      "etichetta": "è uno strumento di"
+    },
+    {
+      "da": "spid",
+      "a": "carta-d-identita-elettronica",
+      "tipo": "collegato",
+      "etichetta": "si affianca alla"
+    },
+    {
+      "da": "posta-elettronica-certificata",
+      "a": "domicilio-digitale",
+      "tipo": "evolve-in",
+      "etichetta": "si trasforma nel"
+    },
+    {
+      "da": "agenzia-per-l-italia-digitale",
+      "a": "gestore-pec",
+      "tipo": "influenza",
+      "etichetta": "tiene l'elenco dei"
+    },
+    {
+      "da": "agenzia-per-l-italia-digitale",
+      "a": "spid",
+      "tipo": "influenza",
+      "etichetta": "accredita i gestori dello"
+    },
+    {
+      "da": "posta-elettronica-certificata",
+      "a": "codice-dell-amministrazione-digitale",
+      "tipo": "parte-di",
+      "etichetta": "è regolata dal"
+    },
+    {
+      "da": "domicilio-digitale",
+      "a": "codice-dell-amministrazione-digitale",
+      "tipo": "parte-di",
+      "etichetta": "è previsto dal"
+    },
+    {
+      "da": "identita-digitale",
+      "a": "codice-dell-amministrazione-digitale",
+      "tipo": "parte-di",
+      "etichetta": "è prevista dal"
+    },
+    {
+      "da": "ricevute-pec",
+      "a": "firma-digitale",
+      "tipo": "collegato",
+      "etichetta": "sono firmate con la"
+    },
+    {
+      "da": "busta-di-trasporto",
+      "a": "firma-digitale",
+      "tipo": "collegato",
+      "etichetta": "reca la"
+    },
+    {
+      "da": "gestore-pec",
+      "a": "virus-informatico",
+      "tipo": "contrasta",
+      "etichetta": "blocca il"
+    },
+    {
+      "da": "virus-informatico",
+      "a": "mancata-consegna-pec",
+      "tipo": "causa",
+      "etichetta": "può provocare la"
+    },
+    {
+      "da": "regolamento-eidas",
+      "a": "identita-digitale",
+      "tipo": "influenza",
+      "etichetta": "riconosce reciprocamente la"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-posta-elettronica",
+      "anno": 1971,
+      "data": "1971",
+      "titolo": "Primo messaggio di posta elettronica",
+      "descrizione": "Nel 1971 l'ingegnere Ray Tomlinson mette a punto un sistema per inviare messaggi tra computer e l'anno seguente sceglie il simbolo della chiocciola per i suoi indirizzi. È l'origine della posta elettronica, che rende gratuiti e quasi istantanei scambi che prima richiedevano carta e tempo.",
+      "tipo": "altro",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "posta-elettronica",
+        "ray-tomlinson"
+      ]
+    },
+    {
+      "id": "ev-posta-elettronica-certificata",
+      "anno": 2005,
+      "data": "11 febbraio 2005",
+      "titolo": "Regolamento sulla posta elettronica certificata",
+      "descrizione": "Il d.P.R. n. 68/2005 disciplina la PEC, emanato in base all'art. 27 l. n. 3/2003 e in vigore dal 13 maggio 2005. Equipara l'invio certificato a una raccomandata con ricevuta di ritorno e dà valore legale a ricevute e buste firmate dai gestori, rendendo la posta elettronica opponibile ai terzi.",
+      "tipo": "legge",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "posta-elettronica-certificata",
+        "gestore-pec"
+      ]
+    },
+    {
+      "id": "ev-obbligo-pec-delle-societa",
+      "anno": 2008,
+      "data": "29 novembre 2008",
+      "titolo": "Obbligo di PEC per le società",
+      "descrizione": "Il d.l. n. 185/2008 impone alle società di dotarsi di un indirizzo PEC, da indicare nella domanda di iscrizione al registro delle imprese. È il primo passo verso un domicilio elettronico obbligatorio per imprese e professionisti, poi esteso e riordinato nel Codice dell'amministrazione digitale con l'art. 3-bis d.lgs. n. 82/2005.",
+      "tipo": "legge",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "posta-elettronica-certificata",
+        "domicilio-digitale"
+      ]
+    },
+    {
+      "id": "ev-identita-digitale",
+      "anno": 2020,
+      "data": "16 luglio 2020",
+      "titolo": "Decreto semplificazioni e identità digitale",
+      "descrizione": "Il d.l. n. 76/2020 modifica l'art. 64 d.lgs. n. 82/2005 del Codice dell'amministrazione digitale e stabilisce che le pubbliche amministrazioni consentano l'accesso ai servizi online solo con SPID, CIE o CNS. La norma sposta definitivamente l'identificazione dei cittadini dai nomi utente e password dei singoli enti all'identità digitale unica.",
+      "tipo": "legge",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "identita-digitale",
+        "spid"
+      ]
+    },
+    {
+      "id": "ev-spid",
+      "anno": 2021,
+      "data": "28 febbraio 2021",
+      "titolo": "SPID, CIE e CNS unici accessi ai servizi pubblici",
+      "descrizione": "Dal 28 febbraio 2021 le pubbliche amministrazioni consentono l'accesso ai propri servizi online esclusivamente con SPID, CIE o CNS, secondo l'art. 64, comma 3-bis d.lgs. n. 82/2005, d.lgs. n. 82/2005. Le vecchie credenziali dei singoli enti non bastano più: per il cittadino l'identità digitale diventa la chiave di accesso a tutto il settore pubblico.",
+      "tipo": "altro",
+      "pagine": [
+        14,
+        16
+      ],
+      "concetti": [
+        "spid",
+        "carta-d-identita-elettronica"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u05-q001",
+      "lezione": "u05-l1",
+      "livello": "base",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "ricevute-pec"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Dopo la trasmissione di un messaggio tra due caselle PEC, che cosa si verifica per il mittente?",
+      "opzioni": [
+        "Arriva soltanto la ricevuta di accettazione del proprio gestore",
+        "Arrivano due certificati: accettazione e avvenuta consegna",
+        "Arriva un unico avviso di mancata consegna al destinatario",
+        "Arriva la ricevuta di presa in carico del destinatario"
+      ],
+      "corretta": 1,
+      "spiegazione": "Al mittente giungono due ricevute: l'accettazione del messaggio da parte del proprio gestore e la consegna al destinatario. La presa in carico è invece una ricevuta che il gestore del destinatario manda al gestore del mittente, non al mittente; l'avviso di mancata consegna arriva solo se qualcosa va storto."
+    },
+    {
+      "id": "u05-q002",
+      "lezione": "u05-l1",
+      "livello": "base",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "posta-elettronica-certificata"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cosa è la PEC dal punto di vista degli effetti legali di invio e ricezione?",
+      "opzioni": [
+        "Una posta ordinaria con il solo controllo antivirus del server",
+        "Un messaggio qualunque firmato con una password di accesso",
+        "Una chat con prova della lettura da parte del destinatario",
+        "Una posta simile a una raccomandata con ricevuta di ritorno"
+      ],
+      "corretta": 3,
+      "spiegazione": "La PEC è equiparata a una raccomandata con ricevuta di ritorno: ricevute e buste firmate dal gestore provano invio e consegna, opponibili ai terzi. Non è una semplice posta con antivirus né una chat, e la firma con password non basta a darle valore legale."
+    },
+    {
+      "id": "u05-q003",
+      "lezione": "u05-l1",
+      "livello": "medio",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "posta-elettronica"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale di queste descrive la struttura di un valido indirizzo di posta elettronica?",
+      "opzioni": [
+        "Nome utente, chiocciola, nome del servizio e dominio",
+        "Dominio, nome dell'utente e nome del servizio, senza alcun simbolo",
+        "Nome del servizio, due punti, nome dell'utente e poi il dominio",
+        "Nome dell'utente, barra obliqua, dominio e infine nome del servizio"
+      ],
+      "corretta": 0,
+      "spiegazione": "L'indirizzo ha il nome scelto dall'utente, la chiocciola che lo separa dal nome del servizio presso cui si è registrato e il dominio, per esempio .it o .com, che indica lo Stato o il tipo di organizzazione. Le altre strutture non rispettano questa sequenza di parti e di simbolo."
+    },
+    {
+      "id": "u05-q004",
+      "lezione": "u05-l1",
+      "livello": "base",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "posta-elettronica",
+        "ray-tomlinson"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Chi è Ray Tomlinson e quale contributo diede alla nascita della posta elettronica negli anni 1971-1972?",
+      "risposta": "È l'ingegnere informatico che nel 1971 realizzò un progetto per inviare messaggi tra computer, considerato il primo messaggio di posta elettronica. L'anno seguente scelse il simbolo della chiocciola per separare il nome dell'utente dal nome del servizio e scrisse il primo programma per elencare, leggere, archiviare e rispondere ai messaggi."
+    },
+    {
+      "id": "u05-q005",
+      "lezione": "u05-l1",
+      "livello": "medio",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "protocolli-smtp-e-pop3"
+      ],
+      "tipo": "flashcard",
+      "domanda": "A che cosa servono i protocolli SMTP e POP3 nel funzionamento della posta elettronica e in quale fase del percorso si usano?",
+      "risposta": "Servono a smistare i messaggi. SMTP regola l'invio: il messaggio è consegnato al fornitore del mittente, che lo trasferisce al fornitore del destinatario. POP3 serve a chi legge la posta con un programma installato sul computer, perché scarica i messaggi dal server. Chi usa l'accesso web non installa nulla ma deve avere la connessione a internet."
+    },
+    {
+      "id": "u05-q006",
+      "lezione": "u05-l1",
+      "livello": "medio",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "gestore-pec"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono i tre punti del servizio di un gestore PEC e quale ricevuta o avviso rilascia ciascuno?",
+      "risposta": "Il punto di accesso verifica l'utente e i virus e rilascia la ricevuta di accettazione. Il punto di ricezione riceve il messaggio, controlla i virus e rilascia la ricevuta di presa in carico. Il punto di consegna verifica provenienza e correttezza, colloca il messaggio nella casella del destinatario e rilascia la ricevuta di avvenuta consegna, oppure l'avviso di mancata consegna."
+    },
+    {
+      "id": "u05-q007",
+      "lezione": "u05-l1",
+      "livello": "medio",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "busta-di-trasporto"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è la busta di trasporto nella posta elettronica certificata e che cosa contiene rispetto al messaggio spedito?",
+      "risposta": "È l'involucro in cui il punto di accesso racchiude il messaggio quando ha superato i controlli su identità del mittente e virus. Contiene anche i dati di certificazione, cioè l'ora dell'invio e la firma digitale del gestore PEC di invio. Il punto di ricezione ne verifica l'integrità prima di inoltrarla al punto di consegna."
+    },
+    {
+      "id": "u05-q008",
+      "lezione": "u05-l1",
+      "livello": "avanzato",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "posta-elettronica-certificata"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa certifica la PEC e che cosa invece non garantisce del messaggio, e che cosa serve per colmare la lacuna?",
+      "risposta": "La PEC certifica l'identità degli utenti e dà prova dell'invio e della consegna con ricevute firmate dai gestori, opponibili ai terzi. Non garantisce però il contenuto né l'autenticità del messaggio: per questo occorre usare anche una firma elettronica sul documento. Le ricevute e le buste sono firmate per verificare provenienza, integrità e autenticità."
+    },
+    {
+      "id": "u05-q009",
+      "lezione": "u05-l1",
+      "livello": "base",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "posta-elettronica-certificata"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Secondo un'opinione diffusa la PEC sarebbe stata istituita con la legge n. 16 del 2003; invece oggi è disciplinata dal d.P.R. n. 68 dell'11 febbraio 2005.",
+      "vero": true,
+      "spiegazione": "La PEC è disciplinata dal d.P.R. n. 68/2005, emanato in base all'art. 27 l. n. 3/2003 e in vigore dal 13 maggio 2005, oltre che dall'art. 48 d.lgs. n. 82/2005; il riferimento alla legge n. 16 del 2003 è un errore diffuso. L'affermazione dice proprio che l'opinione è errata, ed è esatta."
+    },
+    {
+      "id": "u05-q010",
+      "lezione": "u05-l1",
+      "livello": "medio",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "ricevute-pec"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Se una PEC è inviata a una casella di posta ordinaria, il messaggio parte regolarmente ma al mittente non arriva la ricevuta di avvenuta consegna dal gestore.",
+      "vero": true,
+      "spiegazione": "La ricevuta di consegna presuppone che la casella del destinatario appartenga al sistema certificato e che il gestore possa attestare la consegna; verso una casella ordinaria il messaggio viene inoltrato, ma non c'è un gestore del destinatario che emetta la ricevuta di consegna."
+    },
+    {
+      "id": "u05-q011",
+      "lezione": "u05-l1",
+      "livello": "medio",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "gestore-pec"
+      ],
+      "tipo": "completa",
+      "testo": "I gestori del servizio PEC devono conservare per almeno trenta mesi, in un apposito registro informatico, la traccia delle {{operazioni}} svolte, a prova dei messaggi inviati e ricevuti.",
+      "spiegazione": "Il registro delle operazioni, conservato per almeno trenta mesi, permette di ricostruire gli invii e le consegne; i gestori sono iscritti in un elenco tenuto dall'AgID, che verifica capitale sociale e polizza assicurativa."
+    },
+    {
+      "id": "u05-q012",
+      "lezione": "u05-l1",
+      "livello": "medio",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "posta-elettronica-certificata",
+        "ricevute-pec",
+        "gestore-pec"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Illustri come funziona l'invio di un messaggio PEC: i soggetti, i punti del gestore, le ricevute e il valore legale dell'invio.",
+      "traccia": "Nella PEC agiscono tre soggetti: il mittente, il destinatario e il **gestore**, che garantisce recapito e integrità. Il gestore ha tre punti: il punto di accesso verifica l'utente e i virus e rilascia la **ricevuta di accettazione**; il punto di ricezione verifica l'integrità della **busta di trasporto**, che contiene ora di invio e firma del gestore, e rilascia la **presa in carico**; il punto di consegna mette il messaggio nella casella del destinatario e fa arrivare la **ricevuta di avvenuta consegna**.\n\nAl mittente giungono dunque due ricevute, di accettazione e di consegna. Il messaggio è consegnato quando è accessibile dalla casella del destinatario. La PEC è disciplinata dal d.P.R. n. 68/2005 e dall'art. 48 d.lgs. n. 82/2005 e vale come una raccomandata con ricevuta di ritorno, con data e ora opponibili ai terzi.\n\nCertifica l'identità degli utenti, non il contenuto: per questo serve una firma elettronica.",
+      "punti": [
+        {
+          "testo": "Agiscono mittente, destinatario e gestore, che garantisce recapito e integrità",
+          "chiavi": [
+            "gestore",
+            "integrit"
+          ]
+        },
+        {
+          "testo": "Il punto di accesso rilascia la ricevuta di accettazione e quello di consegna la ricevuta di avvenuta consegna",
+          "chiavi": [
+            "accettazione",
+            "consegna"
+          ]
+        },
+        {
+          "testo": "La busta di trasporto contiene ora di invio e firma digitale del gestore",
+          "chiavi": [
+            "busta",
+            "firma"
+          ]
+        },
+        {
+          "testo": "La PEC equivale a una raccomandata con ricevuta di ritorno ed è opponibile ai terzi",
+          "chiavi": [
+            "raccomandata",
+            "terzi"
+          ]
+        },
+        {
+          "testo": "La PEC certifica l'identità degli utenti ma non il contenuto del messaggio",
+          "chiavi": [
+            "identit",
+            "contenuto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u05-q013",
+      "lezione": "u05-l1",
+      "livello": "avanzato",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "posta-elettronica",
+        "protocolli-smtp-e-pop3"
+      ],
+      "tipo": "aperta",
+      "domanda": "Spieghi come funziona la posta elettronica ordinaria: struttura dell'indirizzo, protocolli di invio e lettura, differenza tra accesso web e client di posta.",
+      "traccia": "La posta elettronica ordinaria consente di inviare messaggi e allegati tramite una casella con un indirizzo personale. L'indirizzo ha il **nome dell'utente**, separato dalla chiocciola dal **nome del servizio**, seguito da un suffisso come .it o .com.\n\nLo smistamento avviene con due protocolli. Con **SMTP** il messaggio è consegnato al fornitore del mittente, che lo trasferisce a quello del destinatario. Per leggere, l'utente ha due vie. Con l'**accesso web** non installa nulla e legge da qualsiasi luogo, ma gli serve la rete. Con un **client** installato sul computer scarica i messaggi dal server con **POP3**, dispone di opzioni per proteggerli e per apporre firme digitali con certificati, e li legge anche senza connessione, ma i vecchi messaggi restano solo su quel computer.\n\nLa posta ordinaria non ha valore legale: per averlo serve la PEC.",
+      "punti": [
+        {
+          "testo": "L'indirizzo ha nome dell'utente, chiocciola e nome del servizio con suffisso",
+          "chiavi": [
+            "chiocciola",
+            "servizio"
+          ]
+        },
+        {
+          "testo": "SMTP regola l'invio tra fornitori",
+          "chiavi": [
+            "smtp",
+            "fornitor"
+          ]
+        },
+        {
+          "testo": "POP3 scarica i messaggi con un client installato",
+          "chiavi": [
+            "pop3",
+            "client"
+          ]
+        },
+        {
+          "testo": "L'accesso web non richiede installazione ma serve la connessione",
+          "chiavi": [
+            "web",
+            "connession"
+          ]
+        },
+        {
+          "testo": "La posta ordinaria non ha valore legale",
+          "chiavi": [
+            "legale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u05-q014",
+      "lezione": "u05-l1",
+      "livello": "medio",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "busta-di-trasporto",
+        "ricevute-pec",
+        "gestore-pec"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine le fasi dell'invio di un messaggio PEC dal punto di accesso fino alla ricevuta di avvenuta consegna al mittente.",
+      "elementi": [
+        "Il punto di accesso controlla mittente e virus",
+        "Il messaggio è chiuso in una busta di trasporto",
+        "Il punto di ricezione verifica la busta e manda la presa in carico",
+        "Il punto di consegna colloca il messaggio nella casella",
+        "Il gestore di partenza riceve la ricevuta di avvenuta consegna"
+      ],
+      "spiegazione": "Prima si controllano mittente e virus e si forma la busta con ora e firma; poi il punto di ricezione verifica l'integrità e segnala la presa in carico; infine il punto di consegna deposita il messaggio e il gestore di partenza riceve la conferma di consegna."
+    },
+    {
+      "id": "u05-q015",
+      "lezione": "u05-l1",
+      "livello": "medio",
+      "pagine": [
+        14,
+        14
+      ],
+      "concetti": [
+        "gestore-pec",
+        "ricevute-pec"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun punto del gestore PEC o ricevuta alla funzione che svolge nell'invio del messaggio certificato.",
+      "coppie": [
+        [
+          "Punto di accesso",
+          "verifica l'utente e i virus, rilascia l'accettazione"
+        ],
+        [
+          "Punto di ricezione",
+          "controlla l'integrità della busta, rilascia la presa in carico"
+        ],
+        [
+          "Punto di consegna",
+          "colloca il messaggio nella casella del destinatario"
+        ],
+        [
+          "Ricevuta di accettazione",
+          "arriva al mittente dal suo gestore"
+        ],
+        [
+          "Ricevuta di avvenuta consegna",
+          "prova la consegna al destinatario"
+        ]
+      ]
+    },
+    {
+      "id": "u05-q016",
+      "lezione": "u05-l2",
+      "livello": "medio",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "mancata-consegna-pec",
+        "ricevute-pec"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Come si rilevano i ritardi di consegna nelle PEC?",
+      "opzioni": [
+        "Il destinatario non apre la casella entro il termine stabilito dal gestore",
+        "Il mittente non riceve la ricevuta di accettazione dal proprio gestore",
+        "Al gestore del mittente manca la ricevuta di presa in carico",
+        "Al gestore del destinatario non arriva la busta di trasporto del mittente"
+      ],
+      "corretta": 2,
+      "spiegazione": "Il ritardo si rileva presso il gestore del mittente, che non riceve dal gestore del destinatario la ricevuta di presa in carico entro dodici ore: scatta allora l'avviso al mittente, con un secondo avviso entro ventiquattro ore dall'invio. L'apertura della casella e la ricevuta di accettazione non sono il parametro del ritardo."
+    },
+    {
+      "id": "u05-q017",
+      "lezione": "u05-l2",
+      "livello": "medio",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "domicilio-digitale",
+        "indice-nazionale-domicili-digitali"
+      ],
+      "tipo": "multipla",
+      "domanda": "In quale indice dei domicili digitali un cittadino può eleggere, modificare o cancellare il proprio domicilio, anche online?",
+      "opzioni": [
+        "IPA, l'indice delle pubbliche amministrazioni",
+        "INI-PEC, l'indice di imprese e professionisti",
+        "INAD, l'indice nazionale dei domicili digitali",
+        "SPID, il sistema pubblico di identità digitale"
+      ],
+      "corretta": 2,
+      "spiegazione": "Il cittadino che vuole un domicilio digitale lo elegge nell'INAD (art. 6-quater d.lgs. n. 82/2005) e riceve a quell'indirizzo le comunicazioni delle amministrazioni con valore legale. INI-PEC raccoglie imprese e professionisti, IPA le amministrazioni; SPID è un sistema di credenziali di accesso, non un indice di domicili."
+    },
+    {
+      "id": "u05-q018",
+      "lezione": "u05-l2",
+      "livello": "medio",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "identita-digitale",
+        "spid",
+        "carta-d-identita-elettronica"
+      ],
+      "tipo": "multipla",
+      "domanda": "Dal 28 febbraio 2021 con quali strumenti si accede ai servizi online delle pubbliche amministrazioni?",
+      "opzioni": [
+        "Soltanto con le password rilasciate dal singolo ente pubblico",
+        "Con SPID, CIE o CNS, a scelta dell'utente",
+        "Soltanto con SPID, senza alcun'altra alternativa disponibile",
+        "Con la PEC personale del cittadino, in sostituzione dello SPID"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'art. 64, comma 3-bis d.lgs. n. 82/2005, d.lgs. n. 82/2005, come modificato dal d.l. n. 76/2020, prevede l'accesso ai servizi online delle amministrazioni esclusivamente con SPID, CIE o CNS. Le password dei singoli enti non bastano più, lo SPID non è l'unico strumento e la PEC è un domicilio, non una credenziale di identità."
+    },
+    {
+      "id": "u05-q019",
+      "lezione": "u05-l2",
+      "livello": "medio",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "mancata-consegna-pec"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa succede se il gestore PEC del mittente o il server del destinatario trovano un virus nel messaggio o in un allegato?",
+      "risposta": "Se il virus è rilevato dal gestore del mittente, questi non inoltra il messaggio e avvisa il mittente; se è rilevato dal server del destinatario, questo non consegna il messaggio e invia una notifica al server del mittente. In entrambi i casi il messaggio non arriva e il mittente è informato dell'esito."
+    },
+    {
+      "id": "u05-q020",
+      "lezione": "u05-l2",
+      "livello": "medio",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "mancata-consegna-pec"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quando e come il gestore PEC avvisa il mittente se il messaggio non è stato consegnato in tempo?",
+      "risposta": "Se non arriva la ricevuta di presa in carico entro dodici ore dall'invio, il gestore del mittente avvisa che il messaggio potrebbe non raggiungere il destinatario, con un avviso di mancata consegna per superamento dei tempi. Se trascorrono altre dodici ore senza ricevuta, parte un secondo avviso, entro le ventiquattro ore dall'invio."
+    },
+    {
+      "id": "u05-q021",
+      "lezione": "u05-l2",
+      "livello": "base",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "domicilio-digitale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è il domicilio digitale e quali soggetti devono averne uno secondo il Codice dell'amministrazione digitale?",
+      "risposta": "È l'indirizzo elettronico valido per le comunicazioni con valore legale, dove una persona riceve atti e comunicazioni (art. 3-bis d.lgs. n. 82/2005): l'indirizzo PEC è diventato domicilio digitale. Devono averlo le pubbliche amministrazioni, i professionisti iscritti ad albi o elenchi e le imprese iscritte al registro delle imprese; per i cittadini è facoltativo."
+    },
+    {
+      "id": "u05-q022",
+      "lezione": "u05-l2",
+      "livello": "base",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "indice-nazionale-domicili-digitali"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono gli indici INI-PEC, IPA e INAD dei domicili digitali e a quali soggetti si riferiscono rispettivamente?",
+      "risposta": "INI-PEC (art. 6-bis d.lgs. n. 82/2005) raccoglie i domicili di imprese e professionisti; IPA (art. 6-ter d.lgs. n. 82/2005) quelli delle pubbliche amministrazioni; INAD (art. 6-quater d.lgs. n. 82/2005) quelli dei cittadini che scelgono di eleggerlo, con la possibilità di modificarlo o cancellarlo anche online. Chi lo ha eletto riceve le comunicazioni delle amministrazioni a quell'indirizzo con valore legale."
+    },
+    {
+      "id": "u05-q023",
+      "lezione": "u05-l2",
+      "livello": "medio",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "spid",
+        "carta-d-identita-elettronica",
+        "identita-digitale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono SPID, CIE e CNS e chi rilascia ciascuno di questi strumenti di identità digitale?",
+      "risposta": "Lo SPID (art. 64 d.lgs. n. 82/2005) è un insieme di credenziali rilasciate da gestori privati accreditati dall'AgID, con tre livelli di sicurezza. La CIE (art. 66 d.lgs. n. 82/2005) è rilasciata dal Comune e prodotta dal Poligrafico dello Stato: un documento con microchip che permette l'accesso online. La CNS è la Carta nazionale dei servizi, altro strumento di accesso."
+    },
+    {
+      "id": "u05-q024",
+      "lezione": "u05-l2",
+      "livello": "base",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "domicilio-digitale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il cittadino è obbligato ad avere un domicilio digitale, esattamente come le pubbliche amministrazioni, i professionisti iscritti ad albi o elenchi e le imprese iscritte al registro delle imprese.",
+      "vero": false,
+      "spiegazione": "Per i cittadini il domicilio digitale è facoltativo: ognuno può eleggerlo, modificarlo o cancellarlo nell'indice INAD (art. 6-quater d.lgs. n. 82/2005). Sono obbligate le pubbliche amministrazioni, i professionisti iscritti in albi o elenchi e le imprese iscritte al registro delle imprese (art. 3-bis d.lgs. n. 82/2005)."
+    },
+    {
+      "id": "u05-q025",
+      "lezione": "u05-l2",
+      "livello": "medio",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "mancata-consegna-pec"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Se il gestore del mittente non riceve la ricevuta di presa in carico entro dodici ore dall'invio, avvisa il mittente che il messaggio potrebbe non arrivare a destinazione.",
+      "vero": true,
+      "spiegazione": "Il ritardo si rileva presso il gestore del mittente: dopo dodici ore senza la ricevuta di presa in carico parte il primo avviso di mancata consegna per superamento dei tempi, e dopo altre dodici ore un secondo avviso, entro le ventiquattro ore dall'invio."
+    },
+    {
+      "id": "u05-q026",
+      "lezione": "u05-l2",
+      "livello": "medio",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "spid"
+      ],
+      "tipo": "completa",
+      "testo": "L'art. 64 d.lgs. n. 82/2005 disciplina il sistema pubblico di identità digitale, lo {{SPID}}, fatto di credenziali rilasciate da gestori privati accreditati dall'AgID con tre livelli di sicurezza crescenti.",
+      "spiegazione": "Lo SPID è lo strumento di identità digitale rilasciato da gestori privati accreditati; la CIE è invece rilasciata dal Comune. Dal 28 febbraio 2021 si accede ai servizi online delle amministrazioni solo con SPID, CIE o CNS."
+    },
+    {
+      "id": "u05-q027",
+      "lezione": "u05-l2",
+      "livello": "medio",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "mancata-consegna-pec"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Spieghi che cosa accade quando una PEC contiene un virus o non viene consegnata in tempo e come il mittente ne è informato.",
+      "traccia": "Il messaggio PEC può non arrivare per tre ragioni principali. Se il punto di accesso trova problemi di identità o un virus, **respinge** il messaggio e invia un avviso di **mancata accettazione**.\n\nSe il virus è rilevato dal sistema del mittente, il gestore non inoltra il messaggio e avvisa il mittente; se è rilevato dal server del destinatario, questo non consegna il messaggio e lo notifica al gestore del mittente.\n\nQuanto ai **ritardi**, si rilevano presso il gestore del mittente: se non gli arriva la **ricevuta di presa in carico** entro dodici ore dall'invio, avvisa il mittente che il messaggio potrebbe non arrivare, con un avviso di mancata consegna per superamento dei tempi. Se passano altre dodici ore senza ricevuta, invia un secondo avviso, entro le ventiquattro ore dall'invio. In ogni caso il mittente sa subito che l'invio non è andato a buon fine.",
+      "punti": [
+        {
+          "testo": "Il punto di accesso respinge i messaggi con problemi e avvisa della mancata accettazione",
+          "chiavi": [
+            "accesso",
+            "accettazione"
+          ]
+        },
+        {
+          "testo": "Se il virus è trovato dal gestore del mittente il messaggio non è inoltrato",
+          "chiavi": [
+            "virus",
+            "non inoltra"
+          ]
+        },
+        {
+          "testo": "Se il virus è trovato dal server del destinatario il messaggio non è consegnato",
+          "chiavi": [
+            "destinatario",
+            "non consegn"
+          ]
+        },
+        {
+          "testo": "Il ritardo si rileva al gestore del mittente quando manca la ricevuta di presa in carico",
+          "chiavi": [
+            "presa in carico",
+            "mittente"
+          ]
+        },
+        {
+          "testo": "Dopo dodici ore parte il primo avviso e un secondo entro le ventiquattro ore",
+          "chiavi": [
+            "dodici",
+            "ventiquattro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u05-q028",
+      "lezione": "u05-l2",
+      "livello": "avanzato",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "domicilio-digitale",
+        "identita-digitale",
+        "indice-nazionale-domicili-digitali"
+      ],
+      "tipo": "aperta",
+      "domanda": "Illustri il domicilio digitale e l'identità digitale nel Codice dell'amministrazione digitale: chi è obbligato, gli indici dei domicili, SPID, CIE, CNS e l'accesso ai servizi pubblici.",
+      "traccia": "Il Codice dell'amministrazione digitale ha trasformato l'indirizzo PEC in **domicilio digitale** (art. 3-bis d.lgs. n. 82/2005): l'indirizzo elettronico valido per le comunicazioni con valore legale. Devono averlo le pubbliche amministrazioni, i professionisti iscritti ad albi o elenchi e le imprese iscritte al registro delle imprese; per i cittadini è facoltativo.\n\nI domicili sono raccolti in tre indici: **INI-PEC** per imprese e professionisti, **IPA** per le amministrazioni, **INAD** per i cittadini, che possono eleggerlo, modificarlo o cancellarlo anche online.\n\nL'**identità digitale** serve ad accedere ai servizi online. Lo **SPID** è fornito da gestori privati accreditati dall'AgID con tre livelli di sicurezza; la **CIE** è rilasciata dal Comune e ha un microchip; esiste anche la **CNS**. Dal 28 febbraio 2021 le amministrazioni consentono l'accesso ai servizi online solo con SPID, CIE o CNS; l'app IO è il punto di accesso unico e pagoPA la piattaforma dei pagamenti.",
+      "punti": [
+        {
+          "testo": "Il domicilio digitale è l'indirizzo valido per le comunicazioni con valore legale",
+          "chiavi": [
+            "domicilio",
+            "legale"
+          ]
+        },
+        {
+          "testo": "Sono obbligati amministrazioni, professionisti iscritti ad albi e imprese; per i cittadini è facoltativo",
+          "chiavi": [
+            "obblig",
+            "facoltativ"
+          ]
+        },
+        {
+          "testo": "Gli indici sono INI-PEC per imprese e professionisti, IPA per le amministrazioni, INAD per i cittadini",
+          "chiavi": [
+            "ini-pec",
+            "inad"
+          ]
+        },
+        {
+          "testo": "SPID è rilasciato da gestori privati accreditati dall'AgID, la CIE dal Comune",
+          "chiavi": [
+            "spid",
+            "comune"
+          ]
+        },
+        {
+          "testo": "Dal 28 febbraio 2021 si accede ai servizi online solo con SPID, CIE o CNS",
+          "chiavi": [
+            "2021",
+            "cns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u05-q029",
+      "lezione": "u05-l2",
+      "livello": "medio",
+      "pagine": [
+        15,
+        16
+      ],
+      "concetti": [
+        "domicilio-digitale",
+        "indice-nazionale-domicili-digitali",
+        "spid",
+        "carta-d-identita-elettronica"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun indice o strumento di identità digitale a ciò che lo caratterizza nel Codice dell'amministrazione digitale.",
+      "coppie": [
+        [
+          "INI-PEC",
+          "domicili di imprese e professionisti"
+        ],
+        [
+          "IPA",
+          "domicili delle pubbliche amministrazioni"
+        ],
+        [
+          "INAD",
+          "domicili dei cittadini che scelgono di eleggerlo"
+        ],
+        [
+          "SPID",
+          "credenziali di gestori privati accreditati"
+        ],
+        [
+          "CIE",
+          "documento con microchip rilasciato dal Comune"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Posta elettronica, PEC e identità digitale",
+    "figli": [
+      {
+        "testo": "Posta elettronica",
+        "figli": [
+          {
+            "testo": "Posta elettronica",
+            "nota": "indirizzo e casella",
+            "concetto": "posta-elettronica",
+            "figli": [
+              {
+                "testo": "Ray Tomlinson",
+                "nota": "1971 e simbolo chiocciola",
+                "concetto": "ray-tomlinson"
+              },
+              {
+                "testo": "Protocolli SMTP e POP3",
+                "nota": "invio e scarico della posta",
+                "concetto": "protocolli-smtp-e-pop3"
+              },
+              {
+                "testo": "Rete di calcolatori",
+                "nota": "la posta viaggia in rete",
+                "concetto": "rete-di-calcolatori"
+              },
+              {
+                "testo": "World Wide Web",
+                "nota": "accesso web alla casella",
+                "concetto": "world-wide-web"
+              },
+              {
+                "testo": "Phishing",
+                "nota": "messaggi che ingannano",
+                "concetto": "phishing"
+              },
+              {
+                "testo": "Client di posta",
+                "nota": "firma e lettura senza connessione"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Posta elettronica certificata",
+        "figli": [
+          {
+            "testo": "PEC",
+            "nota": "come una raccomandata A/R",
+            "concetto": "posta-elettronica-certificata",
+            "figli": [
+              {
+                "testo": "Gestore",
+                "nota": "accesso, ricezione, consegna",
+                "concetto": "gestore-pec"
+              },
+              {
+                "testo": "Ricevute",
+                "nota": "accettazione e consegna al mittente",
+                "concetto": "ricevute-pec"
+              },
+              {
+                "testo": "Busta di trasporto",
+                "nota": "messaggio, ora e firma del gestore",
+                "concetto": "busta-di-trasporto"
+              },
+              {
+                "testo": "Mancata consegna e ritardi",
+                "nota": "avvisi a 12 e 24 ore",
+                "concetto": "mancata-consegna-pec",
+                "figli": [
+                  {
+                    "testo": "Virus informatico",
+                    "concetto": "virus-informatico"
+                  }
+                ]
+              },
+              {
+                "testo": "Firma digitale dei gestori",
+                "concetto": "firma-digitale"
+              },
+              {
+                "testo": "Documento informatico",
+                "nota": "inviato con ricevute firmate",
+                "concetto": "documento-informatico"
+              },
+              {
+                "testo": "Processo civile telematico",
+                "nota": "notifiche degli avvocati",
+                "concetto": "processo-civile-telematico"
+              }
+            ]
+          },
+          {
+            "testo": "Fonti e autorità",
+            "figli": [
+              {
+                "testo": "Codice dell'amministrazione digitale",
+                "concetto": "codice-dell-amministrazione-digitale"
+              },
+              {
+                "testo": "AgID",
+                "nota": "elenco dei gestori",
+                "concetto": "agenzia-per-l-italia-digitale"
+              },
+              {
+                "testo": "Regolamento eIDAS",
+                "concetto": "regolamento-eidas"
+              },
+              {
+                "testo": "Certificato digitale",
+                "nota": "chiave pubblica del gestore",
+                "concetto": "certificato-digitale"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Domicilio digitale",
+        "figli": [
+          {
+            "testo": "Domicilio digitale",
+            "nota": "art. 3-bis d.lgs. n. 82/2005",
+            "concetto": "domicilio-digitale",
+            "figli": [
+              {
+                "testo": "Indici dei domicili",
+                "concetto": "indice-nazionale-domicili-digitali",
+                "figli": [
+                  {
+                    "testo": "INI-PEC",
+                    "nota": "imprese e professionisti"
+                  },
+                  {
+                    "testo": "IPA",
+                    "nota": "pubbliche amministrazioni"
+                  },
+                  {
+                    "testo": "INAD",
+                    "nota": "cittadini"
+                  }
+                ]
+              },
+              {
+                "testo": "Obbligo",
+                "nota": "PA, professionisti, imprese"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Identità digitale",
+        "figli": [
+          {
+            "testo": "Identità digitale",
+            "nota": "accesso ai servizi online",
+            "concetto": "identita-digitale",
+            "figli": [
+              {
+                "testo": "SPID",
+                "nota": "gestori privati accreditati",
+                "concetto": "spid"
+              },
+              {
+                "testo": "Carta d'identità elettronica",
+                "nota": "microchip, rilasciata dal Comune",
+                "concetto": "carta-d-identita-elettronica"
+              },
+              {
+                "testo": "Carta nazionale dei servizi",
+                "nota": "CNS"
+              },
+              {
+                "testo": "App IO e pagoPA",
+                "nota": "accesso e pagamenti"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

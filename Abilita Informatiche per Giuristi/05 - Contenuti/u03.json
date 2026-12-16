@@ -1,0 +1,1696 @@
+{
+  "id": "u03",
+  "ordine": 3,
+  "titolo": "Software libero, diritto d'autore e licenze",
+  "capitolo": "Software, copyright e licenze libere",
+  "pagine": [
+    7,
+    9
+  ],
+  "abstract": "Come il diritto tutela il software (l. n. 633/1941, licenza d'uso, registro presso la SIAE) e come nasce l'idea alternativa del software libero: Stallman, GNU e la Free Software Foundation, Linux, l'open source e le quattro libertà. Poi gli strumenti giuridici del copyleft: GPL e LGPL, licenze open source, GFDL per la documentazione e Creative Commons per le opere artistiche.",
+  "note": "Aggiornato: la GPL vigente è la versione 3 (2007), non più la versione 2 del 1991; le Creative Commons vigenti sono le licenze 4.0, sei combinazioni. All'esame ricorrono le differenze tra GPL, LGPL, GFDL e Creative Commons e la clausola di viralità.",
+  "noteRedazione": [
+    "Pagine IURIS 7–9 (testo g1), che riscrivono le pp. 7–9 della dispensa (Software e opere libere) con le integrazioni dal quiz d'esame (pp. 1001–1002): LGPL, viralità della GPL, brano musicale, manualistica tecnica, licenza CC meno restrittiva, combinazione non permessa, sezione secondaria invariante, open source, libertà di Stallman.",
+    "agg-02 (piano, GPL): versione corrente GNU GPL v3 del 29 giugno 2007, sezioni numerate da 0 a 17; la v2 resta usata (kernel Linux); anche la LGPL ha una v3 (2007). Fonte consultata dal piano: GNU Project, gnu.org, GNU General Public License version 3. La dispensa dà alla GPL «12 articoli»: è la v2 del 1991; nel testo è presentata come descrizione della v2.",
+    "agg-03 (piano, Creative Commons): licenze vigenti 4.0 Internazionale (BY, BY-SA, BY-ND, BY-NC, BY-NC-SA, BY-NC-ND), strumento CC0 per la dedica al pubblico dominio; restano i tre livelli (legal code, commons deed, codice leggibile dalle macchine). Fonte: Creative Commons, legal code 4.0.",
+    "agg-04 (piano, software e diritto d'autore): programmi tutelati come opere letterarie, l. n. 633/1941 art. 2, n. 8, e artt. 64-bis ss. (inseriti dal d.lgs. n. 518/1992, attuazione della direttiva 91/250/CEE, oggi dir. 2009/24/CE); registro pubblico speciale tenuto dalla SIAE (art. 103), registrazione facoltativa e probatoria. Fonte: Normattiva, legge 22 aprile 1941, n. 633. Le regole generali su diritti morali inalienabili (art. 22) e durata (art. 25) sono da Normattiva e sono già in Diritto commerciale 1.",
+    "p. 7: «GNU/GLP» della dispensa = GNU GPL; «Gnu not is Unix» = «GNU's not Unix». L'anno del kernel Linux (1991) non è nella dispensa («primi anni 90»), da manuale. La dispensa attribuisce a Eric Raymond la fondazione della Open Source Initiative nel 1998; l'organizzazione fu fondata da Eric Raymond e da Bruce Perens: nel testo «tra gli altri».",
+    "p. 8: «Contiene 12 articoli»: v2 (1991); GPL v3 con sezioni da 0 a 17. L'indicazione che il programma non può essere distribuito solo se la licenza contrasta con le norme del paese di destinazione è riportata con formulazione prudente. «Copyleft debole» della LGPL: formula presente in dispensa. La formula «copyleft parziale» (quiz) non è nella dispensa: spiegata come conseguenza delle sezioni invarianti, non modificabili.",
+    "p. 9: la dispensa scrive «un capito distaccato» (capitolo staccato) e «testi di copertina costituiti da massimo 5 parole» (retrocopertina 25 parole); mantenuti. Quiz 44 (libertà di Stallman): risposta «vendere copie a prezzi contenuti» attesa dal quiz, ma la libertà di ridistribuire copie non vieta di farsele pagare: nella domanda è chiarito che non è una delle quattro libertà elencate. Nei dubbi.",
+    "Quiz del blocco coperti per questa unità: esame-quiz-08, 09, 10, 11, 12, 13, 14, 23, 44 (vedi resoconto).",
+    "Verifica (dicembre 2026): riletti testo IURIS, sintesi, voci e domande contro le pp. 7–9 della dispensa e i quiz; corretti GNU «nuova versione di UNIX libera dal copyright» (è un sistema compatibile con UNIX, libero grazie al copyleft), la definizione di programma attribuita alla legge (la l. n. 633/1941 non lo definisce: art. 2, n. 8, letto su Normattiva), la GPL v2 «di dodici articoli» (condizioni numerate da 0 a 12, gnu.org), le librerie LGPL «distribuite con la GPL» (con la LGPL), le patch «separate dal programma proprietario» (dal codice originale dell'autore, Open Source Definition) e l'obbligo della copia trasparente (solo oltre cento copie opache, GFDL 1.3, sez. 3, gnu.org). Art. 103 l. n. 633/1941 riletto su Normattiva."
+  ],
+  "lezioni": [
+    {
+      "id": "u03-l1",
+      "titolo": "Il software nel diritto d'autore e il movimento del software libero",
+      "pagine": [
+        7,
+        7
+      ],
+      "minuti": 40,
+      "sintesi": "### Il software come bene immateriale\nIl [[programmi-per-elaboratore|programma per elaboratore]] si definisce come un insieme di istruzioni, registrate su qualunque supporto, che fanno compiere una funzione a un sistema di elaborazione elettronica. La l. n. 633/1941 non ne dà una definizione: protegge i programmi «in qualsiasi forma espressi purché originali», vi comprende il materiale preparatorio ed esclude dalla tutela le idee e i principi su cui si basano. Non è un oggetto che si consuma: lo stesso programma si copia infinite volte senza perdere nulla. Per questo la dottrina lo ha ricondotto al concetto di **bene immateriale**, cioè un bene che non esiste in una cosa fisica ma nel valore dell'idea realizzata, e che assicura al suo creatore due ordini di interessi: il diritto di essere riconosciuto autore e il diritto di sfruttare economicamente l'opera.\n\n### La tutela nella legge sul diritto d'autore\nLa disciplina sta nella [[legge-sul-diritto-d-autore|legge sul diritto d'autore]], la l. n. 633/1941. I programmi per elaboratore sono tutelati come **opere letterarie** (art. 2, n. 8, l. n. 633/1941), con regole speciali (artt. 64-bis ss. l. n. 633/1941) aggiunte dal d.lgs. n. 518/1992 in attuazione di una direttiva europea sul software, oggi la dir. 2009/24/CE. La tutela nasce con la creazione e non richiede alcuna registrazione: il [[diritto-d-autore|diritto d'autore]] appartiene all'autore originario o a chi lo ha acquisito per contratto. Si compone di due gruppi di diritti.\n\n| Diritti | Contenuto | Si possono cedere? |\n|---|---|---|\n| Morali | essere riconosciuto autore dell'opera, opporsi a modifiche che la danneggiano | no, sono inalienabili (art. 22 l. n. 633/1941) |\n| Patrimoniali | utilizzazione economica: copiare, modificare, distribuire (artt. 64-bis ss. l. n. 633/1941 per il software) | sì, con un contratto |\n\nL'ordinamento statunitense guarda soprattutto al profilo patrimoniale (il *copyright*), mentre quello italiano valorizza anche il legame personale tra autore e opera. I diritti patrimoniali durano per tutta la vita dell'autore e per i settant'anni successivi (art. 25 l. n. 633/1941).\n\n### La licenza d'uso\nLo strumento per regolare l'uso del software è la [[licenza-d-uso-del-software|licenza]], un contratto di diritto privato con cui il titolare dei diritti patrimoniali, il **[[licenza-d-uso-del-software|licenziante]]**, autorizza un altro soggetto, il **licenziatario**, a compiere certe attività che rientrano nei diritti esclusivi: copiare, modificare, distribuire. Il programma non si vende, si concede in [[licenza-d-uso-del-software|licenza]]: chi lo acquista ottiene un permesso d'uso, non la proprietà dei diritti d'autore. Le licenze possono essere proprietarie, che riservano quasi tutti i diritti al titolare, oppure libere o [[open-source-initiative|open source]], che ne concedono alcuni in modo ampio, secondo il modello alternativo di sviluppo e distribuzione dei programmi di cui si parla più avanti.\n\n### Il registro pubblico speciale presso la SIAE\nPer i programmi esiste un [[registro-pubblico-programmi-per-elaboratore|registro pubblico speciale]], tenuto dalla Società italiana degli autori ed editori ([[registro-pubblico-programmi-per-elaboratore|SIAE]]; art. 103 l. n. 633/1941). La registrazione è facoltativa: la tutela esiste comunque, ma l'iscrizione serve come prova della paternità e della data. L'autore presenta alla SIAE il programma con una descrizione utile a identificarlo e una dichiarazione contenente titolo, nome e nazionalità dell'autore, nome e domicilio di chi lo ha pubblicato e ne chiede la registrazione, data e luogo di pubblicazione; occorre anche una riproduzione su supporto ottico. La SIAE rilascia poi un attestato di avvenuta registrazione.\n\n### Stallman, GNU e la Free Software Foundation\nIl movimento del [[software-libero|software libero]] nasce con [[richard-stallman|Richard Stallman]]. Per anni aveva diffuso gratuitamente i suoi programmi, per incoraggiare la nascita di versioni migliorate. Nel 1983 annunciò lo sviluppo di un sistema operativo distribuibile liberamente, il [[progetto-gnu|progetto GNU]]: un sistema compatibile con UNIX ma fatto soltanto di software libero, il cui nome è un acronimo ricorsivo («[[progetto-gnu|GNU]]'s not Unix»). Nel 1985 fondò la [[free-software-foundation|Free Software Foundation]] ([[free-software-foundation|FSF]]), un'associazione senza scopo di lucro che sostiene GNU raccogliendo fondi.\n\nAll'inizio degli anni Novanta [[linus-torvalds|Linus Torvalds]] si interessò al [[software-libero|software libero]] e sviluppò il nucleo che mancava per completare GNU. Organizzò il lavoro in modo diverso da [[richard-stallman|Stallman]]: affidò parti significative a programmatori volontari, e molto codice fu aggiunto al software originale. Il prodotto finale prese il nome di **Linux**.\n\n### Open source e quattro libertà\nLa parola inglese *free* è ambigua: significa libero ma anche gratuito. Poiché l'aspetto da mettere in luce era la possibilità di migliorare e personalizzare il programma, si adottò l'espressione **open source**: codice sorgente aperto alle modifiche e libero dai vincoli. Per coordinare i progetti, nel 1998 fu fondata la [[open-source-initiative|Open Source Initiative]], di cui fu animatore Eric Raymond, con interesse a collaborare con le imprese.\n\nPer Stallman *free* significa libertà, e libero è il programma che garantisce le [[quattro-liberta-del-software-libero|quattro libertà basilari]].\n\n| Libertà | Contenuto |\n|---|---|\n| Prima | usare il programma per qualunque scopo |\n| Seconda | studiare come funziona e adattarlo alle proprie esigenze |\n| Terza | ridistribuire copie, per aiutare gli altri |\n| Quarta | migliorare il programma e distribuire pubblicamente i miglioramenti |\n\nIl software libero non è dunque per forza gratuito: è libero perché ne sono assicurate queste libertà. La diffusione, però, non deve favorire la nascita di opere proprietarie a partire da prodotti liberi: per impedirlo Stallman ideò il copyleft, di cui si parla più avanti.",
+      "puntiChiave": [
+        "Il programma per elaboratore è un bene immateriale: tutelato come opera letteraria dalla l. n. 633/1941 (art. 2, n. 8, l. n. 633/1941) e dagli artt. 64-bis ss. l. n. 633/1941",
+        "La tutela nasce con la creazione; i diritti morali sono inalienabili, quelli patrimoniali si possono cedere con un contratto.",
+        "La licenza d'uso è il contratto con cui il licenziante autorizza il licenziatario a copiare, modificare e distribuire il programma.",
+        "Il registro pubblico speciale per i programmi è tenuto dalla SIAE (art. 103 l. n. 633/1941); la registrazione è facoltativa e probatoria.",
+        "Stallman ha avviato il software libero con il progetto GNU (1983) e la Free Software Foundation (1985); Torvalds ha sviluppato il nucleo Linux.",
+        "Open source indica il codice sorgente aperto alle modifiche; la Open Source Initiative è del 1998.",
+        "Le quattro libertà: usare, studiare e adattare, ridistribuire copie, migliorare e pubblicare i miglioramenti."
+      ],
+      "memoria": [
+        {
+          "voce": "l. n. 633/1941",
+          "dettaglio": "legge sul diritto d'autore, programmi come opere letterarie (art. 2, n. 8, l. n. 633/1941)"
+        },
+        {
+          "voce": "Art. 103 l. n. 633/1941",
+          "dettaglio": "registro pubblico speciale presso la SIAE"
+        },
+        {
+          "voce": "Art. 22 l. n. 633/1941",
+          "dettaglio": "diritti morali inalienabili"
+        },
+        {
+          "voce": "1983",
+          "dettaglio": "Stallman annuncia GNU"
+        },
+        {
+          "voce": "1985",
+          "dettaglio": "nasce la Free Software Foundation"
+        },
+        {
+          "voce": "1998",
+          "dettaglio": "Open Source Initiative"
+        },
+        {
+          "voce": "Quattro libertà",
+          "dettaglio": "usare, studiare e adattare, ridistribuire, migliorare e pubblicare"
+        }
+      ],
+      "concetti": [
+        "programmi-per-elaboratore",
+        "diritto-d-autore",
+        "legge-sul-diritto-d-autore",
+        "licenza-d-uso-del-software",
+        "registro-pubblico-programmi-per-elaboratore",
+        "software-libero",
+        "quattro-liberta-del-software-libero",
+        "richard-stallman",
+        "progetto-gnu",
+        "free-software-foundation",
+        "linus-torvalds",
+        "open-source-initiative"
+      ]
+    },
+    {
+      "id": "u03-l2",
+      "titolo": "Copyleft e licenze libere: GPL, LGPL, GFDL e Creative Commons",
+      "pagine": [
+        8,
+        9
+      ],
+      "minuti": 45,
+      "sintesi": "### Il copyleft e la GNU GPL\nIl [[copyleft|copyleft]] è il meccanismo con cui Stallman ha adattato la disciplina del diritto d'autore per garantire che ciò che è libero resti libero. Si basa sulla licenza: l'autore, titolare di tutti i diritti, ne concede alcuni a chi riceve l'opera, ma a una condizione, cioè che l'opera ridistribuita, anche se modificata, abbia la stessa licenza dell'opera originaria. Il risultato è una persistenza all'infinito delle libertà del software libero.\n\nLa licenza principale con cui Stallman ha diffuso il [[copyleft|copyleft]] è la [[licenza-gnu-gpl|GNU General Public License]] ([[licenza-gnu-gpl|GPL]]). Nella versione 2 del 1991, con condizioni numerate da 0 a 12, non compare alcuna garanzia sul prodotto ceduto, a tutela dell'autore originario; l'art. 1 della [[licenza-gnu-gpl|GPL]] v2 consente di distribuire versioni non modificate anche dietro compenso, l'art. 2 della GPL v2 di modificare e distribuire. Chi modifica e poi diffonde un programma coperto da GPL deve rilasciarlo con le condizioni della stessa licenza: è la **clausola di [[licenza-gnu-gpl|viralità]]**, che infetta ogni [[opera-derivata-e-collezione|opera derivata]] e si propaga all'infinito. La versione oggi vigente è la GPL v3 del 29 giugno 2007, con termini in sezioni numerate da 0 a 17; la v2 resta usata, per esempio dal kernel Linux. [[copyleft|Copyleft]] e [[licenza-gnu-gpl|viralità]] sono gli stessi in entrambe.\n\n### La LGPL e il copyleft debole\nLa viralità può essere inaccettabile per chi produce software proprietario e vuole usare parti di programmi coperti da copyleft. Se in un programma commerciale si impiegano librerie sotto GPL, l'intero pacchetto può essere considerato opera derivata e deve essere distribuito con la GPL. Per risolvere il problema è nata la [[licenza-gnu-lgpl|LGPL]] (*Lesser General Public License*), che si applica a **librerie** di software utilizzabili anche dentro programmi con licenza proprietaria: il copyleft vale solo per le librerie, che restano libere, modificabili e distribuite con la LGPL, mentre il resto del programma può restare proprietario. Il prodotto finale è accompagnato da due licenze, quella proprietaria e la [[licenza-gnu-lgpl|LGPL]] per le librerie collegate. Si parla di copyleft **debole**, a differenza di quello **forte** della GPL. Anche la [[licenza-gnu-lgpl|LGPL]] ha una versione 3, del 2007.\n\n| Licenza | Copyleft | Che cosa copre |\n|---|---|---|\n| GPL | forte, con viralità su tutto | il programma e le opere derivate |\n| LGPL | debole | solo le librerie, non il programma che le usa |\n| [[licenze-open-source|Open source]] non copyleft | assente | l'opera può diventare proprietaria |\n\n### Software open source\nLe [[licenze-open-source|licenze open source]] sono di due tipi. Quelle di tipo **copyleft** impongono al licenziatario il rispetto delle libertà basilari e prevedono conseguenze giuridiche in caso contrario; quelle **non copyleft** permettono di fare dell'opera ricevuta un prodotto proprietario. La [[licenze-open-source|Open Source]] Initiative ha redatto la **Open Source Definition**, un decalogo di standard cui ogni licenza open source deve adeguarsi: incentiva la libera distribuzione di programmi inclusi in raccolte più ampie e richiede che anche delle modifiche non ufficiali sia disponibile il codice sorgente, raccolto in **[[licenze-open-source|patch]]** separate dal codice sorgente originale dell'autore. La patch è un software che corregge errori o punti deboli del programma principale.\n\n### La documentazione libera: la GFDL\nStallman riteneva che ogni software dovesse avere un manuale. La FSF creò perciò un contratto di licenza per la documentazione, la [[licenza-gnu-fdl|GNU Free Documentation License]] ([[licenza-gnu-fdl|GFDL]]): nata per i manuali di programmi in copyleft, fu poi usata per ogni opera tecnico-funzionale. È una forma di copyleft: consente copia e ridistribuzione, con o senza modifiche, a condizione che ogni derivato resti libero; il testo della licenza non si può modificare e va allegato integro a ogni opera derivata. La clausola di viralità vale anche qui.\n\nLa [[licenza-gnu-fdl|GFDL]] conosce alcuni concetti propri. La **[[sezione-secondaria-invariante|sezione secondaria]]** è un capitolo staccato dal documento principale, che se tolto non produce cambiamenti significativi. La [[sezione-secondaria-invariante|sezione secondaria invariante]] deve invece restare inalterata nel passaggio da un'opera a un'altra derivata, perché contiene riflessioni o contenuti ideologici di alcuni autori. Poiché non si può modificare, la libertà di modifica è limitata e si dice che il copyleft è parziale. La **copia trasparente** è l'equivalente del codice sorgente: una versione modificabile con programmi di videoscrittura o editor grafici pubblici; le altre sono **opache**: chi ne distribuisce più di cento deve allegare una copia trasparente o indicare dove scaricarla. I testi di copertina hanno al massimo cinque parole, quelli di retrocopertina venticinque.\n\n### Opere derivate, collezioni, combinazioni e aggregati\nUn'[[opera-derivata-e-collezione|opera derivata]] è il risultato di un rifacimento sostanziale: i diritti sulle modifiche appartengono a chi le ha prodotte, ma serve l'autorizzazione dell'autore originario, che ha il diritto esclusivo di modifica; nei contenuti liberi l'autorizzazione è già concessa dalla licenza. La GFDL impone per le versioni modificate un titolo diverso dall'originale, l'indicazione di autori e editori, la conservazione delle note di copyright e delle sezioni invarianti, la nota di licenza e una copia inalterata della GFDL.\n\n| Forma | Che cos'è | Regime |\n|---|---|---|\n| [[opera-derivata-e-collezione|Collezione]] | opere autonome, intere e non modificate, riunite insieme | non è opera derivata; si può estrarre un documento e distribuirlo da solo |\n| Combinazione | documenti sotto GFDL modificati e integrati tra loro | l'insieme resta sotto GFDL |\n| Aggregato | l'opera o suoi derivati con documenti indipendenti sotto licenze diverse, sullo stesso supporto | ognuno conserva la propria licenza |\n\nPer la GFDL la collezione è un insieme di opere sotto la stessa licenza e produce sempre un'opera GFDL; per le [[licenze-creative-commons|Creative Commons]] può contenere opere indipendenti senza che l'intera raccolta abbia la stessa licenza.\n\n### Le Creative Commons\n[[licenze-creative-commons|Creative Commons]] è un'associazione senza scopo di lucro, fondata nel 2001, che promuove la condivisione delle opere artistico-espressive e allarga gli orizzonti della licenza libera GFDL. Le sue licenze si compongono di quattro elementi.\n\n| Elemento | Significato |\n|---|---|\n| Attribution (BY) | obbligo di indicare l'autore originario |\n| No Derivs (ND) | divieto di modificare l'opera |\n| No Commercial (NC) | divieto di uso commerciale |\n| Share Alike (SA) | obbligo di usare la stessa licenza per le opere derivate |\n\nIl licenziante sceglie quali opzioni attivare; solo l'attribuzione è fissa. ND e SA si escludono a vicenda: le combinazioni possibili sono sei (BY, BY-SA, BY-ND, BY-NC, BY-NC-SA, BY-NC-ND). Le licenze vigenti sono quelle della versione 4.0 Internazionale; esiste anche lo strumento CC0, per rinunciare a tutti i diritti. La meno restrittiva è la sola Attribuzione; tra le combinazioni che contengono anche NC o ND, la BY-SA è la più liberale. Di ogni licenza esistono tre formati: il **Legal Code**, il contratto con le clausole; il **Commons Deed**, una sintesi di libertà e obblighi con simboli grafici e senza valore legale; il **Digital Code**, righe di codice che i motori di ricerca possono trovare. Una [[licenze-creative-commons|Creative Commons]] si usa, per esempio, per diffondere un brano musicale; la GFDL per la manualistica tecnica.",
+      "puntiChiave": [
+        "Il copyleft impone che l'opera ridistribuita abbia la stessa licenza di quella originaria, mantenendo libere le libertà del software.",
+        "La GPL è la licenza principale del copyleft: la clausola di viralità impone di rilasciare le modifiche con la stessa licenza; oggi vige la v3 (2007).",
+        "La LGPL si applica alle librerie utilizzabili in programmi proprietari: copyleft debole contro il copyleft forte della GPL.",
+        "Le licenze open source sono copyleft o non copyleft; la Open Source Definition fissa gli standard e le modifiche vanno in patch.",
+        "La GFDL è la licenza della FSF per la documentazione e le opere tecnico-funzionali, con sezioni secondarie invarianti e copia trasparente.",
+        "La sezione secondaria invariante non si può modificare nelle opere derivate: per questo il copyleft della GFDL è parziale.",
+        "Creative Commons: BY, ND, NC, SA; solo l'attribuzione è fissa, ND e SA si escludono: sei combinazioni; licenze 4.0, CC0.",
+        "Le Creative Commons hanno tre formati (Legal Code, Commons Deed, Digital Code) e servono alle opere artistico-espressive, come un brano musicale."
+      ],
+      "memoria": [
+        {
+          "voce": "GPL",
+          "dettaglio": "licenza principale del copyleft, clausola di viralità, v3 del 2007"
+        },
+        {
+          "voce": "LGPL",
+          "dettaglio": "per le librerie, copyleft debole"
+        },
+        {
+          "voce": "GFDL",
+          "dettaglio": "licenza FSF per la documentazione tecnico-funzionale"
+        },
+        {
+          "voce": "Creative Commons",
+          "dettaglio": "BY, ND, NC, SA; sei combinazioni; ND e SA si escludono"
+        },
+        {
+          "voce": "Tre formati",
+          "dettaglio": "Legal Code, Commons Deed, Digital Code"
+        },
+        {
+          "voce": "Copertina",
+          "dettaglio": "testi di copertina fino a 5 parole, retrocopertina fino a 25"
+        },
+        {
+          "voce": "Open source",
+          "dettaglio": "copyleft e non copyleft; Open Source Definition"
+        }
+      ],
+      "concetti": [
+        "copyleft",
+        "licenza-gnu-gpl",
+        "licenza-gnu-lgpl",
+        "licenze-open-source",
+        "licenza-gnu-fdl",
+        "sezione-secondaria-invariante",
+        "opera-derivata-e-collezione",
+        "licenze-creative-commons"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "programmi-per-elaboratore",
+      "nome": "Programmi per elaboratore",
+      "tipo": "istituto",
+      "alias": [
+        "software",
+        "programma per elaboratore"
+      ],
+      "breve": "Insieme di istruzioni che fanno compiere una funzione a un sistema elettronico; per il diritto d'autore è un'opera letteraria.",
+      "definizione": "Insieme di istruzioni, contenute in qualsiasi supporto, che fanno eseguire una funzione a un sistema di elaborazione elettronica: è il software. Il diritto italiano lo ricondusse dapprima ai beni immateriali, poi lo tutela come opera letteraria (art. 2, n. 8, l. n. 633/1941), con regole speciali (artt. 64-bis ss. l. n. 633/1941) introdotte in attuazione della direttiva europea sul software, oggi dir. 2009/24/CE. La tutela nasce con la creazione e non richiede registrazione: quella nel registro pubblico speciale della SIAE è facoltativa e probatoria. Si distingue dall'hardware, la parte fisica del sistema, e dal programma in esecuzione, cioè dal processo.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "diritto-d-autore",
+      "nome": "Diritto d'autore",
+      "tipo": "istituto",
+      "alias": [
+        "copyright",
+        "diritti morali e patrimoniali"
+      ],
+      "breve": "Diritto esclusivo, morale e patrimoniale, sulle opere dell'ingegno creative, che nasce con la creazione.",
+      "definizione": "Insieme dei diritti che spettano all'autore di un'opera dell'ingegno di carattere creativo e che nascono con la sola creazione dell'opera, senza registrazioni. Si divide in diritti morali, cioè il diritto di essere riconosciuto autore e di opporsi alle modifiche dannose, che sono inalienabili (art. 22 l. n. 633/1941), e diritti patrimoniali di utilizzazione economica, che si possono cedere con un contratto. Per il software valgono le regole degli artt. 64-bis ss. l. n. 633/1941. Il diritto americano, il *copyright*, guarda soprattutto all'aspetto patrimoniale. Si distingue dal brevetto, che tutela le invenzioni industriali ed esige una registrazione.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "legge-sul-diritto-d-autore",
+      "nome": "Legge sul diritto d'autore (l. n. 633/1941)",
+      "tipo": "norma",
+      "alias": [
+        "legge 633 del 1941",
+        "l. n. 633/1941"
+      ],
+      "breve": "Legge del 22 aprile 1941 che disciplina il diritto d'autore e i diritti connessi, e tutela il software come opera letteraria.",
+      "definizione": "Legge 22 aprile 1941, n. 633, che disciplina la protezione del diritto d'autore e dei diritti connessi. Per il software prevede che i programmi per elaboratore siano tutelati come opere letterarie (art. 2, n. 8, l. n. 633/1941) e detta regole speciali (artt. 64-bis ss. l. n. 633/1941), aggiunte dal d.lgs. n. 518/1992 in attuazione della direttiva europea sul software; istituisce presso la SIAE il registro pubblico speciale (art. 103 l. n. 633/1941). È stata più volte modificata per recepire direttive europee. Si distingue dai codici e dalle leggi su brevetti e marchi, che tutelano invenzioni e segni distintivi e non l'opera creativa in sé.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "licenza-d-uso-del-software",
+      "nome": "Licenza d'uso del software",
+      "tipo": "istituto",
+      "alias": [
+        "licenza",
+        "licenziante",
+        "licenziatario"
+      ],
+      "breve": "Contratto con cui il titolare dei diritti patrimoniali autorizza un soggetto a copiare, modificare e distribuire il programma.",
+      "definizione": "Contratto di diritto privato con cui il titolare dei diritti patrimoniali del programma, detto licenziante, concede a un altro soggetto, il licenziatario, l'autorizzazione a compiere le attività che rientrano nei suoi diritti: copiare, modificare, distribuire. Chi riceve il programma ottiene un permesso d'uso e non la titolarità dei diritti d'autore. Le licenze possono essere proprietarie, che riservano quasi tutti i diritti al titolare, oppure libere e open source, che ne concedono alcuni in modo ampio. Si distingue dalla cessione dei diritti patrimoniali, che trasferisce il diritto, mentre la licenza lo lascia al titolare e concede soltanto un uso.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "registro-pubblico-programmi-per-elaboratore",
+      "nome": "Registro pubblico speciale per i programmi per elaboratore",
+      "tipo": "istituto",
+      "alias": [
+        "registro SIAE"
+      ],
+      "breve": "Registro tenuto dalla SIAE (art. 103 l. n. 633/1941) in cui si può registrare un programma; è facoltativo e serve come prova.",
+      "definizione": "Registro pubblico speciale affidato alla Società italiana degli autori ed editori, istituito dall'art. 103 l. n. 633/1941. La registrazione si ottiene presentando alla SIAE il programma, con una descrizione utile a identificarlo e una dichiarazione con titolo, nome e nazionalità dell'autore, nome e domicilio di chi lo ha pubblicato e ne chiede la registrazione, data e luogo di pubblicazione, più una riproduzione su supporto ottico. La SIAE rilascia l'attestato di avvenuta registrazione. È facoltativo, perché la tutela nasce con la creazione, e serve come prova della paternità e della data. Non va confuso con il brevetto.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "software-libero",
+      "nome": "Software libero",
+      "tipo": "concetto",
+      "alias": [
+        "free software",
+        "software free"
+      ],
+      "breve": "Programma che garantisce le quattro libertà basilari, non necessariamente gratuito; nasce con Stallman.",
+      "definizione": "Programma che garantisce a chi lo riceve le quattro libertà basilari: eseguirlo per qualsiasi scopo, studiarlo e adattarlo, ridistribuire copie, migliorarlo e pubblicare i miglioramenti. Il movimento nasce con Richard Stallman e il progetto GNU. L'inglese *free* indica libertà, non gratuità: un programma libero può anche essere venduto. La sua diffusione non deve favorire opere proprietarie derivate da prodotti liberi, e a questo serve il copyleft. Si distingue dal software proprietario, che riserva i diritti al titolare, dal software open source, termine che pone l'accento sul codice sorgente aperto, e dal software gratuito (*freeware*), che può essere chiuso.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "quattro-liberta-del-software-libero",
+      "nome": "Quattro libertà del software libero",
+      "tipo": "concetto",
+      "alias": [
+        "libertà basilari"
+      ],
+      "breve": "Le quattro libertà elencate da Stallman: usare, studiare e adattare, ridistribuire, migliorare e pubblicare.",
+      "definizione": "Le quattro libertà basilari che per Stallman definiscono il software libero. La prima è la libertà di eseguire il programma per qualsiasi scopo; la seconda di studiare come funziona e di adattarlo alle proprie esigenze; la terza di ridistribuire copie per aiutare il prossimo; la quarta di migliorare il programma e di distribuire pubblicamente i miglioramenti. Un programma è libero se le garantisce tutte e quattro. Vendere copie non è una libertà a sé e non è vietato dalla terza, perché *free* non significa gratuito. Si distinguono dal copyleft, che è lo strumento giuridico che le rende persistenti nelle opere derivate.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "richard-stallman",
+      "nome": "Richard Stallman",
+      "tipo": "persona",
+      "alias": [],
+      "breve": "Informatico statunitense, iniziatore del software libero: ha ideato il progetto GNU, la FSF e il copyleft.",
+      "definizione": "Informatico statunitense, iniziatore del movimento del software libero. Per anni diffuse gratuitamente i suoi programmi per incoraggiare versioni migliorate; nel 1983 annunciò lo sviluppo del sistema operativo libero GNU, compatibile con UNIX; nel 1985 fondò la Free Software Foundation. Elaborò le quattro libertà basilari e ideò il copyleft, un uso particolare della legge sul diritto d'autore per impedire che le opere libere diventino proprietarie; è l'ideatore della GPL e della GFDL. Si distingue da Linus Torvalds, che sviluppò il nucleo Linux e organizzò il lavoro dei programmatori volontari, e dall'Open Source Initiative, nata per un approccio più vicino alle imprese.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "progetto-gnu",
+      "nome": "Progetto GNU",
+      "tipo": "opera",
+      "alias": [
+        "GNU",
+        "GNU's not Unix"
+      ],
+      "breve": "Sistema operativo libero annunciato da Stallman nel 1983, nuova versione di UNIX senza copyright; il nome è un acronimo ricorsivo.",
+      "definizione": "Progetto di sistema operativo distribuibile liberamente annunciato da Richard Stallman nel 1983, concepito come sistema compatibile con UNIX ma fatto soltanto di software libero (non privo di diritto d'autore: proprio il copyright, con il copyleft, ne garantisce la libertà). Il nome è un acronimo ricorsivo: *GNU's not Unix*, cioè «GNU non è Unix». Il progetto è sostenuto dalla Free Software Foundation, che raccoglie i fondi. Gli mancava il nucleo del sistema, che all'inizio degli anni Novanta fu sviluppato da Linus Torvalds con il contributo di programmatori volontari: il risultato prese il nome di Linux. Si distingue da Linux perché GNU è l'insieme dei programmi di sistema e di sviluppo, mentre Linux è il nucleo.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "free-software-foundation",
+      "nome": "Free Software Foundation",
+      "tipo": "gruppo",
+      "alias": [
+        "FSF"
+      ],
+      "breve": "Associazione senza scopo di lucro fondata da Stallman nel 1985 per sostenere il progetto GNU raccogliendo fondi.",
+      "definizione": "Associazione senza scopo di lucro fondata da Richard Stallman nel 1985 per sostenere il progetto GNU raccogliendo fondi. La FSF promuove il software libero e ha creato le principali licenze del copyleft: la GNU General Public License (GPL), la GNU Lesser General Public License (LGPL) e la GNU Free Documentation License (GFDL) per la documentazione e le opere tecnico-funzionali. Si distingue dalla Open Source Initiative, fondata nel 1998 con un approccio più aperto alla collaborazione con le imprese, e dall'associazione Creative Commons, che si occupa delle opere artistico-espressive e non del software.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "linus-torvalds",
+      "nome": "Linus Torvalds",
+      "tipo": "persona",
+      "alias": [],
+      "breve": "Informatico finlandese che sviluppò il nucleo del sistema operativo Linux, completando il progetto GNU.",
+      "definizione": "Informatico che all'inizio degli anni Novanta del XX secolo d.C. si interessò al software libero e sviluppò il nucleo di sistema operativo che completava il progetto GNU. Organizzò il lavoro in modo diverso da Stallman: affidò a programmatori volontari lo sviluppo di parti significative, e molto codice fu aggiunto al software originale; il prodotto finale prese il nome di Linux. Il kernel Linux è ancora distribuito con la GPL versione 2. Si distingue da Stallman, che ideò GNU e il copyleft e fondò la FSF, mentre Torvalds portò il contributo del nucleo e un metodo di sviluppo collaborativo.",
+      "pagine": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "open-source-initiative",
+      "nome": "Open Source Initiative",
+      "tipo": "gruppo",
+      "alias": [
+        "OSI",
+        "Open Source Definition"
+      ],
+      "breve": "Organizzazione fondata nel 1998 (anche da Eric Raymond) che coordina i progetti open source e ha scritto la Open Source Definition.",
+      "definizione": "Organizzazione fondata nel 1998, di cui fu animatore Eric Raymond, per coordinare i vari progetti di software open source, con interesse alla collaborazione con le realtà imprenditoriali. Nasce dall'ambiguità della parola inglese *free*, che indica libertà e gratuità: si volle mettere in evidenza la possibilità di migliorare e personalizzare il programma, cioè l'apertura del codice sorgente alle modifiche. Ha scritto la Open Source Definition, il decalogo di standard cui ogni licenza open source deve adeguarsi. Si distingue dalla Free Software Foundation, che difende le libertà come questione etica e non come metodo di sviluppo.",
+      "pagine": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "copyleft",
+      "nome": "Copyleft",
+      "tipo": "concetto",
+      "alias": [
+        "copyleft forte",
+        "copyleft debole",
+        "clausola di viralità"
+      ],
+      "breve": "Meccanismo che impone di distribuire le opere derivate con la stessa licenza, così da mantenere libere le opere libere.",
+      "definizione": "Meccanismo ideato da Stallman con un uso della disciplina del diritto d'autore, che impone a ciò che è libero di rimanere tale. L'opera ridistribuita, anche modificata, deve avere la stessa licenza di quella originaria: così le libertà del software libero si conservano all'infinito. È forte quando la regola si estende a tutto il programma derivato (GPL, con la clausola di viralità), debole quando riguarda solo parti, come le librerie (LGPL). Si contrappone al copyright tradizionale, che riserva i diritti al titolare, e alle licenze open source non copyleft, che permettono di fare dell'opera ricevuta un prodotto proprietario.",
+      "pagine": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "licenza-gnu-gpl",
+      "nome": "Licenza GNU GPL",
+      "tipo": "norma",
+      "alias": [
+        "GPL",
+        "General Public License",
+        "clausola di viralità"
+      ],
+      "breve": "Licenza con cui Stallman ha diffuso il copyleft: chi modifica e distribuisce deve usare la stessa licenza. Versione vigente: v3 (2007).",
+      "definizione": "Licenza principale con cui Stallman ha diffuso il copyleft. Nella versione 2 del 1991 (condizioni numerate da 0 a 12) non prevede garanzia sul prodotto ceduto, a tutela dell'autore originario: consente di distribuire versioni non modificate anche a pagamento e di modificare e distribuire il programma. Chi modifica e distribuisce deve rilasciarlo con la stessa GPL: è la clausola di viralità, che infetta ogni opera derivata. La versione vigente è la v3 del 29 giugno 2007 (sezioni da 0 a 17); la v2 è ancora usata, per esempio dal kernel Linux. Si distingue dalla LGPL, che limita il copyleft alle librerie, e dalle licenze non copyleft.",
+      "pagine": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "licenza-gnu-lgpl",
+      "nome": "Licenza GNU LGPL",
+      "tipo": "norma",
+      "alias": [
+        "LGPL",
+        "Lesser General Public License",
+        "copyleft debole"
+      ],
+      "breve": "Licenza per le librerie utilizzabili anche in programmi proprietari: copyleft debole, solo sulle librerie.",
+      "definizione": "Licenza della Free Software Foundation pensata per le librerie di software utilizzabili all'interno di programmi coperti da licenza proprietaria. Evita l'inconveniente della viralità della GPL, per cui un programma commerciale che impiega una libreria sotto GPL diventa opera derivata e deve essere distribuito con la GPL: con la LGPL il copyleft si applica soltanto alle librerie, che restano libere e modificabili, mentre il programma può restare proprietario. Il prodotto finale ha due licenze: la proprietaria e la LGPL per le librerie collegate. Si parla di copyleft debole, a differenza del copyleft forte della GPL. Ha una versione 3 del 2007.",
+      "pagine": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "licenze-open-source",
+      "nome": "Licenze open source (copyleft e non copyleft)",
+      "tipo": "concetto",
+      "alias": [
+        "software open source",
+        "Open Source Definition",
+        "patch"
+      ],
+      "breve": "Licenze per software con codice sorgente aperto: di tipo copyleft o non copyleft; la OSD fissa gli standard.",
+      "definizione": "Licenze per il software con codice sorgente aperto alle modifiche. Sono di due tipi: quelle copyleft impongono al licenziatario di rispettare le libertà basilari, pena conseguenze giuridiche; quelle non copyleft permettono di trasformare l'opera ricevuta in un prodotto proprietario. La Open Source Initiative ha scritto la Open Source Definition, il decalogo di standard cui ogni licenza open source deve adeguarsi: incoraggia la libera distribuzione dei programmi inclusi in raccolte più ampie e richiede che sia disponibile il codice sorgente anche delle modifiche non ufficiali, raccolte in patch. La patch corregge errori o punti deboli del programma principale.",
+      "pagine": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "licenza-gnu-fdl",
+      "nome": "Licenza GNU FDL (GFDL)",
+      "tipo": "norma",
+      "alias": [
+        "GFDL",
+        "GNU Free Documentation License",
+        "copia trasparente"
+      ],
+      "breve": "Licenza della FSF per documentazione e opere tecnico-funzionali, in copyleft, con copie trasparenti e sezioni invarianti.",
+      "definizione": "Licenza creata dalla Free Software Foundation per accompagnare il software libero con manuali altrettanto liberi, poi usata per ogni opera tecnico-funzionale. È una forma di copyleft: consente copia e ridistribuzione, con o senza modifiche, a patto che il derivato resti libero; il testo della licenza non si può modificare e va allegato integro. Vale la clausola di viralità. L'equivalente del codice sorgente è la copia trasparente, modificabile con programmi pubblici; le altre copie sono opache. Prevede sezioni secondarie e invarianti e testi di copertina brevi. Si distingue dalle Creative Commons, create per le opere artistico-espressive.",
+      "pagine": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "sezione-secondaria-invariante",
+      "nome": "Sezione secondaria invariante",
+      "tipo": "concetto",
+      "alias": [
+        "sezione invariante",
+        "sezione secondaria"
+      ],
+      "breve": "Parte della GFDL (capitolo staccato) che deve restare inalterata nelle opere derivate, rendendo il copyleft parziale.",
+      "definizione": "Nella GFDL la sezione secondaria è un capitolo staccato dal documento principale, cioè una parte che se eliminata non produce cambiamenti significativi. La sezione secondaria invariante è quella che deve rimanere inalterata nel passaggio da un'opera a un'altra da essa derivata, perché contiene riflessioni o contenuti ideologici di alcuni autori. Poiché non si può modificare, la libertà di modifica è limitata e il copyleft è soltanto parziale. L'opera derivata deve conservare tutte le sezioni invarianti. Si distingue dalle altre parti del testo, che si possono modificare liberamente nel rispetto della licenza.",
+      "pagine": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": "opera-derivata-e-collezione",
+      "nome": "Opera derivata, collezione e aggregato",
+      "tipo": "concetto",
+      "alias": [
+        "opera derivata",
+        "collezione",
+        "combinazione",
+        "aggregato"
+      ],
+      "breve": "Opera derivata: rifacimento sostanziale che richiede il permesso dell'autore; collezione, combinazione e aggregato sono raccolte.",
+      "definizione": "Opera derivata è il risultato di un rifacimento sostanziale: i diritti sulle modifiche appartengono a chi le ha prodotte, ma serve l'autorizzazione dell'autore originario, titolare del diritto esclusivo di modifica; nei contenuti liberi la licenza la concede in anticipo. La collezione è un insieme di opere autonome, intere e non modificate, e per la GFDL e le Creative Commons non è opera derivata; nella GFDL la collezione resta sotto la stessa licenza, nelle Creative Commons può contenere opere indipendenti. La combinazione unisce e modifica documenti sotto GFDL; l'aggregato riunisce l'opera con documenti indipendenti sotto licenze diverse sullo stesso supporto.",
+      "pagine": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": "licenze-creative-commons",
+      "nome": "Licenze Creative Commons",
+      "tipo": "norma",
+      "alias": [
+        "Creative Commons",
+        "CC",
+        "BY, ND, NC, SA"
+      ],
+      "breve": "Licenze di un'associazione del 2001 per le opere artistiche: attribuzione, no derivate, no commerciale, stessa licenza.",
+      "definizione": "Licenze create da un'associazione senza scopo di lucro fondata nel 2001 per diffondere e condividere le opere artistico-espressive, allargando gli orizzonti della GFDL. Si compongono di quattro elementi: Attribution (indicare l'autore, l'unico fisso), No Derivs (non modificare), No Commercial (nessun uso commerciale), Share Alike (stessa licenza); ND e SA si escludono, quindi le combinazioni sono sei. Le versioni vigenti sono le 4.0; esiste lo strumento CC0. Hanno tre formati: Legal Code, Commons Deed e Digital Code. La meno restrittiva è la sola Attribuzione. Si usano, per esempio, per un brano musicale; la GFDL è invece per i manuali.",
+      "pagine": [
+        9,
+        9
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "richard-stallman",
+      "a": "progetto-gnu",
+      "tipo": "crea",
+      "etichetta": "annuncia nel 1983 il"
+    },
+    {
+      "da": "richard-stallman",
+      "a": "free-software-foundation",
+      "tipo": "crea",
+      "etichetta": "fonda nel 1985 la"
+    },
+    {
+      "da": "free-software-foundation",
+      "a": "progetto-gnu",
+      "tipo": "influenza",
+      "etichetta": "sostiene con fondi il"
+    },
+    {
+      "da": "richard-stallman",
+      "a": "software-libero",
+      "tipo": "crea",
+      "etichetta": "inizia il movimento del"
+    },
+    {
+      "da": "richard-stallman",
+      "a": "copyleft",
+      "tipo": "crea",
+      "etichetta": "ha ideato il"
+    },
+    {
+      "da": "linus-torvalds",
+      "a": "progetto-gnu",
+      "tipo": "influenza",
+      "etichetta": "completa con il nucleo il"
+    },
+    {
+      "da": "open-source-initiative",
+      "a": "software-libero",
+      "tipo": "contrasta",
+      "etichetta": "ribattezza open source il"
+    },
+    {
+      "da": "software-libero",
+      "a": "quattro-liberta-del-software-libero",
+      "tipo": "causa",
+      "etichetta": "è definito dalle"
+    },
+    {
+      "da": "quattro-liberta-del-software-libero",
+      "a": "copyleft",
+      "tipo": "influenza",
+      "etichetta": "è protetta nel tempo dal"
+    },
+    {
+      "da": "licenza-d-uso-del-software",
+      "a": "diritto-d-autore",
+      "tipo": "parte-di",
+      "etichetta": "è uno strumento del"
+    },
+    {
+      "da": "programmi-per-elaboratore",
+      "a": "diritto-d-autore",
+      "tipo": "esempio-di",
+      "etichetta": "è una creazione tutelata dal"
+    },
+    {
+      "da": "legge-sul-diritto-d-autore",
+      "a": "diritto-d-autore",
+      "tipo": "crea",
+      "etichetta": "disciplina il"
+    },
+    {
+      "da": "registro-pubblico-programmi-per-elaboratore",
+      "a": "programmi-per-elaboratore",
+      "tipo": "testimonia",
+      "etichetta": "prova la paternità dei"
+    },
+    {
+      "da": "registro-pubblico-programmi-per-elaboratore",
+      "a": "legge-sul-diritto-d-autore",
+      "tipo": "parte-di",
+      "etichetta": "è istituito dalla"
+    },
+    {
+      "da": "legge-sul-diritto-d-autore",
+      "a": "programmi-per-elaboratore",
+      "tipo": "influenza",
+      "etichetta": "tutela come opere letterarie i"
+    },
+    {
+      "da": "free-software-foundation",
+      "a": "licenza-gnu-gpl",
+      "tipo": "crea",
+      "etichetta": "ha creato la"
+    },
+    {
+      "da": "free-software-foundation",
+      "a": "licenza-gnu-lgpl",
+      "tipo": "crea",
+      "etichetta": "ha creato la"
+    },
+    {
+      "da": "free-software-foundation",
+      "a": "licenza-gnu-fdl",
+      "tipo": "crea",
+      "etichetta": "ha creato la"
+    },
+    {
+      "da": "licenza-gnu-gpl",
+      "a": "copyleft",
+      "tipo": "esempio-di",
+      "etichetta": "è la licenza principale del"
+    },
+    {
+      "da": "licenza-gnu-lgpl",
+      "a": "licenza-gnu-gpl",
+      "tipo": "contrasta",
+      "etichetta": "attenua la viralità della"
+    },
+    {
+      "da": "licenza-gnu-fdl",
+      "a": "copyleft",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "licenza-gnu-fdl",
+      "a": "sezione-secondaria-invariante",
+      "tipo": "parte-di",
+      "etichetta": "contiene la"
+    },
+    {
+      "da": "sezione-secondaria-invariante",
+      "a": "copyleft",
+      "tipo": "contrasta",
+      "etichetta": "rende parziale il"
+    },
+    {
+      "da": "licenze-open-source",
+      "a": "software-libero",
+      "tipo": "esempio-di",
+      "etichetta": "sono modalità di diffusione del"
+    },
+    {
+      "da": "licenze-open-source",
+      "a": "copyleft",
+      "tipo": "contrasta",
+      "etichetta": "si divide tra licenze con e senza"
+    },
+    {
+      "da": "open-source-initiative",
+      "a": "licenze-open-source",
+      "tipo": "crea",
+      "etichetta": "ha fissato gli standard delle"
+    },
+    {
+      "da": "licenze-creative-commons",
+      "a": "licenza-gnu-fdl",
+      "tipo": "evolve-in",
+      "etichetta": "allarga a opere artistiche la"
+    },
+    {
+      "da": "opera-derivata-e-collezione",
+      "a": "licenza-gnu-fdl",
+      "tipo": "parte-di",
+      "etichetta": "è disciplinata dalla"
+    },
+    {
+      "da": "opera-derivata-e-collezione",
+      "a": "licenze-creative-commons",
+      "tipo": "parte-di",
+      "etichetta": "è regolata anche dalle"
+    },
+    {
+      "da": "licenza-d-uso-del-software",
+      "a": "licenze-open-source",
+      "tipo": "influenza",
+      "etichetta": "è il contratto di base delle"
+    },
+    {
+      "da": "licenza-gnu-gpl",
+      "a": "licenze-open-source",
+      "tipo": "esempio-di",
+      "etichetta": "è una licenza tra le"
+    },
+    {
+      "da": "licenza-gnu-gpl",
+      "a": "opera-derivata-e-collezione",
+      "tipo": "influenza",
+      "etichetta": "si estende a ogni"
+    },
+    {
+      "da": "linus-torvalds",
+      "a": "richard-stallman",
+      "tipo": "contrasta",
+      "etichetta": "lavora in modo diverso da"
+    },
+    {
+      "da": "progetto-gnu",
+      "a": "software-libero",
+      "tipo": "esempio-di",
+      "etichetta": "è il primo progetto del"
+    },
+    {
+      "da": "licenze-creative-commons",
+      "a": "diritto-d-autore",
+      "tipo": "parte-di",
+      "etichetta": "è un modo di gestire il"
+    },
+    {
+      "da": "copyleft",
+      "a": "diritto-d-autore",
+      "tipo": "esempio-di",
+      "etichetta": "è un uso particolare del"
+    },
+    {
+      "da": "quattro-liberta-del-software-libero",
+      "a": "richard-stallman",
+      "tipo": "testimonia",
+      "etichetta": "sono elencate da"
+    },
+    {
+      "da": "licenza-gnu-lgpl",
+      "a": "copyleft",
+      "tipo": "esempio-di",
+      "etichetta": "è la forma debole del"
+    },
+    {
+      "da": "registro-pubblico-programmi-per-elaboratore",
+      "a": "diritto-d-autore",
+      "tipo": "collegato",
+      "etichetta": "è facoltativo rispetto al"
+    },
+    {
+      "da": "licenza-d-uso-del-software",
+      "a": "programmi-per-elaboratore",
+      "tipo": "influenza",
+      "etichetta": "regola l'uso dei"
+    },
+    {
+      "da": "open-source-initiative",
+      "a": "free-software-foundation",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-legge-633-1941",
+      "anno": 1941,
+      "data": "22 aprile 1941",
+      "titolo": "Legge sul diritto d'autore",
+      "descrizione": "La l. n. 633/1941 disciplina il diritto d'autore e i diritti connessi. Dal 1992 tutela anche i programmi per elaboratore come opere letterarie e, accanto al diritto morale inalienabile, assegna all'autore i diritti di utilizzazione economica, che si possono cedere con un contratto. È la legge su cui si fonda la protezione giuridica del software.",
+      "tipo": "legge",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "legge-sul-diritto-d-autore",
+        "diritto-d-autore"
+      ]
+    },
+    {
+      "id": "ev-gnu-1983",
+      "anno": 1983,
+      "data": "1983",
+      "titolo": "Stallman annuncia il progetto GNU",
+      "descrizione": "Nel 1983 Richard Stallman annuncia lo sviluppo di un sistema operativo distribuibile liberamente, compatibile con UNIX ma interamente libero, chiamato GNU. È l'atto di nascita del movimento del software libero: da qui discendono la Free Software Foundation, le quattro libertà e il copyleft.",
+      "tipo": "altro",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "progetto-gnu",
+        "richard-stallman",
+        "software-libero"
+      ]
+    },
+    {
+      "id": "ev-fsf-1985",
+      "anno": 1985,
+      "data": "1985",
+      "titolo": "Nascita della Free Software Foundation",
+      "descrizione": "Nel 1985 Stallman fonda la Free Software Foundation, associazione senza scopo di lucro che sostiene il progetto GNU raccogliendo fondi. La FSF diventa il centro del movimento del software libero e l'autrice delle principali licenze: GPL, LGPL e GFDL.",
+      "tipo": "istituzione",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "free-software-foundation",
+        "richard-stallman"
+      ]
+    },
+    {
+      "id": "ev-linux-1991",
+      "anno": 1991,
+      "data": "1991",
+      "titolo": "Il nucleo Linux di Linus Torvalds",
+      "descrizione": "All'inizio degli anni Novanta Linus Torvalds sviluppa il nucleo che mancava al progetto GNU e organizza il lavoro di programmatori volontari: il prodotto finale prende il nome di Linux. È l'esempio più noto di sviluppo collaborativo di software libero e ancora oggi il kernel è distribuito con la GPL v2.",
+      "tipo": "opera",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "linus-torvalds",
+        "progetto-gnu"
+      ]
+    },
+    {
+      "id": "ev-d-lgs-518-1992",
+      "anno": 1992,
+      "data": "29 dicembre 1992",
+      "titolo": "Tutela del software come opera letteraria",
+      "descrizione": "Il d.lgs. n. 518/1992 attua la direttiva europea sulla tutela giuridica dei programmi per elaboratore e inserisce nella l. n. 633/1941 l'art. 2, n. 8, l. n. 633/1941 e gli artt. 64-bis ss. l. n. 633/1941: i programmi sono tutelati come opere letterarie, con regole speciali su riproduzione, modifica e distribuzione. Oggi la direttiva di riferimento è la dir. 2009/24/CE.",
+      "tipo": "legge",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "programmi-per-elaboratore",
+        "legge-sul-diritto-d-autore"
+      ]
+    },
+    {
+      "id": "ev-osi-1998",
+      "anno": 1998,
+      "data": "1998",
+      "titolo": "Nascita della Open Source Initiative",
+      "descrizione": "Nel 1998 viene fondata la Open Source Initiative, di cui fu animatore Eric Raymond, per coordinare i progetti open source e collaborare con le imprese. L'espressione open source evita l'ambiguità del termine free, che significa sia libero sia gratuito, e mette in luce il codice sorgente aperto alle modifiche.",
+      "tipo": "istituzione",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "open-source-initiative",
+        "licenze-open-source"
+      ]
+    },
+    {
+      "id": "ev-creative-commons-2001",
+      "anno": 2001,
+      "data": "2001",
+      "titolo": "Fondazione di Creative Commons",
+      "descrizione": "Nel 2001 nasce Creative Commons, associazione senza scopo di lucro che promuove la condivisione delle opere artistico-espressive e allarga gli orizzonti della licenza libera GFDL. Le sue licenze, a combinazione di attribuzione, no derivate, no commerciale e condividi allo stesso modo, permettono agli autori di scegliere quali diritti concedere.",
+      "tipo": "istituzione",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "licenze-creative-commons"
+      ]
+    },
+    {
+      "id": "ev-gpl-3-2007",
+      "anno": 2007,
+      "data": "29 giugno 2007",
+      "titolo": "GNU GPL versione 3",
+      "descrizione": "Il 29 giugno 2007 la Free Software Foundation pubblica la GNU General Public License versione 3, con termini in sezioni numerate da 0 a 17, e la LGPL v3. Il principio del copyleft e la clausola di viralità restano invariati rispetto alla versione 2 del 1991, che continua a essere usata, per esempio dal kernel Linux.",
+      "tipo": "altro",
+      "pagine": [
+        7,
+        9
+      ],
+      "concetti": [
+        "licenza-gnu-gpl",
+        "licenza-gnu-lgpl",
+        "copyleft"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u03-q001",
+      "lezione": "u03-l1",
+      "livello": "base",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "programmi-per-elaboratore",
+        "legge-sul-diritto-d-autore"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come tutela il diritto italiano un programma per elaboratore e quale legge e quali articoli disciplinano questa tutela?",
+      "risposta": "Il diritto italiano tutela il programma per elaboratore come opera letteraria, sulla base della legge sul diritto d'autore, la l. n. 633/1941 (art. 2, n. 8, l. n. 633/1941) e degli artt. 64-bis ss. l. n. 633/1941 aggiunti dal d.lgs. n. 518/1992 in attuazione di una direttiva europea sul software, oggi la dir. 2009/24/CE. La tutela nasce con la creazione e non richiede registrazione. Il software era stato prima ricondotto dalla dottrina ai beni immateriali, perché assicura all'autore il riconoscimento e lo sfruttamento economico."
+    },
+    {
+      "id": "u03-q002",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "diritto-d-autore"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra diritti morali e diritti patrimoniali dell'autore e quali dei due si possono cedere?",
+      "risposta": "I diritti morali comprendono il diritto di essere riconosciuto autore dell'opera e di opporsi alle modifiche dannose, e sono inalienabili (art. 22 l. n. 633/1941). I diritti patrimoniali sono quelli di utilizzazione economica, come copiare, modificare e distribuire, e possono essere ceduti con un contratto di diritto privato. L'ordinamento italiano valorizza entrambi, mentre quello statunitense guarda soprattutto al profilo patrimoniale del copyright."
+    },
+    {
+      "id": "u03-q003",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "licenza-d-uso-del-software",
+        "registro-pubblico-programmi-per-elaboratore"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è la licenza d'uso del software e a che cosa serve il registro pubblico speciale presso la SIAE?",
+      "risposta": "La licenza d'uso è il contratto con cui il titolare dei diritti patrimoniali (licenziante) autorizza un altro soggetto (licenziatario) a compiere attività come copiare, modificare e distribuire il programma. Il registro pubblico speciale, tenuto dalla SIAE (art. 103 l. n. 633/1941), raccoglie la registrazione del programma, che l'autore chiede presentando una descrizione, una dichiarazione con titolo, autore, editore, data e luogo di pubblicazione e una riproduzione su supporto ottico. La registrazione è facoltativa e serve come prova."
+    },
+    {
+      "id": "u03-q004",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "richard-stallman",
+        "progetto-gnu",
+        "free-software-foundation"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Chi è Richard Stallman e quali iniziative ha avviato nel 1983 e nel 1985 per il software libero?",
+      "risposta": "Stallman è l'iniziatore del movimento del software libero: per anni aveva diffuso gratuitamente i suoi programmi per incoraggiarne versioni migliorate. Nel 1983 annunciò lo sviluppo di GNU, un sistema operativo distribuibile liberamente, compatibile con UNIX ma interamente libero (nome che significa «GNU non è Unix»). Nel 1985 fondò la Free Software Foundation, associazione senza scopo di lucro che sostiene il progetto GNU raccogliendo fondi."
+    },
+    {
+      "id": "u03-q005",
+      "lezione": "u03-l1",
+      "livello": "avanzato",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "open-source-initiative",
+        "software-libero"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché è nata l'espressione open source e che differenza c'è rispetto all'espressione free software di Stallman?",
+      "risposta": "La parola inglese free significa sia libero sia gratuito, e questa ambiguità faceva pensare che il software libero fosse sempre gratuito. Si volle allora mettere in evidenza la caratteristica della possibilità di miglioramento e personalizzazione, cioè l'apertura del codice sorgente alle modifiche e la libertà dai vincoli: nasce così l'espressione open source. La Open Source Initiative, fondata nel 1998, coordina i progetti e collabora con le imprese; Stallman usa invece free per indicare le quattro libertà."
+    },
+    {
+      "id": "u03-q006",
+      "lezione": "u03-l1",
+      "livello": "base",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "software-libero",
+        "open-source-initiative"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un software open source è «open» in quanto presenta quale caratteristica?",
+      "opzioni": [
+        "È gratuito, perché nessuno ne paga la licenza d'uso",
+        "È modificabile, perché il codice sorgente è aperto",
+        "È privo di licenza, perché appartiene a tutti gli utenti",
+        "È riservato a università e centri di ricerca pubblici"
+      ],
+      "corretta": 1,
+      "spiegazione": "Open source significa codice sorgente aperto alle modifiche, e quindi modificabile e personalizzabile. Non vuol dire gratuito (free in inglese è ambiguo tra libero e gratuito), né privo di licenza, perché le licenze regolano proprio le libertà concesse; non è riservato a categorie di utenti."
+    },
+    {
+      "id": "u03-q007",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "quattro-liberta-del-software-libero",
+        "richard-stallman"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale tra le seguenti non rientra tra le quattro libertà basilari elencate da Stallman per il software libero?",
+      "opzioni": [
+        "Eseguire il programma per qualsiasi scopo",
+        "Studiare il programma e adattarlo alle proprie necessità",
+        "Vendere copie del programma a prezzi contenuti",
+        "Migliorare il programma e distribuire i miglioramenti"
+      ],
+      "corretta": 2,
+      "spiegazione": "Le quattro libertà elencate sono eseguire il programma per qualsiasi scopo, studiarlo e adattarlo, ridistribuire copie, migliorarlo e distribuire i miglioramenti. Vendere copie a prezzo contenuto non è una libertà a sé: la ridistribuzione di copie non lo vieta, perché free non significa gratuito, ma la vendita non è tra le quattro libertà. Le altre tre opzioni sono invece libertà elencate."
+    },
+    {
+      "id": "u03-q008",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "software-libero"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Un programma può essere software libero nel senso di Stallman anche se chi lo distribuisce chiede un compenso per le copie.",
+      "vero": true,
+      "spiegazione": "È vero: nell'espressione free software la parola free indica libertà e non gratuità. Il programma è libero se garantisce le quattro libertà basilari; il fatto di essere venduto non gli toglie questa natura."
+    },
+    {
+      "id": "u03-q009",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "programmi-per-elaboratore",
+        "registro-pubblico-programmi-per-elaboratore"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Per essere tutelato dal diritto d'autore, un programma per elaboratore deve essere obbligatoriamente registrato nel registro pubblico speciale tenuto dalla SIAE.",
+      "vero": false,
+      "spiegazione": "È falso: la tutela nasce con la creazione dell'opera e non richiede alcuna registrazione. L'iscrizione nel registro speciale presso la SIAE (art. 103 l. n. 633/1941) è facoltativa e serve come prova della paternità e della data."
+    },
+    {
+      "id": "u03-q010",
+      "lezione": "u03-l1",
+      "livello": "base",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "richard-stallman"
+      ],
+      "tipo": "completa",
+      "testo": "Nel 1985 Richard Stallman fondò la Free Software Foundation, associazione senza scopo di lucro che sostiene il progetto {{GNU}} raccogliendo fondi.",
+      "spiegazione": "GNU, acronimo ricorsivo di «GNU's not Unix», è il sistema operativo libero che Stallman annunciò nel 1983; il nucleo mancante fu sviluppato poi da Linus Torvalds, e il risultato prese il nome di Linux."
+    },
+    {
+      "id": "u03-q011",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "software-libero",
+        "quattro-liberta-del-software-libero",
+        "programmi-per-elaboratore",
+        "licenza-d-uso-del-software"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli della tutela giuridica del software e del movimento del software libero: dalla legge sul diritto d'autore alle quattro libertà di Stallman.",
+      "traccia": "Il programma per elaboratore è un bene immateriale, tutelato come opera letteraria dalla l. n. 633/1941 (art. 2, n. 8, l. n. 633/1941, e artt. 64-bis ss. l. n. 633/1941). La tutela nasce con la creazione; i diritti morali sono inalienabili, quelli patrimoniali si cedono con un contratto. L'uso del software si regola con la licenza d'uso, contratto tra licenziante e licenziatario. La registrazione presso la SIAE è facoltativa e probatoria.\n\nIl software libero nasce con Richard Stallman, che nel 1983 annuncia GNU, sistema operativo libero compatibile con UNIX, e nel 1985 fonda la Free Software Foundation. Linus Torvalds, all'inizio degli anni Novanta, sviluppa il nucleo Linux, completando GNU.\n\nLa Open Source Initiative (1998) nasce per evitare l'ambiguità di free, che vuol dire anche gratuito: open source mette in evidenza il codice sorgente aperto. Un programma è libero se garantisce le quattro libertà: usarlo, studiarlo e adattarlo, ridistribuire copie, migliorarlo e pubblicare i miglioramenti.",
+      "punti": [
+        {
+          "testo": "Il programma è tutelato dalla l. n. 633/1941 come opera letteraria",
+          "chiavi": [
+            "633",
+            "opera letteraria",
+            "64"
+          ]
+        },
+        {
+          "testo": "I diritti morali sono inalienabili, i patrimoniali si cedono con un contratto",
+          "chiavi": [
+            "inalienabil",
+            "patrimonial",
+            "contratto"
+          ]
+        },
+        {
+          "testo": "La registrazione SIAE è facoltativa e serve come prova",
+          "chiavi": [
+            "siae",
+            "facoltativ",
+            "prova"
+          ]
+        },
+        {
+          "testo": "Stallman ha avviato GNU nel 1983 e fondato la Free Software Foundation nel 1985",
+          "chiavi": [
+            "1983",
+            "gnu",
+            "1985"
+          ]
+        },
+        {
+          "testo": "Le quattro libertà consentono di usare, studiare e adattare, ridistribuire e migliorare",
+          "chiavi": [
+            "usare",
+            "studiare",
+            "ridistribuire",
+            "migliorare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u03-q012",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "progetto-gnu",
+        "free-software-foundation",
+        "open-source-initiative",
+        "linus-torvalds"
+      ],
+      "tipo": "ordina",
+      "consegna": "Nella storia del software libero, ordina cronologicamente dal più antico al più recente questi quattro eventi.",
+      "elementi": [
+        "Stallman annuncia il progetto GNU (1983)",
+        "Stallman fonda la Free Software Foundation (1985)",
+        "Torvalds sviluppa il nucleo Linux (1991)",
+        "Nasce la Open Source Initiative (1998)"
+      ],
+      "spiegazione": "Il progetto GNU precede la Free Software Foundation, che lo sostiene; il nucleo Linux, all'inizio degli anni Novanta, ne completa il sistema; la Open Source Initiative arriva nel 1998 per dare un nome diverso al movimento."
+    },
+    {
+      "id": "u03-q013",
+      "lezione": "u03-l1",
+      "livello": "medio",
+      "pagine": [
+        7,
+        7
+      ],
+      "concetti": [
+        "richard-stallman",
+        "linus-torvalds",
+        "open-source-initiative",
+        "free-software-foundation",
+        "progetto-gnu"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nella storia del software libero, abbina ogni persona, associazione o progetto al suo ruolo specifico.",
+      "coppie": [
+        [
+          "Richard Stallman",
+          "ideatore del progetto GNU e del copyleft"
+        ],
+        [
+          "Linus Torvalds",
+          "sviluppatore del nucleo Linux"
+        ],
+        [
+          "Free Software Foundation",
+          "associazione che sostiene GNU raccogliendo fondi"
+        ],
+        [
+          "Open Source Initiative",
+          "coordina i progetti open source dal 1998"
+        ],
+        [
+          "Progetto GNU",
+          "sistema operativo libero compatibile con UNIX"
+        ]
+      ]
+    },
+    {
+      "id": "u03-q014",
+      "lezione": "u03-l2",
+      "livello": "base",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "copyleft"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è il copyleft e quale obiettivo persegue nel software libero?",
+      "risposta": "Il copyleft è il meccanismo ideato da Stallman con un uso particolare della disciplina del diritto d'autore: impone che l'opera ridistribuita, anche se modificata, abbia la stessa licenza dell'opera originaria. In questo modo ciò che è libero rimane libero, perché le libertà del software libero si conservano all'infinito nelle opere derivate. L'obiettivo è impedire che chiunque modifichi un programma libero e lo ridistribuisca come software proprietario."
+    },
+    {
+      "id": "u03-q015",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenza-gnu-gpl",
+        "licenza-gnu-lgpl"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa prevede la licenza GNU GPL e perché è stata introdotta la LGPL?",
+      "risposta": "La GPL è la licenza principale del copyleft: chi modifica e distribuisce un programma coperto da GPL deve rilasciarlo con la stessa licenza (clausola di viralità, che si propaga a ogni opera derivata); la versione vigente è la v3 del 2007. La LGPL è nata perché la viralità può essere inaccettabile per chi fa software proprietario e vuole usare una libreria sotto GPL: con la LGPL il copyleft vale solo per le librerie, che restano libere, mentre il programma può restare proprietario."
+    },
+    {
+      "id": "u03-q016",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenza-gnu-fdl",
+        "sezione-secondaria-invariante"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è la GFDL, quali sono le sue caratteristiche e che cosa sono le sezioni secondarie invarianti e le copie trasparenti?",
+      "risposta": "La GFDL è la licenza creata dalla Free Software Foundation per la documentazione, poi usata per ogni opera tecnico-funzionale: è copyleft, con viralità, e il testo della licenza va allegato integro. La sezione secondaria è un capitolo staccato dal documento principale; quella invariante deve restare inalterata nelle opere derivate, per cui il copyleft è parziale. La copia trasparente è la versione modificabile con programmi pubblici, equivalente del codice sorgente; le altre copie sono opache."
+    },
+    {
+      "id": "u03-q017",
+      "lezione": "u03-l2",
+      "livello": "avanzato",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenze-creative-commons"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono le licenze Creative Commons, da quali elementi sono composte e perché le combinazioni possibili sono sei?",
+      "risposta": "Le Creative Commons sono licenze di un'associazione senza scopo di lucro fondata nel 2001 per diffondere le opere artistico-espressive. Si compongono di Attribution (obbligo di indicare l'autore, sempre presente), No Derivs (no modifiche), No Commercial (no uso commerciale) e Share Alike (stessa licenza). ND e SA si escludono, perché ND vieta le opere derivate e SA le ammette con la stessa licenza: perciò le combinazioni sono sei. Le versioni vigenti sono le 4.0; di ogni licenza esistono tre formati."
+    },
+    {
+      "id": "u03-q018",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenze-open-source",
+        "open-source-initiative"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono le licenze open source, di quali due tipi sono e che cosa stabilisce la Open Source Definition?",
+      "risposta": "Sono le licenze del software con codice sorgente aperto alle modifiche. Quelle di tipo copyleft obbligano il licenziatario a rispettare le libertà basilari, con conseguenze giuridiche in caso contrario; quelle non copyleft gli permettono di fare dell'opera ricevuta un prodotto proprietario. La Open Source Definition, scritta dalla Open Source Initiative, è il decalogo di standard cui ogni licenza open source deve adeguarsi: incentiva la libera distribuzione e richiede che il codice sorgente delle modifiche non ufficiali sia disponibile, in patch separate."
+    },
+    {
+      "id": "u03-q019",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenza-gnu-lgpl"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "A quali opere si applica la licenza GNU LGPL?",
+      "opzioni": [
+        "Soltanto ai manuali di documentazione tecnica dei programmi liberi",
+        "Soltanto alle opere musicali e artistiche diffuse in rete dagli autori",
+        "A tutti i programmi commerciali, che devono diventare liberi del tutto",
+        "Alle librerie di software che restano libere anche se usate altrove"
+      ],
+      "corretta": 3,
+      "spiegazione": "La LGPL si applica alle librerie di software che possono essere usate anche in programmi proprietari: il copyleft vale solo per le librerie, che restano libere (copyleft debole). I manuali sono coperti dalla GFDL, le opere artistiche dalle Creative Commons, mentre l'obbligo di libertà per tutto il programma è proprio della GPL."
+    },
+    {
+      "id": "u03-q020",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenza-gnu-gpl",
+        "copyleft"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "In quale senso la licenza GNU GPL è definita virale?",
+      "opzioni": [
+        "Chi la usa non può più cambiare licenza al proprio programma",
+        "Si applica soltanto alle librerie di software e ai loro manuali",
+        "Ogni modifica distribuita deve avere la stessa licenza",
+        "Obbliga chi la usa a pagare un compenso agli autori originari"
+      ],
+      "corretta": 2,
+      "spiegazione": "La viralità significa che chi modifica e distribuisce un programma coperto da GPL deve rilasciarlo con la stessa licenza: la clausola infetta ogni opera derivata e si propaga. Non riguarda solo le librerie (è la LGPL a limitarsi alle librerie) e non impone alcun compenso."
+    },
+    {
+      "id": "u03-q021",
+      "lezione": "u03-l2",
+      "livello": "base",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenze-creative-commons"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale tra le seguenti licenze può essere utilizzata per diffondere un brano musicale?",
+      "opzioni": [
+        "La licenza GFDL della Free Software Foundation",
+        "La licenza GNU LGPL per le librerie",
+        "La licenza Creative Commons",
+        "La licenza GNU GPL del copyleft forte"
+      ],
+      "corretta": 2,
+      "spiegazione": "Le Creative Commons sono state pensate per le opere artistico-espressive, come un brano musicale. La GFDL è per la documentazione e le opere tecnico-funzionali, mentre GPL e LGPL sono licenze del software."
+    },
+    {
+      "id": "u03-q022",
+      "lezione": "u03-l2",
+      "livello": "base",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenza-gnu-fdl"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale tra le seguenti licenze è nata per essere utilizzata per la manualistica tecnica?",
+      "opzioni": [
+        "La Creative Commons, pensata per le opere artistiche",
+        "La GFDL, della FSF, per le opere tecnico-funzionali",
+        "La LGPL, pensata per le librerie di programmi",
+        "La licenza di un brano musicale pubblicato in rete"
+      ],
+      "corretta": 1,
+      "spiegazione": "La GFDL, creata dalla Free Software Foundation, è nata per accompagnare il software con manuali liberi e poi è stata usata per ogni opera tecnico-funzionale. Le Creative Commons sono pensate per le opere artistico-espressive, la LGPL è per le librerie di software."
+    },
+    {
+      "id": "u03-q023",
+      "lezione": "u03-l2",
+      "livello": "avanzato",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenze-creative-commons"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale tra le seguenti licenze Creative Commons è la più liberale delle altre indicate?",
+      "opzioni": [
+        "Attribution, Non Commercial (BY-NC)",
+        "Attribution, No Derivs (BY-ND)",
+        "Attribution, Non Commercial, No Derivs (BY-NC-ND)",
+        "Attribution, Share Alike (BY-SA)"
+      ],
+      "corretta": 3,
+      "spiegazione": "Tra le combinazioni indicate la BY-SA è la meno restrittiva: consente di modificare e di usare commercialmente, a condizione di indicare l'autore e di usare la stessa licenza. Le altre vietano l'uso commerciale, le modifiche o entrambi. In assoluto, la più aperta di tutte è la sola Attribuzione (BY), che non è tra le opzioni."
+    },
+    {
+      "id": "u03-q024",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenze-creative-commons"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nelle licenze Creative Commons non è consentita la combinazione di Attribution con No Derivs e Share Alike insieme, perché ND e SA si escludono a vicenda.",
+      "vero": true,
+      "spiegazione": "È vero: No Derivs vieta le opere derivate, Share Alike ne ammette la creazione purché con la stessa licenza, quindi le due opzioni non possono coesistere. Per questo le combinazioni possibili con l'Attribuzione, sempre presente, sono sei e non otto."
+    },
+    {
+      "id": "u03-q025",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "sezione-secondaria-invariante",
+        "licenza-gnu-fdl"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che effetto ha, nella GFDL, una sezione secondaria invariante?",
+      "opzioni": [
+        "Permette di modificare liberamente tutto il documento",
+        "Rende il copyleft della licenza soltanto parziale",
+        "Obbliga a pagare un compenso agli autori",
+        "Trasforma l'opera in un software proprietario"
+      ],
+      "corretta": 1,
+      "spiegazione": "La sezione secondaria invariante deve restare inalterata nelle opere derivate, perché contiene riflessioni o contenuti ideologici di alcuni autori. Poiché non è modificabile, la libertà di modifica è limitata e il copyleft è soltanto parziale. Non impone compensi e non rende l'opera proprietaria."
+    },
+    {
+      "id": "u03-q026",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "opera-derivata-e-collezione"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nella licenza GFDL una collezione di opere intere e non modificate è considerata un'opera derivata e richiede perciò l'autorizzazione dell'autore originario.",
+      "vero": false,
+      "spiegazione": "È falso: per la GFDL e per le Creative Commons la collezione, cioè un insieme di opere autonome intere e non modificate, è un'opera non derivata. Può esserne estratto un documento e distribuito da solo, nel rispetto della licenza."
+    },
+    {
+      "id": "u03-q027",
+      "lezione": "u03-l2",
+      "livello": "base",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenza-gnu-gpl"
+      ],
+      "tipo": "completa",
+      "testo": "Nella licenza GNU GPL la clausola di {{viralità}} obbliga chi modifica e distribuisce un programma a rilasciarlo con le condizioni della stessa licenza.",
+      "spiegazione": "La viralità è la caratteristica del copyleft forte: infetta ogni opera derivata e si propaga all'infinito. La LGPL la limita alle librerie."
+    },
+    {
+      "id": "u03-q028",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "copyleft",
+        "licenza-gnu-gpl",
+        "licenza-gnu-lgpl",
+        "licenza-gnu-fdl",
+        "licenze-creative-commons",
+        "licenze-open-source"
+      ],
+      "esame": [
+        "quiz"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri le principali licenze del software libero e delle opere libere: copyleft, GPL, LGPL, GFDL e Creative Commons.",
+      "traccia": "Il copyleft impone che l'opera ridistribuita abbia la stessa licenza dell'originale. La GPL è la licenza principale: la clausola di viralità obbliga chi modifica e distribuisce a rilasciare con la stessa licenza; oggi vige la v3 (2007). La LGPL si applica alle librerie utilizzabili in programmi proprietari ed è un copyleft debole.\n\nLe licenze open source sono copyleft o non copyleft; la Open Source Definition fissa gli standard e le modifiche si raccolgono in patch.\n\nLa GFDL, della Free Software Foundation, è la licenza per la documentazione e le opere tecnico-funzionali: copia trasparente, sezioni secondarie invarianti che rendono il copyleft parziale. Le Creative Commons servono alle opere artistico-espressive e combinano attribuzione, no derivate, no commerciale e share alike (ND e SA si escludono: sei combinazioni), con tre formati: Legal Code, Commons Deed e Digital Code.",
+      "punti": [
+        {
+          "testo": "Il copyleft impone di distribuire l'opera derivata con la stessa licenza",
+          "chiavi": [
+            "stessa licenza",
+            "copyleft"
+          ]
+        },
+        {
+          "testo": "La GPL è virale: chi modifica e distribuisce deve usare la stessa licenza, oggi v3",
+          "chiavi": [
+            "viral",
+            "gpl",
+            "v3"
+          ]
+        },
+        {
+          "testo": "La LGPL riguarda le librerie e dà un copyleft debole",
+          "chiavi": [
+            "librerie",
+            "debole"
+          ]
+        },
+        {
+          "testo": "La GFDL tutela la documentazione tecnica e ha sezioni invarianti e copie trasparenti",
+          "chiavi": [
+            "gfdl",
+            "invarianti",
+            "trasparent"
+          ]
+        },
+        {
+          "testo": "Le Creative Commons hanno quattro elementi con sei combinazioni e tre formati",
+          "chiavi": [
+            "attribution",
+            "sei",
+            "legal code"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u03-q029",
+      "lezione": "u03-l2",
+      "livello": "medio",
+      "pagine": [
+        8,
+        9
+      ],
+      "concetti": [
+        "licenza-gnu-gpl",
+        "licenza-gnu-lgpl",
+        "licenza-gnu-fdl",
+        "licenze-creative-commons",
+        "opera-derivata-e-collezione"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nel mondo delle licenze libere, abbina ogni licenza o concetto al suo campo di applicazione.",
+      "coppie": [
+        [
+          "GPL",
+          "programmi con copyleft forte e viralità"
+        ],
+        [
+          "LGPL",
+          "librerie, copyleft debole"
+        ],
+        [
+          "GFDL",
+          "manualistica e opere tecnico-funzionali"
+        ],
+        [
+          "Creative Commons",
+          "opere artistico-espressive come la musica"
+        ],
+        [
+          "Sezione secondaria invariante",
+          "parte che resta inalterata nelle opere derivate"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Software libero, diritto d'autore e licenze",
+    "concetto": "software-libero",
+    "figli": [
+      {
+        "testo": "Il software nel diritto",
+        "figli": [
+          {
+            "testo": "Programmi per elaboratore",
+            "nota": "opera letteraria, art. 2 n. 8",
+            "concetto": "programmi-per-elaboratore"
+          },
+          {
+            "testo": "Legge sul diritto d'autore",
+            "nota": "l. n. 633/1941",
+            "concetto": "legge-sul-diritto-d-autore"
+          },
+          {
+            "testo": "Diritto d'autore",
+            "concetto": "diritto-d-autore",
+            "figli": [
+              {
+                "testo": "Diritti morali",
+                "nota": "inalienabili"
+              },
+              {
+                "testo": "Diritti patrimoniali",
+                "nota": "cedibili"
+              }
+            ]
+          },
+          {
+            "testo": "Licenza d'uso",
+            "concetto": "licenza-d-uso-del-software",
+            "figli": [
+              {
+                "testo": "Licenziante e licenziatario"
+              }
+            ]
+          },
+          {
+            "testo": "Registro presso la SIAE",
+            "nota": "facoltativo",
+            "concetto": "registro-pubblico-programmi-per-elaboratore"
+          }
+        ]
+      },
+      {
+        "testo": "Il movimento del software libero",
+        "figli": [
+          {
+            "testo": "Richard Stallman",
+            "concetto": "richard-stallman",
+            "figli": [
+              {
+                "testo": "Progetto GNU",
+                "concetto": "progetto-gnu"
+              },
+              {
+                "testo": "Free Software Foundation",
+                "concetto": "free-software-foundation"
+              }
+            ]
+          },
+          {
+            "testo": "Linus Torvalds",
+            "concetto": "linus-torvalds",
+            "figli": [
+              {
+                "testo": "Linux"
+              }
+            ]
+          },
+          {
+            "testo": "Open Source Initiative",
+            "concetto": "open-source-initiative"
+          },
+          {
+            "testo": "Quattro libertà",
+            "concetto": "quattro-liberta-del-software-libero",
+            "figli": [
+              {
+                "testo": "Usare"
+              },
+              {
+                "testo": "Studiare e adattare"
+              },
+              {
+                "testo": "Ridistribuire copie"
+              },
+              {
+                "testo": "Migliorare e pubblicare"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "I copyleft e le licenze",
+        "figli": [
+          {
+            "testo": "Copyleft",
+            "nota": "viralità",
+            "concetto": "copyleft",
+            "figli": [
+              {
+                "testo": "Copyleft forte"
+              },
+              {
+                "testo": "Copyleft debole"
+              }
+            ]
+          },
+          {
+            "testo": "GPL",
+            "nota": "v3 del 2007",
+            "concetto": "licenza-gnu-gpl"
+          },
+          {
+            "testo": "LGPL",
+            "nota": "per le librerie",
+            "concetto": "licenza-gnu-lgpl"
+          },
+          {
+            "testo": "Open source",
+            "concetto": "licenze-open-source",
+            "figli": [
+              {
+                "testo": "Copyleft"
+              },
+              {
+                "testo": "Non copyleft"
+              },
+              {
+                "testo": "Open Source Definition e patch"
+              }
+            ]
+          },
+          {
+            "testo": "GFDL",
+            "concetto": "licenza-gnu-fdl",
+            "figli": [
+              {
+                "testo": "Copia trasparente e opaca"
+              },
+              {
+                "testo": "Sezione secondaria invariante",
+                "concetto": "sezione-secondaria-invariante"
+              },
+              {
+                "testo": "Opera derivata e collezione",
+                "concetto": "opera-derivata-e-collezione"
+              }
+            ]
+          },
+          {
+            "testo": "Creative Commons",
+            "concetto": "licenze-creative-commons",
+            "figli": [
+              {
+                "testo": "Attribution, No Derivs, NC e Share Alike"
+              },
+              {
+                "testo": "Sei combinazioni"
+              },
+              {
+                "testo": "Legal Code, Commons Deed, Digital Code"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

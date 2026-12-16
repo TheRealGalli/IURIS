@@ -3,6 +3,8 @@
 
 Uso:  python3 piani/strumenti/unita.py "<Materia>/05 - Contenuti/sorgenti/u01.txt"
       (scrive "<Materia>/05 - Contenuti/u01.json"; poi va validata con studio/scripts/validate-content.mjs)
+      python3 piani/strumenti/unita.py --out="<Materia>/05 - Contenuti" "<Materia>/00 - Appunti e fonti/lavoro/sorgenti/u01.txt"
+      (materie nuove: il sorgente resta nel lavoro, il JSON va in 05 - Contenuti; dopo la consegna fa fede il JSON)
 
 Formato del sorgente (ogni sezione comincia con una riga @…; il carattere | separa i campi e non va usato nel testo):
 
@@ -32,6 +34,8 @@ C|lezione|livello|concetti|testo con {{buchi}}|spiegazione
 A|lezione|livello|concetti|domanda|traccia (\\n per andare a capo)|punto=chiave,chiave;punto=chiave
 O|lezione|livello|concetti|consegna|el1;el2;el3;el4|spiegazione
 B|lezione|livello|concetti|consegna|sinistra=destra;sinistra=destra
+Domanda legata a tracce d'esame: lettera seguita da @ e dalle fonti di esame.json unite da +  (A@castellaneta|… ,
+A@lobuono+pennasilico|…). Pagine della domanda = pagine della lezione.
 """
 import json, re, sys
 from pathlib import Path
@@ -92,9 +96,11 @@ def costruisci(src):
     def domanda(riga):
         p = riga.split('|')
         t, les, liv, con, resto = p[0], p[1], p[2], p[3], p[4:]
+        t, _, esame = t.partition('@')
         lz = lezioni[les]
         q = {'id': f"{u['id']}-q{len(u['domande']) + 1:03d}", 'lezione': les, 'livello': liv, 'pagine': lz['pagine']}
         if lista(con): q['concetti'] = lista(con)
+        if esame: q['esame'] = lista(esame, '+')
         if t == 'F': assert len(resto) == 2, riga[:70]; q.update(tipo='flashcard', domanda=resto[0], risposta=resto[1])
         elif t == 'M': assert len(resto) == 7, riga[:70]; q.update(tipo='multipla', domanda=resto[0], opzioni=resto[1:5], corretta=int(resto[5]), spiegazione=resto[6])
         elif t == 'V': assert len(resto) == 3 and resto[1] in 'VF', riga[:70]; q.update(tipo='verofalso', affermazione=resto[0], vero=resto[1] == 'V', spiegazione=resto[2])
@@ -140,9 +146,10 @@ def costruisci(src):
     return u
 
 if __name__ == '__main__':
-    for src in sys.argv[1:]:
+    out = next((a.split('=', 1)[1] for a in sys.argv[1:] if a.startswith('--out=')), None)
+    for src in [a for a in sys.argv[1:] if not a.startswith('--')]:
         u = costruisci(src)
-        dest = Path(src).parent.parent / f"{u['id']}.json"
+        dest = (Path(out) if out else Path(src).parent.parent) / f"{u['id']}.json"
         dest.write_text(json.dumps(u, ensure_ascii=False, indent=2) + '\n', encoding='utf8')
         tipi = {}
         for q in u['domande']: tipi[q['tipo']] = tipi.get(q['tipo'], 0) + 1

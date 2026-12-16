@@ -1,0 +1,1816 @@
+{
+  "id": "u08",
+  "ordine": 8,
+  "titolo": "Concorrenza perfetta ed efficienza paretiana",
+  "capitolo": "cap. 12 (§§ 84–95)",
+  "pagine": [
+    61,
+    70
+  ],
+  "abstract": "L'unità classifica le forme di mercato (concorrenza perfetta, monopolio, concorrenza monopolistica, oligopolio) in base a barriere all'entrata, natura del prodotto e controllo sul prezzo, poi studia a fondo la concorrenza perfetta: l'impresa price taker, la condizione di massimo profitto, le quattro ipotesi, l'equilibrio di breve e di lungo periodo, l'offerta e il prezzo di chiusura. Chiude con l'efficienza paretiana, la frontiera delle possibilità produttive e il ruolo del segnale dei prezzi, che porta il saggio marginale di trasformazione a eguagliare quello di sostituzione.",
+  "note": "Dove il costo marginale è ancora decrescente, uguagliarlo al prezzo dà il minimo del profitto, non il massimo: l'impresa si colloca sempre nel tratto crescente. Gli esempi numerici sono ipotetici e servono a capire il procedimento di calcolo.",
+  "noteRedazione": [
+    "Fonte unica: appunti dalle lezioni di economia politica (2021), pp. 61-70 del testo IURIS (= pp. 61-70 di fonte.txt, pp. 67-76 del PDF). Grafici e formule del PDF sono immagini: descritti a parole con assi, pendenza, spostamenti ed equilibrio (p. 65: due riquadri industria e impresa con l'offerta evidenziata sul tratto crescente del costo marginale sopra il costo variabile medio; p. 66: curve CMeLP, CMeBP e CMg tangenti nel minimo).",
+    "p. 62 (fonte): il § 86 si intitola «equilibrio nel lungo periodo» ma descrive la scelta di massimo profitto; il testo precisa che delle due intersezioni tra costo marginale e prezzo solo quella nel tratto crescente è un massimo (l'altra è un minimo del profitto) e che nel punto scelto il costo medio non deve superare il prezzo. La fonte scrive «area in cui il costo medio è inferiore al ricavo marginale»: corretto in «non superiore al prezzo».",
+    "p. 65-67 (fonte): la pagina 65 contiene solo il titolo del § 89 e un grafico; i quattro passi per trovare l'equilibrio di lungo periodo (p*, Q*, q*, N*) stanno a p. 66. A p. 67 la fonte mescola P1 e P3 e scrive «curva di domanda» al posto di «curva di offerta»: nel testo il prezzo di chiusura è il minimo del costo variabile medio, la soglia di pareggio il minimo del costo medio totale; sopra il pareggio c'è extraprofitto (la fonte dice «prezzo superiore al costo variabile»: corretto in costo medio totale); tra pareggio e chiusura l'impresa produce in perdita ma copre i costi variabili e parte dei fissi. La frase finale «la curva di domanda dell'impresa partirà dal tratto della curva di costo marginale…» è stata resa come offerta.",
+    "p. 67-68 (fonte): l'elenco dell'importanza della concorrenza perfetta è spezzato dal riquadro sul prezzo massimo; nel testo IURIS è riunito a p. 67 e il riquadro apre p. 68. Nel riquadro la frase sull'ottimalità e le esternalità è ambigua: resa con cautela («può attenuarsi solo se il mercato presenta esternalità»).",
+    "p. 68-70 (fonte): la numerazione dei paragrafi ripete «93» (importanza della concorrenza perfetta ed efficienza paretiana); la frontiera delle possibilità produttive è descritta a parole (curva decrescente, di norma arcuata verso l'esterno: ipotesi di costi opportunità crescenti, non dichiarata dalla fonte). L'esempio numerico del profitto (CT = 16 + 4q + q², prezzo 20) e quello del numero di imprese (domanda Q = 1.000 − 50P, minimo del costo medio 10 con q* = 50) sono nostri e ipotetici.",
+    "Verifica (dicembre 2026): testo IURIS pp. 61-70 riletto contro la fonte e il PDF (grafici); ricalcolati tutti gli esempi numerici (corretti); corrette le fasce di prezzo in u08-l2 (quattro, non tre), il riferimento al «grafico di questa parte», la coppia ambigua «Price taker» di u08-q015, il refuso nei punti di u08-q026, il rimando alla fonte in u08-q037 e la sequenza non univoca di u08-q042. Nessuna norma giuridica nell'unità."
+  ],
+  "lezioni": [
+    {
+      "id": "u08-l1",
+      "titolo": "Le forme di mercato e l'impresa in concorrenza perfetta",
+      "pagine": [
+        61,
+        64
+      ],
+      "minuti": 45,
+      "sintesi": "### Perché esistono forme di mercato diverse\nI mercati non funzionano tutti allo stesso modo, e per classificarli gli economisti guardano a tre caratteristiche. La prima è la libertà con cui le imprese possono entrare nel settore e uscirne: dove non ci sono ostacoli la libertà è piena, mentre dove esistono [[barriere-all-entrata|barriere all'entrata]] si riduce. Le barriere possono essere giuridiche (un brevetto o una licenza) oppure materiali (investimenti iniziali molto elevati per avviare l'attività). La seconda è la natura del prodotto: se i beni sono omogenei, cioè indistinguibili agli occhi dei compratori, la rivalità tra i venditori dello stesso bene è molto intensa, perché ciascuno può essere sostituito dall'altro senza perdita. La terza è il grado di influenza sul prezzo: l'impresa che subisce il prezzo formato dal mercato è un [[impresa-price-taker|price taker]], quella che lo fissa o lo condiziona è un [[impresa-price-maker|price maker]].\nCombinando i tre criteri si ottengono le [[forme-di-mercato|forme di mercato]], che si dispongono su una scala dal massimo al minimo grado di concorrenza.\n| Forma di mercato | Entrata nel settore | Prodotto | Controllo sul prezzo |\n|---|---|---|---|\n| Concorrenza perfetta | completamente libera | omogeneo | nessuno: imprese price taker |\n| Concorrenza monopolistica | libera, con modeste barriere | differenziato | limitato alla propria nicchia |\n| Oligopolio | barriere presenti | omogeneo o differenziato | rilevante, con interazione strategica |\n| Monopolio | barriere forti | unico, senza sostituti | massimo: impresa price maker |\nAll'estremo del massimo grado di concorrenza sta la [[concorrenza-perfetta|concorrenza perfetta]]; all'estremo opposto il [[monopolio|monopolio]]. In mezzo si collocano due situazioni intermedie: la [[concorrenza-monopolistica|concorrenza monopolistica]], con molte imprese e prodotti differenziati, e l'[[oligopolio|oligopolio]], con poche imprese che tengono conto l'una dell'altra. Le ultime tre si studiano nelle unità seguenti; qui interessa la concorrenza perfetta, che è il punto di riferimento di tutte le altre.\n\n### L'impresa price taker e la sua domanda\nLe imprese concorrenziali sono piccole rispetto al mercato: qualunque quantità producano, il prezzo di equilibrio non cambia. Il prezzo è quindi un dato esterno, non una variabile di scelta. Ne deriva che la domanda che l'impresa vede davanti a sé è una retta orizzontale all'altezza del prezzo di mercato: a quel prezzo può vendere qualsiasi quantità, e infatti la domanda si dice [[domanda-perfettamente-elastica|perfettamente elastica]]. Attenzione a non confondere i due livelli: la domanda di mercato è inclinata negativamente, mentre quella che vede la singola impresa, che pesa pochissimo, è piatta.\nPoiché ogni unità in più si vende allo stesso prezzo di tutte le altre, il [[ricavo-marginale|ricavo marginale]] coincide con il prezzo; coincide con il prezzo anche il [[ricavo-medio|ricavo medio]]. Vale dunque la catena RMg = P = RMe, e sul grafico un'unica retta orizzontale rappresenta la domanda, il ricavo medio e il ricavo marginale dell'impresa. Chi si trova di fronte a molti concorrenti deve tenere i prezzi bassi e puntare alla massima efficienza, perché non ha alcun potere di fissare un prezzo più alto.\n\n### La scelta della quantità\nL'impresa decide quanto produrre per rendere massimo il [[massimizzazione-del-profitto|profitto]], cioè la distanza tra ricavo totale e costo totale. Il ricavo totale è una retta che parte dall'origine, con pendenza uguale al prezzo; il costo totale ha il tipico andamento a «S». Poiché il prezzo non si può cambiare, l'unica leva è la quantità, e il massimo si ha quando il [[ricavo-marginale|ricavo marginale]] eguaglia il [[costo-marginale|costo marginale]]. Il costo marginale, che prima scende e poi sale, taglia la retta del prezzo in due punti. Il primo, sul tratto discendente, è un punto di minimo del profitto; il secondo, sul tratto crescente, è il massimo. L'impresa si colloca sempre nel secondo.\nLe condizioni di massimo profitto sono due: RMg = CMg = P, che fissa la quantità, e CMe ≤ P, cioè il [[costo-medio|costo medio]] non deve superare il prezzo, altrimenti l'impresa sarebbe in perdita. Un esempio ipotetico: con costo totale CT = 16 + 4q + q² il costo marginale è CMg = 4 + 2q. A un prezzo di 20 si pone 20 = 4 + 2q, quindi q = 8. Il ricavo è 20 × 8 = 160, il costo è 16 + 32 + 64 = 112 e il profitto è 48.\n\n### Le quattro ipotesi del modello\nIl modello di [[concorrenza-perfetta|concorrenza perfetta]] poggia su quattro ipotesi, e ciascuna regge una caratteristica del risultato.\n| Ipotesi | Perché serve |\n|---|---|\n| Numero molto elevato di imprese | nessuna pesa abbastanza da influire sul prezzo, né ha senso la mossa strategica |\n| Prodotto omogeneo | con beni differenziati ogni venditore avrebbe un margine per fissare il prezzo; non c'è pubblicità persuasiva |\n| Libertà di entrata e uscita | nessuna licenza o barriera ostacola i nuovi concorrenti |\n| Informazione perfetta | compratori e venditori conoscono tutti i prezzi |\nL'informazione perfetta è decisiva: se tutti conoscono i prezzi, il prezzo trasmette a entrambi i lati del mercato le informazioni utili, sia sul [[beneficio-marginale|beneficio marginale]] dei consumatori sia sul costo dei produttori. Se una parte sa più dell'altra, quella parte può approfittarne, e si aprono le porte ai fallimenti del mercato.\n\n### L'equilibrio di breve periodo\nNel [[breve-e-lungo-periodo|breve periodo]] il prezzo si forma dove si incontrano domanda e offerta di mercato, e quel punto stabilisce anche le quantità da scambiare. Nell'[[equilibrio-di-breve-periodo-concorrenziale|equilibrio di breve periodo]] il prezzo è uguale al costo marginale, al [[ricavo-marginale|ricavo marginale]] e al [[beneficio-marginale|beneficio marginale]] del consumatore, cioè all'utilità che ricava dall'ultima unità: Pe = BMg = CMg = RMg. Nessuno dei due lati del mercato ha interesse a cambiare le proprie scelte, e questo risultato si raggiunge senza alcun pianificatore, per effetto della sola [[mano-invisibile|mano invisibile]], con il massimo beneficio per i singoli e per la collettività.\n\n### Extraprofitto e profitto normale\nIn breve periodo, con un prezzo superiore al costo medio, l'impresa ottiene un [[extraprofitto|extraprofitto]]: per ogni unità vale P − CMe, e moltiplicato per la quantità forma un rettangolo sul grafico. Va distinto dal [[profitto-normale|profitto normale]], che è la remunerazione sufficiente a tenere le risorse nell'attività e perciò è già contato tra i costi. Nell'esempio di prima il costo medio è 112 ÷ 8 = 14, l'extraprofitto per unità è 6 e quello totale 6 × 8 = 48.\nGli extraprofitti rendono il settore appetibile. In assenza di [[barriere-all-entrata|barriere]] altri concorrenti entrano, l'offerta aumenta e il prezzo scende fino a eguagliare il costo medio: l'extraprofitto sparisce e resta il solo profitto normale. Se il prezzo scendesse sotto il costo medio, l'impresa sarebbe in perdita.",
+      "puntiChiave": [
+        "Le forme di mercato si distinguono per libertà di entrata, natura del prodotto e controllo sul prezzo: concorrenza perfetta e monopolio sono gli estremi.",
+        "In concorrenza perfetta l'impresa è price taker: la sua domanda è una retta orizzontale e RMg = P = RMe.",
+        "Condizioni di massimo profitto: RMg = CMg = P, nel tratto crescente del costo marginale, e CMe ≤ P.",
+        "Le quattro ipotesi sono molte imprese, prodotto omogeneo, libertà di entrata e uscita, informazione perfetta.",
+        "All'equilibrio di breve periodo Pe = BMg = CMg = RMg, raggiunto dalla mano invisibile senza pianificatore.",
+        "Extraprofitto per unità = P − CMe; distinto dal profitto normale, già compreso nei costi.",
+        "Gli extraprofitti attirano nuove imprese, il prezzo scende fino al costo medio e l'extraprofitto si annulla."
+      ],
+      "memoria": [
+        {
+          "voce": "RMg = P = RMe",
+          "dettaglio": "ricavo marginale e medio coincidono con il prezzo"
+        },
+        {
+          "voce": "Massimo profitto",
+          "dettaglio": "RMg = CMg = P e CMe ≤ P"
+        },
+        {
+          "voce": "Equilibrio di breve periodo",
+          "dettaglio": "Pe = BMg = CMg = RMg"
+        },
+        {
+          "voce": "Extraprofitto unitario",
+          "dettaglio": "P − CMe"
+        },
+        {
+          "voce": "Ipotesi",
+          "dettaglio": "imprese numerose, prodotto omogeneo, entrata libera, informazione perfetta"
+        }
+      ],
+      "concetti": [
+        "forme-di-mercato",
+        "barriere-all-entrata",
+        "concorrenza-perfetta",
+        "equilibrio-di-breve-periodo-concorrenziale",
+        "profitto-normale",
+        "beneficio-marginale",
+        "impresa-price-taker",
+        "impresa-price-maker",
+        "ricavo-marginale",
+        "ricavo-medio",
+        "extraprofitto",
+        "massimizzazione-del-profitto",
+        "mano-invisibile",
+        "monopolio",
+        "oligopolio",
+        "concorrenza-monopolistica"
+      ]
+    },
+    {
+      "id": "u08-l2",
+      "titolo": "Offerta di breve periodo, prezzo di chiusura ed equilibrio di lungo periodo",
+      "pagine": [
+        65,
+        67
+      ],
+      "minuti": 40,
+      "sintesi": "### L'offerta dell'impresa nel breve periodo\nUn grafico a due riquadri accosta sugli stessi livelli di prezzo. A sinistra c'è l'industria: sull'asse orizzontale le quantità totali Q, su quello verticale il prezzo P. La curva di offerta S sale verso destra, e tre curve di domanda decrescenti, D1, D2 e D3, spostate via via più a destra, la intersecano a prezzi crescenti p1, p2 e p3. A destra c'è la singola impresa, con le quantità q in orizzontale: il costo marginale scende all'inizio, poi sale e taglia il costo variabile medio nel punto di minimo di quest'ultimo. A ogni prezzo di mercato corrisponde una retta orizzontale, che per l'impresa è insieme prezzo e ricavo marginale (p1 = RMg1, p2 = RMg2, p3 = RMg3) e che incontra il costo marginale in punti sempre più a destra.\nLa [[curva-di-offerta-di-breve-periodo-dell-impresa|curva di offerta di breve periodo dell'impresa]] è il tratto crescente del [[costo-marginale|costo marginale]] che sta sopra il minimo del [[costo-variabile-medio|costo variabile medio]]. Il ragionamento ha tre passaggi. L'offerta dice quanto l'impresa produce a ciascun prezzo, quindi lega il prezzo alla quantità. Il costo marginale lega la quantità al costo dell'unità aggiuntiva. In [[concorrenza-perfetta|concorrenza perfetta]] il prezzo è uguale al ricavo marginale e, per massimizzare il profitto, il ricavo marginale deve eguagliare il costo marginale: dunque P = CMg. L'offerta dell'impresa dipende soltanto dall'andamento dei suoi costi, e poiché il costo marginale cresce con la produzione, per indurre l'impresa a produrre di più serve un prezzo più alto. L'offerta del settore si ottiene sommando quelle delle imprese.\n\n### Prezzo di pareggio e prezzo di chiusura\nSi distinguono due costi medi: il [[costo-variabile-medio|costo variabile medio]] (CVMe), che lascia fuori i [[costi-fissi|costi fissi]], e il [[costo-medio|costo medio]] totale (CMe), che li comprende. Il [[costo-marginale|costo marginale]] taglia ciascuno dei due nel suo punto più basso. Da qui nascono quattro situazioni, a seconda del livello del prezzo.\n| Prezzo | Che cosa accade all'impresa |\n|---|---|\n| Sopra il minimo del costo medio totale | [[extraprofitto|extraprofitto]]: i ricavi superano tutti i costi |\n| Uguale al minimo del costo medio totale (pareggio) | ricavi uguali ai costi, profitto nullo oltre quello normale |\n| Tra pareggio e chiusura | perdita, ma i ricavi coprono i costi variabili e una parte dei fissi |\n| Sotto il minimo del costo variabile medio | non si coprono nemmeno i costi variabili: conviene chiudere |\nIl [[prezzo-di-chiusura|prezzo di chiusura]] è dunque il minimo del costo variabile medio. Tra pareggio e chiusura l'impresa continua a produrre nel breve periodo, perché chiudere vorrebbe dire perdere comunque l'intero ammontare dei costi fissi, mentre producendo ne recupera una parte. Sotto il prezzo di chiusura produrre peggiora le cose e l'impresa lascia il mercato. Un esempio ipotetico con CT = 16 + 4q + q²: il costo variabile medio è 4 + q e il suo minimo è 4, il prezzo di chiusura; il costo medio totale è 16 ÷ q + 4 + q, minimo 12 per q = 4, che è il pareggio (a P = 12 si ha q = 4, ricavo 48 e costo 48).\n\n### L'equilibrio di lungo periodo\nNel lungo periodo le imprese possono entrare e uscire: il numero di imprese diventa una variabile. Per descrivere l'[[equilibrio-di-breve-periodo-concorrenziale|equilibrio di breve periodo]] bastano due grandezze, prezzo e quantità; per l'[[equilibrio-di-lungo-periodo-concorrenziale|equilibrio di lungo periodo]] ne servono tre, perché si aggiunge il numero di imprese. Si procede così: si trova il prezzo p* a cui il settore si stabilizza; si calcola la quantità totale Q* domandata a quel prezzo; si stabilisce la quantità q* di ciascuna impresa; si ricava il numero di imprese N* = Q* ÷ q*.\nIl meccanismo è l'entrata. Gli [[extraprofitto|extraprofitti]] spingono nuove imprese a entrare, o quelle presenti a produrre di più; l'offerta dell'industria si sposta a destra e il prezzo scende finché restano soli profitti normali, cioè finché la retta di domanda dell'impresa sfiora il punto più basso della [[curva-di-costo-medio-di-lungo-periodo|curva di costo medio di lungo periodo]]. Questa curva è l'inviluppo inferiore dei costi medi di breve periodo (CMeBP): sta sotto di essi e li tocca uno per uno. In equilibrio valgono insieme CMeLP = CMeBP = CMg = RMg = RMe = P. Un esempio ipotetico: se il minimo del [[costo-medio|costo medio]] è 10 con q* = 50 e la domanda di mercato è Q = 1.000 − 50P, a p* = 10 si ha Q* = 500 e N* = 500 ÷ 50 = 10 imprese.\n\n### Economie di scala e importanza del modello\nUna causa importante per cui la [[concorrenza-perfetta|concorrenza perfetta]] non si realizza sono le [[economie-di-scala|economie di scala]]: molte industrie richiedono imprese grandi, mentre la concorrenza perfetta richiede molte piccole imprese. Quando una piccola impresa cresce e sfrutta le economie di scala può praticare prezzi inferiori agli altri e li costringe a uscire. La concorrenza perfetta dura quindi solo in assenza di rilevanti economie di scala.\nIl modello resta importante anche se non si realizza in forma pura. Molti mercati reali vi si avvicinano; fa da riferimento per valutare l'efficienza delle altre forme di mercato; in esso il prezzo coincide con il [[costo-marginale|costo marginale]]; nel lungo periodo si produce al [[costo-medio|costo medio]] più basso e restano soli profitti normali, quindi il prezzo è il minore possibile; le imprese inefficienti, incapaci di ottenere nemmeno il [[profitto-normale|profitto normale]], escono.",
+      "puntiChiave": [
+        "L'offerta di breve periodo dell'impresa è il tratto crescente del costo marginale sopra il minimo del costo variabile medio: P = CMg.",
+        "Il prezzo di chiusura è il minimo del costo variabile medio; il pareggio è il minimo del costo medio totale.",
+        "Tra pareggio e chiusura l'impresa produce in perdita nel breve periodo perché copre i costi variabili e parte dei fissi.",
+        "Nel lungo periodo l'equilibrio ha tre variabili: prezzo, quantità e numero di imprese (N* = Q* ÷ q*).",
+        "L'entrata di nuove imprese abbassa il prezzo fino al minimo del costo medio di lungo periodo: restano profitti normali.",
+        "In equilibrio di lungo periodo CMeLP = CMeBP = CMg = RMg = RMe = P.",
+        "Le economie di scala sono incompatibili con la concorrenza perfetta perché le imprese grandi eliminano le piccole."
+      ],
+      "memoria": [
+        {
+          "voce": "Offerta dell'impresa",
+          "dettaglio": "CMg sopra il minimo del CVMe"
+        },
+        {
+          "voce": "Prezzo di chiusura",
+          "dettaglio": "minimo del costo variabile medio"
+        },
+        {
+          "voce": "Pareggio",
+          "dettaglio": "minimo del costo medio totale"
+        },
+        {
+          "voce": "Variabili di lungo periodo",
+          "dettaglio": "prezzo, quantità, numero di imprese"
+        },
+        {
+          "voce": "Equilibrio di lungo periodo",
+          "dettaglio": "CMeLP = CMeBP = CMg = RMg = RMe = P"
+        }
+      ],
+      "concetti": [
+        "curva-di-offerta-di-breve-periodo-dell-impresa",
+        "prezzo-di-chiusura",
+        "equilibrio-di-lungo-periodo-concorrenziale",
+        "costo-marginale",
+        "costo-variabile-medio",
+        "costo-medio",
+        "costi-fissi",
+        "economie-di-scala",
+        "curva-di-costo-medio-di-lungo-periodo",
+        "profitto-normale",
+        "extraprofitto",
+        "equilibrio-di-breve-periodo-concorrenziale",
+        "concorrenza-perfetta"
+      ]
+    },
+    {
+      "id": "u08-l3",
+      "titolo": "Efficienza paretiana, frontiera delle possibilità produttive e segnale dei prezzi",
+      "pagine": [
+        68,
+        70
+      ],
+      "minuti": 32,
+      "sintesi": "### Un mercato fuori equilibrio: il prezzo massimo\nSi immagini una carestia. Per aiutare chi non può permettersi il cibo, il governo impone un tetto al prezzo del pane, che scende dal livello di equilibrio PE a un massimo PMAX. Un [[prezzo-massimo-imposto|prezzo massimo imposto]] sotto l'equilibrio ha due conseguenze possibili: si crea un [[eccesso-di-domanda|eccesso di domanda]] e può nascere un mercato nero. Lo Stato potrebbe sussidiare i produttori con le risorse del bilancio pubblico, scaricando il maggior costo sull'intera collettività; con il sussidio la curva di offerta si sposta comunque verso destra. Ma questo spostamento artificiale non riporta all'[[efficienza-paretiana|ottimo paretiano]]: il problema può attenuarsi solo se nel mercato ci sono esternalità e l'intervento pubblico serve a correggerle.\n\n### L'efficienza paretiana\nFissati gusti, risorse e tecnologia, un'allocazione è [[efficienza-paretiana|efficiente in senso paretiano]] se ogni cambiamento che avvantaggi una persona danneggia almeno un'altra: non esiste una mossa che renda qualcuno più soddisfatto lasciando tutti gli altri nella stessa condizione. L'[[prezzo-di-equilibrio|equilibrio di mercato]] rientra in questa definizione: dal punto di incontro tra domanda e offerta non ci si può muovere senza danneggiare produttori o consumatori. Il benessere sociale è la somma del profitto dei produttori e del surplus dei consumatori, ed è massimo proprio all'equilibrio; con un [[eccesso-di-domanda|eccesso di domanda]] o di offerta parte del benessere possibile va perduta. Il concetto porta il nome di [[vilfredo-pareto|Vilfredo Pareto]].\n\n### La frontiera delle possibilità produttive\nPoiché le risorse sono scarse, ogni economia deve scegliere tra produzioni alternative, ed è questo il senso della [[frontiera-delle-possibilita-produttive|frontiera delle possibilità produttive]]: fissata la produzione di un bene, indica il massimo di un secondo bene che l'economia sa ottenere. Se una società produce solo cibo e film, può destinare tutte le risorse al cibo, tutte ai film o ripartirle; per essere efficiente deve stare sulla frontiera.\n| Posizione | Significato |\n|---|---|\n| Sulla frontiera | uso efficiente delle risorse, [[efficienza-paretiana|ottimo paretiano]] |\n| Dentro la frontiera | inefficienza: si può produrre di più di un bene senza ridurre l'altro |\n| Fuori dalla frontiera | irraggiungibile con la tecnologia disponibile |\nSul grafico il cibo sta su un asse e i film sull'altro; la frontiera scende da sinistra verso destra ed è di norma arcuata verso l'esterno, perché ogni unità in più di un bene richiede di rinunciare a quote crescenti dell'altro. Un mercato perfettamente concorrenziale genera un'allocazione ottima in senso paretiano e porta sulla frontiera; ogni scostamento dal meccanismo concorrenziale sposta verso l'interno.\n\n### Frontiera e preferenze: il punto di ottimo\nSe nello stesso grafico si disegnano le [[curva-di-indifferenza|curve di indifferenza]] dei consumatori, si vede che alcune intersecano la frontiera e sono possibili, ma non sono efficienti: ne esistono di più alte, e il consumatore preferisce spostarsi verso di esse. L'[[efficienza-paretiana|ottimo paretiano]] è il punto in cui la frontiera è tangente a una curva di indifferenza.\n\n### Il segnale dei prezzi e l'uguaglianza dei due saggi\nL'[[prezzo-di-equilibrio|equilibrio di mercato]] si raggiunge e si mantiene grazie al segnale dei prezzi del [[sistema-dei-prezzi|sistema dei prezzi]]. Il [[saggio-marginale-di-trasformazione|saggio marginale di trasformazione]] (SMT) è il rapporto tra i costi marginali di produzione dei due beni, qui cibo e film: misura quanto si deve rinunciare di un bene per produrre un'unità in più dell'altro, SMT = CMg(bene 1) ÷ CMg(bene 2), ed è la pendenza della frontiera. Dipende dalla tecnologia, mentre il [[saggio-marginale-di-sostituzione|saggio marginale di sostituzione]] (SMS) dipende dalle preferenze del consumatore.\nPerché il mercato sia efficiente i due saggi devono coincidere: SMT = SMS. È il segnale dei prezzi a ottenerlo. Ogni produttore concorrenziale eguaglia il costo marginale al prezzo, e ogni consumatore eguaglia il proprio SMS al rapporto tra i prezzi dei due beni; poiché prezzi e costi marginali coincidono, il rapporto tra i prezzi è uguale al rapporto tra i costi marginali, e i due saggi si equivalgono. Se i prezzi sono distorti, la corrispondenza si rompe e l'economia scivola all'interno della frontiera.",
+      "puntiChiave": [
+        "Un'allocazione è efficiente in senso paretiano se non si può migliorare la posizione di qualcuno senza peggiorare quella di un altro.",
+        "L'equilibrio concorrenziale è pareto-efficiente: il surplus totale (consumatori più produttori) è massimo, e ogni altro prezzo o quantità è inefficiente.",
+        "Un prezzo massimo sotto l'equilibrio crea eccesso di domanda e mercato nero; il sussidio ai produttori non ripristina l'ottimo paretiano.",
+        "La frontiera delle possibilità produttive mostra le combinazioni massime di due beni: dentro è inefficienza, fuori è impossibile.",
+        "L'ottimo è dove la frontiera è tangente a una curva di indifferenza.",
+        "SMT = CMg1 ÷ CMg2 riguarda la tecnologia, l'SMS le preferenze: SMT = SMS dà l'efficienza, ottenuta tramite i prezzi."
+      ],
+      "memoria": [
+        {
+          "voce": "Efficienza paretiana",
+          "dettaglio": "nessuno migliora senza che altri peggiorino"
+        },
+        {
+          "voce": "Benessere sociale",
+          "dettaglio": "surplus dei consumatori più profitti dei produttori"
+        },
+        {
+          "voce": "SMT",
+          "dettaglio": "CMg del bene 1 ÷ CMg del bene 2"
+        },
+        {
+          "voce": "Efficienza",
+          "dettaglio": "SMT = SMS"
+        },
+        {
+          "voce": "Ottimo",
+          "dettaglio": "frontiera tangente a una curva di indifferenza"
+        }
+      ],
+      "concetti": [
+        "efficienza-paretiana",
+        "frontiera-delle-possibilita-produttive",
+        "saggio-marginale-di-trasformazione",
+        "saggio-marginale-di-sostituzione",
+        "curva-di-indifferenza",
+        "prezzo-massimo-imposto",
+        "eccesso-di-domanda",
+        "surplus-totale",
+        "surplus-del-consumatore",
+        "surplus-del-produttore",
+        "sistema-dei-prezzi",
+        "costo-opportunita",
+        "vilfredo-pareto",
+        "prezzo-di-equilibrio"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "forme-di-mercato",
+      "nome": "Forme di mercato",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Classificazione dei mercati per barriere all'entrata, natura del prodotto e controllo sul prezzo: dalla concorrenza perfetta al monopolio.",
+      "definizione": "Le **forme di mercato** sono i tipi in cui si classificano i mercati secondo tre criteri: la libertà con cui le imprese entrano e escono dal settore, la natura omogenea o differenziata del prodotto e il grado di controllo sul prezzo che ciascuna impresa possiede. Agli estremi stanno la **concorrenza perfetta** (entrata libera, prodotto omogeneo, imprese price taker) e il **monopolio** (barriere, prodotto unico, impresa price maker); in mezzo la concorrenza monopolistica e l'oligopolio. La classificazione serve a prevedere prezzi e quantità, e a misurare quanto un mercato si allontana dal modello concorrenziale di riferimento.",
+      "pagine": [
+        61,
+        61
+      ]
+    },
+    {
+      "id": "barriere-all-entrata",
+      "nome": "Barriere all'entrata",
+      "tipo": "concetto",
+      "alias": [
+        "barriere all'ingresso",
+        "barriere"
+      ],
+      "breve": "Ostacoli giuridici o materiali all'ingresso di nuove imprese in un settore; la loro assenza distingue la concorrenza perfetta.",
+      "definizione": "Le **barriere all'entrata** sono gli ostacoli che impediscono o rendono molto difficile l'ingresso di nuove imprese in un settore. Possono essere giuridiche, come un brevetto o una licenza, oppure materiali, come i grandi investimenti iniziali richiesti per avviare l'attività; nel caso del monopolio se ne distinguono di legali, sociali, naturali e tecnologiche. Sono uno dei tre criteri che definiscono le forme di mercato: dove mancano, i profitti eccessivi attirano nuovi concorrenti e si riducono; dove sono alte, un'impresa può difendere a lungo il proprio potere di mercato.",
+      "pagine": [
+        61,
+        61
+      ]
+    },
+    {
+      "id": "concorrenza-perfetta",
+      "nome": "Concorrenza perfetta",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Forma di mercato ideale con molte piccole imprese, prodotto omogeneo, entrata libera e informazione perfetta: le imprese sono price taker.",
+      "definizione": "La **concorrenza perfetta** è la forma di mercato di riferimento, fondata su quattro ipotesi: numero molto elevato di imprese, prodotto omogeneo, completa libertà di entrata e uscita, informazione perfetta. Ogni impresa è piccola e subisce il prezzo di mercato (price taker), che si forma all'incontro di domanda e offerta. In equilibrio il prezzo è uguale al costo marginale e al beneficio marginale, il mercato è efficiente in senso paretiano e nel lungo periodo restano solo profitti normali. Non si realizza in forma pura, perché le economie di scala premiano le imprese grandi, ma fa da riferimento per giudicare gli altri mercati.",
+      "pagine": [
+        61,
+        67
+      ]
+    },
+    {
+      "id": "equilibrio-di-breve-periodo-concorrenziale",
+      "nome": "Equilibrio di breve periodo in concorrenza perfetta",
+      "tipo": "concetto",
+      "alias": [
+        "equilibrio di breve periodo"
+      ],
+      "breve": "Punto di incontro di domanda e offerta di mercato in cui Pe = BMg = CMg = RMg; il numero di imprese è dato e possono esserci extraprofitti.",
+      "definizione": "L'**equilibrio di breve periodo in concorrenza perfetta** è la situazione in cui, con un numero di imprese dato, il prezzo si forma all'incontro tra domanda e offerta di mercato e vale Pe = BMg = CMg = RMg: prezzo, beneficio marginale del consumatore, costo marginale e ricavo marginale coincidono. Nessuno dei due lati del mercato ha interesse a cambiare le proprie scelte, e lo stato si raggiunge senza pianificatore, per effetto della mano invisibile. Le grandezze che lo descrivono sono due, prezzo e quantità. Se il prezzo supera il costo medio, l'impresa ottiene un extraprofitto che attira nuove imprese e prepara l'equilibrio di lungo periodo.",
+      "pagine": [
+        63,
+        64
+      ]
+    },
+    {
+      "id": "equilibrio-di-lungo-periodo-concorrenziale",
+      "nome": "Equilibrio di lungo periodo in concorrenza perfetta",
+      "tipo": "concetto",
+      "alias": [
+        "equilibrio di lungo periodo"
+      ],
+      "breve": "Con entrata e uscita libere il prezzo scende al minimo del costo medio e restano soli profitti normali; il numero di imprese è determinato.",
+      "definizione": "L'**equilibrio di lungo periodo in concorrenza perfetta** è la posizione in cui, grazie all'entrata e all'uscita delle imprese, il prezzo scende fino al minimo del costo medio di lungo periodo e gli extraprofitti si annullano. Le grandezze che lo descrivono sono tre: prezzo p*, quantità totale Q* e numero di imprese N* (uguale a Q* ÷ q*). Valgono insieme CMeLP = CMeBP = CMg = RMg = RMe = P: il prezzo è il più basso possibile, le imprese producono al costo medio minimo e quelle inefficienti escono. È la ragione per cui il modello è considerato efficiente.",
+      "pagine": [
+        66,
+        66
+      ]
+    },
+    {
+      "id": "prezzo-di-chiusura",
+      "nome": "Prezzo di chiusura",
+      "tipo": "concetto",
+      "alias": [
+        "punto di chiusura"
+      ],
+      "breve": "Minimo del costo variabile medio: sotto questo prezzo l'impresa non copre i costi variabili e conviene che smetta di produrre.",
+      "definizione": "Il **prezzo di chiusura** (o punto di chiusura) è il minimo del costo variabile medio. Sopra questa soglia l'impresa che produce copre almeno i costi variabili e una parte dei costi fissi, perciò, anche in perdita, conviene continuare nel breve periodo; sotto, non copre nemmeno i costi variabili e conviene chiudere. Si distingue dal prezzo di pareggio, che è il minimo del costo medio totale e segna il passaggio tra perdita ed extraprofitto. Il tratto del costo marginale che sta sopra il prezzo di chiusura è la curva di offerta di breve periodo dell'impresa.",
+      "pagine": [
+        67,
+        67
+      ]
+    },
+    {
+      "id": "curva-di-offerta-di-breve-periodo-dell-impresa",
+      "nome": "Curva di offerta di breve periodo dell'impresa",
+      "tipo": "concetto",
+      "alias": [
+        "offerta dell'impresa",
+        "curva di offerta dell'impresa"
+      ],
+      "breve": "Tratto crescente del costo marginale sopra il minimo del costo variabile medio: dice quanto l'impresa concorrenziale produce a ogni prezzo.",
+      "definizione": "La **curva di offerta di breve periodo dell'impresa** concorrenziale coincide con il tratto crescente della curva del costo marginale posto sopra il minimo del costo variabile medio, cioè sopra il prezzo di chiusura. Ciò discende dalla condizione di massimo profitto: in concorrenza perfetta P = RMg e il profitto è massimo quando RMg = CMg, quindi P = CMg, e a ogni prezzo l'impresa produce la quantità a cui il suo costo marginale lo eguaglia. L'offerta dipende soltanto dai costi di produzione e cresce perché il costo marginale cresce con la quantità. L'offerta di mercato si ottiene sommando quelle delle imprese.",
+      "pagine": [
+        65,
+        67
+      ]
+    },
+    {
+      "id": "profitto-normale",
+      "nome": "Profitto normale",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Remunerazione che basta a tenere risorse e imprenditore nell'attività: è già nei costi; ciò che lo supera è extraprofitto.",
+      "definizione": "Il **profitto normale** è la remunerazione che occorre a tenere le risorse e l'imprenditore in una certa attività, cioè quanto avrebbero ottenuto in un impiego alternativo. È già considerato tra i costi, per cui quando i ricavi uguagliano i costi l'impresa non perde e ottiene proprio questo livello. Ciò che sta sopra è l'extraprofitto. Nel lungo periodo, in concorrenza perfetta, l'entrata di nuove imprese riduce il prezzo fino al costo medio e restano soli profitti normali: la tendenza spiega perché un settore con extraprofitti attira concorrenti e uno in perdita viene abbandonato.",
+      "pagine": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "efficienza-paretiana",
+      "nome": "Efficienza paretiana (ottimo paretiano)",
+      "tipo": "concetto",
+      "alias": [
+        "ottimo paretiano",
+        "efficienza in senso paretiano"
+      ],
+      "breve": "Allocazione in cui non si può migliorare la condizione di qualcuno senza peggiorare quella di qualcun altro.",
+      "definizione": "L'**efficienza paretiana** (ottimo paretiano) è la proprietà di un'allocazione di risorse tale che, dati gusti, risorse e tecnologia, non è possibile passare a un'altra che migliori la condizione di qualcuno senza peggiorare quella di qualcun altro. Prende il nome da Vilfredo Pareto. L'equilibrio concorrenziale è pareto-efficiente, perché dal punto di incontro tra domanda e offerta ci si muove solo danneggiando i produttori o i consumatori; lo sono anche i punti della frontiera delle possibilità produttive e di quella delle utilità. Non dice nulla sull'equità: un'allocazione molto iniqua può essere efficiente.",
+      "pagine": [
+        68,
+        70
+      ]
+    },
+    {
+      "id": "frontiera-delle-possibilita-produttive",
+      "nome": "Frontiera delle possibilità produttive",
+      "tipo": "concetto",
+      "alias": [
+        "frontiera di produzione"
+      ],
+      "breve": "Curva che dà, per ogni livello di un bene, il massimo ottenibile di un altro: sopra è efficienza, dentro inefficienza, fuori impossibilità.",
+      "definizione": "La **frontiera delle possibilità produttive** rappresenta la scelta tra produzioni alternative in presenza di risorse scarse: per ogni livello di produzione di un bene indica la quantità massima di un altro bene che il sistema economico riesce a produrre. I punti sulla frontiera sono efficienti; quelli interni segnalano inefficienza, perché si potrebbe produrre di più senza sacrificare nulla; quelli esterni sono irraggiungibili con la tecnologia disponibile. Un mercato concorrenziale conduce sulla frontiera; ogni deviazione sposta all'interno. La pendenza della frontiera è il saggio marginale di trasformazione.",
+      "pagine": [
+        69,
+        69
+      ]
+    },
+    {
+      "id": "saggio-marginale-di-trasformazione",
+      "nome": "Saggio marginale di trasformazione",
+      "tipo": "concetto",
+      "alias": [
+        "SMT"
+      ],
+      "breve": "Rapporto tra i costi marginali di due beni: quanto di uno si sacrifica per produrre un'unità in più dell'altro; pendenza della frontiera.",
+      "definizione": "Il **saggio marginale di trasformazione** (SMT) è il rapporto tra i costi marginali di produzione di due beni, SMT = CMg(bene 1) ÷ CMg(bene 2), e misura quanta produzione di un bene si deve ridurre per ottenere un'unità aggiuntiva dell'altro. Esprime la pendenza della frontiera delle possibilità produttive e dipende dalla tecnologia disponibile, mentre il saggio marginale di sostituzione dipende dalle preferenze dei consumatori. Il mercato è efficiente quando SMT = SMS: in concorrenza perfetta ciò avviene grazie al segnale dei prezzi, perché prezzi e costi marginali coincidono e il rapporto tra i prezzi eguaglia entrambi i saggi.",
+      "pagine": [
+        70,
+        70
+      ]
+    },
+    {
+      "id": "beneficio-marginale",
+      "nome": "Beneficio marginale",
+      "tipo": "concetto",
+      "alias": [
+        "BMg",
+        "beneficio marginale del consumatore"
+      ],
+      "breve": "Vantaggio che il consumatore ricava dall'unità in più di un bene; all'equilibrio concorrenziale è uguale al prezzo e al costo marginale.",
+      "definizione": "Il **beneficio marginale** è il vantaggio, misurato in disponibilità a pagare, che un consumatore ottiene dall'ultima unità di un bene acquistata: è l'utilità marginale espressa in termini monetari e sta dietro la curva di domanda. In concorrenza perfetta, all'equilibrio, coincide con il prezzo, con il costo marginale e con il ricavo marginale (Pe = BMg = CMg = RMg): consumare ancora darebbe un vantaggio inferiore al costo. Il confronto con il costo marginale decide se un mercato funziona: se BMg = CMg si massimizza il benessere sociale, se sono diversi si ha un fallimento del mercato.",
+      "pagine": [
+        63,
+        63
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "concorrenza-perfetta",
+      "a": "forme-di-mercato",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "monopolio",
+      "a": "forme-di-mercato",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma estrema di"
+    },
+    {
+      "da": "oligopolio",
+      "a": "forme-di-mercato",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma intermedia di"
+    },
+    {
+      "da": "concorrenza-monopolistica",
+      "a": "forme-di-mercato",
+      "tipo": "esempio-di",
+      "etichetta": "è un'altra forma di"
+    },
+    {
+      "da": "barriere-all-entrata",
+      "a": "forme-di-mercato",
+      "tipo": "influenza",
+      "etichetta": "distinguono le"
+    },
+    {
+      "da": "barriere-all-entrata",
+      "a": "concorrenza-perfetta",
+      "tipo": "contrasta",
+      "etichetta": "non esistono nella"
+    },
+    {
+      "da": "impresa-price-taker",
+      "a": "concorrenza-perfetta",
+      "tipo": "parte-di",
+      "etichetta": "è l'impresa tipica della"
+    },
+    {
+      "da": "impresa-price-taker",
+      "a": "ricavo-marginale",
+      "tipo": "causa",
+      "etichetta": "fissa uguale al prezzo il"
+    },
+    {
+      "da": "equilibrio-di-breve-periodo-concorrenziale",
+      "a": "concorrenza-perfetta",
+      "tipo": "parte-di",
+      "etichetta": "descrive il breve periodo della"
+    },
+    {
+      "da": "equilibrio-di-breve-periodo-concorrenziale",
+      "a": "equilibrio-di-lungo-periodo-concorrenziale",
+      "tipo": "evolve-in",
+      "etichetta": "con l'entrata diventa l'"
+    },
+    {
+      "da": "equilibrio-di-breve-periodo-concorrenziale",
+      "a": "extraprofitto",
+      "tipo": "causa",
+      "etichetta": "può generare un"
+    },
+    {
+      "da": "extraprofitto",
+      "a": "equilibrio-di-lungo-periodo-concorrenziale",
+      "tipo": "causa",
+      "etichetta": "attirando imprese porta all'"
+    },
+    {
+      "da": "profitto-normale",
+      "a": "extraprofitto",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "equilibrio-di-lungo-periodo-concorrenziale",
+      "a": "profitto-normale",
+      "tipo": "causa",
+      "etichetta": "lascia soltanto il"
+    },
+    {
+      "da": "beneficio-marginale",
+      "a": "equilibrio-di-breve-periodo-concorrenziale",
+      "tipo": "influenza",
+      "etichetta": "si uguaglia al prezzo nell'"
+    },
+    {
+      "da": "beneficio-marginale",
+      "a": "costo-marginale",
+      "tipo": "contrasta",
+      "etichetta": "si confronta con il"
+    },
+    {
+      "da": "prezzo-di-chiusura",
+      "a": "curva-di-offerta-di-breve-periodo-dell-impresa",
+      "tipo": "parte-di",
+      "etichetta": "è il punto da cui parte la"
+    },
+    {
+      "da": "curva-di-offerta-di-breve-periodo-dell-impresa",
+      "a": "costo-marginale",
+      "tipo": "parte-di",
+      "etichetta": "è un tratto del"
+    },
+    {
+      "da": "costo-variabile-medio",
+      "a": "prezzo-di-chiusura",
+      "tipo": "causa",
+      "etichetta": "con il suo minimo fissa il"
+    },
+    {
+      "da": "economie-di-scala",
+      "a": "concorrenza-perfetta",
+      "tipo": "contrasta",
+      "etichetta": "minacciano la"
+    },
+    {
+      "da": "curva-di-costo-medio-di-lungo-periodo",
+      "a": "equilibrio-di-lungo-periodo-concorrenziale",
+      "tipo": "causa",
+      "etichetta": "fissa il prezzo dell'"
+    },
+    {
+      "da": "concorrenza-perfetta",
+      "a": "efficienza-paretiana",
+      "tipo": "causa",
+      "etichetta": "conduce all'"
+    },
+    {
+      "da": "frontiera-delle-possibilita-produttive",
+      "a": "efficienza-paretiana",
+      "tipo": "interpreta",
+      "etichetta": "rappresenta graficamente l'"
+    },
+    {
+      "da": "saggio-marginale-di-trasformazione",
+      "a": "frontiera-delle-possibilita-produttive",
+      "tipo": "parte-di",
+      "etichetta": "è la pendenza della"
+    },
+    {
+      "da": "saggio-marginale-di-trasformazione",
+      "a": "saggio-marginale-di-sostituzione",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "saggio-marginale-di-trasformazione",
+      "a": "efficienza-paretiana",
+      "tipo": "influenza",
+      "etichetta": "se uguale all'SMS realizza l'"
+    },
+    {
+      "da": "efficienza-paretiana",
+      "a": "surplus-totale",
+      "tipo": "causa",
+      "etichetta": "rende massimo il"
+    },
+    {
+      "da": "prezzo-massimo-imposto",
+      "a": "efficienza-paretiana",
+      "tipo": "contrasta",
+      "etichetta": "si allontana dall'"
+    },
+    {
+      "da": "curva-di-indifferenza",
+      "a": "frontiera-delle-possibilita-produttive",
+      "tipo": "influenza",
+      "etichetta": "è tangente nell'ottimo alla"
+    },
+    {
+      "da": "costo-variabile-medio",
+      "a": "curva-di-offerta-di-breve-periodo-dell-impresa",
+      "tipo": "influenza",
+      "etichetta": "delimita la parte utile della"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-efficienza-paretiana",
+      "anno": 1906,
+      "data": "1906",
+      "titolo": "Manuale di economia politica di Vilfredo Pareto",
+      "descrizione": "Vilfredo Pareto pubblica a Milano il «Manuale di economia politica», in cui formula il criterio di efficienza che porta il suo nome: un'allocazione è ottima se non si può migliorare la posizione di una persona senza peggiorare quella di un'altra. Il criterio diventa il metro con cui l'economia del benessere giudica i mercati e le politiche pubbliche.",
+      "tipo": "opera",
+      "pagine": [
+        61,
+        70
+      ],
+      "concetti": [
+        "efficienza-paretiana",
+        "vilfredo-pareto"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u08-q001",
+      "lezione": "u08-l1",
+      "livello": "base",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "forme-di-mercato",
+        "barriere-all-entrata",
+        "impresa-price-taker"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In microeconomia, quali tre caratteristiche del mercato servono a distinguere le forme di mercato e che cosa misura ciascuna?",
+      "risposta": "Servono la libertà di entrata e uscita delle imprese, che misura l'assenza di barriere giuridiche o materiali; la natura del prodotto, omogeneo o differenziato, da cui dipende l'intensità della rivalità tra venditori dello stesso bene; il grado di influenza sul prezzo, che distingue l'impresa price taker, che subisce il prezzo di mercato, da quella price maker, che lo fissa. Combinati, i tre criteri danno la scala dalla concorrenza perfetta al monopolio."
+    },
+    {
+      "id": "u08-q002",
+      "lezione": "u08-l1",
+      "livello": "base",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "concorrenza-perfetta",
+        "impresa-price-taker",
+        "domanda-perfettamente-elastica"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In un mercato di concorrenza perfetta, perché la domanda vista dalla singola impresa è una retta orizzontale mentre la domanda di mercato è inclinata negativamente?",
+      "risposta": "Perché la singola impresa è piccola rispetto al mercato: qualunque quantità produca, il prezzo di equilibrio non cambia e quindi è un dato esterno, che essa subisce. Al prezzo di mercato può vendere tutto ciò che vuole, e per questo la sua domanda è perfettamente elastica, cioè orizzontale. La domanda di mercato, che riunisce tutti i compratori, resta invece decrescente: per vendere di più nel complesso il prezzo dovrebbe scendere."
+    },
+    {
+      "id": "u08-q003",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "massimizzazione-del-profitto",
+        "ricavo-marginale",
+        "costo-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali due condizioni deve rispettare un'impresa di concorrenza perfetta per massimizzare il profitto e che cosa garantisce ciascuna?",
+      "risposta": "La prima è RMg = CMg = P: il ricavo marginale, uguale al prezzo, deve eguagliare il costo marginale, e questa uguaglianza, riferita al tratto crescente del costo marginale, fissa la quantità ottima. La seconda è CMe ≤ P: il costo medio non deve superare il prezzo, altrimenti il ricavo non copre i costi e l'impresa è in perdita. La prima dice quanto produrre, la seconda assicura che produrre convenga."
+    },
+    {
+      "id": "u08-q004",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "concorrenza-perfetta",
+        "mercato"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono le quattro ipotesi del modello di concorrenza perfetta e che cosa accade se viene meno quella dell'informazione perfetta?",
+      "risposta": "Le ipotesi sono: numero molto elevato di imprese, prodotto omogeneo, completa libertà di entrata e uscita, informazione perfetta. Se manca l'ultima, una parte del mercato sa più dell'altra e può approfittarne: il venditore ben informato potrebbe fissare il prezzo, e il prezzo non trasmette più a tutti le informazioni necessarie. Si apre così la via ai fallimenti del mercato."
+    },
+    {
+      "id": "u08-q005",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "massimizzazione-del-profitto",
+        "costo-marginale",
+        "extraprofitto"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Un'impresa in concorrenza perfetta vende a un prezzo di mercato di 20 euro e ha costo totale CT = 16 + 4q + q², con costo marginale CMg = 4 + 2q. Quanto produce e quale profitto ottiene?",
+      "risposta": "Si pone il prezzo uguale al costo marginale: 20 = 4 + 2q, quindi 2q = 16 e q = 8. Il ricavo totale è 20 × 8 = 160. Il costo totale è 16 + 4 × 8 + 8² = 16 + 32 + 64 = 112. Il profitto è 160 − 112 = 48. Il risultato si controlla con il costo medio: 112 ÷ 8 = 14, quindi l'extraprofitto unitario è 20 − 14 = 6 e quello totale 6 × 8 = 48."
+    },
+    {
+      "id": "u08-q006",
+      "lezione": "u08-l1",
+      "livello": "base",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "ricavo-marginale",
+        "ricavo-medio",
+        "impresa-price-taker"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un'impresa subisce il prezzo di mercato e vende ogni unità allo stesso prezzo. Che cosa coincide, per lei, con il prezzo oltre al ricavo medio?",
+      "opzioni": [
+        "Il costo medio, perché la concorrenza azzera i profitti in ogni caso",
+        "Il ricavo totale, perché cresce lungo una retta dall'origine",
+        "Il ricavo marginale, perché ogni unità si vende a quel prezzo",
+        "Il costo fisso, perché non dipende dalle quantità prodotte"
+      ],
+      "corretta": 2,
+      "spiegazione": "Per l'impresa price taker ogni unità in più si vende al prezzo di mercato: il ricavo marginale e il ricavo medio sono entrambi uguali al prezzo (RMg = P = RMe). Il costo medio coincide con il prezzo solo in equilibrio di lungo periodo; il ricavo totale è un importo, non un prezzo; i costi fissi non hanno a che fare con il prezzo."
+    },
+    {
+      "id": "u08-q007",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "massimizzazione-del-profitto",
+        "costo-marginale"
+      ],
+      "tipo": "multipla",
+      "domanda": "In un mercato concorrenziale il costo marginale di un'impresa interseca la retta del prezzo in due punti. Quale dei due massimizza il profitto?",
+      "opzioni": [
+        "Quello in cui il costo marginale è crescente",
+        "Quello in cui il costo marginale è decrescente",
+        "Quello più vicino all'origine degli assi",
+        "Quello in cui il costo medio è massimo"
+      ],
+      "corretta": 0,
+      "spiegazione": "Il massimo del profitto si ha nel secondo punto, dove il costo marginale è crescente: spostandosi a destra produrre costerebbe più di quanto si incassa. Il primo punto, sul tratto discendente, è un minimo del profitto, perché produrre un po' di più costa ancora meno del prezzo. Il costo medio non è mai massimo in nessuno dei due punti."
+    },
+    {
+      "id": "u08-q008",
+      "lezione": "u08-l1",
+      "livello": "base",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "concorrenza-perfetta"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale tra le seguenti NON è un'ipotesi del modello di concorrenza perfetta?",
+      "opzioni": [
+        "Informazione perfetta sui prezzi e sui costi",
+        "Prodotto omogeneo tra tutte le imprese",
+        "Libera entrata e libera uscita dal mercato",
+        "Forti barriere tecnologiche all'ingresso"
+      ],
+      "corretta": 3,
+      "spiegazione": "Le barriere all'entrata sono l'opposto di una delle ipotesi: la concorrenza perfetta richiede completa libertà di entrata e di uscita. Le altre tre opzioni sono ipotesi del modello, insieme al numero molto elevato di imprese: informazione perfetta, prodotto omogeneo e libertà di entrata e uscita."
+    },
+    {
+      "id": "u08-q009",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "extraprofitto",
+        "equilibrio-di-breve-periodo-concorrenziale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "In concorrenza perfetta, un'impresa che nel breve periodo ottiene extraprofitti li conserva anche nel lungo periodo, perché i nuovi concorrenti non riescono a entrare nel settore.",
+      "vero": false,
+      "spiegazione": "Nel lungo periodo l'entrata è libera: gli extraprofitti attirano nuove imprese, che fanno crescere l'offerta e scendere il prezzo fino a eguagliare il costo medio. Gli extraprofitti scompaiono e resta solo il profitto normale. Il presupposto della frase, l'impossibilità di entrare, contraddice proprio l'ipotesi della libertà di entrata."
+    },
+    {
+      "id": "u08-q010",
+      "lezione": "u08-l1",
+      "livello": "base",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "ricavo-marginale",
+        "impresa-price-taker"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Per un'impresa price taker il ricavo marginale coincide con il prezzo, perché ogni unità in più viene venduta allo stesso prezzo formato dal mercato, che l'impresa non può modificare.",
+      "vero": true,
+      "spiegazione": "L'impresa price taker è piccola rispetto al mercato e subisce il prezzo: può vendere qualsiasi quantità a quel prezzo, quindi il ricavo dell'unità aggiuntiva è sempre uguale al prezzo. È l'opposto di quanto accade al monopolista, il cui ricavo marginale è inferiore al prezzo perché per vendere di più deve ribassare."
+    },
+    {
+      "id": "u08-q011",
+      "lezione": "u08-l1",
+      "livello": "base",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "massimizzazione-del-profitto",
+        "costo-marginale"
+      ],
+      "tipo": "completa",
+      "testo": "Perché il profitto dell'impresa concorrenziale sia massimo, il prezzo deve essere uguale al costo {{marginale}} e il costo medio non deve superare il prezzo, in modo da evitare la perdita.",
+      "spiegazione": "La prima condizione, P = CMg, fissa la quantità ottima nel tratto crescente del costo marginale; la seconda, CMe ≤ P, assicura che i ricavi coprano tutti i costi di produzione."
+    },
+    {
+      "id": "u08-q012",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "beneficio-marginale",
+        "equilibrio-di-breve-periodo-concorrenziale"
+      ],
+      "tipo": "completa",
+      "testo": "All'equilibrio di breve periodo in concorrenza perfetta il prezzo uguaglia il costo marginale, il ricavo marginale e il {{beneficio}} marginale del consumatore, cioè il vantaggio che gli dà l'ultima unità acquistata.",
+      "spiegazione": "Pe = BMg = CMg = RMg: il consumatore compra fino al punto in cui il vantaggio dell'unità in più eguaglia il prezzo, e il produttore vende fino al punto in cui il costo dell'unità in più eguaglia il prezzo."
+    },
+    {
+      "id": "u08-q013",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "concorrenza-perfetta",
+        "impresa-price-taker",
+        "massimizzazione-del-profitto"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri come l'impresa in concorrenza perfetta decide quanto produrre e perché la sua domanda è perfettamente elastica.",
+      "traccia": "L'impresa è piccola rispetto al mercato e subisce il prezzo di equilibrio, quindi vede una domanda orizzontale, perfettamente elastica: può vendere qualsiasi quantità a quel prezzo.\n\nDi conseguenza il ricavo marginale e il ricavo medio coincidono con il prezzo, e il ricavo totale è una retta con pendenza uguale al prezzo. Il costo totale ha l'andamento a «S». Il profitto è massimo dove è massima la distanza tra le due curve, cioè dove il ricavo marginale uguaglia il costo marginale: RMg = CMg = P.\n\nIl costo marginale incontra il prezzo in due punti, ma solo quello nel tratto crescente è un massimo; l'altro è un minimo del profitto. Occorre infine che il costo medio non superi il prezzo (CMe ≤ P), altrimenti l'impresa è in perdita.\n\nEsempio: con CT = 16 + 4q + q² e prezzo 20 si ha CMg = 4 + 2q, quindi q = 8 e profitto 48.\n\nIn sintesi, la scelta dell'impresa price taker è quasi meccanica: osserva il prezzo, guarda come sale il suo costo marginale e produce fino al punto in cui i due si incontrano nel tratto crescente. Se in quel punto il prezzo non copre il costo medio, ha una perdita; se lo supera, ha un extraprofitto che nel lungo periodo attirerà altre imprese.",
+      "punti": [
+        {
+          "testo": "La domanda è orizzontale perché l'impresa subisce il prezzo di mercato",
+          "chiavi": [
+            "orizzontal",
+            "prezzo",
+            "subisce"
+          ]
+        },
+        {
+          "testo": "Ricavo marginale e medio coincidono con il prezzo",
+          "chiavi": [
+            "ricavo",
+            "coincid"
+          ]
+        },
+        {
+          "testo": "Il massimo profitto si ha con RMg = CMg = P nel tratto crescente",
+          "chiavi": [
+            "crescente",
+            "rmg"
+          ]
+        },
+        {
+          "testo": "Il costo medio non deve superare il prezzo",
+          "chiavi": [
+            "cme",
+            "medio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08-q014",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "extraprofitto",
+        "profitto-normale",
+        "equilibrio-di-breve-periodo-concorrenziale"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi che cosa accade a un settore concorrenziale quando le imprese ottengono extraprofitti, distinguendo il breve dal lungo periodo.",
+      "traccia": "Nel breve periodo il numero di imprese è dato. Se il prezzo supera il costo medio, l'impresa ottiene un extraprofitto, pari per ogni unità a P − CMe, cioè un guadagno che supera il profitto normale, già compreso tra i costi. Sul grafico è un rettangolo tra prezzo e costo medio fino alla quantità prodotta.\n\nNel lungo periodo, in assenza di barriere, l'extraprofitto attira nuove imprese: l'offerta di mercato aumenta e il prezzo scende fino a eguagliare il costo medio. A quel punto l'extraprofitto è nullo e restano soltanto profitti normali.\n\nSe il prezzo scendesse sotto il costo medio le imprese sarebbero in perdita e, se i ricavi non coprissero neppure i costi variabili, uscirebbero dal mercato.\n\nQuesto meccanismo spiega perché la concorrenza perfetta sia vista come un modello di riferimento: nessuna impresa conserva a lungo un guadagno superiore al normale, perché l'entrata lo erode. L'uscita funziona in modo speculare: le perdite spingono alcune imprese a lasciare il settore, l'offerta si riduce e il prezzo risale fino a ripristinare il profitto normale.",
+      "punti": [
+        {
+          "testo": "Nel breve periodo il numero di imprese è dato",
+          "chiavi": [
+            "breve",
+            "numero"
+          ]
+        },
+        {
+          "testo": "L'extraprofitto è P meno CMe per unità",
+          "chiavi": [
+            "extraprofitto",
+            "cme"
+          ]
+        },
+        {
+          "testo": "L'extraprofitto attira nuove imprese",
+          "chiavi": [
+            "entra",
+            "attira"
+          ]
+        },
+        {
+          "testo": "Il prezzo scende fino al costo medio e resta il profitto normale",
+          "chiavi": [
+            "costo medio",
+            "normale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08-q015",
+      "lezione": "u08-l1",
+      "livello": "base",
+      "pagine": [
+        61,
+        64
+      ],
+      "concetti": [
+        "forme-di-mercato",
+        "concorrenza-perfetta",
+        "monopolio",
+        "oligopolio",
+        "concorrenza-monopolistica"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascuna forma di mercato alla caratteristica che la distingue nella classificazione per barriere all'entrata e natura del prodotto.",
+      "coppie": [
+        [
+          "Concorrenza perfetta",
+          "Prodotto omogeneo e nessun controllo sul prezzo"
+        ],
+        [
+          "Monopolio",
+          "Impresa unica protetta da barriere all'entrata"
+        ],
+        [
+          "Concorrenza monopolistica",
+          "Molte imprese con prodotti differenziati e modeste barriere"
+        ],
+        [
+          "Oligopolio",
+          "Poche imprese in interazione strategica"
+        ]
+      ]
+    },
+    {
+      "id": "u08-q016",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "curva-di-offerta-di-breve-periodo-dell-impresa",
+        "costo-marginale",
+        "costo-variabile-medio"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In concorrenza perfetta, a quale parte del costo marginale coincide la curva di offerta di breve periodo dell'impresa e perché?",
+      "risposta": "Coincide con il tratto crescente del costo marginale che sta sopra il minimo del costo variabile medio. La ragione è la condizione di massimo profitto: in concorrenza il prezzo è uguale al ricavo marginale, e il profitto è massimo quando il ricavo marginale eguaglia il costo marginale, quindi P = CMg. A ogni prezzo l'impresa produce la quantità in cui il suo costo marginale lo eguaglia; sotto il minimo del costo variabile medio non produce."
+    },
+    {
+      "id": "u08-q017",
+      "lezione": "u08-l2",
+      "livello": "base",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "prezzo-di-chiusura",
+        "costo-variabile-medio"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è il prezzo di chiusura di un'impresa concorrenziale e perché sotto quel livello conviene smettere di produrre?",
+      "risposta": "È il minimo del costo variabile medio. Se il prezzo scende al di sotto, i ricavi non coprono neppure i costi variabili: ogni unità prodotta accresce la perdita, mentre chiudendo si perdono solo i costi fissi. Sopra il prezzo di chiusura, anche in perdita, produrre conviene nel breve periodo, perché i ricavi coprono i costi variabili e una parte dei fissi."
+    },
+    {
+      "id": "u08-q018",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "prezzo-di-chiusura",
+        "extraprofitto",
+        "costo-medio"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si distinguono il prezzo di pareggio e il prezzo di chiusura di un'impresa in concorrenza perfetta, e che cosa accade al profitto tra i due livelli?",
+      "risposta": "Il prezzo di pareggio è il minimo del costo medio totale: a quel prezzo i ricavi uguagliano i costi, quindi non c'è extraprofitto. Il prezzo di chiusura è il minimo del costo variabile medio, più basso del primo. Tra i due l'impresa è in perdita, ma meno dei costi fissi, perché copre i costi variabili e una parte dei fissi: per questo continua a produrre nel breve periodo."
+    },
+    {
+      "id": "u08-q019",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "equilibrio-di-lungo-periodo-concorrenziale",
+        "equilibrio-di-breve-periodo-concorrenziale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quante grandezze descrivono l'equilibrio di lungo periodo in concorrenza perfetta rispetto a quello di breve periodo e come si determina l'ultima?",
+      "risposta": "Le grandezze sono tre, contro le due del breve periodo: prezzo, quantità e numero di imprese, perché nel lungo periodo le imprese possono entrare e uscire. Il numero N* si ricava dividendo la quantità totale Q*, domandata al prezzo di lungo periodo, per la quantità q* prodotta dalla singola impresa: N* = Q* ÷ q*."
+    },
+    {
+      "id": "u08-q020",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "equilibrio-di-lungo-periodo-concorrenziale",
+        "curva-di-costo-medio-di-lungo-periodo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Con prezzo di lungo periodo 10, domanda di mercato Q = 1.000 − 50P e quantità q* = 50 per impresa nel minimo del costo medio, quante imprese operano in equilibrio di lungo periodo?",
+      "risposta": "Si calcola la quantità totale domandata al prezzo di lungo periodo: Q* = 1.000 − 50 × 10 = 500. Ogni impresa produce nel minimo del costo medio la quantità q* = 50. Il numero di imprese è N* = Q* ÷ q* = 500 ÷ 50 = 10. Con più di dieci imprese il prezzo scenderebbe sotto il costo medio e alcune uscirebbero; con meno di dieci resterebbero extraprofitti che attirerebbero nuove imprese."
+    },
+    {
+      "id": "u08-q021",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "prezzo-di-chiusura",
+        "costo-variabile-medio"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un'impresa concorrenziale vede il prezzo scendere sotto il costo medio totale ma restare sopra il costo variabile medio. Che cosa le conviene fare nel breve periodo?",
+      "opzioni": [
+        "Chiudere subito, perché ogni perdita giustifica l'uscita dal mercato",
+        "Produrre ancora, perché copre i costi variabili e parte dei fissi",
+        "Aumentare il prezzo, perché ha potere di mercato nel breve periodo",
+        "Produrre di più, perché il ricavo marginale è superiore al costo medio"
+      ],
+      "corretta": 1,
+      "spiegazione": "Finché il prezzo supera il costo variabile medio, i ricavi coprono tutti i costi variabili e una quota dei costi fissi: produrre limita la perdita rispetto alla chiusura, in cui si perderebbero tutti i costi fissi. Chiudere conviene sotto il prezzo di chiusura; l'impresa è price taker e non può alzare il prezzo."
+    },
+    {
+      "id": "u08-q022",
+      "lezione": "u08-l2",
+      "livello": "avanzato",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "equilibrio-di-lungo-periodo-concorrenziale",
+        "profitto-normale"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale uguaglianza descrive la posizione di equilibrio di lungo periodo dell'impresa in concorrenza perfetta?",
+      "opzioni": [
+        "CMeLP = CVMe = CMg = RMg = RMe < P, con extraprofitto",
+        "CMeLP > CMeBP = CMg = RMg = RMe = P, con profitto",
+        "CMeLP = CMeBP < CMg = RMg = RMe = P, con costi sfalsati",
+        "CMeLP = CMeBP = CMg = RMg = RMe = P"
+      ],
+      "corretta": 3,
+      "spiegazione": "Nel lungo periodo il prezzo si abbassa fino al minimo del costo medio di lungo periodo e valgono insieme tutte le uguaglianze della risposta corretta: sono costi e ricavi medi e marginali uguali al prezzo. Le altre opzioni ammettono extraprofitti (prezzo maggiore del costo) o curve di costo che non si toccano, ciò che l'entrata e l'uscita eliminano."
+    },
+    {
+      "id": "u08-q023",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "prezzo-di-chiusura",
+        "costo-medio"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il prezzo di chiusura di un'impresa concorrenziale coincide con il minimo del costo medio totale, perché sotto quel livello i ricavi non coprono tutti i costi.",
+      "vero": false,
+      "spiegazione": "Il prezzo di chiusura è il minimo del costo variabile medio, non del costo medio totale. Il minimo del costo medio totale è il prezzo di pareggio: sotto di esso l'impresa è in perdita ma, se il prezzo resta sopra il costo variabile medio, produrre in breve periodo conviene ancora perché si coprono i costi variabili e una parte dei fissi."
+    },
+    {
+      "id": "u08-q024",
+      "lezione": "u08-l2",
+      "livello": "base",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "economie-di-scala",
+        "concorrenza-perfetta"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Se in un settore le economie di scala sono rilevanti, le imprese grandi possono praticare prezzi inferiori a quelli delle piccole e costringerle a uscire, e la concorrenza perfetta viene meno.",
+      "vero": true,
+      "spiegazione": "Con economie di scala rilevanti le imprese grandi hanno costi medi più bassi e possono praticare prezzi inferiori, costringendo le piccole a uscire: il numero di imprese cala. La concorrenza perfetta, che richiede molte piccole imprese, perdura solo in assenza di significative economie di scala."
+    },
+    {
+      "id": "u08-q025",
+      "lezione": "u08-l2",
+      "livello": "base",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "prezzo-di-chiusura",
+        "costo-variabile-medio"
+      ],
+      "tipo": "completa",
+      "testo": "Il prezzo di {{chiusura}} è il minimo del costo variabile medio: sotto quel livello l'impresa concorrenziale non riesce a coprire neppure i costi variabili e smette di produrre.",
+      "spiegazione": "Il punto di chiusura è la soglia che separa la produzione in perdita ma conveniente dalla produzione che peggiora le cose: sotto il minimo del costo variabile medio si perde più che chiudendo."
+    },
+    {
+      "id": "u08-q026",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "curva-di-offerta-di-breve-periodo-dell-impresa",
+        "prezzo-di-chiusura",
+        "costo-marginale"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi descriva la curva di offerta di breve periodo di un'impresa in concorrenza perfetta, dicendo perché è crescente e da quale prezzo comincia.",
+      "traccia": "La curva di offerta di breve periodo dell'impresa è il tratto crescente del costo marginale che sta sopra il minimo del costo variabile medio.\n\nLa ragione è la condizione di massimo profitto. In concorrenza perfetta il prezzo è uguale al ricavo marginale e il profitto è massimo quando il ricavo marginale eguaglia il costo marginale, quindi P = CMg. L'offerta mostra quanto l'impresa produce a ciascun prezzo, e poiché il costo marginale cresce con la produzione, serve un prezzo più alto per produrre di più: per questo la curva sale.\n\nLa curva comincia dal prezzo di chiusura, cioè dal minimo del costo variabile medio: sotto quel prezzo i ricavi non coprono i costi variabili e l'impresa non produce.\n\nLa curva di offerta di mercato, somma di quelle delle imprese, incontra poi la domanda e determina il prezzo che tutte le imprese subiscono. Così il prezzo non è deciso da nessuno in particolare, ma emerge dall'interazione di molti operatori, come descrive l'idea della mano invisibile.",
+      "punti": [
+        {
+          "testo": "È il tratto del costo marginale sopra il costo variabile medio",
+          "chiavi": [
+            "tratto",
+            "marginale",
+            "variabile"
+          ]
+        },
+        {
+          "testo": "Vale P = CMg per la condizione di massimo profitto",
+          "chiavi": [
+            "cmg",
+            "massimo"
+          ]
+        },
+        {
+          "testo": "Cresce perché il costo marginale cresce",
+          "chiavi": [
+            "cresce",
+            "costo marginale"
+          ]
+        },
+        {
+          "testo": "Comincia dal prezzo di chiusura",
+          "chiavi": [
+            "chiusura",
+            "minimo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08-q027",
+      "lezione": "u08-l2",
+      "livello": "avanzato",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "equilibrio-di-lungo-periodo-concorrenziale",
+        "economie-di-scala",
+        "curva-di-costo-medio-di-lungo-periodo"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi come si determina l'equilibrio di lungo periodo in concorrenza perfetta e perché le economie di scala ne mettono in discussione la realizzabilità.",
+      "traccia": "Nel lungo periodo le imprese possono entrare e uscire e l'equilibrio ha tre variabili: prezzo, quantità e numero di imprese. Si trova il prezzo p*, si calcola la quantità totale Q* domandata a quel prezzo, si stabilisce la quantità q* di ciascuna impresa e si ricava N* = Q* ÷ q*.\n\nIl meccanismo è l'entrata: gli extraprofitti attirano imprese, l'offerta si sposta a destra e il prezzo scende finché restano profitti normali, cioè fino al minimo del costo medio di lungo periodo, dove CMeLP = CMeBP = CMg = RMg = RMe = P.\n\nLe economie di scala limitano la realizzabilità del modello: le imprese devono essere grandi per sfruttarle, mentre la concorrenza perfetta richiede molte piccole imprese. Una piccola impresa che cresce può praticare prezzi inferiori e costringere le altre a uscire.\n\nUn aspetto da non dimenticare è che le economie di scala sono un'obiezione concreta e non teorica: in molti settori industriali i costi medi calano all'aumentare della produzione, per cui poche grandi imprese sopravvivono meglio di molte piccole. Il modello resta quindi un riferimento utile, ma descrive bene solo i settori con costi medi che crescono presto.",
+      "punti": [
+        {
+          "testo": "Le variabili sono prezzo quantità e numero di imprese",
+          "chiavi": [
+            "numero",
+            "quantità"
+          ]
+        },
+        {
+          "testo": "Il numero di imprese è N* uguale a Q* diviso q*",
+          "chiavi": [
+            "n*",
+            "q*"
+          ]
+        },
+        {
+          "testo": "L'entrata fa scendere il prezzo al minimo del costo medio di lungo periodo",
+          "chiavi": [
+            "minimo",
+            "entrata"
+          ]
+        },
+        {
+          "testo": "Le economie di scala favoriscono le grandi imprese",
+          "chiavi": [
+            "grandi",
+            "scala"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08-q028",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "equilibrio-di-lungo-periodo-concorrenziale",
+        "extraprofitto"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine le fasi con cui, in concorrenza perfetta, un extraprofitto di breve periodo si trasforma nell'equilibrio di lungo periodo.",
+      "elementi": [
+        "Il prezzo supera il costo medio e le imprese ottengono extraprofitti",
+        "Il settore attira nuove imprese in assenza di barriere",
+        "L'offerta di mercato si sposta a destra",
+        "Il prezzo scende verso il costo medio",
+        "Restano soli profitti normali e il prezzo è al minimo del costo medio"
+      ],
+      "spiegazione": "L'entrata prosegue finché l'extraprofitto esiste: ogni passo è la causa del successivo, e il processo si ferma quando il prezzo eguaglia il costo medio minimo."
+    },
+    {
+      "id": "u08-q029",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        65,
+        67
+      ],
+      "concetti": [
+        "prezzo-di-chiusura",
+        "costo-variabile-medio",
+        "costo-medio",
+        "curva-di-offerta-di-breve-periodo-dell-impresa"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun concetto di costo e di prezzo al livello o alla definizione corretta per un'impresa in concorrenza perfetta.",
+      "coppie": [
+        [
+          "Prezzo di chiusura",
+          "Minimo del costo variabile medio"
+        ],
+        [
+          "Prezzo di pareggio",
+          "Minimo del costo medio totale"
+        ],
+        [
+          "Curva di offerta di breve periodo",
+          "Costo marginale sopra il minimo del costo variabile medio"
+        ],
+        [
+          "Costo variabile medio",
+          "Costo medio senza i costi fissi"
+        ]
+      ]
+    },
+    {
+      "id": "u08-q030",
+      "lezione": "u08-l3",
+      "livello": "base",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "efficienza-paretiana"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è l'efficienza paretiana di un'allocazione e perché l'equilibrio concorrenziale la rispetta?",
+      "risposta": "Un'allocazione è efficiente in senso paretiano quando, dati gusti, risorse e tecnologia, non si può migliorare la condizione di qualcuno senza peggiorare quella di qualcun altro. L'equilibrio concorrenziale la rispetta perché dal punto di incontro tra domanda e offerta non ci si può muovere senza danneggiare i produttori o i consumatori: ogni altro prezzo o quantità riduce il benessere complessivo."
+    },
+    {
+      "id": "u08-q031",
+      "lezione": "u08-l3",
+      "livello": "medio",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "frontiera-delle-possibilita-produttive",
+        "efficienza-paretiana"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa rappresenta la frontiera delle possibilità produttive e che significato hanno i punti sulla frontiera, dentro la frontiera e fuori dalla frontiera?",
+      "risposta": "La frontiera mostra, per ogni livello di produzione di un bene, la quantità massima che il sistema economico può produrre di un altro bene, date risorse e tecnologia. Sulla frontiera le risorse sono usate in modo efficiente; dentro c'è inefficienza, perché si potrebbe produrre di più di un bene senza ridurre l'altro; fuori i punti sono irraggiungibili con la tecnologia disponibile."
+    },
+    {
+      "id": "u08-q032",
+      "lezione": "u08-l3",
+      "livello": "medio",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "saggio-marginale-di-trasformazione",
+        "saggio-marginale-di-sostituzione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra saggio marginale di trasformazione e saggio marginale di sostituzione e perché devono coincidere perché il mercato sia efficiente?",
+      "risposta": "Il saggio marginale di trasformazione è il rapporto tra i costi marginali di due beni e riguarda la tecnologia: dice quanto si deve rinunciare di un bene per produrre un'unità in più dell'altro. Il saggio marginale di sostituzione riguarda le preferenze del consumatore. L'efficienza richiede SMT = SMS: ciò che la società può trasformare coincide con ciò che i consumatori sono disposti a scambiare."
+    },
+    {
+      "id": "u08-q033",
+      "lezione": "u08-l3",
+      "livello": "avanzato",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "saggio-marginale-di-trasformazione",
+        "sistema-dei-prezzi",
+        "saggio-marginale-di-sostituzione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In un'economia concorrenziale, in che modo i prezzi portano il saggio marginale di trasformazione a coincidere con quello di sostituzione?",
+      "risposta": "Ogni produttore eguaglia il costo marginale al prezzo del suo bene, e ogni consumatore eguaglia il proprio saggio di sostituzione al rapporto tra i prezzi dei due beni. Poiché in concorrenza prezzi e costi marginali coincidono, il rapporto tra i prezzi è uguale al rapporto tra i costi marginali, cioè all'SMT: i due saggi si equivalgono, e questo è il segnale dei prezzi."
+    },
+    {
+      "id": "u08-q034",
+      "lezione": "u08-l3",
+      "livello": "medio",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "prezzo-massimo-imposto",
+        "eccesso-di-domanda",
+        "efficienza-paretiana"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In una carestia il governo impone un prezzo massimo al pane sotto il livello di equilibrio. Quali conseguenze può avere e perché non si raggiunge l'ottimo paretiano?",
+      "risposta": "Il prezzo massimo crea un eccesso di domanda, perché a quel prezzo si vuole più pane di quanto i produttori offrano, e può favorire un mercato nero. Lo Stato potrebbe sussidiare i produttori con il bilancio pubblico, spostando a destra l'offerta, ma il costo ricade sulla collettività e lo spostamento artificiale non conduce all'ottimo paretiano: il prezzo non esprime più i costi e i benefici marginali."
+    },
+    {
+      "id": "u08-q035",
+      "lezione": "u08-l3",
+      "livello": "medio",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "efficienza-paretiana",
+        "surplus-totale"
+      ],
+      "tipo": "multipla",
+      "domanda": "Perché il punto di incontro tra domanda e offerta in un mercato concorrenziale è efficiente in senso paretiano?",
+      "opzioni": [
+        "Il prezzo è il più basso possibile, a vantaggio di tutti i consumatori",
+        "Nessun lato può migliorare senza peggiorare l'altro",
+        "La distribuzione del reddito risulta equa tra produttori e consumatori",
+        "I profitti dei produttori sono tutti uguali a zero in ogni circostanza"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'efficienza paretiana non riguarda il livello del prezzo né l'equità, ma l'impossibilità di migliorare qualcuno senza danneggiare altri. All'equilibrio il surplus totale è massimo: ogni altra combinazione di prezzo e quantità danneggia produttori o consumatori. I profitti di lungo periodo sono normali, ma non è questa la ragione dell'efficienza."
+    },
+    {
+      "id": "u08-q036",
+      "lezione": "u08-l3",
+      "livello": "medio",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "frontiera-delle-possibilita-produttive"
+      ],
+      "tipo": "multipla",
+      "domanda": "Una società produce solo cibo e film e utilizza tutte le sue risorse ma si colloca dentro la frontiera delle possibilità produttive. Che cosa indica questa posizione?",
+      "opzioni": [
+        "Una produzione superiore a quella consentita dalla tecnologia disponibile",
+        "Un'allocazione ottima in senso paretiano in presenza di risorse scarse",
+        "Un'inefficienza: si potrebbe produrre di più di un bene senza ridurre l'altro",
+        "Un equilibrio in cui il saggio di trasformazione coincide con quello di sostituzione"
+      ],
+      "corretta": 2,
+      "spiegazione": "Un punto interno alla frontiera segnala che le risorse non sono usate in modo efficiente: esiste una combinazione con più di un bene e non meno dell'altro. I punti esterni sono irraggiungibili con la tecnologia; l'ottimo e l'uguaglianza tra i due saggi caratterizzano invece punti sulla frontiera."
+    },
+    {
+      "id": "u08-q037",
+      "lezione": "u08-l3",
+      "livello": "avanzato",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "efficienza-paretiana",
+        "prezzo-massimo-imposto"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Un prezzo massimo imposto sotto il livello di equilibrio, accompagnato da un sussidio ai produttori che sposta a destra la curva di offerta, riporta il mercato all'ottimo paretiano.",
+      "vero": false,
+      "spiegazione": "Il sussidio sposta artificialmente l'offerta e il prezzo non esprime più i veri costi e benefici marginali: il mercato non è all'ottimo paretiano. Il problema può attenuarsi solo se ci sono esternalità e l'intervento pubblico serve a correggerle."
+    },
+    {
+      "id": "u08-q038",
+      "lezione": "u08-l3",
+      "livello": "medio",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "saggio-marginale-di-trasformazione",
+        "frontiera-delle-possibilita-produttive"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il saggio marginale di trasformazione è il rapporto tra i costi marginali di due beni e rappresenta la pendenza della frontiera delle possibilità produttive.",
+      "vero": true,
+      "spiegazione": "Il saggio marginale di trasformazione è CMg(bene 1) ÷ CMg(bene 2) e dice quanto di un bene si sacrifica per ottenere un'unità in più dell'altro: è la pendenza della frontiera delle possibilità produttive. Dipende dalla tecnologia, a differenza del saggio marginale di sostituzione, che dipende dalle preferenze."
+    },
+    {
+      "id": "u08-q039",
+      "lezione": "u08-l3",
+      "livello": "medio",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "efficienza-paretiana"
+      ],
+      "tipo": "completa",
+      "testo": "L'ottimo paretiano si ha quando non è possibile migliorare la condizione di qualcuno senza {{peggiorare}} quella di qualcun altro, dati i gusti dei consumatori, le risorse e la tecnologia.",
+      "spiegazione": "La definizione di efficienza paretiana poggia su questo criterio: si è all'ottimo quando ogni miglioramento per una persona ha un costo per almeno un'altra."
+    },
+    {
+      "id": "u08-q040",
+      "lezione": "u08-l3",
+      "livello": "medio",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "efficienza-paretiana",
+        "frontiera-delle-possibilita-produttive",
+        "curva-di-indifferenza"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri il rapporto tra frontiera delle possibilità produttive, curve di indifferenza e ottimo paretiano in un'economia che produce cibo e film.",
+      "traccia": "La frontiera delle possibilità produttive mostra, per ogni quantità di un bene, il massimo dell'altro che l'economia sa produrre. Sulla frontiera le risorse sono usate in modo efficiente; dentro c'è inefficienza, fuori sono punti irraggiungibili.\n\nSe si inseriscono le curve di indifferenza dei consumatori, alcune intersecano la frontiera: sono combinazioni possibili ma non efficienti, perché il consumatore preferisce spostarsi su curve più alte. L'ottimo paretiano è il punto in cui la frontiera è tangente a una curva di indifferenza, dove la pendenza della frontiera (SMT) coincide con quella della curva (SMS).\n\nUn mercato perfettamente concorrenziale porta sulla frontiera e a questa uguaglianza tramite i prezzi; ogni deviazione sposta verso l'interno.\n\nIn termini di scelta tra due beni, la condizione si può leggere così: l'economia deve produrre la combinazione di cibo e film in cui il sacrificio necessario per avere un film in più, misurato in cibo, è uguale al sacrificio che i consumatori sono disposti ad accettare. Se i due valori non coincidono, esiste uno scambio vantaggioso che migliora qualcuno senza danneggiare nessuno.",
+      "punti": [
+        {
+          "testo": "La frontiera mostra il massimo di un bene per ogni livello dell'altro",
+          "chiavi": [
+            "frontiera",
+            "massimo"
+          ]
+        },
+        {
+          "testo": "Dentro è inefficienza e fuori è impossibile",
+          "chiavi": [
+            "dentro",
+            "fuori"
+          ]
+        },
+        {
+          "testo": "L'ottimo è la tangenza tra frontiera e curva di indifferenza",
+          "chiavi": [
+            "tangent",
+            "indifferenza"
+          ]
+        },
+        {
+          "testo": "La concorrenza perfetta porta sulla frontiera e all'uguaglianza SMT = SMS",
+          "chiavi": [
+            "smt",
+            "sms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08-q041",
+      "lezione": "u08-l3",
+      "livello": "avanzato",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "saggio-marginale-di-trasformazione",
+        "saggio-marginale-di-sostituzione",
+        "sistema-dei-prezzi"
+      ],
+      "tipo": "aperta",
+      "domanda": "Spieghi perché in un'economia concorrenziale il segnale dei prezzi garantisce l'uguaglianza tra saggio marginale di trasformazione e di sostituzione.",
+      "traccia": "Il saggio marginale di trasformazione è il rapporto tra i costi marginali di due beni, SMT = CMg1 ÷ CMg2, e riguarda la tecnologia. Il saggio marginale di sostituzione esprime le preferenze del consumatore. Per l'efficienza i due devono coincidere.\n\nIn concorrenza perfetta ogni produttore eguaglia il costo marginale al prezzo del bene, quindi il rapporto tra i costi marginali è uguale al rapporto tra i prezzi. Ogni consumatore, nel proprio equilibrio, eguaglia il suo saggio di sostituzione al rapporto tra i prezzi. Tutti affrontano gli stessi prezzi: ne segue SMT = SMS.\n\nSe i prezzi sono distorti, per esempio da un prezzo massimo o dal potere di mercato, la corrispondenza si rompe e l'economia si colloca dentro la frontiera.\n\nIl ragionamento mostra anche perché le distorsioni dei prezzi sono costose. Un prezzo massimo, un'imposta o il potere di mercato di un'impresa fanno sì che produttori e consumatori guardino prezzi diversi dai costi reali: i saggi non coincidono più e si perde surplus. Il mercato concorrenziale, al contrario, trasmette a tutti la stessa informazione, e ciò basta a coordinare milioni di scelte.",
+      "punti": [
+        {
+          "testo": "SMT è il rapporto tra i costi marginali dei due beni",
+          "chiavi": [
+            "smt",
+            "costi marginali"
+          ]
+        },
+        {
+          "testo": "SMS misura le preferenze del consumatore nella scelta tra due beni",
+          "chiavi": [
+            "sms",
+            "preferenz"
+          ]
+        },
+        {
+          "testo": "I produttori eguagliano il costo marginale al prezzo",
+          "chiavi": [
+            "prezzo",
+            "produttor"
+          ]
+        },
+        {
+          "testo": "I consumatori eguagliano l'SMS al rapporto tra i prezzi",
+          "chiavi": [
+            "rapporto",
+            "consumator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08-q042",
+      "lezione": "u08-l3",
+      "livello": "medio",
+      "pagine": [
+        68,
+        70
+      ],
+      "concetti": [
+        "efficienza-paretiana",
+        "prezzo-massimo-imposto"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine gli eventi di una carestia in cui il governo impone un tetto al prezzo del pane inferiore all'equilibrio, fino alla misura di sostegno ai produttori.",
+      "elementi": [
+        "Una carestia rende il pane troppo caro per molti consumatori",
+        "Il governo fissa un prezzo massimo sotto l'equilibrio",
+        "Si crea un eccesso di domanda e può nascere un mercato nero",
+        "Lo Stato sussidia i produttori con il bilancio pubblico",
+        "L'offerta si sposta a destra ma non si ripristina l'ottimo paretiano"
+      ],
+      "spiegazione": "La carestia spinge il governo a fissare il tetto; il tetto genera l'eccesso di domanda e il mercato nero; solo dopo lo Stato può intervenire con i sussidi, il cui costo ricade sulla collettività, senza però tornare all'ottimo paretiano."
+    }
+  ],
+  "mappa": {
+    "testo": "Concorrenza perfetta ed efficienza paretiana",
+    "figli": [
+      {
+        "testo": "Forme di mercato",
+        "nota": "tre criteri: entrata, prodotto, controllo sul prezzo",
+        "concetto": "forme-di-mercato",
+        "figli": [
+          {
+            "testo": "Barriere all'entrata",
+            "nota": "giuridiche o materiali",
+            "concetto": "barriere-all-entrata"
+          },
+          {
+            "testo": "Impresa price taker",
+            "nota": "subisce il prezzo di mercato",
+            "concetto": "impresa-price-taker"
+          },
+          {
+            "testo": "Impresa price maker",
+            "nota": "fissa o condiziona il prezzo",
+            "concetto": "impresa-price-maker"
+          },
+          {
+            "testo": "Natura del prodotto",
+            "nota": "omogeneo o differenziato"
+          },
+          {
+            "testo": "Quattro forme",
+            "nota": "dalla concorrenza perfetta al monopolio",
+            "figli": [
+              {
+                "testo": "Concorrenza perfetta",
+                "nota": "estremo di massima concorrenza",
+                "concetto": "concorrenza-perfetta"
+              },
+              {
+                "testo": "Monopolio",
+                "nota": "estremo opposto",
+                "concetto": "monopolio"
+              },
+              {
+                "testo": "Concorrenza monopolistica",
+                "nota": "forma intermedia",
+                "concetto": "concorrenza-monopolistica"
+              },
+              {
+                "testo": "Oligopolio",
+                "nota": "forma intermedia",
+                "concetto": "oligopolio"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "L'impresa in concorrenza perfetta",
+        "figli": [
+          {
+            "testo": "Domanda dell'impresa",
+            "nota": "retta orizzontale al prezzo di mercato",
+            "figli": [
+              {
+                "testo": "Domanda perfettamente elastica",
+                "nota": "la vede la singola impresa",
+                "concetto": "domanda-perfettamente-elastica"
+              }
+            ]
+          },
+          {
+            "testo": "Ricavi",
+            "nota": "RMg = P = RMe",
+            "figli": [
+              {
+                "testo": "Ricavo marginale",
+                "nota": "uguale al prezzo",
+                "concetto": "ricavo-marginale"
+              },
+              {
+                "testo": "Ricavo medio",
+                "nota": "uguale al prezzo",
+                "concetto": "ricavo-medio"
+              }
+            ]
+          },
+          {
+            "testo": "Massimo profitto",
+            "nota": "RMg = CMg = P e CMe ≤ P",
+            "concetto": "massimizzazione-del-profitto",
+            "figli": [
+              {
+                "testo": "Costo marginale",
+                "nota": "nel tratto crescente",
+                "concetto": "costo-marginale"
+              },
+              {
+                "testo": "Costo medio",
+                "nota": "non deve superare il prezzo",
+                "concetto": "costo-medio"
+              },
+              {
+                "testo": "Ricavo totale e costo totale",
+                "nota": "si massimizza la distanza tra le due curve"
+              }
+            ]
+          },
+          {
+            "testo": "Quattro ipotesi",
+            "nota": "fondano il modello",
+            "figli": [
+              {
+                "testo": "Numero elevato di imprese",
+                "nota": "nessuna pesa sul prezzo"
+              },
+              {
+                "testo": "Prodotto omogeneo",
+                "nota": "niente pubblicità persuasiva"
+              },
+              {
+                "testo": "Entrata e uscita libere",
+                "nota": "nessuna barriera"
+              },
+              {
+                "testo": "Informazione perfetta",
+                "nota": "i prezzi dicono tutto"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Equilibrio di breve periodo",
+        "figli": [
+          {
+            "testo": "Equilibrio di breve periodo",
+            "nota": "Pe = BMg = CMg = RMg",
+            "concetto": "equilibrio-di-breve-periodo-concorrenziale",
+            "figli": [
+              {
+                "testo": "Beneficio marginale",
+                "nota": "valore dell'unità in più",
+                "concetto": "beneficio-marginale"
+              },
+              {
+                "testo": "Mano invisibile",
+                "nota": "nessun pianificatore",
+                "concetto": "mano-invisibile"
+              }
+            ]
+          },
+          {
+            "testo": "Extraprofitto",
+            "nota": "P − CMe per unità",
+            "concetto": "extraprofitto",
+            "figli": [
+              {
+                "testo": "Profitto normale",
+                "nota": "già compreso nei costi",
+                "concetto": "profitto-normale"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Offerta e lungo periodo",
+        "figli": [
+          {
+            "testo": "Offerta dell'impresa",
+            "nota": "CMg sopra il minimo del CVMe",
+            "concetto": "curva-di-offerta-di-breve-periodo-dell-impresa",
+            "figli": [
+              {
+                "testo": "Costo variabile medio",
+                "nota": "senza costi fissi",
+                "concetto": "costo-variabile-medio"
+              },
+              {
+                "testo": "Prezzo di chiusura",
+                "nota": "minimo del CVMe",
+                "concetto": "prezzo-di-chiusura"
+              },
+              {
+                "testo": "Prezzo di pareggio",
+                "nota": "minimo del costo medio totale"
+              }
+            ]
+          },
+          {
+            "testo": "Equilibrio di lungo periodo",
+            "nota": "prezzo, quantità, numero di imprese",
+            "concetto": "equilibrio-di-lungo-periodo-concorrenziale",
+            "figli": [
+              {
+                "testo": "Costo medio di lungo periodo",
+                "nota": "inviluppo dei costi di breve",
+                "concetto": "curva-di-costo-medio-di-lungo-periodo"
+              },
+              {
+                "testo": "Economie di scala",
+                "nota": "minacciano la concorrenza perfetta",
+                "concetto": "economie-di-scala"
+              },
+              {
+                "testo": "Entrata di nuove imprese",
+                "nota": "sposta a destra l'offerta di mercato"
+              },
+              {
+                "testo": "Tre variabili",
+                "nota": "prezzo, quantità, numero di imprese"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Efficienza paretiana",
+        "figli": [
+          {
+            "testo": "Efficienza paretiana",
+            "nota": "nessuno migliora senza danno altrui",
+            "concetto": "efficienza-paretiana",
+            "figli": [
+              {
+                "testo": "Surplus totale",
+                "nota": "massimo all'equilibrio",
+                "concetto": "surplus-totale"
+              },
+              {
+                "testo": "Prezzo massimo imposto",
+                "nota": "allontana dall'ottimo",
+                "concetto": "prezzo-massimo-imposto"
+              },
+              {
+                "testo": "Eccesso di domanda",
+                "nota": "si crea con il tetto al prezzo",
+                "concetto": "eccesso-di-domanda"
+              }
+            ]
+          },
+          {
+            "testo": "Frontiera delle possibilità produttive",
+            "nota": "dentro: inefficienza, fuori: impossibile",
+            "concetto": "frontiera-delle-possibilita-produttive",
+            "figli": [
+              {
+                "testo": "Curva di indifferenza",
+                "nota": "tangente nell'ottimo",
+                "concetto": "curva-di-indifferenza"
+              },
+              {
+                "testo": "Dentro la frontiera",
+                "nota": "inefficienza"
+              },
+              {
+                "testo": "Fuori dalla frontiera",
+                "nota": "irraggiungibile"
+              }
+            ]
+          },
+          {
+            "testo": "Segnale dei prezzi",
+            "nota": "porta SMT = SMS",
+            "figli": [
+              {
+                "testo": "Saggio marginale di trasformazione",
+                "nota": "CMg1 ÷ CMg2",
+                "concetto": "saggio-marginale-di-trasformazione"
+              },
+              {
+                "testo": "Saggio marginale di sostituzione",
+                "nota": "preferenze del consumatore",
+                "concetto": "saggio-marginale-di-sostituzione"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -328,10 +328,17 @@ export function validateOltre(o, canon) {
 
 /** Id dei corsi di studio (classi) dichiarati in src/data/corsi.ts: servono a controllare `corsi` delle fonti d'esame. */
 export function idCorsi() {
+  const ids = new Set();
   try {
     const ts = fs.readFileSync(path.join(studioRoot, 'src', 'data', 'corsi.ts'), 'utf8');
-    return new Set([...ts.matchAll(/^\s*id:\s*'([a-z0-9-]+)'/gm)].map((m) => m[1]));
-  } catch { return new Set(); }
+    for (const m of ts.matchAll(/^\s*id:\s*'([a-z0-9-]+)'/gm)) ids.add(m[1]);
+  } catch { /* corsi.ts assente: restano gli id della tabella */ }
+  // e le classi citate nella tabella unica delle materie (src/data/catalogo-materie.json)
+  try {
+    const cat = JSON.parse(fs.readFileSync(path.join(studioRoot, 'src', 'data', 'catalogo-materie.json'), 'utf8'));
+    for (const m of cat.materie ?? []) for (const id of Object.keys(m.classi ?? {})) ids.add(id);
+  } catch { /* tabella assente o in scrittura */ }
+  return ids;
 }
 
 /** Domande aperte che coprono una traccia: stessa fonte in "esame" e lezione tra quelle della traccia
@@ -434,7 +441,7 @@ export function validateSchedeInverse(schede, concetti) {
     const testo = normalizza(s.definizione);
     if (testi.has(testo)) errors.push(`${w}: definizione uguale a un'altra scheda`);
     testi.add(testo);
-    if (/\[\[|\{\{|<[^>]+>/.test(s.definizione)) errors.push(`${w}: usare testo semplice, senza link o campi da completare`);
+    if (/\[\[|\{\{|<\/?[A-Za-z][A-Za-z0-9-]*(?:\s[^<>]*)?\/?>/.test(s.definizione)) errors.push(`${w}: usare testo semplice, senza link o campi da completare`);
     if (c) {
       const nomi = [c.nome, c.nome.replace(/\s*\([^)]*\)/g, ''), c.latino, ...(c.alias ?? [])];
       for (const nome of new Set(nomi.filter(Boolean).map(normalizza))) {
