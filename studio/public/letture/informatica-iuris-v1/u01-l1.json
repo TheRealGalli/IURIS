@@ -1,0 +1,148 @@
+{
+  "documento": "informatica-iuris-v1",
+  "edizione": 1,
+  "id": "u01-l1",
+  "titolo": "Architettura del computer e memorie",
+  "da": 1,
+  "a": 1,
+  "lezione": "u01-l1",
+  "revisionata": true,
+  "blocchi": [
+    {
+      "id": "p001-b001",
+      "pagina": 1,
+      "markdown": "## Capitolo 1 · Il computer, il sistema operativo e le reti",
+      "concetti": [
+        "sistema-informatico"
+      ]
+    },
+    {
+      "id": "p001-b002",
+      "pagina": 1,
+      "markdown": "### Il sistema informatico e la macchina di von Neumann",
+      "concetti": [
+        "architettura-di-von-neumann",
+        "sistema-informatico"
+      ]
+    },
+    {
+      "id": "p001-b003",
+      "pagina": 1,
+      "markdown": "Un **[[sistema-informatico|sistema informatico]]** è l'insieme delle parti che lavorano insieme per elaborare e conservare informazioni. Ha due piani distinti: l'**hardware**, formato dai componenti fisici, e il **software**, formato dai programmi che la macchina esegue.",
+      "concetti": [
+        "sistema-informatico"
+      ]
+    },
+    {
+      "id": "p001-b004",
+      "pagina": 1,
+      "markdown": "I primi calcolatori elettronici, come l'ENIAC realizzato negli Stati Uniti, funzionavano con valvole a vuoto e relè, ragionavano in notazione decimale e si programmavano a mano, collegando cavi e azionando migliaia di interruttori. Con l'**architettura di von Neumann** nasce invece la [[architettura-di-von-neumann|macchina a programma memorizzato]]: le istruzioni risiedono in memoria insieme ai dati e il calcolo avviene in aritmetica binaria. L'architettura è composta da cinque elementi:",
+      "concetti": [
+        "architettura-di-von-neumann"
+      ]
+    },
+    {
+      "id": "p001-b005",
+      "pagina": 1,
+      "markdown": "- il [[processore-cpu|processore]] (CPU), che interpreta le istruzioni dei programmi in memoria e le mette in atto;\n- una [[memoria-centrale|memoria centrale]], che custodisce i dati e le istruzioni necessari all'esecuzione;\n- periferiche di input, attraverso cui entrano i dati da elaborare;\n- periferiche di output, che mostrano i risultati;\n- un bus di sistema, che collega tutti gli elementi tra loro.",
+      "concetti": [
+        "processore-cpu",
+        "memoria-centrale"
+      ]
+    },
+    {
+      "id": "p001-b006",
+      "pagina": 1,
+      "markdown": "Le fasi si susseguono in modo sincrono, scandite da un orologio di sistema: a ogni intervallo la CPU legge dalla memoria, elabora e invia il risultato alle unità di output attraverso il bus.",
+      "concetti": []
+    },
+    {
+      "id": "p001-b007",
+      "pagina": 1,
+      "markdown": "### Il processore",
+      "concetti": [
+        "processore-cpu"
+      ]
+    },
+    {
+      "id": "p001-b008",
+      "pagina": 1,
+      "markdown": "Nei computer di oggi il **processore** è un circuito con milioni di transistor racchiusi in un involucro detto *package*. Il suo compito è eseguire i programmi caricati nella memoria centrale, ripetendo quattro attività: caricare l'istruzione nei registri, caricare gli eventuali dati richiesti, svolgere l'operazione e riscrivere il risultato in memoria.",
+      "concetti": [
+        "memoria-centrale",
+        "processore-cpu",
+        "sistema-informatico"
+      ]
+    },
+    {
+      "id": "p001-b009",
+      "pagina": 1,
+      "markdown": "All'interno del processore opera l'**unità di controllo** (*control unit*), che trasferisce le informazioni tra memoria e processore e viceversa. I dati prelevati dalla RAM sono tenuti per breve tempo in piccole memorie interne, i **registri**. I calcoli aritmetici sono eseguiti da un circuito apposito, l'**ALU** ([[unita-aritmetico-logica|unità aritmetico-logica]]), che l'unità di controllo comanda.",
+      "concetti": [
+        "unita-aritmetico-logica",
+        "processore-cpu"
+      ]
+    },
+    {
+      "id": "p001-b010",
+      "pagina": 1,
+      "markdown": "Tutte le operazioni sono sincronizzate dal **clock**: a ogni scatto parte un segnale, e il tempo tra uno scatto e il successivo è il ciclo di clock. Le prestazioni dipendono dal repertorio di istruzioni, dalla dimensione dei registri e dalla frequenza del clock, misurata in hertz (oggi in gigahertz), ma incidono anche la quantità di memoria centrale e la velocità del bus.",
+      "concetti": [
+        "memoria-centrale"
+      ]
+    },
+    {
+      "id": "p001-b011",
+      "pagina": 1,
+      "markdown": "### Le memorie",
+      "concetti": []
+    },
+    {
+      "id": "p001-b012",
+      "pagina": 1,
+      "markdown": "La **memoria centrale** si immagina come una serie di celle, ciascuna con il proprio contenuto: per cambiare un dato occorre specificare in quale cella si trova. La **RAM** è molto veloce ma volatile, perché conserva l'informazione solo finché c'è alimentazione. La **ROM** si può soltanto leggere e mantiene i dati anche a macchina spenta.",
+      "concetti": [
+        "memoria-centrale"
+      ]
+    },
+    {
+      "id": "p001-b013",
+      "pagina": 1,
+      "markdown": "La **[[memoria-cache|memoria cache]]** è una memoria temporanea, complessa, che accelera il passaggio dei dati dalla memoria centrale al processore trattenendo quelli richiesti più spesso. La **[[memoria-di-massa|memoria di massa]]** conserva grandi quantità di dati in modo permanente, ma il processore non vi accede direttamente. Tra le tecnologie tradizionali troviamo quella magnetica e quella ottica. Quella magnetica scrive impulsi elettrici su dischi o nastri (hard disk, floppy disk); quella ottica usa un laser che incide piccoli solchi su CD o DVD.",
+      "concetti": [
+        "memoria-cache",
+        "memoria-di-massa",
+        "memoria-centrale",
+        "processore-cpu"
+      ]
+    },
+    {
+      "id": "p001-b014",
+      "pagina": 1,
+      "markdown": "Il floppy disk ha capacità ridotta (1,44 MB) e tempi di accesso lunghi; l'hard disk raggiunge velocità elevate; i CD si leggono e, tramite la masterizzazione, si scrivono. Oggi i dischi a memoria flash (SSD) affiancano gli hard disk magnetici.",
+      "concetti": []
+    },
+    {
+      "id": "p001-b015",
+      "pagina": 1,
+      "markdown": "### Scheda video e BIOS",
+      "concetti": []
+    },
+    {
+      "id": "p001-b016",
+      "pagina": 1,
+      "markdown": "La **scheda video** elabora le immagini destinate al monitor. Può avere una **GPU**, un [[scheda-video-e-gpu|acceleratore grafico]], oppure no: in tal caso le immagini passano direttamente dal processore. Se la memoria propria è insufficiente, la scheda può usare una parte della memoria centrale (memoria condivisa).",
+      "concetti": [
+        "scheda-video-e-gpu",
+        "memoria-centrale",
+        "processore-cpu"
+      ]
+    },
+    {
+      "id": "p001-b017",
+      "pagina": 1,
+      "markdown": "Il **BIOS** è un insieme di istruzioni residente nella ROM della scheda madre. All'accensione avvia la fase di **POST**, un controllo di integrità dell'hardware; a controllo concluso, carica il sistema operativo.",
+      "concetti": []
+    }
+  ]
+}

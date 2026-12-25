@@ -1,0 +1,990 @@
+[
+  {
+    "concetto": "tutela-giurisdizionale",
+    "definizione": "Attività svolta dai giudici per proteggere situazioni giuridiche soggettive lese, contestate o esposte a pericolo."
+  },
+  {
+    "concetto": "azione-di-mero-accertamento",
+    "definizione": "Domanda rivolta a eliminare l’incertezza pregiudizievole sull’esistenza o il contenuto di un diritto, senza imporre prestazioni né mutare rapporti."
+  },
+  {
+    "concetto": "azione-di-condanna",
+    "definizione": "Domanda che mira a ottenere dal giudice un ordine di eseguire una prestazione dovuta dal convenuto."
+  },
+  {
+    "concetto": "azione-costitutiva",
+    "definizione": "Domanda che mira a ottenere direttamente dalla sentenza, nei casi di legge, la nascita, la modifica o l’estinzione di un rapporto giuridico."
+  },
+  {
+    "concetto": "condanna-in-futuro",
+    "definizione": "Provvedimento che ordina oggi una prestazione esigibile soltanto alla scadenza, ammesso in ipotesi tassative."
+  },
+  {
+    "concetto": "titolo-esecutivo",
+    "definizione": "Documento o provvedimento che legittima la realizzazione coattiva di un diritto certo, liquido ed esigibile."
+  },
+  {
+    "concetto": "ipoteca-giudiziale",
+    "definizione": "Garanzia reale che un creditore può iscrivere su immobili del debitore in forza di una sentenza che gli riconosce una prestazione."
+  },
+  {
+    "concetto": "tutela-esecutiva",
+    "definizione": "Protezione che consente di conseguire coattivamente il risultato spettante al titolare o di sollecitare l’adempimento con una pressione economica."
+  },
+  {
+    "concetto": "tutela-cautelare",
+    "definizione": "Protezione provvisoria diretta a impedire che il tempo necessario alla decisione di merito ne comprometta l’utilità."
+  },
+  {
+    "concetto": "periculum-in-mora",
+    "definizione": "Presupposto della cautela che riguarda il rischio di un pregiudizio legato al tempo occorrente per ottenere la tutela ordinaria."
+  },
+  {
+    "concetto": "fumus-boni-iuris",
+    "definizione": "Presupposto relativo alla plausibile esistenza del diritto, valutata sommariamente prima di concedere la protezione provvisoria."
+  },
+  {
+    "concetto": "strumentalita-della-tutela-cautelare",
+    "definizione": "Legame funzionale della misura provvisoria con la decisione di merito, attenuato per i provvedimenti urgenti che anticipano il risultato richiesto."
+  },
+  {
+    "concetto": "pignoramento",
+    "definizione": "Atto che di regola apre l’espropriazione forzata e vincola determinati beni alla soddisfazione dei creditori."
+  },
+  {
+    "concetto": "arbitrato",
+    "definizione": "Procedimento fondato sull’accordo con cui le parti affidano una controversia su diritti disponibili a giudici privati che pronunciano un lodo."
+  },
+  {
+    "concetto": "condizione-di-procedibilita",
+    "definizione": "Requisito di accesso all’esame del merito che può consistere, in determinate materie, nel preventivo tentativo di conciliazione."
+  },
+  {
+    "concetto": "mediazione-civile-e-commerciale",
+    "definizione": "Procedimento presso un organismo in cui un terzo imparziale aiuta le parti a comporre la lite senza decidere chi abbia ragione."
+  },
+  {
+    "concetto": "negoziazione-assistita",
+    "definizione": "Procedura in cui le parti si impegnano con una convenzione a cooperare in buona fede con i rispettivi avvocati per risolvere la lite."
+  },
+  {
+    "concetto": "principio-del-contraddittorio-processuale",
+    "definizione": "Garanzia che ciascuno possa prendere posizione sulle iniziative dell’altra parte e sulle questioni sollevate dal giudice prima della decisione."
+  },
+  {
+    "concetto": "patrocinio-dei-non-abbienti",
+    "definizione": "Istituto che consente a chi dispone di risorse economiche insufficienti di ottenere a carico dello Stato l’assistenza legale per agire o difendersi."
+  },
+  {
+    "concetto": "principio-della-domanda",
+    "definizione": "Regola che affida di norma alla parte l’iniziativa di chiedere tutela e delimita il potere del giudice in base a ciò che gli è stato chiesto."
+  },
+  {
+    "concetto": "principio-dispositivo",
+    "definizione": "Criterio secondo cui nel giudizio civile spetta di regola alle parti introdurre i fatti e proporre i mezzi per dimostrarli."
+  },
+  {
+    "concetto": "terzieta-e-imparzialita-del-giudice",
+    "definizione": "Garanzia che chi decide una controversia sia estraneo agli interessi in conflitto e libero da condizionamenti nella valutazione delle parti."
+  },
+  {
+    "concetto": "motivazione-della-sentenza",
+    "definizione": "Parte del provvedimento in cui il giudice espone le ragioni di fatto e di diritto che giustificano quanto stabilito nel dispositivo."
+  },
+  {
+    "concetto": "corte-europea-dei-diritti-dell-uomo",
+    "definizione": "Organo internazionale con sede a Strasburgo che esamina i ricorsi individuali contro gli Stati contraenti per violazioni della Convenzione di Roma."
+  },
+  {
+    "concetto": "regolamento-bruxelles-i-bis",
+    "definizione": "Atto dell’Unione europea n. 1215/2012 che regola competenza, riconoscimento ed esecuzione delle decisioni in materia civile e commerciale."
+  },
+  {
+    "concetto": "presupposti-processuali",
+    "definizione": "Requisiti di rito necessari per poter decidere la fondatezza della pretesa, relativi fra l’altro al giudice e alla regolarità del contraddittorio."
+  },
+  {
+    "concetto": "domanda-giudiziale",
+    "definizione": "Richiesta di un provvedimento che una parte rivolge al giudice per la protezione di una concreta situazione giuridica."
+  },
+  {
+    "concetto": "elementi-identificativi-dell-azione",
+    "definizione": "Tre dati per verificare l’identità di due domande, ossia i soggetti, il risultato richiesto e i fatti che fondano la pretesa."
+  },
+  {
+    "concetto": "petitum",
+    "definizione": "Oggetto della domanda considerato sul piano del provvedimento richiesto e su quello del bene della vita perseguito."
+  },
+  {
+    "concetto": "causa-petendi",
+    "definizione": "Fondamento della pretesa che si individua attraverso i fatti costitutivi allegati, distinto dal risultato che si domanda al giudice."
+  },
+  {
+    "concetto": "effetti-sostanziali-della-domanda",
+    "definizione": "Conseguenze che l’iniziativa in giudizio produce sul rapporto privato, come la decorrenza degli alimenti o l’obbligo di restituire i frutti."
+  },
+  {
+    "concetto": "interruzione-della-prescrizione",
+    "definizione": "Vicenda che priva di valore il tempo trascorso nell’inerzia del titolare e determina la decorrenza di un nuovo periodo per l’esercizio del diritto."
+  },
+  {
+    "concetto": "principio-di-corrispondenza-tra-chiesto-e-pronunciato",
+    "definizione": "Regola che impone al giudice di decidere l’intera domanda senza superarne i limiti e di rispettare le eccezioni riservate alle parti."
+  },
+  {
+    "concetto": "perpetuatio-iurisdictionis",
+    "definizione": "Criterio che di regola rende irrilevanti per la giurisdizione e la competenza le variazioni sopravvenute dopo la proposizione della domanda."
+  },
+  {
+    "concetto": "difetto-di-giurisdizione",
+    "definizione": "Carenza del potere del giudice adito di decidere il merito per un limite internazionale, per il riparto fra ordini o per la riserva all’amministrazione."
+  },
+  {
+    "concetto": "translatio-iudicii",
+    "definizione": "Passaggio della controversia tra ordini nazionali di giudici con conservazione degli effetti della prima domanda alle condizioni di legge."
+  },
+  {
+    "concetto": "regolamento-preventivo-di-giurisdizione",
+    "definizione": "Strumento con cui una parte coinvolge le Sezioni unite prima della decisione di primo grado per fare stabilire a quale ordine spetti la controversia."
+  },
+  {
+    "concetto": "sezioni-unite-civili",
+    "definizione": "Formazione collegiale della Cassazione che dirime i contrasti fra sezioni semplici e decide le questioni di giurisdizione con speciale efficacia vincolante."
+  },
+  {
+    "concetto": "giudicato-implicito-sulla-giurisdizione",
+    "definizione": "Stabilità della soluzione positiva sul potere di decidere il merito, desunta dalla decisione sulla pretesa e rimasta senza specifica censura."
+  },
+  {
+    "concetto": "competenza-per-materia",
+    "definizione": "Criterio verticale che assegna la controversia a un tipo di giudice per la natura del rapporto o della tutela richiesta, a prescindere dall’importo."
+  },
+  {
+    "concetto": "competenza-per-valore",
+    "definizione": "Criterio verticale che, in assenza di una riserva per materia, distribuisce le controversie secondo il peso economico della domanda."
+  },
+  {
+    "concetto": "determinazione-del-valore-della-causa",
+    "definizione": "Operazione con cui si traduce la pretesa in una misura economica processuale, applicando le regole del codice su somme, beni e accessori."
+  },
+  {
+    "concetto": "cumulo-di-domande",
+    "definizione": "Proposizione nello stesso processo di più richieste, i cui importi si sommano di regola quando sono rivolte contro la stessa persona."
+  },
+  {
+    "concetto": "valore-delle-cause-su-beni-immobili",
+    "definizione": "Misura economica processuale che per i diritti reali su terreni e fabbricati si ottiene di regola applicando un moltiplicatore al dato catastale."
+  },
+  {
+    "concetto": "foro-facoltativo",
+    "definizione": "Sede che nelle controversie su obbligazioni si aggiunge a quella generale del convenuto in base al luogo di nascita o di adempimento del debito."
+  },
+  {
+    "concetto": "foro-esclusivo",
+    "definizione": "Criterio speciale che sostituisce la sede ordinaria del convenuto, anche quando la legge consente alle parti di concordare una sede diversa."
+  },
+  {
+    "concetto": "deroga-convenzionale-della-competenza",
+    "definizione": "Patto scritto relativo a uno o più affari determinati con cui le parti scelgono una diversa sede giudiziaria nelle ipotesi consentite."
+  },
+  {
+    "concetto": "eccezione-di-incompetenza",
+    "definizione": "Difesa di rito con cui il convenuto contesta tempestivamente la scelta dell’ufficio per materia, valore o territorio."
+  },
+  {
+    "concetto": "rilievo-d-ufficio-dell-incompetenza",
+    "definizione": "Potere del giudice di segnalare autonomamente l’errore nella scelta dell’ufficio per materia, valore o territorio inderogabile entro la scadenza prevista."
+  },
+  {
+    "concetto": "regolamento-di-competenza",
+    "definizione": "Rimedio che porta davanti alla Cassazione la questione di quale ufficio dello stesso ordine debba trattare la causa."
+  },
+  {
+    "concetto": "regolamento-necessario-di-competenza",
+    "definizione": "Rimedio esclusivo davanti alla Cassazione contro l’ordinanza del tribunale che decide soltanto la competenza o che dispone la sospensione per pregiudizialità."
+  },
+  {
+    "concetto": "regolamento-facoltativo-di-competenza",
+    "definizione": "Rimedio per contestare il capo sulla competenza quando la pronuncia decide anche il merito, alternativo alla censura congiunta con i mezzi ordinari."
+  },
+  {
+    "concetto": "riassunzione-della-causa",
+    "definizione": "Atto con cui una parte fa continuare il processo davanti all’ufficio indicato come competente, evitando l’estinzione per inattività."
+  },
+  {
+    "concetto": "regolamento-di-competenza-d-ufficio",
+    "definizione": "Richiesta che il secondo giudice rivolge autonomamente alla Cassazione per risolvere un conflitto negativo relativo alla materia o al territorio inderogabile."
+  },
+  {
+    "concetto": "composizione-del-tribunale",
+    "definizione": "Distribuzione interna della funzione decisoria fra magistrato singolo e collegio nell’ufficio ordinario di primo grado."
+  },
+  {
+    "concetto": "principio-di-immutabilita-del-giudice",
+    "definizione": "Regola che riserva la deliberazione della sentenza collegiale ai magistrati che hanno assistito alla discussione."
+  },
+  {
+    "concetto": "astensione-del-giudice",
+    "definizione": "Iniziativa con cui il magistrato evita di trattare una causa per incompatibilità prevista dalla legge o, previa autorizzazione, per gravi ragioni di convenienza."
+  },
+  {
+    "concetto": "ricusazione-del-giudice",
+    "definizione": "Rimedio con cui una parte chiede la sostituzione del magistrato che aveva l’obbligo di astenersi."
+  },
+  {
+    "concetto": "pubblico-ministero",
+    "definizione": "Organo della magistratura che nel processo civile può promuovere le cause previste dalla legge o parteciparvi per la tutela dell’interesse pubblico."
+  },
+  {
+    "concetto": "intervento-del-pubblico-ministero",
+    "definizione": "Partecipazione del magistrato requirente a una causa civile già iniziata da altri, necessaria in materie determinate e facoltativa per un interesse pubblico."
+  },
+  {
+    "concetto": "giudicato-formale",
+    "definizione": "Stabilità della pronuncia per esaurimento o scadenza dei mezzi ordinari di impugnazione elencati nell’art. 324 c.p.c."
+  },
+  {
+    "concetto": "giudicato-sostanziale",
+    "definizione": "Autorità vincolante dell’accertamento di merito che l’art. 2909 c.c. riconosce tra le parti, gli eredi e gli aventi causa."
+  },
+  {
+    "concetto": "pregiudizialita-dipendenza",
+    "definizione": "Nesso fra due situazioni giuridiche autonome in cui l’esistenza della prima è un elemento necessario per riconoscere la seconda."
+  },
+  {
+    "concetto": "limiti-soggettivi-del-giudicato",
+    "definizione": "Criteri che permettono di individuare chi è vincolato dall’accertamento contenuto in una pronuncia ormai stabile fra le parti."
+  },
+  {
+    "concetto": "efficacia-riflessa-del-giudicato",
+    "definizione": "Incidenza giuridica di una decisione sul rapporto principale nei confronti di una posizione diversa che da quel rapporto dipende."
+  },
+  {
+    "concetto": "avente-causa-dopo-la-litispendenza",
+    "definizione": "Soggetto che riceve da una parte, durante il giudizio già pendente, il diritto controverso a titolo particolare."
+  },
+  {
+    "concetto": "tutela-del-terzo-pregiudicato",
+    "definizione": "Rimedi a disposizione di chi, estraneo alla lite o all’atto dispositivo, vede compromesso un proprio diritto per effetto della condotta altrui."
+  },
+  {
+    "concetto": "limiti-temporali-del-giudicato",
+    "definizione": "Confini cronologici della stabilità dell’accertamento che permettono di distinguere gli eventi già coperti dalla decisione da quelli che possono incidere sul rapporto in seguito."
+  },
+  {
+    "concetto": "preclusione-del-dedotto-e-del-deducibile",
+    "definizione": "Regola che impedisce di rimettere in discussione lo stesso accertamento facendo valere ragioni già utilizzate o utilizzabili nella causa precedente."
+  },
+  {
+    "concetto": "fatti-sopravvenuti-al-giudicato",
+    "definizione": "Vicende che producono un effetto nuovo oltre l’ultimo momento utile per introdurlo nella lite anteriore, anche se una parte dei presupposti era già presente."
+  },
+  {
+    "concetto": "contrasto-di-giudicati",
+    "definizione": "Incompatibilità tra due accertamenti ormai stabili, pratica quando le decisioni riferite allo stesso diritto e al medesimo periodo si escludono a vicenda."
+  },
+  {
+    "concetto": "litispendenza",
+    "definizione": "Pendenza della stessa causa davanti a diversi uffici, che impone al giudice adito per secondo di disporre la cancellazione dal ruolo."
+  },
+  {
+    "concetto": "continenza",
+    "definizione": "Rapporto fra due cause in cui una comprende il contenuto dell’altra e aggiunge una richiesta ulteriore, con verifica della competenza del primo giudice."
+  },
+  {
+    "concetto": "connessione-qualificata",
+    "definizione": "Legame fra cause nei casi di accessorietà, garanzia, accertamento incidentale, compensazione e riconvenzione che può consentire il coordinamento di riti differenti."
+  },
+  {
+    "concetto": "simultaneus-processus",
+    "definizione": "Svolgimento di più controversie nello stesso processo, possibile fin dall’inizio o dopo la concentrazione di cause proposte separatamente."
+  },
+  {
+    "concetto": "riunione-dei-procedimenti",
+    "definizione": "Coordinamento di fascicoli prima separati nello stesso ufficio, obbligatorio per l’identica causa e discrezionale per cause soltanto connesse."
+  },
+  {
+    "concetto": "capacita-processuale",
+    "definizione": "Attitudine a compiere validamente gli atti di un giudizio in relazione al libero esercizio dei diritti controversi."
+  },
+  {
+    "concetto": "rappresentanza-processuale",
+    "definizione": "Potere di compiere atti del giudizio in nome e per conto della parte, attribuito dalla legge, dallo statuto o da una procura."
+  },
+  {
+    "concetto": "difetto-di-rappresentanza-processuale",
+    "definizione": "Vizio relativo al potere di agire in nome altrui che il giudice può far correggere assegnando un termine perentorio alla parte."
+  },
+  {
+    "concetto": "curatore-speciale-processuale",
+    "definizione": "Soggetto nominato dal giudice per assicurare la rappresentanza o l’assistenza della parte in un conflitto di interessi o in una situazione urgente di vacanza."
+  },
+  {
+    "concetto": "legittimazione-ad-agire",
+    "definizione": "Corrispondenza tra i soggetti della causa e quelli del rapporto così come viene affermato nella domanda, salvi i casi di sostituzione previsti dalla legge."
+  },
+  {
+    "concetto": "legittimazione-straordinaria",
+    "definizione": "Potere attribuito da una norma espressa di agire in nome proprio per far valere una situazione giuridica che appartiene a un altro soggetto."
+  },
+  {
+    "concetto": "interesse-ad-agire",
+    "definizione": "Bisogno di ottenere dal giudice un risultato concreto e attuale che renda utile la tutela richiesta."
+  },
+  {
+    "concetto": "procura-alle-liti",
+    "definizione": "Atto generale o speciale con cui si attribuisce al difensore il potere di compiere le attività processuali in nome della parte."
+  },
+  {
+    "concetto": "difesa-personale-della-parte",
+    "definizione": "Facoltà di stare in giudizio senza il ministero di un altro avvocato, nei casi di legge o previa autorizzazione quando consentita."
+  },
+  {
+    "concetto": "onere-di-allegazione",
+    "definizione": "Esigenza di introdurre nella causa le circostanze storiche poste a fondamento della pretesa o di una difesa, distinta dalla necessità di dimostrarle."
+  },
+  {
+    "concetto": "iura-novit-curia",
+    "definizione": "Massima latina che affida al giudice il compito di individuare e interpretare le norme applicabili, indipendentemente dalle citazioni delle parti."
+  },
+  {
+    "concetto": "giudizio-di-equita",
+    "definizione": "Decisione fondata su un criterio di giustizia del caso concreto autorizzato dalla legge o concordemente richiesto per diritti disponibili."
+  },
+  {
+    "concetto": "notificazione-a-mezzo-pec",
+    "definizione": "Invio di un atto al domicilio digitale che si documenta con ricevute di accettazione e di avvenuta consegna."
+  },
+  {
+    "concetto": "scissione-degli-effetti-della-notificazione",
+    "definizione": "Principio che distingue il momento di perfezionamento della notifica per chi trasmette l’atto e per il destinatario che deve potersi difendere."
+  },
+  {
+    "concetto": "sanatoria-della-notificazione",
+    "definizione": "Recupero degli effetti della consegna viziata di un atto grazie al raggiungimento dello scopo o alla ripetizione rituale entro il termine assegnato."
+  },
+  {
+    "concetto": "mere-difese",
+    "definizione": "Contestazioni del convenuto che negano il fatto costitutivo o l’effetto giuridico sostenuto dall’attore senza introdurre un distinto fatto impeditivo, modificativo o estintivo."
+  },
+  {
+    "concetto": "eccezione-in-senso-stretto",
+    "definizione": "Difesa il cui effetto favorevole può essere utilizzato dal giudice soltanto su iniziativa della parte, come avviene per la prescrizione."
+  },
+  {
+    "concetto": "eccezione-in-senso-lato",
+    "definizione": "Difesa il cui effetto può essere riconosciuto dal giudice anche di propria iniziativa se la circostanza che lo produce emerge regolarmente dagli atti."
+  },
+  {
+    "concetto": "accertamento-incidentale",
+    "definizione": "Estensione della decisione vincolante a un rapporto autonomo che costituisce una premessa per decidere la domanda originaria, per legge o su richiesta esplicita."
+  },
+  {
+    "concetto": "deroga-alla-competenza-per-connessione",
+    "definizione": "Modifica delle regole ordinarie di distribuzione fra uffici per consentire che più controversie legate tra loro vengano decise insieme nei casi previsti."
+  },
+  {
+    "concetto": "eccezione-di-compensazione",
+    "definizione": "Difesa con cui il convenuto oppone un proprio controcredito per neutralizzare in tutto o in parte la pretesa avversaria senza pretendere un pagamento ulteriore."
+  },
+  {
+    "concetto": "compensazione",
+    "definizione": "Modo di estinzione di debiti reciproci fino all’importo corrispondente, che può operare per legge quando entrambi sono omogenei, liquidi ed esigibili."
+  },
+  {
+    "concetto": "condanna-con-riserva-delle-eccezioni",
+    "definizione": "Tecnica che consente di accogliere intanto la domanda principale lasciando a una decisione successiva la difesa fondata sul controcredito contestato."
+  },
+  {
+    "concetto": "domanda-riconvenzionale",
+    "definizione": "Pretesa autonoma formulata nel processo dal convenuto per ottenere un provvedimento a suo favore contro l’attore o un altro convenuto."
+  },
+  {
+    "concetto": "reconventio-reconventionis",
+    "definizione": "Nuova domanda che chi ha promosso il giudizio propone in risposta a una pretesa autonoma avanzata dal convenuto nella comparsa."
+  },
+  {
+    "concetto": "litisconsorzio-necessario",
+    "definizione": "Pluralità di parti indispensabile affinché il giudice possa pronunciare una decisione unitaria nei confronti di tutti i soggetti coinvolti."
+  },
+  {
+    "concetto": "integrita-del-contraddittorio",
+    "definizione": "Condizione del processo che richiede il coinvolgimento di tutte le persone senza le quali la decisione non potrebbe essere utilmente resa."
+  },
+  {
+    "concetto": "litisconsorzio-facoltativo",
+    "definizione": "Trattazione comune di cause con parti differenti consentita dal collegamento fra le domande o dall’identità di questioni, senza necessità di una decisione unitaria."
+  },
+  {
+    "concetto": "separazione-delle-cause",
+    "definizione": "Scioglimento del cumulo disposto in istruzione o in decisione quando tutte le parti lo chiedono o la prosecuzione comune ritarda o appesantisce il processo."
+  },
+  {
+    "concetto": "intervento-volontario",
+    "definizione": "Ingresso spontaneo di una persona nella lite altrui per esercitare un proprio diritto o sostenere una parte in presenza di un interesse giuridico."
+  },
+  {
+    "concetto": "intervento-principale",
+    "definizione": "Ingresso spontaneo con una pretesa propria incompatibile con quelle di tutti i soggetti che già si contendono il bene."
+  },
+  {
+    "concetto": "intervento-litisconsortile",
+    "definizione": "Ingresso di un terzo che fa valere un diritto autonomo contro alcune delle parti, affiancandosi ad altre nella richiesta di tutela."
+  },
+  {
+    "concetto": "intervento-adesivo-dipendente",
+    "definizione": "Ingresso di un terzo portatore di un proprio interesse giuridico che sostiene una parte senza proporre una domanda autonoma."
+  },
+  {
+    "concetto": "preclusioni-dell-interveniente",
+    "definizione": "Limiti agli atti che il terzo può compiere entrando nella causa quando determinati poteri processuali sono già scaduti per tutti."
+  },
+  {
+    "concetto": "chiamata-in-causa-su-istanza-di-parte",
+    "definizione": "Ingresso di un terzo richiesto dall’attore o dal convenuto per comunanza della controversia o per ottenere protezione dalle conseguenze della soccombenza."
+  },
+  {
+    "concetto": "chiamata-del-vero-obbligato",
+    "definizione": "Coinvolgimento del terzo che il convenuto indica come effettivo responsabile dello stesso fatto per cui l’attore chiede tutela."
+  },
+  {
+    "concetto": "chiamata-in-garanzia",
+    "definizione": "Iniziativa con cui un litigante coinvolge il soggetto tenuto a proteggerlo dagli effetti economici o giuridici della possibile soccombenza."
+  },
+  {
+    "concetto": "fideiussione",
+    "definizione": "Garanzia personale con cui un soggetto si obbliga verso il creditore per l’adempimento di un debito altrui."
+  },
+  {
+    "concetto": "intervento-per-ordine-del-giudice",
+    "definizione": "Ingresso di una persona estranea disposto dal magistrato che ritiene opportuno estendere il processo a chi condivide la questione controversa."
+  },
+  {
+    "concetto": "poteri-processuali-del-chiamato",
+    "definizione": "Facoltà difensive di chi è citato da un litigante o per ordine del giudice, da esercitare con riferimento alla nuova udienza che lo riguarda."
+  },
+  {
+    "concetto": "estromissione-del-garantito",
+    "definizione": "Uscita dalla causa di chi è protetto da una garanzia, su sua richiesta e senza opposizione delle altre parti, quando il garante assume la lite al suo posto."
+  },
+  {
+    "concetto": "estromissione-dell-obbligato",
+    "definizione": "Possibile uscita di chi è pronto a eseguire una prestazione contesa da più persone, una volta depositata la cosa o la somma dovuta."
+  },
+  {
+    "concetto": "successione-universale-nel-processo",
+    "definizione": "Prosecuzione del giudizio da parte o nei confronti di chi eredita la posizione della persona deceduta, con le preclusioni già maturate."
+  },
+  {
+    "concetto": "estinzione-della-societa-in-pendenza-di-lite",
+    "definizione": "Vicenda che richiede di individuare chi continui il giudizio quando un’impresa collettiva parte in causa viene meno per fusione o dopo la liquidazione."
+  },
+  {
+    "concetto": "successione-nel-diritto-controverso",
+    "definizione": "Trasferimento a titolo particolare della posizione dedotta nel giudizio già pendente, con possibile distinzione tra titolare del diritto e parte che prosegue la causa."
+  },
+  {
+    "concetto": "impugnazione-del-successore",
+    "definizione": "Facoltà di chi acquista il diritto litigioso di contestare con i rimedi delle parti la sentenza resa nei confronti del dante causa, anche senza essere intervenuto."
+  },
+  {
+    "concetto": "trascrizione-domande-giudiziali",
+    "definizione": "Pubblicità nei registri immobiliari della richiesta rivolta al giudice, diretta a proteggere il risultato utile della causa nei confronti di determinati acquisti successivi."
+  },
+  {
+    "concetto": "trascrizione",
+    "definizione": "Forma di pubblicità nei registri immobiliari che risolve, fra l’altro, il conflitto tra acquirenti di diritti incompatibili dal medesimo autore."
+  },
+  {
+    "concetto": "acquisto-a-titolo-originario",
+    "definizione": "Modo di acquistare in cui il nuovo diritto deriva dai presupposti autonomi previsti dalla legge, senza dipendere dalla titolarità del dante causa."
+  },
+  {
+    "concetto": "effetto-prenotativo-della-trascrizione",
+    "definizione": "Meccanismo per cui la pubblicità della domanda riserva alla futura formalità favorevole una priorità anteriore rispetto ai titoli resi pubblici nel frattempo."
+  },
+  {
+    "concetto": "nullita-degli-atti-processuali",
+    "definizione": "Invalidità che può colpire un’attività del processo per la mancanza di requisiti indispensabili, soggetta di regola a rilievo tempestivo della parte protetta."
+  },
+  {
+    "concetto": "raggiungimento-dello-scopo",
+    "definizione": "Realizzazione concreta della funzione protetta da un requisito formale mancante, che impedisce di pronunciare la nullità nonostante il difetto."
+  },
+  {
+    "concetto": "estensione-della-nullita",
+    "definizione": "Propagazione del vizio ai soli atti successivi o alle parti dello stesso atto che dipendono dalla componente invalida."
+  },
+  {
+    "concetto": "conversione-delle-nullita-in-motivi-di-impugnazione",
+    "definizione": "Regola per cui i vizi della sentenza appellabile o ricorribile per cassazione vanno denunciati utilizzando il rimedio previsto e rispettandone le condizioni."
+  },
+  {
+    "concetto": "spese-processuali",
+    "definizione": "Costi per lo svolgimento del giudizio, sostenuti durante la lite e ripartiti dal giudice al momento della decisione."
+  },
+  {
+    "concetto": "principio-della-soccombenza",
+    "definizione": "Criterio per cui la parte perdente è tenuta normalmente a rimborsare alla parte vittoriosa i costi della lite liquidati dal giudice."
+  },
+  {
+    "concetto": "compensazione-delle-spese",
+    "definizione": "Riparto che lascia definitivamente a ciascun litigante il costo della propria difesa per intero o per la quota stabilita dal giudice."
+  },
+  {
+    "concetto": "responsabilita-aggravata",
+    "definizione": "Regime che aggiunge al rimborso delle spese risarcimenti o somme pecuniarie per condotte abusive oppure imprudenti nelle ipotesi previste dalla legge."
+  },
+  {
+    "concetto": "atto-di-citazione",
+    "definizione": "Atto introduttivo del rito ordinario con cui l’attore propone la domanda e invita il convenuto a difendersi davanti al giudice a una data determinata."
+  },
+  {
+    "concetto": "ricorso-introduttivo",
+    "definizione": "Atto che di norma avvia il procedimento mediante deposito, seguito dalla fissazione giudiziale dell’udienza e dalla notificazione al destinatario."
+  },
+  {
+    "concetto": "termini-a-comparire",
+    "definizione": "Intervalli minimi liberi fra la notificazione della citazione e l’udienza, diversi per la consegna in Italia e all’estero."
+  },
+  {
+    "concetto": "costituzione-delle-parti",
+    "definizione": "Attività con cui chi è già coinvolto nella causa entra attivamente nel giudizio depositando gli atti richiesti per la propria posizione."
+  },
+  {
+    "concetto": "comparsa-di-risposta",
+    "definizione": "Primo atto difensivo del convenuto nel rito ordinario che contiene le contestazioni dei fatti e le eventuali domande a suo favore."
+  },
+  {
+    "concetto": "processo-civile-telematico",
+    "definizione": "Sistema di deposito, consultazione, comunicazione e gestione digitale degli atti e delle attività della giustizia civile."
+  },
+  {
+    "concetto": "decreto-per-le-verifiche-preliminari",
+    "definizione": "Provvedimento del giudice istruttore che, dopo il controllo del contraddittorio, regola gli interventi correttivi e l’eventuale passaggio al rito semplificato."
+  },
+  {
+    "concetto": "nullita-della-citazione",
+    "definizione": "Vizio dell’atto introduttivo ordinario che può incidere sulla corretta chiamata in giudizio oppure sull’identificazione della pretesa."
+  },
+  {
+    "concetto": "memorie-integrative",
+    "definizione": "Tre scritti del rito ordinario di cognizione che consentono alle parti di completare la trattazione almeno quaranta, venti e dieci giorni prima della comparizione."
+  },
+  {
+    "concetto": "udienza-di-comparizione",
+    "definizione": "Incontro iniziale di trattazione del rito ordinario in cui le parti devono presentarsi personalmente e il giudice le interroga liberamente e tenta di conciliarle."
+  },
+  {
+    "concetto": "mutatio-ed-emendatio-libelli",
+    "definizione": "Coppia di espressioni latine usata per distinguere il mutamento inammissibile della domanda civile dalla sua modificazione consentita nella stessa vicenda sostanziale."
+  },
+  {
+    "concetto": "trattazione-scritta",
+    "definizione": "Sostituzione dell’incontro processuale con il deposito di note contenenti soltanto istanze e conclusioni, esclusa se è prescritta la partecipazione personale delle parti."
+  },
+  {
+    "concetto": "costituzione-del-terzo-chiamato",
+    "definizione": "Ingresso con comparsa di risposta del soggetto citato in una causa già in corso, con termine ordinario di settanta giorni a ritroso dall’udienza indicata per lui."
+  },
+  {
+    "concetto": "termini-dell-intervento-volontario",
+    "definizione": "Limiti temporali per l’ingresso spontaneo di un terzo nel rito ordinario, collegati alla fissazione dell’udienza di rimessione in decisione e alle facoltà istruttorie ancora aperte."
+  },
+  {
+    "concetto": "ordinanze-del-giudice-istruttore",
+    "definizione": "Provvedimenti con cui il magistrato incaricato della trattazione civile risolve di regola le questioni istruttorie, senza pregiudicare la decisione della causa."
+  },
+  {
+    "concetto": "onere-della-prova",
+    "definizione": "Regola di giudizio che distribuisce fra chi fa valere un diritto e chi invoca fatti impeditivi, modificativi o estintivi il rischio dell’incertezza finale sui rispettivi fatti."
+  },
+  {
+    "concetto": "prova-legale",
+    "definizione": "Meccanismo che vincola il giudice civile ad attribuire a un elemento istruttorio l’efficacia determinata dalla legge entro uno specifico ambito."
+  },
+  {
+    "concetto": "argomenti-di-prova",
+    "definizione": "Elementi di valutazione che il giudice civile può desumere dalle risposte all’interrogatorio libero e dal comportamento processuale dei litiganti, compreso il rifiuto ingiustificato di un’ispezione."
+  },
+  {
+    "concetto": "consulenza-tecnica-d-ufficio",
+    "definizione": "Ausilio specialistico disposto dal giudice civile per valutare dati già raccolti o accertare circostanze conoscibili mediante operazioni tecniche, entro i limiti dei quesiti e del contraddittorio."
+  },
+  {
+    "concetto": "interrogatorio-libero",
+    "definizione": "Colloquio che il giudice civile può disporre anche d’ufficio in qualsiasi stato e grado, per chiarire i fatti della causa e trarre argomenti dalle risposte delle parti."
+  },
+  {
+    "concetto": "interrogatorio-formale",
+    "definizione": "Mezzo istruttorio chiesto da una parte nel processo civile per provocare la confessione dell’altra attraverso domande su fatti distinti e specifici."
+  },
+  {
+    "concetto": "confessione",
+    "definizione": "Dichiarazione con cui una parte riconosce la verità di fatti che le sono sfavorevoli e favoriscono l’avversario, revocabile per errore di fatto o violenza."
+  },
+  {
+    "concetto": "confessione-stragiudiziale",
+    "definizione": "Riconoscimento sfavorevole reso fuori del processo civile, la cui efficacia dipende anche dal destinatario e che è liberamente valutabile se inserito in un testamento."
+  },
+  {
+    "concetto": "querela-di-falso",
+    "definizione": "Domanda civile proposta in via principale o incidentale per contestare la genuinità di un documento o la verità di un’attestazione coperta da pubblica fede."
+  },
+  {
+    "concetto": "disconoscimento-della-scrittura-privata",
+    "definizione": "Negazione formale della propria grafia o firma su uno scritto privato prodotto dalla controparte, da compiere alla prima occasione processuale utile."
+  },
+  {
+    "concetto": "verificazione-della-scrittura-privata",
+    "definizione": "Procedimento con cui chi intende utilizzare uno scritto disconosciuto ne fa accertare la provenienza, anche mediante la comparazione con esemplari di grafia certa."
+  },
+  {
+    "concetto": "giuramento",
+    "definizione": "Dichiarazione solenne con cui il litigante civile conferma fatti a sé favorevoli nei casi e con gli effetti vincolanti previsti dalla legge, su iniziativa altrui o del giudice."
+  },
+  {
+    "concetto": "giuramento-decisorio",
+    "definizione": "Mezzo di prova che un litigante civile deferisce all’altro per far dipendere dalla sua dichiarazione solenne la soluzione totale o parziale della controversia."
+  },
+  {
+    "concetto": "giuramento-suppletorio",
+    "definizione": "Dichiarazione solenne che il giudice civile deferisce d’ufficio per completare la prova di una domanda o di un’eccezione già sostenuta da elementi insufficienti."
+  },
+  {
+    "concetto": "limiti-della-prova-testimoniale",
+    "definizione": "Restrizioni all’uso della deposizione di terzi per dimostrare contratti, patti aggiunti o contrari a un documento, pagamenti e remissioni di debito."
+  },
+  {
+    "concetto": "incapacita-a-testimoniare",
+    "definizione": "Impedimento alla deposizione civile che deriva dall’interesse giuridico qualificato del terzo, tale da legittimarne la partecipazione alla causa come parte."
+  },
+  {
+    "concetto": "testimonianza-scritta",
+    "definizione": "Modalità di assunzione della deposizione civile che, su accordo delle parti e per scelta del giudice, impiega di regola un modello con quesiti separati e risposte sottoscritte."
+  },
+  {
+    "concetto": "presunzione-semplice",
+    "definizione": "Inferenza rimessa al giudice civile che risale da circostanze accertate a un fatto ignoto attraverso indizi gravi, precisi e, se più d’uno, concordanti."
+  },
+  {
+    "concetto": "rimessione-della-causa-in-decisione",
+    "definizione": "Passaggio dal lavoro preparatorio e istruttorio alla fase in cui l’organo giudicante è investito dell’intera causa civile, anche se lo induce a decidere una questione preliminare."
+  },
+  {
+    "concetto": "precisazione-delle-conclusioni",
+    "definizione": "Attività con cui le parti del rito ordinario fissano le richieste da sottoporre alla decisione entro i limiti delle domande formulate negli atti introduttivi e nelle memorie integrative."
+  },
+  {
+    "concetto": "decisione-a-seguito-di-trattazione-orale",
+    "definizione": "Modello decisorio del processo civile in cui alla discussione può seguire la lettura immediata del dispositivo e della motivazione concisa, altrimenti il deposito avviene nei termini previsti per l’organo giudicante."
+  },
+  {
+    "concetto": "provvedimenti-del-collegio",
+    "definizione": "Categoria che comprende le sentenze e le ordinanze con le quali l’organo pluripersonale civile definisce la causa, risolve singole questioni oppure ne dispone l’ulteriore istruzione."
+  },
+  {
+    "concetto": "sentenza-non-definitiva",
+    "definizione": "Pronuncia che risolve una questione o parte della controversia senza esaurire il giudizio civile, nel quale restano attività da compiere secondo una distinta ordinanza."
+  },
+  {
+    "concetto": "inibitoria",
+    "definizione": "Provvedimento che su richiesta della parte incide provvisoriamente sull’attuazione coattiva della sentenza civile impugnata, secondo presupposti e competenze diversi per appello e ricorso per cassazione."
+  },
+  {
+    "concetto": "provvisoria-esecutivita-della-sentenza",
+    "definizione": "Carattere della sentenza civile di primo grado che consente di attuare coattivamente la condanna tra le parti già prima del passaggio in giudicato."
+  },
+  {
+    "concetto": "ordinanza-per-il-pagamento-di-somme-non-contestate",
+    "definizione": "Provvedimento civile esecutivo e revocabile che anticipa su istanza di parte il versamento della somma non contestata dal litigante costituito e sopravvive all’estinzione del processo."
+  },
+  {
+    "concetto": "ordinanza-di-ingiunzione",
+    "definizione": "Provvedimento monitorio chiesto nel processo civile già pendente per ottenere pagamento o consegna dietro prova scritta, con regole particolari per la controparte contumace."
+  },
+  {
+    "concetto": "ordinanza-successiva-alla-chiusura-dell-istruzione",
+    "definizione": "Provvedimento civile per pagamento, consegna o rilascio, fondato sulla prova già raggiunta a istruzione esaurita, che può acquistare l’efficacia di una sentenza impugnabile."
+  },
+  {
+    "concetto": "ordinanza-di-accoglimento-della-domanda",
+    "definizione": "Provvedimento sommario del tribunale che presuppone la prova dei fatti costitutivi e la manifesta infondatezza delle difese avversarie e che, stabilizzato, permette di iscrivere ipoteca giudiziale senza acquistare autorità di giudicato."
+  },
+  {
+    "concetto": "ordinanza-di-rigetto-della-domanda",
+    "definizione": "Provvedimento sommario del tribunale, reclamabile e privo di giudicato, per manifesta infondatezza della pretesa o persistenti vizi dell’oggetto o dell’esposizione dei fatti all’esito della prima udienza."
+  },
+  {
+    "concetto": "procedimento-semplificato-di-cognizione",
+    "definizione": "Rito civile a cognizione piena introdotto con ricorso, destinato anche alle controversie collegiali di pronta soluzione e concluso da sentenza soggetta alle impugnazioni ordinarie."
+  },
+  {
+    "concetto": "mutamento-del-rito",
+    "definizione": "Passaggio disposto dal giudice fra diverse forme di trattazione della stessa causa civile, ad esempio dopo aver riscontrato in udienza la complessità delle prove necessarie."
+  },
+  {
+    "concetto": "contumacia",
+    "definizione": "Situazione della parte che non si costituisce nel giudizio civile instaurato nei suoi confronti o su sua iniziativa, distinta dall’assenza a una singola udienza."
+  },
+  {
+    "concetto": "rimessione-in-termini",
+    "definizione": "Rimedio che nel processo civile consente di recuperare un’attività ormai preclusa dimostrando che la decadenza dipende da una causa non imputabile alla parte."
+  },
+  {
+    "concetto": "costituzione-tardiva",
+    "definizione": "Ingresso della parte nel processo civile oltre il termine assegnatole, con salvezza delle preclusioni già maturate e con alcune particolari facoltà difensive per il contumace."
+  },
+  {
+    "concetto": "sospensione-necessaria",
+    "definizione": "Arresto imposto al giudice civile quando un’altra controversia ancora da definire ha per oggetto il rapporto giuridico da cui dipende la decisione della sua causa."
+  },
+  {
+    "concetto": "sospensione-concordata",
+    "definizione": "Pausa del giudizio civile che il giudice istruttore può accordare per giustificati motivi una sola volta su istanza unanime dei litiganti."
+  },
+  {
+    "concetto": "sospensione-impropria",
+    "definizione": "Categoria dottrinale che descrive l’arresto del giudizio civile mentre un altro organo ne risolve una questione interna, senza decidere una distinta controversia sul rapporto pregiudiziale."
+  },
+  {
+    "concetto": "pregiudizialita-penale",
+    "definizione": "Problema del rapporto fra la decisione di una causa civile e l’accertamento del reato da cui deriva la pretesa, con ipotesi tassative di sospensione del giudizio di danno."
+  },
+  {
+    "concetto": "riassunzione-del-processo-sospeso",
+    "definizione": "Iniziativa con cui un litigante chiede di far ripartire il giudizio rimasto fermo in attesa della definizione di una causa pregiudiziale, quando mancava la data per proseguire."
+  },
+  {
+    "concetto": "interruzione-del-processo",
+    "definizione": "Arresto del giudizio civile predisposto a tutela del contraddittorio quando un evento personale compromette l’effettiva partecipazione di una parte o la continuità della sua difesa."
+  },
+  {
+    "concetto": "eventi-interruttivi",
+    "definizione": "Fatti che incidono sulla possibilità di partecipare al giudizio civile e ne determinano l’arresto secondo regole diverse per la parte, il rappresentante e il difensore."
+  },
+  {
+    "concetto": "interruzione-per-eventi-del-difensore",
+    "definizione": "Arresto automatico del giudizio civile per morte, radiazione o sospensione dell’unico procuratore costituito, distinto dalle vicende volontarie della procura."
+  },
+  {
+    "concetto": "riassunzione-del-processo-interrotto",
+    "definizione": "Iniziativa della parte estranea all’evento che ha fermato la causa civile, diretta a farla continuare nei confronti di chi dovrebbe costituirsi per proseguirla."
+  },
+  {
+    "concetto": "estinzione-del-processo",
+    "definizione": "Conclusione anomala del giudizio civile per inattività o per rinuncia agli atti che lascia di regola proponibile una nuova domanda sul medesimo diritto."
+  },
+  {
+    "concetto": "rinuncia-agli-atti-del-giudizio",
+    "definizione": "Atto con cui la parte abbandona la causa civile pendente, efficace con l’accettazione incondizionata delle parti costituite che possano avere interesse alla prosecuzione."
+  },
+  {
+    "concetto": "estinzione-per-inattivita",
+    "definizione": "Chiusura della causa civile provocata dall’omesso compimento di un atto necessario per proseguirla, talora dopo un periodo nel quale le parti potevano ancora riattivare il giudizio."
+  },
+  {
+    "concetto": "estinzione-per-mancata-comparizione",
+    "definizione": "Chiusura del processo civile conseguente alla ripetuta assenza dei litiganti anche alla nuova udienza fissata dal giudice dopo una prima mancata presenza."
+  },
+  {
+    "concetto": "effetti-dell-estinzione",
+    "definizione": "Conseguenze della chiusura anticipata di una causa civile sugli atti già compiuti, sulle sentenze di merito e sulla decorrenza della prescrizione."
+  },
+  {
+    "concetto": "procedimento-davanti-al-giudice-di-pace",
+    "definizione": "Rito civile che consente di formulare oralmente la domanda davanti al magistrato onorario, con verbalizzazione, notifica della domanda insieme al decreto e tentativo di conciliazione alla prima udienza."
+  },
+  {
+    "concetto": "conciliazione-in-sede-non-contenziosa",
+    "definizione": "Tentativo promosso anche a voce davanti al giudice di pace territorialmente competente senza iniziare una causa, con efficacia del verbale variabile secondo la competenza sul merito."
+  },
+  {
+    "concetto": "equita-del-giudice-di-pace",
+    "definizione": "Criterio di decisione delle controversie civili di valore minimo imposto dalla legge al magistrato onorario, con eccezioni per i contratti conclusi mediante moduli o formulari."
+  },
+  {
+    "concetto": "impugnazioni-ordinarie-e-straordinarie",
+    "definizione": "Distinzione delle vie di contestazione di una sentenza civile in base alla possibilità di usarle prima del giudicato formale oppure anche dopo la sua formazione."
+  },
+  {
+    "concetto": "termine-breve-di-impugnazione",
+    "definizione": "Periodo perentorio che per l’appello civile e per il ricorso per cassazione decorre di regola dal perfezionamento della notifica della sentenza per chi la riceve, con effetto anche per il mittente."
+  },
+  {
+    "concetto": "termine-lungo-di-impugnazione",
+    "definizione": "Scadenza ordinaria di sei mesi dalla pubblicazione della sentenza civile che preclude appello, ricorso per cassazione e revocazione per errore di fatto o contrasto con un precedente giudicato."
+  },
+  {
+    "concetto": "acquiescenza-alla-sentenza",
+    "definizione": "Accettazione espressa o manifestata mediante comportamenti incompatibili con la volontà di contestare una decisione, anche limitata ai capi autonomi rimasti fuori dalla censura."
+  },
+  {
+    "concetto": "inammissibilita-e-improcedibilita-dell-impugnazione",
+    "definizione": "Esiti processuali che possono impedire l’esame dei motivi di un gravame per vizi della sua proposizione o per la mancata esecuzione di adempimenti successivi."
+  },
+  {
+    "concetto": "effetto-espansivo",
+    "definizione": "Propagazione delle conseguenze della riforma o della cassazione ai capi della sentenza e agli atti o provvedimenti successivi che dipendono da quanto viene meno."
+  },
+  {
+    "concetto": "cause-inscindibili",
+    "definizione": "Situazioni in cui la decisione della controversia tra più soggetti deve restare unitaria anche in sede di gravame, con ordine di estendere il contraddittorio a chi sia stato omesso."
+  },
+  {
+    "concetto": "cause-scindibili",
+    "definizione": "Controversie trattate insieme che possono avere esiti separati in sede di gravame e nelle quali la notificazione alle altre parti serve a evitare impugnazioni parallele."
+  },
+  {
+    "concetto": "impugnazione-incidentale",
+    "definizione": "Contestazione della stessa decisione proposta nel processo di gravame già aperto da un’altra parte, con forma e scadenza che variano fra appello e giudizio di legittimità."
+  },
+  {
+    "concetto": "impugnazione-incidentale-tardiva",
+    "definizione": "Gravame che chi subisce un’impugnazione o è chiamato a integrare il contraddittorio può proporre anche dopo la scadenza del proprio termine o l’accettazione della decisione."
+  },
+  {
+    "concetto": "riserva-di-impugnazione",
+    "definizione": "Dichiarazione che permette al soccombente di rinviare la contestazione di certe sentenze emesse mentre la causa prosegue, per unirla al gravame contro una decisione successiva."
+  },
+  {
+    "concetto": "effetto-devolutivo",
+    "definizione": "Trasferimento al giudice di secondo grado dell’esame della lite entro i limiti delle censure e delle questioni che le parti mantengono vive."
+  },
+  {
+    "concetto": "motivazione-dell-appello",
+    "definizione": "Requisito dell’atto introduttivo del secondo grado che impone di individuare, per ciascuna censura, il capo investito e gli specifici errori di fatto o di diritto rilevanti per la decisione."
+  },
+  {
+    "concetto": "riproposizione-delle-domande-e-delle-eccezioni",
+    "definizione": "Onere di mantenere espressamente vive nel secondo grado le richieste e le difese assorbite in primo grado, affinché possano essere esaminate se viene meno la ragione della vittoria."
+  },
+  {
+    "concetto": "nova-in-appello",
+    "definizione": "Limiti all’ingresso in secondo grado di pretese, difese e materiale istruttorio ulteriori, con discipline distinte per ciascuna categoria."
+  },
+  {
+    "concetto": "nuove-prove-in-appello",
+    "definizione": "Mezzi istruttori o documenti che la parte vorrebbe introdurre per la prima volta nel secondo grado civile, di regola ammessi solo se una causa non imputabile ne ha impedito il tempestivo ingresso."
+  },
+  {
+    "concetto": "intervento-in-appello",
+    "definizione": "Ingresso volontario nel giudizio di secondo grado civile riservato ai soggetti che potrebbero contestare la decisione con il rimedio previsto a tutela di chi era estraneo al processo."
+  },
+  {
+    "concetto": "appello-incidentale",
+    "definizione": "Censura che l’appellato rivolge alla stessa sentenza nel giudizio aperto da altri, di regola nella comparsa di risposta tempestivamente depositata."
+  },
+  {
+    "concetto": "inammissibilita-e-manifesta-infondatezza-dell-appello",
+    "definizione": "Difetto dei presupposti per esaminare il gravame o evidente inconsistenza delle censure che orientano il giudice verso la discussione orale e la sentenza con motivazione sintetica."
+  },
+  {
+    "concetto": "rimessione-al-primo-giudice",
+    "definizione": "Ritorno eccezionale della controversia davanti all’ufficio che l’ha già decisa a seguito dell’accertamento in appello di uno dei vizi tassativamente indicati dalla legge."
+  },
+  {
+    "concetto": "motivi-di-ricorso-per-cassazione",
+    "definizione": "Catalogo tassativo dei vizi denunciabili per ottenere il controllo di legittimità sulle sentenze civili pronunciate in appello o in unico grado."
+  },
+  {
+    "concetto": "omesso-esame-di-un-fatto-decisivo",
+    "definizione": "Vizio di legittimità previsto dal quinto numero dell’art. 360 c.p.c. quando il giudice trascura una circostanza discussa dalle parti che avrebbe modificato l’esito della lite."
+  },
+  {
+    "concetto": "principio-di-autosufficienza-del-ricorso",
+    "definizione": "Onere di fornire nell’atto diretto alla Corte di cassazione gli elementi necessari a comprendere ciascuna censura, indicando specificamente gli atti su cui si fonda e illustrandone il contenuto rilevante."
+  },
+  {
+    "concetto": "ricorso-per-saltum",
+    "definizione": "Impugnazione diretta in sede di legittimità di una sentenza appellabile del tribunale in forza dell’accordo delle parti di omettere il secondo grado di merito."
+  },
+  {
+    "concetto": "ricorso-nell-interesse-della-legge",
+    "definizione": "Iniziativa del procuratore generale per far enunciare dalla Cassazione la regola da seguire in una questione giuridica senza modificare il provvedimento di merito già reso."
+  },
+  {
+    "concetto": "rinvio-pregiudiziale-in-cassazione",
+    "definizione": "Facoltà del giudice di merito di investire anticipatamente la Suprema Corte di una questione esclusivamente giuridica, nuova, necessaria alla decisione, di difficile interpretazione e suscettibile di ripetersi."
+  },
+  {
+    "concetto": "controricorso",
+    "definizione": "Atto difensivo da depositare in Cassazione entro quaranta giorni dalla notificazione del ricorso principale per contrastarne le censure ed eventualmente proporre un’impugnazione incidentale."
+  },
+  {
+    "concetto": "ricorso-incidentale-per-cassazione",
+    "definizione": "Impugnazione della stessa sentenza di merito da parte del destinatario del ricorso principale, da inserire di regola nell’atto con cui questi si difende davanti alla Suprema Corte."
+  },
+  {
+    "concetto": "deposito-del-ricorso-per-cassazione",
+    "definizione": "Adempimento da compiere presso la Suprema Corte entro venti giorni dall’ultima notificazione dell’impugnazione principale ai destinatari, a pena di improcedibilità."
+  },
+  {
+    "concetto": "assegnazione-dei-ricorsi-alle-sezioni",
+    "definizione": "Scelta del primo presidente fra collegio semplice e sezioni unite della Suprema Corte, tenendo conto fra l’altro della giurisdizione e dei contrasti interpretativi."
+  },
+  {
+    "concetto": "procedimento-per-la-decisione-accelerata",
+    "definizione": "Via di definizione del ricorso civile in Cassazione che si apre con una proposta sintetica e conduce alla rinuncia presunta se entro quaranta giorni dalla comunicazione il ricorrente non chiede la decisione."
+  },
+  {
+    "concetto": "decisione-in-camera-di-consiglio",
+    "definizione": "Trattazione del ricorso civile di legittimità senza intervento delle parti e del pubblico ministero all’adunanza, con possibilità di depositare scritti prima della deliberazione."
+  },
+  {
+    "concetto": "cassazione-con-rinvio",
+    "definizione": "Esito favorevole del ricorso di legittimità che annulla la pronuncia impugnata e affida a un altro giudice gli accertamenti o le attività che ancora occorrono per decidere."
+  },
+  {
+    "concetto": "cassazione-senza-rinvio",
+    "definizione": "Annullamento della sentenza da parte della Suprema Corte quando nessun giudice ha giurisdizione, la causa non poteva essere proposta o il processo non poteva proseguire."
+  },
+  {
+    "concetto": "decisione-nel-merito-della-cassazione",
+    "definizione": "Potere della Suprema Corte di definire direttamente la pretesa delle parti dopo aver accolto l’impugnazione, quando i fatti già accertati permettono di risolvere la causa."
+  },
+  {
+    "concetto": "principio-di-diritto",
+    "definizione": "Regola giuridica che la Corte di cassazione enuncia per risolvere la questione sottopostale e alla quale il giudice della causa rinviata deve uniformarsi."
+  },
+  {
+    "concetto": "correzione-della-motivazione",
+    "definizione": "Intervento della Corte di cassazione che lascia fermo un dispositivo conforme al diritto sostituendo la giustificazione giuridica erronea offerta dal giudice di merito."
+  },
+  {
+    "concetto": "giudizio-di-rinvio",
+    "definizione": "Fase che si apre dopo l’annullamento della sentenza da parte della Corte di cassazione mediante citazione notificata personalmente per proseguire la causa davanti al giudice indicato."
+  },
+  {
+    "concetto": "motivi-di-revocazione",
+    "definizione": "Elenco tassativo di sei vizi che consentono di chiedere allo stesso giudice la rimozione della pronuncia civile, dal dolo della parte a quello del magistrato."
+  },
+  {
+    "concetto": "revocazione-straordinaria",
+    "definizione": "Impugnazione consentita anche dopo la formazione del giudicato per i vizi di regola conoscibili solo a seguito di una scoperta o di un accertamento successivo, indicati ai numeri 1, 2, 3 e 6 dell’art. 395 c.p.c."
+  },
+  {
+    "concetto": "errore-di-fatto-revocatorio",
+    "definizione": "Svista decisiva dimostrata dagli atti di causa, per cui il giudice suppone esistente un fatto incontrovertibilmente escluso o viceversa, senza che quel punto sia stato controverso e deciso."
+  },
+  {
+    "concetto": "concorso-tra-revocazione-e-ricorso-per-cassazione",
+    "definizione": "Possibile sovrapposizione dell’impugnazione per i vizi indicati dall’art. 395 c.p.c. con il giudizio di legittimità relativo alla stessa sentenza."
+  },
+  {
+    "concetto": "revocazione-delle-sentenze-della-cassazione",
+    "definizione": "Rimedio contro una svista percettiva della Suprema Corte o, se essa ha deciso direttamente la causa nel merito, anche contro i vizi straordinari indicati dall’art. 391-ter c.p.c."
+  },
+  {
+    "concetto": "revocazione-per-contrarieta-alla-cedu",
+    "definizione": "Rimedio speciale contro una decisione passata in giudicato quando la violazione accertata a Strasburgo ha pregiudicato un diritto di stato della persona e il ristoro pecuniario è inadeguato."
+  },
+  {
+    "concetto": "opposizione-di-terzo-ordinaria",
+    "definizione": "Rimedio dell’estraneo al processo civile contro la sentenza fra altri che pregiudica un suo diritto, esperibile anche quando la decisione sia esecutiva e ancora impugnabile."
+  },
+  {
+    "concetto": "opposizione-revocatoria",
+    "definizione": "Rimedio dei creditori e degli aventi causa di una parte per contestare una sentenza ottenuta con dolo o collusione a loro danno."
+  }
+]

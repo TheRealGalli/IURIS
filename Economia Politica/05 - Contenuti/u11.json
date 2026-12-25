@@ -1,0 +1,1513 @@
+{
+  "id": "u11",
+  "ordine": 11,
+  "titolo": "Concorrenza monopolistica e oligopolio",
+  "capitolo": "cap. 16–17 (§§ 109–114)",
+  "pagine": [
+    81,
+    85
+  ],
+  "abstract": "L'unità completa la rassegna delle forme di mercato con due situazioni intermedie. La concorrenza monopolistica, con molte imprese, prodotti differenziati e modeste barriere, dà extraprofitti di breve periodo che l'entrata erode, e lega il potere di mercato alla differenziazione e alla pubblicità. L'oligopolio, con pochi produttori in interazione strategica, si studia con la teoria dei giochi (strategia dominante, dilemma del prigioniero, equilibrio di Nash) e con i modelli di Cournot, Bertrand, Stackelberg e Sweezy.",
+  "note": "Nel modello di Cournot il prezzo non è dato: dipende dalla quantità totale prodotta da tutte le imprese. Nel dilemma del prigioniero la cifra più alta non è sempre la migliore: il risultato dipende da come si leggono gli anni di pena e i risultati delle imprese.",
+  "noteRedazione": [
+    "Fonte unica: appunti dalle lezioni di economia politica (2021), pp. 81-85 del testo IURIS (= pp. 81-85 di fonte.txt, pp. 87-91 del PDF). Grafici descritti a parole: p. 82 (numero di imprese N sulle ordinate, investimento in pubblicità sulle ascisse, curva decrescente); p. 84 matrici dei risultati (anni di pena 5/5, 0/20, 20/0, 1/1; risultati d'impresa 1/1, 3/0, 0/3, 2/2); p. 85 curva di domanda ad angolo (D, punto di vertice P0, Q0: sopra P0 meno inclinata, sotto più inclinata).",
+    "p. 82 (fonte): il § 110 ha una sola riga di testo e un grafico: sviluppato senza aggiungere fatti nuovi, a partire dalla riga della fonte e dal testo del grafico (le imprese investono in pubblicità per attrarre e fidelizzare i consumatori; al crescere dell'investimento il numero delle imprese diminuisce), con la precisazione cauta che il numero delle imprese dipende dalla struttura del mercato.",
+    "p. 85 (fonte): nel modello di Cournot la fonte dice che il prezzo «rimane costante ed è quello dato dal mercato»: corretto, perché in Cournot il prezzo dipende dalla quantità totale prodotta dalle imprese (curva di domanda di mercato); «Bertrandt» corretto in Bertrand; la condizione di equilibrio di concorrenza perfetta in Bertrand richiede, nelle ipotesi standard, prodotto omogeneo e costi marginali uguali e costanti (non scritte nella fonte). Nel modello di Stackelberg la fonte dice che il leader sceglie prezzo e quantità: reso come scelta della quantità per prima (versione classica), con la risposta dei follower anticipata. Il modello di Sweezy: sopra il prezzo di equilibrio le altre imprese non seguono un aumento (domanda elastica), sotto seguono un ribasso (domanda rigida); la fonte accenna a imprese con costi diversi.",
+    "p. 83-84: nella tabella dei risultati d'impresa i numeri della fonte sono 1/1, 3/0, 0/3, 2/2 (primo A, secondo B): sono unità di risultato indicative, non somme di denaro. La fonte dice che le imprese «competono sul prezzo» nel dilemma economico, pur scegliendo se aumentare o ridurre la produzione: nel testo la scelta è sulla produzione. Date dei modelli: Cournot 1838, Bertrand 1883, Stackelberg 1934, Sweezy 1939, Nash 1950 (opere originali, note da manuale). Esempio numerico di Cournot nostro: domanda P = 120 − Q, costo marginale 30.",
+    "Verifica (dicembre 2026): testo IURIS pp. 81-85 riletto contro la fonte e il PDF (p. 91, grafico di Sweezy: tratto poco inclinato sopra P0, ripido sotto); ricalcolati gli esempi (concorrenza monopolistica 8/12/32; Cournot 30+30 a 60, monopolio 45 a 75, concorrenza 90 a 30). Verificati in rete Nobel 1994 a Nash, Harsanyi e Selten (nobelprize.org) e Sweezy, JPE 47(4), 1939. Corretti: passaggio di Cournot (ricavo marginale uguale al costo marginale, non «a zero»), sequenza di u11-q030, consegna di u11-q031, riferimento al «grafico di questa parte»; mappa con quattro nodi in più collegati a voci."
+  ],
+  "lezioni": [
+    {
+      "id": "u11-l1",
+      "titolo": "La concorrenza monopolistica",
+      "pagine": [
+        81,
+        82
+      ],
+      "minuti": 26,
+      "sintesi": "### Una forma di mercato intermedia\nLa [[concorrenza-monopolistica|concorrenza monopolistica]] è una delle forme di mercato intermedie, che stanno tra la [[concorrenza-perfetta|concorrenza perfetta]] e il [[monopolio|monopolio]]. Ne ha qualcosa di entrambe. Come in concorrenza perfetta, ci sono molte imprese e le [[barriere-all-entrata|barriere all'entrata]] sono modeste, quindi nuovi produttori possono entrare. Come in monopolio, ogni impresa vende un prodotto un po' diverso da quello dei concorrenti e gode di un certo potere di mercato. Il tratto che la distingue è la [[differenziazione-del-prodotto|differenziazione del prodotto]].\n| | Concorrenza perfetta | Concorrenza monopolistica | Monopolio |\n|---|---|---|---|\n| Numero di imprese | molto elevato | elevato | una |\n| Prodotto | omogeneo | differenziato | unico |\n| Barriere all'entrata | nessuna | modeste | forti |\n| Domanda dell'impresa | orizzontale | inclinata negativamente | tutta la domanda di mercato |\n\n### La differenziazione e il potere di mercato\nGrazie alla differenziazione le singole imprese possono costruire una propria nicchia, dove si comportano come monopoliste. A differenza del monopolista vero e proprio, però, il loro prodotto non è completamente diverso da quelli dei concorrenti, e nuovi imprenditori possono erodere la nicchia. Ogni impresa ha una domanda con pendenza negativa e un certo potere di mercato, direttamente collegato al grado di differenziazione: quanto più gli acquirenti percepiscono il prodotto come diverso, tanto meno è elastica la domanda, e viceversa. Il motivo è semplice: se un bene non ha buoni sostituti, un rincaro fa perdere pochi clienti; se ce ne sono, i clienti passano subito al concorrente. Lo si misura con l'[[elasticita-della-domanda-al-prezzo|elasticità della domanda al prezzo]].\n\n### Breve periodo, lungo periodo e prezzo\nAll'inizio la domanda dell'impresa è abbastanza rigida, più di quanto sarà nel lungo periodo. L'impresa vende a un prezzo maggiore del [[costo-marginale|costo marginale]] (come il monopolista, il ricavo marginale è inferiore al prezzo) e realizza discreti [[extraprofitto|extraprofitti]]. Gli extraprofitti attirano nuove imprese, che entrano grazie alle modeste [[barriere-all-entrata|barriere]]: ogni nicchia si restringe, la domanda delle singole imprese diventa più elastica e gli extraprofitti si erodono. Nel lungo periodo il prezzo di ogni nicchia diventa uguale al [[costo-medio|costo medio]] e restano soli profitti normali. Il prezzo resta tuttavia superiore al costo marginale, perché ogni impresa ha ancora un po' di potere: ecco perché questa forma di mercato non raggiunge l'efficienza della [[concorrenza-perfetta|concorrenza perfetta]].\n\n### Un esempio numerico\nUn esempio ipotetico: una pasticceria ha nella sua nicchia la domanda P = 20 − q e un [[costo-marginale|costo marginale]] di 4. Come ogni impresa con potere di mercato pone il ricavo marginale uguale al costo marginale: il ricavo totale è (20 − q) × q, quindi RMg = 20 − 2q; da 20 − 2q = 4 si ha q = 8, e dalla domanda P = 20 − 8 = 12. Il prezzo supera il costo marginale di 8 euro: è la traccia del potere di mercato. Se in quella quantità il [[costo-medio|costo medio]] fosse 8, l'[[extraprofitto|extraprofitto]] sarebbe (12 − 8) × 8 = 32 euro, e questa cifra attirerebbe nuove pasticcerie nel quartiere. Con l'entrata, la domanda della singola impresa si sposta a sinistra e diventa più elastica, finché il prezzo scende al livello del costo medio e l'extraprofitto si annulla. Il confronto con la [[concorrenza-perfetta|concorrenza perfetta]] mostra la differenza: lì il prezzo coinciderebbe con il costo marginale, cioè 4, e il consumatore pagherebbe di meno.\n\n### La pubblicità e il numero delle imprese\nLa possibilità di creare nicchie dipende molto dalla pubblicità con cui l'impresa promuove il proprio prodotto. Nei mercati di concorrenza imperfetta le imprese investono in pubblicità per attrarre e fidelizzare i consumatori, e rendono così differenti, agli occhi dei compratori, beni simili. In un grafico che rappresenta questo legame il numero delle imprese N sta sull'asse verticale e l'investimento in pubblicità, indicato con α, su quello orizzontale. La curva scende da sinistra verso destra: al crescere dell'investimento in pubblicità il numero delle imprese diminuisce. Il numero delle imprese, quindi, non è un dato esterno, ma dipende dalla struttura del mercato, in particolare dall'impegno pubblicitario necessario per conservare la clientela.",
+      "puntiChiave": [
+        "La concorrenza monopolistica è una forma intermedia: molte imprese, modeste barriere all'entrata e prodotti differenziati.",
+        "La differenziazione permette a ogni impresa di creare una nicchia, in cui si comporta da monopolista.",
+        "Il potere di mercato è legato alla differenziazione: più il prodotto è percepito diverso, meno elastica è la domanda.",
+        "Nel breve periodo il prezzo supera il costo marginale e ci sono extraprofitti.",
+        "Le modeste barriere permettono l'entrata: gli extraprofitti si erodono e nel lungo periodo P = CMe.",
+        "La pubblicità serve a creare e a fidelizzare la clientela; al crescere dell'investimento il numero delle imprese diminuisce."
+      ],
+      "memoria": [
+        {
+          "voce": "Caratteristiche",
+          "dettaglio": "molte imprese, modeste barriere, prodotto differenziato"
+        },
+        {
+          "voce": "Domanda",
+          "dettaglio": "inclinata negativamente, più rigida all'inizio"
+        },
+        {
+          "voce": "Breve periodo",
+          "dettaglio": "P > CMg, extraprofitti"
+        },
+        {
+          "voce": "Lungo periodo",
+          "dettaglio": "P = CMe, extraprofitti erosi"
+        },
+        {
+          "voce": "Pubblicità",
+          "dettaglio": "più investimento, meno imprese"
+        }
+      ],
+      "concetti": [
+        "concorrenza-monopolistica",
+        "differenziazione-del-prodotto",
+        "barriere-all-entrata",
+        "extraprofitto",
+        "costo-medio",
+        "costo-marginale",
+        "elasticita-della-domanda-al-prezzo",
+        "concorrenza-perfetta",
+        "monopolio"
+      ]
+    },
+    {
+      "id": "u11-l2",
+      "titolo": "Oligopolio e teoria dei giochi",
+      "pagine": [
+        83,
+        85
+      ],
+      "minuti": 37,
+      "sintesi": "### L'oligopolio e l'interazione strategica\nL'[[oligopolio|oligopolio]] è la forma di mercato con pochi produttori. Ciò che lo distingue sia dal [[monopolio|monopolio]] sia dalla [[concorrenza-perfetta|concorrenza perfetta]] è che i produttori non agiscono in modo indipendente: sono in interazione strategica. Ciascuno sceglie in base a ciò che pensa farà il concorrente, e questo apre la possibilità tanto della [[collusione|collusione]] quanto della competizione. In concorrenza perfetta nessuno pesa abbastanza da dover guardare gli altri; in monopolio non ci sono altri da guardare; in oligopolio ogni mossa conta.\n\n### La teoria dei giochi\nLa [[teoria-dei-giochi|teoria dei giochi]] serve a studiare che cosa succede quando c'è interazione strategica, in qualsiasi ambito, dall'economia alla politica alla vita sociale. Per «gioco» si intende una situazione in cui diversi agenti interagiscono in modo razionale; la «strategia» è la condotta scelta da ciascuno in base alle mosse che attende dall'avversario. Si dice [[strategia-dominante|strategia dominante]] la migliore strategia possibile qualunque sia la scelta degli altri agenti.\n\n### Il dilemma del prigioniero\nNel [[dilemma-del-prigioniero|dilemma del prigioniero]] due complici di un crimine sono catturati e interrogati separatamente. Ognuno può confessare o tacere. La matrice dei risultati (pay-off) riporta gli anni di prigione.\n| | B confessa | B tace |\n|---|---|---|\n| **A confessa** | A 5 anni, B 5 anni | A 0 anni, B 20 anni |\n| **A tace** | A 20 anni, B 0 anni | A 1 anno, B 1 anno |\nIl risultato migliore per i due insieme, con la somma degli anni più bassa, si avrebbe se entrambi tacessero; è ottimo in senso paretiano, ma non si realizza. Per A confessare è sempre più vantaggioso: se B confessa, A rischia 5 anni invece di 20; se B tace, A ottiene 0 anni invece di 1. Confessare è dunque la sua [[strategia-dominante|strategia dominante]], e lo stesso vale per B. Entrambi confessano e hanno 5 anni, raggiungendo l'[[equilibrio-di-nash|equilibrio di Nash]]: la situazione di gioco in cui nessun giocatore ha motivo di cambiare strategia, perché le strategie degli altri sono date e incluse nel suo calcolo di convenienza. L'equilibrio, ideato da [[john-nash|John Nash]], è peggiore dell'[[efficienza-paretiana|ottimo paretiano]], che sarebbe stato 1 e 1.\n\n### Il dilemma in chiave economica\nDue imprese possono aumentare o ridurre la produzione. I numeri sono risultati d'impresa (primo numero A, secondo B).\n| | B aumenta la produzione | B riduce la produzione |\n|---|---|---|\n| **A aumenta la produzione** | A 1, B 1 | A 3, B 0 |\n| **A riduce la produzione** | A 0, B 3 | A 2, B 2 |\nLa [[strategia-dominante|strategia dominante]] è aumentare la produzione: se B aumenta, A ottiene 1 invece di 0; se B riduce, ottiene 3 invece di 2. Se si accordassero per ridurla, tenendo un prezzo superiore al costo marginale come farebbe un monopolista, otterrebbero 2 e 2, l'[[efficienza-paretiana|ottimo paretiano]]. Senza un accordo vincolante, però, ciascuna aumenta la produzione, e l'esito è l'[[equilibrio-di-nash|equilibrio di Nash]] con 1 e 1, subottimale per le imprese. È uno dei motivi per cui la [[collusione|collusione]] è difficile da tenere in piedi.\n\n### I modelli di oligopolio\nTre modelli descrivono il comportamento delle imprese oligopolistiche.\n| Modello | Variabile scelta | Meccanismo | Esito |\n|---|---|---|---|\n| [[modello-di-cournot|Cournot]] | quantità | ogni impresa suppone che l'altra non cambi la propria produzione; il prezzo dipende dalla quantità totale | tra il livello di [[monopolio|monopolio]] e quello di [[concorrenza-perfetta|concorrenza perfetta]] |\n| [[modello-di-bertrand|Bertrand]] | prezzo | ogni impresa suppone che il prezzo dell'altra sia dato | già con due imprese si arriva all'esito della concorrenza perfetta |\n| [[modello-di-stackelberg|Stackelberg]] | quantità, in sequenza | il leader sceglie per primo, anticipando la risposta dei follower | processo dinamico ricostruito dall'ultima mossa alla prima |\nUn esempio ipotetico per Cournot: domanda P = 120 − Q e costo marginale 30 per due imprese. Il profitto dell'impresa 1 è (120 − q1 − q2 − 30) × q1, mentre il suo ricavo marginale è 120 − 2q1 − q2; ponendolo uguale al costo marginale, 120 − 2q1 − q2 = 30, si ottiene la funzione di reazione q1 = (90 − q2) ÷ 2. Per simmetria q1 = q2 = 30, la produzione totale è 60 e il prezzo è 60. Un monopolista produrrebbe 45 a 75; la concorrenza perfetta darebbe 90 a 30. Cournot sta in mezzo. Nel modello di Bertrand, con prodotto omogeneo e costi marginali uguali e costanti, la concorrenza sul prezzo spinge il prezzo a 30, come in concorrenza perfetta.\n\n### La curva di domanda ad angolo\nIl [[modello-di-sweezy|modello di Sweezy]] spiega un'evidenza frequente nei mercati oligopolistici: anche quando due imprese hanno costi molto diversi, perché una usa la tecnologia in modo efficiente e ha un costo marginale più basso, il prezzo resta costante. Quando un produttore abbassa il prezzo, gli altri lo seguono per non perdere quote di mercato; perciò, vicino al prezzo di equilibrio, la domanda che vede ogni produttore è molto rigida. Se invece un oligopolista alza il prezzo, gli altri non lo seguono e la sua domanda è molto elastica, perché i consumatori si spostano verso i concorrenti. Nel grafico (prezzo in verticale, quantità in orizzontale) la domanda ha un angolo nel punto (Q0, P0): sopra P0 è poco inclinata, sotto è molto inclinata. Poiché l'impresa prevede che i ricavi calino sia con un aumento sia con una riduzione del prezzo, la strategia migliore è tenerlo a P0: i prezzi restano stabili anche quando cambiano i costi marginali.",
+      "puntiChiave": [
+        "Nell'oligopolio pochi produttori sono in interazione strategica: ciascuno sceglie in base alla mossa attesa dagli altri, con collusione o competizione.",
+        "La teoria dei giochi studia l'interazione strategica; la strategia dominante è la migliore qualunque sia la scelta degli altri.",
+        "Nel dilemma del prigioniero confessare è la strategia dominante di entrambi: l'equilibrio di Nash (5 e 5) è peggiore dell'ottimo paretiano (1 e 1).",
+        "L'equilibrio di Nash è la situazione in cui nessuno ha motivo di cambiare strategia date quelle degli altri.",
+        "Nel dilemma economico la strategia dominante è aumentare la produzione: Nash 1 e 1, ottimo 2 e 2 senza accordo vincolante.",
+        "Cournot: scelta delle quantità, prezzo dipendente dalla quantità totale; Bertrand: scelta del prezzo, con due imprese si arriva alla concorrenza perfetta; Stackelberg: leader che anticipa i follower.",
+        "Sweezy: domanda ad angolo nel prezzo di equilibrio, per cui il prezzo oligopolistico è stabile anche se cambiano i costi marginali."
+      ],
+      "memoria": [
+        {
+          "voce": "Strategia dominante",
+          "dettaglio": "migliore qualunque sia la scelta degli altri"
+        },
+        {
+          "voce": "Equilibrio di Nash",
+          "dettaglio": "nessuno cambia strategia date quelle altrui"
+        },
+        {
+          "voce": "Dilemma",
+          "dettaglio": "Nash 5 e 5 anni; ottimo 1 e 1"
+        },
+        {
+          "voce": "Dilemma economico",
+          "dettaglio": "Nash 1 e 1; ottimo 2 e 2"
+        },
+        {
+          "voce": "Cournot",
+          "dettaglio": "quantità; Bertrand: prezzo; Stackelberg: leader e follower"
+        }
+      ],
+      "concetti": [
+        "oligopolio",
+        "teoria-dei-giochi",
+        "strategia-dominante",
+        "dilemma-del-prigioniero",
+        "equilibrio-di-nash",
+        "john-nash",
+        "modello-di-cournot",
+        "modello-di-bertrand",
+        "modello-di-stackelberg",
+        "modello-di-sweezy",
+        "collusione",
+        "efficienza-paretiana",
+        "concorrenza-perfetta",
+        "monopolio"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "concorrenza-monopolistica",
+      "nome": "Concorrenza monopolistica",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Forma di mercato intermedia: molte imprese, modeste barriere e prodotti differenziati; extraprofitti di breve periodo erosi dall'entrata.",
+      "definizione": "La **concorrenza monopolistica** è una forma di mercato intermedia tra concorrenza perfetta e monopolio, con molte imprese, barriere all'entrata modeste e prodotto differenziato. Ogni impresa ha una nicchia e una domanda inclinata negativamente, per cui fissa un prezzo superiore al costo marginale e ottiene extraprofitti nel breve periodo; poiché le barriere sono basse, nuovi produttori entrano e gli extraprofitti si erodono, e nel lungo periodo il prezzo di ogni nicchia uguaglia il costo medio. Il potere di mercato dipende dal grado di differenziazione, spesso sostenuto dalla pubblicità.",
+      "pagine": [
+        81,
+        81
+      ]
+    },
+    {
+      "id": "differenziazione-del-prodotto",
+      "nome": "Differenziazione del prodotto",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Diversità, reale o percepita, tra i prodotti delle imprese: crea nicchie di mercato e rende meno elastica la domanda di ciascuna impresa.",
+      "definizione": "La **differenziazione del prodotto** è il fatto che i beni offerti dalle imprese non siano perfettamente identici, per caratteristiche proprie o per fattori esterni come la pubblicità, che li fa percepire diversi ai consumatori. Permette a ogni impresa di costruire una propria nicchia, dove si comporta come un piccolo monopolista, con una domanda meno elastica: più il prodotto è percepito come diverso, maggiore è il potere di mercato. Non è mai completa, perché altre imprese possono intaccare la nicchia. Caratterizza la concorrenza monopolistica ed è assente in concorrenza perfetta, dove il prodotto è omogeneo.",
+      "pagine": [
+        81,
+        82
+      ]
+    },
+    {
+      "id": "oligopolio",
+      "nome": "Oligopolio",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Forma di mercato con pochi produttori in interazione strategica: ciascuno decide in base a ciò che pensa farà il concorrente.",
+      "definizione": "L'**oligopolio** è la forma di mercato con pochi produttori, con barriere all'entrata e prodotti omogenei o differenziati. Il suo tratto distintivo è l'interazione strategica: le scelte di ciascuna impresa dipendono da ciò che si pensa faranno le altre, quindi non operano in modo indipendente come in concorrenza perfetta, né sole come in monopolio. Questa interdipendenza apre alla collusione o alla competizione e si studia con la teoria dei giochi e con modelli come quelli di Cournot, Bertrand, Stackelberg e Sweezy.",
+      "pagine": [
+        83,
+        83
+      ]
+    },
+    {
+      "id": "teoria-dei-giochi",
+      "nome": "Teoria dei giochi",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Strumento che studia che cosa accade quando agenti razionali interagiscono strategicamente, in economia, politica e vita sociale.",
+      "definizione": "La **teoria dei giochi** è lo strumento per studiare ciò che accade quando ci sono interazioni strategiche, in qualsiasi settore. Un gioco è una situazione in cui diversi agenti interagiscono in modo razionale; la strategia è la linea di condotta che ciascuno sceglie tenendo conto di ciò che potrà fare il concorrente, e quindi non è indipendente dalle scelte attese degli altri. In economia permette di descrivere le scelte delle imprese oligopolistiche: i suoi concetti principali sono la strategia dominante, la matrice dei risultati e l'equilibrio di Nash.",
+      "pagine": [
+        83,
+        83
+      ]
+    },
+    {
+      "id": "strategia-dominante",
+      "nome": "Strategia dominante",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "In un gioco, la migliore strategia possibile qualunque sia la scelta degli altri agenti.",
+      "definizione": "La **strategia dominante** è la strategia che dà a un giocatore il risultato migliore qualunque cosa scelgano gli altri agenti: non dipende dalle mosse altrui, e il giocatore non ha bisogno di prevederle. Nel dilemma del prigioniero confessare è la strategia dominante di entrambi; nel dilemma economico lo è aumentare la produzione. Se entrambi i giocatori hanno una strategia dominante, la combinazione di queste strategie è un equilibrio di Nash, anche se può essere peggiore dell'ottimo paretiano.",
+      "pagine": [
+        83,
+        84
+      ]
+    },
+    {
+      "id": "dilemma-del-prigioniero",
+      "nome": "Dilemma del prigioniero",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Gioco in cui due complici, interrogati separatamente, confessano entrambi pur stando meglio se tacessero: Nash non è l'ottimo.",
+      "definizione": "Il **dilemma del prigioniero** è il gioco in cui due complici, catturati e interrogati separatamente, possono confessare o tacere. Se tacciono entrambi, la somma degli anni di prigione è la più bassa (un anno ciascuno, ottimo paretiano); ma confessare è per ciascuno la strategia dominante, e quindi entrambi confessano e hanno cinque anni, l'equilibrio di Nash. Mostra che scelte razionali individuali possono produrre un risultato peggiore per tutti. In economia descrive due imprese che aumentano la produzione, anziché ridurla d'accordo, restando in un equilibrio subottimale.",
+      "pagine": [
+        84,
+        84
+      ]
+    },
+    {
+      "id": "equilibrio-di-nash",
+      "nome": "Equilibrio di Nash",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Situazione in cui nessun giocatore ha motivo di cambiare strategia date quelle degli altri; può essere meno efficiente dell'ottimo.",
+      "definizione": "L'**equilibrio di Nash** è la situazione di gioco in cui nessun giocatore ha motivo di cambiare la strategia scelta, perché le strategie degli altri sono date e già incluse nel calcolo di convenienza di ciascuno. Se i giocatori hanno strategie dominanti, queste ne formano un equilibrio; ma l'equilibrio può non coincidere con l'ottimo paretiano: nel dilemma del prigioniero entrambi confessano e ottengono un esito peggiore di quello in cui tacessero. Nell'oligopolio spiega perché la collusione non si regge senza un accordo vincolante.",
+      "pagine": [
+        84,
+        84
+      ]
+    },
+    {
+      "id": "john-nash",
+      "nome": "John Nash",
+      "tipo": "persona",
+      "alias": [],
+      "breve": "Matematico statunitense (1928–2015), premio Nobel per l'economia nel 1994, che ha dato il nome all'equilibrio di Nash.",
+      "definizione": "**John Nash** (1928–2015) è un matematico statunitense, premio Nobel per l'economia nel 1994 (insieme a John Harsanyi e Reinhard Selten) per i contributi alla teoria dei giochi. Ha dato il nome all'equilibrio di Nash, che definisce la soluzione dei giochi non cooperativi come l'esito in cui nessun giocatore ha convenienza a cambiare strategia unilateralmente. Il concetto è alla base dello studio dell'oligopolio e delle interazioni strategiche in economia, politica e vita sociale.",
+      "pagine": [
+        84,
+        84
+      ]
+    },
+    {
+      "id": "modello-di-cournot",
+      "nome": "Modello di Cournot",
+      "tipo": "concetto",
+      "alias": [
+        "oligopolio di Cournot"
+      ],
+      "breve": "Oligopolio in cui le imprese scelgono la quantità ipotizzando fissa quella del concorrente; il prezzo dipende dalla quantità totale.",
+      "definizione": "Il **modello di Cournot** descrive un oligopolio in cui ogni impresa sceglie il proprio volume di produzione ipotizzando che il concorrente non cambi il suo. Il prezzo non è dato: dipende dalla quantità totale prodotta da tutte le imprese attraverso la domanda di mercato. Da questa interazione nasce, per ciascuna impresa, una funzione di reazione, che dice quanto produrre date le quantità delle altre; l'esito sta tra il livello di monopolio e quello di concorrenza perfetta. Prende il nome da Antoine Augustin Cournot ed è un equilibrio di Nash sulle quantità.",
+      "pagine": [
+        85,
+        85
+      ]
+    },
+    {
+      "id": "modello-di-bertrand",
+      "nome": "Modello di Bertrand",
+      "tipo": "concetto",
+      "alias": [
+        "oligopolio di Bertrand"
+      ],
+      "breve": "Oligopolio in cui le imprese competono sul prezzo supponendo dato quello dei rivali: già con due si arriva all'esito concorrenziale.",
+      "definizione": "Il **modello di Bertrand** descrive un oligopolio in cui le imprese competono scegliendo il prezzo, nell'ipotesi che i prezzi dei concorrenti siano dati. L'interazione strategica verte sul prezzo e non sulle quantità, e già tra due soli concorrenti porta all'equilibrio di concorrenza perfetta, perché ciascuna ha convenienza a ribassare il prezzo fino al costo marginale (nelle ipotesi standard di prodotto omogeneo e costi uguali). Mostra che un mercato concentrato può non avere alcun mark-up. Prende il nome da Joseph Bertrand.",
+      "pagine": [
+        85,
+        85
+      ]
+    },
+    {
+      "id": "modello-di-stackelberg",
+      "nome": "Modello di Stackelberg",
+      "tipo": "concetto",
+      "alias": [
+        "modello di Von Stackelberg",
+        "leader e follower"
+      ],
+      "breve": "Oligopolio con un'impresa leader che sceglie per prima, anticipando la risposta delle imprese follower.",
+      "definizione": "Il **modello di Stackelberg** (di Heinrich von Stackelberg) descrive un oligopolio con un'impresa leader e imprese follower. Il leader decide per primo la propria produzione e i follower si adattano alla sua strategia; poiché il leader tiene già conto di come risponderanno, il processo è dinamico e si ricostruisce partendo dall'ultima mossa per arrivare alla prima. La sequenza delle mosse lo distingue dal modello di Cournot, dove le imprese scelgono contemporaneamente, e dà in genere al leader un vantaggio.",
+      "pagine": [
+        85,
+        85
+      ]
+    },
+    {
+      "id": "modello-di-sweezy",
+      "nome": "Modello di Sweezy (curva di domanda ad angolo)",
+      "tipo": "concetto",
+      "alias": [
+        "curva di domanda ad angolo",
+        "domanda ad angolo"
+      ],
+      "breve": "Spiega la stabilità dei prezzi oligopolistici: una domanda con un angolo nel prezzo di equilibrio, elastica sopra e rigida sotto.",
+      "definizione": "Il **modello di Sweezy**, o della curva di domanda ad angolo, spiega perché nei mercati oligopolistici il prezzo resta stabile anche quando i costi marginali cambiano. Se un'impresa riduce il prezzo, le altre la seguono per non perdere quote di mercato, e la domanda che vede è molto rigida; se lo aumenta, gli altri non la seguono e la domanda è molto elastica, perché i clienti si spostano. La domanda ha dunque un angolo nel prezzo di equilibrio: l'impresa prevede che i ricavi calino sia con un aumento sia con una riduzione del prezzo, e lo mantiene.",
+      "pagine": [
+        85,
+        85
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "differenziazione-del-prodotto",
+      "a": "concorrenza-monopolistica",
+      "tipo": "parte-di",
+      "etichetta": "è il tratto distintivo della"
+    },
+    {
+      "da": "differenziazione-del-prodotto",
+      "a": "elasticita-della-domanda-al-prezzo",
+      "tipo": "causa",
+      "etichetta": "rende meno elastica la"
+    },
+    {
+      "da": "concorrenza-monopolistica",
+      "a": "barriere-all-entrata",
+      "tipo": "influenza",
+      "etichetta": "ha solo modeste"
+    },
+    {
+      "da": "concorrenza-monopolistica",
+      "a": "extraprofitto",
+      "tipo": "causa",
+      "etichetta": "genera nel breve periodo un"
+    },
+    {
+      "da": "concorrenza-monopolistica",
+      "a": "costo-medio",
+      "tipo": "influenza",
+      "etichetta": "alla lunga porta il prezzo al"
+    },
+    {
+      "da": "concorrenza-monopolistica",
+      "a": "concorrenza-perfetta",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "concorrenza-monopolistica",
+      "a": "monopolio",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "oligopolio",
+      "a": "teoria-dei-giochi",
+      "tipo": "influenza",
+      "etichetta": "si studia con la"
+    },
+    {
+      "da": "oligopolio",
+      "a": "collusione",
+      "tipo": "causa",
+      "etichetta": "può portare alla"
+    },
+    {
+      "da": "strategia-dominante",
+      "a": "teoria-dei-giochi",
+      "tipo": "parte-di",
+      "etichetta": "è un concetto della"
+    },
+    {
+      "da": "dilemma-del-prigioniero",
+      "a": "teoria-dei-giochi",
+      "tipo": "esempio-di",
+      "etichetta": "è un esempio di"
+    },
+    {
+      "da": "dilemma-del-prigioniero",
+      "a": "strategia-dominante",
+      "tipo": "causa",
+      "etichetta": "genera per entrambi una"
+    },
+    {
+      "da": "strategia-dominante",
+      "a": "equilibrio-di-nash",
+      "tipo": "causa",
+      "etichetta": "porta all'"
+    },
+    {
+      "da": "equilibrio-di-nash",
+      "a": "efficienza-paretiana",
+      "tipo": "contrasta",
+      "etichetta": "può essere lontano dall'"
+    },
+    {
+      "da": "john-nash",
+      "a": "equilibrio-di-nash",
+      "tipo": "crea",
+      "etichetta": "formula l'"
+    },
+    {
+      "da": "john-nash",
+      "a": "teoria-dei-giochi",
+      "tipo": "influenza",
+      "etichetta": "ha arricchito la"
+    },
+    {
+      "da": "modello-di-cournot",
+      "a": "oligopolio",
+      "tipo": "esempio-di",
+      "etichetta": "è un modello di"
+    },
+    {
+      "da": "modello-di-bertrand",
+      "a": "oligopolio",
+      "tipo": "esempio-di",
+      "etichetta": "è un modello di"
+    },
+    {
+      "da": "modello-di-stackelberg",
+      "a": "oligopolio",
+      "tipo": "esempio-di",
+      "etichetta": "è un modello di"
+    },
+    {
+      "da": "modello-di-sweezy",
+      "a": "oligopolio",
+      "tipo": "esempio-di",
+      "etichetta": "è un modello di"
+    },
+    {
+      "da": "modello-di-cournot",
+      "a": "modello-di-bertrand",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "modello-di-stackelberg",
+      "a": "modello-di-cournot",
+      "tipo": "influenza",
+      "etichetta": "aggiunge le mosse in sequenza al"
+    },
+    {
+      "da": "modello-di-sweezy",
+      "a": "elasticita-della-domanda-al-prezzo",
+      "tipo": "influenza",
+      "etichetta": "distingue due tratti di diversa"
+    },
+    {
+      "da": "modello-di-sweezy",
+      "a": "costo-marginale",
+      "tipo": "influenza",
+      "etichetta": "rende il prezzo insensibile al"
+    },
+    {
+      "da": "modello-di-bertrand",
+      "a": "concorrenza-perfetta",
+      "tipo": "causa",
+      "etichetta": "porta all'esito della"
+    },
+    {
+      "da": "modello-di-cournot",
+      "a": "equilibrio-di-nash",
+      "tipo": "esempio-di",
+      "etichetta": "ha per esito un"
+    },
+    {
+      "da": "modello-di-cournot",
+      "a": "concorrenza-perfetta",
+      "tipo": "contrasta",
+      "etichetta": "dà meno prodotto della"
+    },
+    {
+      "da": "dilemma-del-prigioniero",
+      "a": "collusione",
+      "tipo": "influenza",
+      "etichetta": "rende instabile la"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-modello-di-cournot",
+      "anno": 1838,
+      "data": "1838",
+      "titolo": "Opera di Cournot sulla teoria matematica della ricchezza",
+      "descrizione": "Antoine Augustin Cournot pubblica le «Recherches sur les principes mathématiques de la théorie des richesses», in cui analizza la concorrenza tra pochi produttori che scelgono le quantità. Il suo modello è il primo schema di oligopolio con interazione strategica, ed è oggi un punto di riferimento per gli economisti.",
+      "tipo": "opera",
+      "pagine": [
+        81,
+        85
+      ],
+      "concetti": [
+        "modello-di-cournot",
+        "oligopolio"
+      ]
+    },
+    {
+      "id": "ev-modello-di-bertrand",
+      "anno": 1883,
+      "data": "1883",
+      "titolo": "Recensione di Bertrand all'opera di Cournot",
+      "descrizione": "Joseph Bertrand recensisce l'opera di Cournot e propone di far competere i produttori sul prezzo invece che sulle quantità. Da questa critica nasce il modello di Bertrand, in cui già due imprese possono portare il prezzo al livello concorrenziale, con effetti opposti a quelli di Cournot.",
+      "tipo": "opera",
+      "pagine": [
+        81,
+        85
+      ],
+      "concetti": [
+        "modello-di-bertrand",
+        "oligopolio"
+      ]
+    },
+    {
+      "id": "ev-modello-di-stackelberg",
+      "anno": 1934,
+      "data": "1934",
+      "titolo": "Heinrich von Stackelberg e il modello di leader e follower",
+      "descrizione": "Heinrich von Stackelberg pubblica «Marktform und Gleichgewicht», in cui introduce un oligopolio con un'impresa leader che sceglie per prima e imprese follower che si adattano. La successione delle mosse distingue il modello da quello di Cournot e ha dato il nome all'equilibrio di Stackelberg.",
+      "tipo": "opera",
+      "pagine": [
+        81,
+        85
+      ],
+      "concetti": [
+        "modello-di-stackelberg",
+        "oligopolio"
+      ]
+    },
+    {
+      "id": "ev-modello-di-sweezy",
+      "anno": 1939,
+      "data": "1939",
+      "titolo": "Paul Sweezy e la curva di domanda ad angolo",
+      "descrizione": "Paul Sweezy pubblica «Demand under conditions of oligopoly» sul Journal of Political Economy, dove spiega la rigidità dei prezzi nei mercati oligopolistici con una curva di domanda ad angolo: i concorrenti seguono i ribassi ma non gli aumenti, perciò il prezzo resta stabile anche se cambiano i costi.",
+      "tipo": "opera",
+      "pagine": [
+        81,
+        85
+      ],
+      "concetti": [
+        "modello-di-sweezy",
+        "oligopolio"
+      ]
+    },
+    {
+      "id": "ev-equilibrio-di-nash",
+      "anno": 1950,
+      "data": "1950",
+      "titolo": "John Nash e l'equilibrio nei giochi non cooperativi",
+      "descrizione": "John Nash pubblica «Equilibrium points in n-person games», in cui definisce l'equilibrio dei giochi non cooperativi come la combinazione di strategie in cui nessun giocatore ha convenienza a cambiare la propria. Il concetto diventa centrale per la teoria dei giochi e per lo studio dell'oligopolio.",
+      "tipo": "opera",
+      "pagine": [
+        81,
+        85
+      ],
+      "concetti": [
+        "equilibrio-di-nash",
+        "john-nash",
+        "teoria-dei-giochi"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u11-q001",
+      "lezione": "u11-l1",
+      "livello": "base",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "concorrenza-monopolistica",
+        "differenziazione-del-prodotto",
+        "barriere-all-entrata"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono le caratteristiche della concorrenza monopolistica e in che cosa si distingue dalla concorrenza perfetta e dal monopolio?",
+      "risposta": "Ha molte imprese, modeste barriere all'entrata e prodotto differenziato. Come in concorrenza perfetta, nuovi produttori possono entrare; come in monopolio, ogni impresa ha una nicchia in cui gode di un certo potere di mercato, con domanda inclinata negativamente. Rispetto alla concorrenza perfetta il prodotto non è omogeneo; rispetto al monopolio non è completamente diverso da quello degli altri e la nicchia si può erodere."
+    },
+    {
+      "id": "u11-q002",
+      "lezione": "u11-l1",
+      "livello": "medio",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "concorrenza-monopolistica",
+        "costo-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Un'impresa di concorrenza monopolistica ha nella sua nicchia domanda P = 20 − q e costo marginale 4. Quale quantità produce e a quale prezzo vende?",
+      "risposta": "Il ricavo totale è (20 − q) × q, quindi il ricavo marginale è RMg = 20 − 2q. Si pone RMg = CMg: 20 − 2q = 4, da cui q = 8. Il prezzo si legge sulla domanda: P = 20 − 8 = 12, superiore di 8 al costo marginale, perché l'impresa ha potere di mercato. In concorrenza perfetta il prezzo sarebbe uguale al costo marginale, cioè 4."
+    },
+    {
+      "id": "u11-q003",
+      "lezione": "u11-l1",
+      "livello": "medio",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "differenziazione-del-prodotto",
+        "elasticita-della-domanda-al-prezzo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In concorrenza monopolistica, come dipende il potere di mercato di un'impresa dal grado di differenziazione e come si riflette nella domanda?",
+      "risposta": "Il potere di mercato è direttamente collegato alla differenziazione: quanto più il prodotto è percepito come diverso dagli acquirenti, tanto meno è elastica la domanda dell'impresa, perché mancano buoni sostituti e un rincaro fa perdere pochi clienti. Quanto meno è differenziato, tanto più la domanda è elastica e minore il potere di mercato dell'impresa."
+    },
+    {
+      "id": "u11-q004",
+      "lezione": "u11-l1",
+      "livello": "medio",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "concorrenza-monopolistica",
+        "extraprofitto",
+        "costo-medio"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa accade agli extraprofitti di un'impresa in concorrenza monopolistica nel passaggio dal breve al lungo periodo?",
+      "risposta": "Nel breve periodo il prezzo supera il costo marginale e l'impresa ottiene discreti extraprofitti. Poiché le barriere all'entrata sono modeste, questi attirano nuove imprese: le nicchie si restringono e la domanda di ciascuna diventa più elastica. Nel lungo periodo il prezzo di ogni nicchia diventa uguale al costo medio e gli extraprofitti si erodono, restando solo profitti normali."
+    },
+    {
+      "id": "u11-q005",
+      "lezione": "u11-l1",
+      "livello": "avanzato",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "concorrenza-monopolistica",
+        "costo-marginale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In concorrenza monopolistica, perché nel lungo periodo il prezzo supera comunque il costo marginale, anche se gli extraprofitti sono nulli?",
+      "risposta": "Perché ogni impresa ha una domanda inclinata e un po' di potere di mercato: massimizza il profitto dove il ricavo marginale eguaglia il costo marginale, ma il ricavo marginale è inferiore al prezzo, quindi il prezzo resta sopra il costo marginale. Nel lungo periodo l'entrata porta il prezzo al costo medio (extraprofitto nullo), ma non al costo marginale come in concorrenza perfetta."
+    },
+    {
+      "id": "u11-q006",
+      "lezione": "u11-l1",
+      "livello": "base",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "differenziazione-del-prodotto"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché la pubblicità è importante nei mercati di concorrenza imperfetta e come si lega al numero delle imprese?",
+      "risposta": "La pubblicità serve alle imprese per attrarre e fidelizzare i consumatori e per differenziare, agli occhi dei compratori, beni simili, creando nicchie di mercato. Nel grafico, al crescere dell'investimento in pubblicità il numero delle imprese diminuisce: il numero delle imprese non è un dato esterno ma dipende dalla struttura del mercato e dall'impegno pubblicitario necessario per conservare la clientela."
+    },
+    {
+      "id": "u11-q007",
+      "lezione": "u11-l1",
+      "livello": "base",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "concorrenza-monopolistica",
+        "barriere-all-entrata"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale combinazione descrive la concorrenza monopolistica?",
+      "opzioni": [
+        "Poche imprese, barriere forti e prodotto omogeneo o differenziato",
+        "Molte imprese, barriere modeste e prodotto differenziato",
+        "Una sola impresa, barriere forti e prodotto senza sostituti stretti",
+        "Molte imprese, nessuna barriera e prodotto omogeneo per tutte"
+      ],
+      "corretta": 1,
+      "spiegazione": "La concorrenza monopolistica ha molte imprese, barriere modeste e prodotti differenziati. Poche imprese con barriere forti descrivono un oligopolio, una sola impresa il monopolio, nessuna barriera con prodotto omogeneo la concorrenza perfetta."
+    },
+    {
+      "id": "u11-q008",
+      "lezione": "u11-l1",
+      "livello": "medio",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "differenziazione-del-prodotto",
+        "elasticita-della-domanda-al-prezzo"
+      ],
+      "tipo": "multipla",
+      "domanda": "Se i consumatori percepiscono come molto diverso il prodotto di un'impresa, come si presenta la domanda che essa vede?",
+      "opzioni": [
+        "Molto elastica, con minore potere di mercato",
+        "Perfettamente elastica, come in concorrenza perfetta",
+        "Poco elastica, con maggiore potere di mercato",
+        "Perfettamente rigida, come per un bene di Giffen"
+      ],
+      "corretta": 2,
+      "spiegazione": "Quanto più il prodotto è percepito diverso, tanto meno è elastica la domanda: pochi clienti passano al concorrente se il prezzo sale, e il potere di mercato è maggiore. La domanda perfettamente elastica è quella dell'impresa in concorrenza perfetta."
+    },
+    {
+      "id": "u11-q009",
+      "lezione": "u11-l1",
+      "livello": "medio",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "concorrenza-monopolistica",
+        "extraprofitto"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "In concorrenza monopolistica gli extraprofitti di breve periodo restano anche nel lungo periodo, perché la differenziazione del prodotto impedisce l'entrata di nuovi concorrenti.",
+      "vero": false,
+      "spiegazione": "Le barriere sono modeste: gli extraprofitti attirano nuovi produttori, che intaccano le nicchie, e nel lungo periodo il prezzo uguaglia il costo medio. La differenziazione non è completa e non basta a proteggere dagli entranti."
+    },
+    {
+      "id": "u11-q010",
+      "lezione": "u11-l1",
+      "livello": "medio",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "differenziazione-del-prodotto"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nei mercati di concorrenza imperfetta, quanto più cresce l'investimento in pubblicità, tanto più diminuisce il numero delle imprese sul mercato.",
+      "vero": true,
+      "spiegazione": "Il grafico del numero delle imprese in funzione dell'investimento in pubblicità è decrescente: le imprese investono in pubblicità per attrarre e fidelizzare i consumatori, e al crescere dell'investimento il numero delle imprese diminuisce."
+    },
+    {
+      "id": "u11-q011",
+      "lezione": "u11-l1",
+      "livello": "base",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "differenziazione-del-prodotto"
+      ],
+      "tipo": "completa",
+      "testo": "In concorrenza monopolistica ogni impresa crea una propria nicchia di mercato grazie alla {{differenziazione}} del prodotto, e gode di un potere di mercato legato al grado di diversità percepita.",
+      "spiegazione": "Il prodotto non è completamente differenziato, perché altri imprenditori possono intaccare la nicchia; la differenziazione è però la ragione del potere di mercato delle imprese."
+    },
+    {
+      "id": "u11-q012",
+      "lezione": "u11-l1",
+      "livello": "medio",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "concorrenza-monopolistica",
+        "extraprofitto",
+        "differenziazione-del-prodotto"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli della concorrenza monopolistica: caratteristiche, equilibrio di breve e di lungo periodo e ruolo della differenziazione.",
+      "traccia": "La concorrenza monopolistica è una forma di mercato intermedia: molte imprese, modeste barriere all'entrata, prodotti differenziati. Ogni impresa ha una nicchia e una domanda inclinata negativamente, con potere di mercato collegato al grado di differenziazione: più il prodotto è percepito diverso, meno elastica è la domanda.\n\nNel breve periodo il prezzo è maggiore del costo marginale e l'impresa ottiene discreti extraprofitti.\n\nGli extraprofitti attirano nuove imprese, perché le barriere sono basse: le nicchie si restringono e nel lungo periodo il prezzo diventa uguale al costo medio e gli extraprofitti si erodono.\n\nVa infine ricordato che il numero di imprese non è un dato, ma l'esito dell'equilibrio di lungo periodo: l'entrata si ferma quando l'extraprofitto è azzerato. Per questo in questi mercati si vedono tante imprese con prodotti simili ma non uguali, ciascuna con margini moderati e con una spesa pubblicitaria che serve a tenere la clientela.",
+      "punti": [
+        {
+          "testo": "Molte imprese e modeste barriere",
+          "chiavi": [
+            "molte",
+            "modeste"
+          ]
+        },
+        {
+          "testo": "La differenziazione crea la nicchia e il potere di mercato",
+          "chiavi": [
+            "differenzi",
+            "nicchia"
+          ]
+        },
+        {
+          "testo": "Nel breve periodo ci sono extraprofitti",
+          "chiavi": [
+            "breve",
+            "extraprofitt"
+          ]
+        },
+        {
+          "testo": "Nel lungo periodo il prezzo uguaglia il costo medio",
+          "chiavi": [
+            "lungo",
+            "costo medio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u11-q013",
+      "lezione": "u11-l1",
+      "livello": "medio",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "differenziazione-del-prodotto"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi il rapporto tra pubblicità, differenziazione del prodotto e numero di imprese nei mercati di concorrenza imperfetta.",
+      "traccia": "Nei mercati di concorrenza imperfetta le imprese investono in pubblicità per attrarre e fidelizzare i consumatori. La pubblicità differenzia agli occhi dei compratori beni simili e permette di creare nicchie, dove l'impresa ha potere su prezzo e quantità.\n\nLa differenziazione rende meno elastica la domanda dell'impresa e ne aumenta il potere di mercato.\n\nNel grafico, con il numero delle imprese N sulle ordinate e l'investimento in pubblicità sulle ascisse, la curva è decrescente: al crescere dell'investimento il numero delle imprese diminuisce, quindi il numero delle imprese non è esterno ma dipende dalla struttura del mercato.\n\nSi può riassumere dicendo che la pubblicità è lo strumento con cui l'impresa cerca di rendere meno elastica la propria domanda. Se ci riesce, aumenta il potere di mercato; ma poiché anche i concorrenti fanno lo stesso, la spesa pubblicitaria tende a pesare sui costi, e il risultato finale è un mercato con meno imprese di quelle che ci sarebbero senza pubblicità.",
+      "punti": [
+        {
+          "testo": "La pubblicità attira e fidelizza i consumatori",
+          "chiavi": [
+            "attira",
+            "fidelizz"
+          ]
+        },
+        {
+          "testo": "Differenzia beni simili e crea nicchie",
+          "chiavi": [
+            "differenzi",
+            "nicchie"
+          ]
+        },
+        {
+          "testo": "La domanda diventa meno elastica",
+          "chiavi": [
+            "elastic",
+            "domanda"
+          ]
+        },
+        {
+          "testo": "Più pubblicità significa meno imprese",
+          "chiavi": [
+            "meno",
+            "imprese"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u11-q014",
+      "lezione": "u11-l1",
+      "livello": "base",
+      "pagine": [
+        81,
+        82
+      ],
+      "concetti": [
+        "concorrenza-perfetta",
+        "concorrenza-monopolistica",
+        "monopolio"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascuna forma di mercato alla sua descrizione quanto a imprese, prodotto e barriere.",
+      "coppie": [
+        [
+          "Concorrenza perfetta",
+          "Molte imprese, prodotto omogeneo, nessuna barriera"
+        ],
+        [
+          "Concorrenza monopolistica",
+          "Molte imprese, prodotto differenziato, modeste barriere"
+        ],
+        [
+          "Monopolio",
+          "Una sola impresa, prodotto unico, barriere forti"
+        ],
+        [
+          "Oligopolio",
+          "Poche imprese con interazione strategica"
+        ]
+      ]
+    },
+    {
+      "id": "u11-q015",
+      "lezione": "u11-l2",
+      "livello": "base",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "oligopolio",
+        "teoria-dei-giochi"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è l'oligopolio e perché in questa forma di mercato si parla di interazione strategica?",
+      "risposta": "L'oligopolio è la forma di mercato con pochi produttori. A differenza della concorrenza perfetta e del monopolio, i produttori non agiscono in modo indipendente: ciascuno sceglie in base a ciò che pensa farà il concorrente. Questa interazione strategica apre la possibilità tanto della collusione quanto della competizione, ed è studiata dalla teoria dei giochi."
+    },
+    {
+      "id": "u11-q016",
+      "lezione": "u11-l2",
+      "livello": "base",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "strategia-dominante",
+        "equilibrio-di-nash"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra strategia dominante ed equilibrio di Nash nella teoria dei giochi?",
+      "risposta": "La strategia dominante è la migliore possibile per un giocatore qualunque sia la scelta degli altri: non dipende dalle mosse altrui. L'equilibrio di Nash è la situazione in cui nessun giocatore ha motivo di cambiare strategia, perché le strategie degli altri sono date e già incluse nel suo calcolo. Se tutti hanno una strategia dominante, la loro combinazione è un equilibrio di Nash."
+    },
+    {
+      "id": "u11-q017",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "dilemma-del-prigioniero",
+        "equilibrio-di-nash",
+        "efficienza-paretiana"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel dilemma del prigioniero, perché i due complici confessano anche se starebbero meglio tacendo entrambi?",
+      "risposta": "Perché per ciascuno confessare è la strategia dominante: se l'altro confessa, rischia 5 anni invece di 20; se l'altro tace, ottiene 0 anni invece di 1. Non conoscendo la scelta dell'altro, ciascuno confessa e hanno 5 anni a testa, l'equilibrio di Nash. L'esito efficiente in senso paretiano sarebbe il silenzio di entrambi, con un anno ciascuno, ma non si realizza."
+    },
+    {
+      "id": "u11-q018",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "dilemma-del-prigioniero",
+        "collusione",
+        "strategia-dominante"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nella matrice economica a due imprese con risultati (1,1), (3,0), (0,3), (2,2), qual è la strategia dominante e perché l'accordo per ridurre la produzione non regge?",
+      "risposta": "La strategia dominante è aumentare la produzione: se l'altra aumenta, si ottiene 1 invece di 0; se l'altra riduce, 3 invece di 2. Ridurre d'accordo darebbe 2 e 2, l'ottimo paretiano, ma senza un accordo vincolante ciascuna ha interesse ad aumentare. Si arriva all'equilibrio di Nash (1 e 1), subottimale per le imprese: per questo la collusione è difficile."
+    },
+    {
+      "id": "u11-q019",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "modello-di-cournot",
+        "oligopolio"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Due imprese hanno domanda P = 120 − Q e costo marginale 30. Nel modello di Cournot quanto produce ciascuna e a quale prezzo si vende?",
+      "risposta": "Il profitto dell'impresa 1 è (120 − q1 − q2 − 30) × q1: il ricavo marginale al netto del costo è 90 − 2q1 − q2, che si annulla per q1 = (90 − q2) ÷ 2, la funzione di reazione. Per simmetria q1 = q2 = q: q = (90 − q) ÷ 2, quindi q = 30. La produzione totale è 60 e il prezzo P = 120 − 60 = 60: tra il monopolio (45 a 75) e la concorrenza perfetta (90 a 30)."
+    },
+    {
+      "id": "u11-q020",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "modello-di-bertrand",
+        "modello-di-cournot"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale differenza distingue il modello di Bertrand da quello di Cournot?",
+      "opzioni": [
+        "Le imprese scelgono il prezzo, non la quantità",
+        "Le imprese scelgono la quantità, non il prezzo",
+        "Un'impresa leader sceglie prima delle altre",
+        "Il prezzo resta uguale anche se i costi cambiano"
+      ],
+      "corretta": 0,
+      "spiegazione": "In Bertrand la variabile strategica è il prezzo (e già con due imprese si arriva all'esito concorrenziale); in Cournot è la quantità. La presenza di un leader che sceglie per primo riguarda Stackelberg, la stabilità del prezzo al variare dei costi Sweezy."
+    },
+    {
+      "id": "u11-q021",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "modello-di-stackelberg"
+      ],
+      "tipo": "multipla",
+      "domanda": "Nel modello di Stackelberg, perché la strategia del leader viene decisa in modo da tenere già conto di come reagiranno i follower?",
+      "opzioni": [
+        "Il leader e i follower scelgono nello stesso istante senza conoscere le scelte altrui",
+        "Il leader prevede la risposta dei follower e decide ripartendo dall'ultima mossa",
+        "I follower impongono al leader il prezzo di mercato",
+        "Il leader ottiene sempre il risultato di concorrenza perfetta"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il leader muove per primo e prevede come risponderanno i follower: il processo dinamico si ricostruisce dall'ultima mossa alla prima. La scelta simultanea è propria di Cournot; i follower non impongono il prezzo; non è garantito l'esito concorrenziale."
+    },
+    {
+      "id": "u11-q022",
+      "lezione": "u11-l2",
+      "livello": "avanzato",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "modello-di-sweezy"
+      ],
+      "tipo": "multipla",
+      "domanda": "Secondo il modello di Sweezy, quale conseguenza ha la domanda ad angolo sul prezzo di un'impresa oligopolistica?",
+      "opzioni": [
+        "Il prezzo aumenta sempre quando i costi marginali calano",
+        "Il prezzo scende fino al costo marginale dell'impresa",
+        "Il prezzo è fissato da un'impresa leader del mercato",
+        "Il prezzo resta stabile al variare dei costi marginali"
+      ],
+      "corretta": 3,
+      "spiegazione": "Con una domanda ad angolo l'impresa prevede ricavi in calo sia con un aumento sia con una riduzione del prezzo, e lo mantiene al livello di equilibrio. La riduzione del costo marginale, entro certi limiti, non lo modifica. Le altre risposte descrivono altri modelli."
+    },
+    {
+      "id": "u11-q023",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "equilibrio-di-nash",
+        "efficienza-paretiana"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel dilemma del prigioniero l'equilibrio di Nash coincide con l'ottimo paretiano, perché nessun giocatore ha interesse a cambiare strategia da solo.",
+      "vero": false,
+      "spiegazione": "Nel dilemma del prigioniero l'equilibrio di Nash (5 anni a testa) è peggiore dell'ottimo paretiano (1 anno a testa). Nash significa che nessuno ha convenienza a cambiare da solo, non che l'esito sia efficiente."
+    },
+    {
+      "id": "u11-q024",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "modello-di-cournot"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Nel modello di Cournot ogni impresa sceglie la quantità supponendo che il concorrente non cambi la propria, e il prezzo dipende dalla quantità totale prodotta.",
+      "vero": true,
+      "spiegazione": "Il modello di Cournot descrive questa interazione sulle quantità: il prezzo non è dato, ma deriva dalla domanda di mercato in funzione della produzione totale. Dall'interazione nasce una funzione di reazione e l'esito sta tra monopolio e concorrenza perfetta."
+    },
+    {
+      "id": "u11-q025",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "modello-di-sweezy"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Secondo il modello di Sweezy, se un'impresa oligopolistica aumenta il prezzo gli altri la seguono, e se lo riduce gli altri non la seguono.",
+      "vero": false,
+      "spiegazione": "È il contrario: se un'impresa riduce il prezzo gli altri la seguono per non perdere quote, e la sua domanda è molto rigida; se lo aumenta gli altri non la seguono e la sua domanda è molto elastica, perché i clienti passano ai concorrenti."
+    },
+    {
+      "id": "u11-q026",
+      "lezione": "u11-l2",
+      "livello": "base",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "equilibrio-di-nash",
+        "john-nash"
+      ],
+      "tipo": "completa",
+      "testo": "L'equilibrio di {{Nash}} è la situazione di gioco in cui nessun giocatore ha motivo di cambiare strategia, perché quelle degli altri sono date e incluse nel proprio calcolo.",
+      "spiegazione": "Prende il nome da John Nash; non coincide necessariamente con l'ottimo paretiano, come mostra il dilemma del prigioniero."
+    },
+    {
+      "id": "u11-q027",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "dilemma-del-prigioniero",
+        "strategia-dominante",
+        "equilibrio-di-nash"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri il dilemma del prigioniero e lo applichi a due imprese oligopolistiche che devono decidere se aumentare o ridurre la produzione.",
+      "traccia": "Due complici interrogati separatamente possono confessare o tacere. Per ciascuno confessare è la strategia dominante: rischia 5 anni invece di 20 se l'altro confessa, 0 invece di 1 se tace. Entrambi confessano e hanno 5 anni: equilibrio di Nash, peggiore dell'ottimo paretiano, 1 anno a testa.\n\nPer due imprese i risultati sono 1 e 1 se entrambe aumentano la produzione, 3 e 0 o 0 e 3 se una sola aumenta, 2 e 2 se entrambe riducono. Aumentare è la strategia dominante, quindi l'equilibrio di Nash è 1 e 1.\n\nRidurre d'accordo darebbe 2 e 2 come un monopolista, ma senza accordo vincolante ognuno ha interesse ad aumentare: la collusione è instabile.\n\nLa lezione generale è che l'equilibrio di Nash descrive ciò che accade quando ognuno persegue il proprio interesse senza potersi vincolare. Per uscire dal dilemma servono accordi che si possano far rispettare, oppure ripetizioni del gioco e sanzioni; ma un accordo tra imprese per ridurre la produzione e alzare i prezzi è una collusione, vietata dalla disciplina antitrust.",
+      "punti": [
+        {
+          "testo": "Confessare è la strategia dominante di entrambi",
+          "chiavi": [
+            "confess",
+            "dominante"
+          ]
+        },
+        {
+          "testo": "L'equilibrio di Nash è peggiore dell'ottimo paretiano",
+          "chiavi": [
+            "nash",
+            "pareto"
+          ]
+        },
+        {
+          "testo": "Per le imprese aumentare la produzione è dominante",
+          "chiavi": [
+            "aumentare",
+            "imprese"
+          ]
+        },
+        {
+          "testo": "Senza accordo vincolante la collusione è instabile",
+          "chiavi": [
+            "accordo",
+            "vincolante"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u11-q028",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "modello-di-cournot",
+        "modello-di-bertrand",
+        "modello-di-stackelberg"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi descriva e confronti i modelli di oligopolio di Cournot, Bertrand e Stackelberg.",
+      "traccia": "In Cournot ogni impresa sceglie la quantità supponendo che il concorrente non cambi la sua; il prezzo dipende dalla quantità totale, nasce una funzione di reazione e l'esito sta tra monopolio e concorrenza perfetta.\n\nIn Bertrand le imprese competono sul prezzo, supponendo dato quello dei concorrenti: già con due imprese si arriva all'esito della concorrenza perfetta, purché interagiscano solo sul prezzo.\n\nIn Stackelberg c'è un leader che sceglie per primo, anticipando la risposta dei follower: le scelte si ricostruiscono dall'ultima mossa alla prima.\n\nLa differenza sta nella variabile scelta, quantità o prezzo, e nel modo in cui si muovono le imprese, simultaneo o in sequenza.\n\nRicordare la logica di ciascun modello aiuta a distinguerli: Cournot guarda alle quantità e dà un esito intermedio, Bertrand guarda ai prezzi e porta alla concorrenza perfetta, Stackelberg aggiunge la sequenza delle mosse e dà un vantaggio al leader. Nessuno è corretto in ogni caso: la scelta dipende dal mercato che si vuole descrivere.",
+      "punti": [
+        {
+          "testo": "Cournot sceglie le quantità e il prezzo dipende dal totale",
+          "chiavi": [
+            "cournot",
+            "quantit"
+          ]
+        },
+        {
+          "testo": "Bertrand sceglie il prezzo e porta alla concorrenza perfetta",
+          "chiavi": [
+            "bertrand",
+            "prezzo"
+          ]
+        },
+        {
+          "testo": "Stackelberg ha un leader che anticipa i follower",
+          "chiavi": [
+            "stackelberg",
+            "leader"
+          ]
+        },
+        {
+          "testo": "La differenza è variabile scelta e sequenza",
+          "chiavi": [
+            "sequenza",
+            "variabile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u11-q029",
+      "lezione": "u11-l2",
+      "livello": "avanzato",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "modello-di-sweezy",
+        "costo-marginale"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi il modello di Sweezy e perché i prezzi oligopolistici restano stabili anche se cambiano i costi marginali.",
+      "traccia": "Nei mercati oligopolistici si osserva che il prezzo resta costante anche quando le imprese hanno costi molto diversi.\n\nSe un produttore abbassa il prezzo, gli altri lo seguono per non perdere quote di mercato: vicino al prezzo di equilibrio la domanda che vede è molto rigida. Se lo alza, gli altri non lo seguono e la sua domanda è molto elastica, perché i consumatori si spostano verso i concorrenti.\n\nLa curva di domanda ha quindi un angolo nel prezzo di equilibrio. L'impresa prevede che i ricavi calino sia se riduce sia se aumenta il prezzo, e lo mantiene: i prezzi sono stabili anche se variano i costi marginali.\n\nIl modello ha il pregio di spiegare un fatto osservato, la rigidità dei prezzi, ma ha anche un limite: non spiega come si determini il prezzo di partenza. Dice perché, una volta raggiunto, il prezzo tende a restare dov'è, ma non dice come ci si è arrivati; per questo viene spesso integrato con i modelli che descrivono la collusione o la leadership di prezzo.",
+      "punti": [
+        {
+          "testo": "Se abbassa il prezzo gli altri lo seguono e la domanda è rigida",
+          "chiavi": [
+            "seguono",
+            "rigida"
+          ]
+        },
+        {
+          "testo": "Se lo alza gli altri non lo seguono e la domanda è elastica",
+          "chiavi": [
+            "elastic",
+            "alza"
+          ]
+        },
+        {
+          "testo": "La domanda ha un angolo nel prezzo di equilibrio",
+          "chiavi": [
+            "angolo"
+          ]
+        },
+        {
+          "testo": "Il prezzo resta stabile al variare dei costi",
+          "chiavi": [
+            "stabil",
+            "cost"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u11-q030",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "modello-di-stackelberg"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine i passaggi del modello di Stackelberg, dal ragionamento dell'impresa leader all'equilibrio del mercato oligopolistico.",
+      "elementi": [
+        "Il leader prevede come risponderanno i follower a ogni sua possibile scelta",
+        "Il leader sceglie la produzione migliore tenendo conto di quella risposta",
+        "I follower osservano la scelta del leader e vi si adattano",
+        "Il mercato raggiunge l'equilibrio con prezzo e quantità"
+      ],
+      "spiegazione": "Il leader ragiona a ritroso, partendo dalla risposta dei follower (l'ultima mossa) per decidere la propria (la prima); poi i follower si adattano e solo alla fine si forma l'equilibrio."
+    },
+    {
+      "id": "u11-q031",
+      "lezione": "u11-l2",
+      "livello": "medio",
+      "pagine": [
+        83,
+        85
+      ],
+      "concetti": [
+        "strategia-dominante",
+        "equilibrio-di-nash",
+        "dilemma-del-prigioniero",
+        "modello-di-sweezy",
+        "modello-di-bertrand"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun concetto della teoria dei giochi o modello di oligopolio alla definizione corretta.",
+      "coppie": [
+        [
+          "Strategia dominante",
+          "Migliore qualunque sia la scelta degli altri"
+        ],
+        [
+          "Equilibrio di Nash",
+          "Nessuno ha motivo di cambiare strategia"
+        ],
+        [
+          "Dilemma del prigioniero",
+          "Esito di equilibrio peggiore dell'ottimo paretiano"
+        ],
+        [
+          "Modello di Sweezy",
+          "Domanda ad angolo e prezzo stabile"
+        ],
+        [
+          "Modello di Bertrand",
+          "Competizione sul prezzo con esito concorrenziale"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Concorrenza monopolistica e oligopolio",
+    "figli": [
+      {
+        "testo": "Concorrenza monopolistica",
+        "figli": [
+          {
+            "testo": "Concorrenza monopolistica",
+            "nota": "molte imprese, modeste barriere",
+            "concetto": "concorrenza-monopolistica"
+          },
+          {
+            "testo": "Impresa price maker",
+            "nota": "domanda inclinata: un certo potere sul prezzo",
+            "concetto": "impresa-price-maker"
+          },
+          {
+            "testo": "Differenziazione del prodotto",
+            "nota": "crea la nicchia di mercato",
+            "concetto": "differenziazione-del-prodotto",
+            "figli": [
+              {
+                "testo": "Nicchia di mercato",
+                "nota": "l'impresa si comporta da piccolo monopolista"
+              },
+              {
+                "testo": "Elasticità della domanda",
+                "nota": "meno elastica se più differenziato",
+                "concetto": "elasticita-della-domanda-al-prezzo"
+              }
+            ]
+          },
+          {
+            "testo": "Barriere all'entrata",
+            "nota": "modeste: l'entrata è possibile",
+            "concetto": "barriere-all-entrata"
+          },
+          {
+            "testo": "Breve periodo",
+            "nota": "P maggiore di CMg",
+            "figli": [
+              {
+                "testo": "Extraprofitto",
+                "nota": "attira nuove imprese",
+                "concetto": "extraprofitto"
+              }
+            ]
+          },
+          {
+            "testo": "Profitto normale",
+            "nota": "nel lungo periodo l'entrata erode gli extraprofitti",
+            "figli": [
+              {
+                "testo": "Domanda più elastica",
+                "nota": "le nicchie si restringono"
+              },
+              {
+                "testo": "Costo medio",
+                "nota": "il prezzo diventa uguale al CMe",
+                "concetto": "costo-medio"
+              }
+            ],
+            "concetto": "profitto-normale"
+          },
+          {
+            "testo": "Pubblicità",
+            "nota": "più investimento, meno imprese"
+          }
+        ]
+      },
+      {
+        "testo": "Oligopolio",
+        "figli": [
+          {
+            "testo": "Oligopolio",
+            "nota": "pochi produttori",
+            "concetto": "oligopolio"
+          },
+          {
+            "testo": "Interazione strategica",
+            "nota": "ciascuno guarda alla mossa dell'altro"
+          },
+          {
+            "testo": "Barriere presenti",
+            "nota": "prodotto omogeneo o differenziato"
+          },
+          {
+            "testo": "Collusione",
+            "nota": "accordo per agire come una sola impresa",
+            "concetto": "collusione"
+          },
+          {
+            "testo": "Confronto",
+            "nota": "tra concorrenza perfetta e monopolio",
+            "figli": [
+              {
+                "testo": "Concorrenza perfetta",
+                "nota": "nessun potere sul prezzo",
+                "concetto": "concorrenza-perfetta"
+              },
+              {
+                "testo": "Monopolio",
+                "nota": "un solo produttore",
+                "concetto": "monopolio"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Teoria dei giochi",
+        "figli": [
+          {
+            "testo": "Teoria dei giochi",
+            "nota": "agenti razionali che interagiscono",
+            "concetto": "teoria-dei-giochi",
+            "figli": [
+              {
+                "testo": "Matrice dei pay-off",
+                "nota": "tabella dei risultati"
+              }
+            ]
+          },
+          {
+            "testo": "Strategia dominante",
+            "nota": "migliore qualunque sia la scelta altrui",
+            "concetto": "strategia-dominante"
+          },
+          {
+            "testo": "Equilibrio di Nash",
+            "nota": "nessuno cambia strategia",
+            "concetto": "equilibrio-di-nash",
+            "figli": [
+              {
+                "testo": "John Nash",
+                "nota": "ha dato il nome all'equilibrio",
+                "concetto": "john-nash"
+              }
+            ]
+          },
+          {
+            "testo": "Dilemma del prigioniero",
+            "nota": "Nash peggiore dell'ottimo",
+            "concetto": "dilemma-del-prigioniero",
+            "figli": [
+              {
+                "testo": "Efficienza paretiana",
+                "nota": "l'ottimo con 1 anno ciascuno",
+                "concetto": "efficienza-paretiana"
+              },
+              {
+                "testo": "Anni di pena 5 e 5",
+                "nota": "esito di Nash"
+              }
+            ]
+          },
+          {
+            "testo": "Dilemma in chiave economica",
+            "nota": "aumentare la produzione è dominante",
+            "figli": [
+              {
+                "testo": "Risultati 1 e 1",
+                "nota": "equilibrio di Nash"
+              },
+              {
+                "testo": "Risultati 2 e 2",
+                "nota": "ottimo paretiano, serve accordo vincolante"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Modelli di oligopolio",
+        "figli": [
+          {
+            "testo": "Modello di Cournot",
+            "nota": "scelta delle quantità",
+            "concetto": "modello-di-cournot",
+            "figli": [
+              {
+                "testo": "Funzione di reazione",
+                "nota": "produzione data quella altrui"
+              },
+              {
+                "testo": "Domanda di mercato",
+                "nota": "il prezzo dipende dalla quantità totale",
+                "concetto": "curva-di-domanda"
+              }
+            ]
+          },
+          {
+            "testo": "Modello di Bertrand",
+            "nota": "scelta del prezzo",
+            "concetto": "modello-di-bertrand",
+            "figli": [
+              {
+                "testo": "Mark-up nullo",
+                "nota": "prezzo uguale al costo marginale già con due imprese",
+                "concetto": "mark-up"
+              }
+            ]
+          },
+          {
+            "testo": "Modello di Stackelberg",
+            "nota": "leader e follower",
+            "concetto": "modello-di-stackelberg",
+            "figli": [
+              {
+                "testo": "Leader",
+                "nota": "sceglie per primo"
+              },
+              {
+                "testo": "Follower",
+                "nota": "si adattano alla scelta del leader"
+              }
+            ]
+          },
+          {
+            "testo": "Modello di Sweezy",
+            "nota": "domanda ad angolo",
+            "concetto": "modello-di-sweezy",
+            "figli": [
+              {
+                "testo": "Domanda sopra P0",
+                "nota": "molto elastica"
+              },
+              {
+                "testo": "Domanda sotto P0",
+                "nota": "molto rigida"
+              },
+              {
+                "testo": "Costo marginale",
+                "nota": "il prezzo non lo segue",
+                "concetto": "costo-marginale"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

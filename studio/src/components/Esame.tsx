@@ -1,7 +1,7 @@
 // Tracce d'esame dei docenti: badge «Chiesta all'esame · prof. X» ed elenco delle tracce collegate; chip di ruolo delle schede.
 import { corsoDi } from '../data/corsi';
 import { useCorso } from '../lib/data';
-import { classiDi, delCorso, fontiOrdinate, prof, tracceOrdinate } from '../lib/esame';
+import { classiDi, delCorso, fontiOrdinate, nomeFonte, senzaDocente, tracceOrdinate } from '../lib/esame';
 import { href } from '../lib/router';
 import { usePref } from '../lib/store';
 import { RUOLI, ruoloDomanda } from '../lib/grado';
@@ -13,7 +13,7 @@ export function useCorsoScelto(): string {
   return corsoDi(usePref().corso).id;
 }
 
-const titoloFonte = (f: FonteEsame, mia: boolean) => (mia
+const titoloFonte = (f: FonteEsame, mia: boolean) => senzaDocente(f) ? f.docente : (mia
   ? `Traccia d'esame di ${f.docente}, docente del tuo corso`
   : `Traccia d'esame di ${f.docente}, docente di un'altra classe${classiDi(f) ? ` (${classiDi(f)})` : ''}`);
 
@@ -29,7 +29,7 @@ export function BadgeEsame({ fonti, breve = false }: { fonti: Iterable<string>; 
     return (
       <span key={f.id} className={`chip chip-esame${mia ? '' : ' chip-esame-altra'}`} title={titoloFonte(f, mia)} data-esame={f.id}>
         <Icon n="esame" size={13} />
-        {breve ? prof(f.docente) : `Chiesta all'esame · ${prof(f.docente)}`}
+        {breve || senzaDocente(f) ? nomeFonte(f) : `Chiesta all'esame · ${nomeFonte(f)}`}
         {!mia && <span className="chip-esame-nota">altra classe</span>}
       </span>
     );
@@ -51,7 +51,7 @@ export function TracceEsame({ tracce, lezioni = true, compatto = false }: { trac
           <li key={t.id} className={mia ? '' : 'traccia-altra'} data-traccia={t.id}>
             <div className="traccia-testo">«{t.testo}»</div>
             <div className="traccia-meta">
-              <span title={titoloFonte(f, mia)}>{prof(f.docente)}{!mia && <> · <i>di un'altra classe{classiDi(f) ? ` (${classiDi(f)})` : ''}</i></>}</span>
+              <span title={titoloFonte(f, mia)}>{nomeFonte(f)}{!mia && <> · <i>di un'altra classe{classiDi(f) ? ` (${classiDi(f)})` : ''}</i></>}</span>
               {dove.map((l) => <a key={l!.id} href={href(`/lezione/${l!.id}`)} onClick={(e) => e.stopPropagation()}>{l!.titolo}</a>)}
               {t.domande.length > 0 && <a className="traccia-allena" href={href(`/allena?traccia=${t.id}`)} onClick={(e) => e.stopPropagation()}><Icon n="allena" size={13} /> Rispondi</a>}
             </div>

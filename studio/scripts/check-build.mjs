@@ -37,6 +37,7 @@ for (const d of originali) {
 const materie = manifest.materie.filter((m) => m.disponibile);
 assert(materie.length > 0, 'Nessuna materia generata: controllare le cartelle 05 - Contenuti');
 for (const m of materie) {
+  assert.deepEqual(m.fonti, [], `Il manifest non deve elencare i file locali di ${m.slug}`);
   assert(typeof m.file === 'string' && !m.file.startsWith('/'), `Percorso del corso non valido: ${m.slug}`);
   const c = json(m.file);
   assert.equal(c.materia.slug, m.slug);

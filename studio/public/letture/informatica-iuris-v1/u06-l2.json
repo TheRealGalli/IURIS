@@ -1,0 +1,198 @@
+{
+  "documento": "informatica-iuris-v1",
+  "edizione": 1,
+  "id": "u06-l2",
+  "titolo": "Ricerca normativa, Normattiva e processo telematico",
+  "da": 18,
+  "a": 19,
+  "lezione": "u06-l2",
+  "revisionata": true,
+  "blocchi": [
+    {
+      "id": "p018-b001",
+      "pagina": 18,
+      "markdown": "### Il software di interrogazione e i tipi di banca dati",
+      "concetti": []
+    },
+    {
+      "id": "p018-b002",
+      "pagina": 18,
+      "markdown": "La seconda componente è il programma di interrogazione, con la sua interfaccia grafica: confronta ciò che l'utente digita con il contenuto degli archivi e restituisce tutti i documenti in cui compaiono quei termini. Le banche dati giuridiche sono **testuali** quando contengono il testo integrale delle fonti, come leggi e sentenze, e **bibliografiche** quando offrono solo i riferimenti a testi reperibili in altre banche dati testuali o su siti internet. Dal punto di vista tecnico sono **online** se i dati stanno su un computer remoto raggiungibile via internet, e quindi si aggiornano di continuo, oppure **offline** se sono su supporti ottici come i DVD e si consultano anche senza connessione, ma si aggiornano meno spesso.",
+      "concetti": []
+    },
+    {
+      "id": "p018-b003",
+      "pagina": 18,
+      "markdown": "### Due modi di cercare",
+      "concetti": []
+    },
+    {
+      "id": "p018-b004",
+      "pagina": 18,
+      "markdown": "Le banche dati permettono due tipi di ricerca. La **[[ricerca-per-estremi-e-testuale|ricerca per estremi]]** non richiede competenze particolari: si scrivono la specie dell'atto, la data e il numero, ed è la strada giusta quando quegli elementi sono già noti. La **ricerca testuale** si fa con una o più parole chiave, e serve quando gli estremi non si conoscono. I termini scritti nei campi di ricerca formano la stringa di ricerca e si combinano con criteri booleani o di prossimità.",
+      "concetti": [
+        "ricerca-per-estremi-e-testuale"
+      ]
+    },
+    {
+      "id": "p018-b005",
+      "pagina": 18,
+      "markdown": "### Operatori booleani e di prossimità",
+      "concetti": [
+        "operatori-booleani"
+      ]
+    },
+    {
+      "id": "p018-b006",
+      "pagina": 18,
+      "markdown": "Con più parole chiave i risultati possono essere moltissimi e in parte fuori tema, perciò si collegano con [[operatori-booleani|operatori logici]]:",
+      "concetti": [
+        "operatori-booleani"
+      ]
+    },
+    {
+      "id": "p018-b007",
+      "pagina": 18,
+      "markdown": "- **AND** tra due o più termini pretende che compaiano tutti nel documento;\n- **OR** accetta i documenti in cui compare almeno uno dei termini;\n- **NOT**, messo prima di una parola, esclude i documenti che la contengono.",
+      "concetti": []
+    },
+    {
+      "id": "p018-b008",
+      "pagina": 18,
+      "markdown": "L'[[operatore-di-prossimita|operatore di prossimità]] **NEAR** seleziona i documenti in cui le parole chiave compaiono entrambe a una distanza non superiore a un massimo, che dipende dalla banca dati.",
+      "concetti": [
+        "operatore-di-prossimita"
+      ]
+    },
+    {
+      "id": "p018-b009",
+      "pagina": 18,
+      "markdown": "### Normattiva",
+      "concetti": [
+        "normattiva"
+      ]
+    },
+    {
+      "id": "p018-b010",
+      "pagina": 18,
+      "markdown": "**[[normattiva|Normattiva]]** è la banca dati testuale pubblica della normativa. Raccoglie gli atti normativi numerati comparsi sulla Gazzetta Ufficiale a partire dal 1861, cioè dall'unità d'Italia, e non dal 1946 come talvolta si legge. Di ogni atto si può leggere la versione originaria, quella in vigore a un giorno a scelta o quella multivigente; il portale è realizzato e gestito dall'Istituto Poligrafico e Zecca dello Stato.",
+      "concetti": [
+        "normattiva"
+      ]
+    },
+    {
+      "id": "p018-b011",
+      "pagina": 18,
+      "markdown": "Il portale offre due modalità di ricerca. Quella **semplice** riconosce riferimenti normativi e parole chiave nel testo e ordina i risultati per rilevanza. Se si digita «CAD», per esempio, il portale propone il Codice dell'amministrazione digitale. Suggerisce completamenti e può correggere errori di battitura. Quella **avanzata** permette di combinare gli estremi dell'atto con parole del titolo o del testo e di precisare la versione da consultare. La norma si può vedere nel testo iniziale o con gli aggiornamenti, ricostruendo la sua vita con la **[[multivigenza|multivigenza]]**. Dalla pagina iniziale c'è anche un collegamento al testo della Costituzione, raggiungibile pure dalla ricerca avanzata.",
+      "concetti": [
+        "multivigenza"
+      ]
+    },
+    {
+      "id": "p018-b012",
+      "pagina": 18,
+      "markdown": "### Altre banche dati gratuite",
+      "concetti": [
+        "banche-dati-pubbliche-gratuite"
+      ]
+    },
+    {
+      "id": "p018-b013",
+      "pagina": 18,
+      "markdown": "Sono consultabili da tutti senza costo:",
+      "concetti": []
+    },
+    {
+      "id": "p018-b014",
+      "pagina": 18,
+      "markdown": "- la banca dati delle pronunce della Corte costituzionale, con sentenze e ordinanze dal 1956;\n- le banche dati della giustizia amministrativa, con le pronunce del Consiglio di Stato e dei tribunali amministrativi regionali;\n- la banca dati delle decisioni della Corte dei conti;\n- [[banche-dati-pubbliche-gratuite|EUR-Lex]], che offre gratuitamente il diritto dell'Unione europea e altri documenti delle istituzioni europee.",
+      "concetti": [
+        "banche-dati-pubbliche-gratuite"
+      ]
+    },
+    {
+      "id": "p018-b015",
+      "pagina": 18,
+      "markdown": "Per rintracciare, ad esempio, una pronuncia del Consiglio di Stato del 1966 o della Corte dei conti del 2001 bisogna verificare la copertura temporale dell’archivio. La data dei primi documenti disponibili non garantisce che l’intera serie successiva sia completa.",
+      "concetti": []
+    },
+    {
+      "id": "p018-b016",
+      "pagina": 18,
+      "markdown": "Tra i portali di consultazione libera si citavano Summa Lex, del Ministero dell'economia, con atti primari e secondari dal 1865, e Diritto&Diritti, portale giuridico nato nel 1996 con norme e sentenze. Entrambi sono esempi storici di consultazione libera.",
+      "concetti": []
+    },
+    {
+      "id": "p019-b001",
+      "pagina": 19,
+      "markdown": "### L'informatica giudiziaria e il processo telematico",
+      "concetti": []
+    },
+    {
+      "id": "p019-b002",
+      "pagina": 19,
+      "markdown": "Con il nome di informatica giudiziaria si intende il passaggio del processo in forma digitale: atti e documenti nascono, si depositano e si custodiscono come documenti informatici, raccolti in un **[[fascicolo-informatico|fascicolo informatico]]**. Le regole sono diverse per ogni tipo di giudizio.",
+      "concetti": [
+        "fascicolo-informatico"
+      ]
+    },
+    {
+      "id": "p019-b003",
+      "pagina": 19,
+      "markdown": "### Il processo civile telematico",
+      "concetti": [
+        "processo-civile-telematico"
+      ]
+    },
+    {
+      "id": "p019-b004",
+      "pagina": 19,
+      "markdown": "Per il [[processo-civile-telematico|processo civile telematico]] (PCT) il deposito in rete degli atti degli avvocati è stato imposto per gradi a partire dal 30 giugno 2014, in forza del d.l. n. 179/2012. Con la riforma Cartabia, cioè il d.lgs. 10 ottobre 2022, n. 149, la disciplina è passata alle norme che attuano il codice di rito civile. Gli artt. 196-quater e 196-quinquies disp. att. c.p.c. fissano le regole attuali: il pubblico ministero, i difensori e chi sia stato nominato o delegato dal giudice depositano atti e documenti esclusivamente per via telematica, e telematico è anche il deposito di provvedimenti e verbali d'udienza. In caso di urgenza il capo dell’ufficio autorizza il deposito non telematico se il direttore generale dei servizi informativi automatizzati del Ministero della giustizia certifica il guasto dei sistemi. Il giudice può anche ordinare il deposito cartaceo di singoli atti o documenti necessari alla decisione, motivando specificamente la richiesta. Se il magistrato scrive un atto in forma elettronica lo sottoscrive con la firma digitale e lo inserisce nel fascicolo informatico. Quanto alle notifiche, gli avvocati usano di norma la PEC.",
+      "concetti": [
+        "processo-civile-telematico",
+        "fascicolo-informatico"
+      ]
+    },
+    {
+      "id": "p019-b005",
+      "pagina": 19,
+      "markdown": "### Il processo penale telematico",
+      "concetti": [
+        "processo-penale-telematico"
+      ]
+    },
+    {
+      "id": "p019-b006",
+      "pagina": 19,
+      "markdown": "Nel penale è stata la riforma del 2022, il d.lgs. 10 ottobre 2022, n. 150, a imporre che gli atti da compiere per iscritto siano formati e conservati in veste di documenti informatici (art. 110 c.p.p.), che atti, documenti, richieste e memorie vengano depositati solo con strumenti telematici (art. 111-bis c.p.p.) e che i fascicoli siano elettronici (art. 111-ter c.p.p.). Restano fuori dall’obbligo gli atti e documenti che non si possono acquisire in copia informatica per la loro natura o per specifiche esigenze processuali. Le parti e la persona offesa possono inoltre depositare anche con altre modalità gli atti che compiono personalmente. L'obbligo si applica ufficio per ufficio, seguendo un calendario che il Ministro della giustizia fissa con decreti: il d.m. n. 217/2023 e quelli seguenti, fino al d.m. n. 206/2025 e al d.m. n. 114/2026. Per depositare i difensori si servono del portale dedicato agli atti penali, mentre i magistrati lavorano con l'applicativo APP.",
+      "concetti": []
+    },
+    {
+      "id": "p019-b007",
+      "pagina": 19,
+      "markdown": "Il d.m. n. 114/2026 distingue uffici e procedimenti. Salve le eccezioni, l’esclusività del deposito telematico è prevista dal 1° luglio 2027 per la corte d’appello e la relativa procura generale, dal 1° gennaio 2028 per il giudice di pace, la Cassazione e la sua procura generale, dal 1° gennaio 2029 per gli uffici minorili e dal 1° gennaio 2030 per il tribunale di sorveglianza.",
+      "concetti": []
+    },
+    {
+      "id": "p019-b008",
+      "pagina": 19,
+      "markdown": "Per le impugnazioni dei provvedimenti del giudice di pace conta il 1° gennaio 2028, per la sezione minorile d’appello il 1° gennaio 2029. In materia di esecuzione la data è il 1° luglio 2029. Per le categorie speciali del comma 5-bis, lett. d), dell’art. 3 d.m. n. 217/2023, fra cui il mandato d’arresto europeo e le misure di prevenzione, è il 1° luglio 2030.",
+      "concetti": []
+    },
+    {
+      "id": "p019-b009",
+      "pagina": 19,
+      "markdown": "### Gli altri processi telematici e le banche dati oggi",
+      "concetti": []
+    },
+    {
+      "id": "p019-b010",
+      "pagina": 19,
+      "markdown": "Anche davanti ai giudici amministrativi si procede in forma telematica, e l'obbligo vale dal 1° gennaio 2017. Nel processo tributario la via telematica è la regola per i ricorsi presentati alle corti di giustizia tributaria. La giurisprudenza, del resto, si trova oggi in larga parte gratis in rete: la Cassazione rende consultabili le proprie decisioni più recenti, civili e penali, la Corte costituzionale tutte le sue decisioni dal 1956, la giustizia amministrativa i provvedimenti di Consiglio di Stato e TAR, mentre EUR-Lex contiene il diritto dell'Unione e le sentenze della Corte di giustizia. Normattiva, infine, conserva ogni atto normativo numerato apparso in Gazzetta Ufficiale dal 1861, e lo offre nel testo originario, in quello vigente alla data prescelta e in versione multivigente.",
+      "concetti": [
+        "normattiva",
+        "banche-dati-pubbliche-gratuite"
+      ]
+    }
+  ]
+}

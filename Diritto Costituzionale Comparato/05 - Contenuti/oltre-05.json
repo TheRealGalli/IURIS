@@ -1,0 +1,653 @@
+{
+  "voci": [
+    {
+      "oltre": "### Leggere insieme due schede diverse\n\nImmagina che un elettore riesca a identificare subito chi vince nel suo collegio. Basta questo per descrivere come sarà composta l’intera Camera? Ai Comuni britannici la somma delle vittorie nei singoli collegi fornisce il risultato parlamentare. Alla Camera italiana con le regole del 1993 ci si sarebbe fermati a una parte del quadro. Occorreva ricostruire anche la distribuzione della quota proporzionale e tenere conto del collegamento fra candidati e liste. Per confrontare i due ordinamenti conviene perciò indicare quanti deputati si eleggono nel collegio, quali voti restano da considerare altrove e come si individuano i beneficiari dei seggi residui. La semplice presenza di collegi uninominali è compatibile con risposte diverse a ciascuna domanda successiva.",
+      "fonti": [
+        {
+          "titolo": "Camera dei deputati, storia delle leggi elettorali",
+          "url": "https://www.camera.it/temiap/2022/08/02/OCD177-5660.pdf#page=47"
+        },
+        {
+          "titolo": "House of Commons Library, scrutini britannici",
+          "url": "https://researchbriefings.files.parliament.uk/documents/SN04458/SN04458.pdf#page=7"
+        }
+      ],
+      "daSapere": [
+        "Individua collegio e seggi in palio.",
+        "Distingui il riparto fra liste dalla scelta dei candidati."
+      ],
+      "id": "sistema-elettorale"
+    },
+    {
+      "oltre": "### Può perdere chi raccoglie più voti?\n\nTre collegi assegnano un seggio ciascuno e in ognuno votano cento persone. La lista A raccoglie 80 voti nel primo, 45 nel secondo e 45 nel terzo. B ottiene tutti gli altri. A ha dunque 170 voti contro i 130 di B. Se in ogni collegio si elegge il candidato più votato, però, B ottiene due seggi su tre. Perché? Il margine con cui A ha vinto nel primo collegio non si trasferisce negli altri due. Se si unissero i tre territori per ripartire i seggi col quoziente Hare e i resti maggiori, ogni lista avrebbe un seggio pieno. L’ultimo spetterebbe ad A per il resto di 70 contro 30.",
+      "fonti": [
+        {
+          "titolo": "House of Commons Library, collegi uninominali",
+          "url": "https://researchbriefings.files.parliament.uk/documents/SN04458/SN04458.pdf#page=7"
+        },
+        {
+          "titolo": "Commissione europea, manuale di osservazione elettorale",
+          "url": "https://fpi.ec.europa.eu/system/files/2026-02/Manual_MOE_UE_4th_2025_ES_web%20%282%29.pdf#page=48"
+        }
+      ],
+      "daSapere": [
+        "Prima somma i voti, poi conta le vittorie locali.",
+        "Risultato nazionale e vittorie di collegio possono divergere."
+      ],
+      "collegamenti": [
+        {
+          "da": "formula-elettorale",
+          "a": "parlamento",
+          "tipo": "influenza",
+          "etichetta": "incide sulla composizione del"
+        }
+      ],
+      "id": "formula-elettorale"
+    },
+    {
+      "oltre": "### Quanto conta la dimensione del collegio\n\nIn due circoscrizioni le tre liste raccolgono esattamente il 55, il 35 e il 10 per cento dei voti. Si usa il quoziente Hare con i resti più alti e nessuna soglia legale. Nella prima si assegnano tre seggi. Le quote ideali sono 1,65, 1,05 e 0,30. Dopo i due seggi interi, l’ultimo va alla prima lista, che ha il resto maggiore. La terza resta fuori. Nella seconda circoscrizione i seggi sono dieci. Le quote diventano 5,5, 3,5 e 1. Qualunque sia il criterio per risolvere la parità fra i due resti, la terza lista entra con un eletto. Un’identica percentuale nazionale non garantisce quindi la stessa possibilità di rappresentanza in ogni territorio.",
+      "fonti": [
+        {
+          "titolo": "Autorità elettorale federale tedesca, Hare e Niemeyer",
+          "url": "https://www.bundeswahlleiterin.de/en/service/glossar/h/hare-niemeyer.html"
+        },
+        {
+          "titolo": "Knesset, soglia elettorale",
+          "url": "https://main.knesset.gov.il/EN/About/Lexicon/Pages/ElectoralThreshold.aspx"
+        }
+      ],
+      "daSapere": [
+        "L’ampiezza della circoscrizione si misura in seggi.",
+        "La difficoltà di conquistare un posto può derivare dal riparto stesso."
+      ],
+      "id": "sistema-proporzionale"
+    },
+    {
+      "oltre": "### Quando entra una lista senza quoziente pieno\n\nSi distribuiscano quattro posti fra liste che raccolgono 48, 34 e 18 voti. Con il metodo Hare il quoziente è 25. La prima lista lo raggiunge una volta con un resto di 23 voti, la seconda una volta con un resto di 9, la terza nessuna volta e conserva tutti i suoi 18 voti come resto. Mancano ancora due seggi. Applicando il criterio dei resti maggiori, uno spetta alla prima lista e l’altro alla terza. Il risultato è dunque 2, 1, 1. Fermarsi alle parti intere lascerebbe incompleta l’elezione. Escludere la terza lista perché rimasta sotto 25 introdurrebbe una condizione di accesso estranea alle regole dell’esempio.",
+      "fonti": [
+        {
+          "titolo": "Autorità elettorale federale tedesca, riparto Hare e Niemeyer",
+          "url": "https://www.bundeswahlleiterin.de/en/service/glossar/h/hare-niemeyer.html"
+        }
+      ],
+      "daSapere": [
+        "I voti residui competono per gli ultimi posti.",
+        "La parte intera può essere zero anche per una lista che ottiene un seggio."
+      ],
+      "id": "metodo-del-quoziente"
+    },
+    {
+      "oltre": "### Un solo divisore cambia l’ultimo eletto\n\nTre liste ottengono rispettivamente 51, 31 e 18 voti per tre posti. Ordina i risultati delle divisioni senza arrotondare ai numeri interi. Con D’Hondt i due valori più elevati sono 51 e 31. Per il terzo posto si confrontano 25,5 della prima lista, 15,5 della seconda e 18 della terza. Il seggio va alla prima, che arriva così a due eletti. Con la sequenza classica di Sainte-Laguë i valori iniziali restano invariati. Al passaggio successivo la prima lista scende però a 17 e la seconda a poco più di 10. Questa volta il 18 della terza lista le assegna l’ultimo seggio. I tre gruppi avranno un rappresentante ciascuno.",
+      "fonti": [
+        {
+          "titolo": "Commissione europea, manuale di osservazione elettorale",
+          "url": "https://fpi.ec.europa.eu/system/files/2026-02/Manual_MOE_UE_4th_2025_ES_web%20%282%29.pdf#page=48"
+        },
+        {
+          "titolo": "Parlamento europeo, riparto Sainte-Laguë",
+          "url": "https://www.europarl.europa.eu/doceo/document/A-7-2011-0176-AM-007-008_EN.pdf#page=2"
+        }
+      ],
+      "daSapere": [
+        "D’Hondt usa i divisori 1, 2, 3 e così via.",
+        "Sainte-Laguë nella versione classica usa 1, 3, 5 e così via."
+      ],
+      "id": "metodo-dei-divisori"
+    },
+    {
+      "oltre": "### Una vittoria con trentanove voti\n\nIn un collegio uninominale tre candidati ricevono 39, 36 e 25 voti validi. La regola applicata ai Comuni britannici elegge il primo. È possibile dire che il 61 per cento degli elettori avrebbe preferito il secondo candidato al vincitore? La scheda non contiene questa informazione. Sappiamo solo che quei cittadini hanno votato per due concorrenti diversi. Se i sostenitori del terzo avessero potuto esprimere anche una seconda scelta, alcuni avrebbero potuto indicare proprio il primo. Il dato sulla maggioranza dei voti espressi va quindi tenuto distinto dalle ipotesi sulle preferenze successive. Lo stesso limite riguarda le previsioni sugli effetti di un accordo fra i candidati sconfitti.",
+      "fonti": [
+        {
+          "titolo": "House of Commons Library, sistema per la Camera dei comuni",
+          "url": "https://researchbriefings.files.parliament.uk/documents/SN04458/SN04458.pdf#page=7"
+        },
+        {
+          "titolo": "Electoral Commission, conteggio dei voti",
+          "url": "https://www.electoralcommission.org.uk/voting-and-elections/how-elections-work/how-votes-are-counted"
+        }
+      ],
+      "daSapere": [
+        "La precedenza si accerta nel singolo collegio.",
+        "La somma dei voti per i candidati sconfitti può superare i voti del vincitore."
+      ],
+      "id": "first-past-the-post"
+    },
+    {
+      "oltre": "### Cinquantuno per cento e ballottaggio ancora necessario\n\nIn una circoscrizione francese con 10.000 iscritti i suffragi espressi per i candidati sono 4.000. Per l’elezione all’Assemblea nazionale un candidato ne raccoglie 2.040, un altro 1.300 e il terzo 660. Il primo ha il 51 per cento dei suffragi espressi. Non raggiunge però i 2.500 voti corrispondenti a un quarto degli iscritti e dovrà affrontare un nuovo scrutinio. Per accedervi il riferimento ordinario è il 12,5 per cento degli iscritti, qui pari a 1.250 voti. Lo superano i primi due. Se lo superassero in tre potrebbero concorrere tutti e tre. Al secondo scrutinio è sufficiente precedere gli avversari. I due turni impiegano dunque criteri diversi per individuare il vincitore.",
+      "fonti": [
+        {
+          "titolo": "Codice elettorale francese, articolo L126",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006353299/2026-10-02"
+        },
+        {
+          "titolo": "Codice elettorale francese, articolo L162",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006353380/"
+        }
+      ],
+      "daSapere": [
+        "Primo turno francese con due condizioni cumulative.",
+        "L’accesso al secondo scrutinio dipende dagli iscritti."
+      ],
+      "collegamenti": [
+        {
+          "da": "sistema-a-doppio-turno",
+          "a": "rappresentanza-politica",
+          "tipo": "influenza",
+          "etichetta": "incide sulla"
+        }
+      ],
+      "id": "sistema-a-doppio-turno"
+    },
+    {
+      "oltre": "### Il secondo candidato supera il primo\n\nNell’elezione di un deputato australiano cento schede valide assegnano 44 prime scelte ad A, 35 a B e 21 a C. Nessuno arriva a 51. Si esclude C e si leggono le preferenze successive sulle sue schede. Diciassette indicano B prima di A, quattro indicano A prima di B. B raggiunge così 52 voti e viene eletto, mentre A si ferma a 48. Il passaggio decisivo è capire quali schede entrano nel nuovo conteggio. Le seconde scelte degli elettori di A e B non partecipano al trasferimento perché il loro primo candidato è ancora in gara. Ogni scheda continua ad avere il peso di un solo voto.",
+      "fonti": [
+        {
+          "titolo": "Australian Electoral Commission, Voting in Australia",
+          "url": "https://education.aec.gov.au/teacher-resources/files/voting-in-australia.pdf#page=18"
+        }
+      ],
+      "daSapere": [
+        "Si elimina chi raccoglie meno prime scelte.",
+        "I trasferimenti seguono l’ordine scritto dagli elettori."
+      ],
+      "id": "voto-alternativo"
+    },
+    {
+      "oltre": "### Quanti voti servono in più?\n\nUn partito ottiene 32.400 voti validi su un milione. Se applicassimo il limite del 3,25 per cento previsto per l’elezione della Knesset israeliana, resterebbe escluso per cento voti. Supponiamo ora che cento sostenitori in più decidano di recarsi alle urne. Il partito raggiungerebbe 32.500 voti, ma il totale salirebbe a 1.000.100. Il rapporto resterebbe di poco inferiore alla percentuale richiesta. Diverso è il caso in cui, a totale invariato, cento elettori abbandonino un altro partito per scegliere il primo. La differenza fra i due calcoli aiuta a capire perché la soglia si esprima come quota dei voti validi e non come numero fisso di consensi.",
+      "fonti": [
+        {
+          "titolo": "Knesset, storia delle soglie di ammissione",
+          "url": "https://main.knesset.gov.il/EN/About/Lexicon/Pages/ElectoralThreshold.aspx"
+        }
+      ],
+      "daSapere": [
+        "Israele dal 2014 con il 3,25 per cento.",
+        "Calcola la percentuale sui voti validi."
+      ],
+      "id": "soglia-di-sbarramento"
+    },
+    {
+      "oltre": "### Un risultato elettorale da leggere due volte\n\nUna coalizione è prima sia alla Camera sia al Senato. Alla Camera ottiene il 44 per cento dei voti validi e al Senato il 41. Soddisfa i requisiti della legge italiana del 2026 per ricevere il premio alla Camera? La verifica deve estendersi a entrambe le votazioni. Il risultato senatoriale resta sotto il 42 per cento e impedisce l’attribuzione. Se invece la coalizione superasse la soglia in entrambe, conservando il primo posto nazionale in ciascuna, si passerebbe al riparto. Alla Camera i settanta posti riservati al premio provengono dal totale da distribuire. Calcolare prima la quota proporzionale su tutto il contingente e aggiungervi poi settanta deputati significherebbe contare due volte gli stessi posti.",
+      "fonti": [
+        {
+          "titolo": "Gazzetta Ufficiale, legge n. 180 del 2026",
+          "url": "https://www.gazzettaufficiale.it/eli/id/2026/10/09/26G00201/sg"
+        },
+        {
+          "titolo": "Gazzetta Ufficiale, testo coordinato degli articoli elettorali",
+          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.codiceRedazionale=26A05611&atto.dataPubblicazioneGazzetta=2026-10-23&atto.tipoProvvedimento=LEGGE"
+        }
+      ],
+      "daSapere": [
+        "Primo posto e almeno il 42 per cento in entrambe le assemblee.",
+        "Alla Camera il tetto di 220 esclude l’Estero."
+      ],
+      "collegamenti": [
+        {
+          "da": "premio-di-maggioranza",
+          "a": "rapporto-di-fiducia",
+          "tipo": "influenza",
+          "etichetta": "può agevolare il"
+        }
+      ],
+      "id": "premio-di-maggioranza"
+    },
+    {
+      "oltre": "### Quale voto si esprime prima di novembre?\n\nNegli Stati Uniti la corsa per la candidatura presidenziale passa attraverso consultazioni organizzate secondo regole che possono cambiare da uno Stato all’altro e fra i partiti. Un elettore può votare con scheda segreta a una primaria. In un caucus convocato dal partito, invece, i partecipanti si incontrano e possono confrontarsi sulle candidature. Anche il caucus talvolta ricorre al voto segreto. La distinzione fra consultazione aperta e chiusa risponde a un’altra domanda, quella sull’affiliazione richiesta per partecipare. I risultati contano per l’assegnazione dei delegati alla convention del partito. Questi delegati partecipano alla scelta del candidato. Diversi sono i grandi elettori chiamati a esprimere il voto per la presidenza.",
+      "fonti": [
+        {
+          "titolo": "USAGov, primarie e caucus presidenziali",
+          "url": "https://www.usa.gov/primaries-caucuses"
+        },
+        {
+          "titolo": "Segretario di Stato dell’Iowa, organizzazione dei caucus",
+          "url": "https://sos.iowa.gov/news-resources/secretary-pate-issues-statement-iowa-caucuses"
+        }
+      ],
+      "daSapere": [
+        "Verifica chi convoca la consultazione.",
+        "Distingui i delegati del partito dai grandi elettori."
+      ],
+      "collegamenti": [
+        {
+          "da": "elezioni-primarie",
+          "a": "presidente-degli-stati-uniti",
+          "tipo": "influenza",
+          "etichetta": "precedono l’elezione del"
+        }
+      ],
+      "id": "elezioni-primarie"
+    },
+    {
+      "oltre": "### Confini e poteri del giudice federale\n\nCento elettori possono abitare in ciascuno di cinque collegi e tuttavia la divisione dei quartieri può favorire sistematicamente un partito. Se i sostenitori del rivale vengono concentrati in un solo collegio, vi vinceranno con un margine molto ampio. Dispersi negli altri quattro, potrebbero perdere ovunque di poco. In *Rucho v. Common Cause* del 2019 la Corte suprema statunitense ha esaminato la possibilità per i giudici federali di stabilire quando il vantaggio partitico diventi eccessivo. La maggioranza ha ritenuto che mancasse un criterio giuridico costituzionale sufficientemente preciso e ha classificato queste controversie come questioni politiche. La conclusione riguarda il ritaglio di parte e va tenuta distinta dal diverso problema della discriminazione razziale.",
+      "fonti": [
+        {
+          "titolo": "Corte suprema degli Stati Uniti, Rucho v. Common Cause",
+          "url": "https://www.supremecourt.gov/opinions/18pdf/18-422_9ol1.pdf#page=23"
+        }
+      ],
+      "daSapere": [
+        "Concentrare gli avversari in pochi collegi è il packing.",
+        "Disperderli fra più collegi è il cracking."
+      ],
+      "collegamenti": [
+        {
+          "da": "gerrymandering",
+          "a": "political-questions",
+          "tipo": "esempio-di",
+          "etichetta": "nel caso Rucho rientra fra le"
+        }
+      ],
+      "id": "gerrymandering"
+    },
+    {
+      "oltre": "### Chi ha comprato lo spazio pubblicitario?\n\nUna società versa denaro al comitato di un candidato. Un’altra acquista direttamente uno spazio per invitare gli elettori a sostenerlo, senza concordare la comunicazione con il candidato o il suo comitato. Nella disciplina federale statunitense il primo caso pone il problema dei contributi diretti e il secondo quello delle spese indipendenti. La decisione *Citizens United* del 2010 ha rimosso restrizioni a queste ultime anche per società e sindacati. Sarebbe quindi sbagliato dedurne una libertà generale di versare denaro ai candidati. Per confrontare il caso con i limiti australiani alle donazioni federali, applicabili dal 1° gennaio 2027, occorre identificare anche il destinatario dei fondi e il periodo di riferimento della disciplina.",
+      "fonti": [
+        {
+          "titolo": "Federal Election Commission, Citizens United v. FEC",
+          "url": "https://www.fec.gov/legal-resources/court-cases/citizens-united-v-fec/"
+        },
+        {
+          "titolo": "Federal Election Commission, spese indipendenti",
+          "url": "https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/understanding-independent-expenditures/"
+        },
+        {
+          "titolo": "Australian Electoral Commission, limiti ai doni",
+          "url": "https://www.aec.gov.au/FADReform/factsheets/gift-caps.htm"
+        }
+      ],
+      "daSapere": [
+        "Individua chi paga la comunicazione elettorale.",
+        "Verifica l’eventuale coordinamento con la campagna del candidato."
+      ],
+      "collegamenti": [
+        {
+          "da": "finanziamento-delle-campagne-elettorali",
+          "a": "diritti-politici",
+          "tipo": "influenza",
+          "etichetta": "condiziona l’esercizio dei"
+        }
+      ],
+      "id": "finanziamento-delle-campagne-elettorali"
+    },
+    {
+      "oltre": "### Chi può escludere un partito dalla competizione?\n\nL’art. 49 Cost. lega la libera associazione dei cittadini al concorso democratico nella determinazione della politica nazionale. Per ricostruire i limiti di questa libertà bisogna considerare anche il divieto, contenuto nella XII disposizione transitoria e finale, di riorganizzare il disciolto partito fascista. La Legge fondamentale tedesca segue una tecnica diversa. L’articolo 21 individua i presupposti per dichiarare incostituzionale un partito e disciplina separatamente la sua possibile esclusione dal finanziamento statale. Il Tribunale costituzionale federale è chiamato a pronunciarsi in entrambi i casi. La differenza fra le misure è concreta. Un’organizzazione può perdere il sostegno economico pubblico pur continuando a partecipare alla vita politica.",
+      "fonti": [
+        {
+          "titolo": "Senato, art. 49 Cost.",
+          "url": "https://www.senato.it/istituzione/la-costituzione/parte-i/titolo-iv/articolo-49"
+        },
+        {
+          "titolo": "Senato, XII disposizione transitoria e finale",
+          "url": "https://www.senato.it/istituzione/la-costituzione/disposizioni-transitorie-e-finali/xii"
+        },
+        {
+          "titolo": "Legge fondamentale tedesca, articolo 21",
+          "url": "https://www.gesetze-im-internet.de/gg/art_21.html"
+        }
+      ],
+      "daSapere": [
+        "Italia con il limite storico della XII disposizione.",
+        "Germania con due decisioni distinte affidate al Tribunale costituzionale federale."
+      ],
+      "collegamenti": [
+        {
+          "da": "partiti-politici",
+          "a": "tribunale-costituzionale-federale",
+          "tipo": "influenza",
+          "etichetta": "possono essere giudicati dal"
+        }
+      ],
+      "id": "partiti-politici"
+    },
+    {
+      "oltre": "### Tre componenti o tre camere?\n\nPer contare le camere può essere utile disegnare una riga per ciascun organo che discute il progetto, vota e può deliberare modifiche. Un’altra riga andrà riservata a chi interviene con la sanzione finale. Nel Regno Unito il primo elenco comprende i Comuni e i Lord. La Corona compare nel secondo, pur facendo parte della definizione costituzionale del Parlamento. Il termine tricameralismo descrive invece il Sudafrica del 1984. Qui esistevano tre assemblee differenziate secondo le categorie imposte dalla segregazione razziale. La moltiplicazione delle sedi deliberanti poteva perciò coesistere con l’esclusione della popolazione nera. Dopo il numero dei collegi occorre sempre chiedersi chi possa partecipare alla scelta dei rispettivi componenti.",
+      "fonti": [
+        {
+          "titolo": "Parlamento del Regno Unito, composizione",
+          "url": "https://www.parliament.uk/site-information/glossary/parliament/index/"
+        },
+        {
+          "titolo": "Parlamento del Sudafrica, evoluzione delle assemblee",
+          "url": "https://www.parliament.gov.za/storage/app/media/Pages/2024/14-08-2024_NCOP_Workshop/docs/session1/Deputy_Minister_Seiso_Mohai.pdf#page=10"
+        }
+      ],
+      "daSapere": [
+        "Nel Regno Unito la Corona partecipa alla legislazione.",
+        "Nel Sudafrica del 1984 erano previste tre camere."
+      ],
+      "collegamenti": [
+        {
+          "da": "parlamento",
+          "a": "royal-assent",
+          "tipo": "influenza",
+          "etichetta": "nel Regno Unito legifera con il"
+        }
+      ],
+      "id": "parlamento"
+    },
+    {
+      "oltre": "### Quale indicatore descrive meglio gli eletti?\n\nAl 1° gennaio 2026 le donne detenevano il 27,5 per cento dei seggi parlamentari nazionali nel mondo, contro il 27,2 per cento di un anno prima. Il progresso è dunque di 0,3 punti percentuali. Questo dato misura la composizione delle assemblee e da solo non rivela la posizione delle elette nei gruppi o nelle commissioni. Nel Senato statunitense si può porre una domanda ulteriore. Quanti cittadini fanno capo in media a ciascun seggio? Poiché ogni Stato esprime due senatori, la risposta cambia con la popolazione del territorio. Un’assemblea eletta direttamente può quindi rappresentare allo stesso modo gli Stati e in misura diversa i loro abitanti.",
+      "fonti": [
+        {
+          "titolo": "Unione interparlamentare, rappresentanza delle donne nel 2026",
+          "url": "https://www.ipu.org/news/press-releases/2026-03/womens-representation-in-parliament-sees-sluggish-gains"
+        },
+        {
+          "titolo": "Senato statunitense, XVII emendamento",
+          "url": "https://www.senate.gov/civics/constitution_item/constitution.htm"
+        }
+      ],
+      "daSapere": [
+        "Si possono contare gli elettori, gli eletti o i seggi per territorio.",
+        "Ogni misura risponde a una domanda diversa."
+      ],
+      "collegamenti": [
+        {
+          "da": "rappresentanza-politica",
+          "a": "senato-degli-stati-uniti",
+          "tipo": "influenza",
+          "etichetta": "negli USA è territoriale nel"
+        }
+      ],
+      "id": "rappresentanza-politica"
+    },
+    {
+      "oltre": "### Cosa succede dopo un emendamento?\n\nLa seconda camera cambia una parola che amplia i destinatari di un beneficio. Se occorre la volontà conforme dei due rami, il consenso già prestato dalla prima camera copre ancora soltanto il testo anteriore. Anche una correzione di piccole dimensioni può così imporre un nuovo passaggio. Per capire quanto sia estesa la parità bisogna poi cambiare oggetto. In Italia si può domandare se un governo sostenuto dalla sola Camera dei deputati abbia anche la fiducia richiesta dall’art. 94 Cost. La risposta è negativa. Negli Stati Uniti la parità nella legislazione lascia invece al Senato una competenza particolare sulle nomine presidenziali. In Svizzera l’articolo 148 pone le due assemblee su un piano di eguaglianza.",
+      "fonti": [
+        {
+          "titolo": "Confederazione svizzera, Costituzione federale, articolo 148",
+          "url": "https://www.parlament.ch/centers/documents/en/20220228_BV-en.pdf#page=57"
+        },
+        {
+          "titolo": "Senato, art. 94 Cost.",
+          "url": "https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-iii/sezione-i/articolo-94"
+        },
+        {
+          "titolo": "Senato USA, Costituzione federale",
+          "url": "https://www.senate.gov/civics/constitution_item/constitution.htm"
+        }
+      ],
+      "daSapere": [
+        "Verifica l’effetto di un emendamento della seconda camera.",
+        "Controlla a parte la fiducia e le nomine."
+      ],
+      "collegamenti": [
+        {
+          "da": "bicameralismo-paritario",
+          "a": "advice-and-consent",
+          "tipo": "collegato",
+          "etichetta": "negli USA coesiste con"
+        }
+      ],
+      "id": "bicameralismo-paritario"
+    },
+    {
+      "oltre": "### Dove si trova l’ultima parola\n\nIn Germania una controversia fra le due assemblee può condurre alla ricerca di un testo condiviso nel comitato di mediazione. Per valutare la posizione negoziale di ciascuna bisogna domandarsi che cosa accadrebbe se il tentativo fallisse. Quando serve il consenso del Bundesrat il Bundestag deve trovare una soluzione accettabile anche per i rappresentanti dei governi territoriali. Per le leggi soggette a opposizione, invece, la camera elettiva può respingere l’obiezione con la maggioranza richiesta. Cambia quindi la possibilità di portare a termine il procedimento anche senza accordo. Questa differenza aiuta a capire perché una medesima seconda camera possa esercitare una pressione molto diversa da un progetto all’altro.",
+      "fonti": [
+        {
+          "titolo": "Legge fondamentale tedesca, articolo 77",
+          "url": "https://www.gesetze-im-internet.de/gg/art_77.html"
+        },
+        {
+          "titolo": "Parlamento britannico, rapporti fra le Camere",
+          "url": "https://www.parliament.uk/about/faqs/house-of-lords-faqs/lords-legislation/"
+        }
+      ],
+      "daSapere": [
+        "Verifica se la seconda camera può soltanto ritardare la legge.",
+        "Distingui l’opposizione superabile dall’assenso indispensabile."
+      ],
+      "collegamenti": [
+        {
+          "da": "bicameralismo-asimmetrico",
+          "a": "parliament-acts",
+          "tipo": "collegato",
+          "etichetta": "nel Regno Unito risulta dai"
+        }
+      ],
+      "id": "bicameralismo-asimmetrico"
+    },
+    {
+      "oltre": "### Tre interventi parlamentari su una sola proposta\n\nIl Parlamento europeo ritiene necessario un intervento legislativo e a maggioranza dei propri membri invita la Commissione a proporlo. Se la Commissione decide di non procedere, deve motivare la scelta. Se presenta la proposta, durante l’esame possono intervenire anche le camere nazionali. Nei settori non esclusivi dispongono di otto settimane dalla trasmissione del progetto nelle lingue ufficiali per contestare con parere motivato il rispetto della sussidiarietà. Infine il Parlamento europeo discute ed eventualmente emenda il testo e nella procedura ordinaria lo adotta insieme al Consiglio dell’Unione. L’iniziativa sollecitata, il controllo sul livello di intervento e l’approvazione dell’atto coinvolgono così soggetti diversi e producono effetti distinti.",
+      "fonti": [
+        {
+          "titolo": "EUR-Lex, art. 225 TFUE",
+          "url": "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_225/oj/ita"
+        },
+        {
+          "titolo": "Parlamento europeo, poteri legislativi",
+          "url": "https://www.europarl.europa.eu/about-parliament/en/parliaments-powers/legislative-powers"
+        },
+        {
+          "titolo": "EUR-Lex, ruolo dei parlamenti nazionali",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=LEGISSUM%3Anational_parliaments"
+        }
+      ],
+      "daSapere": [
+        "Richiesta alla Commissione con la maggioranza dei membri del Parlamento europeo.",
+        "Otto settimane per i pareri nazionali sulla sussidiarietà."
+      ],
+      "collegamenti": [
+        {
+          "da": "procedimento-legislativo-comparato",
+          "a": "parlamento-europeo",
+          "tipo": "influenza",
+          "etichetta": "nell’UE coinvolge il"
+        }
+      ],
+      "id": "procedimento-legislativo-comparato"
+    },
+    {
+      "oltre": "### Un ritardo amministrativo, tre domande possibili\n\nUn ufficio accumula pratiche inevase. Un deputato italiano può interrogare il ministro per conoscere il numero di richieste pendenti e sapere se il Governo conosca la situazione. Se invece vuol discutere perché il ministero abbia destinato il personale ad altri compiti e che cosa intenda fare, può presentare un’interpellanza. La possibilità di discutere la risposta in Assemblea rende riconoscibile la responsabilità politica della scelta. Nell’esperienza svedese un cittadino può inoltre rivolgersi agli ombudsman parlamentari per segnalare irregolarità delle autorità pubbliche. Il Riksdag li nomina e la loro verifica riguarda la legalità della condotta degli uffici. Lo stesso ritardo può dunque sollevare problemi di indirizzo politico e di rispetto delle regole amministrative.",
+      "fonti": [
+        {
+          "titolo": "Camera dei deputati, Regolamento, interpellanze",
+          "url": "https://conoscere.camera.it/sites/conoscere/files/2024-12/Costituzione_e_Regolamento_2025.pdf#page=198"
+        },
+        {
+          "titolo": "Camera dei deputati, interrogazioni",
+          "url": "https://www.camera.it/libreria/1086/82008Q_TUTTI_IN_AULA_INTE_bassa.pdf#page=47"
+        },
+        {
+          "titolo": "Ombudsman parlamentari svedesi, funzioni",
+          "url": "https://www.jo.se/en/about-jo/"
+        }
+      ],
+      "daSapere": [
+        "I dati richiesti e i motivi della condotta sono oggetti diversi.",
+        "Gli ombudsman svedesi sono nominati dal Riksdag."
+      ],
+      "collegamenti": [
+        {
+          "da": "controllo-parlamentare",
+          "a": "difensore-civico",
+          "tipo": "collegato",
+          "etichetta": "in Svezia si avvale del"
+        }
+      ],
+      "id": "controllo-parlamentare"
+    },
+    {
+      "oltre": "### Dallo stanziamento al rendiconto\n\nUn ministero chiede risorse per rinnovare i laboratori delle scuole e promette di intervenire in tutte le province. Le Camere possono discutere la distribuzione degli stanziamenti quando esaminano il bilancio. Al termine dell’esercizio il rendiconto permette di verificare le somme effettivamente impegnate e pagate. Per misurare quanti laboratori funzionino serviranno anche informazioni sull’esecuzione degli interventi. Nel sistema italiano l’art. 81 Cost. richiede che il Governo presenti ogni anno il bilancio e il rendiconto consuntivo e che le Camere li approvino con legge. L’art. 72 Cost. aggiunge una garanzia sulla sede della decisione. L’approvazione dei bilanci e dei consuntivi richiede il passaggio in Assemblea.",
+      "fonti": [
+        {
+          "titolo": "Senato, art. 81 Cost.",
+          "url": "https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-ii/articolo-81"
+        },
+        {
+          "titolo": "Senato, art. 72 Cost.",
+          "url": "https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-ii/articolo-72"
+        }
+      ],
+      "daSapere": [
+        "Il bilancio indica gli interventi programmati.",
+        "Il rendiconto consente il confronto con la gestione svolta."
+      ],
+      "collegamenti": [
+        {
+          "da": "potere-della-borsa",
+          "a": "procedimento-legislativo-comparato",
+          "tipo": "influenza",
+          "etichetta": "richiede in Italia il"
+        }
+      ],
+      "id": "potere-della-borsa"
+    },
+    {
+      "oltre": "### Chi ha scritto la relazione conclusiva?\n\nUna commissione pubblica una relazione molto critica sull’attività di un’amministrazione. Per stabilire il valore del documento occorre ricostruire il mandato dell’organo. La commissione statunitense sugli attentati dell’11 settembre fu istituita con legge e operò come organismo indipendente. L’origine legislativa da sola non rende dunque la relazione un atto interno di una camera. In Italia le indagini parlamentari sul fenomeno mafioso hanno conosciuto una successione di commissioni a partire dalla legge del 1962. I poteri che l’art. 82 Cost. equipara a quelli dell’autorità giudiziaria servono a raccogliere elementi per la ricostruzione dei fatti. La relazione conclusiva può alimentare il dibattito e nuove iniziative legislative, senza decidere la responsabilità penale degli interessati.",
+      "fonti": [
+        {
+          "titolo": "Senato, prima commissione antimafia",
+          "url": "https://www.senato.it/leg17/2992"
+        },
+        {
+          "titolo": "National Commission on Terrorist Attacks Upon the United States, mandato",
+          "url": "https://www.9-11commission.gov/about/index.htm"
+        },
+        {
+          "titolo": "Senato, Costituzione della Repubblica italiana",
+          "url": "https://www.senato.it/sites/default/files/media-documents/Costituzione.pdf#page=39"
+        }
+      ],
+      "daSapere": [
+        "L’origine legislativa è compatibile con una commissione indipendente.",
+        "In Italia i poteri giudiziari riguardano la fase delle indagini."
+      ],
+      "id": "inchieste-parlamentari"
+    },
+    {
+      "oltre": "### Una perquisizione durante il procedimento\n\nL’autorità giudiziaria indaga su un parlamentare per un illecito estraneo alla sua attività rappresentativa. Dopo la revisione costituzionale del 1993 non occorre ottenere dalla Camera di appartenenza un permesso generale per procedere penalmente. Supponiamo ora che il magistrato ritenga necessaria una perquisizione domiciliare. La nuova domanda riguarda una misura specifica per la quale l’art. 68 Cost. richiede invece l’autorizzazione. Se si discute dell’esecuzione di una condanna irrevocabile che comporta la privazione della libertà personale, opera una delle eccezioni previste dal medesimo articolo. A ogni passaggio occorre dunque indicare l’atto da compiere. Il fatto che il processo possa proseguire lascia aperta la verifica delle condizioni per le singole misure.",
+      "fonti": [
+        {
+          "titolo": "Senato, art. 68 Cost.",
+          "url": "https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-i/articolo-68"
+        },
+        {
+          "titolo": "Camera dei deputati, revisione dell’articolo 68",
+          "url": "https://leg15.camera.it/cartellecomuni/leg14/RapportoAttivitaCommissioni/testi/01/01_cap06_sch01.htm"
+        }
+      ],
+      "daSapere": [
+        "Dal 1993 il procedimento penale può iniziare senza il consenso della Camera.",
+        "Le singole misure seguono regole proprie."
+      ],
+      "id": "immunita-parlamentari"
+    },
+    {
+      "oltre": "### Un’intervista dopo la seduta\n\nAll’uscita dall’aula un deputato illustra ai giornalisti il contenuto di un’iniziativa parlamentare. Durante l’intervista aggiunge una valutazione offensiva su una persona estranea all’iniziativa. Per esaminare la tutela prevista dall’art. 68 Cost. bisogna distinguere le due parti della dichiarazione e ricostruire il rapporto di ciascuna con la funzione esercitata. La circostanza che l’intervista sia avvenuta fuori dalla Camera non esclude di per sé la garanzia. Anche la sola qualità di parlamentare sarebbe insufficiente a estenderla a qualsiasi commento. Se la decisione della Camera genera un conflitto fra poteri, la Corte costituzionale verifica il fondamento del nesso funzionale, tutelando tanto l’autonomia parlamentare quanto i diritti delle persone interessate.",
+      "fonti": [
+        {
+          "titolo": "Corte costituzionale, sentenza n. 165 del 2026",
+          "url": "https://www.cortecostituzionale.it/scheda-pronuncia/2026/165"
+        },
+        {
+          "titolo": "Senato, art. 68 Cost.",
+          "url": "https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-i/articolo-68"
+        }
+      ],
+      "daSapere": [
+        "Una dichiarazione esterna richiede la verifica del nesso funzionale.",
+        "Nel conflitto si esaminano le attribuzioni della Camera."
+      ],
+      "collegamenti": [
+        {
+          "da": "insindacabilita-parlamentare",
+          "a": "giustizia-costituzionale",
+          "tipo": "collegato",
+          "etichetta": "può essere oggetto di"
+        }
+      ],
+      "id": "insindacabilita-parlamentare"
+    },
+    {
+      "oltre": "### Due tedeschi dello stesso territorio votano diversamente\n\nUn deputato eletto nel territorio di un Land dissente dalla politica del governo regionale e vota al Bundestag contro una misura sostenuta da quel governo. Ai sensi dell’articolo 38 della Legge fondamentale può farlo, poiché rappresenta il popolo nel suo insieme e risponde alla propria coscienza. Nel Bundesrat i partecipanti intervengono quali componenti dei governi dei Länder. L’articolo 51 assegna i voti al Land e ne richiede l’espressione unitaria. Una divergenza fra ministri della medesima delegazione, perciò, pone un problema che il voto individuale dei deputati non incontra. L’origine geografica comune di due persone non permette di dedurre la natura del loro incarico.",
+      "fonti": [
+        {
+          "titolo": "Legge fondamentale tedesca, articolo 38",
+          "url": "https://www.gesetze-im-internet.de/gg/art_38.html"
+        },
+        {
+          "titolo": "Legge fondamentale tedesca, articolo 51",
+          "url": "https://www.gesetze-im-internet.de/gg/art_51.html"
+        }
+      ],
+      "daSapere": [
+        "Per il Bundestag conta la posizione del singolo deputato.",
+        "Nel Bundesrat il Land deve esprimere unitariamente i suoi voti."
+      ],
+      "collegamenti": [
+        {
+          "da": "divieto-di-mandato-imperativo",
+          "a": "bundesrat",
+          "tipo": "collegato",
+          "etichetta": "non regola il voto unitario del"
+        }
+      ],
+      "id": "divieto-di-mandato-imperativo"
+    },
+    {
+      "oltre": "### Revocare una persona o rinnovare l’organo?\n\nNel 2003 gli elettori californiani decisero sulla permanenza in carica del governatore. Il caso bernese offre un confronto diverso. Secondo l’articolo 57 della costituzione cantonale, trentamila cittadine e cittadini possono chiedere in qualsiasi momento il rinnovo integrale anticipato del Gran Consiglio oppure del Consiglio esecutivo. Il deposito della domanda avvia un procedimento e lascia ancora in carica gli organi interessati. Entro tre mesi gli elettori si pronunciano sulla richiesta. Se la accolgono, si indicono subito nuove elezioni. L’autorità eletta completa il periodo che restava all’organo precedente. Per confrontare i due meccanismi bisogna quindi indicare insieme che cosa si vota e quale effetto temporale produce la decisione.",
+      "fonti": [
+        {
+          "titolo": "California Secretary of State, revoche popolari",
+          "url": "https://admin.cdn.sos.ca.gov/elections/recalls/ca-recall-history.pdf#page=14"
+        },
+        {
+          "titolo": "Costituzione del Cantone di Berna, articolo 57",
+          "url": "https://www.belex.sites.be.ch/api/fr/versions/3020/pdf_file#page=15"
+        }
+      ],
+      "daSapere": [
+        "Berna richiede 30.000 aventi diritto per l’iniziativa.",
+        "La richiesta di rinnovo è votata entro tre mesi."
+      ],
+      "collegamenti": [
+        {
+          "da": "recall",
+          "a": "democrazia-diretta",
+          "tipo": "esempio-di",
+          "etichetta": "è strumento di"
+        }
+      ],
+      "id": "recall"
+    },
+    {
+      "oltre": "### Come una minoranza può riportare il progetto in aula\n\nUna commissione italiana esamina un progetto con il potere di approvarlo in luogo dell’Assemblea. Se alcuni suoi membri ritengono opportuno un confronto più ampio, possono ottenere che il testo torni in aula? L’art. 72 Cost. riserva questa possibilità, prima dell’approvazione definitiva, al Governo, a un decimo dei componenti della Camera o a un quinto della commissione. La richiesta può riguardare la discussione e la votazione oppure l’approvazione finale con sole dichiarazioni di voto. Prima di calcolare le quote occorre però controllare la materia. Per esempio, un progetto elettorale richiede comunque la procedura ordinaria. Anche in Spagna la delega alle commissioni incontra limiti per specifiche materie.",
+      "fonti": [
+        {
+          "titolo": "Senato, art. 72 Cost.",
+          "url": "https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-ii/articolo-72"
+        },
+        {
+          "titolo": "Costituzione spagnola, articolo 75",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&p=20260520&tn=0"
+        }
+      ],
+      "daSapere": [
+        "In Italia un quinto della commissione può chiedere il ritorno in Assemblea.",
+        "Alcune materie richiedono comunque l’esame ordinario."
+      ],
+      "id": "commissioni-parlamentari"
+    },
+    {
+      "oltre": "### Un presidente scelto fra gli eletti di partito\n\nLa Camera dei comuni elegge lo Speaker fra persone che hanno già ottenuto un seggio. Un candidato alla presidenza può dunque aver partecipato fino a quel momento alla competizione come esponente di un partito. Al momento dell’elezione alla carica deve lasciare quel partito. Questa separazione rende credibile l’aspettativa che il presidente distribuisca la parola e applichi le regole senza favorire la precedente appartenenza. Negli Stati Uniti lo Speaker della Camera dei rappresentanti è invece anche un dirigente della maggioranza. Se si vuole prevedere l’effetto di un cambio di maggioranza sui lavori dell’aula, occorre considerare il diverso rapporto fra la presidenza e gli schieramenti politici.",
+      "fonti": [
+        {
+          "titolo": "Parlamento britannico, funzioni dello Speaker",
+          "url": "https://www.parliament.uk/business/commons/the-speaker/speaker-and-the-chamber/"
+        },
+        {
+          "titolo": "Camera dei rappresentanti degli Stati Uniti, leadership",
+          "url": "https://www.house.gov/leadership"
+        }
+      ],
+      "daSapere": [
+        "Ai Comuni il nuovo presidente lascia il proprio partito.",
+        "Alla Camera statunitense la presidenza è anche un incarico politico."
+      ],
+      "id": "speaker"
+    }
+  ],
+  "nuovi": []
+}

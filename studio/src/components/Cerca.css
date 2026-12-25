@@ -26,6 +26,14 @@
 .cerca-esc { font-size: 11px; border: 1px solid var(--line-2); border-radius: 5px; padding: 0 6px; line-height: 18px; }
 
 .cerca-stato { display: flex; align-items: center; gap: 8px; min-height: 30px; padding: 6px 18px; font-size: 12.5px; color: var(--ink-3); border-bottom: 1px solid var(--line); background: var(--surface-2); }
+.cerca-stato-riga { display: flex; align-items: center; border-bottom: 1px solid var(--line); background: var(--surface-2); }
+.cerca-stato-riga .cerca-stato { flex: 1; min-width: 0; border-bottom: 0; background: none; }
+.cerca-tutte {
+  flex: none; margin-right: 12px; padding: 3px 9px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface);
+  color: var(--ink-2); font: inherit; font-size: 12px; cursor: pointer; white-space: nowrap;
+}
+.cerca-tutte:hover { border-color: var(--ink-3); color: var(--ink); }
+.cerca-tutte:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .cerca-rotella { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--line-2); border-top-color: var(--accent); animation: cerca-gira .8s linear infinite; flex: none; }
 @keyframes cerca-gira { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .cerca-rotella { animation-duration: 2.4s; } }
@@ -98,6 +106,8 @@
   .cerca-chiudi svg { display: block; }
   .cerca-esc { display: none; }
   .cerca-stato { padding-left: max(14px, env(safe-area-inset-left)); }
+  .cerca-stato-riga { flex-wrap: wrap; }
+  .cerca-tutte { margin: 0 0 8px max(14px, env(safe-area-inset-left)); }
   .cerca-elenco { padding: 4px max(6px, env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) max(6px, env(safe-area-inset-left)); }
   /* in colonna le righe prendono la larghezza della voce: un titolo lungo su una riga sola non allarga la pagina */
   .cerca-voce { margin-left: 0; flex-direction: column; align-items: stretch; gap: 2px; padding: 10px; }

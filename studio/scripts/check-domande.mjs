@@ -56,7 +56,9 @@ try {
     }
     for (const f of corso.esame?.fonti ?? []) {
       const w = `${slug}/esame/${f.id}`;
-      if (!/^prof\. \p{Lu}/u.test(esameLib.prof(f.docente))) E(w, `docente «${f.docente}» non leggibile come «prof. Cognome»`);
+      if (esameLib.senzaDocente(f)) {
+        if (esameLib.nomeFonte(f) !== 'Quiz del fascicolo' || !f.corsi.length) E(w, 'fascicolo senza etichetta neutra o corso');
+      } else if (!/^prof\. \p{Lu}/u.test(esameLib.nomeFonte(f))) E(w, `docente «${f.docente}» non leggibile come «prof. Cognome»`);
       if (/@|prof\.|dott\./i.test(f.docente)) E(w, 'il docente va scritto con nome e cognome, senza titoli né indirizzi');
       for (const c of f.corsi) if (!CORSI.some((x) => x.id === c)) E(w, `corso «${c}» inesistente`);
       if (!(corso.esame.tracce.some((t) => t.fonte === f.id))) E(w, 'fonte senza tracce');
@@ -135,6 +137,8 @@ try {
   assert.equal(esameLib.prof('S.R. Alessandrì'), 'prof. Alessandrì');
   assert.equal(esameLib.prof('Maria De Luca'), 'prof. De Luca');
   assert.equal(esameLib.prof('Starace'), 'prof. Starace');
+  assert.equal(esameLib.prof('Maria Luisa Lo Giacco'), 'prof. Lo Giacco');
+  assert.equal(esameLib.prof('Paola Francesca Rizzi'), 'prof. Rizzi');
   {
     const q = (id, esame) => ({ id, tipo: 'aperta', esame });
     const finto = { corso: { domande: [q('a', ['x']), q('b', ['y']), q('c', ['x', 'y']), q('d', undefined), q('e', ['z'])] },

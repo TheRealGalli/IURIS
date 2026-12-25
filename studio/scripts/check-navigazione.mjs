@@ -108,10 +108,63 @@ for (const [nome, motore] of [['Chromium', chromium], ['WebKit', webkit]]) {
     await p.keyboard.press('Escape');
     verifica(await p.locator('[role="dialog"][aria-label="Cerca nel corso"]').count() === 0, `${nome}: Esc non chiude Cerca`);
 
+    // Il movimento della griglia delle materie non deve chiudere una scheda nel testo.
+    await materia(p, 'Diritto del lavoro').click();
+    await p.waitForFunction(() => JSON.parse(localStorage.getItem('iuris:v1:pref')).materia === 'diritto-del-lavoro');
+    await p.evaluate(() => { location.hash = '#/lezione/u24-l1'; });
+    const citazione = p.locator('article.prose a.ax[data-atto="l-604-1966"][data-art="8"]').first();
+    await citazione.evaluate((el) => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+    await citazione.hover();
+    const scheda = p.locator('.pop-articolo').filter({ hasText: '174/2026' });
+    await scheda.waitFor({ timeout: 8000 });
+    await p.locator('.side .materia-lista').evaluate((el) => el.dispatchEvent(new Event('scroll')));
+    await p.evaluate(() => new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(() => ok()))));
+    verifica(await scheda.isVisible(), `${nome}: il menu chiude la scheda della lezione`);
+    await citazione.click();
+    await p.locator('#norma-8 .norme-avviso').waitFor({ timeout: 8000 });
+    verifica(await p.locator('#norma-8 .norme-avviso a[href$="/2026/174"]').count() === 1, `${nome}: manca il rimando alla Corte`);
+    await p.goBack();
+    await citazione.waitFor();
+    verifica(p.url().endsWith('#/lezione/u24-l1'), `${nome}: indietro non riapre la lezione`);
+
+    await p.goto(base + '#/esami');
+    const elenco = p.locator('.elenco-esami');
+    await elenco.waitFor();
+    const schede = elenco.locator('.esami-griglia button');
+    const totale = await schede.count();
+    for (const width of [1280, 390]) {
+      await p.setViewportSize({ width, height: 800 });
+      await elenco.getByRole('button', { name: 'Secondo anno' }).click();
+      verifica(await schede.count() === 6, `${nome} ${width}: filtro secondo anno`);
+      const campo = elenco.getByRole('searchbox');
+      await campo.fill('barbieri');
+      verifica((await schede.allTextContents()).some(t => t.includes('Diritto del lavoro')), `${nome}: ricerca per docente`);
+      await schede.filter({ hasText: 'Diritto del lavoro' }).click();
+      await p.waitForURL('**/#/');
+      await pronto(p);
+      await p.goBack();
+      await campo.waitFor();
+      verifica(await campo.inputValue() === 'barbieri' &&
+        (await elenco.locator('.esami-filtri [aria-pressed=true]').innerText()) === 'Secondo anno',
+        `${nome} ${width}: indietro perde i filtri degli esami`);
+      await campo.fill('nessun-risultato');
+      await elenco.getByText('Cancella filtri').click();
+      verifica(await schede.count() === totale && totale > 6, `${nome}: ripristino elenco`);
+      verifica(await elenco.locator('.esami-griglia button:enabled').filter({ hasText: 'in arrivo' }).count() === 0, `${nome}: esame in preparazione attivo`);
+      verifica(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${nome}: elenco troppo largo`);
+      const nota = elenco.locator('.esami-nota').first();
+      if (await nota.count()) {
+        const testo = await nota.innerText();
+        await campo.fill(testo);
+        verifica((await schede.allTextContents()).some(t => t.includes(testo)), `${nome}: ricerca nelle note del programma`);
+        await campo.clear();
+      }
+    }
+
     verifica(pagina.length === 0, `${nome}: errori nel browser: ${pagina.join('; ')}`);
     console.log(`${nome}: ${errori.length === primaErrori ? 'navigazione rapida, risposte fuori ordine, piede desktop e Cerca verificati' : `${errori.length - primaErrori} problemi rilevati`}.`);
   } finally { libera(); liberaMappa(); await ctx.close(); await browser.close(); }
 }
 await new Promise((r) => server ? server.close(r) : r());
 assert.deepEqual(errori, [], errori.join('\n'));
-console.log(`Navigazione verificata: ${controlli} controlli su due browser, tre altezze desktop e tre materie.`);
+console.log(`Navigazione verificata: ${controlli} controlli su due browser, tre altezze desktop, primo e secondo anno.`);

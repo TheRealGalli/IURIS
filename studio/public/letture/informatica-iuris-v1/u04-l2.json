@@ -1,0 +1,157 @@
+{
+  "documento": "informatica-iuris-v1",
+  "edizione": 1,
+  "id": "u04-l2",
+  "titolo": "Hash, firma digitale e valore del documento informatico",
+  "da": 12,
+  "a": 13,
+  "lezione": "u04-l2",
+  "revisionata": true,
+  "blocchi": [
+    {
+      "id": "p012-b001",
+      "pagina": 12,
+      "markdown": "### La funzione di hash e il procedimento di firma",
+      "concetti": [
+        "funzione-di-hash"
+      ]
+    },
+    {
+      "id": "p012-b002",
+      "pagina": 12,
+      "markdown": "La [[firma-digitale|firma digitale]] non cifra l'intero documento, ma una stringa di lettere e numeri che ne deriva, chiamata **hash** o impronta (*[[funzione-di-hash|fingerprint]]*). Perché sia utile, l'hash deve avere tre qualità. Deve essere coerente: lo stesso messaggio produce sempre la stessa impronta. Deve sembrare casuale, così da non lasciare indovinare il contenuto. Deve essere non invertibile: dall'impronta è impossibile risalire al messaggio.",
+      "concetti": [
+        "firma-digitale",
+        "funzione-di-hash"
+      ]
+    },
+    {
+      "id": "p012-b003",
+      "pagina": 12,
+      "markdown": "L'hash garantisce che il documento non sia stato alterato durante il viaggio. Poiché è univoco, anche una modifica minima al testo ne cambia il valore. Il mittente genera l'impronta e la spedisce con il documento e con l'indicazione dell'algoritmo usato; il destinatario ne calcola una propria e la confronta con quella ricevuta.",
+      "concetti": [
+        "funzione-di-hash"
+      ]
+    },
+    {
+      "id": "p012-b004",
+      "pagina": 12,
+      "markdown": "La firma digitale vera e propria è l'hash cifrato con la chiave privata del mittente. Il procedimento è questo:",
+      "concetti": [
+        "firma-digitale",
+        "funzione-di-hash"
+      ]
+    },
+    {
+      "id": "p012-b005",
+      "pagina": 12,
+      "markdown": "- dal documento in chiaro si ricava l'hash;\n- l'hash si cifra con la chiave privata del mittente, e si ottiene la firma;\n- si invia un pacchetto con documento in chiaro, firma e certificato digitale del mittente;\n- il destinatario apre il certificato e controlla l'autorità emittente e il titolare;\n- ne estrae la chiave pubblica del mittente;\n- con quella chiave decifra la firma e ottiene l'hash inviato;\n- calcola l'hash del documento ricevuto e lo confronta con il primo.",
+      "concetti": [
+        "funzione-di-hash"
+      ]
+    },
+    {
+      "id": "p013-b001",
+      "pagina": 13,
+      "markdown": "### Documento informatico e firme elettroniche oggi",
+      "concetti": [
+        "documento-informatico",
+        "firme-elettroniche"
+      ]
+    },
+    {
+      "id": "p013-b002",
+      "pagina": 13,
+      "markdown": "Oggi la materia fa capo al d.lgs. n. 82/2005, il [[codice-dell-amministrazione-digitale|Codice dell'amministrazione digitale]] o CAD, ritoccato più volte, in particolare con i d.lgs. n. 179/2016 e n. 217/2017 e con il d.l. n. 76/2020. Il Codice va letto insieme al regolamento [[regolamento-eidas|eIDAS]], reg. (UE) n. 910/2014, che si applica direttamente dal 1° luglio 2016 e fissa per l'intera Unione le regole sull'identificazione elettronica e sui servizi fiduciari: firme, sigilli, marche temporali, recapito certificato, autenticazione dei siti.",
+      "concetti": [
+        "codice-dell-amministrazione-digitale",
+        "regolamento-eidas"
+      ]
+    },
+    {
+      "id": "p013-b003",
+      "pagina": 13,
+      "markdown": "### I tre livelli di firma",
+      "concetti": []
+    },
+    {
+      "id": "p013-b004",
+      "pagina": 13,
+      "markdown": "Le firme elettroniche sono di tre specie, a forza crescente. La **firma elettronica semplice** è qualsiasi dato elettronico che il firmatario associa a un documento per sottoscriverlo. La **firma elettronica avanzata** deve invece appartenere in modo univoco al firmatario, permettere di riconoscerlo, essere creata con strumenti che egli tiene sotto il suo solo controllo e legarsi al documento in modo che ogni alterazione successiva risulti evidente. La **[[firme-elettroniche|firma elettronica qualificata]]** è una firma di livello avanzato, generata da un dispositivo qualificato e poggiante su un certificato qualificato, emesso da un prestatore di servizi fiduciari qualificato: produce in ogni Stato membro gli stessi effetti di quella autografa. La firma digitale prevista dal CAD è una firma qualificata che usa le chiavi asimmetriche descritte sopra.",
+      "concetti": [
+        "firme-elettroniche",
+        "firma-digitale"
+      ]
+    },
+    {
+      "id": "p013-b005",
+      "pagina": 13,
+      "markdown": "### Il valore probatorio del documento informatico",
+      "concetti": [
+        "documento-informatico"
+      ]
+    },
+    {
+      "id": "p013-b006",
+      "pagina": 13,
+      "markdown": "Il peso del documento dipende dalla firma che porta (art. 20 d.lgs. n. 82/2005). Con firma digitale, con un'altra firma qualificata o con una firma avanzata, oppure se è stato formato dopo l'identificazione informatica dell'autore secondo un procedimento fissato dall'[[agenzia-per-l-italia-digitale|AgID]] che ne assicuri sicurezza, integrità e immodificabilità, il documento rispetta la forma scritta e ha il valore probatorio della [[scrittura-privata|scrittura privata]] (art. 2702 c.c.). Negli altri casi decide il giudice caso per caso, guardando proprio a quelle tre caratteristiche. Se risulta impiegato lo strumento di firma qualificata o digitale, si presume che lo abbia usato il suo titolare, a meno che questi provi il contrario (art. 20, comma 1-ter, d.lgs. n. 82/2005).",
+      "concetti": [
+        "agenzia-per-l-italia-digitale",
+        "scrittura-privata",
+        "codice-dell-amministrazione-digitale",
+        "firma-digitale"
+      ]
+    },
+    {
+      "id": "p013-b007",
+      "pagina": 13,
+      "markdown": "Per il procedimento di formazione conforme alle linee guida occorre anche che il documento sia chiaramente riconducibile al suo autore. L’efficacia probatoria riguarda la provenienza delle dichiarazioni. Resta distinta la verifica della verità di ciò che si dichiara.",
+      "concetti": []
+    },
+    {
+      "id": "p013-b008",
+      "pagina": 13,
+      "markdown": "Per alcuni atti valgono requisiti ulteriori. Salvo il caso della sottoscrizione autenticata, le scritture private informatiche indicate ai numeri da 1 a 12 dell’art. 1350 c.c. richiedono a pena di nullità la firma digitale o un’altra firma elettronica qualificata (art. 21 d.lgs. n. 82/2005). Per esempio, una firma avanzata non qualificata da sola non basta per la vendita di un immobile.",
+      "concetti": [
+        "firme-elettroniche",
+        "codice-dell-amministrazione-digitale",
+        "firma-digitale"
+      ]
+    },
+    {
+      "id": "p013-b009",
+      "pagina": 13,
+      "markdown": "### AgID e prestatori di servizi fiduciari",
+      "concetti": [
+        "agenzia-per-l-italia-digitale"
+      ]
+    },
+    {
+      "id": "p013-b010",
+      "pagina": 13,
+      "markdown": "Le regole di dettaglio si trovano nelle Linee guida emanate dall'AgID, l'Agenzia per l'Italia digitale, nata con il d.l. n. 83/2012 in sostituzione di DigitPA, che aveva a sua volta preso il posto del CNIPA. L'AgID tiene aggiornato l'elenco dei fornitori di servizi fiduciari qualificati e ne controlla l'attività: in particolare, il certificato qualificato di firma deve provenire da uno di questi prestatori.",
+      "concetti": [
+        "agenzia-per-l-italia-digitale"
+      ]
+    },
+    {
+      "id": "p013-b011",
+      "pagina": 13,
+      "markdown": "### Il portafoglio europeo di identità digitale",
+      "concetti": [
+        "portafoglio-europeo-di-identita-digitale"
+      ]
+    },
+    {
+      "id": "p013-b012",
+      "pagina": 13,
+      "markdown": "Il reg. (UE) 2024/1183 dell'11 aprile 2024, in vigore dal 20 maggio 2024 e noto come eIDAS 2, ha riformato il testo del 2014 introducendo il **[[portafoglio-europeo-di-identita-digitale|portafoglio europeo di identità digitale]]**: un'applicazione nella quale ciascuno tiene la propria identità e attestati elettronici di qualità personali, come patente, titoli di studio o certificati, decidendo caso per caso quali dati mostrare a chi li chiede. Entro la fine del 2026 ogni Stato membro deve metterne a disposizione almeno uno, e firmare con esso in modo qualificato, per usi non professionali, non costa nulla. In Italia l'art. 64-quater d.lgs. n. 82/2005, disciplina dal 2024 il sistema nazionale IT-Wallet. La soluzione pubblica nell’app IO consente di conservare in forma digitale tessera sanitaria, patente di guida e Carta europea della disabilità. Le eventuali soluzioni private richiedono l’accreditamento dell’AgID.",
+      "concetti": [
+        "portafoglio-europeo-di-identita-digitale",
+        "codice-dell-amministrazione-digitale",
+        "regolamento-eidas",
+        "agenzia-per-l-italia-digitale"
+      ]
+    }
+  ]
+}

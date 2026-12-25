@@ -1,0 +1,1502 @@
+{
+  "id": "u14",
+  "ordine": 14,
+  "titolo": "Consumo, spesa aggregata e moltiplicatore",
+  "capitolo": "cap. 24 (§§ 137–143)",
+  "pagine": [
+    98,
+    102
+  ],
+  "abstract": "L'unità spiega che cosa determina il livello del reddito nel breve periodo secondo l'impostazione keynesiana: la distanza tra PIL corrente e potenziale, la funzione di consumo e di risparmio, la domanda aggregata e il moltiplicatore. Poi vede come lo Stato (imposte, spesa, deficit) e le importazioni modificano il moltiplicatore e quali vincoli europei e costituzionali limitano il ricorso al debito.",
+  "note": "Aggiornato: dal 2024 le regole europee sul bilancio pubblico sono state riformate (soglie del 3% e del 60% del PIL confermate, ma con piani di medio termine). Nelle formule c indica la propensione marginale al consumo, che è tra 0 e 1.",
+  "noteRedazione": [
+    "Fonte unica: appunti dalle lezioni di economia politica (2021), pp. 98-102 del testo IURIS (= pp. 98-102 di fonte.txt, pp. 104-108 del PDF). Grafici descritti dal PDF: andamento in Italia di consumo, investimento e risparmio in percentuale del PIL (grafico piccolo, senza cifre leggibili: descritto solo l'ordine di grandezza, consumo intorno a quattro quinti, investimento e risparmio intorno a un quinto, linee quasi piatte); retta di consumo C = 8 + 0,7 Y e retta di risparmio S = −8 + 0,3 Y; retta di spesa aggregata AD, bisettrice a 45 gradi e spostamento parallelo con aumento di reddito maggiore.",
+    "p. 99 (fonte): la funzione di risparmio è scritta «S = −a − bY»; corretto in S = −a + (1 − b) Y (nel grafico S = −8 + 0,3 Y).",
+    "p. 100 (fonte): la domanda aggregata è presentata come somma di consumo e investimento «cioè dalla somma della funzione di consumo e di quella di risparmio»: corretto, il risparmio non è una spesa; aggiunti G e XN. Il moltiplicatore è 1/(1 − c) e Y = (a + I)/(1 − c): la fonte scrive «CSuss + I» (consumo di sussistenza più investimento). Nel grafico il +1 di spesa produce +1,5 di reddito: valori illustrativi, qui esempio nostro con c = 0,8. Formula del moltiplicatore con imposte proporzionali 1/(1 − c(1 − t)) e con importazioni: formule di manuale, non in fonte.",
+    "pp. 101-102: il tema del deficit spending è aggiornato (agg-06: reg. (UE) 2024/1263, reg. (UE) 2024/1264, dir. (UE) 2024/1265 del 29-30 aprile 2024, art. 81 Cost. come modificato dalla l. cost. n. 1/2012). Fonte: EUR-Lex, reg. (UE) 2024/1263; la formulazione resta prudente su aspetti di dettaglio (clausole, procedure) non verificati nei testi. La frase finale di p. 102 («la bilancia commerciale va in surplus nel caso in cui le esportazioni superano le importazioni») è ripresa nell'ultimo capoverso.",
+    "p. 101 (fonte): «le imposte riducono la propensione marginale al consumo»: più precisamente riducono la quota di reddito aggiuntivo che arriva alle famiglie e quindi la parte consumata; nel testo il moltiplicatore con imposte proporzionali.",
+    "Verifica (dicembre 2026): controllate pp. 98-102 (grafico statistico 2002-2017 nel PDF: consumi intorno all'80% del PIL, confermato), calcoli dei moltiplicatori e tutte le domande; corretti il paradosso del risparmio (il risparmio aggregato non cresce: resta pari all'investimento) e il periodo di aggiustamento del Patto riformato (quattro anni prolungabili fino a sette, art. 14 reg. (UE) 2024/1263), in sintesi, voce e testo IURIS."
+  ],
+  "lezioni": [
+    {
+      "id": "u14-l1",
+      "titolo": "PIL potenziale, consumo e risparmio",
+      "pagine": [
+        98,
+        99
+      ],
+      "minuti": 36,
+      "sintesi": "### PIL potenziale, PIL corrente e output gap\nIl [[prodotto-interno-lordo|PIL]] misura quanto un'economia produce, ma per capire se produce abbastanza bisogna confrontarlo con quanto potrebbe produrre. Il [[pil-potenziale|PIL potenziale]] è il massimo prodotto ottenibile quando tutti i fattori della produzione sono pienamente occupati: il capitale lavora a pieno ritmo e chi vuole lavorare ha un impiego. Il [[prodotto-interno-lordo|PIL]] corrente è invece ciò che il sistema produce in quel momento, che può essere diverso dal potenziale. La distanza tra i due è l'**output gap**, o vuoto di produzione: se il PIL corrente è inferiore al potenziale, l'output gap è negativo e una parte dei [[fattori-produttivi|fattori produttivi]] resta inutilizzata, con disoccupazione e capacità produttiva ferma. Se il PIL corrente supera il potenziale, l'economia è surriscaldata, e questo può far salire i prezzi.\nIl PIL potenziale è una stima, non un dato osservabile; ma l'idea è decisiva per l'impostazione keynesiana: se esiste un divario negativo, la politica economica può stimolare la domanda per avvicinare il PIL corrente a quello potenziale. Le componenti della domanda che bisogna conoscere sono il consumo, l'investimento, la spesa pubblica e le esportazioni nette. Un grafico sull'Italia degli anni dal 2002 al 2017 mostra tre linee quasi piatte: il consumo ben al di sopra, indicativamente intorno ai quattro quinti del PIL; investimento e risparmio vicini tra loro, intorno a un quinto. Il consumo è quindi la componente più grande della domanda, e capire come dipende dal reddito è il primo passo.\n### Il consumo e il reddito disponibile\nLe famiglie possono destinare il proprio reddito al consumo o al risparmio. Ciò su cui possono decidere è il [[reddito-disponibile|reddito disponibile]], cioè il reddito da [[fattori-produttivi|fattori produttivi]] più i trasferimenti dello Stato meno le imposte dirette: Y + B − Td. Se lo Stato non preleva né eroga nulla, il [[reddito-disponibile|reddito disponibile]] coincide con Y.\n### La funzione di consumo\nLa [[funzione-del-consumo|funzione di consumo]] descrive come il consumo delle famiglie dipende dal [[reddito-disponibile|reddito disponibile]]. Per semplificare si ipotizzano due cose. La prima è che il consumo sia una parte costante di ogni euro in più di reddito. La seconda è che esista un consumo anche con reddito zero, finanziato da sussidi, trasferimenti o aiuti familiari: è il **consumo di sussistenza**, indicato con a. La funzione è allora una retta, C = a + c·Y, che non parte dall'origine ma da un valore positivo sull'asse verticale. Nell'esempio il consumo di sussistenza è 8 e la pendenza è 0,7: C = 8 + 0,7·Y.\nLa pendenza della retta è la [[propensione-marginale-al-consumo|propensione marginale al consumo]], cioè la parte di ogni unità aggiuntiva di reddito che viene destinata al consumo. Con 0,7, per ogni euro in più di reddito se ne consumano 70 centesimi. Si suppone costante per semplicità, ma nella realtà diminuisce al crescere del reddito, perché chi guadagna di più consuma una percentuale minore del suo reddito: la [[funzione-del-consumo|funzione di consumo]] vera ha dunque un andamento curvo e meno ripido.\n### La funzione di risparmio\nPoiché il [[reddito-disponibile|reddito disponibile]] si consuma o si risparmia, la funzione di risparmio si ricava dalla [[funzione-del-consumo|funzione di consumo]]: S = Y − C. Se C = a + c·Y, allora S = −a + (1 − c)·Y. Nell'esempio S = −8 + 0,3·Y. Con reddito nullo il risparmio è negativo, perché chi vive di consumi di sussistenza non risparmia e può arrivare a indebitarsi. La pendenza della funzione di risparmio è la [[propensione-marginale-al-risparmio|propensione marginale al risparmio]], il complemento a 1 della [[propensione-marginale-al-consumo|propensione marginale al consumo]]: 1 − c, cioè 0,3.\n| Reddito Y | Consumo C = 8 + 0,7·Y | Risparmio S = Y − C |\n|---|---|---|\n| 0 | 8 | −8 |\n| 10 | 15 | −5 |\n| 20 | 22 | −2 |\n| 30 | 29 | 1 |\n| 40 | 36 | 4 |\nLa tabella mostra che ogni 10 euro di reddito in più fanno crescere il consumo di 7 e il risparmio di 3: ecco il significato delle due propensioni, che sommate danno sempre 1.",
+      "puntiChiave": [
+        "PIL potenziale: massimo prodotto con tutti i fattori pienamente occupati; PIL corrente: prodotto effettivo; output gap: la differenza.",
+        "Output gap negativo: parte dei fattori inutilizzata, spazio per stimolare la domanda.",
+        "Reddito disponibile: Y + B − Td; è ciò su cui le famiglie scelgono tra consumo e risparmio.",
+        "Funzione di consumo: C = a + c·Y, con a consumo di sussistenza e c propensione marginale al consumo.",
+        "Nell'esempio C = 8 + 0,7·Y: per ogni euro in più si consumano 70 centesimi.",
+        "Funzione di risparmio: S = Y − C = −a + (1 − c)·Y; nell'esempio S = −8 + 0,3·Y.",
+        "Propensione marginale al risparmio = 1 − propensione marginale al consumo.",
+        "Nella realtà la propensione marginale al consumo diminuisce al crescere del reddito: la funzione di consumo reale è curva."
+      ],
+      "memoria": [
+        {
+          "voce": "Funzione di consumo",
+          "dettaglio": "C = a + c·Y, con a consumo di sussistenza"
+        },
+        {
+          "voce": "Esempio",
+          "dettaglio": "C = 8 + 0,7·Y e S = −8 + 0,3·Y"
+        },
+        {
+          "voce": "Funzione di risparmio",
+          "dettaglio": "S = −a + (1 − c)·Y"
+        },
+        {
+          "voce": "Propensioni",
+          "dettaglio": "c + (1 − c) = 1"
+        },
+        {
+          "voce": "Output gap",
+          "dettaglio": "PIL corrente meno PIL potenziale"
+        }
+      ],
+      "concetti": [
+        "pil-potenziale",
+        "funzione-del-consumo",
+        "propensione-marginale-al-consumo",
+        "propensione-marginale-al-risparmio",
+        "reddito-disponibile",
+        "prodotto-interno-lordo",
+        "domanda-aggregata"
+      ]
+    },
+    {
+      "id": "u14-l2",
+      "titolo": "Spesa aggregata, moltiplicatore keynesiano e politica fiscale",
+      "pagine": [
+        100,
+        102
+      ],
+      "minuti": 40,
+      "sintesi": "### La domanda aggregata\nLa [[domanda-aggregata|domanda aggregata]], o [[domanda-aggregata|spesa aggregata]], è l'insieme degli acquisti di beni e servizi dell'economia. Nella versione più semplice è la somma di consumo e investimento: AD = C + I. Quando lo Stato e l'estero entrano nel quadro si aggiungono la spesa pubblica e le esportazioni nette: AD = C + I + G + XN. Il risparmio non è una spesa e non entra nella somma: è la parte del reddito che non viene consumata. Sul grafico, con il reddito Y sull'asse orizzontale e la domanda sull'asse verticale, si parte dalla retta del consumo e si aggiunge in verticale l'investimento, ottenendo la retta della spesa aggregata, che sale con la stessa pendenza del consumo ma più in alto. La bisettrice a 45 gradi indica i punti in cui la spesa è uguale al reddito: l'equilibrio è dove la retta AD la incrocia.\n### Il moltiplicatore keynesiano\nIl [[moltiplicatore-keynesiano|moltiplicatore keynesiano]] misura l'effetto sul reddito di una variazione di una componente autonoma della domanda, cioè indipendente dal reddito. Se aumenta l'investimento, la spesa pubblica o il consumo autonomo, il reddito cresce più della variazione iniziale: la retta AD si sposta in alto in parallelo e il nuovo equilibrio è più a destra, con un aumento di reddito maggiore dello spostamento.\nLa ragione è un effetto a catena. Un'impresa investe 10 e quella spesa diventa reddito per chi produce i beni: se la [[propensione-marginale-al-consumo|propensione marginale al consumo]] è 0,8, quei 10 diventano 8 di nuovi consumi, che sono redditi per altri, che consumano 6,4, e così via. La somma di 10 + 8 + 6,4 + … è 50, cioè 10 per 5. La formula del moltiplicatore è M = 1 ÷ (1 − c). Con c = 0,8 vale 5. Il reddito di equilibrio è Y = (a + I) ÷ (1 − c): con a = 10 e I = 20, Y = 30 ÷ 0,2 = 150; con I = 30, Y = 40 ÷ 0,2 = 200, cioè +50 per un aumento di investimento di 10.\nPoiché 0 < c < 1, il moltiplicatore è sempre maggiore di 1. Se non si risparmiasse nulla (c vicino a 1), il moltiplicatore crescerebbe senza limiti; se si risparmiasse tutto (c = 0), non ci sarebbe alcun effetto moltiplicativo e M varrebbe 1. Nel linguaggio comune si dice che serve a «far girare l'economia»: le risorse immesse, passando di mano in mano, si moltiplicano. È un meccanismo di breve-medio periodo, che agisce stimolando il reddito tramite la domanda.\n### Il paradosso del risparmio\nSe il moltiplicatore è tanto più forte quanto più si consuma, un'economia con alto tasso di risparmio ha un effetto moltiplicativo più debole. Da qui il [[paradosso-del-risparmio|paradosso del risparmio]]: se tutti risparmiano di più, la [[domanda-aggregata|domanda aggregata]] scende, il reddito cala e il risparmio complessivo non cresce: resta pari all'investimento, e diminuisce se con il reddito calano anche gli investimenti. Il paradosso vale per il [[breve-e-lungo-periodo|breve periodo]], quando si guarda alla domanda. Nel [[breve-e-lungo-periodo|lungo periodo]], quando la politica economica agisce dal lato dell'offerta, il risparmio non è dannoso perché finanzia gli investimenti.\n### Lo Stato e la politica fiscale\nLa [[politica-fiscale|politica fiscale]] è l'insieme delle decisioni dello Stato su spesa pubblica e tassazione. Agisce sulla [[domanda-aggregata|domanda aggregata]] in due modi. Le imposte riducono l'effetto del moltiplicatore, perché sottraggono reddito alle famiglie e riducono la parte di ogni euro aggiuntivo che viene consumata: con un'aliquota proporzionale t il moltiplicatore diventa 1 ÷ [1 − c·(1 − t)], e con c = 0,8 e t = 0,25 vale 2,5 invece di 5. Una spesa pubblica maggiore delle imposte, che tiene alto il reddito, è il [[deficit-spending|deficit spending]] di tipo keynesiano, e produce l'accumulo di [[debito-pubblico|debito pubblico]].\n### Esportazioni e importazioni\nLe importazioni aumentano con il reddito: poiché sono proporzionali al reddito, come le imposte, sgonfiano il moltiplicatore, perché parte della spesa aggiuntiva va a beni prodotti all'estero e non torna alle imprese nazionali. Con una propensione marginale alle importazioni m, il moltiplicatore diventa 1 ÷ [1 − c·(1 − t) + m]: con m = 0,1 vale 2 nell'esempio precedente. La [[bilancia-commerciale|bilancia commerciale]] è in surplus quando le esportazioni superano le importazioni.\n### I vincoli europei e costituzionali sul deficit\nIl [[deficit-spending|deficit spending]] oggi è limitato dal diritto. La [[politica-fiscale|politica fiscale]] dei Paesi dell'Unione europea è vincolata dal [[patto-di-stabilita-e-crescita|Patto di stabilità e crescita]], riformato nel 2024 con tre atti pubblicati il 30 aprile: il reg. (UE) 2024/1263, che riguarda il braccio preventivo, il reg. (UE) 2024/1264, che modifica il reg. (CE) n. 1467/97 sulla procedura per i disavanzi eccessivi, e la dir. (UE) 2024/1265 sui quadri di bilancio nazionali. Restano i valori di riferimento del 3% del [[prodotto-interno-lordo|PIL]] per il disavanzo e del 60% del [[prodotto-interno-lordo|PIL]] per il debito; ogni Stato presenta un piano strutturale di bilancio di medio termine con un percorso della spesa netta, con un periodo di aggiustamento di quattro anni che può essere prolungato fino a sette, e sono previste clausole di salvaguardia generale e nazionali.\nIn Italia l'art. 81 Cost., riformato dalla l. cost. n. 1/2012, impone l'[[equilibrio-di-bilancio|equilibrio di bilancio]]: lo Stato assicura l'equilibrio tra entrate e spese tenendo conto del ciclo economico, e il ricorso all'indebitamento è consentito solo per gli effetti del ciclo o per eventi eccezionali. Il deficit di tipo keynesiano resta quindi possibile solo entro questi limiti.\n| | Deficit spending keynesiano | Equilibrio di bilancio |\n|---|---|---|\n| Spesa e imposte | Spesa maggiore delle imposte | Entrate e spese in equilibrio |\n| Effetto sul reddito | Stimola la domanda con il moltiplicatore | Evita l'accumulo di debito |\n| Limiti | Patto di stabilità e art. 81 Cost. | Eccezioni per ciclo ed eventi eccezionali |",
+      "puntiChiave": [
+        "Domanda aggregata: AD = C + I (più G e XN); il risparmio non è una spesa.",
+        "Equilibrio: dove la retta AD incrocia la bisettrice a 45 gradi, cioè dove spesa e reddito coincidono.",
+        "Moltiplicatore keynesiano: M = 1 ÷ (1 − c); il reddito cresce più della componente autonoma.",
+        "Y = (a + I) ÷ (1 − c): con c = 0,8 il moltiplicatore è 5; I da 20 a 30 porta Y da 150 a 200.",
+        "c tra 0 e 1: il moltiplicatore è sempre maggiore di 1; con c = 0 varrebbe 1.",
+        "Paradosso del risparmio: in breve periodo, più si risparmia più il reddito cala.",
+        "Imposte e importazioni riducono il moltiplicatore: 1 ÷ [1 − c(1 − t)] e 1 ÷ [1 − c(1 − t) + m].",
+        "Deficit spending: spesa maggiore delle imposte, accumula debito; vincoli: Patto di stabilità (3% e 60% del PIL, riforma 2024) e art. 81 Cost."
+      ],
+      "memoria": [
+        {
+          "voce": "Moltiplicatore",
+          "dettaglio": "1 ÷ (1 − c), con c tra 0 e 1"
+        },
+        {
+          "voce": "Esempio",
+          "dettaglio": "c = 0,8, moltiplicatore 5; Y = (a + I) ÷ (1 − c)"
+        },
+        {
+          "voce": "Paradosso del risparmio",
+          "dettaglio": "più risparmio, meno reddito nel breve"
+        },
+        {
+          "voce": "Patto di stabilità",
+          "dettaglio": "3% del PIL (disavanzo), 60% (debito); riforma 2024"
+        },
+        {
+          "voce": "Art. 81 Cost.",
+          "dettaglio": "equilibrio di bilancio, l. cost. n. 1/2012"
+        }
+      ],
+      "concetti": [
+        "domanda-aggregata",
+        "moltiplicatore-keynesiano",
+        "paradosso-del-risparmio",
+        "politica-fiscale",
+        "deficit-spending",
+        "debito-pubblico",
+        "patto-di-stabilita-e-crescita",
+        "equilibrio-di-bilancio",
+        "propensione-marginale-al-consumo",
+        "bilancia-commerciale",
+        "john-maynard-keynes"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "pil-potenziale",
+      "nome": "PIL potenziale e output gap",
+      "tipo": "concetto",
+      "alias": [
+        "PIL corrente",
+        "output gap",
+        "gap di produzione"
+      ],
+      "breve": "Massimo prodotto con tutti i fattori pienamente occupati; l'output gap è la sua distanza dal PIL corrente.",
+      "definizione": "Il PIL potenziale è il massimo prodotto che un'economia può ottenere quando tutti i fattori produttivi, lavoro e capitale, sono pienamente occupati. Il PIL corrente è invece il prodotto effettivo del periodo. La differenza tra i due è l'output gap: se il corrente è inferiore al potenziale il gap è negativo, una parte dei fattori resta inutilizzata e c'è disoccupazione; se lo supera l'economia è surriscaldata e i prezzi tendono a salire. Il potenziale non si osserva direttamente ma si stima. L'idea è alla base della politica keynesiana di stimolo e della regola di Taylor, che guarda alla crescita rispetto al potenziale.",
+      "pagine": [
+        98,
+        98
+      ]
+    },
+    {
+      "id": "funzione-del-consumo",
+      "nome": "Funzione del consumo",
+      "tipo": "concetto",
+      "alias": [
+        "funzione di consumo",
+        "retta di consumo"
+      ],
+      "breve": "Relazione tra consumo e reddito disponibile: C = a + c·Y, con consumo di sussistenza a e propensione marginale c.",
+      "definizione": "Relazione che lega il consumo delle famiglie al loro reddito disponibile. Nella forma semplificata è una retta, C = a + c·Y: a è il consumo di sussistenza, che esiste anche con reddito nullo e si finanzia con trasferimenti o aiuti familiari; c, la pendenza, è la propensione marginale al consumo, costante per ipotesi. Nell'esempio C = 8 + 0,7·Y. Nella realtà la propensione diminuisce al crescere del reddito e la funzione è curva. Dalla funzione di consumo si ricava, per differenza dal reddito, quella di risparmio; sommando l'investimento si ottiene la domanda aggregata.",
+      "pagine": [
+        99,
+        99
+      ]
+    },
+    {
+      "id": "propensione-marginale-al-consumo",
+      "nome": "Propensione marginale al consumo",
+      "tipo": "concetto",
+      "alias": [
+        "propensione al consumo",
+        "c"
+      ],
+      "breve": "Parte di ogni euro aggiuntivo di reddito che viene consumata: la pendenza della funzione di consumo.",
+      "definizione": "Quota di ogni unità aggiuntiva di reddito disponibile che le famiglie destinano al consumo: è la pendenza della retta di consumo e si indica con c. Con c = 0,7 per ogni euro in più si consumano 70 centesimi. È compresa tra 0 e 1 ed è l'elemento decisivo del moltiplicatore keynesiano, M = 1 ÷ (1 − c): più è alta, più il moltiplicatore è forte. Nella semplificazione si ritiene costante, ma in realtà diminuisce al crescere del reddito, perché chi guadagna di più ne consuma una percentuale minore. Si distingue dalla propensione marginale al risparmio, che ne è il complemento a uno.",
+      "pagine": [
+        99,
+        99
+      ]
+    },
+    {
+      "id": "propensione-marginale-al-risparmio",
+      "nome": "Propensione marginale al risparmio",
+      "tipo": "concetto",
+      "alias": [
+        "propensione al risparmio"
+      ],
+      "breve": "Parte di ogni euro aggiuntivo di reddito che viene risparmiata: il complemento a 1 della propensione al consumo.",
+      "definizione": "Quota di ogni unità aggiuntiva di reddito disponibile che viene risparmiata invece di essere consumata: è la pendenza della funzione di risparmio ed è uguale a 1 − c, cioè al complemento a uno della propensione marginale al consumo. Con c = 0,7 vale 0,3: ogni euro in più si divide in 70 centesimi di consumo e 30 di risparmio. Più è alta, più si risparmia e meno agisce il moltiplicatore keynesiano. Alla propensione al risparmio, con consumo di sussistenza, si lega il risparmio negativo con reddito nullo.",
+      "pagine": [
+        99,
+        99
+      ]
+    },
+    {
+      "id": "domanda-aggregata",
+      "nome": "Domanda aggregata (spesa aggregata)",
+      "tipo": "concetto",
+      "alias": [
+        "spesa aggregata",
+        "funzione della spesa aggregata",
+        "AD"
+      ],
+      "breve": "Spesa complessiva per beni e servizi dell'economia: consumo e investimento, più spesa pubblica ed esportazioni nette.",
+      "definizione": "Insieme degli acquisti di beni e servizi finali dell'economia. Nella versione semplice è la somma di consumo e investimento (AD = C + I); con lo Stato e l'estero si aggiungono la spesa pubblica e le esportazioni nette (AD = C + I + G + XN). Il risparmio non è una spesa e non è compreso. Graficamente si ottiene sommando in verticale l'investimento alla funzione di consumo. L'equilibrio del reddito è dove la spesa aggregata eguaglia il reddito, cioè dove la retta AD incrocia la bisettrice a 45 gradi. Una variazione delle componenti autonome sposta la retta e, con il moltiplicatore, cambia il reddito più che proporzionalmente.",
+      "pagine": [
+        100,
+        100
+      ]
+    },
+    {
+      "id": "moltiplicatore-keynesiano",
+      "nome": "Moltiplicatore keynesiano",
+      "tipo": "concetto",
+      "alias": [
+        "moltiplicatore",
+        "moltiplicatore del reddito"
+      ],
+      "breve": "Rapporto tra variazione del reddito e variazione di una componente autonoma della domanda: 1 ÷ (1 − c).",
+      "definizione": "Rapporto tra la variazione del reddito di equilibrio e la variazione di una componente autonoma della domanda, come investimento, spesa pubblica o consumo autonomo. Nel modello semplice vale 1 ÷ (1 − c), con c propensione marginale al consumo. Poiché 0 < c < 1, è sempre maggiore di 1: il reddito cresce più della variazione iniziale perché la spesa diventa reddito, in parte consumato e quindi di nuovo reddito. Con c = 0,8 vale 5. Imposte proporzionali e importazioni lo riducono. È un meccanismo di breve-medio periodo che stimola il reddito via domanda aggregata e sta alla base della politica fiscale keynesiana.",
+      "pagine": [
+        100,
+        100
+      ]
+    },
+    {
+      "id": "paradosso-del-risparmio",
+      "nome": "Paradosso del risparmio",
+      "tipo": "concetto",
+      "alias": [
+        "paradosso della parsimonia"
+      ],
+      "breve": "Nel breve periodo, se tutti risparmiano di più la domanda e il reddito scendono e l'effetto moltiplicativo si sgonfia.",
+      "definizione": "Conseguenza del moltiplicatore keynesiano: se le famiglie risparmiano di più e consumano meno, la domanda aggregata cala, il reddito scende e l'effetto moltiplicativo si indebolisce; il risparmio complessivo non aumenta e può perfino diminuire, se con il reddito calano gli investimenti. È un paradosso perché ciò che conviene al singolo, risparmiare, è dannoso se lo fanno tutti, quando si guarda alla domanda. Vale per il breve periodo: nel lungo periodo, quando la politica economica agisce dal lato dell'offerta, il risparmio non è altrettanto negativo, perché finanzia gli investimenti. Si lega alla propensione marginale al risparmio e alla funzione del consumo.",
+      "pagine": [
+        100,
+        101
+      ]
+    },
+    {
+      "id": "politica-fiscale",
+      "nome": "Politica fiscale",
+      "tipo": "concetto",
+      "alias": [
+        "politica di bilancio",
+        "leva fiscale"
+      ],
+      "breve": "Decisioni dello Stato su spesa pubblica e imposte per influenzare la domanda aggregata e redistribuire il reddito.",
+      "definizione": "Insieme delle decisioni con cui lo Stato stabilisce il livello della spesa pubblica e della tassazione. Agisce sulla domanda aggregata: le imposte riducono il moltiplicatore perché sottraggono reddito alle famiglie, mentre una spesa pubblica maggiore delle imposte, il deficit spending keynesiano, stimola la domanda ma accumula debito. Insieme alla politica monetaria è una delle due leve della politica economica dello Stato. Nell'Unione europea è vincolata dal Patto di stabilità e crescita e in Italia dall'equilibrio di bilancio dell'art. 81 Cost. Con una politica fiscale espansiva nel modello IS-LM la curva IS si sposta verso destra.",
+      "pagine": [
+        101,
+        101
+      ]
+    },
+    {
+      "id": "deficit-spending",
+      "nome": "Deficit spending",
+      "tipo": "concetto",
+      "alias": [
+        "spesa in disavanzo",
+        "disavanzo pubblico"
+      ],
+      "breve": "Spesa pubblica maggiore delle entrate, di impronta keynesiana, che sostiene la domanda e fa accumulare debito.",
+      "definizione": "Politica di impronta keynesiana in cui la spesa pubblica supera le imposte, così da sostenere la domanda aggregata e il reddito quando i privati non bastano. Ha come contropartita l'accumulo di debito pubblico. Nell'Unione europea i disavanzi sono limitati dal Patto di stabilità e crescita (3% del PIL), e in Italia l'art. 81 Cost. ammette l'indebitamento solo per gli effetti del ciclo economico e per eventi eccezionali. Si distingue dalla politica fiscale restrittiva e dall'equilibrio di bilancio, che richiede entrate e spese pari tra loro nel corso del ciclo.",
+      "pagine": [
+        101,
+        101
+      ]
+    },
+    {
+      "id": "debito-pubblico",
+      "nome": "Debito pubblico",
+      "tipo": "concetto",
+      "alias": [
+        "debito dello Stato",
+        "debito sovrano"
+      ],
+      "breve": "Somma dei disavanzi accumulati dallo Stato nel tempo, che finanzia la spesa maggiore delle entrate.",
+      "definizione": "Ammontare dei debiti che lo Stato ha contratto per finanziare disavanzi passati: ogni anno in cui la spesa supera le entrate (deficit) il debito aumenta. È una grandezza di stock, mentre il disavanzo è un flusso. Il deficit spending keynesiano porta a un accumulo di debito pubblico. Il Patto di stabilità e crescita fissa un valore di riferimento del 60% del PIL per il rapporto debito/PIL e del 3% per il disavanzo. Non va confuso con il disavanzo di un singolo anno né con la politica monetaria, che incide sui tassi di interesse con cui il debito è finanziato.",
+      "pagine": [
+        101,
+        101
+      ]
+    },
+    {
+      "id": "patto-di-stabilita-e-crescita",
+      "nome": "Patto di stabilità e crescita",
+      "tipo": "norma",
+      "alias": [
+        "patto di stabilità",
+        "regole di bilancio europee"
+      ],
+      "breve": "Insieme di regole europee sul bilancio: disavanzo sotto il 3% del PIL e debito sotto il 60%, riformate nel 2024.",
+      "definizione": "Complesso di regole dell'Unione europea che vincolano la politica fiscale degli Stati membri. Restano i valori di riferimento del 3% del PIL per il disavanzo e del 60% per il debito. La riforma del 2024 consiste nel reg. (UE) 2024/1263 (braccio preventivo), nel reg. (UE) 2024/1264 (che modifica il reg. (CE) n. 1467/97 sulla procedura per i disavanzi eccessivi) e nella dir. (UE) 2024/1265 sui quadri di bilancio nazionali, pubblicati il 30 aprile 2024. Ogni Stato presenta un piano strutturale di bilancio di medio termine con un percorso della spesa netta, con un periodo di aggiustamento di quattro anni prolungabile fino a sette, e sono previste clausole di salvaguardia.",
+      "pagine": [
+        101,
+        101
+      ]
+    },
+    {
+      "id": "equilibrio-di-bilancio",
+      "nome": "Equilibrio di bilancio",
+      "tipo": "concetto",
+      "alias": [
+        "pareggio di bilancio",
+        "principio dell'equilibrio di bilancio"
+      ],
+      "breve": "Principio dell'art. 81 Cost. (l. cost. n. 1/2012): equilibrio tra entrate e spese, con indebitamento solo per ciclo ed eventi eccezionali.",
+      "definizione": "Principio per cui lo Stato assicura l'equilibrio tra le entrate e le spese del proprio bilancio, tenendo conto delle fasi del ciclo economico. In Italia è previsto dall'art. 81 Cost., riformato dalla l. cost. n. 1/2012: il ricorso all'indebitamento è consentito solo per gli effetti del ciclo economico o al verificarsi di eventi eccezionali. Visto dal lato economico, si contrappone al deficit spending keynesiano e alle sue conseguenze sul debito; per il lato giuridico si rinvia al diritto costituzionale. In ambito europeo si affianca ai vincoli del Patto di stabilità e crescita.",
+      "pagine": [
+        101,
+        101
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "pil-potenziale",
+      "a": "prodotto-interno-lordo",
+      "tipo": "interpreta",
+      "etichetta": "è il riferimento del"
+    },
+    {
+      "da": "pil-potenziale",
+      "a": "domanda-aggregata",
+      "tipo": "collegato",
+      "etichetta": "guida lo stimolo alla"
+    },
+    {
+      "da": "propensione-marginale-al-consumo",
+      "a": "funzione-del-consumo",
+      "tipo": "parte-di",
+      "etichetta": "è la pendenza della"
+    },
+    {
+      "da": "propensione-marginale-al-risparmio",
+      "a": "propensione-marginale-al-consumo",
+      "tipo": "collegato",
+      "etichetta": "è il complemento della"
+    },
+    {
+      "da": "funzione-del-consumo",
+      "a": "reddito-disponibile",
+      "tipo": "interpreta",
+      "etichetta": "dipende dal"
+    },
+    {
+      "da": "funzione-del-consumo",
+      "a": "domanda-aggregata",
+      "tipo": "parte-di",
+      "etichetta": "è componente della"
+    },
+    {
+      "da": "propensione-marginale-al-consumo",
+      "a": "moltiplicatore-keynesiano",
+      "tipo": "causa",
+      "etichetta": "determina il"
+    },
+    {
+      "da": "moltiplicatore-keynesiano",
+      "a": "domanda-aggregata",
+      "tipo": "interpreta",
+      "etichetta": "amplifica le variazioni della"
+    },
+    {
+      "da": "moltiplicatore-keynesiano",
+      "a": "paradosso-del-risparmio",
+      "tipo": "causa",
+      "etichetta": "genera il"
+    },
+    {
+      "da": "propensione-marginale-al-risparmio",
+      "a": "paradosso-del-risparmio",
+      "tipo": "causa",
+      "etichetta": "se aumenta, genera il"
+    },
+    {
+      "da": "politica-fiscale",
+      "a": "domanda-aggregata",
+      "tipo": "influenza",
+      "etichetta": "agisce sulla"
+    },
+    {
+      "da": "deficit-spending",
+      "a": "politica-fiscale",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "deficit-spending",
+      "a": "debito-pubblico",
+      "tipo": "causa",
+      "etichetta": "fa crescere il"
+    },
+    {
+      "da": "patto-di-stabilita-e-crescita",
+      "a": "deficit-spending",
+      "tipo": "contrasta",
+      "etichetta": "limita il"
+    },
+    {
+      "da": "patto-di-stabilita-e-crescita",
+      "a": "debito-pubblico",
+      "tipo": "contrasta",
+      "etichetta": "fissa un tetto al"
+    },
+    {
+      "da": "equilibrio-di-bilancio",
+      "a": "deficit-spending",
+      "tipo": "contrasta",
+      "etichetta": "si oppone al"
+    },
+    {
+      "da": "equilibrio-di-bilancio",
+      "a": "politica-fiscale",
+      "tipo": "influenza",
+      "etichetta": "vincola la"
+    },
+    {
+      "da": "bilancia-commerciale",
+      "a": "moltiplicatore-keynesiano",
+      "tipo": "contrasta",
+      "etichetta": "con le importazioni, riduce il"
+    },
+    {
+      "da": "john-maynard-keynes",
+      "a": "moltiplicatore-keynesiano",
+      "tipo": "influenza",
+      "etichetta": "ispira l'idea del"
+    },
+    {
+      "da": "politica-fiscale",
+      "a": "pil-potenziale",
+      "tipo": "influenza",
+      "etichetta": "riduce lo scarto dal"
+    },
+    {
+      "da": "funzione-del-consumo",
+      "a": "propensione-marginale-al-risparmio",
+      "tipo": "collegato",
+      "etichetta": "ne ricava la"
+    },
+    {
+      "da": "propensione-marginale-al-consumo",
+      "a": "domanda-aggregata",
+      "tipo": "influenza",
+      "etichetta": "muove la"
+    },
+    {
+      "da": "deficit-spending",
+      "a": "moltiplicatore-keynesiano",
+      "tipo": "causa",
+      "etichetta": "sfrutta il"
+    },
+    {
+      "da": "equilibrio-di-bilancio",
+      "a": "patto-di-stabilita-e-crescita",
+      "tipo": "collegato",
+      "etichetta": "è affiancato dal"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-legge-costituzionale-1-2012",
+      "anno": 2012,
+      "data": "20 aprile 2012",
+      "titolo": "Equilibrio di bilancio in Costituzione",
+      "descrizione": "La l. cost. n. 1/2012 modifica l'art. 81 Cost. e introduce il principio dell'equilibrio tra entrate e spese del bilancio dello Stato, con ricorso all'indebitamento ammesso solo per gli effetti del ciclo economico o per eventi eccezionali. Per l'economia significa che il deficit spending keynesiano incontra un limite costituzionale, oltre ai vincoli europei, e che la politica fiscale deve tenere conto dell'andamento del ciclo.",
+      "tipo": "legge",
+      "pagine": [
+        98,
+        102
+      ],
+      "concetti": [
+        "equilibrio-di-bilancio",
+        "deficit-spending",
+        "debito-pubblico"
+      ]
+    },
+    {
+      "id": "ev-riforma-patto-stabilita-2024",
+      "anno": 2024,
+      "data": "30 aprile 2024",
+      "titolo": "Riforma del Patto di stabilità e crescita",
+      "descrizione": "Con il reg. (UE) 2024/1263, il reg. (UE) 2024/1264 e la dir. (UE) 2024/1265, pubblicati il 30 aprile 2024, l'Unione europea riforma le regole di bilancio: restano i valori di riferimento del 3% del PIL per il disavanzo e del 60% per il debito, ma ogni Stato presenta un piano strutturale di medio termine con un percorso della spesa netta, con un periodo di aggiustamento di quattro anni prolungabile fino a sette. Cambia così il margine del deficit spending nazionale.",
+      "tipo": "legge",
+      "pagine": [
+        98,
+        102
+      ],
+      "concetti": [
+        "patto-di-stabilita-e-crescita",
+        "deficit-spending",
+        "debito-pubblico"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u14-q001",
+      "lezione": "u14-l1",
+      "livello": "base",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "pil-potenziale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono il PIL potenziale, il PIL corrente e l'output gap e che cosa indica un output gap negativo per l'economia?",
+      "risposta": "Il PIL potenziale è il massimo prodotto ottenibile se tutti i fattori della produzione sono pienamente occupati; il PIL corrente è il prodotto effettivo del periodo. L'output gap è la loro differenza: se è negativo, il prodotto è inferiore al potenziale e parte dei fattori produttivi, lavoro e capitale, resta inutilizzata, con disoccupazione."
+    },
+    {
+      "id": "u14-q002",
+      "lezione": "u14-l1",
+      "livello": "base",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "reddito-disponibile",
+        "funzione-del-consumo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è il reddito disponibile delle famiglie e perché è la variabile da cui dipende la funzione di consumo?",
+      "risposta": "Il reddito disponibile è il reddito da fattori produttivi più i trasferimenti dello Stato meno le imposte dirette, cioè Y + B − Td: la somma che le famiglie possono davvero spendere o risparmiare. La funzione di consumo lo usa come variabile esplicativa perché è su questa somma che le famiglie decidono quanto consumare."
+    },
+    {
+      "id": "u14-q003",
+      "lezione": "u14-l1",
+      "livello": "medio",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "funzione-del-consumo",
+        "propensione-marginale-al-consumo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come è fatta la funzione di consumo C = 8 + 0,7·Y e che cosa indicano il numero 8 e il numero 0,7?",
+      "risposta": "È una retta che non parte dall'origine. Il numero 8 è il consumo di sussistenza, cioè il consumo che esiste anche con reddito nullo, finanziato da sussidi o aiuti. Il numero 0,7 è la propensione marginale al consumo, la pendenza: per ogni euro in più di reddito se ne consumano 70 centesimi."
+    },
+    {
+      "id": "u14-q004",
+      "lezione": "u14-l1",
+      "livello": "medio",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "funzione-del-consumo",
+        "propensione-marginale-al-consumo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché nella realtà la funzione di consumo non è una retta e che cosa succede alla propensione marginale al consumo al crescere del reddito?",
+      "risposta": "La retta è una semplificazione che suppone una propensione marginale costante. Nella realtà chi guadagna di più consuma una percentuale minore del suo reddito, quindi la propensione marginale al consumo diminuisce al crescere del reddito e la funzione di consumo assume un andamento curvo, via via meno ripido."
+    },
+    {
+      "id": "u14-q005",
+      "lezione": "u14-l1",
+      "livello": "medio",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "propensione-marginale-al-risparmio",
+        "funzione-del-consumo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si ricava la funzione di risparmio dalla funzione di consumo e quale forma ha quando il consumo è C = 8 + 0,7·Y?",
+      "risposta": "Poiché il reddito disponibile si consuma o si risparmia, S = Y − C. Se C = a + c·Y, allora S = −a + (1 − c)·Y; con C = 8 + 0,7·Y si ha S = −8 + 0,3·Y. Con reddito nullo il risparmio è negativo, perché chi vive di consumi di sussistenza non risparmia e può indebitarsi."
+    },
+    {
+      "id": "u14-q006",
+      "lezione": "u14-l1",
+      "livello": "medio",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "propensione-marginale-al-risparmio",
+        "propensione-marginale-al-consumo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Qual è il legame tra propensione marginale al consumo e propensione marginale al risparmio e che cosa significano i valori 0,7 e 0,3?",
+      "risposta": "La propensione marginale al risparmio è il complemento a uno della propensione marginale al consumo: 1 − c. Con 0,7 e 0,3, ogni euro aggiuntivo di reddito si divide in 70 centesimi di consumo e 30 di risparmio. Le due propensioni sommate danno sempre 1, perché tutto il reddito si consuma o si risparmia."
+    },
+    {
+      "id": "u14-q007",
+      "lezione": "u14-l1",
+      "livello": "base",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "pil-potenziale"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un'economia produce meno di quanto potrebbe, con parte dei fattori produttivi inutilizzata. Che cosa si può dire dell'output gap?",
+      "opzioni": [
+        "È positivo, perché il prodotto corrente supera quello potenziale di periodo",
+        "È negativo, perché il prodotto corrente è inferiore al potenziale",
+        "È nullo, perché il prodotto corrente coincide con quello potenziale a regime",
+        "È indefinito, perché il potenziale non si può stimare in alcun modo"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'output gap è la differenza tra prodotto corrente e potenziale: se il corrente è minore, il gap è negativo. Un gap positivo indica un'economia surriscaldata, uno nullo la piena occupazione dei fattori; il potenziale si stima, quindi non è indefinito."
+    },
+    {
+      "id": "u14-q008",
+      "lezione": "u14-l1",
+      "livello": "medio",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "funzione-del-consumo",
+        "propensione-marginale-al-consumo"
+      ],
+      "tipo": "multipla",
+      "domanda": "Con la funzione di consumo C = 8 + 0,7·Y, quanto consuma una famiglia con reddito disponibile Y = 30?",
+      "opzioni": [
+        "15, cioè solo il consumo di sussistenza più un decimo del reddito",
+        "21, cioè il 70% del reddito, senza contare il consumo di sussistenza",
+        "37, cioè l'intero reddito più il consumo di sussistenza iniziale",
+        "29, cioè 8 di sussistenza più il 70% del reddito"
+      ],
+      "corretta": 3,
+      "spiegazione": "Si sostituisce Y = 30: C = 8 + 0,7 × 30 = 8 + 21 = 29. L'opzione 21 dimentica il consumo di sussistenza; le altre contano il consumo di sussistenza in modo sbagliato o sommano l'intero reddito."
+    },
+    {
+      "id": "u14-q009",
+      "lezione": "u14-l1",
+      "livello": "avanzato",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "propensione-marginale-al-risparmio"
+      ],
+      "tipo": "multipla",
+      "domanda": "Se la propensione marginale al consumo è 0,6, quale valore ha la propensione marginale al risparmio e che cosa significa?",
+      "opzioni": [
+        "0,4, perché è il complemento a uno",
+        "0,6, perché le due propensioni sono sempre uguali tra loro",
+        "1,6, perché si somma la propensione al consumo a uno intero",
+        "0,2, perché il risparmio è metà del consumo aggiuntivo del periodo"
+      ],
+      "corretta": 0,
+      "spiegazione": "La propensione marginale al risparmio è 1 − c = 1 − 0,6 = 0,4: ogni euro in più di reddito va per 60 centesimi in consumo e per 40 in risparmio. Le altre risposte confondono le due propensioni, le sommano o usano rapporti inesistenti."
+    },
+    {
+      "id": "u14-q010",
+      "lezione": "u14-l1",
+      "livello": "base",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "pil-potenziale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il PIL potenziale è il massimo prodotto che un'economia potrebbe ottenere se tutti i fattori della produzione fossero pienamente occupati.",
+      "vero": true,
+      "spiegazione": "È la definizione: il potenziale esprime la capacità produttiva piena, mentre il PIL corrente è il prodotto effettivo. La distanza tra i due si chiama output gap."
+    },
+    {
+      "id": "u14-q011",
+      "lezione": "u14-l1",
+      "livello": "medio",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "funzione-del-consumo"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La funzione di consumo parte dall'origine degli assi, perché con reddito nullo le famiglie non consumano nulla e non ricevono alcun sussidio.",
+      "vero": false,
+      "spiegazione": "La funzione di consumo parte da un valore positivo, il consumo di sussistenza, perché anche con reddito zero esiste un consumo finanziato da sussidi, trasferimenti o aiuti familiari. L'errore è supporre che non si consumi nulla con reddito nullo."
+    },
+    {
+      "id": "u14-q012",
+      "lezione": "u14-l1",
+      "livello": "avanzato",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "propensione-marginale-al-risparmio"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La propensione marginale al risparmio è il complemento a uno della propensione marginale al consumo, quindi con c = 0,7 vale 0,3.",
+      "vero": true,
+      "spiegazione": "Poiché il reddito si consuma o si risparmia, le due propensioni sommano sempre a 1. Con c = 0,7 la propensione marginale al risparmio è 1 − 0,7 = 0,3."
+    },
+    {
+      "id": "u14-q013",
+      "lezione": "u14-l1",
+      "livello": "base",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "funzione-del-consumo"
+      ],
+      "tipo": "completa",
+      "testo": "Nella funzione di consumo C = a + c·Y il termine a indica il consumo di {{sussistenza}}, cioè il consumo che esiste anche quando il reddito disponibile è nullo.",
+      "spiegazione": "Il consumo di sussistenza spiega perché la retta di consumo non parte dall'origine e perché con reddito nullo il risparmio è negativo: chi vive di sussidi o aiuti familiari consuma comunque."
+    },
+    {
+      "id": "u14-q014",
+      "lezione": "u14-l1",
+      "livello": "medio",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "funzione-del-consumo",
+        "propensione-marginale-al-consumo",
+        "propensione-marginale-al-risparmio"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli della funzione di consumo e della funzione di risparmio: forma, significato delle propensioni marginali e limiti della semplificazione.",
+      "traccia": "Le famiglie destinano il reddito disponibile Y + B − Td al consumo o al risparmio. La funzione di consumo semplificata è una retta, C = a + c·Y: a è il consumo di sussistenza, presente anche con reddito nullo e finanziato con sussidi o aiuti, e c è la propensione marginale al consumo, cioè la parte di ogni euro in più che si consuma. Nell'esempio C = 8 + 0,7·Y.\n\nDalla funzione di consumo si ricava il risparmio, S = Y − C, quindi S = −a + (1 − c)·Y, nell'esempio S = −8 + 0,3·Y. La propensione marginale al risparmio è il complemento a uno di quella al consumo. Con reddito nullo il risparmio è negativo: chi vive di consumi di sussistenza non risparmia e può indebitarsi.\n\nLa costanza di c è una semplificazione: chi guadagna di più consuma una percentuale minore del reddito, quindi la propensione marginale al consumo diminuisce e la funzione di consumo reale ha un andamento curvo.",
+      "punti": [
+        {
+          "testo": "Le famiglie ripartiscono il reddito disponibile tra consumo e risparmio",
+          "chiavi": [
+            "disponibile",
+            "consum",
+            "risparm"
+          ]
+        },
+        {
+          "testo": "La funzione di consumo è C = a + c·Y con consumo di sussistenza",
+          "chiavi": [
+            "sussistenza",
+            "retta"
+          ]
+        },
+        {
+          "testo": "La funzione di risparmio si ricava da S = Y − C",
+          "chiavi": [
+            "risparmio",
+            "y − c"
+          ]
+        },
+        {
+          "testo": "La propensione al risparmio è il complemento a uno di quella al consumo",
+          "chiavi": [
+            "complemento",
+            "1"
+          ]
+        },
+        {
+          "testo": "La propensione al consumo diminuisce al crescere del reddito e la funzione è curva",
+          "chiavi": [
+            "decresc",
+            "curv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u14-q015",
+      "lezione": "u14-l1",
+      "livello": "avanzato",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "pil-potenziale",
+        "domanda-aggregata"
+      ],
+      "tipo": "aperta",
+      "domanda": "Spieghi la distinzione tra PIL corrente e PIL potenziale e perché l'output gap è importante per la politica economica di impronta keynesiana.",
+      "traccia": "Il PIL potenziale è il massimo prodotto che un'economia può ottenere quando tutti i fattori produttivi sono pienamente occupati; il PIL corrente è il prodotto effettivo. La differenza è l'output gap, o vuoto di produzione.\n\nQuando il PIL corrente è inferiore al potenziale, l'output gap è negativo: lavoro e capitale restano in parte inutilizzati, con disoccupazione. Quando il corrente supera il potenziale, l'economia è surriscaldata e i prezzi tendono a salire. Il potenziale non si osserva direttamente ma si stima.\n\nPer la politica keynesiana un output gap negativo giustifica uno stimolo alla domanda aggregata, con spesa pubblica o minori imposte, per avvicinare il PIL corrente a quello potenziale. Per le banche centrali, nella regola di Taylor, conta la crescita rispetto al potenziale: se l'economia si surriscalda il tasso di interesse deve salire.\n\nIn pratica, l'output gap serve a distinguere una recessione da un rallentamento fisiologico: ciò che conta non è soltanto quanto cresce il PIL, ma se sta crescendo abbastanza da riassorbire i fattori produttivi rimasti inutilizzati.",
+      "punti": [
+        {
+          "testo": "Il PIL potenziale è il massimo con piena occupazione dei fattori",
+          "chiavi": [
+            "potenziale",
+            "massimo",
+            "piena"
+          ]
+        },
+        {
+          "testo": "Il PIL corrente è il prodotto effettivo e l'output gap è la differenza",
+          "chiavi": [
+            "corrente",
+            "gap"
+          ]
+        },
+        {
+          "testo": "Con gap negativo ci sono fattori inutilizzati e disoccupazione",
+          "chiavi": [
+            "negativo",
+            "inutilizz"
+          ]
+        },
+        {
+          "testo": "Per Keynes un gap negativo giustifica lo stimolo della domanda",
+          "chiavi": [
+            "stimol",
+            "domanda"
+          ]
+        },
+        {
+          "testo": "Nella regola di Taylor conta la crescita rispetto al potenziale",
+          "chiavi": [
+            "taylor",
+            "surriscald"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u14-q016",
+      "lezione": "u14-l1",
+      "livello": "medio",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "funzione-del-consumo",
+        "propensione-marginale-al-consumo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Con la funzione di consumo C = 8 + 0,7·Y quanto cambia il consumo se il reddito aumenta da 20 a 30 e quanto il risparmio?",
+      "risposta": "Con Y = 20 il consumo è 8 + 14 = 22; con Y = 30 è 8 + 21 = 29, quindi aumenta di 7, cioè 0,7 per i 10 euro di reddito in più. Il risparmio passa da 20 − 22 = −2 a 30 − 29 = 1, aumentando di 3, cioè 0,3 per i 10 euro: la variazione del reddito si divide secondo le due propensioni."
+    },
+    {
+      "id": "u14-q017",
+      "lezione": "u14-l1",
+      "livello": "medio",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "funzione-del-consumo",
+        "propensione-marginale-al-consumo"
+      ],
+      "tipo": "ordina",
+      "consegna": "Con la funzione di consumo C = 8 + 0,7·Y, metti in ordine questi livelli di reddito disponibile dal consumo più basso a quello più alto.",
+      "elementi": [
+        "Reddito 0 con consumo 8",
+        "Reddito 10 con consumo 15",
+        "Reddito 20 con consumo 22",
+        "Reddito 30 con consumo 29",
+        "Reddito 40 con consumo 36"
+      ],
+      "spiegazione": "Ogni 10 euro di reddito in più aumentano il consumo di 7: 8, 15, 22, 29, 36."
+    },
+    {
+      "id": "u14-q018",
+      "lezione": "u14-l1",
+      "livello": "medio",
+      "pagine": [
+        98,
+        99
+      ],
+      "concetti": [
+        "funzione-del-consumo",
+        "propensione-marginale-al-risparmio",
+        "pil-potenziale"
+      ],
+      "tipo": "abbina",
+      "consegna": "Per la teoria del consumo e dell'output gap, abbina ogni espressione alla sua definizione o al suo valore nell'esempio numerico dell'unità.",
+      "coppie": [
+        [
+          "Consumo di sussistenza",
+          "Consumo con reddito nullo, 8 nell'esempio"
+        ],
+        [
+          "Propensione marginale al consumo",
+          "Pendenza della funzione di consumo, 0,7"
+        ],
+        [
+          "Propensione marginale al risparmio",
+          "Complemento a uno del consumo, 0,3"
+        ],
+        [
+          "Output gap",
+          "PIL corrente meno PIL potenziale"
+        ]
+      ]
+    },
+    {
+      "id": "u14-q019",
+      "lezione": "u14-l2",
+      "livello": "base",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "domanda-aggregata"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si compone la domanda aggregata, che cosa non vi è compreso e come si rappresenta sul grafico con il reddito sull'asse orizzontale?",
+      "risposta": "La domanda aggregata è la somma di consumo e investimento, più spesa pubblica ed esportazioni nette quando entrano Stato ed estero: AD = C + I + G + XN. Il risparmio non è una spesa e non ne fa parte. Sul grafico si somma in verticale l'investimento alla retta del consumo e si ottiene la retta AD, che incrocia la bisettrice a 45 gradi nel punto di equilibrio."
+    },
+    {
+      "id": "u14-q020",
+      "lezione": "u14-l2",
+      "livello": "medio",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "moltiplicatore-keynesiano"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è il moltiplicatore keynesiano e perché una variazione di una componente autonoma della domanda fa cambiare il reddito più che proporzionalmente?",
+      "risposta": "È il rapporto tra la variazione del reddito di equilibrio e la variazione di una componente autonoma della domanda, come l'investimento. Il reddito cresce di più perché la spesa iniziale diventa reddito per altri, che ne consumano una parte, e questa diventa a sua volta reddito: la catena prosegue e il totale supera la variazione iniziale."
+    },
+    {
+      "id": "u14-q021",
+      "lezione": "u14-l2",
+      "livello": "medio",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "moltiplicatore-keynesiano",
+        "propensione-marginale-al-consumo"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Qual è la formula del moltiplicatore keynesiano e quali valori assume al variare della propensione marginale al consumo tra 0 e 1?",
+      "risposta": "Il moltiplicatore è 1 ÷ (1 − c). Poiché c è compresa tra 0 e 1 è sempre maggiore di 1. Se non si consumasse nulla (c = 0) varrebbe 1 e non ci sarebbe effetto moltiplicativo; se si consumasse quasi tutto il reddito (c vicino a 1) crescerebbe senza limiti. Con c = 0,8 il moltiplicatore vale 5."
+    },
+    {
+      "id": "u14-q022",
+      "lezione": "u14-l2",
+      "livello": "medio",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "paradosso-del-risparmio",
+        "moltiplicatore-keynesiano"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è il paradosso del risparmio e perché si parla di paradosso rispetto al comportamento del singolo risparmiatore?",
+      "risposta": "È la conseguenza del moltiplicatore: se tutte le famiglie risparmiano di più, la domanda aggregata cala, il reddito scende e l'effetto moltiplicativo si indebolisce. È paradossale perché ciò che conviene a una famiglia, risparmiare, danneggia l'economia se lo fanno tutti, nel breve periodo. Nel lungo periodo il risparmio non è altrettanto dannoso, perché finanzia gli investimenti."
+    },
+    {
+      "id": "u14-q023",
+      "lezione": "u14-l2",
+      "livello": "medio",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "politica-fiscale",
+        "moltiplicatore-keynesiano"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In che modo le imposte e le importazioni riducono il moltiplicatore keynesiano e quale formula esprime l'effetto di un'aliquota proporzionale?",
+      "risposta": "Le imposte sottraggono reddito alle famiglie e riducono la parte di ogni euro aggiuntivo che torna in consumi; le importazioni, proporzionali al reddito, deviano parte della spesa verso beni stranieri. Con aliquota t il moltiplicatore diventa 1 ÷ [1 − c·(1 − t)]: con c = 0,8 e t = 0,25 vale 2,5 invece di 5."
+    },
+    {
+      "id": "u14-q024",
+      "lezione": "u14-l2",
+      "livello": "avanzato",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "deficit-spending",
+        "debito-pubblico",
+        "patto-di-stabilita-e-crescita"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è il deficit spending keynesiano e quali limiti incontra oggi nell'Unione europea e in Italia?",
+      "risposta": "È una spesa pubblica superiore alle imposte, che sostiene la domanda ma accumula debito pubblico. Nell'Unione europea è limitato dal Patto di stabilità e crescita, riformato nel 2024, con valori di riferimento del 3% del PIL per il disavanzo e del 60% per il debito. In Italia l'art. 81 Cost. ammette l'indebitamento solo per gli effetti del ciclo economico o per eventi eccezionali."
+    },
+    {
+      "id": "u14-q025",
+      "lezione": "u14-l2",
+      "livello": "medio",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "moltiplicatore-keynesiano",
+        "domanda-aggregata"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Con propensione marginale al consumo 0,8, consumo di sussistenza 10 e investimento che passa da 20 a 30, quanto cambia il reddito di equilibrio?",
+      "risposta": "Il moltiplicatore è 1 ÷ (1 − 0,8) = 5. Il reddito di equilibrio è Y = (a + I) ÷ (1 − c): con I = 20 si ha 30 ÷ 0,2 = 150, con I = 30 si ha 40 ÷ 0,2 = 200. Il reddito cresce di 50, cioè cinque volte l'aumento dell'investimento di 10."
+    },
+    {
+      "id": "u14-q026",
+      "lezione": "u14-l2",
+      "livello": "base",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "moltiplicatore-keynesiano"
+      ],
+      "tipo": "multipla",
+      "domanda": "Con propensione marginale al consumo pari a 0,5, quanto vale il moltiplicatore keynesiano del reddito nel modello senza Stato né estero?",
+      "opzioni": [
+        "1, perché con c = 0,5 il reddito non varia mai in equilibrio",
+        "0,5, perché coincide con la propensione al consumo stessa",
+        "2, perché 1 ÷ (1 − 0,5) = 2",
+        "5, perché si moltiplica la propensione per dieci volte"
+      ],
+      "corretta": 2,
+      "spiegazione": "Il moltiplicatore è 1 ÷ (1 − c) = 1 ÷ 0,5 = 2. Non vale 1, che è il caso c = 0, né coincide con c; il valore 5 non deriva dalla formula. Un investimento in più di 10 fa dunque crescere il reddito di 20."
+    },
+    {
+      "id": "u14-q027",
+      "lezione": "u14-l2",
+      "livello": "medio",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "paradosso-del-risparmio"
+      ],
+      "tipo": "multipla",
+      "domanda": "Perché si parla di paradosso del risparmio quando tutte le famiglie decidono di risparmiare di più in una fase di breve periodo?",
+      "opzioni": [
+        "Perché la domanda cala e il reddito scende",
+        "Perché il risparmio aumenta sempre il reddito di ogni famiglia nel breve periodo",
+        "Perché il risparmio finanzia sempre l'investimento in modo automatico e immediato",
+        "Perché il moltiplicatore diventa negativo con propensione al consumo nulla"
+      ],
+      "corretta": 0,
+      "spiegazione": "Se tutti risparmiano di più la domanda aggregata cala, il reddito scende e il moltiplicatore si indebolisce: ciò che conviene al singolo danneggia l'economia. Le altre risposte descrivono effetti opposti o non esistenti: il moltiplicatore non diventa negativo ma vale 1 se c = 0."
+    },
+    {
+      "id": "u14-q028",
+      "lezione": "u14-l2",
+      "livello": "avanzato",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "patto-di-stabilita-e-crescita",
+        "deficit-spending"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quali valori di riferimento sono confermati dalla riforma del 2024 del Patto di stabilità e crescita per disavanzo e debito pubblico?",
+      "opzioni": [
+        "Disavanzo al 6% del PIL e debito al 90% del PIL",
+        "Disavanzo al 2% del PIL e debito al 100% del PIL",
+        "Disavanzo al 5% del PIL e debito al 40% del PIL",
+        "Disavanzo al 3% del PIL e debito al 60% del PIL"
+      ],
+      "corretta": 3,
+      "spiegazione": "Restano i valori di riferimento del 3% del PIL per il disavanzo e del 60% per il debito; la riforma del 2024 cambia il metodo, con piani strutturali di medio termine, non le soglie. Le altre coppie di valori non corrispondono al Patto."
+    },
+    {
+      "id": "u14-q029",
+      "lezione": "u14-l2",
+      "livello": "base",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "moltiplicatore-keynesiano"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Poiché la propensione marginale al consumo è compresa tra 0 e 1, il moltiplicatore keynesiano del modello semplice è sempre maggiore di 1.",
+      "vero": true,
+      "spiegazione": "Se 0 < c < 1, il denominatore 1 − c è minore di 1 e il moltiplicatore 1 ÷ (1 − c) supera 1: ogni componente autonoma di spesa fa crescere il reddito più di se stessa. Vale 1 solo se c = 0."
+    },
+    {
+      "id": "u14-q030",
+      "lezione": "u14-l2",
+      "livello": "medio",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "propensione-marginale-al-consumo",
+        "moltiplicatore-keynesiano"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Quanto più alta è la propensione marginale al risparmio, tanto più forte è l'effetto moltiplicativo del reddito sul sistema economico.",
+      "vero": false,
+      "spiegazione": "È il contrario: più si risparmia, meno si consuma e meno si moltiplica la spesa. Con propensione al risparmio massima, cioè consumo nullo, il moltiplicatore vale 1. L'errore sta nel verso del rapporto tra risparmio e moltiplicatore."
+    },
+    {
+      "id": "u14-q031",
+      "lezione": "u14-l2",
+      "livello": "avanzato",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "politica-fiscale",
+        "moltiplicatore-keynesiano"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Le imposte proporzionali al reddito riducono il moltiplicatore, perché sottraggono reddito alle famiglie e riducono la parte di ogni euro in più che viene consumata.",
+      "vero": true,
+      "spiegazione": "Con aliquota t il moltiplicatore diventa 1 ÷ [1 − c·(1 − t)], minore di 1 ÷ (1 − c): le imposte sgonfiano l'effetto moltiplicativo, come le importazioni, che deviano parte della spesa verso l'estero."
+    },
+    {
+      "id": "u14-q032",
+      "lezione": "u14-l2",
+      "livello": "medio",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "equilibrio-di-bilancio"
+      ],
+      "tipo": "completa",
+      "testo": "Nell'ordinamento italiano il principio dell'{{equilibrio}} di bilancio è sancito dall'art. 81 Cost., riformato dalla l. cost. n. 1/2012, che ammette l'indebitamento solo per il ciclo economico o per eventi eccezionali.",
+      "spiegazione": "Il principio impone l'equilibrio tra le entrate e le spese dello Stato, tenendo conto delle fasi del ciclo; l'indebitamento resta possibile solo per gli effetti del ciclo e per eventi eccezionali."
+    },
+    {
+      "id": "u14-q033",
+      "lezione": "u14-l2",
+      "livello": "medio",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "moltiplicatore-keynesiano",
+        "domanda-aggregata",
+        "propensione-marginale-al-consumo"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli del moltiplicatore keynesiano: definizione, formula, esempio numerico e fattori che ne riducono l'effetto.",
+      "traccia": "Il moltiplicatore keynesiano misura l'effetto sul reddito di una variazione di una componente autonoma della domanda aggregata, come l'investimento. Il reddito cresce più della variazione iniziale perché la spesa diventa reddito, in parte consumato, e così via.\n\nLa formula è 1 ÷ (1 − c), con c propensione marginale al consumo: poiché c è tra 0 e 1, è sempre maggiore di 1. Con c = 0,8 vale 5. Il reddito di equilibrio è Y = (a + I) ÷ (1 − c): con a = 10 e I che passa da 20 a 30, Y passa da 150 a 200, cioè +50 per +10 di investimento.\n\nSe non si risparmiasse nulla il moltiplicatore crescerebbe senza limiti; se si risparmiasse tutto varrebbe 1. L'effetto è ridotto da imposte e importazioni: con aliquota t diventa 1 ÷ [1 − c(1 − t)], 2,5 con c = 0,8 e t = 0,25. È un meccanismo di breve-medio periodo.\n\nNell'interpretazione dell'esempio, il numero 5 significa che un euro di spesa autonoma in più produce cinque euro di reddito aggiuntivo, ma solo se non ci sono imposte e importazioni, che invece riducono il valore del moltiplicatore.",
+      "punti": [
+        {
+          "testo": "Il moltiplicatore misura l'effetto sul reddito di una componente autonoma della domanda",
+          "chiavi": [
+            "moltiplicatore",
+            "autonoma"
+          ]
+        },
+        {
+          "testo": "La formula è 1 diviso 1 meno c e vale 5 con c uguale a 0,8",
+          "chiavi": [
+            "1 ÷",
+            "0",
+            "8",
+            "5"
+          ]
+        },
+        {
+          "testo": "Y è uguale ad a più I diviso 1 meno c",
+          "chiavi": [
+            "y",
+            "1 − c"
+          ]
+        },
+        {
+          "testo": "Con un investimento da 20 a 30 il reddito sale di 50",
+          "chiavi": [
+            "150",
+            "200",
+            "50"
+          ]
+        },
+        {
+          "testo": "Imposte e importazioni riducono il moltiplicatore",
+          "chiavi": [
+            "imposte",
+            "importazioni"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u14-q034",
+      "lezione": "u14-l2",
+      "livello": "avanzato",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "deficit-spending",
+        "patto-di-stabilita-e-crescita",
+        "equilibrio-di-bilancio",
+        "debito-pubblico"
+      ],
+      "tipo": "aperta",
+      "domanda": "Parli della politica fiscale e del deficit spending: come agiscono su reddito e debito, e quali vincoli europei e costituzionali li limitano oggi.",
+      "traccia": "La politica fiscale è l'insieme delle decisioni dello Stato su spesa e tassazione. Le imposte riducono l'effetto del moltiplicatore, perché sottraggono reddito alle famiglie; una spesa pubblica superiore alle imposte, il deficit spending keynesiano, sostiene la domanda e il reddito ma produce accumulo di debito pubblico.\n\nOggi il deficit trova limiti. Nell'Unione europea la politica fiscale è vincolata dal Patto di stabilità e crescita, riformato nel 2024 con il reg. (UE) 2024/1263, il reg. (UE) 2024/1264 e la dir. (UE) 2024/1265: restano i valori di riferimento del 3% del PIL per il disavanzo e del 60% per il debito, con piani strutturali di medio termine e un percorso della spesa netta.\n\nIn Italia l'art. 81 Cost., modificato dalla l. cost. n. 1/2012, impone l'equilibrio tra entrate e spese: l'indebitamento è ammesso solo per gli effetti del ciclo economico o per eventi eccezionali.\n\nIn sintesi, il quadro attuale combina due livelli di vincolo: la regola europea, che fissa soglie di riferimento e percorsi pluriennali di spesa, e la regola costituzionale italiana, che richiede equilibrio tra entrate e spese salvo ciclo ed eventi eccezionali.",
+      "punti": [
+        {
+          "testo": "La politica fiscale riguarda spesa pubblica e tassazione",
+          "chiavi": [
+            "spesa",
+            "tassazione"
+          ]
+        },
+        {
+          "testo": "Il deficit spending sostiene la domanda e accumula debito",
+          "chiavi": [
+            "deficit",
+            "debito"
+          ]
+        },
+        {
+          "testo": "Il Patto di stabilità fissa il 3 per cento del PIL per il disavanzo e il 60 per cento per il debito",
+          "chiavi": [
+            "3%",
+            "60%"
+          ]
+        },
+        {
+          "testo": "La riforma del 2024 introduce piani strutturali di medio termine",
+          "chiavi": [
+            "2024",
+            "piani",
+            "medio"
+          ]
+        },
+        {
+          "testo": "L'art. 81 Cost. impone l'equilibrio di bilancio con eccezioni per ciclo ed eventi eccezionali",
+          "chiavi": [
+            "81",
+            "equilibrio",
+            "eccezional"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u14-q035",
+      "lezione": "u14-l2",
+      "livello": "avanzato",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "bilancia-commerciale",
+        "moltiplicatore-keynesiano"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché le importazioni, come le imposte, riducono il moltiplicatore e che cosa significa che la bilancia commerciale è in surplus?",
+      "risposta": "Le importazioni crescono con il reddito: parte della spesa aggiuntiva va a beni prodotti all'estero e non torna alle imprese nazionali, quindi l'effetto moltiplicativo si sgonfia, come con le imposte. La bilancia commerciale è in surplus quando le esportazioni superano le importazioni, cioè quando il saldo X − Z è positivo."
+    },
+    {
+      "id": "u14-q036",
+      "lezione": "u14-l2",
+      "livello": "medio",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "moltiplicatore-keynesiano",
+        "domanda-aggregata"
+      ],
+      "tipo": "ordina",
+      "consegna": "Nel modello keynesiano, metti in ordine le tappe con cui un aumento dell'investimento autonomo fa crescere il reddito di equilibrio di più della spesa iniziale.",
+      "elementi": [
+        "Un'impresa aumenta l'investimento autonomo",
+        "La domanda aggregata si sposta verso l'alto",
+        "La spesa diventa reddito per chi produce i beni",
+        "Le famiglie consumano una parte del reddito in più",
+        "Il consumo genera nuovo reddito, e il reddito totale cresce più dell'investimento"
+      ],
+      "spiegazione": "Il processo si ripete a catena con rapporto c, e la somma di tutti i passaggi dà l'aumento di reddito pari a 1 ÷ (1 − c) volte l'investimento iniziale."
+    },
+    {
+      "id": "u14-q037",
+      "lezione": "u14-l2",
+      "livello": "medio",
+      "pagine": [
+        100,
+        102
+      ],
+      "concetti": [
+        "moltiplicatore-keynesiano",
+        "deficit-spending",
+        "patto-di-stabilita-e-crescita",
+        "equilibrio-di-bilancio"
+      ],
+      "tipo": "abbina",
+      "consegna": "Nello studio della politica fiscale e del moltiplicatore, abbina ogni grandezza o istituto al suo significato o valore corretto.",
+      "coppie": [
+        [
+          "Moltiplicatore con c",
+          "0,8=5"
+        ],
+        [
+          "Deficit spending",
+          "Spesa pubblica maggiore delle imposte"
+        ],
+        [
+          "Patto di stabilità e crescita",
+          "Valori del 3% e del 60% del PIL"
+        ],
+        [
+          "Equilibrio di bilancio",
+          "Art. 81 Cost. dopo la l. cost. n. 1/2012"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Consumo, spesa aggregata e moltiplicatore",
+    "nota": "come cambia il reddito di equilibrio",
+    "figli": [
+      {
+        "testo": "PIL potenziale e corrente",
+        "nota": "la distanza è l'output gap",
+        "figli": [
+          {
+            "testo": "PIL potenziale e output gap",
+            "nota": "massimo con piena occupazione",
+            "concetto": "pil-potenziale",
+            "figli": [
+              {
+                "testo": "PIL corrente",
+                "nota": "prodotto effettivo"
+              },
+              {
+                "testo": "Output gap negativo",
+                "nota": "fattori inutilizzati"
+              },
+              {
+                "testo": "Output gap positivo",
+                "nota": "economia surriscaldata"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il consumo",
+        "nota": "la componente più grande",
+        "figli": [
+          {
+            "testo": "Reddito disponibile",
+            "nota": "Y + B − Td",
+            "concetto": "reddito-disponibile",
+            "figli": [
+              {
+                "testo": "Funzione del consumo",
+                "nota": "C = a + c·Y",
+                "concetto": "funzione-del-consumo",
+                "figli": [
+                  {
+                    "testo": "Consumo di sussistenza",
+                    "nota": "a: consumo con reddito zero"
+                  },
+                  {
+                    "testo": "Propensione marginale al consumo",
+                    "nota": "pendenza c",
+                    "concetto": "propensione-marginale-al-consumo"
+                  },
+                  {
+                    "testo": "Funzione di risparmio",
+                    "nota": "S = −a + (1 − c)·Y"
+                  },
+                  {
+                    "testo": "Propensione marginale al risparmio",
+                    "nota": "1 − c",
+                    "concetto": "propensione-marginale-al-risparmio"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "La spesa aggregata",
+        "nota": "AD = C + I + G + XN",
+        "figli": [
+          {
+            "testo": "Domanda aggregata",
+            "nota": "spesa complessiva",
+            "concetto": "domanda-aggregata",
+            "figli": [
+              {
+                "testo": "Consumo e investimento",
+                "nota": "componenti della domanda"
+              },
+              {
+                "testo": "Equilibrio",
+                "nota": "la retta AD incrocia la bisettrice"
+              },
+              {
+                "testo": "Componenti autonome",
+                "nota": "indipendenti dal reddito"
+              }
+            ]
+          },
+          {
+            "testo": "Moltiplicatore keynesiano",
+            "nota": "1 ÷ (1 − c)",
+            "concetto": "moltiplicatore-keynesiano",
+            "figli": [
+              {
+                "testo": "Esempio numerico",
+                "nota": "c = 0,8: moltiplicatore 5"
+              },
+              {
+                "testo": "Paradosso del risparmio",
+                "nota": "più risparmio, meno reddito",
+                "concetto": "paradosso-del-risparmio"
+              },
+              {
+                "testo": "Limiti del moltiplicatore",
+                "nota": "imposte e importazioni",
+                "figli": [
+                  {
+                    "testo": "Imposte proporzionali",
+                    "nota": "1 ÷ [1 − c(1 − t)]"
+                  },
+                  {
+                    "testo": "Importazioni",
+                    "nota": "sgonfiano il moltiplicatore"
+                  },
+                  {
+                    "testo": "Bilancia commerciale",
+                    "nota": "surplus se X maggiore di Z",
+                    "concetto": "bilancia-commerciale"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Lo Stato",
+        "nota": "politica fiscale e bilancio",
+        "figli": [
+          {
+            "testo": "Politica fiscale",
+            "nota": "spesa e imposte",
+            "concetto": "politica-fiscale",
+            "figli": [
+              {
+                "testo": "Deficit spending",
+                "nota": "spesa maggiore delle imposte",
+                "concetto": "deficit-spending",
+                "figli": [
+                  {
+                    "testo": "Debito pubblico",
+                    "nota": "accumulo dei disavanzi",
+                    "concetto": "debito-pubblico"
+                  }
+                ]
+              },
+              {
+                "testo": "Patto di stabilità e crescita",
+                "nota": "3% e 60% del PIL",
+                "concetto": "patto-di-stabilita-e-crescita"
+              },
+              {
+                "testo": "Equilibrio di bilancio",
+                "nota": "art. 81 Cost.",
+                "concetto": "equilibrio-di-bilancio",
+                "figli": [
+                  {
+                    "testo": "Eccezioni",
+                    "nota": "ciclo economico ed eventi eccezionali"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

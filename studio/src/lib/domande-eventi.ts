@@ -45,15 +45,20 @@ export function creaDomandeCronologia(corso: Corso): Domanda[] {
       gruppi.push({ chiave: ids.join('--'), eventi: g.sort((x, y) => x.anno - y.anno || x.id.localeCompare(y.id)) });
       g.forEach((e) => presi.add(e.id));
     }
-    // poi gli altri eventi, a gruppi di cinque
-    const anni = new Set<number>(), titoli = new Set<string>();
-    const liberi = ammessi.filter((e) => {
-      if (presi.has(e.id) || anni.has(e.anno) || titoli.has(nome(e))) return false;
-      anni.add(e.anno); titoli.add(nome(e)); return true;
-    });
-    for (let i = 0; i < liberi.length; i += 5) {
-      const g = liberi.slice(i, i + 5);
-      if (g.length >= 3) gruppi.push({ chiave: g.map((e) => e.id).join('--'), eventi: g });
+    // Ripeti anche per gli eventi con lo stesso anno o titolo di uno già scelto.
+    // Così il primo sync registra tutti i gruppi che produrrebbe il successivo.
+    while (true) {
+      const anni = new Set<number>(), titoli = new Set<string>();
+      const liberi = ammessi.filter((e) => {
+        if (presi.has(e.id) || anni.has(e.anno) || titoli.has(nome(e))) return false;
+        anni.add(e.anno); titoli.add(nome(e)); return true;
+      });
+      if (liberi.length < 3) break;
+      for (let i = 0; i + 2 < liberi.length; i += 5) {
+        const g = liberi.slice(i, i + 5);
+        gruppi.push({ chiave: g.map((e) => e.id).join('--'), eventi: g });
+        g.forEach((e) => presi.add(e.id));
+      }
     }
     for (const { chiave, eventi: gruppo } of gruppi) {
       const ids = gruppo.map((e) => e.id);

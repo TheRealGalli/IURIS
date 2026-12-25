@@ -15,6 +15,10 @@
 .mobile-course-description { font-size: 12px; color: var(--ink-3); margin: 12px 0 24px; }
 .mobile-section-label { font-family: var(--sans); font-size: 11px; text-transform: uppercase; letter-spacing: .09em; color: var(--ink-3); margin: 0 0 10px; }
 .mobile-subjects .materia-lista { --materia-h: 78px; }
+.materia-lista.mobile-subjects { --griglia-bg: var(--surface); }
+.materia-lista.mobile-subjects.a-gruppi { --gruppo-h: 26px; max-height: calc(var(--materia-h) * 3 + 24px + var(--gruppo-h) * 2); }
+/* titoletti allineati a «Scegli la materia» */
+.materia-lista.mobile-subjects .materia-gruppo { padding-left: 0; }
 .mobile-course-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; text-align: left; padding: 12px 14px; background: var(--bg-2); border: 1px solid var(--line); border-radius: 14px; cursor: pointer; }
 .mobile-course-card > span:first-child { display: flex; flex-direction: column; gap: 3px; }
 .mobile-course-card small { color: var(--ink-3); font-size: 11px; }

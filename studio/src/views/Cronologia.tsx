@@ -10,7 +10,7 @@ import { disponiEtichette, frequenzaVoci, MAX_VUOTO, puntiScala } from '../lib/c
 
 const TIPI: Record<string, string> = {
   legge: 'Leggi', istituzione: 'Istituzioni', giurisprudenza: 'Giuristi', politica: 'Politica',
-  codificazione: 'Codici', opera: 'Opere', altro: 'Altro',
+  codificazione: 'Codici', opera: 'Opere', altro: 'Altro', periodo: 'Periodi',
 };
 // una tinta ben diversa per ogni tipo (definite in styles.css, chiare e scure)
 const COLORE_TIPO: Record<string, string> = {
@@ -18,6 +18,8 @@ const COLORE_TIPO: Record<string, string> = {
   codificazione: 'var(--t-codice)', opera: 'var(--t-opera)', altro: 'var(--t-altro)',
 };
 const coloreEv = (e: Evento) => COLORE_TIPO[e.tipo] ?? 'var(--t-altro)';
+/** Periodo con inizio e fine: diventa una fascia della linea del tempo, non un evento dell'elenco. */
+const fascia = (e: Evento) => e.tipo === 'periodo' && e.annoFine != null;
 /** Il colore di un gruppo di eventi correlati: uno solo, oppure spicchi (pallino) o fasce (barra dell'etichetta) */
 function tinte(ev: Evento[], forma: 'spicchi' | 'fasce') {
   const c = ev.map(coloreEv);
@@ -76,10 +78,11 @@ export default function Cronologia({ query }: { query: URLSearchParams }) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; left: number; mosso: boolean } | null>(null);
 
-  const periodi = useMemo(() => idx.corso.eventi.filter((e) => e.tipo === 'periodo' && e.annoFine != null)
+  // fasce: i periodi con inizio e fine; un «periodo» senza annoFine resta un evento come gli altri (non sparisce)
+  const periodi = useMemo(() => idx.corso.eventi.filter(fascia)
     .sort((a, b) => a.anno - b.anno), [idx]);
   const eventi = useMemo(() => idx.corso.eventi
-    .filter((e) => e.tipo !== 'periodo')
+    .filter((e) => !fascia(e))
     .filter((e) => !filtro.length || filtro.includes(e.tipo))
     .filter((e) => !unita || e.unita === unita), [idx, filtro, unita]);
   // la striscia parte dal primo periodo: gli eventi più antichi (i confronti con il Vicino Oriente) restano solo nell'elenco
@@ -92,7 +95,7 @@ export default function Cronologia({ query }: { query: URLSearchParams }) {
   const freqVoci = useMemo(() => frequenzaVoci(idx.corso.eventi), [idx]);
   const { s, etichette, corsie } = useMemo(() => {
     const { A, X, vuoti } = puntiScala([
-      ...idx.corso.eventi.filter((e) => e.tipo !== 'periodo' && e.anno >= inizioStriscia).map((e) => e.anno),
+      ...idx.corso.eventi.filter((e) => !fascia(e) && e.anno >= inizioStriscia).map((e) => e.anno),
       ...periodi.flatMap((p) => [p.anno, p.annoFine!]),
     ], K, MAX_VUOTO);
     const indice = new Map(A.map((a, i) => [a, i]));
@@ -150,7 +153,7 @@ export default function Cronologia({ query }: { query: URLSearchParams }) {
     return out;
   }, [eventi, periodi]);
 
-  const tipiPresenti = [...new Set(idx.corso.eventi.map((e) => e.tipo).filter((t) => t !== 'periodo'))];
+  const tipiPresenti = [...new Set(idx.corso.eventi.filter((e) => !fascia(e)).map((e) => e.tipo))];
   const altezza = CORSIA0 + Math.max(1, corsie) * CORSIA_H + 4;
 
   const timeline = (<>{periodi.length > 0 && <div className="tl-bar">
@@ -257,7 +260,7 @@ export default function Cronologia({ query }: { query: URLSearchParams }) {
                 <h3>{g.periodo.titolo}</h3>
               </div>
             ) : periodi.length > 0 && g.eventi[0].anno < inizioStriscia && (
-              <div className="tl-period"><h3>Prima di Roma</h3></div>
+              <div className="tl-period"><h3>{periodi[0].anno <= -753 ? 'Prima di Roma' : `Prima del ${periodi[0].anno < 0 ? `${-periodi[0].anno} a.C.` : periodi[0].anno}`}</h3></div>
             )}
             <div className="tl-gruppo">
               {g.eventi.map((e) => (

@@ -11,7 +11,7 @@ import { Bar, Icon } from '../components/ui';
 import MobileSheet, { useCompact } from '../components/MobileSheet';
 import DomandaView from './Domande';
 import { useCorsoScelto } from '../components/Esame';
-import { classiDi, delCorso, domandeEsame, fontiOrdinate, prof } from '../lib/esame';
+import { classiDi, delCorso, domandeEsame, fontiOrdinate, nomeFonte, senzaDocente } from '../lib/esame';
 import { domandaEssenziale, GRADI, gradoDomanda } from '../lib/grado';
 
 type Modo = 'ripasso' | 'libero' | 'deboli' | 'orale' | 'docenti' | 'cronologia' | 'inverse' | 'procedimenti' | 'principi' | 'esame';
@@ -113,6 +113,12 @@ export default function Allena({ query }: { query: URLSearchParams }) {
     } else if (modo === 'inverse' && c) {
       const q = idx.schedeInverse.find((q) => q.inversa === c && !fuoriProgramma(p, q.id));
       setSessione(q ? { titolo: 'Schede inverse', domande: [q], registra: true } : null);
+    } else if (query.get('art')?.includes(':')) {
+      // domande che citano un articolo di una raccolta condivisa («codice-penale:575»), dalla sezione Norme
+      const [rid, n] = query.get('art')!.split(':');
+      const r = idx.corso.raccolte?.find((x) => x.id === rid);
+      const qs = nelProgramma(p, (r?.domande[n] ?? []).map((id) => idx.domandaById.get(id)).filter((q): q is Domanda => !!q));
+      setSessione(qs.length ? { titolo: `${r!.unita === 'comma' ? `Art. 1, comma ${n}` : `Art. ${n}`} ${r!.sigla}`, domande: shuffle(qs), registra: true } : null);
     } else if (query.get('art') && idx.corso.norme) {
       // domande che citano un articolo, aperte dalla sezione Norme
       const n = query.get('art');
@@ -348,7 +354,7 @@ function RiepilogoEsame({ pool }: { pool: Domanda[] }) {
   return <span data-riepilogo-esame>{pool.length} domande d'esame: {docenti.map((f, i) => {
     const sue = new Set(fonti.filter((x) => x.docente === f.docente).map((x) => x.id));
     const n = pool.filter((q) => q.esame?.some((id) => sue.has(id))).length;
-    return <span key={f.id}>{i > 0 && ', '}{n} di {prof(f.docente)}{!delCorso(f, corso) && <i> (di un'altra classe{classiDi(f) ? `: ${classiDi(f)}` : ''})</i>}</span>;
+    return <span key={f.id}>{i > 0 && ', '}{n} {senzaDocente(f) ? 'dal fascicolo di quiz (docente non indicato)' : 'di ' + nomeFonte(f)}{!delCorso(f, corso) && <i> (di un'altra classe{classiDi(f) ? `: ${classiDi(f)}` : ''})</i>}</span>;
   })}</span>;
 }
 

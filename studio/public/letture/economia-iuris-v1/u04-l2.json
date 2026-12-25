@@ -1,0 +1,99 @@
+{
+  "documento": "economia-iuris-v1",
+  "edizione": 1,
+  "id": "u04-l2",
+  "titolo": "Isocosto e combinazione ottima dei fattori",
+  "da": 31,
+  "a": 32,
+  "lezione": "u04-l2",
+  "revisionata": true,
+  "blocchi": [
+    {
+      "id": "p031-b001",
+      "pagina": 31,
+      "markdown": "### La retta di isocosto",
+      "concetti": [
+        "isocosto"
+      ]
+    },
+    {
+      "id": "p031-b002",
+      "pagina": 31,
+      "markdown": "Se i fattori variabili sono due, il [[costo-totale|costo totale]] si scrive CT = wL + rK. Qui w è il prezzo di un'unità di lavoro (il salario), L la quantità di lavoro, r il prezzo di un'unità di capitale (il tasso di interesse) e K la quantità di capitale. Fissando un livello di costo CT0 si può rappresentare questo costo sul piano (L, K), come nella mappa degli [[isoquanto|isoquanti]], e si ottiene la [[isocosto|retta di isocosto]].",
+      "concetti": [
+        "costo-totale",
+        "isoquanto",
+        "isocosto"
+      ]
+    },
+    {
+      "id": "p031-b003",
+      "pagina": 31,
+      "markdown": "Per tracciarla bastano due punti. Si cerca la quantità di capitale acquistabile se tutto il costo va al capitale, che è CT0 ÷ r, e la quantità di lavoro acquistabile se tutto va al lavoro, che è CT0 ÷ w; unendo i due punti si traccia una retta, la cui inclinazione è fissata dai prezzi, e in particolare dal quoziente tra il salario e il costo del capitale. Le intercette sono quindi:",
+      "concetti": []
+    },
+    {
+      "id": "p031-b004",
+      "pagina": 31,
+      "markdown": "- sull'asse orizzontale (K = 0) L = CT0 ÷ w;\n- sull'asse verticale (L = 0) K = CT0 ÷ r.",
+      "concetti": []
+    },
+    {
+      "id": "p031-b005",
+      "pagina": 31,
+      "markdown": "Una retta di isocosto più alta corrisponde a un costo maggiore, una più bassa a un costo minore: spostarsi parallelamente verso l'esterno significa spendere di più, verso l'interno spendere di meno, a prezzi dei fattori invariati. Per ricavare la pendenza si isola K: K = −(w ÷ r) · L + CT0 ÷ r. Il coefficiente angolare, in valore assoluto, è w ÷ r. Quando il salario cresce la retta si fa più ripida e il lavoro acquistabile diminuisce; se invece rincara il capitale succede il contrario.",
+      "concetti": [
+        "isocosto"
+      ]
+    },
+    {
+      "id": "p031-b006",
+      "pagina": 31,
+      "markdown": "Il punto in cui la retta incontra ciascun asse dice dunque quanta quantità di quel solo fattore si compra con la spesa prefissata, e tutte le combinazioni intermedie comportano la stessa spesa. Il significato economico è questo: la pendenza indica di quanto capitale in più l'impresa può dotarsi cedendo una unità di lavoro, a parità di spesa. Per esempio con w = 20 e r = 50 si ha w/r = 20/50 = 0,4: rinunciando a una unità di lavoro si risparmiano 20 euro, e con 20 euro si comprano 0,4 unità di capitale.",
+      "concetti": []
+    },
+    {
+      "id": "p032-b001",
+      "pagina": 32,
+      "markdown": "### Un esempio numerico di isocosto",
+      "concetti": [
+        "isocosto"
+      ]
+    },
+    {
+      "id": "p032-b002",
+      "pagina": 32,
+      "markdown": "Con un costo totale C = 500, un salario w = 20 e un costo del capitale r = 50, l'equazione dell'isocosto è 500 = 20L + 50K. Poiché è una retta, bastano due intercette: con L = 0 si ha K = 500 ÷ 50 = 10; con K = 0 si ha L = 500 ÷ 20 = 25. Nel grafico la retta scende da 10 unità di capitale sull'asse verticale a 25 unità di lavoro su quello orizzontale.",
+      "concetti": [
+        "costo-totale",
+        "isocosto"
+      ]
+    },
+    {
+      "id": "p032-b003",
+      "pagina": 32,
+      "markdown": "### La combinazione ottima dei fattori produttivi",
+      "concetti": [
+        "combinazione-ottima-dei-fattori"
+      ]
+    },
+    {
+      "id": "p032-b004",
+      "pagina": 32,
+      "markdown": "Con l'isoquanto e l'isocosto a disposizione, l'imprenditore sceglie quanto produrre e anche con quale combinazione di fattori. Per massimizzare il profitto si colloca nel **punto di tangenza** tra l'isocosto e un isoquanto: lì minimizza il costo per l'output voluto. Nel grafico l'isoquanto, convesso e decrescente, è sfiorato da una retta di isocosto nel punto E, a cui corrispondono le quantità ottime L* di lavoro e K* di capitale.",
+      "concetti": [
+        "isocosto",
+        "isoquanto"
+      ]
+    },
+    {
+      "id": "p032-b005",
+      "pagina": 32,
+      "markdown": "Nel punto di tangenza le due curve hanno la stessa pendenza, e questa è uguale al [[saggio-marginale-di-sostituzione-tecnica|saggio marginale di sostituzione tecnica]]: SMST = PMgL ÷ PMgK = w ÷ r. Equivale a dire che PMgL ÷ w = PMgK ÷ r: la [[produttivita-marginale|produttività marginale]] per euro speso è la stessa per i due fattori, e il criterio di scelta è quindi l'uguaglianza delle produttività marginali ponderate con i prezzi.",
+      "concetti": [
+        "saggio-marginale-di-sostituzione-tecnica",
+        "produttivita-marginale"
+      ]
+    }
+  ]
+}

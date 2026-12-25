@@ -1,11 +1,6 @@
 // Pubblica gli estratti Markdown e le revisioni puntuali; nessun PDF viene modificato.
 // Le sezioni revisionate ricevono, in quest'ordine: correzioni di revisioni.json, regole
 // editoriali conservative (formattazione, mai parole nuove), collegamenti al glossario.
-import { setFlagsFromString } from 'node:v8';
-// Con sette materie le etichette del glossario sono migliaia di espressioni regolari: compilate in codice nativo
-// esauriscono lo spazio che V8 riserva a quel codice («Allocation failed», anche con memoria libera). Interpretate
-// bastano e il tempo resta lo stesso.
-setFlagsFromString('--no-regexp-tier-up');
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -170,6 +165,9 @@ function ordineDiLettura(sezioni, corso) {
 const pubblicati = [];
 let totale = 0;
 for (const doc of catalogo) {
+  // Ogni materia ha un glossario diverso. Trattenere le espressioni regolari
+  // di tutti i documenti esaurisce lo spazio per il codice compilato di V8.
+  parole.clear();
   const outdir = path.join(root, 'public/letture', doc.id);
   await mkdir(outdir, { recursive: true });
   const corso = JSON.parse(await readFile(path.join(root, 'public/content', doc.materia, 'corso.json'), 'utf8'));
@@ -233,12 +231,15 @@ for (const doc of catalogo) {
           }
           return capoverso;
         }).join('\n\n');
-        else for (const { id: cid, label } of voci) {
-          if (!parola(label).test(piano(markdown))) continue;
-          tag.add(cid);
-          if (giaCollegati.has(cid)) continue;
-          const nuovo = collega(markdown, cid, label);
-          if (nuovo) { markdown = nuovo; giaCollegati.add(cid); }
+        else {
+          const testo = piano(markdown);
+          for (const { id: cid, label } of voci) {
+            if (!parola(label).test(testo)) continue;
+            tag.add(cid);
+            if (giaCollegati.has(cid)) continue;
+            const nuovo = collega(markdown, cid, label);
+            if (nuovo) { markdown = nuovo; giaCollegati.add(cid); }
+          }
         }
       }
       const collegati = [...markdown.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)].map((x) => x[1]);

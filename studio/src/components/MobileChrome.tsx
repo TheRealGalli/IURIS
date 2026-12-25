@@ -35,6 +35,7 @@ export function MobileMenu({ panel, onClose, onStudy, corso, materie, materia, i
     {panel === 'study' ? <>
       <label className="mobile-field">Il tuo corso<select className="select" aria-label="Corso di studio" value={corso.id} onChange={(e) => scegliCorso(e.target.value)}>{CORSI.map((c) => <option key={c.id} value={c.id} disabled={!corsoDisponibile(c)}>{c.breve}{!corsoDisponibile(c) ? ' · in arrivo' : ''}</option>)}</select></label>
       <p className="mobile-course-description">{descriviCorso(corso)}</p>
+      <button className="btn" onClick={() => navigate('/esami')}>Tutti gli esami <Icon n="freccia" size={16}/></button>
       <h3 className="mobile-section-label">Scegli la materia</h3>
       <GrigliaMaterie className="mobile-subjects" corso={corso} materie={materie} selezionata={materia.slug} onSelect={(slug) => { onMateria(slug); onClose(); }} />
     </> : <>

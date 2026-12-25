@@ -1,9 +1,20 @@
 // «Indietro» nel browser riporta dove si era: ogni voce della cronologia ricorda la materia in cui è stata aperta
 // e, quando si parte da una citazione, il punto della pagina. Tutto sta in history.state, niente nell'archivio.
-type Stato = { iurisMateria?: string; iurisScroll?: number };
+type FiltriEsami = { corso: string; anno: string; cerca: string };
+type Stato = { iurisMateria?: string; iurisScroll?: number; filtriEsami?: FiltriEsami };
 
 function aggiorna(parte: Stato) {
   try { history.replaceState({ ...((history.state as object | null) ?? {}), ...parte }, ''); } catch { /* cronologia non scrivibile */ }
+}
+
+/** Filtri della singola visita all’elenco, separati per classe. */
+export function filtriEsami(corso: string) {
+  const filtri = (history.state as Stato | null)?.filtriEsami;
+  return filtri?.corso === corso ? filtri : { anno: '', cerca: '' };
+}
+
+export function ricordaEsami(filtriEsami: FiltriEsami) {
+  aggiorna({ filtriEsami, iurisScroll: Math.round(window.scrollY) });
 }
 
 /** La pagina corrente appartiene a questa materia. */

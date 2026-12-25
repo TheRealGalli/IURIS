@@ -1,0 +1,746 @@
+=== pagina 1 ===
+## Capitolo 1 · Il computer, il sistema operativo e le reti
+
+### Il sistema informatico e la macchina di von Neumann
+
+Un **sistema informatico** è l'insieme delle parti che lavorano insieme per elaborare e conservare informazioni. Ha due piani distinti: l'**hardware**, formato dai componenti fisici, e il **software**, formato dai programmi che la macchina esegue.
+
+I primi calcolatori elettronici, come l'ENIAC realizzato negli Stati Uniti, funzionavano con valvole a vuoto e relè, ragionavano in notazione decimale e si programmavano a mano, collegando cavi e azionando migliaia di interruttori. Con l'**architettura di von Neumann** nasce invece la macchina a programma memorizzato: le istruzioni risiedono in memoria insieme ai dati e il calcolo avviene in aritmetica binaria. L'architettura è composta da cinque elementi:
+
+• il processore (CPU), che interpreta le istruzioni dei programmi in memoria e le mette in atto;
+• una memoria centrale, che custodisce i dati e le istruzioni necessari all'esecuzione;
+• periferiche di input, attraverso cui entrano i dati da elaborare;
+• periferiche di output, che mostrano i risultati;
+• un bus di sistema, che collega tutti gli elementi tra loro.
+
+Le fasi si susseguono in modo sincrono, scandite da un orologio di sistema: a ogni intervallo la CPU legge dalla memoria, elabora e invia il risultato alle unità di output attraverso il bus.
+
+### Il processore
+
+Nei computer di oggi il **processore** è un circuito con milioni di transistor racchiusi in un involucro detto *package*. Il suo compito è eseguire i programmi caricati nella memoria centrale, ripetendo quattro attività: caricare l'istruzione nei registri, caricare gli eventuali dati richiesti, svolgere l'operazione e riscrivere il risultato in memoria.
+
+All'interno del processore opera l'**unità di controllo** (*control unit*), che trasferisce le informazioni tra memoria e processore e viceversa. I dati prelevati dalla RAM sono tenuti per breve tempo in piccole memorie interne, i **registri**. I calcoli aritmetici sono eseguiti da un circuito apposito, l'**ALU** (unità aritmetico-logica), che l'unità di controllo comanda.
+
+Tutte le operazioni sono sincronizzate dal **clock**: a ogni scatto parte un segnale, e il tempo tra uno scatto e il successivo è il ciclo di clock. Le prestazioni dipendono dal repertorio di istruzioni, dalla dimensione dei registri e dalla frequenza del clock, misurata in hertz (oggi in gigahertz), ma incidono anche la quantità di memoria centrale e la velocità del bus.
+
+### Le memorie
+
+La **memoria centrale** si immagina come una serie di celle, ciascuna con il proprio contenuto: per cambiare un dato occorre specificare in quale cella si trova. La **RAM** è molto veloce ma volatile, perché conserva l'informazione solo finché c'è alimentazione. La **ROM** si può soltanto leggere e mantiene i dati anche a macchina spenta.
+
+La **memoria cache** è una memoria temporanea, complessa, che accelera il passaggio dei dati dalla memoria centrale al processore trattenendo quelli richiesti più spesso. La **memoria di massa** conserva grandi quantità di dati in modo permanente, ma il processore non vi accede direttamente. Tra le tecnologie tradizionali troviamo quella magnetica e quella ottica. Quella magnetica scrive impulsi elettrici su dischi o nastri (hard disk, floppy disk); quella ottica usa un laser che incide piccoli solchi su CD o DVD.
+
+Il floppy disk ha capacità ridotta (1,44 MB) e tempi di accesso lunghi; l'hard disk raggiunge velocità elevate; i CD si leggono e, tramite la masterizzazione, si scrivono. Oggi i dischi a memoria flash (SSD) affiancano gli hard disk magnetici.
+
+### Scheda video e BIOS
+
+La **scheda video** elabora le immagini destinate al monitor. Può avere una **GPU**, un acceleratore grafico, oppure no: in tal caso le immagini passano direttamente dal processore. Se la memoria propria è insufficiente, la scheda può usare una parte della memoria centrale (memoria condivisa).
+
+Il **BIOS** è un insieme di istruzioni residente nella ROM della scheda madre. All'accensione avvia la fase di **POST**, un controllo di integrità dell'hardware; a controllo concluso, carica il sistema operativo.
+
+=== pagina 2 ===
+### Scheda madre, periferiche e sistema binario
+
+La **scheda madre** raccoglie i circuiti del sistema e ne coordina l'attività. I singoli componenti sono governati dal *chipset*, composto dal northbridge e dal southbridge: il primo gestisce i dispositivi veloci (RAM, CPU, scheda video), il secondo le unità di ingresso e uscita, facendo da intermediario.
+
+Le **periferiche** permettono ai dati di entrare nella macchina e di uscirne. Sono dispositivi di ingresso la tastiera, il mouse, lo scanner e la webcam; sono dispositivi di uscita il monitor e le stampanti (ad impatto, ad aghi, a getto d'inchiostro, laser).
+
+I circuiti del computer distinguono solo due livelli di tensione, alto e basso. Per questo vale il **sistema binario**: ogni cifra, detta *bit*, vale 0 oppure 1. Otto bit formano un *byte*, e le unità successive si moltiplicano per 1024.
+
+| Unità | Valore |
+|---|---|
+| Byte | 8 bit |
+| Kilobyte (KB) | 1024 byte |
+| Megabyte (MB) | 1024 KB |
+| Gigabyte (GB) | 1024 MB |
+| Terabyte (TB) | 1024 GB |
+
+Le misure non vanno confuse: la frequenza del processore si esprime in hertz (per esempio 4 GHz), mentre la capacità di RAM e dischi si esprime in byte e multipli (16 GB di RAM, 2 TB di disco).
+
+### Software operativo e software applicativo
+
+Con **software** si intende tutto ciò che è fatto di programmi eseguibili dal calcolatore, e si divide in due categorie. Il software **operativo** governa l'intero sistema dialogando con l'hardware collegato; il software **applicativo** serve a compiti specifici, come i programmi per l'ufficio o la posta elettronica. Il rapporto è gerarchico: un'applicazione parla con la macchina solo tramite il sistema operativo.
+
+Il principale software operativo è il **sistema operativo**, per esempio Windows, che fa da ponte tra macchina e persona. Gestisce le risorse hardware e software mettendole a disposizione dei programmi applicativi e rende all'utente più semplici operazioni complesse.
+
+### Kernel e shell
+
+Il sistema operativo ha due parti. Il **kernel** è il nucleo: governa direttamente processore, memoria e dispositivi di ingresso e uscita, a contatto con la macchina fisica. La **shell** sta all'esterno, vicina all'utente, e ne riceve e interpreta i comandi. Spesso è un'interfaccia grafica (GUI, quella a finestre), ma può essere a riga di comando. Kernel e shell collaborano, ma sono indipendenti: si può cambiare l'una senza toccare l'altro, e il sistema continua a funzionare.
+
+### Multitasking, programmi e processi
+
+Un sistema **monotasking** esegue i programmi uno alla volta; uno **multitasking** ne svolge più insieme, ed è la scelta della quasi totalità dei sistemi attuali, che dividono l'uso della CPU tra i programmi.
+
+Il **programma** è un insieme statico di istruzioni da eseguire in ordine; il **processo** è un'entità dinamica, cioè un programma in esecuzione, a cui il sistema assegna uno spazio di memoria, i dati da elaborare e le variabili. Ogni programma avviato dà vita a un processo, e in un sistema multitasking più processi coesistono. Il Task Manager, richiamabile da Windows con la combinazione CTRL+ALT+CANC, mostra quali processi sono attivi: serve quando il sistema rallenta o si blocca, perché permette di chiudere il processo che causa il problema.
+
+=== pagina 3 ===
+### La struttura a strati del sistema operativo
+
+La risorsa principale della macchina è il processore. Il sistema operativo organizza perciò una gerarchia di macchine virtuali, in cui ogni strato sfrutta le risorse di quello sottostante. Dal basso verso l'alto troviamo:
+
+• la macchina fisica reale, con il suo processore e la sua memoria;
+• il gestore dei processi (il kernel), che divide la CPU tra i processi in esecuzione simulando una macchina con più processori;
+• il gestore della memoria, che assegna a ciascuno una quota di RAM;
+• il gestore delle periferiche, che offre ai livelli superiori l'illusione di una macchina in cui a ogni programma spettano un processore, una memoria e alcune periferiche;
+• il file system, che a sua volta simula una macchina virtuale;
+• le applicazioni, che girano ciascuna sulla propria macchina virtuale.
+
+Tra tutte, la macchina virtuale decisiva è quella dei processi, perché lavora a stretto contatto con l'hardware e ne sfrutta il processore.
+
+### La gestione dei processi e della memoria
+
+Il tempo che la CPU dedica a ciascun programma si chiama **time slice**. Quando scade, il sistema operativo ne memorizza lo stato (il contesto) e passa all'attenzione del processo successivo. Il processo pronto è messo nella coda di **Ready** e, quando tocca a lui, passa allo stato di **Running**, quello di esecuzione. Se per proseguire gli serve una periferica o un dato esterno, finisce in una coda di **Waiting**.
+
+La gerarchia delle memorie comprende cache, RAM e archiviazione persistente. Se il dato manca nella cache può essere già presente in RAM. Se la pagina necessaria è stata spostata su disco, il sistema deve riportarla in memoria. La **memoria virtuale** consente a ciascun processo di usare un proprio spazio di indirizzi, che vengono tradotti in indirizzi fisici. Lo spazio su disco è un possibile supporto alla gestione delle pagine.
+
+### Il file system
+
+I dati della memoria di massa sono gestiti attraverso il **file**, mentre il **file system** è il componente del sistema operativo incaricato di questa gestione. Assegna a ogni file un nome identificativo e una posizione sul supporto. I dati sono organizzati in contenitori virtuali: il più ampio è la radice, che racchiude contenitori più piccoli, le directory (cartelle).
+
+### Sicurezza informatica: virus e malware
+
+La causa principale dei malfunzionamenti è il **virus informatico**, che attiva meccanismi per rendersi invisibile, aggira le protezioni, corrompe i dati e si diffonde in rete. Il *trigger* è la condizione che fa partire l'azione del virus; il *payload* è l'azione vera e propria. **Malware** è il termine per tutti i programmi dannosi (da *malicious software*).
+
+Un virus è un programma capace di infettarne altri, modificandoli in modo da inserirvi una propria copia. Se ne distinguono vari tipi:
+
+• il virus macro colpisce i file creati da applicazioni che usano le macro;
+• il virus polimorfo ha una parte cifrata (il virus vero e proprio) e una che la decifra e la esegue;
+• il virus stealth usa tecniche per sfuggire ai controlli degli antivirus;
+• il retrovirus attacca gli antivirus per neutralizzarli.
+
+I **worm** si propagano rapidamente in rete, ma non sono considerati virus perché non devono agganciarsi ad altri programmi: sono indipendenti. I **cavalli di Troia** sono invece programmi che operano di nascosto per produrre effetti dannosi; si presentano come software utile, ma sono in realtà strumenti di attacco.
+
+### Antivirus e firewall
+
+L'**antivirus** cerca i virus in due modi: consulta un archivio dei virus già noti e compie una ricerca euristica, che intercetta quelli non ancora conosciuti. Il *behavior blocker* protegge il sistema dalle azioni tipiche dei programmi malevoli. Il **firewall**, hardware o software, si colloca tra internet e la rete locale: filtra i pacchetti in transito e blocca quelli pericolosi.
+
+=== pagina 4 ===
+### Le reti di calcolatori
+
+Una **rete di calcolatori** è una struttura in cui più dispositivi autonomi, collegati tra loro, possono condividere dati e risorse. È autonomo qualunque apparato capace di elaborare per conto proprio, anche se scambia informazioni con gli altri.
+
+Quattro sono i tratti della rete: ogni dispositivo è autonomo; le singole unità sono connesse per scambiarsi informazioni; il collegamento usa mezzi fisici, come cavi, o il wireless; e i singoli computer sono chiamati nodi o host.
+
+### Classificazione per estensione e per topologia
+
+Le reti si classificano anzitutto per estensione geografica: la **LAN** è la rete locale, in ambienti piccoli e circoscritti; la **MAN** estende la LAN a livello urbano; la **WAN** è la rete geografica che collega macchine lontane tramite canali di comunicazione.
+
+La classificazione topologica descrive come la rete è costruita. Nella rete ad **anello** i computer sono uniti da un solo cavo ripiegato su se stesso in un circuito chiuso, lungo cui viaggia il segnale. Nella rete a **bus** un solo cavo collega tutti i nodi: le informazioni raggiungono tutti i computer, ma solo il destinatario le elabora (*broadcast*). Nella rete a **stella** tutti i computer fanno capo a un dispositivo centrale che smista i dati. In questo dispositivo ci sono due soluzioni: l'**hub** ripete i messaggi a tutti gli host collegati, lo **switch** li inoltra soltanto all'host destinatario.
+
+### I protocolli di accesso
+
+I **protocolli di accesso** stabiliscono, nella comunicazione tra host, chi può trasmettere, come si riceve e come comportarsi in caso di collisioni. Nelle reti ad anello si usa il *token ring*: un *token* è un gruppo di bit con informazioni di controllo che circola sull'anello, e solo l'host che lo possiede può trasmettere.
+
+La rete **Ethernet** usa il protocollo **CSMA/CD**, che rileva e corregge le collisioni dovute a messaggi inviati nello stesso momento. Ogni messaggio è trasmesso a tutti i computer del bus e ciascuno trattiene solo quelli indirizzati a sé. Per inviare, un computer attende che il bus sia libero; se avviene una collisione, dopo un intervallo ogni computer coinvolto riprova a comunicare.
+
+### Peer to peer e client/server
+
+Nelle reti **peer to peer** ogni nodo condivide dati e risorse: se un host si ferma, diventano indisponibili solo le risorse condivise da quella macchina. Nel modello **client/server** un computer chiede le informazioni (client) e un altro le fornisce (server); il server assume un ruolo di supervisione e può applicare politiche di protezione.
+
+### Commutazione di circuito e di pacchetto
+
+Le reti a commutazione collegano macchine non vicine: i dati passano di nodo in nodo lungo vari percorsi. Nella **commutazione di circuito** a ogni comunicazione è riservato un percorso (è il caso del sistema telefonico). Nella **commutazione di pacchetto** il messaggio è diviso in piccoli blocchi, i pacchetti, ciascuno con l'indirizzo di destinazione, e non esiste un percorso prestabilito: i pacchetti possono seguire strade diverse e, se uno arriva danneggiato, si ritrasmette solo quello. Per collegare due computer in segmenti di rete diversi a commutazione di pacchetto serve il **router**.
+
+### Il World Wide Web
+
+Il **World Wide Web** nasce nel 1989, quando Tim Berners-Lee, al CERN, progetta uno strumento per far scambiare materiale scientifico ai ricercatori. Si basa sull'**ipertesto**, un insieme di documenti uniti da collegamenti (*link*), che possono stare su computer diversi della rete e formano una ragnatela, il *web*. Il primo browser, WorldWideWeb, lo scrive lo stesso Berners-Lee nel 1990; nel 1993 compare Mosaic, il primo browser grafico di larga diffusione, che porta il web al grande pubblico.
+
+Il **browser** permette di navigare: il collegamento tra due computer remoti segue il modello client/server, e il browser compone al momento la pagina richiesta. Le informazioni viaggiano con il protocollo **HTTP**, oggi di regola nella versione cifrata HTTPS. Dopo Mosaic vennero Netscape e Internet Explorer, quest'ultimo ritirato da Microsoft nel 2022 e sostituito da Edge; oggi si usano anche Chrome, Firefox e Safari. I **motori di ricerca**, come Google, trovano informazioni a partire da parole chiave inserite in un'interfaccia grafica.
+
+=== pagina 5 ===
+## Capitolo 2 · Scrivere e presentare: Writer e Impress
+
+### La suite per l'ufficio e Writer
+
+**OpenOffice** è una suite di programmi per l'ufficio rilasciata con licenza di software libero e gratuita. Comprende un programma di videoscrittura, uno per le presentazioni, un foglio di calcolo, un programma di grafica e un gestore di database. Nel 2010 dal progetto originario, OpenOffice.org, è derivata LibreOffice. Il progetto originario continua dal 2011 come Apache OpenOffice. Le due suite hanno gli stessi moduli e le stesse funzioni: quanto si descrive qui vale anche per Microsoft Word e PowerPoint.
+
+Il modulo di elaborazione testi, **Writer**, è un editor **WYSIWYG** (*what you see is what you get*): mostra sullo schermo ciò che verrà stampato. L'interfaccia è simile a quella degli altri programmi di videoscrittura. Al centro c'è l'area di inserimento, il foglio bianco con testo, immagini e oggetti; sopra, il righello, che regola tabulazioni e rientri; più in alto, la barra dei menu e la barra degli strumenti con le funzioni più usate.
+
+### La pagina e le modalità di visualizzazione
+
+In Writer l'area di inserimento è la **pagina**, composta da un'area di lavoro in cui si scrive, dai margini che ne fissano l'estensione, dalla riga di intestazione (nel margine superiore, dove si può inserire anche un'immagine) e dal piè di pagina (nel margine inferiore). Due le visualizzazioni: il layout di stampa mostra il documento come sarà stampato; il layout web lo mostra come apparirebbe in un browser, cioè come una pagina web senza divisione in pagine.
+
+I **caratteri non stampabili** svolgono funzioni di controllo e indicano un'azione particolare: premendo Invio, per esempio, si inserisce un carattere invisibile di a capo.
+
+### Gli elementi del documento
+
+Un documento si scompone in elementi: il **documento** stesso, formato da uno o più file; il **paragrafo**, il testo compreso tra due caratteri di a capo; la frase; la riga, la parte di testo che occupa la larghezza del foglio; la parola; il carattere, definito da tipo di font e dimensione.
+
+Le operazioni sui file cominciano dalla creazione (menu File, Nuovo documento, con un nome) e dal salvataggio. Il documento si stampa dalla barra degli strumenti, che però non offre l'anteprima di stampa, oppure dal menu.
+
+### Le operazioni di editing
+
+L'**editing** consiste nel selezionare blocchi di testo, spostarli, cancellarli. Le selezioni più comuni sono queste:
+
+• una parola, con il doppio clic sinistro;
+• una frase, con il triplo clic;
+• un paragrafo, con il quadruplo clic su una sua parola;
+• una porzione lunga, con un clic all'inizio e uno alla fine tenendo premuto MAIUSC;
+• più parole non vicine, selezionandole una a una con CTRL premuto;
+• una colonna di testo, trascinando il mouse con ALT premuto;
+• l'intero testo, con il comando Seleziona tutto del menu Modifica.
+
+**Copia** conserva una parte di documento da collocare altrove; **taglia** la conserva e insieme la elimina dalla posizione originaria; **incolla** la inserisce nel punto scelto. Con la copia si duplica, con il taglio si sposta. L'**incolla speciale** trasferisce il testo senza la formattazione originale.
+
+### I livelli di formattazione
+
+La formattazione è l'aspetto assunto dal testo, e opera su tre livelli.
+
+| Livello | Che cosa riguarda |
+|---|---|
+| Carattere | font, dimensione, stile (normale, grassetto, corsivo) |
+| Paragrafo | allineamento, margini, rientri, interlinea (singola, doppia, intermedia) |
+| Pagina | formato del foglio, orientamento, margini, intestazione e piè di pagina |
+
+La **giustificazione** è l'allineamento del paragrafo a entrambi i margini; l'interlinea doppia si imposta dal menu Formato, voce Paragrafo; il comando Formato pagina agisce su foglio, orientamento, margini, intestazione e piè di pagina, non sull'allineamento del testo.
+
+### Gli stili
+
+Lo **stile** è una raccolta di caratteristiche da applicare per cambiare l'aspetto del documento. Può essere di carattere (font, colore, aspetto), di paragrafo (allineamento, interlinea, rientri) o di pagina (tipo di foglio): quello di paragrafo riunisce quindi formattazioni di carattere e di paragrafo. Per crearne uno si dà un nome, si sceglie lo stile di paragrafo, si indica se è nuovo o derivato e si indica la categoria di appartenenza. Tra le operazioni di inserimento rientrano i caratteri di controllo, come le interruzioni.
+
+=== pagina 6 ===
+### Gli oggetti, le interruzioni e le didascalie
+
+Il menu Inserisci permette di aggiungere oggetti grafici (immagini, clipart, caselle di testo) e campi di testo dinamici, blocchi che si aggiornano da soli, come le didascalie e i numeri di pagina.
+
+Le **interruzioni** spostano il testo. Si inseriscono dal menu Inserisci, voce Interruzione manuale.
+
+| Interruzione | Effetto |
+|---|---|
+| Di riga | forza l'a capo dal punto scelto, senza creare un nuovo paragrafo |
+| Di colonna | porta il testo seguente nella colonna successiva |
+| Di pagina | porta il testo seguente all'inizio della pagina successiva |
+
+La **didascalia** è un'etichetta numerata che si associa a figure, disegni e tabelle e permette di richiamarli nel testo. È formata da una parte fissa iniziale (la categoria, predefinita come tabella o illustrazione), da un numero progressivo e da un testo descrittivo.
+
+### I modelli di documento
+
+Un **modello di documento** è un file di riferimento con gli elementi di formattazione necessari al proprio lavoro, come intestazioni e stili di pagina e di paragrafo. Si usa come base per altri documenti, che avranno aspetto simile.
+
+### Le presentazioni con Impress
+
+**Impress** è il modulo di OpenOffice (ora anche di LibreOffice) per le presentazioni multimediali, alternativa gratuita a Microsoft PowerPoint. L'interfaccia si apre premendo il pulsante Crea e comprende:
+
+• un'area di lavoro centrale, con la diapositiva corrente;
+• un riquadro delle diapositive a sinistra, per raggiungere in fretta le slide;
+• un pannello delle attività a destra, con le categorie Pagine master, Layout, Struttura tabella, Animazione personalizzata e Cambio diapositiva;
+• una barra di disegno in basso, con i pulsanti per gli oggetti grafici;
+• una fila di pulsanti per scegliere il tipo di vista;
+• la solita barra dei menu e la barra degli strumenti.
+
+Il pannello può essere chiuso e riaperto dal menu Visualizza. Una **presentazione** è un insieme di **diapositive** (pagine o slide), semplici o complesse, con testi, immagini e oggetti, che si guardano in più modalità dal menu Visualizza: la modalità normale mostra l'elenco a sinistra e la diapositiva corrente al centro; la modalità struttura permette di modificare solo i testi; la modalità di ordinamento serve a cambiare la sequenza delle diapositive.
+
+### Creare e organizzare le diapositive
+
+La presentazione si può creare da modello, cioè da lavori predefiniti, oppure vuota: in questo caso l'utente personalizza tutto e gestisce a mano ogni elemento grafico. Per aggiungere una diapositiva si usa la voce Nuova diapositiva, dal menu Inserisci o con il tasto destro nel riquadro delle diapositive.
+
+La **pagina master** è lo sfondo comune a tutte le diapositive: un'immagine grafica più un testo con formato e dimensioni stabiliti. Un master si applica con un clic a tutto l'insieme, oppure a poche diapositive selezionate. Il **layout** è invece la disposizione degli elementi testuali o grafici dentro la diapositiva; per i contenuti grafici c'è una barra con quattro pulsanti per altrettanti oggetti.
+
+### Transizioni, animazioni e interazioni
+
+Gli **effetti di transizione** riguardano il passaggio tra due diapositive consecutive e si impostano con la voce Cambio diapositiva. Il relativo pannello regola effetti come la velocità e la modalità di avanzamento: al clic oppure in automatico dopo un certo numero di secondi. La transizione agisce tra la diapositiva selezionata e quella precedente.
+
+L'**animazione personalizzata** si applica a un oggetto selezionato: gli si possono dare uno o più effetti di entrata (per esempio da destra), di uscita (per esempio in dissolvenza) o di enfasi, oppure percorsi di movimento come una rotazione.
+
+Per collocare su una diapositiva un pulsante che porti a un'altra si usa la funzione di **interazione**, che salta alla diapositiva voluta. Si traccia un rettangolo con la barra di disegno, vi si scrive con un doppio clic e si attiva il comando. Si possono anche collegare documenti esterni, avviare musica o eseguire programmi.
+
+=== pagina 7 ===
+## Capitolo 3 · Software libero, diritto d'autore e licenze
+
+### Il software nel diritto d'autore
+
+Il **programma per elaboratore** si definisce come un insieme di istruzioni, registrate su un qualunque supporto, che fanno compiere una funzione a un sistema di elaborazione elettronica. La legge italiana non ne dà una definizione: protegge i programmi «in qualsiasi forma espressi purché originali», vi comprende il materiale preparatorio ed esclude dalla tutela le idee e i principi su cui si basano. La dottrina lo riconduce ai beni immateriali, perché garantisce sia il diritto di essere riconosciuti autori della creazione sia il diritto di sfruttarla economicamente.
+
+La disciplina sta nella **legge sul diritto d'autore**, la l. n. 633/1941. I programmi sono protetti come opere letterarie (art. 2, n. 8, l. n. 633/1941; artt. 64-bis ss. l. n. 633/1941, inseriti dal d.lgs. n. 518/1992 per attuare la direttiva europea sul software, oggi dir. 2009/24/CE). La tutela nasce con la creazione: i diritti spettano all'autore originario o a chi li ha acquisiti per contratto.
+
+### La licenza d'uso e il registro dei programmi
+
+Lo strumento contrattuale che disciplina l'utilizzo di un programma è la **licenza**: il titolare dei diritti patrimoniali (licenziante) autorizza un altro soggetto (licenziatario) a compiere le attività che ricadono nei suoi diritti, come copiare, modificare, distribuire. Le licenze con cui si diffonde il software libero, detto anche open source, rappresentano un diverso modo di sviluppare e distribuire programmi, fondato sulla cessione volontaria di alcuni diritti patrimoniali dell'autore.
+
+Il **registro pubblico speciale per i programmi per elaboratore** è tenuto dalla SIAE (art. 103 l. n. 633/1941). La registrazione è facoltativa: serve soprattutto come prova. L'autore presenta il programma con una descrizione utile a identificarlo e una dichiarazione con titolo, nome e nazionalità dell'autore, nome e domicilio di chi lo ha pubblicato e ne chiede la registrazione, data e luogo di pubblicazione, più una riproduzione su supporto ottico. La SIAE rilascia un attestato di avvenuta registrazione.
+
+### Stallman, GNU e la Free Software Foundation
+
+**Richard Stallman** è l'iniziatore del software libero. Aveva diffuso gratuitamente per anni i suoi programmi per incoraggiare versioni migliorate e nel 1983 annunciò lo sviluppo di un sistema operativo distribuibile liberamente: **GNU**, acronimo ricorsivo di *GNU's not Unix*, un sistema compatibile con UNIX ma fatto soltanto di software libero. Nel 1985 fondò la **Free Software Foundation**, associazione senza scopo di lucro che sostiene il progetto GNU raccogliendo fondi.
+
+All'inizio degli anni Novanta **Linus Torvalds** si interessò al software libero e sviluppò il nucleo che completava il progetto GNU. Organizzò il lavoro in modo diverso da Stallman, affidando parti significative a programmatori volontari: venne aggiunto molto codice e il prodotto finale prese il nome di **Linux**.
+
+### L'open source e le quattro libertà
+
+La parola inglese *free* si prestava a un equivoco, perché indica sia la libertà sia la gratuità. Per mettere in luce che il pregio sta nella possibilità di migliorare e personalizzare il programma, si adottò l'espressione **open source**, cioè codice accessibile e modificabile alle condizioni della licenza. Nel 1998 fu fondata la **Open Source Initiative**, di cui fu animatore Eric Raymond, con l'interesse a collaborare con le imprese.
+
+Per Stallman *free* indica libertà, quattro in particolare, dette **quattro libertà basilari**:
+
+• usare il programma per qualunque finalità;
+• esaminarne il funzionamento e adattarlo alle proprie esigenze;
+• diffondere copie, per dare una mano agli altri;
+• perfezionarlo e rendere pubblici i miglioramenti.
+
+Un programma è libero se garantisce tutte e quattro. Non deve però favorire la nascita di opere proprietarie partendo da prodotti liberi: per impedirlo Stallman ideò, con un uso particolare del diritto d'autore, il **copyleft**, che impone a ciò che è libero di restare tale. La diffusione dell'opera è presupposto perché sia libera, ma non basta distribuirla: l'assenza di vincoli permetterebbe a chiunque di modificarla e di rivenderla come software proprietario, rischio a cui il copyleft risponde.
+
+=== pagina 8 ===
+### Diritti morali, patrimoniali e licenza
+
+Per capire il copyleft occorre ricordare che il diritto italiano distingue i diritti **morali** dell'autore, inalienabili, dai diritti **patrimoniali**, che invece si possono cedere. L'ordinamento statunitense guarda soprattutto al profilo patrimoniale. Con la licenza d'uso, contratto di diritto privato, l'autore può trasferire a un altro soggetto alcuni di questi diritti.
+
+Il copyleft pretende che l'opera ridistribuita abbia la stessa licenza dell'opera di partenza, così da assicurare in modo permanente le libertà del software libero.
+
+### La GNU General Public License
+
+La **GPL** è la licenza principale con cui Stallman ha diffuso il copyleft. Nella versione 2 del 1991, con condizioni numerate da 0 a 12, non compare alcuna garanzia sul prodotto ceduto, a tutela dell'autore originario. Secondo l'art. 1 della GPL v2 si possono distribuire copie del programma non modificato anche a pagamento; secondo l'art. 2 della GPL v2 lo si può modificare e diffondere a propria volta. Fa eccezione solo il paese di destinazione le cui norme siano in contrasto con la licenza: per quel paese il titolare originario può escludere la distribuzione (art. 8 della GPL v2).
+
+Chi modifica e poi diffonde un programma coperto da GPL deve rilasciarlo alle condizioni della stessa licenza: è la **clausola di viralità**, che contagia ogni opera derivata e si propaga all'infinito. La versione oggi vigente è la GPL v3, del 29 giugno 2007, con condizioni in sezioni numerate da 0 a 17; la v2 è ancora usata da molti programmi, come il kernel Linux. Il principio del copyleft e la clausola di viralità non cambiano da una versione all'altra, e lo stesso vale per la LGPL, anch'essa oggi alla versione 3 (2007).
+
+### La LGPL
+
+La viralità può essere inaccettabile per chi produce software proprietario e vuole usare parti di programmi coperti da copyleft: se si impiegano librerie sotto GPL, l'intero pacchetto può essere considerato opera derivata, distribuibile solo con la GPL. Per risolvere il problema è nata la **LGPL**, per le librerie che si usano dentro programmi con licenza proprietaria.
+
+Il copyleft si applica solo alle librerie, che restano modificabili e vengono distribuite con la LGPL, mentre il resto può rimanere proprietario. Il prodotto finale è accompagnato da due licenze, la proprietaria e la LGPL per le librerie collegate. Si parla di **copyleft debole**, a differenza di quello forte della GPL.
+
+### Il software open source
+
+Le licenze open source sono di due tipi. Quelle **copyleft** impongono il rispetto delle libertà basilari e prevedono sanzioni giuridiche in caso contrario; quelle **non copyleft** permettono al licenziatario di trasformare l'opera ricevuta in un prodotto a diritti riservati.
+
+È della Open Source Initiative la **Open Source Definition**, un decalogo con gli standard che ogni licenza open source deve rispettare. Tra le regole, la libera distribuzione di programmi inclusi in raccolte più ampie e la disponibilità del codice sorgente anche per le modifiche non ufficiali, da raccogliere in **patch** separate dal codice sorgente originale dell'autore, a garanzia contro i malfunzionamenti del prodotto derivato. La patch è un software che corregge errori o punti deboli del programma principale.
+
+### La licenza per la documentazione: GFDL
+
+Stallman riteneva che ogni software dovesse avere un manuale. La Free Software Foundation creò allora un contratto di licenza per la documentazione: la **GNU Free Documentation License (GFDL)**. L'obiettivo iniziale era diffondere manuali liberi abbinati a software in copyleft; poi la GFDL fu usata per qualsiasi opera tecnico-funzionale. I due testi più rilevanti per la documentazione libera sono la GFDL, della FSF, per le opere tecnico-funzionali, e le licenze Creative Commons, per le opere artistico-espressive.
+
+=== pagina 9 ===
+### Opere derivate e collezioni
+
+Un'**opera derivata** è il frutto di un rifacimento sostanziale: i diritti sulle modifiche spettano a chi le ha prodotte, ma serve il permesso dell'autore originario, che ha il diritto esclusivo di modifica. Nei contenuti liberi l'autorizzazione è concessa dalla licenza stessa.
+
+Il diritto esclusivo di pubblicazione riguarda anche le **collezioni**, insiemi di opere intere, in forma originale, dotate di autonomia, e si può trasferire con una licenza. GFDL e Creative Commons le trattano come opere non derivate, ma in modo diverso: per la GFDL sono insiemi di opere sotto la stessa licenza e danno sempre un'opera GFDL; per le Creative Commons la collezione può contenere opere indipendenti, senza che l'intera raccolta abbia la stessa licenza.
+
+### Le regole della GFDL
+
+La **GFDL** è una forma di copyleft: consente copia e ridistribuzione, con o senza modifiche, purché ogni derivato resti libero. Il testo della licenza non si può modificare e va allegato integro a ogni opera derivata. La clausola di viralità tipica della GPL vale anche qui, per mantenere le libertà basilari nelle opere documentali.
+
+Una **sezione secondaria** è un capitolo staccato dal documento principale: se tolta, non cambia in modo significativo il documento. La **sezione secondaria invariante** deve invece restare inalterata nelle opere derivate, perché contiene riflessioni o contenuti ideologici di alcuni autori. Poiché quelle sezioni non si possono modificare, la libertà di modifica resta limitata e il copyleft è soltanto parziale.
+
+Per le opere documentali ciò che corrisponde al codice sorgente è la **copia trasparente**, versione modificabile con programmi di videoscrittura o editor grafici pubblici; le altre copie sono **opache**. I testi di copertina, brevi annotazioni che l'editore può collocare sul fronte e sul retro del volume, contano al massimo cinque parole quelli di copertina e venticinque quelli di retrocopertina. Chi distribuisce più di cento copie opache deve allegare a ciascuna una copia trasparente o indicare dove scaricarla in rete, così che l'opera resti modificabile da chiunque.
+
+### Le condizioni per le opere derivate e le raccolte
+
+Una versione modificata deve avere un titolo diverso dall'originale; indicare nel frontespizio autori originari, autori delle modifiche ed editori; conservare le note di copyright e tutte le sezioni invarianti; riportare la nota di licenza che consente di usare, modificare e ridistribuire; includere una copia inalterata della GFDL. Una **collezione** riunisce opere autonome non modificate, da cui si può estrarre un documento e distribuirlo da solo, nei termini della licenza e con una sua copia. Una **combinazione** è formata da documenti sotto GFDL modificati e fusi. Un **aggregato** è una raccolta di un'opera, o di suoi derivati, con documenti indipendenti sotto licenze diverse dalla GFDL, distribuiti sullo stesso supporto.
+
+### Le licenze Creative Commons
+
+**Creative Commons** è un'associazione senza scopo di lucro, fondata nel 2001, che promuove la condivisione delle opere artistico-espressive, allargando gli orizzonti della GFDL. Le sue licenze si compongono di quattro elementi:
+
+• **Attribution** (BY), obbligo di indicare l'autore originario;
+• **No Derivs** (ND), la licenza 4.0 non autorizza la condivisione degli adattamenti;
+• **No Commercial** (NC), divieto di uso commerciale;
+• **Share Alike** (SA), obbligo di usare la stessa licenza.
+
+Il licenziante sceglie quali opzioni attivare sull'opera che distribuisce; solo l'attribuzione è un termine fisso. ND e SA si escludono a vicenda, perché la prima esclude il permesso di condividere adattamenti e la seconda ne regola la condivisione: perciò le combinazioni sono sei (BY, BY-SA, BY-ND, BY-NC, BY-NC-SA, BY-NC-ND). Le licenze vigenti sono quelle della versione 4.0 Internazionale; esiste anche lo strumento CC0, per rinunciare ai diritti nei limiti consentiti dalla legge. Di ogni licenza esistono tre formati: il **Legal Code**, che è il contratto con le clausole, il **Commons Deed**, sintesi grafica senza valore legale di libertà e obblighi, e il **Digital Code**, righe di codice che i motori di ricerca possono individuare.
+
+La licenza meno restrittiva è la sola Attribuzione. BY-SA consente di condividere adattamenti anche per scopi commerciali alle condizioni previste.
+
+=== pagina 10 ===
+## Capitolo 4 · Crittografia, firma digitale e documento informatico
+
+### Dal documento di carta al documento elettronico
+
+Un documento non esiste più soltanto su carta: può nascere e circolare in forma elettronica, e il diritto ha riconosciuto a questa forma immateriale piena rilevanza giuridica. Sono validi gli atti, i dati e i documenti che le pubbliche amministrazioni e i privati formano con strumenti informatici o telematici, e sono validi anche il loro archivio e la loro trasmissione. Un documento sottoscritto con **firma digitale** vale quanto uno cartaceo firmato a mano. La firma digitale è il risultato di una procedura informatica di validazione, fondata su coppie di chiavi asimmetriche, una pubblica e una privata: chi firma usa la chiave privata, chi riceve usa quella pubblica, e così entrambi possono rendere evidente e verificare da chi proviene il documento e se è rimasto integro.
+
+### La sicurezza informatica e i suoi obiettivi
+
+Con il termine sicurezza si indica l'insieme delle misure che garantiscono a ogni utente i servizi che gli spettano. Le informazioni a cui ha diritto di accedere devono essere disponibili in qualsiasi momento e, se il sistema si guasta, deve poter ripartire rapidamente. Un sistema sicuro persegue quattro obiettivi:
+
+• **confidenzialità**: le informazioni restano riservate grazie a tecniche crittografiche;
+• **autenticazione**: gli utenti possono identificarsi in modo sicuro;
+• **integrità dei dati**: un documento che viaggia in rete non viene alterato;
+• **non ripudio**: chi ha firmato un documento non può poi negare di averlo fatto.
+
+### Crittologia, algoritmo e chiave
+
+La **crittologia** è la scienza che studia come mantenere segreti i messaggi per chi non ne è il destinatario. Si divide in **crittografia**, che si occupa di cifrare i messaggi, e **crittoanalisi**, che studia come decifrare quelli resi segreti. Ogni sistema crittografico poggia su due elementi: l'**algoritmo**, cioè il metodo che rende incomprensibile il testo a chi non possiede la chiave, e la **chiave**, il dato che permette di cifrare e decifrare.
+
+### Il cifrario di Cesare
+
+Uno dei sistemi di cifratura più antichi, che si ritiene usato da Giulio Cesare, consiste nel sostituire ogni lettera con quella che si trova tre posti più avanti nell'alfabeto. L'algoritmo è dunque lo scorrimento dell'alfabeto, mentre il numero di posti è la chiave, che bisogna conoscere per tornare al testo in chiaro. Gli esperti ritengono preferibile che l'algoritmo sia pubblico: più è diffuso, più è controllato e quindi più difficile da violare (*crack*) per via di falle nascoste. Il segreto sta tutto nella chiave, che varia da persona a persona e va custodita con cura.
+
+### La crittografia simmetrica
+
+I sistemi si dividono in simmetrici (a chiave privata) e asimmetrici (a chiave pubblica). Nella cifratura **simmetrica** una sola chiave serve sia a cifrare sia a decifrare, perciò mittente e destinatario devono conoscerla entrambi; il cifrario di Cesare è un esempio. Gli svantaggi sono tre: la maggiore velocità dei processori permette di provare tutte le chiavi possibili finché non si trova quella giusta; la chiave deve essere trasmessa, e poiché ogni canale è considerato insicuro la sua distribuzione è la principale causa di violazione; se la chiave va perduta o cade in mani non autorizzate bisogna crearne una nuova, distribuirla di nuovo e cifrare daccapo ogni messaggio.
+
+=== pagina 11 ===
+### La crittografia asimmetrica
+
+Il sistema **asimmetrico** si regge su una coppia di chiavi diverse: con l'una si cifra, con l'altra si decifra. Una delle due viene diffusa e per questo si dice pubblica; l'altra resta nelle sole mani del titolare ed è la chiave privata. Ogni utente ha la propria coppia, e le chiavi pubbliche sono raccolte in archivi che chiunque può interrogare, in modo che ciascuno possa trovare quella di chi vuole raggiungere. Dalla chiave pubblica non è possibile ricavare la privata, ed è questo che rende innocuo diffonderla. La riservatezza è assicurata quando il mittente cifra con la chiave pubblica del destinatario: solo quest'ultimo, con la propria chiave privata, potrà leggere il messaggio. Non è invece garantito chi sia davvero il mittente, perché la chiave pubblica del destinatario la conoscono tutti e chiunque potrebbe usarla per scrivergli.
+
+### Riservatezza e autenticazione insieme
+
+Per ottenere entrambi i risultati si combinano le due operazioni. Se x scrive a y, x cifra prima il messaggio con la propria chiave privata, e questo assicura l'autenticazione, perché solo x può averlo fatto; poi cifra il risultato con la chiave pubblica di y, e questo assicura la riservatezza. Y compie il percorso inverso: usa prima la propria chiave privata, poi la chiave pubblica di x. Il procedimento garantisce autenticazione, riservatezza, integrità e non ripudio, ma ha un limite pratico: con documenti molto lunghi diventa lento e inefficiente. Per questo, volendo riservatezza e autenticazione insieme, si ricorre ai sistemi ibridi.
+
+### Simmetrico, asimmetrico e ibrido a confronto
+
+• I sistemi asimmetrici sono sicuri, perché scoprire le chiavi richiederebbe anni di calcolo, ma cifrare richiede molto tempo.
+• I sistemi simmetrici sono rapidissimi, però le loro chiavi si violano con facilità, soprattutto mentre vengono distribuite.
+• I sistemi **ibridi** adoperano entrambe le tecniche e ne uniscono i pregi, velocità e sicurezza: si crea una chiave simmetrica casuale, con essa si cifra il messaggio e poi si cifra la chiave stessa con la chiave pubblica del destinatario. Costui riceve un pacchetto con due parti, il messaggio cifrato in modo simmetrico e la chiave simmetrica cifrata con la sua chiave pubblica; apre la seconda con la propria chiave privata e con la chiave così ottenuta apre la prima.
+
+### I certificati digitali
+
+Un **certificato digitale** associa la chiave pubblica al titolare identificato dal soggetto che lo rilascia. Nel sistema eIDAS il certificato di firma riguarda una persona fisica, mentre per una persona giuridica si parla di certificato di sigillo elettronico. Fra le informazioni del certificato qualificato di firma compaiono il nome del firmatario o uno pseudonimo chiaramente indicato, il prestatore che lo ha rilasciato, i dati di verifica e il periodo di validità. L’**autorità di certificazione** verifica l’identità del richiedente prima del rilascio. Per i certificati qualificati il prestatore deve avere ottenuto la relativa qualifica.
+
+La firma avanzata o il sigillo avanzato del prestatore consentono di verificare la provenienza del certificato qualificato. Per un certificato qualificato di firma elettronica il momento della verifica conta. La revoca fa perdere definitivamente validità al certificato a partire dal momento in cui interviene. La sospensione, dove prevista, ne interrompe la validità per un periodo che deve essere indicato nella banca dati e reso visibile dal servizio che informa sullo stato del certificato (art. 28 reg. (UE) n. 910/2014). Per ricordare la distinzione sono utili due sigle.
+
+• la **CRL**, che elenca i certificati revocati per vari motivi, come lo smarrimento o la compromissione della chiave;
+• la **CSL**, che elenca i certificati sospesi per un certo tempo e che al termine della sospensione possono essere riattivati oppure revocati.
+
+### La firma digitale
+
+La firma digitale permette di verificare con certezza l'identità del mittente e l'integrità di ciò che si riceve. Estende ai documenti elettronici le prerogative legali già riconosciute agli atti della pubblica amministrazione. Un documento firmato digitalmente può anche essere pubblico, ma rispetto a ogni altro documento elettronico ha in più la garanzia di integrità, l'autenticazione dell'autore e quindi il non ripudio.
+
+=== pagina 12 ===
+### La funzione di hash e il procedimento di firma
+
+La firma digitale non cifra l'intero documento, ma una stringa di lettere e numeri che ne deriva, chiamata **hash** o impronta (*fingerprint*). Perché sia utile, l'hash deve avere tre qualità. Deve essere coerente: lo stesso messaggio produce sempre la stessa impronta. Deve sembrare casuale, così da non lasciare indovinare il contenuto. Deve essere non invertibile: dall'impronta è impossibile risalire al messaggio.
+
+L'hash garantisce che il documento non sia stato alterato durante il viaggio. Poiché è univoco, anche una modifica minima al testo ne cambia il valore. Il mittente genera l'impronta e la spedisce con il documento e con l'indicazione dell'algoritmo usato; il destinatario ne calcola una propria e la confronta con quella ricevuta.
+
+La firma digitale vera e propria è l'hash cifrato con la chiave privata del mittente. Il procedimento è questo:
+
+• dal documento in chiaro si ricava l'hash;
+• l'hash si cifra con la chiave privata del mittente, e si ottiene la firma;
+• si invia un pacchetto con documento in chiaro, firma e certificato digitale del mittente;
+• il destinatario apre il certificato e controlla l'autorità emittente e il titolare;
+• ne estrae la chiave pubblica del mittente;
+• con quella chiave decifra la firma e ottiene l'hash inviato;
+• calcola l'hash del documento ricevuto e lo confronta con il primo.
+
+=== pagina 13 ===
+### Documento informatico e firme elettroniche oggi
+
+Oggi la materia fa capo al d.lgs. n. 82/2005, il Codice dell'amministrazione digitale o CAD, ritoccato più volte, in particolare con i d.lgs. n. 179/2016 e n. 217/2017 e con il d.l. n. 76/2020. Il Codice va letto insieme al regolamento eIDAS, reg. (UE) n. 910/2014, che si applica direttamente dal 1° luglio 2016 e fissa per l'intera Unione le regole sull'identificazione elettronica e sui servizi fiduciari: firme, sigilli, marche temporali, recapito certificato, autenticazione dei siti.
+
+### I tre livelli di firma
+
+Le firme elettroniche sono di tre specie, a forza crescente. La **firma elettronica semplice** è qualsiasi dato elettronico che il firmatario associa a un documento per sottoscriverlo. La **firma elettronica avanzata** deve invece appartenere in modo univoco al firmatario, permettere di riconoscerlo, essere creata con strumenti che egli tiene sotto il suo solo controllo e legarsi al documento in modo che ogni alterazione successiva risulti evidente. La **firma elettronica qualificata** è una firma di livello avanzato, generata da un dispositivo qualificato e poggiante su un certificato qualificato, emesso da un prestatore di servizi fiduciari qualificato: produce in ogni Stato membro gli stessi effetti di quella autografa. La firma digitale prevista dal CAD è una firma qualificata che usa le chiavi asimmetriche descritte sopra.
+
+### Il valore probatorio del documento informatico
+
+Il peso del documento dipende dalla firma che porta (art. 20 d.lgs. n. 82/2005). Con firma digitale, con un'altra firma qualificata o con una firma avanzata, oppure se è stato formato dopo l'identificazione informatica dell'autore secondo un procedimento fissato dall'AgID che ne assicuri sicurezza, integrità e immodificabilità, il documento rispetta la forma scritta e ha il valore probatorio della scrittura privata (art. 2702 c.c.). Negli altri casi decide il giudice caso per caso, guardando proprio a quelle tre caratteristiche. Se risulta impiegato lo strumento di firma qualificata o digitale, si presume che lo abbia usato il suo titolare, a meno che questi provi il contrario (art. 20, comma 1-ter, d.lgs. n. 82/2005).
+
+Per il procedimento di formazione conforme alle linee guida occorre anche che il documento sia chiaramente riconducibile al suo autore. L’efficacia probatoria riguarda la provenienza delle dichiarazioni. Resta distinta la verifica della verità di ciò che si dichiara.
+
+Per alcuni atti valgono requisiti ulteriori. Salvo il caso della sottoscrizione autenticata, le scritture private informatiche indicate ai numeri da 1 a 12 dell’art. 1350 c.c. richiedono a pena di nullità la firma digitale o un’altra firma elettronica qualificata (art. 21 d.lgs. n. 82/2005). Per esempio, una firma avanzata non qualificata da sola non basta per la vendita di un immobile.
+
+### AgID e prestatori di servizi fiduciari
+
+Le regole di dettaglio si trovano nelle Linee guida emanate dall'AgID, l'Agenzia per l'Italia digitale, nata con il d.l. n. 83/2012 in sostituzione di DigitPA, che aveva a sua volta preso il posto del CNIPA. L'AgID tiene aggiornato l'elenco dei fornitori di servizi fiduciari qualificati e ne controlla l'attività: in particolare, il certificato qualificato di firma deve provenire da uno di questi prestatori.
+
+### Il portafoglio europeo di identità digitale
+
+Il reg. (UE) 2024/1183 dell'11 aprile 2024, in vigore dal 20 maggio 2024 e noto come eIDAS 2, ha riformato il testo del 2014 introducendo il **portafoglio europeo di identità digitale**: un'applicazione nella quale ciascuno tiene la propria identità e attestati elettronici di qualità personali, come patente, titoli di studio o certificati, decidendo caso per caso quali dati mostrare a chi li chiede. Entro la fine del 2026 ogni Stato membro deve metterne a disposizione almeno uno, e firmare con esso in modo qualificato, per usi non professionali, non costa nulla. In Italia l'art. 64-quater d.lgs. n. 82/2005, disciplina dal 2024 il sistema nazionale IT-Wallet. La soluzione pubblica nell’app IO consente di conservare in forma digitale tessera sanitaria, patente di guida e Carta europea della disabilità. Le eventuali soluzioni private richiedono l’accreditamento dell’AgID.
+
+=== pagina 14 ===
+## Capitolo 5 · Posta elettronica, PEC e identità digitale
+
+### La posta elettronica
+
+Nel 1971 Ray Tomlinson fece viaggiare un messaggio tra computer diversi di ARPANET. Per indirizzare la posta elettronica scelse la chiocciola, che separa l'utente dalla macchina di destinazione. Nel 1972 Lawrence Roberts scrisse un programma per elencare, selezionare, archiviare e inoltrare i messaggi e per rispondere. I costi sono minimi, la consegna è rapida e si possono accludere allegati di ogni genere. Chi vuole servirsene deve disporre di un collegamento a internet e di una casella con un proprio indirizzo personale.
+
+Le funzioni tipiche sono:
+
+• scrivere e ricevere messaggi di testo;
+• mandare lo stesso messaggio a molti destinatari nello stesso momento;
+• allegare più file;
+• tenere rubriche di indirizzi;
+• cifrare i messaggi in uscita.
+
+### Com'è fatto un indirizzo
+
+La chiocciola divide il nome scelto dall'utente dal nome del servizio presso cui si è registrato, per esempio un fornitore di posta gratuita. Dopo il nome del servizio compare un suffisso come .it o .com, che indica lo Stato o il tipo di organizzazione a cui appartiene il fornitore. Il nome dell'utente è dunque quello che identifica la persona, il nome del servizio indica dove si trova la sua casella.
+
+### Come funziona: SMTP e POP3
+
+La posta non va da un computer all'altro in modo diretto: il servizio richiede strutture che gestiscano le caselle e smistino i messaggi, e tra i protocolli per l'invio e la lettura ci sono SMTP e POP3. Chi scrive consegna il messaggio al proprio fornitore, che lo passa al fornitore del destinatario secondo il protocollo SMTP. Per leggere la posta l'utente ha due strade. Con l'accesso via web non deve installare nulla e può collegarsi da qualunque luogo, ma gli serve la rete. Con un programma di posta (*client*), già installato e configurato sul computer, ha strumenti per proteggere i messaggi e per apporvi firme digitali tramite certificati, e i messaggi, scaricati sul suo PC, restano leggibili anche senza connessione; se si usa POP3 e si elimina la copia sul server, i vecchi messaggi rimangono soltanto su quel computer. Con IMAP il programma sincronizza con il server le cartelle di posta, che si possono così consultare anche da altri dispositivi.
+
+### La posta elettronica certificata
+
+La **PEC** parifica la posta elettronica a una raccomandata, così che spedire e ricevere documenti abbia valore legale e possa essere opposto ai terzi. Una ricostruzione diffusa attribuisce l'istituto alla legge n. 16 del 2003, ma è un errore: la disciplina si trova nel d.P.R. n. 68 dell'11 febbraio 2005, adottato in forza dell'art. 27 l. n. 3/2003, operativo dal 13 maggio 2005, e nell'art. 48 d.lgs. n. 82/2005. Dal 2008 le società che si costituiscono devono indicare il proprio indirizzo PEC nella domanda di iscrizione al registro delle imprese (d.l. n. 185/2008).
+
+L’invio di una PEC equivale di regola a una notificazione postale, salve le eccezioni previste dalla legge. Ai fini di legge la consegna avviene nel momento in cui il messaggio diventa accessibile dalla casella del destinatario; per questo sia chi scrive sia chi riceve devono possedere e usare un indirizzo certificato. Una raccomandata tradizionale richiede il passaggio fisico del postino, mentre qui la prova è tutta nelle ricevute del sistema. Il gestore firma elettronicamente ogni messaggio per garantirne integrità e autenticità. I gestori sono iscritti in un elenco, tenuto oggi dall'AgID e un tempo da DigitPA, che controlla il rispetto dei requisiti di legge, compresa la copertura assicurativa. Per chi chiede l’iscrizione senza essere una pubblica amministrazione, l’art. 14 d.P.R. n. 68/2005 richiede una società di capitali con almeno un milione di euro di capitale sociale interamente versato.
+
+### I soggetti e i punti del servizio
+
+Nell'invio di una PEC agiscono tre soggetti: il mittente, il destinatario e il gestore, che assicura il recapito e l'integrità del messaggio e ne dà prova con la ricevuta. I messaggi viaggiano tra due domini certificati, ciascuno su un proprio server, in cui si distinguono tre punti:
+
+• il **punto di accesso** verifica l'utente e l'assenza di virus ed emette la ricevuta di accettazione;
+• il **punto di ricezione** riceve i messaggi, controlla i virus ed emette la ricevuta di presa in carico;
+• il **punto di consegna** verifica provenienza e correttezza, deposita il messaggio nella casella del destinatario ed emette, a seconda dell'esito, la ricevuta di avvenuta consegna oppure l'avviso che la consegna non è riuscita.
+
+### Le fasi dell'invio
+
+Il messaggio passa anzitutto dal punto di accesso del server di partenza. Questo controlla l'identità del mittente e la presenza di virus: se trova problemi respinge il messaggio e avvisa il mittente della mancata accettazione; altrimenti lo racchiude in una **busta di trasporto**, che porta con sé anche i dati di certificazione: l'ora dell'invio e la firma digitale del gestore di partenza. È la busta, non il semplice messaggio, a viaggiare tra i due gestori. Il punto di ricezione verifica l'integrità della busta e, se tutto va bene, manda al gestore del mittente la ricevuta di presa in carico e inoltra la busta al punto di consegna. Quest'ultimo ne esamina il contenuto e la colloca nella casella del destinatario; il gestore del destinatario invia al mittente la ricevuta di avvenuta consegna.
+
+### I compiti dei gestori
+
+I gestori, iscritti in un apposito elenco, devono dare al mittente la ricevuta di accettazione e quella di consegna e archiviare per non meno di trenta mesi, nel loro registro elettronico, la traccia di tutte le operazioni svolte. Al mittente arrivano dunque due ricevute: l'accettazione del messaggio da parte del suo gestore e la consegna al destinatario. Se la PEC è diretta a una casella ordinaria il messaggio parte regolarmente, ma il mittente non riceve la ricevuta di consegna.
+
+### Il profilo probatorio
+
+• Con la PEC il documento si considera inviato dal mittente quando è stato trasmesso.
+• Si considera consegnato al destinatario quando è disponibile nell'indirizzo che egli ha dichiarato.
+• Ricevute e buste sono firmate elettronicamente, così che si possano verificare provenienza, integrità e autenticità.
+
+All'utente interessa soprattutto il valore legale delle mail certificate, che le rende utilizzabili come prova in giudizio. Il gestore attesta la trasmissione fra caselle. La ricevuta completa di avvenuta consegna al destinatario principale include il messaggio originale con gli eventuali allegati. Consente così di ricostruire il contenuto trasmesso. La PEC da sola non identifica la persona che ha materialmente scritto il messaggio né garantisce la verità delle dichiarazioni. Per attribuire al firmatario una dichiarazione contenuta in un documento si può usare la firma digitale. Anche la posta ordinaria può avere valore probatorio, da valutare nel caso concreto, ma manca delle ricevute certificate di accettazione e di consegna.
+
+### Virus nel messaggio
+
+La presenza di un virus nel testo o in un allegato può essere rilevata dal sistema del mittente oppure da quello del destinatario. Se è il gestore del mittente a scoprirlo, deve fermarsi senza inoltrare il messaggio e darne avviso a chi lo ha spedito.
+
+=== pagina 15 ===
+### Virus e ritardi nella consegna
+
+Se invece il virus viene scoperto dal server del destinatario, questi non può recapitare il messaggio e deve segnalare la cosa al server del mittente con una notifica.
+
+Il decreto ministeriale del 2 novembre 2005, all’articolo 13, distingue due avvisi al mittente. Se il gestore del mittente non riceve né la presa in carico né la ricevuta di avvenuta consegna nelle prime dodici ore dall’inoltro, avvisa il mittente del possibile ritardo. Se nelle dodici ore successive manca ancora la ricevuta di consegna, segnala la mancata consegna entro ventiquattro ore dall’invio. Una presa in carico arrivata nel frattempo non dimostra l’avvenuta consegna.
+
+=== pagina 16 ===
+### Il valore della PEC e il domicilio digitale
+
+Lo stato della disciplina a dicembre 2026 è questo. La PEC è regolata dal d.P.R. n. 68/2005, emanato in attuazione dell'art. 27 l. n. 3/2003, e dall'art. 48 d.lgs. n. 82/2005. Mandare un documento informatico via PEC equivale, se la legge non dispone altrimenti, a una notificazione postale; data e ora dell'invio e della ricezione si possono opporre ai terzi purché siano conformi alle regole tecniche. I gestori sono iscritti nell'elenco dell'AgID, che ha preso il posto di DigitPA. Il regolamento eIDAS prevede uno strumento europeo analogo, il servizio di recapito elettronico certificato qualificato, a cui la PEC italiana si va gradualmente conformando.
+
+Il **domicilio digitale** si elegge presso una PEC o un servizio elettronico di recapito certificato qualificato (art. 3-bis d.lgs. n. 82/2005). A questo indirizzo si ricevono atti e comunicazioni con valore legale. Devono averne uno le pubbliche amministrazioni, i professionisti iscritti ad albi o elenchi e le imprese iscritte al registro delle imprese. Imprese e professionisti si trovano nell'indice INI-PEC (art. 6-bis d.lgs. n. 82/2005), le amministrazioni nell'indice IPA (art. 6-ter d.lgs. n. 82/2005). Il cittadino può scegliere, cambiare o cancellare il proprio domicilio, anche online, nell'indice nazionale INAD (art. 6-quater d.lgs. n. 82/2005): chi lo ha eletto riceve a quell'indirizzo le comunicazioni delle amministrazioni con valore legale.
+
+### L'identità digitale
+
+L'identità digitale serve ad accedere ai servizi online, pubblici e privati. Lo **SPID** (art. 64 d.lgs. n. 82/2005) consiste in credenziali fornite da gestori privati che l'AgID ha accreditato, articolate in tre livelli di sicurezza via via più alti. La **carta d'identità elettronica**, la CIE (art. 66 d.lgs. n. 82/2005), è consegnata dal Comune e prodotta dal Poligrafico e Zecca dello Stato: oltre a identificare chi la porta, ha un microchip che permette di autenticarsi in rete. A queste credenziali si aggiunge la Carta nazionale dei servizi, o CNS. Il 28 febbraio 2021 era il termine per avviare il passaggio delle amministrazioni alle nuove credenziali. Il periodo transitorio per le vecchie credenziali si è chiuso di regola il 30 settembre 2021. Dal 1° ottobre i cittadini accedono di norma con SPID, CIE o CNS (art. 64 d.lgs. n. 82/2005 e d.l. n. 76/2020). Per l’accesso in rete l’art. 3-bis d.lgs. n. 82/2005 riconosce a chiunque il diritto di usare la propria identità digitale per accedervi.
+
+L'art. 64-bis d.lgs. n. 82/2005 prevede inoltre un punto unico di accesso ai servizi pubblici, l'app IO, mentre i pagamenti alle amministrazioni passano dalla piattaforma pagoPA (art. 5 d.lgs. n. 82/2005). SPID e CIE sono state comunicate alla Commissione europea e, grazie al riconoscimento reciproco previsto dal regolamento eIDAS, permettono l'accesso anche ai servizi pubblici degli altri Stati membri.
+
+=== pagina 17 ===
+## Capitolo 6 · Informatica giuridica, banche dati e processo telematico
+
+### Dalla giurimetria alla giuscibernetica
+
+Nel 1949 lo studioso americano Lee Loevinger lanciò una disciplina che chiamò **giurimetria** e che voleva sfruttare i computer per trattare le grandi masse di dati di cui avevano bisogno le autorità antitrust. In seguito un altro studioso riprese il termine per indicare in generale l'uso dell'informatica nel diritto e ne diede un assetto sistematico in tre settori: l'impiego del calcolatore a fini di documentazione; la traduzione in modelli logici delle norme e delle attività dei giuristi; il pronostico sull'esito delle cause future, tema sentito soprattutto negli ordinamenti di *common law*. Nel 1964 l’associazione degli avvocati dell’Ohio avviò un progetto per automatizzare la ricerca giuridica. Negli anni successivi nacque il servizio OBAR, che rese possibile la consultazione a distanza da terminali in studi professionali e biblioteche.
+
+In Italia queste idee giungono alla fine degli anni sessanta con Mario Losano, che propose il nome **giuscibernetica** per indicare qualunque impiego della cibernetica nel diritto. La cibernetica si occupava di come costruire macchine capaci di agire come se avessero un cervello. Il nome che ha poi prevalso è **informatica giuridica**.
+
+### Informatica giuridica in senso stretto e in senso lato
+
+In senso stretto l'informatica giuridica è l'applicazione dell'informatica al diritto, e le sue attività sono di tre tipi:
+
+• **documentale**, che riguarda le banche dati giuridiche;
+• **metadocumentale**, che studia e realizza programmi di consulenza giuridica;
+• **giudiziaria**, che riguarda il governo per via elettronica dell'attività dei giudici.
+
+In senso lato comprende anche il **diritto dell'informatica**, cioè gli effetti giuridici dell'uso dell'informatica nel campo del diritto, per esempio la protezione legale dei programmi o i contratti stipulati con mezzi elettronici.
+
+### L'informatica giuridica documentale
+
+L'informatica giuridica documentale studia come classificare, immagazzinare e ritrovare con mezzi elettronici i documenti dei quattro ambiti che interessano il giurista: normativo, giurisprudenziale, dottrinale e bibliografico. Vi rientrano le norme, i provvedimenti dei giudici, gli scritti della dottrina (commentari e trattati) e le indicazioni bibliografiche, ordinati in appositi archivi digitali.
+
+### Che cos'è una banca dati
+
+Una **banca dati** è un insieme di dati ordinati con criteri logici, da cui si possono estrarre quelli che servono con criteri di ricerca specifici. Si distingue da un semplice archivio consultabile per cinque caratteri: la libertà di scegliere il dato; la possibilità di combinare liberamente i criteri con operatori logici; l'uso di segni convenzionali quando il dato è noto solo in parte; la possibilità di indicare a quale categoria appartiene il dato cercato; il carattere colloquiale dell'interrogazione, simile a un dialogo con la macchina.
+
+La banca dati ha due componenti. La prima è la **base di dati**, formata da uno o più gruppi di documenti divisi in archivi e caratterizzata dall'**indicizzazione totale**: nella ricerca ogni parola del documento può servire da parola chiave.
+
+=== pagina 18 ===
+### Il software di interrogazione e i tipi di banca dati
+
+La seconda componente è il programma di interrogazione, con la sua interfaccia grafica: confronta ciò che l'utente digita con il contenuto degli archivi e restituisce tutti i documenti in cui compaiono quei termini. Le banche dati giuridiche sono **testuali** quando contengono il testo integrale delle fonti, come leggi e sentenze, e **bibliografiche** quando offrono solo i riferimenti a testi reperibili in altre banche dati testuali o su siti internet. Dal punto di vista tecnico sono **online** se i dati stanno su un computer remoto raggiungibile via internet, e quindi si aggiornano di continuo, oppure **offline** se sono su supporti ottici come i DVD e si consultano anche senza connessione, ma si aggiornano meno spesso.
+
+### Due modi di cercare
+
+Le banche dati permettono due tipi di ricerca. La **ricerca per estremi** non richiede competenze particolari: si scrivono la specie dell'atto, la data e il numero, ed è la strada giusta quando quegli elementi sono già noti. La **ricerca testuale** si fa con una o più parole chiave, e serve quando gli estremi non si conoscono. I termini scritti nei campi di ricerca formano la stringa di ricerca e si combinano con criteri booleani o di prossimità.
+
+### Operatori booleani e di prossimità
+
+Con più parole chiave i risultati possono essere moltissimi e in parte fuori tema, perciò si collegano con operatori logici:
+
+• **AND** tra due o più termini pretende che compaiano tutti nel documento;
+• **OR** accetta i documenti in cui compare almeno uno dei termini;
+• **NOT**, messo prima di una parola, esclude i documenti che la contengono.
+
+L'operatore di prossimità **NEAR** seleziona i documenti in cui le parole chiave compaiono entrambe a una distanza non superiore a un massimo, che dipende dalla banca dati.
+
+### Normattiva
+
+**Normattiva** è la banca dati testuale pubblica della normativa. Raccoglie gli atti normativi numerati comparsi sulla Gazzetta Ufficiale a partire dal 1861, cioè dall'unità d'Italia, e non dal 1946 come talvolta si legge. Di ogni atto si può leggere la versione originaria, quella in vigore a un giorno a scelta o quella multivigente; il portale è realizzato e gestito dall'Istituto Poligrafico e Zecca dello Stato.
+
+Il portale offre due modalità di ricerca. Quella **semplice** riconosce riferimenti normativi e parole chiave nel testo e ordina i risultati per rilevanza. Se si digita «CAD», per esempio, il portale propone il Codice dell'amministrazione digitale. Suggerisce completamenti e può correggere errori di battitura. Quella **avanzata** permette di combinare gli estremi dell'atto con parole del titolo o del testo e di precisare la versione da consultare. La norma si può vedere nel testo iniziale o con gli aggiornamenti, ricostruendo la sua vita con la **multivigenza**. Dalla pagina iniziale c'è anche un collegamento al testo della Costituzione, raggiungibile pure dalla ricerca avanzata.
+
+### Altre banche dati gratuite
+
+Sono consultabili da tutti senza costo:
+
+• la banca dati delle pronunce della Corte costituzionale, con sentenze e ordinanze dal 1956;
+• le banche dati della giustizia amministrativa, con le pronunce del Consiglio di Stato e dei tribunali amministrativi regionali;
+• la banca dati delle decisioni della Corte dei conti;
+• EUR-Lex, che offre gratuitamente il diritto dell'Unione europea e altri documenti delle istituzioni europee.
+
+Per rintracciare, ad esempio, una pronuncia del Consiglio di Stato del 1966 o della Corte dei conti del 2001 bisogna verificare la copertura temporale dell’archivio. La data dei primi documenti disponibili non garantisce che l’intera serie successiva sia completa.
+
+Tra i portali di consultazione libera si citavano Summa Lex, del Ministero dell'economia, con atti primari e secondari dal 1865, e Diritto&Diritti, portale giuridico nato nel 1996 con norme e sentenze. Entrambi sono esempi storici di consultazione libera.
+
+=== pagina 19 ===
+### L'informatica giudiziaria e il processo telematico
+
+Con il nome di informatica giudiziaria si intende il passaggio del processo in forma digitale: atti e documenti nascono, si depositano e si custodiscono come documenti informatici, raccolti in un **fascicolo informatico**. Le regole sono diverse per ogni tipo di giudizio.
+
+### Il processo civile telematico
+
+Per il processo civile telematico (PCT) il deposito in rete degli atti degli avvocati è stato imposto per gradi a partire dal 30 giugno 2014, in forza del d.l. n. 179/2012. Con la riforma Cartabia, cioè il d.lgs. 10 ottobre 2022, n. 149, la disciplina è passata alle norme che attuano il codice di rito civile. Gli artt. 196-quater e 196-quinquies disp. att. c.p.c. fissano le regole attuali: il pubblico ministero, i difensori e chi sia stato nominato o delegato dal giudice depositano atti e documenti esclusivamente per via telematica, e telematico è anche il deposito di provvedimenti e verbali d'udienza. In caso di urgenza il capo dell’ufficio autorizza il deposito non telematico se il direttore generale dei servizi informativi automatizzati del Ministero della giustizia certifica il guasto dei sistemi. Il giudice può anche ordinare il deposito cartaceo di singoli atti o documenti necessari alla decisione, motivando specificamente la richiesta. Se il magistrato scrive un atto in forma elettronica lo sottoscrive con la firma digitale e lo inserisce nel fascicolo informatico. Quanto alle notifiche, gli avvocati usano di norma la PEC.
+
+### Il processo penale telematico
+
+Nel penale è stata la riforma del 2022, il d.lgs. 10 ottobre 2022, n. 150, a imporre che gli atti da compiere per iscritto siano formati e conservati in veste di documenti informatici (art. 110 c.p.p.), che atti, documenti, richieste e memorie vengano depositati solo con strumenti telematici (art. 111-bis c.p.p.) e che i fascicoli siano elettronici (art. 111-ter c.p.p.). Restano fuori dall’obbligo gli atti e documenti che non si possono acquisire in copia informatica per la loro natura o per specifiche esigenze processuali. Le parti e la persona offesa possono inoltre depositare anche con altre modalità gli atti che compiono personalmente. L'obbligo si applica ufficio per ufficio, seguendo un calendario che il Ministro della giustizia fissa con decreti: il d.m. n. 217/2023 e quelli seguenti, fino al d.m. n. 206/2025 e al d.m. n. 114/2026. Per depositare i difensori si servono del portale dedicato agli atti penali, mentre i magistrati lavorano con l'applicativo APP.
+
+Il d.m. n. 114/2026 distingue uffici e procedimenti. Salve le eccezioni, l’esclusività del deposito telematico è prevista dal 1° luglio 2027 per la corte d’appello e la relativa procura generale, dal 1° gennaio 2028 per il giudice di pace, la Cassazione e la sua procura generale, dal 1° gennaio 2029 per gli uffici minorili e dal 1° gennaio 2030 per il tribunale di sorveglianza.
+
+Per le impugnazioni dei provvedimenti del giudice di pace conta il 1° gennaio 2028, per la sezione minorile d’appello il 1° gennaio 2029. In materia di esecuzione la data è il 1° luglio 2029. Per le categorie speciali del comma 5-bis, lett. d), dell’art. 3 d.m. n. 217/2023, fra cui il mandato d’arresto europeo e le misure di prevenzione, è il 1° luglio 2030.
+
+### Gli altri processi telematici e le banche dati oggi
+
+Anche davanti ai giudici amministrativi si procede in forma telematica, e l'obbligo vale dal 1° gennaio 2017. Nel processo tributario la via telematica è la regola per i ricorsi presentati alle corti di giustizia tributaria. La giurisprudenza, del resto, si trova oggi in larga parte gratis in rete: la Cassazione rende consultabili le proprie decisioni più recenti, civili e penali, la Corte costituzionale tutte le sue decisioni dal 1956, la giustizia amministrativa i provvedimenti di Consiglio di Stato e TAR, mentre EUR-Lex contiene il diritto dell'Unione e le sentenze della Corte di giustizia. Normattiva, infine, conserva ogni atto normativo numerato apparso in Gazzetta Ufficiale dal 1861, e lo offre nel testo originario, in quello vigente alla data prescelta e in versione multivigente.
+
+=== pagina 20 ===
+## Capitolo 7 · Reati informatici e lavoro al videoterminale
+
+### I reati informatici
+
+La diffusione delle reti e la scarsa cultura della sicurezza hanno spinto il legislatore a introdurre nel codice penale figure di reato nuove, i **reati informatici**, il cui oggetto è un sistema informatico o telematico. In un senso più largo si parla di crimine informatico per ogni infrazione di norme civili o penali commessa servendosi della tecnologia informatica. Si distinguono due gruppi. I reati **tradizionali** sono quelli che si possono commettere anche senza il computer ma che la rete rende facili, come l'abuso dei diritti d'autore, le molestie e la diffamazione. I reati **nuovi** si commettono solo con l'informatica: per esempio la falsità in documenti informatici, la diffusione di programmi destinati a danneggiare un sistema, la rivelazione di documenti segreti e la frode informatica.
+
+### La frode informatica
+
+La frode informatica (art. 640-ter c.p.) è commessa da chi, manomettendo in qualsiasi modo il funzionamento di un sistema informatico o telematico, oppure agendo senza averne diritto su dati, informazioni o programmi che vi sono contenuti, ottiene per sé o per altri un profitto ingiusto a danno di qualcuno. Si rischiano la reclusione da sei mesi fino a tre anni e una multa tra 51 e 1.032 euro.
+
+La pena è più severa, da uno a cinque anni, se il fatto produce un trasferimento di denaro, di valore monetario o di valuta virtuale oppure è commesso da chi abusa della qualità di operatore del sistema, e da due a sei anni in caso di furto o uso indebito dell’identità digitale con danno per altre persone. L'oggetto materiale dell'alterazione è il dato, ma il bene offeso è il patrimonio: il reato appartiene dunque ai delitti contro il patrimonio. Fra le aggravanti rientra anche il danno allo Stato, a un ente pubblico o all’Unione europea. Il secondo comma dell’art. 640-ter c.p. richiama soltanto il numero 1 del secondo comma dell’art. 640 c.p., senza estendere alla frode informatica tutte le aggravanti della truffa.
+
+### Il phishing
+
+Il **phishing** è un inganno volto a ottenere informazioni riservate. Quando si studia un episodio di questo genere occorre ricostruire il danno. Se la persona viene indotta in errore e dispone dei propri beni, può essere configurabile la truffa (art. 640 c.p.). Per la frode informatica occorre invece un’alterazione del sistema o un intervento senza diritto su dati o programmi da cui derivino profitto ingiusto e danno altrui.
+
+L’art. 615-ter c.p. punisce l’ingresso abusivo in un sistema informatico o telematico protetto o la permanenza contro la volontà di chi può escludere l’utente. La forma base prevede la reclusione fino a tre anni, le ipotesi del secondo comma da due a dieci anni. Per i sistemi di interesse pubblico il terzo comma porta le due fasce, rispettivamente, a tre-dieci e quattro-dodici anni.
+
+### Il Centro nazionale contro la pedopornografia
+
+Il Centro nazionale per il contrasto della pedopornografia online è previsto dall'art. 14-bis l. n. 269/1998, inserito dalla l. n. 38/2006, presso il servizio di polizia postale. Raccoglie le segnalazioni, anche della polizia straniera, sui siti che diffondono materiale sessuale che riguarda minori, sui loro gestori e su chi riceve i pagamenti. I siti finiscono in un elenco che viene trasmesso ai fornitori di accesso a internet, tenuti a impedirne la consultazione. La legge distingue l'obbligo dei fornitori di connettività di filtrare i siti segnalati da quello dei fornitori di servizi di segnalare al Centro le imprese o i soggetti che diffondono o commerciano il materiale e di conservare il materiale segnalato (artt. 14-ter e 14-quater l. n. 269/1998).
+
+I fornitori di servizi di comunicazione elettronica hanno sei ore dalla comunicazione del Centro per eseguire le operazioni di inibizione o ripristino dell’accesso e devono riferire le inibizioni effettuate (articolo 3 del decreto ministeriale dell’8 gennaio 2007, modificato dal decreto ministeriale del 7 febbraio 2025). I fornitori tenuti alla segnalazione ai sensi dell’art. 14-ter l. n. 269/1998 devono conservare il materiale segnalato per almeno quarantacinque giorni.
+
+### Social network, illeciti e privacy
+
+Le condizioni del singolo social network stabiliscono quali usi dei materiali pubblicati sono consentiti al gestore e per quanto tempo. Anche dopo la cancellazione di un contenuto possono circolare copie condivise da altri utenti. Un tempo si temeva che, avendo molti social la sede all'estero, la legge italiana ed europea potesse non proteggere l'utente: oggi il regolamento europeo sulla protezione dei dati vale anche per i gestori con sede fuori dall'Unione che offrono i loro servizi a chi si trova nell'Unione (art. 3 reg. (UE) 2016/679, illustrato più avanti). Gli illeciti possibili sono di due tipi: usare il social per scopi illeciti e comunicare con altri utenti in modo scorretto. Sono scopi illeciti l'invio di pubblicità non autorizzata, la raccolta e l'uso indebito di dati personali, l'uso dei contatti per spedire virus o carpire codici di accesso, l'incitamento all'odio e alla discriminazione razziale e lo scambio di immagini pedopornografiche.
+
+=== pagina 21 ===
+### Atti persecutori
+
+Gli atti persecutori (*stalking*) possono essere commessi anche con messaggi sui social. Occorrono minacce o molestie reiterate che producano almeno uno degli eventi previsti dalla legge. Basta che ne derivi uno stato grave e persistente di ansia o paura, un fondato timore per l'incolumità propria, di un prossimo congiunto o di una persona legata da una relazione affettiva, oppure la necessità di cambiare le proprie abitudini di vita. Il delitto di atti persecutori (art. 612-bis c.p.) è oggi punito con la reclusione da uno a sei anni e sei mesi (l. n. 69/2019), con pena aumentata se il fatto è commesso con strumenti informatici o telematici; le misure anteriori al 2019 erano più basse, con un minimo di sei mesi.
+
+### Ingiuria e diffamazione
+
+Le due offese si distinguono in base a ciò che colpiscono e a come avvengono: l'ingiuria ferisce l'onore di una persona presente, la diffamazione ne lede la reputazione quando l'interessato non c'è. L'ingiuria (art. 594 c.p.) non è più reato: il d.lgs. n. 7/2016 l'ha abrogata e oggi è soltanto un illecito civile, al quale si applica una sanzione pecuniaria civile. La diffamazione resta delitto (art. 595 c.p.): consiste nell'offendere la reputazione altrui comunicando con più persone; non basta un messaggio trasmesso «da almeno due persone», come talvolta si dice: la legge richiede più persone destinatarie della comunicazione. La pena aumenta se l'offesa è arrecata con un mezzo di pubblicità: ne è un esempio un post pubblicato su una bacheca social accessibile a un numero indeterminato di lettori. Per le comunicazioni riservate bisogna invece verificarne in concreto la diffusione.
+
+### Sostituzione di persona
+
+La sostituzione di persona (art. 494 c.p.) richiede che qualcuno sia indotto in errore al fine di procurare un vantaggio a sé o ad altri oppure di danneggiare un’altra persona. La condotta può consistere nell’assumere illegittimamente l’identità altrui o nell’attribuire a sé o ad altri un nome o stato falso oppure una qualità con effetti giuridici. Anche un falso profilo social può integrare il delitto se ne ricorrono tutti i presupposti.
+
+L’uso abusivo in pubblico di divise o segni distintivi di un ufficio pubblico segue una disciplina diversa. Fuori dai casi dell’art. 497-ter c.p. l’art. 498 c.p. prevede una sanzione amministrativa pecuniaria.
+
+### Offese a una confessione religiosa
+
+L’art. 402 c.p. proteggeva la religione dello Stato ed è stato dichiarato costituzionalmente illegittimo dalla sentenza n. 508/2000. L’art. 403 c.p. ha un oggetto diverso. Tutela ogni confessione religiosa dall’offesa realizzata vilipendendo pubblicamente i fedeli. Una previsione distinta riguarda il vilipendio di un ministro del culto. Per valutare un messaggio diffuso in rete contano la condotta concreta e i destinatari, perché la sola critica di una dottrina religiosa non integra questi fatti.
+
+### Il dipendente pubblico e la navigazione personale
+
+L’uso personale di internet da parte del dipendente pubblico non comporta automaticamente un peculato. Per la connessione dell’ufficio la Cassazione ha ravvisato il peculato d’uso quando l’abuso produce un danno patrimoniale apprezzabile o compromette concretamente il funzionamento dell’ufficio (Cass. pen., sez. VI, n. 34524/2013).
+
+### La pirateria digitale
+
+La pirateria digitale riguarda la riproduzione o la diffusione abusiva di opere protette, tra cui programmi, musica e video. Per stabilire se vi sia un reato si devono individuare la condotta vietata e la finalità che la singola norma richiede. Per esempio, l'art. 171-bis l. n. 633/1941 punisce chi duplica abusivamente programmi per trarne profitto. Le forme gravi sono la contraffazione, la riproduzione non autorizzata e il noleggio non autorizzato. Nel 2008 era stato creato presso la Presidenza del Consiglio un Comitato tecnico contro la pirateria digitale, per coordinare le azioni, studiare proposte normative e individuare iniziative non normative: è un precedente storico. Oggi la l. 14 luglio 2023, n. 93, in vigore dall'8 agosto 2023, regola la prevenzione e la repressione della diffusione illecita di contenuti protetti attraverso le reti di comunicazione elettronica, e affida all'AGCOM ordini di disabilitazione dell'accesso ai siti pirata.
+
+=== pagina 22 ===
+### La disciplina del lavoro al videoterminale
+
+Il datore di lavoro ha il dovere di assicurare ai lavoratori ambienti sicuri e salubri e di informarli dei rischi connessi alle attività che svolgono. Questo dovere si aggiorna con la tecnologia: il computer è ormai lo strumento di lavoro più comune, ed è per questo che la legge ha dettato regole speciali. Il rinvio è al «Decreto Legislativo del 2008», cioè al d.lgs. 9 aprile 2008, n. 81, testo unico sulla salute e sicurezza sul lavoro, il cui titolo VII (artt. 172-177 d.lgs. n. 81/2008) regola le attività svolte con attrezzature munite di videoterminali. Il decreto definisce tre termini: il **videoterminale** è uno schermo alfanumerico o grafico; il **posto di lavoro** è l'insieme di attrezzature con videoterminale, accessori opzionali e programmi usati, più l'ambiente circostante; il **lavoratore** è chi usa in modo sistematico o abituale un'attrezzatura con videoterminale per almeno venti ore settimanali, al netto delle interruzioni previste dall'art. 175 d.lgs. n. 81/2008.
+
+### Analisi dei rischi e requisiti della postazione
+
+Il datore deve analizzare ogni posto di lavoro e stimare i pericoli per gli occhi, per la postura, per la stanchezza del corpo e della mente e per l'igiene, prendendo i provvedimenti adatti a eliminarli. Poi deve allestire la postazione secondo requisiti precisi:
+
+• lo **schermo** deve avere una buona definizione e un'immagine nitida, e stare lontano dagli occhi tra 50 e 70 cm;
+• la **tastiera** deve essere un pezzo distinto dallo schermo e regolabile, in modo che il lavoratore assuma una postura che non lo affatichi;
+• il **piano di lavoro** deve essere stabile e abbastanza grande da disporre con flessibilità schermo, tastiera, documenti e materiale;
+• il **sedile** deve lasciare libertà di movimento e una posizione comoda;
+• per l’uso prolungato del **portatile** occorrono tastiera e dispositivo di puntamento esterni e un supporto che consenta di posizionare correttamente lo schermo;
+• l'**ambiente** deve consentire cambi di posizione e movimenti, con illuminazione sufficiente e giusto contrasto tra schermo e dintorni.
+
+### Il software
+
+Anche sul programma il datore ha obblighi: deve essere adatto al compito e facile da usare, in proporzione alle conoscenze del personale; nessun dispositivo di controllo quantitativo o qualitativo può funzionare all'insaputa dei lavoratori; la struttura deve far capire come svolgere correttamente l'attività.
+
+### Pause e sorveglianza sanitaria
+
+Il lavoratore ha diritto a interrompere l'attività con pause o con un cambio di attività. Le modalità sono definite dalla contrattazione collettiva, anche aziendale. In mancanza di una disposizione contrattuale sulle interruzioni spettano quindici minuti di pausa ogni centoventi minuti di lavoro continuativo al videoterminale (art. 175 d.lgs. n. 81/2008). La pausa rientra nell'orario di lavoro e non può essere accumulata all'inizio o alla fine del turno. Il medico competente può segnalare la necessità di adattare temporaneamente modalità e durata al singolo lavoratore.
+
+I lavoratori sono sottoposti a sorveglianza sanitaria per i possibili danni alla vista e alla muscolatura e allo scheletro, con visite di controllo ogni due anni per chi è idoneo con prescrizioni o limitazioni e per chi ha compiuto cinquant'anni, ogni cinque per gli altri, salvo diversa periodicità decisa dal medico competente (art. 176 d.lgs. n. 81/2008). Se le visite lo rendono necessario e non bastano gli occhiali ordinari, il datore fornisce a sue spese dispositivi speciali di correzione visiva. Deve infine assicurare ai lavoratori informazione e formazione sulle misure applicabili al loro posto.
+
+=== pagina 23 ===
+## Capitolo 8 · Protezione dei dati, cybersicurezza e intelligenza artificiale
+
+### Il GDPR e il Codice privacy
+
+La disciplina qui descritta è quella vigente a dicembre 2026. Il testo di riferimento sulla protezione dei dati personali è il reg. (UE) 2016/679, abbreviato in GDPR. È entrato in vigore il 24 maggio 2016, ma i suoi obblighi si applicano soltanto dal 25 maggio 2018. Il regolamento si applica direttamente. L'Italia ha adeguato il proprio Codice privacy, cioè il d.lgs. n. 196 del 2003, con il d.lgs. n. 101 del 2018 (operativo dal 19 settembre 2018); il Codice sopravvive per i profili che il regolamento lascia alla competenza nazionale. Il controllo è affidato a un'autorità indipendente italiana: il Garante, che tutela appunto la protezione dei dati personali.
+
+### Le nozioni di base
+
+Il **dato personale** è qualunque informazione relativa a una persona fisica che sia identificata o che si possa identificare, direttamente o indirettamente: il nome, un numero identificativo, la posizione geografica, un codice online. Si chiama **trattamento** ogni operazione eseguita sui dati, dal momento della raccolta a quello della loro cancellazione. Il **titolare del trattamento** stabilisce gli scopi e gli strumenti; il **responsabile** agisce per suo conto; la persona a cui i dati si riferiscono è l'interessato.
+
+### Principi, basi giuridiche e diritti dell'interessato
+
+L'art. 5 reg. (UE) 2016/679 enuncia i principi che governano ogni trattamento: i dati vanno usati in modo lecito, corretto e trasparente, per finalità determinate, nella misura strettamente necessaria (minimizzazione), esatti, conservati non oltre il tempo utile, e protetti con adeguata sicurezza. Al titolare spetta anche dimostrare di essersi attenuto a tutto ciò, ed è il principio di responsabilizzazione (*accountability*).
+
+Perché il trattamento sia lecito serve poi una base giuridica scelta tra quelle dell'art. 6 reg. (UE) 2016/679. Il consenso è una delle basi possibili. Il trattamento può anche essere necessario per eseguire un contratto o per attività precontrattuali richieste dall'interessato, adempiere un obbligo di legge, tutelare interessi vitali, svolgere un compito di interesse pubblico o esercitare pubblici poteri. Il legittimo interesse del titolare o di terzi richiede un bilanciamento con gli interessi e i diritti fondamentali dell'interessato. Le autorità pubbliche non possono invocare quest'ultima base per svolgere i propri compiti. L'interessato può accedere ai propri dati, farli correggere o cancellare (è il cosiddetto diritto all'oblio), chiederne la limitazione, portarli presso un altro titolare e opporsi al trattamento: sono i diritti degli artt. 15-22 reg. (UE) 2016/679.
+
+### Violazioni, sanzioni e social network
+
+Una violazione dei dati personali (*data breach*) può comportare perdita, distruzione, modifica, divulgazione o accesso non autorizzato ai dati. Il titolare documenta ogni violazione. Se è improbabile che ne derivi un rischio per i diritti e le libertà delle persone, non è tenuto a notificarla. Negli altri casi avvisa l'autorità di controllo competente senza ingiustificato ritardo e, ove possibile, entro 72 ore da quando ne viene a conoscenza. Se supera le 72 ore deve motivare il ritardo. Il responsabile avverte il titolare senza ingiustificato ritardo. Se il rischio è elevato, il titolare deve di regola informare tempestivamente anche gli interessati, fatte salve le eccezioni di legge (artt. 33 e 34 reg. (UE) 2016/679).
+
+Per la violazione degli obblighi di notifica la sanzione amministrativa può arrivare a dieci milioni di euro. Per le violazioni dei principi del trattamento il massimo sale a venti milioni. Per le imprese si applica, se superiore, il limite rispettivamente del 2% o del 4% del fatturato mondiale annuo dell'esercizio precedente (art. 83 reg. (UE) 2016/679). Nulla cambia per i social network: il regolamento li vincola quando rivolgono i servizi a chi si trova nell'Unione, anche se il loro gestore è stabilito altrove (art. 3 reg. (UE) 2016/679).
+
+### La direttiva NIS 2
+
+Anche la sicurezza informatica è oggi regolata a livello europeo. La direttiva NIS 2, la dir. (UE) 2022/2555, è stata attuata in Italia dal d.lgs. n. 138 del 4 settembre 2024, operativo dal 16 ottobre 2024. Impone ai «soggetti essenziali» e «importanti» che operano in settori come energia, trasporti, credito, salute, infrastrutture digitali e amministrazione pubblica di valutare e ridurre i rischi per le proprie reti e di segnalare gli incidenti rilevanti. Il compito di autorità nazionale spetta all'Agenzia per la cybersicurezza nazionale (ACN), nata con il d.l. n. 82/2021. L’Agenzia svolge inoltre la funzione di punto di contatto unico. Al suo interno opera il CSIRT Italia, il gruppo di risposta agli incidenti.
+
+### La legge n. 90 del 2024
+
+La l. n. 90 del 28 giugno 2024, applicabile dal 17 luglio 2024, ha rafforzato le difese informatiche delle amministrazioni interessate, tenute a segnalare all’ACN gli incidenti individuati dalla legge, e ha inasprito le sanzioni dei reati informatici. Per l’accesso abusivo la reclusione arriva a tre anni nella forma base e va da due a dieci nelle ipotesi del secondo comma dell’art. 615-ter c.p. Per i sistemi di interesse pubblico le fasce salgono rispettivamente a tre-dieci e quattro-dodici anni. L’estorsione realizzata con le condotte informatiche indicate dall’art. 629, comma 3, c.p. o con la loro minaccia comporta, nella forma non aggravata, da sei a dodici anni di reclusione e una multa da 5.000 a 10.000 euro.
+
+=== pagina 24 ===
+## Intelligenza artificiale e nuove tecnologie
+
+### L'AI Act
+
+Lo stato descritto è quello di dicembre 2026. Il reg. (UE) 2024/1689, noto come AI Act, vale dal 1° agosto 2024 e costituisce il primo quadro generale sull'intelligenza artificiale. Il suo criterio è proporzionare gli obblighi al rischio. Alcune applicazioni sono proibite a partire dal 2 febbraio 2025 (art. 5 reg. (UE) 2024/1689): tecniche che manipolano a livello subliminale, sfruttamento di fragilità delle persone, valutazione sociale dei cittadini e, salvo eccezioni, riconoscimento biometrico remoto in tempo reale nei luoghi pubblici per esigenze di polizia. I sistemi **ad alto rischio** sono sottoposti a obblighi di controllo dei rischi, qualità dei dati, documentazione, trasparenza e supervisione umana; fra essi l'allegato III elenca quelli pensati per assistere l'autorità giudiziaria nel ricercare e interpretare fatti e norme e nell'applicare la legge ai casi.
+
+Il 2 agosto 2025 sono divenuti applicabili gli obblighi relativi ai modelli di IA per finalità generali. I fornitori dei modelli già immessi sul mercato prima di quella data devono adeguarsi entro il 2 agosto 2027. Per i *deepfake* e per le interazioni dirette con sistemi di IA sono previsti specifici obblighi di trasparenza, con eccezioni. Per esempio, l’avviso che si interagisce con un sistema di IA può essere superfluo quando è già evidente nelle circostanze concrete (art. 50 reg. (UE) 2024/1689).
+
+### Le correzioni del 2026
+
+In ambito giudiziario conta la destinazione del sistema. Assistere il giudice nell'applicazione del diritto a un caso concreto rientra tra gli usi dell'allegato III. Rendere anonima una sentenza per la pubblicazione, se è un compito puramente accessorio, è un'attività diversa.
+
+Con il reg. (UE) 2026/1744 dell'8 luglio 2026, in vigore dal 27 luglio 2026 e chiamato omnibus digitale sull'IA, l'Unione ha modificato il regolamento del 2024. Le prime tre sezioni del capo III, escluso l’art. 6, paragrafo 5, reg. (UE) 2024/1689, si applicano dal **2 dicembre 2027** agli usi ad alto rischio dell’allegato III. Per i sistemi ad alto rischio dell’art. 6, paragrafo 1, reg. (UE) 2024/1689, il termine è il **2 agosto 2028**. In quest’ultimo caso il sistema è esso stesso un prodotto oppure un componente di sicurezza di un prodotto soggetto alle regole dell’allegato I, con valutazione della conformità affidata a terzi alle condizioni di legge.
+
+Dal **2 dicembre 2026** si applicano divieti specifici per la generazione o manipolazione di contenuti intimi realistici di persone riconoscibili senza consenso e di materiale di abuso sessuale su minori, fatte salve per quest’ultimo le cause di giustificazione nazionali. Per l’utilizzatore conta lo scopo di produrre o manipolare quei contenuti. Per chi immette il sistema sul mercato o lo mette in servizio conta la destinazione a tale scopo oppure un risultato ragionevolmente prevedibile e riproducibile senza modifiche tecniche significative, in assenza di garanzie adeguate (art. 5 reg. (UE) 2024/1689).
+
+Per i sistemi immessi sul mercato prima del 2 agosto 2026 che generano contenuti sintetici, i fornitori dovevano adeguarsi entro il 2 dicembre 2026 all’obbligo di marcatura leggibile da una macchina, nei casi previsti dall’art. 50, paragrafo 2, reg. (UE) 2024/1689. È un obbligo distinto dall’informazione che chi utilizza il sistema deve dare al pubblico per i *deepfake*.
+
+### La legge italiana n. 132 del 2025
+
+In Italia la l. n. 132 del 23 settembre 2025, applicabile dal 10 ottobre 2025, completa il quadro europeo. Nelle professioni intellettuali l'IA è ammessa soltanto come ausilio, perché il lavoro del professionista resta prevalente, ed egli deve dire al cliente quali sistemi adopera (art. 13 l. n. 132/2025). Nei giudizi è sempre il magistrato a decidere come si interpreta e si applica la norma, come si valutano fatti e prove e quali provvedimenti adottare (art. 15 l. n. 132/2025): la giustizia predittiva è un supporto, non un sostituto del giudice. L'art. 20 l. n. 132/2025 indica come autorità nazionali per l'IA l'AgID e l'ACN.
+
+Per l’art. 612-quater c.p. occorre la diffusione senza consenso di immagini, video o voci falsificati o alterati con sistemi di IA. Il contenuto deve essere idoneo a ingannare sulla propria autenticità e la diffusione deve provocare un danno ingiusto. La pena è la reclusione da uno a cinque anni. La procedibilità è di regola a querela. Si procede d’ufficio se il fatto è connesso a un delitto procedibile d’ufficio o se la vittima è incapace per età o infermità oppure è una pubblica autorità colpita a causa delle sue funzioni. L’aggravante comune dell’art. 61 c.p., numero 11-undecies, richiede che l’IA costituisca un mezzo insidioso, ostacoli la difesa pubblica o privata oppure aggravi le conseguenze del reato.
+
+### Blockchain e smart contract
+
+La **blockchain** è un registro distribuito, cioè una banca di dati copiata su numerosi computer (nodi). Ogni blocco contiene il collegamento crittografico, tramite hash, al blocco che lo precede, così che il confronto con le copie conservate dagli altri nodi consenta di verificare la coerenza del registro. L’art. 8-ter d.l. n. 135/2018, introdotto dalla legge di conversione n. 12/2019, definisce lo smart contract come un programma che opera su registri distribuiti e vincola automaticamente le parti secondo gli effetti da loro stabiliti.
+
+La legge distingue due effetti. Per lo smart contract la forma scritta richiede l’identificazione informatica delle parti con un procedimento conforme ai requisiti fissati dall’AgID. Per la memorizzazione di documenti su un registro distribuito gli effetti della validazione temporale elettronica dipendono dal rispetto degli standard tecnici previsti dalla norma. La semplice scelta di una blockchain non basta.

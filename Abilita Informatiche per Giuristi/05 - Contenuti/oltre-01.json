@@ -1,0 +1,752 @@
+{
+  "voci": [
+    {
+      "id": "processore-cpu",
+      "oltre": "Due portatili completano in tempi diversi la conversione di una dispensa in PDF. Per confrontarli si guarda spesso soltanto alla frequenza di clock. Quel valore conta i cicli nell’unità di tempo, mentre la conversione richiede una successione di istruzioni, accessi ai dati e operazioni di lettura e scrittura. Il numero di istruzioni completate in un ciclo dipende anche dall’architettura.\n\nL’altro dato da interpretare è il numero di nuclei. Suddividere il lavoro su pagine indipendenti può favorire l’esecuzione parallela. Se il programma deve terminare un passaggio prima di iniziare il successivo, aggiungere nuclei incide meno. Per un confronto attendibile conviene misurare la stessa operazione sugli stessi documenti.",
+      "daSapere": [
+        "La frequenza misura cicli al secondo.",
+        "Il beneficio di più nuclei dipende dal lavoro eseguibile in parallelo."
+      ],
+      "fonti": [
+        {
+          "titolo": "IBM, Central processing unit",
+          "url": "https://www.ibm.com/think/topics/central-processing-unit"
+        },
+        {
+          "titolo": "Microsoft Learn, Processes and threads",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/about-processes-and-threads"
+        }
+      ]
+    },
+    {
+      "id": "memoria-centrale",
+      "oltre": "Quando due programmi mostrano lo stesso indirizzo di memoria, potrebbero riferirsi a dati differenti. Ciascun processo dispone di uno spazio di **indirizzi virtuali**. Il sistema e il processore collaborano per tradurre gli indirizzi usati dal programma nelle posizioni fisiche che contengono i dati. La traduzione permette anche di condividere esplicitamente alcune aree.\n\nIl file di paginazione su disco svolge un compito distinto. Può fornire spazio di appoggio per pagine che in quel momento non devono rimanere nella RAM. Anche un sistema che non ricorre al disco per questa operazione può usare indirizzi virtuali. Questa distinzione spiega perché la dimensione dello spazio di indirizzamento e la quantità di memoria installata siano grandezze diverse.",
+      "daSapere": [
+        "Lo stesso indirizzo virtuale può indicare posizioni fisiche differenti.",
+        "La paginazione su disco è una possibilità di gestione della memoria."
+      ],
+      "fonti": [
+        {
+          "titolo": "Microsoft Learn, Spazi degli indirizzi virtuali",
+          "url": "https://learn.microsoft.com/it-it/windows-hardware/drivers/gettingstarted/virtual-address-spaces"
+        },
+        {
+          "titolo": "Microsoft Learn, Virtual memory in Windows",
+          "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/ram-virtual-memory-pagefile-management"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "memoria-centrale",
+          "a": "processo-informatico",
+          "tipo": "collegato",
+          "etichetta": "ospita i dati di un"
+        }
+      ]
+    },
+    {
+      "id": "memoria-cache",
+      "oltre": "Un programma scorre più volte l’elenco dei riferimenti di una sentenza per ordinarli e poi eliminare i duplicati. Se i dati consultati di recente sono ancora vicini al processore, il secondo passaggio può richiedere meno attese. Il beneficio dipende dal modo in cui si accede alle informazioni e dallo spazio disponibile.\n\nNel descrivere questo meccanismo si distingue il caso in cui il dato è già presente, detto *hit*, da quello in cui occorre cercarlo al livello successivo, detto *miss*. La distinzione riguarda la velocità di accesso. La traduzione di un indirizzo virtuale in un indirizzo fisico risponde invece alla domanda su quale posizione della memoria debba essere raggiunta.",
+      "daSapere": [
+        "Un hit evita di cercare il dato al livello successivo.",
+        "Localizzazione del dato e velocità di accesso sono problemi distinti."
+      ],
+      "fonti": [
+        {
+          "titolo": "IBM, Central processing unit",
+          "url": "https://www.ibm.com/think/topics/central-processing-unit"
+        },
+        {
+          "titolo": "Microsoft Learn, Spazi degli indirizzi virtuali",
+          "url": "https://learn.microsoft.com/it-it/windows-hardware/drivers/gettingstarted/virtual-address-spaces"
+        }
+      ]
+    },
+    {
+      "id": "memoria-di-massa",
+      "oltre": "Un archivio documentale può passare da un disco rigido magnetico a un’unità a stato solido conservando la stessa disposizione delle cartelle. L’utente continua a riconoscere i percorsi, mentre il modo di registrare le informazioni è cambiato. Nel disco tradizionale occorre raggiungere fisicamente una traccia su una superficie rotante. Un SSD basato su memoria flash conserva i dati senza parti mobili.\n\nLa distinzione permette di classificare correttamente anche una chiavetta USB. Il fatto che utilizzi circuiti elettronici, come la memoria di lavoro, potrebbe trarre in inganno. Per stabilirne il ruolo bisogna chiedersi se le informazioni restino disponibili dopo lo spegnimento e per quale funzione il dispositivo sia impiegato.",
+      "daSapere": [
+        "Gli SSD comuni impiegano memoria flash non volatile.",
+        "La stessa organizzazione logica può usare supporti fisici diversi."
+      ],
+      "fonti": [
+        {
+          "titolo": "IBM, Flash e unità a stato solido",
+          "url": "https://www.ibm.com/think/topics/flash-vs-ssd-storage"
+        },
+        {
+          "titolo": "Microsoft Learn, File e directory",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file"
+        }
+      ]
+    },
+    {
+      "id": "sistema-operativo",
+      "oltre": "Una studentessa apre due documenti, ascolta una registrazione e invia un file alla stampante. I programmi coinvolti devono condividere tempo di elaborazione, memoria e dispositivi. Per capire chi svolge ciascuna operazione conviene partire dal risultato visibile e risalire al servizio richiesto.\n\nL’editor decide quali pagine comporre e quale testo inserire. Per leggere un’immagine richiama i servizi di accesso ai file. Per stampare si serve dell’infrastruttura che gestisce i lavori diretti alla periferica. Il sistema può far avanzare altre attività mentre una attende una risposta. Lo stesso documento può quindi essere corretto a video mentre è ancora in stampa una versione inviata in precedenza.",
+      "daSapere": [
+        "Un programma richiede servizi tramite interfacce definite.",
+        "Il sistema coordina risorse condivise e attività concorrenti."
+      ],
+      "fonti": [
+        {
+          "titolo": "IBM, Operating systems",
+          "url": "https://www.ibm.com/think/topics/operating-systems"
+        },
+        {
+          "titolo": "Microsoft Learn, Processes and threads",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/about-processes-and-threads"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "sistema-operativo",
+          "a": "memoria-centrale",
+          "tipo": "collegato",
+          "etichetta": "gestisce l’uso della"
+        }
+      ]
+    },
+    {
+      "id": "multitasking",
+      "oltre": "Durante una ricerca bibliografica il browser attende una risposta dal portale e l’editor continua ad accettare testo. Per spiegare il fenomeno è utile distinguere la **concorrenza** dal **parallelismo**. La prima riguarda il progresso di più attività nello stesso intervallo complessivo. Il secondo richiede che più attività vengano effettivamente eseguite nello stesso istante.\n\nSu un processore con un solo nucleo e un solo contesto di esecuzione, l’alternanza può bastare per ottenere un’interfaccia reattiva. Nei sistemi che suddividono i processi in flussi di esecuzione, lo schedulatore assegna il tempo ai singoli flussi. Un flusso che aspetta dati lascia spazio a quelli pronti per avanzare.",
+      "daSapere": [
+        "Concorrenza e parallelismo possono presentarsi insieme.",
+        "Un’attività in attesa può lasciare tempo ad altre."
+      ],
+      "fonti": [
+        {
+          "titolo": "Microsoft Learn, Processes and threads",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/about-processes-and-threads"
+        }
+      ]
+    },
+    {
+      "id": "processo-informatico",
+      "oltre": "Per capire la differenza tra processo e *thread* si può immaginare un lettore di documenti che continua a mostrare le pagine mentre prepara l’indice analitico. All’interno dello stesso processo due flussi di esecuzione possono occuparsi dei due compiti. Ciascuno conserva la posizione raggiunta nel proprio lavoro e condivide con l’altro lo spazio di indirizzamento e le risorse del processo.\n\nIl numero di finestre aperte offre un indizio poco affidabile sul numero di processi. Un solo programma può distribuire i compiti fra più processi oppure gestire più finestre nello stesso processo. Per descriverne l’organizzazione bisogna distinguere le risorse assegnate dalle attività che le usano.",
+      "daSapere": [
+        "Il processo raccoglie risorse e spazio di indirizzamento.",
+        "Il thread è un flusso che il sistema può programmare."
+      ],
+      "fonti": [
+        {
+          "titolo": "Microsoft Learn, Processes and threads",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/about-processes-and-threads"
+        },
+        {
+          "titolo": "Microsoft Learn, Spazi degli indirizzi virtuali",
+          "url": "https://learn.microsoft.com/it-it/windows-hardware/drivers/gettingstarted/virtual-address-spaces"
+        }
+      ]
+    },
+    {
+      "id": "file-system",
+      "oltre": "In un archivio di studio possono esserci due documenti chiamati “Ricorso.pdf”, uno nella cartella del primo grado e l’altro in quella dell’appello. Per distinguerli serve il percorso. Un percorso assoluto specifica il punto di partenza e la successione di cartelle. Un percorso relativo viene interpretato rispetto a una posizione già nota.\n\nLa differenza diventa evidente quando si trasferisce un’intera cartella su un altro computer. Un riferimento relativo può continuare a funzionare se la disposizione interna resta invariata. Un riferimento che contiene la vecchia unità del disco può smettere di funzionare. Anche l’estensione va interpretata con prudenza. Rinominare un documento sostituendo la desinenza non converte il contenuto.",
+      "daSapere": [
+        "Il nome da solo può essere ambiguo.",
+        "Un percorso relativo dipende dalla posizione di partenza."
+      ],
+      "fonti": [
+        {
+          "titolo": "Microsoft Learn, File e directory",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file"
+        }
+      ]
+    },
+    {
+      "id": "rete-di-calcolatori",
+      "oltre": "Per accedere al catalogo di una biblioteca si passa attraverso diversi collegamenti. Il primo unisce il dispositivo alla rete locale dell’ateneo. La richiesta può poi proseguire verso un servizio ospitato altrove. L’indirizzo leggibile digitato nel browser deve essere ricondotto all’indirizzo di rete utile per raggiungere il servizio. A questo scopo si usa il sistema dei nomi di dominio, o DNS.\n\nIl fatto che una stampante locale risponda dimostra che è possibile comunicare con quella risorsa. Lascia aperte altre due questioni, la possibilità di raggiungere reti esterne e la disponibilità del singolo catalogo. Distinguere i livelli aiuta a interpretare con precisione una segnalazione di indisponibilità.",
+      "daSapere": [
+        "Il DNS associa nomi e indirizzi.",
+        "Una risorsa locale può restare raggiungibile durante un disservizio esterno."
+      ],
+      "fonti": [
+        {
+          "titolo": "MDN, Come funziona il Web",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "rete-di-calcolatori",
+          "a": "posta-elettronica",
+          "tipo": "collegato",
+          "etichetta": "permette l’invio di"
+        }
+      ]
+    },
+    {
+      "id": "modello-client-server",
+      "oltre": "Si apre una banca dati e si cerca una pronuncia per numero e anno. Il browser invia i parametri della ricerca. L’applicazione remota consulta l’archivio e restituisce un elenco. Per produrre la risposta può aver richiesto a sua volta un servizio a un altro programma. L’attribuzione dei ruoli dipende quindi dallo scambio che si sta osservando.\n\nAnche il contenuto della risposta va interpretato rispetto alla richiesta. Una pagina che annuncia “nessun risultato” può essere stata ricevuta correttamente. Il servizio ha elaborato la ricerca ma non ha trovato una voce corrispondente. Se invece la richiesta rimane senza risposta, manca un elemento per concludere qualcosa sul contenuto dell’archivio.",
+      "daSapere": [
+        "Un programma può ricoprire ruoli diversi in scambi distinti.",
+        "Una ricerca vuota può essere una risposta valida."
+      ],
+      "fonti": [
+        {
+          "titolo": "MDN, Come funziona il Web",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "modello-client-server",
+          "a": "banca-dati-giuridica",
+          "tipo": "collegato",
+          "etichetta": "consente di consultare una"
+        }
+      ]
+    },
+    {
+      "id": "reti-a-commutazione",
+      "oltre": "Quando si consulta una sentenza di molte pagine, il lettore vede un unico documento. Il trasferimento dei dati può invece essere suddiviso in unità più piccole. Su un collegamento condiviso passano, a intervalli, anche i dati di altri utenti. In questo modo chi ha terminato un invio lascia spazio a chi ha altro da trasmettere.\n\nLa ricomposizione nell’ordine atteso è un compito distinto dal trasporto di ciascun pacchetto attraverso la rete. In una comunicazione che utilizza TCP, i due estremi gestiscono l’ordine dei dati e il recupero di quelli mancanti. Il numero di pacchetti dipende dal trasferimento, mentre la divisione in pagine appartiene all’impaginazione del documento.",
+      "daSapere": [
+        "Un documento può viaggiare in molte unità.",
+        "TCP presenta all’applicazione un flusso ordinato."
+      ],
+      "fonti": [
+        {
+          "titolo": "MDN, Come funziona il Web",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "reti-a-commutazione",
+          "a": "world-wide-web",
+          "tipo": "collegato",
+          "etichetta": "trasportano i dati del"
+        }
+      ]
+    },
+    {
+      "id": "world-wide-web",
+      "oltre": "Aprire una pagina della Gazzetta Ufficiale e scaricare il fascicolo allegato sono due operazioni distinguibili. L’indirizzo iniziale può identificare una pagina descrittiva. All’interno si trova un collegamento a una risorsa diversa, il PDF. Anche immagini e fogli di stile della prima pagina possono richiedere trasferimenti separati.\n\nNella preparazione di una nota bibliografica questo ha una conseguenza pratica. Conviene verificare se il collegamento salvato riporta al singolo atto, al fascicolo intero o alla schermata di ricerca. Un indirizzo generico può permettere di raggiungere il portale lasciando al lettore il compito di ripetere la ricerca. Gli estremi del provvedimento restano utili per identificare la fonte anche se cambia il percorso.",
+      "daSapere": [
+        "Una pagina può richiamare diverse risorse.",
+        "Controllare la destinazione effettiva del collegamento."
+      ],
+      "fonti": [
+        {
+          "titolo": "MDN, Come funziona il Web",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+        },
+        {
+          "titolo": "CERN, A short history of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "world-wide-web",
+          "a": "normattiva",
+          "tipo": "collegato",
+          "etichetta": "rende consultabile"
+        }
+      ]
+    },
+    {
+      "id": "tim-berners-lee",
+      "oltre": "Alla fine degli anni Ottanta, al CERN, i gruppi di ricerca lavoravano in sedi diverse e utilizzavano sistemi differenti. Una difficoltà concreta era tenere insieme informazioni distribuite senza chiedere a tutti di adottare lo stesso archivio. La proposta del 1989 puntava a collegare documenti già disponibili attraverso riferimenti che il lettore potesse seguire.\n\nNel 1990 il progetto acquistò una forma dimostrabile. Berners-Lee realizzò un primo server e un programma che permetteva sia di leggere sia di modificare pagine. Il primo sito spiegava il progetto stesso. Per ricordare la sequenza, si può distinguere la proposta del metodo dalla successiva dimostrazione che due programmi potevano utilizzarlo per pubblicare e consultare contenuti.",
+      "daSapere": [
+        "1989, proposta al CERN.",
+        "1990, primo server e primo programma di navigazione e modifica."
+      ],
+      "fonti": [
+        {
+          "titolo": "CERN, A short history of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "tim-berners-lee",
+          "a": "modello-client-server",
+          "tipo": "collegato",
+          "etichetta": "realizzò un esempio del"
+        }
+      ]
+    },
+    {
+      "id": "paragrafo-elaborazione-testi",
+      "oltre": "In un atto compare un indirizzo disposto su tre righe consecutive. Prima di correggere lo spazio fra le righe conviene visualizzare i segni di formattazione. Se dopo il nome e dopo la via è stato premuto Invio, Writer può applicare a ciascuna parte la distanza prevista tra paragrafi. L’interlinea da sola potrebbe quindi lasciare intatti gli spazi che si vorrebbero ridurre.\n\nQuando le tre righe appartengono alla stessa unità logica, una semplice interruzione di riga consente di tenerle insieme. La distinzione diventa importante anche negli elenchi numerati. Andare a capo dentro una voce conserva il numero corrente, mentre iniziare un nuovo paragrafo può far proseguire la numerazione.",
+      "daSapere": [
+        "Visualizzare i segni nascosti prima di intervenire.",
+        "La spaziatura fra paragrafi è distinta dall’interlinea."
+      ],
+      "fonti": [
+        {
+          "titolo": "LibreOffice, Writer Guide 26.2, Working with Styles",
+          "url": "https://books.libreoffice.org/en/WG262/WG26209-WorkingWithStyles.html"
+        },
+        {
+          "titolo": "LibreOffice, Writer Guide 26.2, Working with Text",
+          "url": "https://books.libreoffice.org/en/WG262/WG26202-TextBasics.html"
+        }
+      ]
+    },
+    {
+      "id": "operazioni-di-editing",
+      "oltre": "Un passaggio tratto da una pagina istituzionale viene inserito in una memoria. Subito dopo compaiono un carattere differente, un rientro e un collegamento colorato. Gli appunti del sistema possono trasportare sia il testo sia informazioni sul suo aspetto. Writer consente di scegliere quale rappresentazione utilizzare al momento dell’inserimento.\n\nPer uniformare il brano al documento si può scegliere il testo non formattato e poi applicare lo stile delle citazioni. L’operazione può eliminare anche distinzioni utili, per esempio il corsivo di una parola straniera o il collegamento alla fonte. Conviene pertanto rileggere il brano accanto all’originale, controllando contenuto, enfasi e riferimenti dopo il trasferimento.",
+      "daSapere": [
+        "Gli appunti possono conservare più rappresentazioni.",
+        "Verificare citazioni e rimandi dopo l’inserimento."
+      ],
+      "fonti": [
+        {
+          "titolo": "LibreOffice, Writer Guide 26.2, Working with Text",
+          "url": "https://books.libreoffice.org/en/WG262/WG26202-TextBasics.html"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "operazioni-di-editing",
+          "a": "documento-informatico",
+          "tipo": "collegato",
+          "etichetta": "modificano il contenuto di un"
+        }
+      ]
+    },
+    {
+      "id": "livelli-di-formattazione",
+      "oltre": "Una relazione deve avere margini ampi, citazioni rientrate e parole straniere in corsivo. Le tre richieste agiscono a livelli differenti e si possono verificare separatamente. Se si aumentano i margini per far rientrare una sola citazione, si restringe lo spazio disponibile anche per il testo ordinario. La citazione richiede invece un intervento sui rientri del paragrafo.\n\nUna prova utile consiste nell’aggiungere una seconda pagina e una citazione più lunga. Se i margini restano uniformi e il rientro continua sulle righe aggiunte automaticamente, le proprietà sono state assegnate al livello appropriato. Il corsivo può rimanere circoscritto alla singola espressione anche all’interno di quel brano.",
+      "daSapere": [
+        "I margini delimitano l’area di testo della pagina.",
+        "I rientri regolano la posizione del singolo paragrafo."
+      ],
+      "fonti": [
+        {
+          "titolo": "LibreOffice, Writer Guide 26.2, Introduction to Styles",
+          "url": "https://books.libreoffice.org/en/WG262/WG26208-IntroStyles.html"
+        },
+        {
+          "titolo": "LibreOffice, Writer Guide 26.2, Formatting Pages",
+          "url": "https://books.libreoffice.org/en/WG262/WG26205-FormattingPagesBasics.html"
+        }
+      ]
+    },
+    {
+      "id": "stile-di-formattazione",
+      "oltre": "In una tesi i titoli dei capitoli sono tutti in grassetto e corpo sedici. Alcuni sono stati modificati a mano, altri sono associati allo stile previsto per il primo livello. A video il risultato sembra identico. La differenza emerge quando si decide di cambiare l’aspetto di tutti i capitoli o di generare un indice a partire dalla struttura del documento.\n\nIl sommario può utilizzare i livelli della struttura assegnati ai titoli. L’ingrandimento manuale delle lettere da solo non assegna alcun livello. Se una modifica generale lascia invariato un titolo, è utile controllare sia lo stile applicato sia eventuali proprietà assegnate direttamente a quel testo.",
+      "daSapere": [
+        "L’aspetto da solo non identifica il livello di un titolo.",
+        "Verificare le eccezioni locali quando si modifica uno stile."
+      ],
+      "fonti": [
+        {
+          "titolo": "LibreOffice, Writer Guide 26.2, Introduction to Styles",
+          "url": "https://books.libreoffice.org/en/WG262/WG26208-IntroStyles.html"
+        },
+        {
+          "titolo": "LibreOffice, Writer Guide 26.2, Working with Styles",
+          "url": "https://books.libreoffice.org/en/WG262/WG26209-WorkingWithStyles.html"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "stile-di-formattazione",
+          "a": "pagina-master",
+          "tipo": "collegato",
+          "etichetta": "ha un ruolo simile alla"
+        }
+      ]
+    },
+    {
+      "id": "interruzioni-di-riga-colonna-pagina",
+      "oltre": "Il secondo capitolo di una relazione deve sempre cominciare su un foglio nuovo. Inserire una serie di righe vuote sembra risolvere il problema finché non si aggiunge una nota al primo capitolo. A quel punto il titolo può scivolare a metà pagina o lasciare un foglio bianco inatteso.\n\nSi può collegare il passaggio a pagina nuova allo stile dei titoli di capitolo. La regola accompagna così il titolo anche quando il testo precedente cambia lunghezza. Una diversa proprietà mantiene un titolo insieme al primo paragrafo che lo segue. Quest’ultima serve, per esempio, a evitare che un titolo di sezione rimanga isolato in fondo al foglio.",
+      "daSapere": [
+        "Il salto può essere associato allo stile del titolo.",
+        "Tenere insieme due paragrafi risponde a un’esigenza diversa."
+      ],
+      "fonti": [
+        {
+          "titolo": "LibreOffice, Writer Guide 26.2, Formatting Pages",
+          "url": "https://books.libreoffice.org/en/WG262/WG26205-FormattingPagesBasics.html"
+        },
+        {
+          "titolo": "LibreOffice, Writer Guide 26.2, Working with Styles",
+          "url": "https://books.libreoffice.org/en/WG262/WG26209-WorkingWithStyles.html"
+        }
+      ]
+    },
+    {
+      "id": "modello-di-documento",
+      "oltre": "Uno studio prepara un’intestazione comune e una serie di titoli per le relazioni destinate ai clienti. Per decidere cosa inserire nel modello basta chiedersi quali elementi debbano comparire anche nel prossimo incarico. Il logo e gli stili appartengono alla struttura comune. I nomi delle parti, il numero di ruolo e l’oggetto della singola pratica vanno compilati nel documento che nasce da quella struttura.\n\nUsare come punto di partenza una relazione precedente comporta un controllo in più. Possono essere rimasti dati in un piè di pagina o riferimenti in una nota. Prima di distribuire il modello conviene creare un documento di prova, esaminarlo pagina per pagina e verificare anche la stampa.",
+      "daSapere": [
+        "Separare gli elementi ricorrenti dai dati della pratica.",
+        "Provare il risultato creando un nuovo documento."
+      ],
+      "fonti": [
+        {
+          "titolo": "LibreOffice, Writer Guide 26.2, Working with Templates",
+          "url": "https://books.libreoffice.org/en/WG262/WG26210-WorkingWithTemplates.html"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "modello-di-documento",
+          "a": "documento-informatico",
+          "tipo": "collegato",
+          "etichetta": "serve a predisporre un"
+        }
+      ]
+    },
+    {
+      "id": "presentazione-multimediale",
+      "oltre": "Per una simulazione d’esame sono state preparate dodici schermate. Il relatore ha a disposizione dieci minuti per la prova completa e tre per il ripasso. In Impress può organizzare una proiezione personalizzata che richiama soltanto le schermate selezionate e le mostra in un ordine adatto al tempo disponibile.\n\nLa scelta di un percorso breve evita di mantenere due copie quasi identiche del lavoro. Una correzione apportata a un esempio condiviso rimane così nello stesso documento di origine. È comunque opportuno provare entrambe le sequenze. Se nella versione breve una conclusione rimanda a una premessa omessa, occorre aggiungere la schermata necessaria oppure riscrivere il passaggio perché sia comprensibile da solo.",
+      "daSapere": [
+        "Una proiezione personalizzata seleziona un percorso.",
+        "Provare il percorso breve verificando i riferimenti interni."
+      ],
+      "fonti": [
+        {
+          "titolo": "LibreOffice, Impress Guide, Slide Shows",
+          "url": "https://books.libreoffice.org/en/IG262/IG26209-SlideShowsPhotoAlbums.html"
+        },
+        {
+          "titolo": "LibreOffice, Impress Guide, Introducing Impress",
+          "url": "https://books.libreoffice.org/en/IG76/IG7601-IntroducingImpress.html"
+        }
+      ]
+    },
+    {
+      "id": "pagina-master",
+      "oltre": "Una presentazione confronta due orientamenti della Cassazione. Le schermate che espongono il primo orientamento hanno un’intestazione blu e quelle del secondo un’intestazione verde. Per aggiornare in una sola volta il carattere dei titoli di ciascun gruppo si possono usare due pagine master. Ogni diapositiva segue quella a cui è associata.\n\nUn elemento disegnato direttamente sopra una singola diapositiva rimane però legato a quella pagina. Se, dopo la modifica del master, compare ancora il vecchio logo in una sola schermata, conviene controllare se sia stato inserito come oggetto locale. È una distinzione analoga a quella tra stile condiviso ed eccezione applicata direttamente in un testo.",
+      "daSapere": [
+        "Un documento può contenere più master.",
+        "Verificare separatamente gli oggetti inseriti nella singola diapositiva."
+      ],
+      "fonti": [
+        {
+          "titolo": "LibreOffice, Impress Guide, Slide Masters and Slide Templates",
+          "url": "https://books.libreoffice.org/en/IG262/IG26202-SlideMastersSlideTemplates.html"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "pagina-master",
+          "a": "modello-di-documento",
+          "tipo": "collegato",
+          "etichetta": "può far parte di un"
+        }
+      ]
+    },
+    {
+      "id": "layout-della-diapositiva",
+      "oltre": "Una diapositiva deve esporre due soluzioni contrapposte allo stesso problema. Prima di scegliere i colori conviene stabilire quali elementi dovranno stare sulla pagina. Un titolo e due aree di contenuto permettono di collocare le soluzioni una accanto all’altra, riservando al titolo la questione comune.\n\nLa disposizione delle aree può cambiare nella schermata successiva, dedicata alla cronologia del caso, mantenendo lo stesso sfondo e gli stessi caratteri. Si vede così perché due diapositive con identica identità grafica possano avere strutture diverse. Dopo aver modificato il layout occorre verificare la posizione dei testi già inseriti, soprattutto se erano stati aggiunti in caselle disegnate manualmente.",
+      "daSapere": [
+        "I segnaposto orientano l’inserimento dei contenuti.",
+        "Lo schema grafico comune può restare invariato."
+      ],
+      "fonti": [
+        {
+          "titolo": "LibreOffice, Impress Guide, Introducing Impress",
+          "url": "https://books.libreoffice.org/en/IG76/IG7601-IntroducingImpress.html"
+        },
+        {
+          "titolo": "LibreOffice, Impress Guide, Slide Masters and Slide Templates",
+          "url": "https://books.libreoffice.org/en/IG262/IG26202-SlideMastersSlideTemplates.html"
+        }
+      ]
+    },
+    {
+      "id": "programmi-per-elaboratore",
+      "oltre": "Due studi professionali commissionano strumenti per ordinare i fascicoli secondo la data della prossima udienza. Il risultato richiesto è identico. Per affrontare un’eventuale controversia occorre distinguere il problema da risolvere, le idee su cui poggia la soluzione e la forma concreta in cui ciascun autore ha espresso il programma.\n\nLa direttiva europea del 2009 protegge l’espressione originale e lascia liberi i principi sottostanti, compresi quelli alla base delle interfacce. La sola coincidenza della funzione di ordinamento è quindi un dato insufficiente per accertare la riproduzione di una parte protetta. È utile ricostruire quali materiali siano stati sviluppati autonomamente e quali siano stati effettivamente ripresi da lavori anteriori.",
+      "daSapere": [
+        "La tutela richiede una creazione intellettuale originale.",
+        "La medesima funzione può avere realizzazioni indipendenti."
+      ],
+      "fonti": [
+        {
+          "titolo": "EUR-Lex, Direttiva 2009/24/CE",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A32009L0024#page=3"
+        }
+      ]
+    },
+    {
+      "id": "diritto-d-autore",
+      "oltre": "Chi ha scritto materialmente il programma e chi può autorizzarne lo sfruttamento economico possono essere soggetti differenti. Si pensi a un dipendente incaricato di sviluppare un modulo per l’archiviazione delle pratiche. La direttiva europea collega l’esercizio dei diritti economici da parte del datore alla creazione nell’esecuzione delle mansioni o secondo le sue istruzioni, fatta salva una diversa previsione contrattuale.\n\nIn un caso concreto occorre quindi accertare il tipo di rapporto, il contenuto dell’incarico e le pattuizioni applicabili. Per un consulente autonomo la regola specifica sul lavoratore dipendente non basta a risolvere il problema. Si dovrà esaminare quali facoltà il contratto abbia attribuito al committente.",
+      "daSapere": [
+        "Separare paternità dell’opera ed esercizio dei diritti economici.",
+        "Controllare mansioni, istruzioni e clausole contrattuali."
+      ],
+      "fonti": [
+        {
+          "titolo": "EUR-Lex, Direttiva 2009/24/CE",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A32009L0024#page=3"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "diritto-d-autore",
+          "a": "software-libero",
+          "tipo": "collegato",
+          "etichetta": "tutela anche il"
+        }
+      ]
+    },
+    {
+      "id": "licenza-d-uso-del-software",
+      "oltre": "Uno studio ottiene un programma e vorrebbe consegnarne una copia a un professionista esterno. Per valutare l’operazione servono informazioni diverse da quelle indicate nella fattura. Il documento commerciale prova il rapporto di acquisto, mentre le condizioni d’uso aiutano a stabilire a chi sia consentita l’installazione, su quanti dispositivi e con quali facoltà di distribuzione.\n\nConviene distinguere le operazioni necessarie per utilizzare la copia legittimamente acquisita dalle attività che mettono nuovi esemplari a disposizione di terzi. Una licenza libera può autorizzare espressamente la seconda attività e subordinare la consegna al mantenimento di avvisi o alla disponibilità del codice sorgente. La gratuità del primo download lascia aperta questa verifica.",
+      "daSapere": [
+        "Identificare l’atto che si vuole compiere.",
+        "Controllare destinatari e condizioni di distribuzione."
+      ],
+      "fonti": [
+        {
+          "titolo": "EUR-Lex, Direttiva 2009/24/CE",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A32009L0024#page=3"
+        },
+        {
+          "titolo": "SPDX, GNU General Public License 3.0",
+          "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+        }
+      ]
+    },
+    {
+      "id": "registro-pubblico-programmi-per-elaboratore",
+      "oltre": "La registrazione offre una traccia documentale utile quando un programma viene commercializzato e successivamente ceduto. Per esempio, un’impresa che intende acquisire i diritti su un’applicazione può incontrare sia l’iscrizione dell’opera sia un atto successivo relativo alla circolazione dei diritti. Ciascun elemento risponde a una domanda diversa.\n\nPer ricostruire la vicenda conviene identificare la versione interessata, il soggetto che ha disposto dei diritti e le facoltà effettivamente trasferite. La SIAE descrive il registro per i programmi già pubblicati e ammette anche la registrazione dei relativi atti di trasferimento. La verifica dell’originalità dell’opera e quella del contenuto di un contratto conservano comunque una propria funzione.",
+      "daSapere": [
+        "Distinguere registrazione dell’opera e registrazione di un atto.",
+        "Individuare la versione del programma interessata."
+      ],
+      "fonti": [
+        {
+          "titolo": "SIAE, Registro pubblico software",
+          "url": "https://www.siae.it/it/cosa-facciamo/altri-servizi/pubblico-registro-software/"
+        },
+        {
+          "titolo": "EUR-Lex, Direttiva 2009/24/CE",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A32009L0024#page=3"
+        }
+      ]
+    },
+    {
+      "id": "software-libero",
+      "oltre": "Un professionista paga per ricevere un programma configurato secondo le esigenze dello studio. Il corrispettivo può remunerare la consegna, l’installazione, la formazione o l’assistenza. Per classificare il programma bisogna esaminare cosa potrà fare il destinatario dopo averlo ricevuto. Potrà adattarlo, consegnarne una copia a un collega o incaricare un altro tecnico di modificarlo?\n\nSi consideri ora un programma offerto gratuitamente con il divieto di distribuirlo e senza accesso al sorgente. Il prezzo iniziale è inferiore, mentre le possibilità di riuso risultano assai più ristrette. Il confronto aiuta a risolvere i quesiti nei quali la parola inglese *free* viene usata in modo ambiguo.",
+      "daSapere": [
+        "Il prezzo della copia e le libertà concesse sono variabili distinte.",
+        "La manutenzione può essere un servizio a pagamento."
+      ],
+      "fonti": [
+        {
+          "titolo": "GNU, Storia del progetto",
+          "url": "https://www.gnu.org/gnu/gnu-history.it.html"
+        },
+        {
+          "titolo": "Open Source Initiative, Open Source Definition",
+          "url": "https://opensource.org/osd"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "software-libero",
+          "a": "copyleft",
+          "tipo": "collegato",
+          "etichetta": "può adottare il"
+        }
+      ]
+    },
+    {
+      "id": "quattro-liberta-del-software-libero",
+      "oltre": "Per ricordare le quattro facoltà si può ricostruire la vita di un programma in un’associazione. Prima lo si esegue per gestire le iscrizioni. Poi un socio ne studia il sorgente e modifica il modulo di adesione. In seguito si invia a un’altra associazione una copia della versione iniziale. Infine si offre anche la versione adattata.\n\nOgni passaggio pone una questione diversa. L’accesso al sorgente permette di studiare e intervenire concretamente sul programma. La facoltà di distribuire la versione modificata consente di far beneficiare gli altri del lavoro svolto. La decisione di pubblicare una modifica privata rimane distinta dalla facoltà di farlo.",
+      "daSapere": [
+        "Numerazione convenzionale da zero a tre.",
+        "Distinguere la versione ricevuta da quella adattata."
+      ],
+      "fonti": [
+        {
+          "titolo": "GNU, Storia del progetto",
+          "url": "https://www.gnu.org/gnu/gnu-history.it.html"
+        },
+        {
+          "titolo": "Open Source Initiative, Open Source Definition",
+          "url": "https://opensource.org/osd"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "quattro-liberta-del-software-libero",
+          "a": "licenza-d-uso-del-software",
+          "tipo": "collegato",
+          "etichetta": "sono garantite da una"
+        }
+      ]
+    },
+    {
+      "id": "progetto-gnu",
+      "oltre": "La compatibilità con Unix rese possibile conservare abitudini di lavoro già diffuse, come l’uso di determinati comandi, sviluppando programmi che gli utenti potessero studiare e condividere. L’obiettivo richiedeva molti componenti. Servivano strumenti per scrivere il codice, tradurlo in istruzioni eseguibili e gestire le attività quotidiane degli utenti.\n\nLa distinzione tra sistema completo e nucleo aiuta a leggere la storia successiva. Numerosi strumenti GNU erano disponibili quando divenne possibile combinarli con il nucleo Linux, sviluppato autonomamente. L’espressione GNU/Linux evidenzia entrambi i contributi. Un ulteriore passaggio riguarda i diritti. La possibilità di distribuire liberamente questi programmi deriva dalle autorizzazioni concesse dai rispettivi titolari.",
+      "daSapere": [
+        "Compatibilità con Unix e sviluppo autonomo possono coesistere.",
+        "Linux indica il nucleo del sistema."
+      ],
+      "fonti": [
+        {
+          "titolo": "GNU, Storia del progetto",
+          "url": "https://www.gnu.org/gnu/gnu-history.it.html"
+        },
+        {
+          "titolo": "GNU, Cos’è il copyleft",
+          "url": "https://www.gnu.org/copyleft/copyleft.it.html"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "progetto-gnu",
+          "a": "sistema-operativo",
+          "tipo": "collegato",
+          "etichetta": "mira a realizzare un"
+        }
+      ]
+    },
+    {
+      "id": "open-source-initiative",
+      "oltre": "Per verificare se una licenza soddisfi la definizione di open source, l’organizzazione esamina le condizioni effettive di utilizzo e distribuzione. Pubblicare il sorgente su un sito permette ai visitatori di leggerlo. Se però una clausola vieta di usare il programma nell’attività professionale, discrimina un campo di impiego e contrasta con i criteri della definizione.\n\nUn secondo esempio riguarda un’autorizzazione concessa esclusivamente agli studenti di un determinato ateneo. Anche qui il testo può essere consultabile, ma il beneficio viene riservato a un gruppo. Questi casi spiegano l’utilità di un controllo pubblico delle condizioni e la differenza tra approvazione di una licenza e coordinamento del progetto che la impiega.",
+      "daSapere": [
+        "L’organizzazione nasce nel 1998.",
+        "Si esaminano anche le restrizioni su persone e attività ammesse."
+      ],
+      "fonti": [
+        {
+          "titolo": "Open Source Initiative, History",
+          "url": "https://opensource.org/history"
+        },
+        {
+          "titolo": "Open Source Initiative, Open Source Definition",
+          "url": "https://opensource.org/osd"
+        }
+      ]
+    },
+    {
+      "id": "copyleft",
+      "oltre": "Un autore vuole che i miglioramenti apportati al proprio programma restino riutilizzabili da chi riceverà una nuova versione. Per ottenere questo risultato può subordinare l’autorizzazione a ridistribuire il lavoro modificato al rispetto di condizioni che preservino quelle libertà. Il diritto esclusivo gli fornisce la base giuridica per stabilirle.\n\nIl punto da accertare in un esercizio è quale evento faccia sorgere gli obblighi. Nella GPL la modifica eseguita per uso interno e la consegna di una copia a terzi sono situazioni distinte. Prima di concludere che occorra rendere disponibile il sorgente bisogna quindi ricostruire che cosa è stato consegnato, a chi e secondo quale versione della licenza.",
+      "daSapere": [
+        "La reciprocità si realizza attraverso le condizioni di licenza.",
+        "Controllare l’attività che fa sorgere l’obbligo."
+      ],
+      "fonti": [
+        {
+          "titolo": "GNU, Cos’è il copyleft",
+          "url": "https://www.gnu.org/copyleft/copyleft.it.html"
+        },
+        {
+          "titolo": "SPDX, GNU General Public License 3.0",
+          "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "copyleft",
+          "a": "licenza-d-uso-del-software",
+          "tipo": "collegato",
+          "etichetta": "è attuato mediante una"
+        }
+      ]
+    },
+    {
+      "id": "licenza-gnu-gpl",
+      "oltre": "Un’associazione distribuisce ai propri iscritti una versione modificata di un programma in forma eseguibile. Leggere la versione della licenza applicabile permette di separare tre controlli. Occorre verificare gli avvisi da conservare, le indicazioni relative alle modifiche e il modo in cui si rende disponibile il sorgente corrispondente.\n\nLa versione 3 distingue diverse modalità di consegna. Per un eseguibile offerto tramite un punto di accesso in rete si può predisporre un accesso equivalente al sorgente secondo le condizioni della sezione 6. Un generico rimando al sito dell’autore originario rischia di lasciare fuori proprio le modifiche apportate dall’associazione. Chi riceve il programma deve poter individuare la versione pertinente.",
+      "daSapere": [
+        "Controllare sempre la versione della licenza.",
+        "Il sorgente deve corrispondere al programma effettivamente distribuito."
+      ],
+      "fonti": [
+        {
+          "titolo": "GNU, General Public License, versione 3",
+          "url": "https://gcc.gnu.org/onlinedocs/libstdc%2B%2B/manual/appendix_gpl.html"
+        },
+        {
+          "titolo": "SPDX, GNU General Public License 3.0",
+          "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "licenza-gnu-gpl",
+          "a": "licenza-d-uso-del-software",
+          "tipo": "collegato",
+          "etichetta": "è una forma di"
+        }
+      ]
+    },
+    {
+      "id": "licenza-gnu-lgpl",
+      "oltre": "Un programma gestionale utilizza una libreria per generare documenti. Se la libreria è distribuita secondo la LGPL versione 3, è importante distinguere le modifiche apportate alla libreria stessa dal codice dell’applicazione che ne utilizza le funzioni. Il testo contiene permessi aggiuntivi e condizioni specifiche per l’opera combinata.\n\nFra gli aspetti da controllare rientrano l’indicazione dell’uso della libreria, la consegna dei testi delle licenze e la possibilità di utilizzare una versione modificata del componente. Una delle strade previste è un meccanismo adatto di collegamento con una libreria condivisa compatibile. L’etichetta di copyleft debole sintetizza questa disciplina, ma lascia da verificare gli obblighi relativi alla distribuzione concreta.",
+      "daSapere": [
+        "Distinguere libreria, applicazione e opera combinata.",
+        "La sezione 4 della versione 3 disciplina l’opera combinata."
+      ],
+      "fonti": [
+        {
+          "titolo": "SPDX, GNU Lesser General Public License 3.0",
+          "url": "https://spdx.org/licenses/LGPL-3.0-only.html"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "licenza-gnu-lgpl",
+          "a": "licenze-open-source",
+          "tipo": "collegato",
+          "etichetta": "rientra tra le"
+        }
+      ]
+    },
+    {
+      "id": "licenze-open-source",
+      "oltre": "Un autore consente di modificare il programma ma chiede che la versione derivata cambi nome. Un secondo autore consente di utilizzarlo soltanto per fini accademici. Le due clausole incidono su aspetti diversi. La prima aiuta a distinguere la provenienza delle versioni e può essere compatibile con la definizione. La seconda esclude un intero insieme di attività consentite agli altri utenti.\n\nIl criterio sull’integrità del codice dell’autore ammette, entro condizioni precise, che le modifiche siano distribuite separatamente come correzioni applicabili al sorgente. Deve restare consentita la distribuzione del programma ottenuto dalla versione modificata. Il controllo riguarda perciò l’effetto dell’insieme delle clausole, oltre alle singole parole impiegate.",
+      "daSapere": [
+        "È possibile distinguere le versioni con nomi diversi.",
+        "È esclusa la discriminazione per campo di attività."
+      ],
+      "fonti": [
+        {
+          "titolo": "Open Source Initiative, Open Source Definition",
+          "url": "https://opensource.org/osd"
+        }
+      ]
+    },
+    {
+      "id": "licenza-gnu-fdl",
+      "oltre": "Chi distribuisce un manuale in formato digitale deve valutare se il lettore possa effettivamente modificarne il contenuto. La distinzione tra copia trasparente e opaca dipende dal formato utilizzato e dalla possibilità concreta di rielaborare il testo con strumenti disponibili. Anche un file leggibile a video può essere poco adatto alla revisione.\n\nLa sezione 3 della versione 1.3 disciplina il caso di oltre cento copie opache. Fra le modalità previste vi sono la consegna della copia trasparente insieme a ciascun esemplare e l’indicazione di un luogo pubblico in rete dal quale ottenerla alle condizioni stabilite. La soglia numerica riguarda questo obbligo specifico. Gli altri adempimenti vanno controllati separatamente.",
+      "daSapere": [
+        "La soglia è superata a partire dalla centunesima copia opaca.",
+        "Controllare le condizioni di accesso alla copia trasparente."
+      ],
+      "fonti": [
+        {
+          "titolo": "GNU, Free Documentation License 1.3",
+          "url": "https://gcc.gnu.org/onlinedocs/gcc/GNU-Free-Documentation-License.html"
+        }
+      ]
+    },
+    {
+      "id": "licenze-creative-commons",
+      "oltre": "Una studentessa traduce un saggio per comprenderlo meglio e poi desidera pubblicare la traduzione sul sito del corso. La licenza BY-ND 4.0 distingue la produzione di materiale adattato dalla sua condivisione. Permette di realizzare e riprodurre l’adattamento per sé, ma non autorizza a condividerlo. Occorre quindi valutare se esista un diverso titolo che consenta la pubblicazione.\n\nCon BY-SA 4.0 l’adattamento può invece circolare rispettando l’attribuzione e applicando le condizioni di condivisione previste. La scelta tra le due licenze modifica dunque la risposta alla domanda sulla pubblicazione. Prima di decidere, è importante leggere la sigla completa e la versione che accompagna proprio quell’opera.",
+      "daSapere": [
+        "ND 4.0 limita la condivisione degli adattamenti.",
+        "SA regola le condizioni per condividere un adattamento."
+      ],
+      "fonti": [
+        {
+          "titolo": "Creative Commons, Le licenze",
+          "url": "https://creativecommons.org/share-your-work/cclicenses/"
+        },
+        {
+          "titolo": "Creative Commons, CC BY-ND 4.0, testo giuridico",
+          "url": "https://creativecommons.org/licenses/by-nd/4.0/legalcode.it"
+        },
+        {
+          "titolo": "Creative Commons, CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "licenze-creative-commons",
+          "a": "copyleft",
+          "tipo": "collegato",
+          "etichetta": "nelle varianti SA richiamano il"
+        }
+      ]
+    }
+  ]
+}

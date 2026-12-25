@@ -149,11 +149,17 @@ for (const [nome, motore] of [['Chromium', chromium], ['WebKit', webkit]]) {
     await altri.click();
     await p.waitForFunction((n) => document.querySelectorAll('#cerca-elenco [role="option"]').length > n, n0);
     verifica(await opzioni(p).count() > n0, `${nome}: «Mostra altri» non aggiunge risultati`);
-    // frecce: l'opzione attiva segue i tasti
+    // Anche se il puntatore resta sopra l'elenco che scorre, la scelta segue i tasti.
     await p.locator('[role="dialog"] input').focus();
+    await p.keyboard.press('Control+Home');
     await p.keyboard.press('ArrowDown'); await p.keyboard.press('ArrowDown');
-    const attiva = await p.evaluate(() => document.querySelector('[role="dialog"] input')?.getAttribute('aria-activedescendant'));
-    verifica(!!attiva && (await p.locator(`[id="${attiva}"]`).getAttribute('aria-selected')) === 'true', `${nome}: le frecce non spostano la scelta`);
+    await p.evaluate(() => new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(() => ok()))));
+    const scelta = await p.evaluate(() => {
+      const attiva = document.querySelector('[role="dialog"] input')?.getAttribute('aria-activedescendant');
+      const righe = [...document.querySelectorAll('#cerca-elenco [role="option"]')];
+      return righe.findIndex((r) => r.id === attiva && r.getAttribute('aria-selected') === 'true');
+    });
+    verifica(scelta === 2, `${nome}: dopo due frecce la scelta è sulla riga ${scelta + 1} invece della terza`);
     // accenti
     await scrivi(p, 'proprieta');
     verifica((await p.locator('#cerca-elenco mark').allInnerTexts()).some((t) => /^proprietà$/i.test(t)), `${nome}: «proprieta» non evidenzia «proprietà»`);
@@ -209,6 +215,17 @@ for (const [nome, motore] of [['Chromium', chromium], ['WebKit', webkit]]) {
     await lezione.click();
     await p.waitForFunction((h) => location.hash === h, dove); await pronto(p);
     verifica(await pref(p) === 'diritto-costituzionale', `${nome}: la lezione di costituzionale non cambia materia`);
+    // materie di più anni: all'inizio si cerca nell'anno della materia aperta, le altre solo con «Cerca in tutte le materie»
+    await p.keyboard.press('Control+K');
+    await dialogo(p).waitFor();
+    if (await p.locator('.cerca-tutte').count()) {
+      const scaricati = new Set(indici.map((u) => u.split('/').pop())).size;
+      await p.locator('.cerca-tutte').click();
+      await scrivi(p, 'norma');
+      verifica(new Set(indici.map((u) => u.split('/').pop())).size > scaricati, `${nome}: «Cerca in tutte le materie» non carica le altre materie`);
+      verifica(await p.locator('.cerca-tutte').count() === 0, `${nome}: «Cerca in tutte le materie» resta dopo il clic`);
+    }
+    await p.keyboard.press('Escape');
     verifica(problemi.length === 0, `${nome}: errori nel browser: ${problemi.join('; ')}`);
     await ctx.close();
 

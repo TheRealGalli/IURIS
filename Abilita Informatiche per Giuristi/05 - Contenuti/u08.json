@@ -1,0 +1,1813 @@
+{
+  "id": "u08",
+  "ordine": 8,
+  "titolo": "Protezione dei dati, cybersicurezza e intelligenza artificiale",
+  "capitolo": "Capitolo 8",
+  "pagine": [
+    23,
+    24
+  ],
+  "abstract": "Il quadro europeo e italiano della protezione dei dati, della sicurezza informatica e dell'intelligenza artificiale a dicembre 2026. L'unità spiega GDPR e Codice privacy, dato personale, titolare, principi, diritti dell'interessato, data breach e sanzioni, poi la direttiva NIS 2, l'Agenzia per la cybersicurezza nazionale e la l. n. 90/2024, e infine l'AI Act, le correzioni del 2026, la l. n. 132/2025, il nuovo reato di deepfake, blockchain e smart contract.",
+  "note": "Aggiornato a dicembre 2026: l'AI Act è stato corretto nel 2026 e alcune scadenze per i sistemi ad alto rischio sono slittate al 2027 e al 2028.",
+  "noteRedazione": [
+    "Pagine IURIS 23-24 (testo IURIS g2): le pp. 23 e 24 della fonte sono pagine di aggiornamento compilate sulle fonti ufficiali, perché la dispensa del 2008 non contiene questi temi; la p. 20 della dispensa menziona soltanto la privacy dei social network (agg-14). Tutto il contenuto proviene dal piano e dalle fonti ufficiali indicate.",
+    "agg-14 (pp. 20-23): reg. (UE) 2016/679 (GDPR) in vigore dal 24 maggio 2016 e applicabile dal 25 maggio 2018, art. 3 (applicazione extraterritoriale), art. 5 (principi), art. 6 (basi giuridiche), artt. 15-22 (diritti), artt. 33 e 34 (documentazione, notifica e comunicazione in funzione del rischio), art. 83, paragrafi 4 e 5 (massimi distinti); Codice privacy d.lgs. n. 196/2003 adeguato dal d.lgs. n. 101/2018 (in vigore dal 19 settembre 2018). Fonte: EUR-Lex e Normattiva (piano, 15 dicembre 2026).",
+    "agg-11 (p. 23): l. n. 90/2024 (28 giugno 2024, applicabile dal 17 luglio 2024), art. 615-ter c.p. e art. 629, terzo comma, c.p., obbligo di comunicazione degli incidenti delle PA all'ACN; la voce accesso-abusivo-a-un-sistema-informatico è definita in u07.",
+    "agg-15 (p. 23): dir. (UE) 2022/2555 (NIS 2) attuata con d.lgs. 4 settembre 2024, n. 138 (in vigore dal 16 ottobre 2024); ACN istituita con d.l. n. 82/2021 (autorità nazionale competente, punto di contatto unico e CSIRT Italia). Fonte: Normattiva.",
+    "agg-16 (p. 24): reg. (UE) 2024/1689 (AI Act), in vigore dal 1° agosto 2024, divieti dal 2 febbraio 2025 (art. 5), modelli per finalità generali dal 2 agosto 2025, art. 50 per i contenuti artificiali; reg. (UE) 2026/1744 dell'8 luglio 2026 (in vigore dal 27 luglio 2026) rinvia gli obblighi dei sistemi ad alto rischio dell'allegato III al 2 dicembre 2027 e dell'allegato I al 2 agosto 2028; l. n. 132/2025 (23 settembre 2025, applicabile dal 10 ottobre 2025) artt. 13, 15, 20, art. 612-quater c.p. e art. 61 c.p. numero 11-undecies; art. 8-ter d.l. n. 135/2018 su blockchain e smart contract. Fonte: EUR-Lex e Normattiva.",
+    "Date degli eventi non riportate nel testo: GDPR adottato il 27 aprile 2016; d.lgs. n. 101/2018 del 10 agosto 2018; d.l. n. 82/2021 del 14 giugno 2021; dir. (UE) 2022/2555 del 14 dicembre 2022; reg. (UE) 2024/1689 del 13 giugno 2024; d.lgs. n. 138/2024 del 4 settembre 2024 (date dalla Gazzetta Ufficiale e da EUR-Lex, non riverificate in questa sessione sulle pagine ufficiali; vedi dubbi). La voce garante-privacy riprende l'id di Diritto costituzionale ma è ridefinita dal punto di vista del trattamento dei dati.",
+    "Pp. 23–24. Verificati su EUR-Lex gli artt. 6, 33, 34 e 83 reg. (UE) 2016/679 e le nuove date di applicazione del capo III, sezioni 1–3, dell'AI Act (reg. (UE) 2026/1744). Nel riordino per data dell'atto la l. n. 90/2024 del 28 giugno precede il d.lgs. n. 138/2024 del 4 settembre, come da Gazzetta Ufficiale.",
+    "Verifica (dicembre 2026): distinti danno ingiusto effettivo e idoneità ingannatoria, con eccezioni alla querela dell’art. 612-quater c.p. e rettifica in G.U. 17 ottobre 2025 del n. 11-undecies. Integrati requisiti dell’art. 8-ter d.l. n. 135/2018 inserito dalla l. n. 12/2019 e limiti delle fattispecie della l. n. 90/2024.",
+    "L’evento sui registri distribuiti è riferito all’11 febbraio 2019, data della legge di conversione, perché il decreto originario non conteneva l’art. 8-ter.",
+    "Riscontro (dicembre 2026): Riscontrati l’art. 1, punti 7, 8, 39 e 40, reg. (UE) 2026/1744 e gli artt. 5, 6, 50, 111 e 113 reg. (UE) 2024/1689. Distinti l’uso e la messa sul mercato per i divieti specifici dal 2 dicembre 2026, i prodotti e i componenti di sicurezza, nonché l’adeguamento dei modelli e dei sistemi preesistenti."
+  ],
+  "lezioni": [
+    {
+      "id": "u08-l1",
+      "titolo": "GDPR, Codice privacy e cybersicurezza",
+      "pagine": [
+        23,
+        23
+      ],
+      "minuti": 33,
+      "sintesi": "### Il GDPR e il Codice privacy\n\nLa disciplina qui descritta è quella vigente a dicembre 2026. Il testo di riferimento sulla protezione dei [[dato-personale|dati personali]] è il [[regolamento-generale-protezione-dati|reg. (UE) 2016/679]], il [[regolamento-generale-protezione-dati|GDPR]]. È entrato in vigore il 24 maggio 2016, ma i suoi obblighi si applicano solo dal 25 maggio 2018. Il regolamento è direttamente applicabile. L'Italia ha adeguato il [[codice-privacy|Codice privacy]], il d.lgs. n. 196 del 2003, con il d.lgs. n. 101 del 2018 (operativo dal 19 settembre 2018); il Codice sopravvive per i profili che il regolamento lascia alla competenza nazionale. Il controllo è affidato a un'autorità indipendente, il [[garante-privacy|Garante per la protezione dei dati personali]].\n\n### Le nozioni di base\n\n| Nozione | Significato |\n|---|---|\n| [[dato-personale|Dato personale]] | Qualunque informazione su una persona fisica identificata o identificabile, direttamente o indirettamente |\n| Trattamento | Ogni operazione sui dati, dalla raccolta alla cancellazione |\n| [[titolare-del-trattamento|Titolare]] | Chi decide scopi e strumenti del trattamento |\n| Responsabile | Chi agisce per conto del [[titolare-del-trattamento|titolare]] |\n| Interessato | La persona a cui i dati si riferiscono |\n\nIl [[dato-personale|dato personale]] può essere un nome, un numero identificativo, la posizione geografica o un identificativo online. Il [[titolare-del-trattamento|titolare del trattamento]] stabilisce gli scopi e gli strumenti; il responsabile agisce per suo conto.\n\n### Principi, basi giuridiche e diritti\n\nL'art. 5 [[regolamento-generale-protezione-dati|reg. (UE) 2016/679]] enuncia i [[principi-del-trattamento-dei-dati|principi]] di ogni trattamento: liceità, correttezza e trasparenza; limitazione delle finalità; minimizzazione, cioè dati nella misura strettamente necessaria; esattezza; limitazione della conservazione; integrità e riservatezza. Il [[titolare-del-trattamento|titolare]] deve anche dimostrare di averli rispettati: è il principio di responsabilizzazione (*accountability*). Perché il trattamento sia lecito serve una base giuridica scelta tra quelle dell'art. 6 [[regolamento-generale-protezione-dati|reg. (UE) 2016/679]]. Il consenso è una delle basi possibili. Il trattamento può anche essere necessario per eseguire un contratto o per attività precontrattuali richieste dall'interessato, adempiere un obbligo di legge, tutelare interessi vitali, svolgere un compito di interesse pubblico o esercitare pubblici poteri. Il legittimo interesse del titolare o di terzi richiede un bilanciamento con gli interessi e i diritti fondamentali dell'interessato. Le autorità pubbliche non possono invocare quest'ultima base per svolgere i propri compiti.\n\nI [[diritti-dell-interessato|diritti dell'interessato]] sono previsti dagli artt. 15-22 [[regolamento-generale-protezione-dati|reg. (UE) 2016/679]]: accedere ai propri dati, farli rettificare o cancellare (il cosiddetto diritto all'oblio), chiederne la limitazione, portarli a un altro [[titolare-del-trattamento|titolare]] e opporsi al trattamento.\n\n### Violazioni, sanzioni e social network\n\nUna [[violazione-dei-dati-personali|violazione dei dati personali]] (*data breach*) può comportare perdita, distruzione, modifica, divulgazione o accesso non autorizzato ai dati. Il [[titolare-del-trattamento|titolare]] documenta ogni violazione. Se è improbabile che ne derivi un rischio per i diritti e le libertà delle persone, non è tenuto a notificarla. Negli altri casi avvisa l'autorità di controllo competente (in Italia, il [[garante-privacy|Garante]]) senza ingiustificato ritardo e, ove possibile, entro 72 ore da quando ne viene a conoscenza. Se supera le 72 ore deve motivare il ritardo. Il responsabile avverte il titolare senza ingiustificato ritardo. Se il rischio è elevato, il titolare deve di regola informare tempestivamente anche gli interessati, fatte salve le eccezioni di legge (artt. 33 e 34 reg. (UE) 2016/679).\n\nPer la violazione degli obblighi di notifica la sanzione amministrativa può arrivare a dieci milioni di euro. Per le violazioni dei principi del trattamento il massimo sale a venti milioni. Per le imprese si applica, se superiore, il limite rispettivamente del 2% o del 4% del fatturato mondiale annuo dell'esercizio precedente (art. 83 reg. (UE) 2016/679). Il regolamento vincola anche i social network che rivolgono i servizi a chi si trova nell'Unione, pure se il gestore è stabilito altrove (art. 3 [[regolamento-generale-protezione-dati|reg. (UE) 2016/679]]).\n\n### La direttiva NIS 2 e l'ACN\n\nLa sicurezza informatica è regolata a livello europeo dalla [[direttiva-nis-2|direttiva NIS 2]], la dir. (UE) 2022/2555, attuata in Italia dal d.lgs. n. 138 del 4 settembre 2024, operativo dal 16 ottobre 2024. Impone ai «soggetti essenziali» e «importanti» che operano in energia, trasporti, credito, salute, infrastrutture digitali e amministrazione pubblica di valutare e ridurre i rischi per le proprie reti e di segnalare gli incidenti rilevanti. L'autorità nazionale è l'[[agenzia-per-la-cybersicurezza-nazionale|Agenzia per la cybersicurezza nazionale]] ([[agenzia-per-la-cybersicurezza-nazionale|ACN]]), nata con il d.l. n. 82/2021, che è anche punto di contatto unico. Presso l’ACN opera il CSIRT Italia, la squadra che risponde agli incidenti.\n\n### La legge n. 90 del 2024\n\nLa [[legge-90-2024|l. n. 90 del 28 giugno 2024]], applicabile dal 17 luglio 2024, ha rafforzato le difese informatiche delle amministrazioni individuate dalla legge, tenute a segnalare gli incidenti previsti all'[[agenzia-per-la-cybersicurezza-nazionale|ACN]], e ha inasprito le sanzioni dei reati informatici. Per l’accesso abusivo la reclusione arriva a tre anni nella forma base e va da due a dieci nelle ipotesi del secondo comma dell’art. 615-ter c.p. Per i sistemi di interesse pubblico le fasce salgono rispettivamente a tre-dieci e quattro-dodici anni. L’estorsione realizzata con le condotte informatiche indicate dall’art. 629, comma 3, c.p. o con la loro minaccia comporta, nella forma non aggravata, da sei a dodici anni di reclusione e una multa da 5.000 a 10.000 euro.",
+      "puntiChiave": [
+        "Il GDPR (reg. (UE) 2016/679) è in vigore dal 24 maggio 2016 e si applica dal 25 maggio 2018.",
+        "L'Italia ha adeguato il Codice privacy (d.lgs. n. 196/2003) con il d.lgs. n. 101/2018, operativo dal 19 settembre 2018.",
+        "Dato personale è ogni informazione su una persona fisica identificata o identificabile; il titolare decide scopi e strumenti, il responsabile agisce per suo conto.",
+        "L'art. 5 reg. (UE) 2016/679 fissa i principi, tra cui minimizzazione e responsabilizzazione; l'art. 6 reg. (UE) 2016/679 elenca le basi giuridiche, tra cui il consenso.",
+        "I diritti dell'interessato sono negli artt. 15-22 reg. (UE) 2016/679, tra cui accesso, cancellazione, limitazione, portabilità e opposizione.",
+        "Il titolare documenta ogni violazione. Se il rischio per le persone non è improbabile, notifica senza ingiustificato ritardo, ove possibile entro 72 ore dalla conoscenza.",
+        "La direttiva NIS 2 è attuata dal d.lgs. n. 138/2024 (operativo dal 16 ottobre 2024); autorità nazionale è l'ACN, presso cui opera il CSIRT Italia.",
+        "La l. n. 90/2024 (applicabile dal 17 luglio 2024) impone alle PA interessate di comunicare determinati incidenti all'ACN e inasprisce le pene dei reati informatici."
+      ],
+      "memoria": [
+        {
+          "voce": "24 maggio 2016 e 25 maggio 2018",
+          "dettaglio": "entrata in vigore e applicazione del GDPR"
+        },
+        {
+          "voce": "d.lgs. n. 101/2018",
+          "dettaglio": "adegua il Codice privacy, dal 19 settembre 2018"
+        },
+        {
+          "voce": "72 ore",
+          "dettaglio": "dalla conoscenza, ove possibile, se la notifica è dovuta"
+        },
+        {
+          "voce": "Sanzioni",
+          "dettaglio": "due fasce di massimi secondo l'obbligo violato"
+        },
+        {
+          "voce": "d.lgs. n. 138/2024",
+          "dettaglio": "attua la NIS 2, dal 16 ottobre 2024"
+        },
+        {
+          "voce": "art. 615-ter c.p.",
+          "dettaglio": "accesso abusivo, fino a tre anni, da due a dieci aggravato"
+        },
+        {
+          "voce": "art. 629 c.p.",
+          "dettaglio": "estorsione informatica, da sei a dodici anni"
+        }
+      ],
+      "concetti": [
+        "regolamento-generale-protezione-dati",
+        "codice-privacy",
+        "garante-privacy",
+        "dato-personale",
+        "titolare-del-trattamento",
+        "principi-del-trattamento-dei-dati",
+        "diritti-dell-interessato",
+        "violazione-dei-dati-personali",
+        "direttiva-nis-2",
+        "agenzia-per-la-cybersicurezza-nazionale",
+        "legge-90-2024"
+      ]
+    },
+    {
+      "id": "u08-l2",
+      "titolo": "Intelligenza artificiale, blockchain e smart contract",
+      "pagine": [
+        24,
+        24
+      ],
+      "minuti": 28,
+      "sintesi": "### L'AI Act\n\nLo stato descritto è quello di dicembre 2026. L'[[intelligenza-artificiale|intelligenza artificiale]] è regolata a livello europeo dal [[regolamento-sull-intelligenza-artificiale|reg. (UE) 2024/1689]], l'[[regolamento-sull-intelligenza-artificiale|AI Act]], in vigore dal 1° agosto 2024, primo quadro generale sul tema. Il criterio è proporzionare gli obblighi al rischio.\n\nIn ambito giudiziario conta la destinazione del sistema. Assistere il giudice nell'applicazione del diritto a un caso concreto rientra tra gli usi dell'allegato III. Rendere anonima una sentenza per la pubblicazione, se è un compito puramente accessorio, è un'attività diversa.\n\n| Livello | Che cosa comporta |\n|---|---|\n| Rischio inaccettabile | Pratiche vietate dal 2 febbraio 2025 (art. 5 reg. (UE) 2024/1689) |\n| [[sistemi-di-ia-ad-alto-rischio|Alto rischio]] | Obblighi di gestione del rischio, qualità dei dati, documentazione, trasparenza e supervisione umana |\n| Modelli per finalità generali | Obblighi dal 2 agosto 2025, con adeguamento entro il 2 agosto 2027 per i modelli immessi sul mercato prima del 2 agosto 2025 |\n| Contenuti artificiali e interazione con macchine | Specifici obblighi di trasparenza con eccezioni (art. 50 reg. (UE) 2024/1689) |\n\nAlle condizioni indicate dall’art. 5 reg. (UE) 2024/1689 sono vietate le tecniche subliminali di manipolazione, lo sfruttamento di vulnerabilità delle persone, la valutazione sociale dei cittadini e, salvo eccezioni, il riconoscimento biometrico remoto in tempo reale nei luoghi pubblici per finalità di polizia. Rientrano tra i [[sistemi-di-ia-ad-alto-rischio|sistemi ad alto rischio]], secondo l'allegato III, quelli destinati ad assistere l'autorità giudiziaria nel ricercare e interpretare fatti e norme e nell'applicare la legge ai casi concreti.\n\n### Le correzioni del 2026\n\nCon il reg. (UE) 2026/1744 dell'8 luglio 2026, in vigore dal 27 luglio 2026 e detto omnibus digitale sull'IA, l'Unione ha modificato il [[regolamento-sull-intelligenza-artificiale|regolamento del 2024]]. Le prime tre sezioni del capo III, escluso l’art. 6, paragrafo 5, reg. (UE) 2024/1689, si applicano dal **2 dicembre 2027** agli usi ad [[sistemi-di-ia-ad-alto-rischio|alto rischio]] dell’allegato III. Per i sistemi ad alto rischio dell’art. 6, paragrafo 1, reg. (UE) 2024/1689, il termine è il **2 agosto 2028**. In quest’ultimo caso il sistema è esso stesso un prodotto oppure un componente di sicurezza di un prodotto soggetto alle regole dell’allegato I, con valutazione della conformità affidata a terzi alle condizioni di legge.\n\nDal **2 dicembre 2026** si applicano divieti specifici per la generazione o manipolazione tramite [[intelligenza-artificiale|IA]] di contenuti intimi realistici di persone riconoscibili senza consenso e di materiale di abuso sessuale su minori, fatte salve per quest’ultimo le cause di giustificazione nazionali. Per l’utilizzatore conta lo scopo di produrre o manipolare quei contenuti. Per chi immette il sistema sul mercato o lo mette in servizio conta la destinazione a tale scopo oppure un risultato ragionevolmente prevedibile e riproducibile senza modifiche tecniche significative, in assenza di garanzie adeguate (art. 5 reg. (UE) 2024/1689).\n\nPer i sistemi immessi sul mercato prima del 2 agosto 2026 che generano contenuti sintetici, i fornitori dovevano adeguarsi entro il 2 dicembre 2026 all’obbligo di marcatura leggibile da una macchina, nei casi previsti dall’art. 50, paragrafo 2, reg. (UE) 2024/1689. È un obbligo distinto dall’informazione che chi utilizza il sistema deve dare al pubblico per i *deepfake*.\n\n### La legge italiana n. 132 del 2025\n\nLa [[legge-132-2025|l. n. 132 del 23 settembre 2025]], applicabile dal 10 ottobre 2025, completa il quadro europeo. Nelle professioni intellettuali l'IA è ammessa solo come supporto, perché il lavoro del professionista resta prevalente, ed egli deve informare il cliente dei sistemi che adopera (art. 13 l. n. 132/2025). Nei giudizi è sempre il magistrato a decidere come si interpreta e si applica la norma, come si valutano fatti e prove e quali provvedimenti adottare (art. 15 l. n. 132/2025): la [[giustizia-predittiva|giustizia predittiva]] è un supporto, non un sostituto del giudice. L'art. 20 l. n. 132/2025 indica come autorità nazionali per l'IA l'AgID e l'[[agenzia-per-la-cybersicurezza-nazionale|ACN]].\n\nIn campo penale la legge ha creato un nuovo delitto, l'[[illecita-diffusione-di-contenuti-generati-con-ia|illecita diffusione di contenuti generati o alterati con IA]] (art. 612-quater c.p.). Occorre la diffusione senza consenso di immagini, video o voci falsificati o alterati con sistemi di IA. Il contenuto deve essere idoneo a ingannare sulla propria autenticità e la diffusione deve provocare un danno ingiusto. La pena è la reclusione da uno a cinque anni. La procedibilità è di regola a querela. Si procede d’ufficio se il fatto è connesso a un delitto procedibile d’ufficio o se la vittima è incapace per età o infermità oppure è una pubblica autorità colpita a causa delle sue funzioni. L’aggravante comune dell’art. 61 c.p., numero 11-undecies, richiede che l’IA costituisca un mezzo insidioso, ostacoli la difesa pubblica o privata oppure aggravi le conseguenze del reato.\n\n### Blockchain e smart contract\n\nLa [[blockchain|blockchain]] è un registro distribuito, cioè una banca di dati copiata su numerosi computer (nodi). Ogni blocco contiene il collegamento crittografico, tramite hash, al blocco precedente, permettendo di controllare la coerenza della sequenza. L’art. 8-ter d.l. n. 135/2018, introdotto dalla legge di conversione n. 12/2019, definisce lo [[smart-contract|smart contract]] come un programma che opera su registri distribuiti e vincola automaticamente le parti secondo gli effetti da loro stabiliti.\n\nLa legge distingue due effetti. Per lo [[smart-contract|smart contract]] la forma scritta richiede l’identificazione informatica delle parti con un procedimento conforme ai requisiti fissati dall’[[agenzia-per-l-italia-digitale|AgID]]. Per la memorizzazione di [[documento-informatico|documenti informatici]] su un registro distribuito gli effetti della validazione temporale elettronica dipendono dal rispetto degli standard tecnici previsti dalla norma. La semplice scelta di una blockchain non basta.",
+      "puntiChiave": [
+        "L'AI Act (reg. (UE) 2024/1689) è in vigore dal 1° agosto 2024 e regola l'IA in proporzione al rischio.",
+        "Sono vietate dal 2 febbraio 2025 manipolazione subliminale, sfruttamento di vulnerabilità, valutazione sociale e, salvo eccezioni, identificazione biometrica remota in tempo reale.",
+        "I sistemi ad alto rischio, tra cui quelli per assistere l'autorità giudiziaria, hanno obblighi di rischio, dati, documentazione, trasparenza e supervisione umana.",
+        "Il reg. (UE) 2026/1744 rinvia parte degli obblighi per l’alto rischio al 2 dicembre 2027 o al 2 agosto 2028. Dal 2 dicembre 2026 si applicano i divieti specifici sui falsi intimi non consensuali.",
+        "La l. n. 132/2025 (applicabile dal 10 ottobre 2025) vincola i professionisti a informare il cliente e riserva al giudice la decisione.",
+        "L’art. 612-quater c.p. richiede idoneità a ingannare e un danno ingiusto effettivo. Si procede di regola a querela.",
+        "La blockchain è un registro distribuito con blocchi collegati da hash; lo smart contract esegue automaticamente un accordo.",
+        "Per gli effetti della validazione temporale elettronica occorrono gli standard tecnici previsti dall’art. 8-ter d.l. n. 135/2018."
+      ],
+      "memoria": [
+        {
+          "voce": "1° agosto 2024",
+          "dettaglio": "entrata in vigore dell'AI Act"
+        },
+        {
+          "voce": "2 febbraio 2025",
+          "dettaglio": "pratiche vietate"
+        },
+        {
+          "voce": "2 agosto 2025",
+          "dettaglio": "obblighi per i modelli di IA per finalità generali"
+        },
+        {
+          "voce": "2 dicembre 2027",
+          "dettaglio": "nuovo termine per l'allegato III"
+        },
+        {
+          "voce": "l. n. 132/2025",
+          "dettaglio": "IA in Italia, artt. 13, 15 e 20 l. n. 132/2025"
+        },
+        {
+          "voce": "art. 612-quater c.p.",
+          "dettaglio": "deepfake, reclusione da uno a cinque anni"
+        },
+        {
+          "voce": "art. 8-ter d.l. n. 135/2018",
+          "dettaglio": "registri distribuiti e smart contract"
+        }
+      ],
+      "concetti": [
+        "intelligenza-artificiale",
+        "regolamento-sull-intelligenza-artificiale",
+        "sistemi-di-ia-ad-alto-rischio",
+        "legge-132-2025",
+        "giustizia-predittiva",
+        "illecita-diffusione-di-contenuti-generati-con-ia",
+        "blockchain",
+        "smart-contract"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "regolamento-generale-protezione-dati",
+      "nome": "Regolamento generale sulla protezione dei dati (GDPR)",
+      "tipo": "norma",
+      "alias": [
+        "GDPR",
+        "reg. (UE) 2016/679",
+        "regolamento (UE) 2016/679"
+      ],
+      "breve": "Regolamento europeo 2016/679 sulla protezione dei dati personali, in vigore dal 24 maggio 2016 e applicabile dal 25 maggio 2018.",
+      "definizione": "Regolamento dell'Unione europea n. 2016/679, noto come GDPR, che disciplina la protezione delle persone fisiche con riguardo al trattamento dei dati personali. È entrato in vigore il 24 maggio 2016, ma i suoi obblighi si applicano dal 25 maggio 2018. Fissa i principi del trattamento (art. 5 reg. (UE) 2016/679), le basi giuridiche (art. 6 reg. (UE) 2016/679) e i diritti degli interessati (artt. 15-22 reg. (UE) 2016/679), e si applica anche ai titolari stabiliti fuori dall'Unione che offrono servizi a chi vi si trova (art. 3 reg. (UE) 2016/679). Gli obblighi di notifica di una violazione dipendono dal rischio per le persone coinvolte.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "dato-personale",
+      "nome": "Dato personale",
+      "tipo": "concetto",
+      "alias": [
+        "dati personali",
+        "trattamento",
+        "interessato"
+      ],
+      "breve": "Qualunque informazione riguardante una persona fisica identificata o identificabile, direttamente o indirettamente.",
+      "definizione": "Qualunque informazione che riguardi una persona fisica identificata o identificabile, direttamente o indirettamente: il nome, un numero identificativo, la posizione geografica, un identificativo online. Il **trattamento** è ogni operazione effettuata sui dati, dalla raccolta alla cancellazione. La persona a cui i dati si riferiscono è l'**interessato**. La nozione è molto ampia: non occorre che il dato contenga il nome, basta che permetta di risalire alla persona, anche collegando più informazioni. È il fulcro del GDPR, che vincola chiunque tratti dati personali di persone che si trovano nell'Unione europea.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "titolare-del-trattamento",
+      "nome": "Titolare e responsabile del trattamento",
+      "tipo": "istituto",
+      "alias": [
+        "titolare",
+        "responsabile del trattamento",
+        "accountability",
+        "responsabilizzazione"
+      ],
+      "breve": "Il titolare decide scopi e strumenti del trattamento; il responsabile tratta i dati per suo conto.",
+      "definizione": "Soggetti che il GDPR individua nel trattamento dei dati. Il **titolare** stabilisce gli scopi e gli strumenti del trattamento, ed è colui che risponde del rispetto delle regole; il **responsabile** agisce per conto del titolare. Al titolare spetta anche dimostrare di essersi attenuto ai principi del regolamento: è il principio di responsabilizzazione, in inglese *accountability*. Deve, tra l'altro, scegliere la base giuridica del trattamento, informare gli interessati, proteggere i dati con adeguate misure di sicurezza e, in caso di violazione, documentare l'accaduto, valutare il rischio per le persone e stabilire se occorra notificare la violazione all'autorità competente e comunicarla agli interessati. L'interessato è la persona a cui i dati si riferiscono.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "principi-del-trattamento-dei-dati",
+      "nome": "Principi del trattamento dei dati personali",
+      "tipo": "concetto",
+      "alias": [
+        "art. 5 GDPR",
+        "minimizzazione",
+        "basi giuridiche"
+      ],
+      "breve": "Principi dell'art. 5 reg. (UE) 2016/679: liceità, finalità, minimizzazione, esattezza, conservazione limitata, sicurezza.",
+      "definizione": "Regole generali che governano ogni trattamento, enunciate dall'art. 5 reg. (UE) 2016/679: i dati vanno trattati in modo lecito, corretto e trasparente; per finalità determinate; nella misura strettamente necessaria (**minimizzazione**); esatti e aggiornati; conservati non oltre il tempo utile; protetti con adeguata sicurezza. Il titolare deve dimostrare di averli rispettati (**responsabilizzazione**). Perché il trattamento sia lecito serve anche una base giuridica tra quelle dell'art. 6 reg. (UE) 2016/679. Il consenso è una delle basi possibili. Il trattamento può anche essere necessario per eseguire un contratto o per attività precontrattuali richieste dall'interessato, adempiere un obbligo di legge, tutelare interessi vitali, svolgere un compito di interesse pubblico o esercitare pubblici poteri. Il legittimo interesse del titolare o di terzi richiede un bilanciamento con gli interessi e i diritti fondamentali dell'interessato. Le autorità pubbliche non possono invocare quest'ultima base per svolgere i propri compiti.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "diritti-dell-interessato",
+      "nome": "Diritti dell'interessato",
+      "tipo": "istituto",
+      "alias": [
+        "diritto di accesso",
+        "diritto all'oblio",
+        "portabilità dei dati",
+        "diritto di opposizione"
+      ],
+      "breve": "Diritti dell'interessato (artt. 15-22 reg. (UE) 2016/679): accesso, rettifica, cancellazione, limitazione, portabilità e opposizione.",
+      "definizione": "Poteri che il GDPR attribuisce all'interessato, previsti dagli artt. 15-22 reg. (UE) 2016/679: accedere ai propri dati, farli rettificare o cancellare (il cosiddetto diritto all'oblio), chiederne la limitazione, portarli presso un altro titolare (portabilità) e opporsi al trattamento. Servono a restituire all'individuo il controllo sulle informazioni che lo riguardano. Spetta al titolare organizzare il modo per rispondere alle richieste, e l'interessato può rivolgersi al Garante per la protezione dei dati personali se i suoi diritti non sono rispettati.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "codice-privacy",
+      "nome": "Codice in materia di protezione dei dati personali",
+      "tipo": "norma",
+      "alias": [
+        "Codice privacy",
+        "d.lgs. n. 196/2003",
+        "d.lgs. n. 101/2018"
+      ],
+      "breve": "D.lgs. n. 196/2003, adeguato al GDPR dal d.lgs. n. 101/2018 (operativo dal 19 settembre 2018), che regola i profili lasciati agli Stati.",
+      "definizione": "Decreto legislativo n. 196 del 2003, che raccoglie la disciplina italiana della protezione dei dati personali. Con il GDPR l'Italia lo ha adeguato mediante il d.lgs. n. 101 del 2018, operativo dal 19 settembre 2018, ed esso sopravvive per i profili che il regolamento europeo lascia alla competenza degli Stati membri. Il regolamento, direttamente applicabile, prevale sulle norme nazionali incompatibili; il Codice integra le regole e disciplina l'organizzazione e i poteri del Garante per la protezione dei dati personali, che ne vigila l'applicazione.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "garante-privacy",
+      "nome": "Garante per la protezione dei dati personali",
+      "tipo": "organo",
+      "alias": [
+        "Garante",
+        "autorità garante"
+      ],
+      "breve": "Autorità indipendente italiana che vigila sulla protezione dei dati personali e riceve la notifica delle violazioni.",
+      "definizione": "Autorità amministrativa indipendente italiana che tutela la protezione dei dati personali e controlla l'applicazione del GDPR e del Codice privacy. Quando è l'autorità competente, riceve dai titolari le notifiche delle violazioni che comportano un rischio per le persone. Tratta i reclami degli interessati e può adottare provvedimenti correttivi e infliggere sanzioni amministrative commisurate al caso concreto. Le sue funzioni sono regolate dal Codice privacy, nel testo adeguato al regolamento europeo dal d.lgs. n. 101/2018. Il suo carattere indipendente la distingue dalle amministrazioni dello Stato che dipendono dal Governo.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "violazione-dei-dati-personali",
+      "nome": "Violazione dei dati personali (data breach)",
+      "tipo": "istituto",
+      "alias": [
+        "data breach",
+        "violazione dei dati"
+      ],
+      "breve": "Incidente di sicurezza che compromette riservatezza, integrità o disponibilità dei dati personali.",
+      "definizione": "Una violazione dei dati personali (*data breach*) può comportare perdita, distruzione, modifica, divulgazione o accesso non autorizzato ai dati. Il titolare documenta ogni violazione. Se è improbabile che ne derivi un rischio per i diritti e le libertà delle persone, non è tenuto a notificarla. Negli altri casi avvisa l'autorità di controllo competente senza ingiustificato ritardo e, ove possibile, entro 72 ore da quando ne viene a conoscenza. Se supera le 72 ore deve motivare il ritardo. Il responsabile avverte il titolare senza ingiustificato ritardo. Se il rischio è elevato, il titolare deve di regola informare tempestivamente anche gli interessati, fatte salve le eccezioni di legge (artt. 33 e 34 reg. (UE) 2016/679). Per esempio, anche la perdita definitiva di un archivio può costituire una violazione, pur senza divulgazione dei dati.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "direttiva-nis-2",
+      "nome": "Direttiva NIS 2 e d.lgs. n. 138/2024",
+      "tipo": "norma",
+      "alias": [
+        "NIS 2",
+        "dir. (UE) 2022/2555",
+        "d.lgs. n. 138/2024"
+      ],
+      "breve": "Direttiva (UE) 2022/2555 sulla sicurezza delle reti e dei sistemi informativi, attuata in Italia dal d.lgs. n. 138/2024.",
+      "definizione": "Direttiva dell'Unione europea n. 2022/2555, detta NIS 2, sulla sicurezza delle reti e dei sistemi informativi, attuata in Italia dal d.lgs. 4 settembre 2024, n. 138, operativo dal 16 ottobre 2024. Impone ai soggetti essenziali e importanti che operano in settori come energia, trasporti, credito, salute, infrastrutture digitali e amministrazione pubblica di valutare e ridurre i rischi per le proprie reti e di segnalare gli incidenti rilevanti. L’Agenzia per la cybersicurezza nazionale è l’autorità competente e il punto di contatto unico. Presso di essa opera il CSIRT Italia.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "agenzia-per-la-cybersicurezza-nazionale",
+      "nome": "Agenzia per la cybersicurezza nazionale (ACN)",
+      "tipo": "organo",
+      "alias": [
+        "ACN"
+      ],
+      "breve": "Autorità nazionale di cybersicurezza e punto di contatto unico NIS presso cui opera il CSIRT Italia.",
+      "definizione": "Autorità nazionale per la cybersicurezza istituita dal d.l. n. 82/2021, che ha il compito di tutelare gli interessi nazionali nel campo della sicurezza informatica. Per la direttiva NIS 2 è l'autorità nazionale competente, il punto di contatto unico e la sede del CSIRT Italia, il gruppo che risponde agli incidenti informatici. Riceve le comunicazioni sugli incidenti da parte delle pubbliche amministrazioni, obbligate a segnalarli dalla l. n. 90/2024. Dopo la l. n. 132/2025 è, con l'AgID, anche autorità nazionale per l'intelligenza artificiale.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "legge-90-2024",
+      "nome": "Legge sulla cybersicurezza (l. n. 90/2024)",
+      "tipo": "norma",
+      "alias": [
+        "l. n. 90/2024",
+        "legge 90 del 2024"
+      ],
+      "breve": "Legge del 28 giugno 2024, applicabile dal 17 luglio 2024, che rafforza la cybersicurezza e inasprisce i reati informatici.",
+      "definizione": "La l. n. 90/2024 rafforza la cybersicurezza pubblica e disciplina le comunicazioni all’ACN per i soggetti e gli incidenti previsti. Per l’accesso abusivo la reclusione arriva a tre anni nella forma base e va da due a dieci nelle ipotesi del secondo comma dell’art. 615-ter c.p. Per i sistemi di interesse pubblico le fasce salgono rispettivamente a tre-dieci e quattro-dodici anni. L’estorsione realizzata con le condotte informatiche indicate dall’art. 629, comma 3, c.p. o con la loro minaccia comporta, nella forma non aggravata, da sei a dodici anni di reclusione e una multa da 5.000 a 10.000 euro.",
+      "pagine": [
+        23,
+        23
+      ]
+    },
+    {
+      "id": "intelligenza-artificiale",
+      "nome": "Intelligenza artificiale",
+      "tipo": "concetto",
+      "alias": [
+        "IA",
+        "sistema di IA",
+        "AI"
+      ],
+      "breve": "Sistemi automatici che producono previsioni, contenuti o decisioni: sono regolati in proporzione al rischio.",
+      "definizione": "Insieme di sistemi automatici capaci di produrre previsioni, contenuti, raccomandazioni o decisioni, che il diritto regola in proporzione al rischio che comportano. In Europa è disciplinata dal reg. (UE) 2024/1689 (AI Act), in Italia dalla l. n. 132/2025. Per il giurista pone problemi nuovi: l'uso come supporto nelle professioni e nei giudizi, la responsabilità per i contenuti generati, la tutela delle persone da manipolazioni e falsificazioni. Il giudice conserva sempre la decisione sull'interpretazione e l'applicazione delle norme e sulla valutazione di fatti e prove.",
+      "pagine": [
+        24,
+        24
+      ]
+    },
+    {
+      "id": "regolamento-sull-intelligenza-artificiale",
+      "nome": "Regolamento sull'intelligenza artificiale (reg. (UE) 2024/1689)",
+      "tipo": "norma",
+      "alias": [
+        "AI Act",
+        "reg. (UE) 2024/1689",
+        "omnibus digitale"
+      ],
+      "breve": "Primo quadro generale europeo sull'intelligenza artificiale, in vigore dal 1° agosto 2024, con obblighi proporzionati al rischio.",
+      "definizione": "Regolamento dell'Unione europea n. 2024/1689, noto come AI Act, in vigore dal 1° agosto 2024: il primo quadro generale sull'intelligenza artificiale, con obblighi proporzionati al rischio. Alcune pratiche sono vietate dal 2 febbraio 2025 (art. 5 reg. (UE) 2024/1689): manipolazione subliminale, sfruttamento di vulnerabilità, valutazione sociale dei cittadini e, salvo eccezioni, riconoscimento biometrico remoto in tempo reale nei luoghi pubblici. Per i modelli di IA per finalità generali gli obblighi decorrono dal 2 agosto 2025. I fornitori dei modelli già immessi sul mercato prima di quella data devono adeguarsi entro il 2 agosto 2027. Per i *deepfake* valgono obblighi di trasparenza con eccezioni (art. 50 reg. (UE) 2024/1689). Il reg. (UE) 2026/1744 dell'8 luglio 2026 ne ha rinviato alcune scadenze.",
+      "pagine": [
+        24,
+        24
+      ]
+    },
+    {
+      "id": "sistemi-di-ia-ad-alto-rischio",
+      "nome": "Sistemi di IA ad alto rischio",
+      "tipo": "istituto",
+      "alias": [
+        "sistemi ad alto rischio"
+      ],
+      "breve": "Sistemi di IA soggetti a obblighi rafforzati di rischi, dati, documentazione, trasparenza e supervisione umana.",
+      "definizione": "Categoria di sistemi di IA soggetti, secondo l'AI Act, a obblighi di controllo dei rischi, qualità dei dati, documentazione, trasparenza e supervisione umana. L'allegato III elenca, tra questi, i sistemi destinati ad assistere l'autorità giudiziaria nel ricercare e interpretare fatti e norme e nell'applicare la legge ai casi concreti. Il reg. (UE) 2026/1744 rinvia le sezioni da 1 a 3 del capo III, salvo l’art. 6, paragrafo 5, reg. (UE) 2024/1689. Per l’allegato III la data è il 2 dicembre 2027. Per i prodotti o componenti di sicurezza che soddisfano i requisiti dell’art. 6, paragrafo 1, reg. (UE) 2024/1689, inclusa la valutazione della conformità da parte di terzi, è il 2 agosto 2028. Sono distinti dalle pratiche vietate, che non possono essere adottate affatto.",
+      "pagine": [
+        24,
+        24
+      ]
+    },
+    {
+      "id": "legge-132-2025",
+      "nome": "Legge sull'intelligenza artificiale (l. n. 132/2025)",
+      "tipo": "norma",
+      "alias": [
+        "l. n. 132/2025"
+      ],
+      "breve": "Legge italiana del 23 settembre 2025 sull'IA, applicabile dal 10 ottobre 2025, che completa l'AI Act.",
+      "definizione": "Legge 23 settembre 2025, n. 132, applicabile dal 10 ottobre 2025, che completa in Italia il quadro europeo dell'intelligenza artificiale. Nelle professioni intellettuali l'IA è ammessa solo come ausilio e il professionista deve informare il cliente dei sistemi che usa (art. 13 l. n. 132/2025); nei giudizi la decisione resta del magistrato (art. 15 l. n. 132/2025); indica l'AgID e l'ACN come autorità nazionali (art. 20 l. n. 132/2025). In campo penale ha introdotto il delitto dell'art. 612-quater c.p. e l'aggravante dell'art. 61 c.p., numero 11-undecies.",
+      "pagine": [
+        24,
+        24
+      ]
+    },
+    {
+      "id": "giustizia-predittiva",
+      "nome": "Giustizia predittiva",
+      "tipo": "concetto",
+      "alias": [
+        "justice prédictive",
+        "previsione delle sentenze"
+      ],
+      "breve": "Uso di sistemi di IA per prevedere l'esito delle cause: è un supporto, mai un sostituto del giudice.",
+      "definizione": "Impiego di sistemi di intelligenza artificiale per prevedere l'esito delle cause sulla base dei precedenti, o per assistere l'attività del giudice. Nella l. n. 132/2025 (art. 15 l. n. 132/2025) è un supporto e non un sostituto: spetta sempre al magistrato decidere come si interpreta e si applica la norma, come si valutano fatti e prove e quali provvedimenti adottare. L'AI Act classifica tra i sistemi ad alto rischio quelli destinati ad assistere l'autorità giudiziaria. Richiama la giurimetria, che già prevedeva di usare il calcolatore per pronosticare le sentenze.",
+      "pagine": [
+        24,
+        24
+      ]
+    },
+    {
+      "id": "illecita-diffusione-di-contenuti-generati-con-ia",
+      "nome": "Illecita diffusione di contenuti generati o alterati con IA",
+      "tipo": "istituto",
+      "alias": [
+        "deepfake",
+        "art. 612-quater",
+        "612-quater c.p."
+      ],
+      "breve": "Diffusione senza consenso di falsi generati con IA idonei a ingannare e produttivi di danno ingiusto.",
+      "definizione": "Per l’art. 612-quater c.p. occorre la diffusione senza consenso di immagini, video o voci falsificati o alterati con sistemi di IA. Il contenuto deve essere idoneo a ingannare sulla propria autenticità e la diffusione deve provocare un danno ingiusto. La pena è la reclusione da uno a cinque anni. La procedibilità è di regola a querela. Si procede d’ufficio se il fatto è connesso a un delitto procedibile d’ufficio o se la vittima è incapace per età o infermità oppure è una pubblica autorità colpita a causa delle sue funzioni.",
+      "pagine": [
+        24,
+        24
+      ]
+    },
+    {
+      "id": "blockchain",
+      "nome": "Blockchain e registri distribuiti",
+      "tipo": "concetto",
+      "alias": [
+        "registro distribuito",
+        "DLT"
+      ],
+      "breve": "Registro distribuito copiato su più computer, in cui ogni blocco è collegato con hash al precedente.",
+      "definizione": "Registro distribuito in cui più nodi conservano le informazioni organizzate in blocchi collegati. Il collegamento mediante hash permette di verificare la coerenza della sequenza. Secondo l’art. 8-ter d.l. n. 135/2018 gli effetti di validazione temporale elettronica richiedono il rispetto degli standard tecnici previsti. Collocare un documento nel tempo è diverso dall’attribuirne la sottoscrizione a una persona mediante firma digitale.",
+      "pagine": [
+        24,
+        24
+      ]
+    },
+    {
+      "id": "smart-contract",
+      "nome": "Smart contract",
+      "tipo": "istituto",
+      "alias": [
+        "contratto intelligente"
+      ],
+      "breve": "Programma che dà esecuzione automatica ad accordi, di cui l'art. 8-ter d.l. n. 135/2018 si occupa insieme ai registri distribuiti.",
+      "definizione": "Programma che opera su registri distribuiti e vincola automaticamente le parti secondo gli effetti da loro prestabiliti. Per soddisfare il requisito della forma scritta l’art. 8-ter d.l. n. 135/2018 richiede di identificare informaticamente le parti attraverso un procedimento conforme ai requisiti dell’AgID. La verifica della volontà delle parti resta rilevante quando l’esecuzione produce conseguenze diverse da quelle desiderate. Questa regola riguarda la forma dell’accordo, distinta dall’effetto di validazione temporale dei documenti memorizzati sul registro.",
+      "pagine": [
+        24,
+        24
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "regolamento-generale-protezione-dati",
+      "a": "dato-personale",
+      "tipo": "crea",
+      "etichetta": "definisce il"
+    },
+    {
+      "da": "regolamento-generale-protezione-dati",
+      "a": "titolare-del-trattamento",
+      "tipo": "crea",
+      "etichetta": "individua il"
+    },
+    {
+      "da": "regolamento-generale-protezione-dati",
+      "a": "principi-del-trattamento-dei-dati",
+      "tipo": "crea",
+      "etichetta": "stabilisce i"
+    },
+    {
+      "da": "regolamento-generale-protezione-dati",
+      "a": "diritti-dell-interessato",
+      "tipo": "crea",
+      "etichetta": "riconosce i"
+    },
+    {
+      "da": "codice-privacy",
+      "a": "regolamento-generale-protezione-dati",
+      "tipo": "evolve-in",
+      "etichetta": "è adeguato al"
+    },
+    {
+      "da": "garante-privacy",
+      "a": "codice-privacy",
+      "tipo": "parte-di",
+      "etichetta": "è disciplinato dal"
+    },
+    {
+      "da": "garante-privacy",
+      "a": "violazione-dei-dati-personali",
+      "tipo": "influenza",
+      "etichetta": "può ricevere notifica della"
+    },
+    {
+      "da": "titolare-del-trattamento",
+      "a": "violazione-dei-dati-personali",
+      "tipo": "causa",
+      "etichetta": "hanno obblighi diversi per la"
+    },
+    {
+      "da": "titolare-del-trattamento",
+      "a": "principi-del-trattamento-dei-dati",
+      "tipo": "influenza",
+      "etichetta": "devono rispettare i"
+    },
+    {
+      "da": "diritti-dell-interessato",
+      "a": "dato-personale",
+      "tipo": "parte-di",
+      "etichetta": "tutelano il"
+    },
+    {
+      "da": "diritti-dell-interessato",
+      "a": "garante-privacy",
+      "tipo": "collegato",
+      "etichetta": "si fanno valere davanti al"
+    },
+    {
+      "da": "violazione-dei-dati-personali",
+      "a": "regolamento-generale-protezione-dati",
+      "tipo": "parte-di",
+      "etichetta": "è regolata dal"
+    },
+    {
+      "da": "direttiva-nis-2",
+      "a": "agenzia-per-la-cybersicurezza-nazionale",
+      "tipo": "crea",
+      "etichetta": "in Italia individuano l’"
+    },
+    {
+      "da": "agenzia-per-la-cybersicurezza-nazionale",
+      "a": "legge-90-2024",
+      "tipo": "influenza",
+      "etichetta": "riceve gli avvisi previsti dalla"
+    },
+    {
+      "da": "legge-90-2024",
+      "a": "reati-informatici",
+      "tipo": "influenza",
+      "etichetta": "inasprisce le pene per i"
+    },
+    {
+      "da": "direttiva-nis-2",
+      "a": "legge-90-2024",
+      "tipo": "collegato",
+      "etichetta": "si affianca alla"
+    },
+    {
+      "da": "regolamento-sull-intelligenza-artificiale",
+      "a": "intelligenza-artificiale",
+      "tipo": "crea",
+      "etichetta": "regola l'"
+    },
+    {
+      "da": "regolamento-sull-intelligenza-artificiale",
+      "a": "sistemi-di-ia-ad-alto-rischio",
+      "tipo": "crea",
+      "etichetta": "disciplina i"
+    },
+    {
+      "da": "sistemi-di-ia-ad-alto-rischio",
+      "a": "giustizia-predittiva",
+      "tipo": "esempio-di",
+      "etichetta": "possono includere la"
+    },
+    {
+      "da": "legge-132-2025",
+      "a": "regolamento-sull-intelligenza-artificiale",
+      "tipo": "evolve-in",
+      "etichetta": "completa il"
+    },
+    {
+      "da": "legge-132-2025",
+      "a": "giustizia-predittiva",
+      "tipo": "influenza",
+      "etichetta": "limita la"
+    },
+    {
+      "da": "legge-132-2025",
+      "a": "illecita-diffusione-di-contenuti-generati-con-ia",
+      "tipo": "crea",
+      "etichetta": "introduce l'"
+    },
+    {
+      "da": "illecita-diffusione-di-contenuti-generati-con-ia",
+      "a": "reati-informatici",
+      "tipo": "esempio-di",
+      "etichetta": "è tra i"
+    },
+    {
+      "da": "agenzia-per-la-cybersicurezza-nazionale",
+      "a": "legge-132-2025",
+      "tipo": "influenza",
+      "etichetta": "è indicata dalla"
+    },
+    {
+      "da": "blockchain",
+      "a": "funzione-di-hash",
+      "tipo": "parte-di",
+      "etichetta": "usa la"
+    },
+    {
+      "da": "smart-contract",
+      "a": "blockchain",
+      "tipo": "parte-di",
+      "etichetta": "può essere eseguito su una"
+    },
+    {
+      "da": "blockchain",
+      "a": "regolamento-eidas",
+      "tipo": "influenza",
+      "etichetta": "possono rilevare ai fini del"
+    },
+    {
+      "da": "intelligenza-artificiale",
+      "a": "giustizia-predittiva",
+      "tipo": "crea",
+      "etichetta": "alimenta la"
+    },
+    {
+      "da": "intelligenza-artificiale",
+      "a": "illecita-diffusione-di-contenuti-generati-con-ia",
+      "tipo": "causa",
+      "etichetta": "rende possibile l'"
+    },
+    {
+      "da": "regolamento-sull-intelligenza-artificiale",
+      "a": "regolamento-generale-protezione-dati",
+      "tipo": "contrasta",
+      "etichetta": "si affianca al"
+    },
+    {
+      "da": "garante-privacy",
+      "a": "agenzia-per-la-cybersicurezza-nazionale",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "dato-personale",
+      "a": "titolare-del-trattamento",
+      "tipo": "parte-di",
+      "etichetta": "può essere trattato da"
+    },
+    {
+      "da": "agenzia-per-la-cybersicurezza-nazionale",
+      "a": "agenzia-per-l-italia-digitale",
+      "tipo": "collegato",
+      "etichetta": "collabora con l'"
+    },
+    {
+      "da": "direttiva-nis-2",
+      "a": "regolamento-generale-protezione-dati",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "smart-contract",
+      "a": "documento-informatico",
+      "tipo": "collegato",
+      "etichetta": "può costituire un"
+    },
+    {
+      "da": "legge-132-2025",
+      "a": "agenzia-per-l-italia-digitale",
+      "tipo": "influenza",
+      "etichetta": "designa l'"
+    },
+    {
+      "da": "violazione-dei-dati-personali",
+      "a": "dato-personale",
+      "tipo": "collegato",
+      "etichetta": "può compromettere il"
+    },
+    {
+      "da": "titolare-del-trattamento",
+      "a": "diritti-dell-interessato",
+      "tipo": "collegato",
+      "etichetta": "agevola l’esercizio dei"
+    },
+    {
+      "da": "giustizia-predittiva",
+      "a": "informatica-giuridica",
+      "tipo": "collegato",
+      "etichetta": "è un campo della"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-codice-privacy",
+      "anno": 2003,
+      "data": "30 giugno 2003",
+      "titolo": "Codice in materia di protezione dei dati personali",
+      "descrizione": "Con il d.lgs. n. 196/2003 l'Italia raccoglie in un unico codice la disciplina della protezione dei dati personali e le funzioni del Garante. Il testo, in vigore dal 1° gennaio 2004, viene poi adeguato al regolamento europeo dal d.lgs. n. 101/2018.",
+      "tipo": "codificazione",
+      "pagine": [
+        23,
+        24
+      ],
+      "concetti": [
+        "codice-privacy",
+        "garante-privacy"
+      ]
+    },
+    {
+      "id": "ev-regolamento-generale-protezione-dati",
+      "anno": 2016,
+      "data": "27 aprile 2016",
+      "titolo": "Adozione del regolamento generale sulla protezione dei dati",
+      "descrizione": "Il 27 aprile 2016 è adottato il reg. (UE) 2016/679, il GDPR, in vigore dal 24 maggio 2016 e applicabile dal 25 maggio 2018. Fissa principi e diritti uniformi in tutta l'Unione. Impone al titolare di dimostrare il rispetto dei principi e disciplina la notifica delle violazioni in funzione del rischio per le persone.",
+      "tipo": "legge",
+      "pagine": [
+        23,
+        24
+      ],
+      "concetti": [
+        "regolamento-generale-protezione-dati",
+        "dato-personale"
+      ]
+    },
+    {
+      "id": "ev-adeguamento-del-codice-privacy",
+      "anno": 2018,
+      "data": "10 agosto 2018",
+      "titolo": "Adeguamento del Codice privacy al GDPR",
+      "descrizione": "Il d.lgs. n. 101/2018 adegua il Codice privacy al regolamento europeo ed è operativo dal 19 settembre 2018. Lascia al Codice i profili riservati agli Stati e conserva la disciplina dei poteri del Garante per la protezione dei dati personali, mentre i principi e i diritti sono quelli del GDPR.",
+      "tipo": "legge",
+      "pagine": [
+        23,
+        24
+      ],
+      "concetti": [
+        "codice-privacy",
+        "regolamento-generale-protezione-dati"
+      ]
+    },
+    {
+      "id": "ev-blockchain",
+      "anno": 2019,
+      "data": "11 febbraio 2019",
+      "titolo": "Blockchain e smart contract nella legge italiana",
+      "descrizione": "La l. n. 12/2019 introduce in sede di conversione l’art. 8-ter d.l. n. 135/2018. La disposizione distingue la forma scritta degli smart contract dagli effetti temporali della registrazione di un documento.",
+      "tipo": "legge",
+      "pagine": [
+        23,
+        24
+      ],
+      "concetti": [
+        "blockchain",
+        "smart-contract"
+      ]
+    },
+    {
+      "id": "ev-agenzia-per-la-cybersicurezza-nazionale",
+      "anno": 2021,
+      "data": "14 giugno 2021",
+      "titolo": "Istituzione dell'Agenzia per la cybersicurezza nazionale",
+      "descrizione": "Il d.l. n. 82/2021 istituisce l’Agenzia per la cybersicurezza nazionale. La disciplina italiana della NIS 2 la individua come autorità competente e punto di contatto unico. Al suo interno opera il CSIRT Italia.",
+      "tipo": "istituzione",
+      "pagine": [
+        23,
+        24
+      ],
+      "concetti": [
+        "agenzia-per-la-cybersicurezza-nazionale"
+      ]
+    },
+    {
+      "id": "ev-direttiva-nis-2",
+      "anno": 2022,
+      "data": "14 dicembre 2022",
+      "titolo": "Direttiva NIS 2 sulla sicurezza delle reti",
+      "descrizione": "La dir. (UE) 2022/2555 sostituisce la prima direttiva sulla sicurezza delle reti e dei sistemi informativi e amplia i settori e i soggetti obbligati. È attuata in Italia dal d.lgs. n. 138/2024, con obblighi di gestione del rischio e di notifica degli incidenti rilevanti.",
+      "tipo": "legge",
+      "pagine": [
+        23,
+        24
+      ],
+      "concetti": [
+        "direttiva-nis-2"
+      ]
+    },
+    {
+      "id": "ev-legge-90-2024",
+      "anno": 2024,
+      "data": "28 giugno 2024",
+      "titolo": "Legge sulla cybersicurezza",
+      "descrizione": "La l. n. 90/2024, applicabile dal 17 luglio 2024, rafforza le difese informatiche delle pubbliche amministrazioni e inasprisce le pene dei reati informatici: accesso abusivo fino a tre anni, da due a dieci nelle ipotesi del secondo comma dell’art. 615-ter c.p., ed estorsione con reati informatici da sei a dodici anni.",
+      "tipo": "legge",
+      "pagine": [
+        23,
+        24
+      ],
+      "concetti": [
+        "legge-90-2024",
+        "accesso-abusivo-a-un-sistema-informatico"
+      ]
+    },
+    {
+      "id": "ev-regolamento-sull-intelligenza-artificiale",
+      "anno": 2024,
+      "data": "1 agosto 2024",
+      "titolo": "Entrata in vigore dell'AI Act",
+      "descrizione": "Il reg. (UE) 2024/1689, adottato il 13 giugno 2024, entra in vigore il 1° agosto 2024 come primo quadro generale europeo sull'intelligenza artificiale. I divieti originari si applicano dal 2 febbraio 2025. Dal 2 agosto 2025 decorrono gli obblighi per i modelli per finalità generali, con un termine di adeguamento per quelli già sul mercato.",
+      "tipo": "legge",
+      "pagine": [
+        23,
+        24
+      ],
+      "concetti": [
+        "regolamento-sull-intelligenza-artificiale",
+        "intelligenza-artificiale"
+      ]
+    },
+    {
+      "id": "ev-legge-132-2025",
+      "anno": 2025,
+      "data": "23 settembre 2025",
+      "titolo": "Legge italiana sull'intelligenza artificiale",
+      "descrizione": "La l. n. 132/2025, applicabile dal 10 ottobre 2025, completa il quadro europeo con regole per professioni e giudizi, designa AgID e ACN come autorità nazionali e crea il delitto dell'art. 612-quater c.p. per la diffusione illecita di contenuti falsificati con IA.",
+      "tipo": "legge",
+      "pagine": [
+        23,
+        24
+      ],
+      "concetti": [
+        "legge-132-2025",
+        "illecita-diffusione-di-contenuti-generati-con-ia"
+      ]
+    },
+    {
+      "id": "ev-omnibus-digitale-ia",
+      "anno": 2026,
+      "data": "8 luglio 2026",
+      "titolo": "Modifica del calendario europeo per i sistemi di IA ad alto rischio",
+      "descrizione": "Il reg. (UE) 2026/1744 modifica il calendario di applicazione delle prime tre sezioni del capo III dell'AI Act. Salva l'eccezione dell'art. 6, paragrafo 5, reg. (UE) 2024/1689, per i sistemi ad alto rischio dell'allegato III la data è il 2 dicembre 2027, per quelli dell'allegato I il 2 agosto 2028. I nuovi divieti dell’art. 5 reg. (UE) 2024/1689 si applicano dal 2 dicembre 2026.",
+      "tipo": "legge",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "regolamento-sull-intelligenza-artificiale",
+        "sistemi-di-ia-ad-alto-rischio"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u08-q001",
+      "lezione": "u08-l1",
+      "livello": "base",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "regolamento-generale-protezione-dati",
+        "codice-privacy"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quando è entrato in vigore e quando si applica il GDPR e come l'Italia ha adeguato il proprio Codice privacy?",
+      "risposta": "Il reg. (UE) 2016/679 è entrato in vigore il 24 maggio 2016 ma i suoi obblighi si applicano dal 25 maggio 2018. L'Italia ha adeguato il Codice privacy, cioè il d.lgs. n. 196 del 2003, con il d.lgs. n. 101 del 2018, operativo dal 19 settembre 2018; il Codice sopravvive per i profili che il regolamento lascia alla competenza nazionale, e il controllo spetta al Garante."
+    },
+    {
+      "id": "u08-q002",
+      "lezione": "u08-l1",
+      "livello": "base",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "dato-personale",
+        "titolare-del-trattamento"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono dato personale, trattamento, titolare, responsabile e interessato secondo il GDPR?",
+      "risposta": "Il dato personale è qualunque informazione relativa a una persona fisica identificata o identificabile, anche indirettamente. Il trattamento è ogni operazione sui dati, dalla raccolta alla cancellazione. Il titolare stabilisce scopi e strumenti del trattamento, il responsabile agisce per suo conto, e l'interessato è la persona a cui i dati si riferiscono."
+    },
+    {
+      "id": "u08-q003",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "principi-del-trattamento-dei-dati"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali principi enuncia l'art. 5 reg. (UE) 2016/679 e che cosa significa principio di responsabilizzazione?",
+      "risposta": "L'art. 5 reg. (UE) 2016/679 impone che i dati siano trattati in modo lecito, corretto e trasparente, per finalità determinate, nella misura strettamente necessaria (minimizzazione), esatti, conservati non oltre il tempo utile e protetti con adeguata sicurezza. Il principio di responsabilizzazione, o accountability, impone al titolare di dimostrare di essersi attenuto a tutti questi principi. La base giuridica è scelta tra quelle dell'art. 6 reg. (UE) 2016/679."
+    },
+    {
+      "id": "u08-q004",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "diritti-dell-interessato",
+        "garante-privacy"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali diritti hanno gli interessati secondo gli artt. 15-22 reg. (UE) 2016/679 e a chi si rivolgono se non sono rispettati?",
+      "risposta": "L'interessato può accedere ai propri dati, farli rettificare o cancellare, il cosiddetto diritto all'oblio, chiederne la limitazione, portarli presso un altro titolare e opporsi al trattamento. Se i suoi diritti non sono rispettati può rivolgersi al Garante per la protezione dei dati personali, autorità indipendente italiana che controlla l'applicazione del GDPR e del Codice privacy."
+    },
+    {
+      "id": "u08-q005",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "violazione-dei-dati-personali"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa deve fare il titolare in caso di violazione dei dati personali (data breach) e quali sanzioni rischia?",
+      "risposta": "Documenta ogni violazione. Salvo che sia improbabile un rischio per i diritti e le libertà delle persone, notifica all'autorità competente senza ingiustificato ritardo e, ove possibile, entro 72 ore dalla conoscenza. Motiva l'eventuale ritardo. Di regola, in caso di rischio elevato informa anche gli interessati. Per la violazione dell'obbligo di notifica il massimo è dieci milioni di euro o, per le imprese se maggiore, il 2% del fatturato annuo mondiale dell'esercizio precedente."
+    },
+    {
+      "id": "u08-q006",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "direttiva-nis-2",
+        "agenzia-per-la-cybersicurezza-nazionale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è la direttiva NIS 2, come è stata attuata in Italia e quale autorità svolge i compiti nazionali?",
+      "risposta": "È la dir. (UE) 2022/2555, attuata in Italia dal d.lgs. n. 138 del 4 settembre 2024, operativo dal 16 ottobre 2024. Impone ai soggetti essenziali e importanti di settori come energia, trasporti, credito, salute, infrastrutture digitali e amministrazione pubblica di ridurre i rischi per le reti e di segnalare gli incidenti rilevanti. L'autorità nazionale è l'ACN, istituita dal d.l. n. 82/2021, che è anche punto di contatto unico e CSIRT Italia."
+    },
+    {
+      "id": "u08-q007",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "diritti-dell-interessato"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale potere rientra nei diritti dell'interessato previsti dagli artt. 15-22 reg. (UE) 2016/679?",
+      "opzioni": [
+        "Ottenere, a certe condizioni, la portabilità dei dati",
+        "Imporre al titolare la nomina di un nuovo responsabile del trattamento",
+        "Scegliere liberamente l'autorità garante competente per tutti i reclami",
+        "Vietare in ogni caso al titolare qualsiasi uso statistico dei dati"
+      ],
+      "corretta": 0,
+      "spiegazione": "La portabilità consente all'interessato di portare i propri dati presso un altro titolare. Gli altri poteri indicati non sono previsti dagli artt. 15-22 reg. (UE) 2016/679: l'interessato accede ai dati, li fa correggere o cancellare, ne chiede la limitazione e si oppone al trattamento."
+    },
+    {
+      "id": "u08-q008",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "violazione-dei-dati-personali"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quando la notifica di una violazione all'autorità di controllo è dovuta, entro quante ore dalla conoscenza deve provvedere il titolare, ove possibile?",
+      "opzioni": [
+        "Entro 24 ore dalla conoscenza della violazione",
+        "Entro 48 ore dalla conoscenza della violazione",
+        "Entro 72 ore dalla conoscenza della violazione",
+        "Entro 96 ore dalla conoscenza della violazione"
+      ],
+      "corretta": 2,
+      "spiegazione": "Il titolare deve procedere senza ingiustificato ritardo e, ove possibile, entro 72 ore dalla conoscenza. Se le supera, deve motivare il ritardo. La notifica non è dovuta se è improbabile un rischio per i diritti e le libertà delle persone (art. 33 reg. (UE) 2016/679)."
+    },
+    {
+      "id": "u08-q009",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "legge-90-2024"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale novità ha introdotto la l. n. 90/2024 sul piano penale in tema di reati informatici?",
+      "opzioni": [
+        "Ha abrogato l'accesso abusivo a un sistema informatico",
+        "Ha eliminato la frode informatica per le pubbliche amministrazioni",
+        "Ha trasformato l'accesso abusivo in un semplice illecito civile",
+        "Ha previsto una forma di estorsione informatica"
+      ],
+      "corretta": 3,
+      "spiegazione": "La l. n. 90/2024 ha inasprito le pene dell'accesso abusivo (fino a tre anni, da due a dieci per le ipotesi del secondo comma dell’art. 615-ter c.p.) e ha introdotto l'estorsione mediante reati informatici (art. 629, comma 3, c.p.), da sei a dodici anni. Non ha abrogato né depenalizzato i reati informatici."
+    },
+    {
+      "id": "u08-q010",
+      "lezione": "u08-l1",
+      "livello": "base",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "regolamento-generale-protezione-dati"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il GDPR si applica anche ai gestori di social network stabiliti fuori dall'Unione che offrono servizi a persone che si trovano nell'Unione.",
+      "vero": true,
+      "spiegazione": "L'art. 3 reg. (UE) 2016/679 estende l'applicazione del regolamento ai titolari stabiliti fuori dall'Unione che offrono servizi a persone che si trovano nell'Unione: il timore di un tempo che la legge europea non proteggesse l'utente di un social con sede all'estero è quindi superato."
+    },
+    {
+      "id": "u08-q011",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "codice-privacy"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il Codice privacy, cioè il d.lgs. n. 196/2003, è stato abrogato integralmente dal GDPR e non è più in vigore per nessun profilo.",
+      "vero": false,
+      "spiegazione": "Il Codice è stato adeguato al GDPR dal d.lgs. n. 101/2018 (operativo dal 19 settembre 2018) e sopravvive per i profili che il regolamento lascia alla competenza nazionale. Il regolamento prevale solo sulle disposizioni incompatibili."
+    },
+    {
+      "id": "u08-q012",
+      "lezione": "u08-l1",
+      "livello": "avanzato",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "direttiva-nis-2"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La direttiva NIS 2 impone obblighi di gestione del rischio informatico solo agli operatori privati e lascia fuori l'amministrazione pubblica.",
+      "vero": false,
+      "spiegazione": "La NIS 2 si applica ai soggetti essenziali e importanti di settori come energia, trasporti, credito, salute, infrastrutture digitali e amministrazione pubblica: le amministrazioni sono incluse tra i settori coperti."
+    },
+    {
+      "id": "u08-q013",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "principi-del-trattamento-dei-dati"
+      ],
+      "tipo": "completa",
+      "testo": "Secondo il principio di {{minimizzazione}} dell'art. 5 reg. (UE) 2016/679, i dati vanno trattati nella misura strettamente necessaria alle finalità determinate del trattamento.",
+      "spiegazione": "Il titolare deve anche dimostrare di aver rispettato i principi: è il principio di responsabilizzazione (accountability). La base giuridica del trattamento è scelta tra quelle dell'art. 6 reg. (UE) 2016/679."
+    },
+    {
+      "id": "u08-q014",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "regolamento-generale-protezione-dati",
+        "principi-del-trattamento-dei-dati",
+        "diritti-dell-interessato",
+        "violazione-dei-dati-personali"
+      ],
+      "tipo": "aperta",
+      "domanda": "Illustri il sistema del GDPR: nozioni di base, principi, basi giuridiche, diritti dell'interessato, data breach e sanzioni.",
+      "traccia": "Il **GDPR** è in vigore dal 24 maggio 2016 e applicabile dal 25 maggio 2018, anche per offerte di servizi dall’estero a persone nell’Unione. Il **dato personale** è ogni informazione su una persona fisica identificata o identificabile; il **titolare** decide scopi e strumenti del trattamento, il **responsabile** agisce per suo conto, l'**interessato** è la persona a cui i dati si riferiscono.\n\nL'art. 5 reg. (UE) 2016/679 enuncia i **principi**: liceità, correttezza e trasparenza, finalità determinate, minimizzazione, esattezza, conservazione limitata, sicurezza; il titolare deve dimostrare di averli rispettati (accountability). L'art. 6 reg. (UE) 2016/679 elenca le **basi giuridiche**: consenso, necessità contrattuale o precontrattuale, obbligo giuridico, interessi vitali, compito di interesse pubblico o esercizio di pubblici poteri e legittimo interesse previo bilanciamento.\n\nGli artt. 15-22 reg. (UE) 2016/679 riconoscono i diritti di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione.\n\nIl titolare documenta ogni **data breach**. Salvo che il rischio per le persone sia improbabile, notifica all'autorità competente (in Italia il Garante) senza ingiustificato ritardo e, ove possibile, entro 72 ore dalla conoscenza. Deve motivare il ritardo e, di regola, comunicare la violazione agli interessati in caso di rischio elevato.\n\nLe sanzioni arrivano a dieci milioni di euro per la violazione degli obblighi di notifica e a venti milioni per quella dei principi. Per le imprese si applica, se superiore, il limite rispettivamente del 2% o del 4% del fatturato mondiale annuo dell'esercizio precedente (art. 83 reg. (UE) 2016/679).",
+      "punti": [
+        {
+          "testo": "Il GDPR è in vigore dal 24 maggio 2016 e si applica dal 25 maggio 2018",
+          "chiavi": [
+            "2016",
+            "2018"
+          ]
+        },
+        {
+          "testo": "Il dato personale riguarda una persona fisica identificata o identificabile",
+          "chiavi": [
+            "identificat",
+            "persona fisica"
+          ]
+        },
+        {
+          "testo": "L'art. 5 reg. (UE) 2016/679 fissa i principi e l'art. 6 reg. (UE) 2016/679 le basi giuridiche",
+          "chiavi": [
+            "principi",
+            "basi giuridiche"
+          ]
+        },
+        {
+          "testo": "Gli artt. 15-22 reg. (UE) 2016/679 disciplinano, tra gli altri, accesso, rettifica, cancellazione e portabilità",
+          "chiavi": [
+            "accesso",
+            "portabilit"
+          ]
+        },
+        {
+          "testo": "Salvo rischio improbabile, notifica senza ingiustificato ritardo, ove possibile entro 72 ore dalla conoscenza",
+          "chiavi": [
+            "rischio",
+            "72"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08-q015",
+      "lezione": "u08-l1",
+      "livello": "avanzato",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "direttiva-nis-2",
+        "agenzia-per-la-cybersicurezza-nazionale",
+        "legge-90-2024"
+      ],
+      "tipo": "aperta",
+      "domanda": "Descriva il sistema italiano ed europeo di cybersicurezza: NIS 2, ACN e legge n. 90 del 2024, con le modifiche penali.",
+      "traccia": "La **direttiva NIS 2** (dir. (UE) 2022/2555) è attuata in Italia dal d.lgs. n. 138 del 4 settembre 2024, operativo dal 16 ottobre 2024. Impone ai soggetti essenziali e importanti, in settori come energia, trasporti, credito, salute, infrastrutture digitali e pubblica amministrazione, di valutare e ridurre i rischi e di segnalare gli incidenti rilevanti.\n\nL'autorità nazionale è l'**ACN**, istituita dal d.l. n. 82/2021, punto di contatto unico, presso cui opera il **CSIRT Italia**.\n\nLa **l. n. 90 del 28 giugno 2024**, applicabile dal 17 luglio 2024, ha rafforzato le difese delle amministrazioni interessate, obbligate a comunicare determinati incidenti all'ACN, e ha inasprito i reati informatici: l'accesso abusivo (art. 615-ter c.p.) è punito fino a tre anni, da due a dieci nei casi previsti dal secondo comma, e l'estorsione compiuta con reati informatici (art. 629, comma 3, c.p.) da sei a dodici anni.\n\nLe fonti hanno funzioni diverse. Per ricostruire gli obblighi di un ente si individua prima il settore e si verifica se rientri nell'ambito del decreto di attuazione. La qualificazione penale di un fatto richiede invece di accertare gli elementi della singola fattispecie.",
+      "punti": [
+        {
+          "testo": "La NIS 2 è attuata dal d.lgs. n. 138/2024, operativo dal 16 ottobre 2024",
+          "chiavi": [
+            "138",
+            "2024"
+          ]
+        },
+        {
+          "testo": "Impone ai soggetti essenziali e importanti gestione del rischio e segnalazione degli incidenti",
+          "chiavi": [
+            "essenziali",
+            "incidenti"
+          ]
+        },
+        {
+          "testo": "Presso l’ACN, autorità nazionale e punto di contatto unico, opera il CSIRT Italia",
+          "chiavi": [
+            "acn",
+            "csirt"
+          ]
+        },
+        {
+          "testo": "Le amministrazioni interessate comunicano all’ACN gli incidenti previsti dalla l. n. 90/2024",
+          "chiavi": [
+            "90",
+            "comunicare"
+          ]
+        },
+        {
+          "testo": "Accesso abusivo base fino a tre anni, estorsione informatica da sei a dodici",
+          "chiavi": [
+            "615-ter",
+            "629"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08-q016",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "regolamento-generale-protezione-dati",
+        "codice-privacy",
+        "direttiva-nis-2",
+        "legge-90-2024"
+      ],
+      "tipo": "ordina",
+      "consegna": "Ordina questi atti sulla protezione dei dati e sulla cybersicurezza secondo la data di adozione, dal più antico al più recente.",
+      "elementi": [
+        "Codice italiano in materia di protezione dei dati personali (2003)",
+        "Adozione del regolamento generale europeo sulla protezione dei dati (2016)",
+        "Adeguamento del Codice privacy al regolamento europeo (2018)",
+        "Legge sul rafforzamento della cybersicurezza nazionale e sui reati informatici (28 giugno 2024)",
+        "Decreto legislativo di attuazione della direttiva NIS 2 (4 settembre 2024)"
+      ],
+      "spiegazione": "Al Codice del 2003 seguono il regolamento europeo del 2016 e il decreto di adeguamento del 2018. La l. n. 90 del 28 giugno 2024 precede il d.lgs. n. 138 del 4 settembre 2024, che attua la direttiva NIS 2."
+    },
+    {
+      "id": "u08-q017",
+      "lezione": "u08-l1",
+      "livello": "medio",
+      "pagine": [
+        23,
+        23
+      ],
+      "concetti": [
+        "dato-personale",
+        "titolare-del-trattamento",
+        "principi-del-trattamento-dei-dati",
+        "diritti-dell-interessato",
+        "garante-privacy"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascuna nozione del regolamento europeo sulla protezione dei dati personali alla sua definizione.",
+      "coppie": [
+        [
+          "Dato personale",
+          "informazione su persona identificata o identificabile"
+        ],
+        [
+          "Titolare",
+          "decide scopi e strumenti del trattamento"
+        ],
+        [
+          "Responsabile",
+          "agisce per conto del titolare"
+        ],
+        [
+          "Principio di minimizzazione",
+          "dati nella misura strettamente necessaria"
+        ],
+        [
+          "Garante",
+          "autorità italiana di controllo sulla protezione dei dati"
+        ]
+      ]
+    },
+    {
+      "id": "u08-q018",
+      "lezione": "u08-l2",
+      "livello": "base",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "regolamento-sull-intelligenza-artificiale",
+        "intelligenza-artificiale"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è l'AI Act, da quando vale e con quale criterio regola l'intelligenza artificiale?",
+      "risposta": "È il reg. (UE) 2024/1689, in vigore dal 1° agosto 2024, il primo quadro generale europeo sull'intelligenza artificiale. Il criterio è proporzionare gli obblighi al rischio: alcune pratiche sono vietate dal 2 febbraio 2025, i sistemi ad alto rischio hanno obblighi rafforzati, per i modelli per finalità generali gli obblighi decorrono dal 2 agosto 2025 con una transizione per i modelli preesistenti. Per i contenuti artificiali sono previsti specifici obblighi di trasparenza ed eccezioni."
+    },
+    {
+      "id": "u08-q019",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "regolamento-sull-intelligenza-artificiale",
+        "sistemi-di-ia-ad-alto-rischio"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali pratiche vieta l'art. 5 reg. (UE) 2024/1689 e che cosa sono i sistemi ad alto rischio?",
+      "risposta": "L'art. 5 reg. (UE) 2024/1689 vieta dal 2 febbraio 2025 le tecniche che manipolano a livello subliminale, lo sfruttamento di vulnerabilità delle persone, la valutazione sociale dei cittadini e, salvo eccezioni, il riconoscimento biometrico remoto in tempo reale nei luoghi pubblici per finalità di polizia. I sistemi ad alto rischio hanno obblighi di controllo dei rischi, qualità dei dati, documentazione, trasparenza e supervisione umana; l'allegato III include quelli per assistere l'autorità giudiziaria."
+    },
+    {
+      "id": "u08-q020",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "regolamento-sull-intelligenza-artificiale",
+        "sistemi-di-ia-ad-alto-rischio"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa ha modificato il reg. (UE) 2026/1744 dell'8 luglio 2026 nell'AI Act?",
+      "risposta": "Ha rinviato le prime tre sezioni del capo III, salvo l’art. 6, paragrafo 5, reg. (UE) 2024/1689. Per l’alto rischio dell’allegato III il termine è il 2 dicembre 2027, per i prodotti e i componenti di sicurezza ricadenti nell’art. 6, paragrafo 1, reg. (UE) 2024/1689, il 2 agosto 2028. Dal 2 dicembre 2026 valgono divieti specifici per i contenuti intimi non consensuali e il materiale di abuso sessuale su minori, con condizioni diverse per l’offerta del sistema e il suo uso mirato."
+    },
+    {
+      "id": "u08-q021",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "legge-132-2025",
+        "giustizia-predittiva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa prevede la l. n. 132/2025 per le professioni intellettuali e per i giudizi, e quali autorità indica?",
+      "risposta": "Per le professioni intellettuali l'IA è ammessa solo come ausilio e il professionista deve informare il cliente dei sistemi usati (art. 13 l. n. 132/2025). Nei giudizi decide sempre il magistrato come si interpreta e si applica la norma, come si valutano fatti e prove e quali provvedimenti adottare (art. 15 l. n. 132/2025), per cui la giustizia predittiva è un supporto e non un sostituto. L'art. 20 l. n. 132/2025 indica l'AgID e l'ACN come autorità nazionali."
+    },
+    {
+      "id": "u08-q022",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "illecita-diffusione-di-contenuti-generati-con-ia"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa punisce l'art. 612-quater c.p. e quale aggravante ha introdotto la l. n. 132/2025?",
+      "risposta": "Per l’art. 612-quater c.p. occorre la diffusione senza consenso di immagini, video o voci falsificati o alterati con sistemi di IA. Il contenuto deve essere idoneo a ingannare sulla propria autenticità e la diffusione deve provocare un danno ingiusto. La pena è la reclusione da uno a cinque anni. La procedibilità è di regola a querela. Si procede d’ufficio se il fatto è connesso a un delitto procedibile d’ufficio o se la vittima è incapace per età o infermità oppure è una pubblica autorità colpita a causa delle sue funzioni. L’aggravante comune dell’art. 61 c.p., numero 11-undecies, richiede che l’IA costituisca un mezzo insidioso, ostacoli la difesa pubblica o privata oppure aggravi le conseguenze del reato."
+    },
+    {
+      "id": "u08-q023",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "blockchain",
+        "smart-contract"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono blockchain e smart contract e come li considera l'art. 8-ter d.l. n. 135/2018?",
+      "risposta": "La blockchain è un registro distribuito che organizza i dati in blocchi concatenati. L’art. 8-ter d.l. n. 135/2018, introdotto dalla legge di conversione n. 12/2019, definisce lo smart contract come un programma che opera su registri distribuiti e vincola automaticamente le parti secondo gli effetti da loro stabiliti. La legge distingue due effetti. Per lo smart contract la forma scritta richiede l’identificazione informatica delle parti con un procedimento conforme ai requisiti fissati dall’AgID. Per la memorizzazione di documenti su un registro distribuito gli effetti della validazione temporale elettronica dipendono dal rispetto degli standard tecnici previsti dalla norma. La semplice scelta di una blockchain non basta."
+    },
+    {
+      "id": "u08-q024",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "regolamento-sull-intelligenza-artificiale"
+      ],
+      "tipo": "multipla",
+      "domanda": "Da quale data si applicano i divieti originari dell’art. 5 reg. (UE) 2024/1689 sull’intelligenza artificiale?",
+      "opzioni": [
+        "Dal 1° agosto 2024, con l'entrata in vigore del regolamento",
+        "Dal 2 agosto 2025, come i modelli di uso generale",
+        "Dal 2 febbraio 2025, secondo il calendario dell'AI Act",
+        "Dal 2 dicembre 2027, dopo il rinvio dell'omnibus digitale"
+      ],
+      "corretta": 2,
+      "spiegazione": "I divieti originari si applicano dal 2 febbraio 2025. Il 1° agosto 2024 è l'entrata in vigore del regolamento, il 2 agosto 2025 riguarda i modelli per finalità generali e il 2 dicembre 2027 è il nuovo termine per l'allegato III."
+    },
+    {
+      "id": "u08-q025",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "giustizia-predittiva",
+        "legge-132-2025"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che ruolo ha l'IA nei giudizi secondo l'art. 15 l. n. 132/2025?",
+      "opzioni": [
+        "Può decidere da sola le cause su controversie seriali",
+        "Assiste il magistrato, che conserva la decisione",
+        "Sostituisce il giudice per l'interpretazione delle norme",
+        "Valuta i fatti e le prove al posto del giudice"
+      ],
+      "corretta": 1,
+      "spiegazione": "L'art. 15 l. n. 132/2025 riserva sempre al magistrato la decisione sull'interpretazione e l'applicazione della norma, sulla valutazione di fatti e prove e sui provvedimenti da adottare: la giustizia predittiva è un supporto, non un sostituto."
+    },
+    {
+      "id": "u08-q026",
+      "lezione": "u08-l2",
+      "livello": "base",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "regolamento-sull-intelligenza-artificiale"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il reg. (UE) 2026/1744 fissa al 2 dicembre 2027 una nuova scadenza per i sistemi ad alto rischio dell’allegato III.",
+      "vero": true,
+      "spiegazione": "Il rinvio riguarda le prime tre sezioni del capo III, escluso l’art. 6, paragrafo 5, reg. (UE) 2024/1689. Per prodotti e componenti di sicurezza ad alto rischio ai sensi dell’art. 6, paragrafo 1, reg. (UE) 2024/1689, la data è il 2 agosto 2028."
+    },
+    {
+      "id": "u08-q027",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "blockchain"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "L’inserimento di un documento in una qualunque blockchain produce da solo gli effetti giuridici della validazione temporale elettronica.",
+      "vero": false,
+      "spiegazione": "L’art. 8-ter d.l. n. 135/2018 collega gli effetti della memorizzazione al rispetto di specifici standard tecnici. La sola descrizione di una tecnologia come registro distribuito non basta per stabilire se soddisfi queste condizioni."
+    },
+    {
+      "id": "u08-q028",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "smart-contract"
+      ],
+      "tipo": "completa",
+      "testo": "Gli {{smart contract}} sono programmi che danno esecuzione automatica agli accordi, di cui parla l'art. 8-ter d.l. n. 135/2018 insieme alle tecnologie a registro distribuito.",
+      "spiegazione": "L’art. 8-ter d.l. n. 135/2018 collega la forma scritta all’identificazione informatica delle parti con il procedimento prescritto. Per la validazione temporale dei documenti si applicano invece gli standard tecnici relativi al registro distribuito."
+    },
+    {
+      "id": "u08-q029",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "regolamento-sull-intelligenza-artificiale",
+        "sistemi-di-ia-ad-alto-rischio",
+        "intelligenza-artificiale"
+      ],
+      "tipo": "aperta",
+      "domanda": "Illustri l'AI Act e le correzioni del 2026: criterio, pratiche vietate, alto rischio e nuove scadenze.",
+      "traccia": "L'**AI Act** (reg. (UE) 2024/1689), in vigore dal 1° agosto 2024, è il primo quadro generale europeo sull'intelligenza artificiale e proporziona gli obblighi al **rischio**. Dal 2 febbraio 2025 sono vietate, alle condizioni indicate nell’art. 5 reg. (UE) 2024/1689, le tecniche subliminali di manipolazione, lo sfruttamento di vulnerabilità, la valutazione sociale e, salvo eccezioni, il riconoscimento biometrico remoto in tempo reale nei luoghi pubblici.\n\nI sistemi **ad alto rischio**, tra cui quelli destinati ad assistere l'autorità giudiziaria (allegato III), hanno obblighi di controllo dei rischi, qualità dei dati, documentazione, trasparenza e supervisione umana. Per i modelli di IA per finalità generali gli obblighi decorrono dal 2 agosto 2025. I fornitori dei modelli già immessi sul mercato prima di quella data devono adeguarsi entro il 2 agosto 2027. Per i deepfake sono previsti obblighi di trasparenza con eccezioni (art. 50 reg. (UE) 2024/1689).\n\nIl reg. (UE) 2026/1744 dell'8 luglio 2026 ha rinviato le prime tre sezioni del capo III, salvo l’art. 6, paragrafo 5, reg. (UE) 2024/1689, al 2 dicembre 2027 per l’allegato III e al 2 agosto 2028 per l’allegato I. Dal 2 dicembre 2026 si applicano anche i divieti specifici dell’art. 5 reg. (UE) 2024/1689 sui falsi intimi non consensuali e sul materiale di abuso sessuale su minori.\n\nIn ambito giudiziario conta la destinazione del sistema. Assistere il giudice nell'applicazione del diritto a un caso concreto rientra tra gli usi dell'allegato III. Rendere anonima una sentenza per la pubblicazione, se è un compito puramente accessorio, è un'attività diversa.",
+      "punti": [
+        {
+          "testo": "L'AI Act è in vigore dal 1° agosto 2024 e proporziona gli obblighi al rischio",
+          "chiavi": [
+            "2024",
+            "rischio"
+          ]
+        },
+        {
+          "testo": "Dal 2 febbraio 2025 sono vietate manipolazione subliminale e valutazione sociale",
+          "chiavi": [
+            "2 febbraio 2025",
+            "vietat"
+          ]
+        },
+        {
+          "testo": "I sistemi ad alto rischio hanno obblighi di rischio, dati, documentazione e supervisione umana",
+          "chiavi": [
+            "alto rischio",
+            "supervisione"
+          ]
+        },
+        {
+          "testo": "I modelli per finalità generali hanno obblighi dal 2 agosto 2025",
+          "chiavi": [
+            "2 agosto 2025",
+            "general"
+          ]
+        },
+        {
+          "testo": "Il reg. (UE) 2026/1744 rinvia l'allegato III al 2 dicembre 2027",
+          "chiavi": [
+            "2026/1744",
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08-q030",
+      "lezione": "u08-l2",
+      "livello": "avanzato",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "legge-132-2025",
+        "illecita-diffusione-di-contenuti-generati-con-ia",
+        "giustizia-predittiva"
+      ],
+      "tipo": "aperta",
+      "domanda": "Esponga la l. n. 132 del 2025 sull'intelligenza artificiale: professioni, giudizi, autorità nazionali e il nuovo reato di deepfake.",
+      "traccia": "La **l. n. 132 del 23 settembre 2025**, applicabile dal 10 ottobre 2025, completa il quadro europeo. Nelle professioni intellettuali l'IA è ammessa solo come ausilio, perché il lavoro del professionista resta prevalente, ed egli deve informare il cliente dei sistemi che adopera (art. 13 l. n. 132/2025). Nei giudizi decide sempre il magistrato come si interpreta e si applica la norma, come si valutano fatti e prove e quali provvedimenti adottare (art. 15 l. n. 132/2025): la **giustizia predittiva** è un supporto e non un sostituto. L'art. 20 l. n. 132/2025 indica l'AgID e l'ACN come autorità nazionali per l'IA.\n\nPer l’art. 612-quater c.p. occorre la diffusione senza consenso di immagini, video o voci falsificati o alterati con sistemi di IA. Il contenuto deve essere idoneo a ingannare sulla propria autenticità e la diffusione deve provocare un danno ingiusto. La pena è la reclusione da uno a cinque anni. La procedibilità è di regola a querela. Si procede d’ufficio se il fatto è connesso a un delitto procedibile d’ufficio o se la vittima è incapace per età o infermità oppure è una pubblica autorità colpita a causa delle sue funzioni. L’aggravante comune dell’art. 61 c.p., numero 11-undecies, richiede che l’IA costituisca un mezzo insidioso, ostacoli la difesa pubblica o privata oppure aggravi le conseguenze del reato.\n\nPer esempio, un programma può aiutare a individuare precedenti pertinenti. Spetta al magistrato valutare la corrispondenza tra le due vicende e motivare la soluzione adottata alla luce delle prove.",
+      "punti": [
+        {
+          "testo": "La l. n. 132/2025 è applicabile dal 10 ottobre 2025",
+          "chiavi": [
+            "132",
+            "2025"
+          ]
+        },
+        {
+          "testo": "Nelle professioni l'IA è ammessa solo come ausilio con obbligo di informare il cliente",
+          "chiavi": [
+            "ausilio",
+            "cliente"
+          ]
+        },
+        {
+          "testo": "Nei giudizi decide il magistrato e la giustizia predittiva è solo supporto",
+          "chiavi": [
+            "magistrato",
+            "supporto"
+          ]
+        },
+        {
+          "testo": "L'art. 20 l. n. 132/2025 indica AgID e ACN come autorità nazionali",
+          "chiavi": [
+            "agid",
+            "acn"
+          ]
+        },
+        {
+          "testo": "Per l’art. 612-quater c.p. occorre danno ingiusto e di regola querela",
+          "chiavi": [
+            "612-quater",
+            "querela"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08-q031",
+      "lezione": "u08-l2",
+      "livello": "medio",
+      "pagine": [
+        24,
+        24
+      ],
+      "concetti": [
+        "regolamento-sull-intelligenza-artificiale",
+        "blockchain",
+        "smart-contract",
+        "illecita-diffusione-di-contenuti-generati-con-ia"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun atto o istituto dell'IA e delle nuove tecnologie alla sua caratteristica.",
+      "coppie": [
+        [
+          "Reg. (UE) 2024/1689",
+          "AI Act, in vigore dal 1° agosto 2024"
+        ],
+        [
+          "Reg. (UE) 2026/1744",
+          "rinvia l'allegato III al 2 dicembre 2027"
+        ],
+        [
+          "Art. 612-quater c.p.",
+          "diffusione illecita di contenuti falsificati con IA"
+        ],
+        [
+          "Blockchain",
+          "registro distribuito con blocchi collegati da hash"
+        ],
+        [
+          "Smart contract",
+          "programma che esegue automaticamente gli accordi"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Protezione dei dati, cybersicurezza e IA",
+    "figli": [
+      {
+        "testo": "Protezione dei dati",
+        "figli": [
+          {
+            "testo": "GDPR",
+            "nota": "reg. (UE) 2016/679",
+            "concetto": "regolamento-generale-protezione-dati",
+            "figli": [
+              {
+                "testo": "Dato personale",
+                "nota": "persona identificata o identificabile",
+                "concetto": "dato-personale"
+              },
+              {
+                "testo": "Titolare e responsabile",
+                "nota": "accountability",
+                "concetto": "titolare-del-trattamento",
+                "figli": [
+                  {
+                    "testo": "Decisioni",
+                    "nota": "Il titolare stabilisce finalità e mezzi"
+                  },
+                  {
+                    "testo": "Incarico",
+                    "nota": "Il responsabile opera per conto del titolare"
+                  }
+                ]
+              },
+              {
+                "testo": "Principi del trattamento",
+                "nota": "art. 5",
+                "concetto": "principi-del-trattamento-dei-dati",
+                "figli": [
+                  {
+                    "testo": "Basi giuridiche",
+                    "nota": "Sei basi possibili, tra cui consenso e necessità contrattuale"
+                  },
+                  {
+                    "testo": "Minimizzazione",
+                    "nota": "Limitare i dati a quanto necessario per lo scopo"
+                  },
+                  {
+                    "testo": "Responsabilizzazione",
+                    "nota": "Il titolare deve dimostrare il rispetto dei principi"
+                  }
+                ]
+              },
+              {
+                "testo": "Diritti dell'interessato",
+                "nota": "artt. 15-22",
+                "concetto": "diritti-dell-interessato",
+                "figli": [
+                  {
+                    "testo": "Accesso e rettifica",
+                    "nota": "Conoscere e correggere i dati trattati"
+                  },
+                  {
+                    "testo": "Cancellazione",
+                    "nota": "Si esercita alle condizioni previste dal regolamento"
+                  },
+                  {
+                    "testo": "Portabilità",
+                    "nota": "Ricevere e trasferire dati nei casi previsti"
+                  }
+                ]
+              },
+              {
+                "testo": "Violazione dei dati",
+                "nota": "Documentazione sempre, notifica in funzione del rischio",
+                "concetto": "violazione-dei-dati-personali",
+                "figli": [
+                  {
+                    "testo": "Rischio improbabile",
+                    "nota": "Resta la documentazione interna della violazione"
+                  },
+                  {
+                    "testo": "Notifica dovuta",
+                    "nota": "Senza ingiustificato ritardo, ove possibile entro 72 ore dalla conoscenza"
+                  },
+                  {
+                    "testo": "Rischio elevato",
+                    "nota": "Di regola si informano anche gli interessati"
+                  }
+                ]
+              },
+              {
+                "testo": "Sanzioni",
+                "nota": "Massimali distinti in base alla disposizione violata",
+                "figli": [
+                  {
+                    "testo": "Obbligo di notifica",
+                    "nota": "Fino a 10 milioni o, per imprese se maggiore, 2% del fatturato mondiale annuo precedente"
+                  },
+                  {
+                    "testo": "Principi del trattamento",
+                    "nota": "Fino a 20 milioni o, per imprese se maggiore, 4% del fatturato mondiale annuo precedente"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "testo": "Codice privacy",
+            "nota": "d.lgs. n. 196/2003",
+            "concetto": "codice-privacy"
+          },
+          {
+            "testo": "Garante",
+            "nota": "autorità indipendente",
+            "concetto": "garante-privacy"
+          }
+        ]
+      },
+      {
+        "testo": "Cybersicurezza",
+        "figli": [
+          {
+            "testo": "Direttiva NIS 2",
+            "nota": "d.lgs. n. 138/2024",
+            "concetto": "direttiva-nis-2",
+            "figli": [
+              {
+                "testo": "Soggetti essenziali e importanti",
+                "nota": "obblighi di gestione del rischio"
+              },
+              {
+                "testo": "Attuazione italiana",
+                "nota": "D.lgs. n. 138/2024, in vigore dal 16 ottobre 2024"
+              },
+              {
+                "testo": "Gestione del rischio",
+                "nota": "Protezione delle reti e dei sistemi informatici",
+                "concetto": "sistema-informatico"
+              }
+            ]
+          },
+          {
+            "testo": "Agenzia per la cybersicurezza",
+            "nota": "punto di contatto e CSIRT Italia",
+            "concetto": "agenzia-per-la-cybersicurezza-nazionale"
+          },
+          {
+            "testo": "Legge n. 90/2024",
+            "nota": "incidenti delle PA all'ACN",
+            "concetto": "legge-90-2024",
+            "figli": [
+              {
+                "testo": "Accesso abusivo",
+                "nota": "art. 615-ter c.p.",
+                "concetto": "accesso-abusivo-a-un-sistema-informatico"
+              },
+              {
+                "testo": "Estorsione informatica",
+                "nota": "art. 629 c.p."
+              },
+              {
+                "testo": "Reati informatici",
+                "concetto": "reati-informatici"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Intelligenza artificiale",
+        "concetto": "intelligenza-artificiale",
+        "figli": [
+          {
+            "testo": "AI Act",
+            "nota": "reg. (UE) 2024/1689",
+            "concetto": "regolamento-sull-intelligenza-artificiale",
+            "figli": [
+              {
+                "testo": "Pratiche vietate",
+                "nota": "dal 2 febbraio 2025"
+              },
+              {
+                "testo": "Sistemi ad alto rischio",
+                "nota": "allegato III",
+                "concetto": "sistemi-di-ia-ad-alto-rischio"
+              },
+              {
+                "testo": "Omnibus digitale",
+                "nota": "rinvio al 2 dicembre 2027"
+              }
+            ]
+          },
+          {
+            "testo": "Legge n. 132/2025",
+            "nota": "professioni e giudizi",
+            "concetto": "legge-132-2025",
+            "figli": [
+              {
+                "testo": "Giustizia predittiva",
+                "nota": "supporto al giudice",
+                "concetto": "giustizia-predittiva"
+              },
+              {
+                "testo": "Deepfake",
+                "nota": "art. 612-quater c.p.",
+                "concetto": "illecita-diffusione-di-contenuti-generati-con-ia"
+              },
+              {
+                "testo": "Professioni",
+                "nota": "L’apporto del professionista deve restare prevalente"
+              },
+              {
+                "testo": "Assistenza al giudice",
+                "nota": "La ricerca di precedenti è una funzione documentale",
+                "concetto": "informatica-giuridica-documentale"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Blockchain e registri distribuiti",
+        "nota": "Nella blockchain i blocchi sono collegati mediante impronte",
+        "concetto": "blockchain",
+        "figli": [
+          {
+            "testo": "Funzione di hash",
+            "concetto": "funzione-di-hash"
+          },
+          {
+            "testo": "Smart contract",
+            "nota": "esecuzione automatica",
+            "concetto": "smart-contract"
+          },
+          {
+            "testo": "Validazione temporale",
+            "nota": "art. 8-ter d.l. n. 135/2018"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,499 @@
+{
+  "voci": [
+    {
+      "id": "settore-produttivo",
+      "oltre": "Parlare di settore significa scegliere un criterio per raggruppare le imprese, e il criterio cambia con lo scopo dell'analisi. In economia industriale conta soprattutto l'**interdipendenza strategica**: imprese che vendono beni sostituibili e si influenzano a vicenda. Nelle statistiche ufficiali conta invece l'**attività svolta**: in Italia l'Istat adotta la classificazione **Ateco**, che articola le attività economiche in sezioni, divisioni, gruppi, classi, categorie e sottocategorie.\n\nLa versione oggi in vigore è l'**Ateco 2025**, applicabile dal 1° gennaio 2025 e derivata direttamente dalla classificazione europea **NACE Rev. 2.1**: per questo i dati italiani si possono confrontare con quelli degli altri Paesi dell'Unione. Il codice è usato anche per scopi amministrativi, per esempio fiscali.\n\nI confini di un settore non coincidono sempre con quelli di un mercato: un settore statistico può contenere più mercati distinti, e un mercato può comprendere imprese classificate in settori diversi. Per le analisi di concorrenza conta il mercato rilevante, non il codice Ateco.",
+      "daSapere": [
+        "Ateco 2025: in vigore dal 1° gennaio 2025",
+        "Deriva dalla NACE Rev. 2.1 europea",
+        "Usata per statistiche e per fini amministrativi (fiscali)",
+        "Settore statistico ≠ mercato rilevante"
+      ],
+      "fonti": [
+        {
+          "titolo": "Istat, Ateco 2025 – Linee guida tecnico-metodologiche",
+          "url": "https://www.istat.it/produzione-editoriale/classificazione-delle-attivita-economiche-ateco-2025-linee-guida/"
+        }
+      ]
+    },
+    {
+      "id": "costo-contabile",
+      "oltre": "Il costo contabile è il **costo storico**: la somma effettivamente pagata per acquistare un bene, un servizio o un fattore produttivo. La contabilità generale registra questo sacrificio monetario, mentre la contabilità analitica misura il costo di produzione sulla base dei fattori realmente consumati.\n\nIl limite di questa misura è che non vede tutto ciò che l'impresa non paga con denaro. L'imprenditore che lavora nella propria azienda e usa un capannone di sua proprietà sostiene **costi impliciti**: non compaiono in contabilità, ma sono comunque costi, perché lavoro e capitale potrebbero essere impiegati altrove. Per questo il costo contabile può differire dal costo-opportunità, che dipende dagli usi alternativi delle risorse.\n\nLa distinzione ha una conseguenza pratica: un'impresa può chiudere l'esercizio in utile contabile e, tenuto conto dei costi impliciti, produrre un profitto economico nullo o negativo. Gli economisti ragionano in termini di costi economici perché sono quelli che guidano le scelte.",
+      "daSapere": [
+        "Costo contabile = costo storico, effettivamente pagato",
+        "Costi impliciti: non registrati ma reali",
+        "Utile contabile ≥ profitto economico (di norma maggiore)"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Teoria del costo-opportunità (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/teoria-del-costo-opportunita_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Costi (Enciclopedia delle scienze sociali)",
+          "url": "https://www.treccani.it/enciclopedia/costi_(Enciclopedia-delle-scienze-sociali)/"
+        },
+        {
+          "titolo": "Treccani, Costo aziendale (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/costo-aziendale_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ]
+    },
+    {
+      "id": "costo-opportunita",
+      "oltre": "Il costo-opportunità è il valore della **migliore alternativa** disponibile nel momento in cui si sceglie: misura quanto si rinuncia, rispetto a ciò che non si è scelto. Non è un prezzo pagato, ma un costo di rinuncia, e vale per la produzione, per il consumo e per l'uso del tempo.\n\nNella produzione il costo di un bene equivale al valore dei beni alternativi che si sarebbero potuti ottenere impiegando le stesse risorse; un fattore produttivo vale quanto il suo impiego alternativo meglio remunerato. Se un'impresa finanzia un investimento con fondi propri anziché con un prestito, il costo-opportunità coincide comunque con il tasso di interesse, perché rinuncia a impiegare quei fondi in titoli che lo rendono.\n\nAnche il lavoro si legge così: il salario può essere visto come il costo-opportunità del tempo libero, cioè del reddito a cui il lavoratore rinuncia non lavorando. Lo stesso principio spiega la frontiera delle possibilità produttive, dove produrre di più di un bene costa quote crescenti dell'altro.",
+      "daSapere": [
+        "Valore della miglior alternativa rinunciata",
+        "Non è una spesa ma una rinuncia",
+        "Salario = costo-opportunità del tempo libero",
+        "Fondi propri: costo-opportunità = tasso di interesse"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Costo-opportunità, teoria del",
+          "url": "https://www.treccani.it/enciclopedia/teoria-del-costo-opportunita_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Opportunità (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/opportunita_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "costo-opportunita",
+          "a": "frontiera-delle-possibilita-produttive",
+          "tipo": "causa",
+          "etichetta": "spiega la forma della"
+        }
+      ]
+    },
+    {
+      "id": "extraprofitto",
+      "oltre": "Per capire l'extraprofitto occorre partire dal **profitto normale**, che è il costo-opportunità totale, esplicito e implicito, di impiegare risorse in un'attività: ciò che il proprietario guadagnerebbe con l'investimento alternativo più redditizio. È un concetto nozionale, che non figura nei bilanci. Il **profitto economico** è la differenza positiva tra ricavi e costo-opportunità di tutti gli input, profitto normale compreso; se la differenza è negativa si ha una perdita economica.\n\nL'extraprofitto, o sovraprofitto, indica questo eccesso sul rendimento normale. Poiché tiene già conto dei costi impliciti, un profitto economico positivo implica anche un profitto contabile positivo, mentre non vale il contrario.\n\nIl ruolo nel mercato è decisivo. Un extraprofitto attira nuove imprese e fa scendere il prezzo; in concorrenza perfetta, nel lungo periodo, resta solo il profitto normale e nessuna impresa ha convenienza a entrare o a uscire. Gli extraprofitti duraturi segnalano quindi barriere all'entrata o potere di mercato.",
+      "daSapere": [
+        "Profitto normale = costo-opportunità totale",
+        "Profitto economico = ricavi − costo-opportunità di tutti gli input",
+        "Concorrenza perfetta, lungo periodo: extraprofitto nullo",
+        "Extraprofitto duraturo: segnale di barriere all'entrata"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Profitto (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/profitto_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "barriere-all-entrata",
+          "a": "extraprofitto",
+          "tipo": "causa",
+          "etichetta": "permettono di mantenere l'"
+        }
+      ]
+    },
+    {
+      "id": "impresa-manageriale",
+      "oltre": "La nozione nasce dall'osservazione di Berle e Means (1932, *The Modern Corporation and Private Property*): nella grande società con azionisti numerosi e dispersi, la **proprietà** si separa dal **controllo**, che passa a dirigenti stipendiati. Ne deriva un possibile conflitto di interessi tra azionisti e management, da cui prende avvio anche il tema della *corporate governance*.\n\nSu questa base si sono sviluppate le **teorie manageriali dell'impresa**. Baumol sostiene che l'obiettivo principale può essere la massimizzazione delle **vendite** anziché del profitto; Marris, riprendendo il tema, che i dirigenti perseguano la **crescita** dell'impresa. Cyert e March (1963) vedono l'impresa come un insieme di gruppi con interessi diversi, che decidono attraverso processi collettivi di apprendimento.\n\nIl profitto resta comunque un vincolo: i dirigenti rispondono agli azionisti, che possono sostituirli o vendere le azioni. La teoria manageriale non nega la ricerca del profitto, ma mostra che nelle grandi imprese gli obiettivi di chi decide possono discostarsi da quelli di chi possiede.",
+      "daSapere": [
+        "Berle e Means (1932): separazione tra proprietà e controllo",
+        "Baumol: massimizzazione delle vendite",
+        "Marris: obiettivo della crescita",
+        "Cyert e March (1963): impresa come coalizione di gruppi"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Impresa, teorie della (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/teorie-della-impresa_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Dirigenti (Enciclopedia delle scienze sociali)",
+          "url": "https://www.treccani.it/enciclopedia/dirigenti_(Enciclopedia-delle-scienze-sociali)/"
+        }
+      ]
+    },
+    {
+      "id": "breve-e-lungo-periodo",
+      "oltre": "La distinzione fu introdotta da **Alfred Marshall** nello studio della formazione dei prezzi di mercato. Il criterio non è il calendario ma la capacità dell'offerta di adattarsi alle variazioni di prezzo: la durata del «breve» e del «lungo» periodo dipende dal settore, perché in alcuni mercati ampliare un impianto richiede mesi e in altri anni.\n\nNel **periodo breve** alcuni fattori, come la capacità degli impianti, sono fissi; l'impresa adatta la produzione scegliendo la combinazione più conveniente dei soli fattori variabili. Nel **periodo lungo** tutti i fattori sono flessibili, anche la dimensione degli impianti, e le imprese possono ridurre i costi fino al livello più basso consentito dalla tecnologia. Nel lungo periodo i profitti delle imprese marginali tendono a livellarsi e il prezzo si adegua al costo di produzione.\n\nLa distinzione serve a ordinare l'analisi: nel breve periodo contano soprattutto la domanda e i costi variabili, nel lungo anche la scelta della scala e l'entrata di nuove imprese.",
+      "daSapere": [
+        "Introdotta da Alfred Marshall",
+        "Criterio: se l'offerta può adattarsi, non il tempo",
+        "Breve: impianti fissi. Lungo: tutti i fattori variabili",
+        "Lungo periodo: prezzo tende al costo di produzione"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Periodo (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/periodo_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ]
+    },
+    {
+      "id": "funzione-di-produzione",
+      "oltre": "La funzione di produzione indica la **quantità massima** di output ottenibile con un dato livello di input; nella forma più comune si scrive Y = F(K, L), con capitale e lavoro. Descrive le possibilità tecnologiche e si usa insieme a una teoria dell'impresa, di solito la massimizzazione del profitto.\n\nLe forme più note sono tre. La **Cobb-Douglas** (Q = A·L^a·K^b, proposta da Cobb e Douglas nel 1928) ha elasticità di sostituzione pari a 1 e rendimenti di scala che dipendono dalla somma degli esponenti: costanti se a + b = 1, decrescenti se minore, crescenti se maggiore. La funzione **CES** a elasticità di sostituzione costante le generalizza. La funzione di **Leontief** a proporzioni fisse è il caso opposto, in cui i fattori non si sostituiscono.\n\nUn limite dichiarato: è una rappresentazione statica della tecnologia, che tratta l'innovazione come esterna al modello. Per questo le forme semplici servono a ragionare, non a descrivere ogni processo produttivo.",
+      "daSapere": [
+        "Y = F(K, L): output massimo per dati input",
+        "Cobb-Douglas (1928): Q = A·L^a·K^b",
+        "Rendimenti di scala dalla somma a + b",
+        "Leontief: coefficienti fissi, nessuna sostituzione"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Produzione, funzione di (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/funzione-di-produzione_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Cobb-Douglas, funzione di",
+          "url": "https://www.treccani.it/enciclopedia/funzione-di-cobb-douglas_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ]
+    },
+    {
+      "id": "legge-della-produttivita-marginale-decrescente",
+      "oltre": "La legge dei rendimenti decrescenti afferma che, aumentando un fattore variabile e tenendo invariati gli altri, l'incremento di produzione comincia a diminuire «almeno da un certo punto in poi». Va distinta dai **rendimenti di scala**, che riguardano l'aumento di *tutti* i fattori nella stessa proporzione: qui un fattore è fisso, ed è proprio questo a generare la decrescenza.\n\nL'origine è nell'economia classica: **Ricardo** la legò alla teoria della rendita; i marginalisti ne estesero poi il principio a tutti i fattori. Con **Marshall** e i neoclassici entra nella teoria dell'impresa e nelle curve di offerta di breve periodo. Nel marginalismo è una delle condizioni, insieme alla concorrenza perfetta e alla massimizzazione del profitto, della teoria della produttività marginale nella remunerazione dei fattori.\n\nLa sua conseguenza sui costi è diretta: se ogni unità aggiuntiva di lavoro produce meno, produrre un'unità in più costa sempre di più e il costo marginale cresce.",
+      "daSapere": [
+        "Un fattore variabile, gli altri fissi",
+        "Decrescenza «da un certo punto in poi», non sempre",
+        "Ricardo: legata alla teoria della rendita",
+        "Non si confonde con i rendimenti di scala"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Rendimento (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/rendimento_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Marginalismo",
+          "url": "https://www.treccani.it/enciclopedia/marginalismo_(Il-Contributo-italiano-alla-storia-del-Pensiero:-Economia)/"
+        }
+      ]
+    },
+    {
+      "id": "produttivita-marginale",
+      "oltre": "Il prodotto marginale di un fattore è l'aumento di produzione dovuto a un maggior impiego di quel fattore, **mantenendo invariate** le quantità di tutti gli altri. Per variazioni molto piccole equivale alla derivata della funzione di produzione rispetto al fattore.\n\nIl concetto è centrale in due direzioni. Dal lato della produzione dà la **pendenza** della funzione di produzione e, con la legge dei rendimenti decrescenti, spiega perché a un certo punto cominci a diminuire. Dal lato della distribuzione è la base della **teoria della produttività marginale**: in concorrenza perfetta, un fattore è remunerato in misura legata a quanto aggiunge alla produzione, e l'impresa lo impiega finché ciò che aggiunge giustifica ciò che costa.\n\nÈ anche il tassello che unisce produzione e costi: l'impresa sceglie la combinazione dei fattori confrontando il prodotto marginale di ciascuno con il suo prezzo, e a un'alta produttività marginale corrisponde un basso costo marginale della produzione.",
+      "daSapere": [
+        "Aumento di output per una unità in più di un fattore",
+        "Gli altri fattori restano invariati",
+        "Pendenza della funzione di produzione",
+        "Base della teoria della produttività marginale"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Rendimento (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/rendimento_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Minimizzazione dei costi",
+          "url": "https://www.treccani.it/enciclopedia/minimizzazione-dei-costi_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Marginalismo",
+          "url": "https://www.treccani.it/enciclopedia/marginalismo_(Il-Contributo-italiano-alla-storia-del-Pensiero:-Economia)/"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "produttivita-marginale",
+          "a": "marginalismo",
+          "tipo": "collegato",
+          "etichetta": "è il fondamento tecnico del"
+        }
+      ]
+    },
+    {
+      "id": "isoquanto",
+      "oltre": "L'isoquanto è il luogo delle combinazioni di fattori che producono la **stessa quantità di prodotto**. Nel piano a due fattori, per esempio lavoro e capitale, ogni livello di output ha il proprio isoquanto, e quelli più lontani dall'origine indicano produzioni maggiori.\n\nLa pendenza in valore assoluto è il **saggio marginale di sostituzione tecnica**, cioè il rapporto tra i prodotti marginali dei due fattori. La forma dice quanto i fattori sono sostituibili. Con fattori perfetti sostituti l'isoquanto è una retta; con la funzione di Leontief, a proporzioni fisse, ha l'angolo retto; nel caso ordinario è una curva convessa verso l'origine, perché la sostituzione diventa via via più difficile.\n\nL'isoquanto è lo strumento analogo, per l'impresa, della curva di indifferenza del consumatore, ma c'è una differenza importante: la sua scala è **cardinale**, perché indica quantità fisiche di prodotto, mentre l'utilità non è misurabile in modo oggettivo. Insieme all'isocosto permette di trovare la combinazione di costo minimo.",
+      "daSapere": [
+        "Stessa quantità di output, diverse combinazioni di fattori",
+        "Pendenza = saggio marginale di sostituzione tecnica",
+        "Forma: retta, ad angolo o convessa",
+        "Isoquanto + isocosto = combinazione di costo minimo"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Isoquanto (Vocabolario)",
+          "url": "https://www.treccani.it/vocabolario/isoquanto/"
+        },
+        {
+          "titolo": "Treccani, Minimizzazione dei costi",
+          "url": "https://www.treccani.it/enciclopedia/minimizzazione-dei-costi_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "isoquanto",
+          "a": "curva-di-indifferenza",
+          "tipo": "collegato",
+          "etichetta": "è l'analogo produttivo della"
+        }
+      ]
+    },
+    {
+      "id": "saggio-marginale-di-sostituzione-tecnica",
+      "oltre": "Il saggio marginale di sostituzione tecnica misura quanto occorre aumentare un input per mantenere costante il prodotto quando l'altro si riduce marginalmente. Graficamente è la pendenza, in valore assoluto, dell'isoquanto, e coincide con il rapporto tra le produttività marginali dei due fattori.\n\nLa sua variazione lungo l'isoquanto descrive la sostituibilità: nel caso ordinario diminuisce man mano che ci si sposta verso un maggior impiego di un fattore, perché il fattore che si usa di più rende sempre meno. Per fattori perfetti sostituti è costante; per la funzione di Leontief non è definito nel tratto ad angolo, perché non c'è sostituzione possibile.\n\nIl suo uso principale è nella **scelta di costo minimo**. L'impresa minimizza il costo quando la pendenza dell'isoquanto eguaglia quella dell'isocosto, cioè quando il saggio di sostituzione tecnica uguaglia il rapporto tra i prezzi dei fattori. Se così non fosse, spostare spesa da un fattore all'altro consentirebbe di produrre lo stesso output spendendo meno.",
+      "daSapere": [
+        "SMST = pendenza dell'isoquanto (in valore assoluto)",
+        "SMST = rapporto tra le produttività marginali",
+        "Ottimo: SMST = rapporto tra i prezzi dei fattori",
+        "Costante per i perfetti sostituti"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Produzione, funzione di (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/funzione-di-produzione_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Minimizzazione dei costi",
+          "url": "https://www.treccani.it/enciclopedia/minimizzazione-dei-costi_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ]
+    },
+    {
+      "id": "funzione-di-produzione-di-leontief",
+      "oltre": "La funzione di Leontief si scrive Y = c·min(L/a, K/b): l'output è determinato dal fattore che, rispetto alla proporzione richiesta, è **più scarso**. Esiste quindi un'unica proporzione efficiente tra gli input, pari a a/b; aggiungere solo uno dei due fattori non aumenta la produzione.\n\nIn letteratura è detta anche funzione **ad angolo** o a **coefficienti fissi**, per indicare la rigida complementarità dei fattori. È l'opposto del caso dei perfetti sostituti e un caso limite della famiglia CES, quella a elasticità di sostituzione costante, in cui la sostituibilità è nulla.\n\nHa un riscontro pratico nelle produzioni a tecnologia rigida: un'automobile richiede quattro ruote e un volante, e un'officina con un'altra ruota in più ma senza volanti non produce un'auto in più. Nella scelta di costo minimo l'impresa si colloca nell'angolo dell'isoquanto, indipendentemente dai prezzi relativi dei fattori: finché la tecnologia è fissa, un cambio di prezzo non modifica la combinazione.",
+      "daSapere": [
+        "Y = c·min(L/a, K/b)",
+        "Una sola proporzione efficiente: a/b",
+        "Isoquanti ad angolo retto",
+        "Sostituibilità nulla"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Produzione, funzione di (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/funzione-di-produzione_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Leontief, Wassily",
+          "url": "https://www.treccani.it/enciclopedia/wassily-leontief/"
+        }
+      ]
+    },
+    {
+      "id": "wassily-leontief",
+      "oltre": "Wassily Leontief nacque a Pietroburgo e morì a New York nel 1999; per la data di nascita le fonti indicano il 1906 (Treccani), mentre ricostruzioni biografiche più recenti propongono il 1905 e Monaco di Baviera come luogo. Insegnò a Harvard e alla New York University e diresse un programma di ricerca economica.\n\nIl suo contributo più noto è l'**analisi input-output**, che studia le interdipendenze tra i settori produttivi: ciascun settore vende ad altri i propri prodotti come beni intermedi e ne acquista da loro. Il primo studio sull'economia statunitense è degli anni Trenta e il volume *The structure of American economy 1919-29* è del 1941. Lo strumento è molto usato nella programmazione economica.\n\nNel **1973** gli fu assegnato il premio Nobel per l'economia per i suoi studi sull'analisi input-output. Il suo nome è legato anche alla funzione di produzione a coefficienti fissi, ma non è per questo che ricevette il premio.",
+      "daSapere": [
+        "Pietroburgo – New York, 1999",
+        "Nobel per l'economia: 1973",
+        "Analisi input-output: interdipendenze tra settori",
+        "The structure of American economy 1919-29 (1941)"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Leontief, Wassily",
+          "url": "https://www.treccani.it/enciclopedia/wassily-leontief/"
+        },
+        {
+          "titolo": "Treccani, Interdipendenze strutturali, analisi delle",
+          "url": "https://www.treccani.it/enciclopedia/interdipendenze-strutturali-analisi-delle_(Enciclopedia-delle-scienze-sociali)/"
+        }
+      ]
+    },
+    {
+      "id": "costi-fissi",
+      "oltre": "Il costo totale si scrive CT = CTF + f(q): una parte fissa, legata alla struttura dell'impresa, e una variabile, funzione della quantità prodotta. La distinzione è netta nel breve periodo; nel lungo periodo lo è molto meno, perché anche i costi degli impianti tendono a crescere con la capacità produttiva. Tutti i costi, in tal senso, sono variabili se si guarda abbastanza lontano.\n\nLa classificazione aziendale conosce forme intermedie. I costi **misti** hanno una parte fissa e una variabile, come il telefono con canone e traffico. I costi **a gradino** salgono a scatti al superamento di certe soglie, come l'apertura di un nuovo punto vendita quando i precedenti hanno raggiunto la capacità. Un esempio di costo fisso è l'ammortamento di un impianto.\n\nI costi fissi pesano sulla struttura di costo, non sulla scelta di quanto produrre nel breve periodo: non entrano nel costo marginale. Pesano invece sul costo medio e quindi sulla possibilità di stare sul mercato, perché vanno ripartiti sul volume venduto.",
+      "daSapere": [
+        "CT = CTF + f(q)",
+        "Netti nel breve periodo, sfumati nel lungo",
+        "Costi misti e costi a gradino",
+        "Non entrano nel costo marginale"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Costi (Enciclopedia delle scienze sociali)",
+          "url": "https://www.treccani.it/enciclopedia/costi_(Enciclopedia-delle-scienze-sociali)/"
+        },
+        {
+          "titolo": "Treccani, Costo aziendale (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/costo-aziendale_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ]
+    },
+    {
+      "id": "costo-marginale",
+      "oltre": "Il costo marginale è la variazione del costo totale causata da una variazione molto piccola della produzione; nel linguaggio dell'analisi è la derivata CM = dCT/dq. Poiché i costi fissi non cambiano, dipende soltanto da quelli variabili.\n\nHa due ruoli centrali. Il primo è la **relazione con il costo medio**: il costo marginale interseca il costo unitario medio nel suo punto di minimo, perché finché il marginale è sotto la media la trascina in basso e quando la supera la trascina in alto. Il secondo è la **regola di massimizzazione del profitto**: l'impresa aumenta la produzione finché il ricavo di una unità in più supera il suo costo, e si ferma dove ricavo marginale e costo marginale si eguagliano.\n\nIn concorrenza perfetta il prezzo, uguale al ricavo marginale, coincide con il costo marginale; nel lungo periodo, in equilibrio, coincide anche con il costo medio, e non restano extraprofitti. Il tratto crescente della curva del costo marginale, oltre il minimo del costo variabile medio, è la curva di offerta di breve periodo dell'impresa.",
+      "daSapere": [
+        "CM = dCT/dq, variazione del costo totale",
+        "Interseca il costo medio nel suo minimo",
+        "Massimo profitto: ricavo marginale = costo marginale",
+        "Concorrenza perfetta: prezzo = costo marginale"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Costi (Enciclopedia delle scienze sociali)",
+          "url": "https://www.treccani.it/enciclopedia/costi_(Enciclopedia-delle-scienze-sociali)/"
+        },
+        {
+          "titolo": "Treccani, Offerta, curva di (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/curva-di-offerta_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "costo-marginale",
+          "a": "curva-di-offerta-di-breve-periodo-dell-impresa",
+          "tipo": "causa",
+          "etichetta": "determina la"
+        }
+      ]
+    },
+    {
+      "id": "costo-medio",
+      "oltre": "Il costo unitario medio è il rapporto tra costo totale e quantità prodotta, CUM = CT/q, e si scompone in costo fisso medio (CTF/q) e costo variabile medio (CTV/q). Il costo medio mostra a quale prezzo l'impresa copre le spese per ogni unità venduta.\n\nHa di solito un andamento a **U**: è più alto per le prime unità, perché i costi fissi sono ripartiti su pochi pezzi, poi diminuisce, e infine risale quando il costo variabile cresce più in fretta di quanto si ripartisca il costo fisso. Il punto più basso della U è raggiunto quando il costo marginale lo interseca.\n\nIl costo medio è il termine di confronto con il prezzo. Se il prezzo supera il costo medio, l'impresa ha un profitto; se è inferiore, ha una perdita. Nel lungo periodo, in concorrenza perfetta, l'entrata e l'uscita delle imprese portano il prezzo al minimo del costo medio, dove i profitti sono pari al normale rendimento del capitale.",
+      "daSapere": [
+        "CUM = CT/q",
+        "Si scompone in costo fisso medio e variabile medio",
+        "Andamento a U",
+        "Minimo della U: dove CMg interseca CMe"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Costi (Enciclopedia delle scienze sociali)",
+          "url": "https://www.treccani.it/enciclopedia/costi_(Enciclopedia-delle-scienze-sociali)/"
+        },
+        {
+          "titolo": "Treccani, Costo (Enciclopedia)",
+          "url": "https://www.treccani.it/enciclopedia/costo/"
+        }
+      ]
+    },
+    {
+      "id": "costi-irrecuperabili",
+      "oltre": "I costi irrecuperabili (*sunk costs*, anche «costi sommersi») sono quelli che l'impresa **non può recuperare** se cessa l'attività, perché non si possono rivendere. Gli esempi sono le spese di ricerca e sviluppo in settori ad alta tecnologia e i costi di marketing; l'acquisto di un capannone o di un'auto non lo è, perché il bene si può sempre vendere.\n\nHanno effetti strategici. Per le imprese già presenti sono **barriere all'uscita**, perché scoraggiano chi ha già speso dal lasciare il settore; per le imprese potenziali sono **barriere all'entrata**, perché chi deve affrontare spese che non potrà recuperare può rinunciare a entrare.\n\nL'assenza di costi irrecuperabili è la condizione dei **mercati contendibili**: la minaccia di nuovi concorrenti è alta e la facilità di uscita fa scendere il prezzo verso il costo medio, con profitti nulli anche con poche imprese. Nelle decisioni ordinarie conta la regola opposta: una spesa già sostenuta e non recuperabile non dovrebbe influenzare la scelta di proseguire.",
+      "daSapere": [
+        "Non recuperabili se si cessa l'attività",
+        "Esempi: ricerca e sviluppo, marketing",
+        "Barriere all'uscita e all'entrata",
+        "Mercati contendibili: costi irrecuperabili bassi"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Sunk cost (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/sunk-cost_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Contendibilità",
+          "url": "https://www.treccani.it/enciclopedia/contendibilita_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "costi-irrecuperabili",
+          "a": "barriere-all-entrata",
+          "tipo": "causa",
+          "etichetta": "possono creare le"
+        }
+      ]
+    },
+    {
+      "id": "isocosto",
+      "oltre": "L'isocosto è il luogo delle combinazioni di fattori che comportano lo **stesso costo totale**, dati i prezzi dei fattori. Con lavoro L e capitale K è la retta wL + rK = C. La sua pendenza, in valore assoluto, è il rapporto tra i prezzi dei due fattori.\n\nUna variazione di C sposta la retta in modo parallelo: più lontana dall'origine, spesa maggiore. Una variazione del prezzo di un fattore ne cambia la pendenza: se il lavoro costa di più, la retta si fa più ripida rispetto all'asse del lavoro e converrà impiegarne meno.\n\nL'isocosto è l'equivalente del vincolo di bilancio del consumatore, e come questo ha un duplice uso. Insieme agli isoquanti permette di trovare la **combinazione di costo minimo** per un output dato: è il punto in cui l'isoquanto è tangente all'isocosto. Lo stesso punto corrisponde alla **produzione massima** ottenibile con una data spesa. Per questa proprietà di dualità i due problemi hanno la stessa soluzione.",
+      "daSapere": [
+        "Retta wL + rK = C",
+        "Pendenza = rapporto tra i prezzi dei fattori",
+        "Tangenza con l'isoquanto = costo minimo",
+        "Dualità: costo minimo = produzione massima"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Isocosto (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/isocosto_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Minimizzazione dei costi",
+          "url": "https://www.treccani.it/enciclopedia/minimizzazione-dei-costi_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "isocosto",
+          "a": "vincolo-di-bilancio",
+          "tipo": "collegato",
+          "etichetta": "è l'analogo produttivo del"
+        }
+      ]
+    },
+    {
+      "id": "combinazione-ottima-dei-fattori",
+      "oltre": "La combinazione ottima è la scelta di input che permette di produrre una quantità data al **costo minimo**. Si trova nel punto in cui l'isoquanto più alto compatibile con l'isocosto è tangente all'isocosto: lì la pendenza dell'isoquanto, cioè il rapporto tra i prodotti marginali, coincide con il rapporto tra i prezzi dei fattori.\n\nLa stessa condizione si legge in un modo più intuitivo: ogni euro speso deve rendere lo stesso in tutti i fattori. Se un fattore rende di più per euro speso, conviene sostituirlo agli altri finché la produttività marginale decrescente non riporta l'equilibrio; quando i costi marginali dei fattori sono uguali, non c'è spesa da spostare.\n\nIl risultato ha una proprietà di **dualità**: lo stesso punto indica anche la produzione massima per una data spesa. Con la funzione di Leontief l'ottimo è all'angolo dell'isoquanto, perché non c'è sostituzione; con fattori perfetti sostituti conviene impiegare solo il fattore meno costoso rispetto alla sua produttività. Nel lungo periodo l'impresa sceglie la combinazione, nel breve la subisce.",
+      "daSapere": [
+        "Tangenza isoquanto-isocosto",
+        "SMST = rapporto tra i prezzi dei fattori",
+        "Stesso rendimento marginale per euro speso",
+        "Leontief: ottimo all'angolo; sostituti perfetti: soluzione d'angolo"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Minimizzazione dei costi",
+          "url": "https://www.treccani.it/enciclopedia/minimizzazione-dei-costi_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Isocosto (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/isocosto_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ]
+    },
+    {
+      "id": "rendimenti-di-scala",
+      "oltre": "I rendimenti di scala riguardano l'aumento di **tutti** i fattori nella stessa proporzione e sono di tre tipi, secondo l'entità dell'aumento di produzione: **crescenti** se la produzione cresce più che proporzionalmente, e allora si hanno economie di scala; **costanti** se cresce proporzionalmente; **decrescenti** se cresce meno che proporzionalmente.\n\nVanno tenuti distinti dai rendimenti decrescenti di un fattore, in cui un solo fattore varia e gli altri restano fissi: nel primo caso si guarda la dimensione complessiva dell'impresa, nel secondo la combinazione dei fattori. Un'impresa può avere rendimenti di scala costanti e insieme una produttività marginale decrescente di ciascun fattore.\n\nPer la funzione Cobb-Douglas Y = cL^a K^b dipendono dalla somma degli esponenti: costanti se a + b = 1, decrescenti se a + b < 1, crescenti se a + b > 1. I rendimenti di scala sono una proprietà tecnica; le economie di scala sono il loro riflesso sui costi, e possono avere anche altre cause.",
+      "daSapere": [
+        "Tutti i fattori variano nella stessa proporzione",
+        "Crescenti, costanti o decrescenti",
+        "Cobb-Douglas: dipendono da a + b",
+        "Non coincidono con i rendimenti decrescenti di un fattore"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Rendimento (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/rendimento_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Produzione, funzione di (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/funzione-di-produzione_(Dizionario-di-Economia-e-Finanza)/"
+        }
+      ]
+    },
+    {
+      "id": "economie-di-scala",
+      "oltre": "Le economie di scala sono vantaggi di costo legati alla dimensione: produrre di più abbassa il costo unitario di lungo periodo. La teoria le riconduce a più cause. **Adam Smith** (1776) le collegò alla divisione del lavoro in fasi, ciascuna con abilità specializzate e macchine adatte, e osservò che la divisione è limitata dall'ampiezza del mercato. Esistono poi effetti di **apprendimento**: all'aumentare dei volumi, lavoratori e processi migliorano nel tempo, e si parla di economie di scala dinamiche.\n\nNassau Senior (1836) ne fece una questione soprattutto di capitale e di tecnica; Charles Babbage (1835), con la sua «legge dei multipli», mostrò che le imprese che crescono moltiplicando un'unità produttiva indivisibile hanno costi inferiori a quelle che non lo fanno. Le economie, in pratica, sono **discontinue**: nascono da salti di produttività, non da una crescita regolare.\n\nHanno anche un ruolo strategico. Sylos Labini e Bain (1956) mostrarono che le imprese possono ampliare la capacità per scoraggiare i nuovi entranti, non solo per essere più efficienti. Con le economie di scala forti la concorrenza atomistica non regge.",
+      "daSapere": [
+        "Smith (1776): divisione del lavoro e ampiezza del mercato",
+        "Economie dinamiche: effetti di apprendimento",
+        "Babbage (1835): legge dei multipli",
+        "Sylos Labini e Bain (1956): uso strategico della capacità"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Economie di scala (Dizionario di Economia e Finanza)",
+          "url": "https://www.treccani.it/enciclopedia/economie-di-scala_(Dizionario-di-Economia-e-Finanza)/"
+        },
+        {
+          "titolo": "Treccani, Costi (Enciclopedia delle scienze sociali)",
+          "url": "https://www.treccani.it/enciclopedia/costi_(Enciclopedia-delle-scienze-sociali)/"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "economie-di-scala",
+          "a": "barriere-all-entrata",
+          "tipo": "causa",
+          "etichetta": "possono costituire"
+        }
+      ]
+    },
+    {
+      "id": "curva-di-costo-medio-di-lungo-periodo",
+      "oltre": "La curva di costo medio di lungo periodo è l'**inviluppo** delle curve di breve periodo, cioè la curva tangente a tutte le possibili capacità produttive: per ogni livello di produzione indica il costo medio più basso quando l'impresa può scegliere la dimensione degli impianti.\n\nSecondo la teoria tradizionale ha andamento a **U**: nel tratto discendente prevalgono le economie di scala, tecnologiche e amministrative, e dopo un certo punto le diseconomie. Le critiche osservano però che, dopo certe espansioni, il costo medio di lungo periodo tende a restare costante, per cui il tratto ascendente non sarebbe un esito necessario.\n\nLa scala ottimale corrisponde al punto in cui la curva di lungo periodo tocca il minimo tra tutti i minimi di breve periodo. Il confronto con la dimensione effettiva dei mercati serve a capire quante imprese possono coesistere: se la scala minima efficiente è grande rispetto alla domanda, il mercato tende a pochi operatori. L'inviluppo è quindi uno strumento per leggere le scelte di capacità e le barriere dimensionali.",
+      "daSapere": [
+        "Inviluppo delle curve di breve periodo",
+        "Andamento a U nella teoria tradizionale",
+        "Critica: tratto costante dopo una certa dimensione",
+        "Scala ottimale: minimo dei minimi di breve periodo"
+      ],
+      "fonti": [
+        {
+          "titolo": "Treccani, Costi (Enciclopedia delle scienze sociali)",
+          "url": "https://www.treccani.it/enciclopedia/costi_(Enciclopedia-delle-scienze-sociali)/"
+        }
+      ]
+    }
+  ]
+}

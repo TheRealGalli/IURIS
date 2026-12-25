@@ -5,6 +5,7 @@ import ts from 'typescript';
 
 let sorgente = await readFile(new URL('../src/lib/letture-client.ts', import.meta.url), 'utf8');
 sorgente = sorgente.replace(/^import catalogo from .*;$/m, 'const catalogo = [];')
+  .replace("from './citazioni'", `from '${new URL('../src/lib/citazioni.ts', import.meta.url).href}'`)
   .replace(/^import \{ renderMd \} from .*;$/m, "const renderMd = (s: string) => s;");
 const codice = ts.transpileModule(sorgente, { compilerOptions: { target: ts.ScriptTarget.ES2020, module: ts.ModuleKind.ESNext } }).outputText;
 const lib = await import(`data:text/javascript;base64,${Buffer.from(codice).toString('base64')}`);

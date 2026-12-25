@@ -1,0 +1,1475 @@
+{
+  "id": "u09",
+  "ordine": 9,
+  "titolo": "Economia del benessere e fallimenti del mercato",
+  "capitolo": "cap. 13–14 (§§ 96–102)",
+  "pagine": [
+    71,
+    74
+  ],
+  "abstract": "L'unità parte dal quesito di fondo dell'economia del benessere (se il mercato è efficiente, perché serve lo Stato?) e lo affronta con la mano invisibile di Smith, l'efficienza di Pareto, la frontiera delle utilità e i due teoremi sul mercato concorrenziale e sulla redistribuzione iniziale delle dotazioni. Poi spiega i fallimenti del mercato (concorrenza imperfetta, asimmetrie informative, beni pubblici, esternalità) e gli strumenti per misurare la concorrenza: potere di monopolio e di monopsonio, contendibilità, indice di Herfindahl, collusione e controllo dell'autorità antitrust.",
+  "note": "I trasferimenti in somma fissa esistono solo nel modello teorico: nella realtà le imposte distorcono sempre i comportamenti. L'indice di Herfindahl, con le quote espresse come frazioni, va da 0 a 1 e con n imprese uguali vale 1/n.",
+  "noteRedazione": [
+    "Fonte unica: appunti dalle lezioni di economia politica (2021), pp. 71-74 del testo IURIS (= pp. 71-74 di fonte.txt, pp. 77-80 del PDF). Grafici descritti a parole (frontiera delle utilità con le allocazioni numerate 0, 1, 2, 4, 11 della fonte).",
+    "p. 71 (fonte): «200 anni da Smith» corretto in «più di due secoli»: la «Ricchezza delle nazioni» è del 1776 (ev-ricchezza-delle-nazioni, u01). I due compiti dello Stato in Smith (tutela della proprietà e difesa dei confini) sono quelli indicati dalla fonte, resi come lettura di sintesi.",
+    "p. 72 (fonte): «Pool Tax» è la poll tax (community charge) del governo Thatcher: citata come tentativo di tributo in somma fissa senza date né altri dettagli non verificati. I punti 0, 1, 2, 4, 11 della frontiera sono quelli del grafico originale, riferiti agli individui A (Tizio) e B (Caio).",
+    "p. 74 (fonte): la formula dell'indice di Herfindahl è scritta senza il quadrato (H = Σ si): corretta in H = Σ (si)², come dice il testo della stessa pagina (somma dei quadrati delle quote); la quota si è il rapporto tra i ricavi dell'impresa e quelli totali. Il passo sulla contendibilità è reso con le parole della fonte (le imprese presenti possono tenere bassi i prezzi per scoraggiare l'entrata). L'esempio numerico dell'indice (quote 50%, 30%, 10%, 10%) è nostro.",
+    "p. 74: l'Autorità garante della concorrenza e del mercato (AGCM) è istituita dalla l. n. 287/1990 (art. 10 l. n. 287/1990), che vieta le intese restrittive (art. 2 l. n. 287/1990) e gli abusi di posizione dominante (art. 3 l. n. 287/1990) e disciplina le concentrazioni (art. 5 l. n. 287/1990); a livello europeo gli artt. 101 e 102 TFUE. Voce condivisa con Diritto commerciale: qui definita dal punto di vista economico, con rinvio a parole a quella materia.",
+    "Verifica (dicembre 2026): testo IURIS pp. 71-74 riletto contro la fonte; Herfindahl ricalcolato; verificati su Normattiva data, titolo e contenuto della l. n. 287/1990 (10 ottobre 1990, artt. 2, 3 e 10). Precisato che Smith assegnava allo Stato anche le opere pubbliche (sintesi e voce adam-smith; tolto «nella lettura seguita dal corso»); aggiunti collegamenti in u09-l1; resa univoca la sequenza di u09-q013; allungate le consegne di u09-q014 e u09-q029."
+  ],
+  "lezioni": [
+    {
+      "id": "u09-l1",
+      "titolo": "Mano invisibile e teoremi dell'economia del benessere",
+      "pagine": [
+        71,
+        72
+      ],
+      "minuti": 34,
+      "sintesi": "### Il problema dell'economia del benessere\nNelle economie industriali di oggi la produzione e la distribuzione dei beni sono affidate in larga parte, ma non soltanto, al settore privato: è l'[[economia-mista|economia mista]]. L'[[economia-del-benessere|economia del benessere]] è la parte della teoria economica che si chiede in che misura l'assetto di mercato assicuri il benessere collettivo e quale ruolo resti al settore pubblico. Il punto di partenza è un principio fondamentale: l'economia di mercato porta a un'allocazione efficiente delle risorse. Ma se il mercato privato è efficiente, quale funzione economica resta al governo? La risposta occupa tutta l'unità e passa per due idee: che cosa si intende per efficienza e a quali condizioni il mercato la realizza.\n\n### La mano invisibile di Adam Smith\n[[adam-smith|Adam Smith]] è il punto di riferimento classico per sostenere la superiorità del mercato come meccanismo di allocazione, con il principio della [[mano-invisibile|mano invisibile]]: il motore del benessere sociale è il tornaconto individuale degli operatori. Per rendere massimo il benessere di una società, secondo questa impostazione, bisogna lasciare ciascuno libero di perseguire il proprio interesse, senza coordinamento dello Stato, che in questa lettura deve soltanto tutelare la proprietà e difendere i confini (nella «Ricchezza delle nazioni», del 1776, Smith gli affidava anche le opere pubbliche che ai privati non conviene realizzare). Le scelte di ciascuno seguono il [[sistema-dei-prezzi|meccanismo dei prezzi]] e sono prese in modo decentrato: «decentrato» vuol dire che ogni agente decide in autonomia, senza accordarsi con gli altri. Smith, però, non indagò il caso in cui i prezzi non trasmettano tutte le informazioni necessarie e producano distorsioni.\n\n### Perché oggi lo Stato fa di più\nDa allora sono passati più di due secoli e oggi lo Stato non si limita alle due funzioni che Smith gli attribuiva. L'analisi economica e l'esperienza mostrano che il mercato funziona perfettamente solo a certe condizioni, che garantiscono trasparenza e buon funzionamento dei prezzi. Quando mancano si hanno i [[fallimenti-del-mercato|fallimenti del mercato]], che possono essere macroeconomici, come le crisi, o microeconomici, perché riguardano singoli mercati o rapporti tra singoli operatori. L'esempio tipico è l'[[esternalita|inquinamento]]: il riscaldamento globale mostra che il mercato non ha un meccanismo di coordinamento capace di perseguire obiettivi comuni. Altri casi sono la posizione dominante e il [[monopolio|monopolio]].\n\n### L'efficienza paretiana e la frontiera delle utilità\nIl concetto di efficienza con cui si misura il mercato è l'[[efficienza-paretiana|efficienza paretiana]], da [[vilfredo-pareto|Vilfredo Pareto]]: un'allocazione è ottima quando non si può migliorare la situazione di una persona senza peggiorare quella di un'altra. Per vederla si pongono sugli assi le utilità di due individui, Tizio e Caio. L'insieme dei punti massimi che i due possono raggiungere forma la [[frontiera-delle-utilita|frontiera delle utilità]]: ogni punto sulla frontiera è un ottimo paretiano. L'allocazione 1, per esempio, soddisfa entrambi, anche in modo diseguale, e da lì non ci si può spostare senza ridurre l'utilità di uno dei due; nel punto 2 Tizio sta meglio ma Caio peggio. Un punto interno alla frontiera, come il 4, non è ottimo: entrambi vorrebbero spostarsi verso la frontiera.\n| Posizione rispetto alla frontiera | Significato |\n|---|---|\n| Sulla frontiera | ottimo paretiano: nessuno migliora senza che un altro peggiori |\n| Dentro la frontiera | allocazione inefficiente: entrambi possono guadagnare spostandosi |\n| Entro il rettangolo tracciato dal punto di partenza | zona dei miglioramenti paretiani |\nNon ogni punto della frontiera è però un [[miglioramento-paretiano|miglioramento paretiano]] rispetto al punto di partenza. Se dal punto si tracciano le parallele agli assi, solo i punti della frontiera compresi nell'area così delimitata migliorano la situazione di qualcuno senza peggiorare quella di nessuno; gli altri, pur stando sulla frontiera, riducono l'utilità di uno dei due. L'efficienza paretiana dipende inoltre molto dallo stato iniziale: nell'allocazione 0, in cui tutte le risorse sono nelle mani di B, la situazione è molto iniqua, ma guardando alla sola efficienza non ci si può spostare, perché ogni altro punto danneggerebbe B.\n\n### I due teoremi e il limite dei trasferimenti\nL'analisi si regge su tre concetti. Il primo è l'[[efficienza-paretiana|ottimo paretiano]]. Il secondo è il [[primo-teorema-dell-economia-del-benessere|primo teorema dell'economia del benessere]]: il [[concorrenza-perfetta|mercato concorrenziale]], con il meccanismo dei prezzi, conduce a un'allocazione paretianamente ottima. Il terzo è il [[secondo-teorema-dell-economia-del-benessere|secondo teorema dell'economia del benessere]]: il mercato può, almeno in teoria, raggiungere qualsiasi punto della frontiera tramite i prezzi, purché le dotazioni iniziali possano essere stabilite in modo opportuno. Se il sistema parte dal punto 11 e un'istituzione lo sposta al punto 4 o a un altro più equo, lasciando poi operare il mercato, si arriva a un punto della frontiera.\n| | Che cosa afferma | Che cosa implica |\n|---|---|---|\n| Primo teorema | il mercato concorrenziale è efficiente | non serve alcun pianificatore per l'efficienza |\n| Secondo teorema | ogni ottimo si ottiene con adatte dotazioni iniziali | serve una redistribuzione prima del mercato |\nIl secondo teorema sembra aprire la strada all'intervento pubblico: chi, se non lo Stato, nel ruolo di *social planner* (pianificatore sociale), potrebbe redistribuire prima dell'intervento del mercato? Il punto dolente è che i [[trasferimenti-in-somma-fissa|trasferimenti in somma fissa]] esistono solo nel modello teorico: nella realtà non ci sono strumenti che spostino risorse da un individuo all'altro senza effetti distorsivi, e le imposte distorcono sempre. Un tentativo di tributo di questo genere è la poll tax del governo Thatcher. Il pianificatore, poi, non arriva da solo alla frontiera: i prezzi non li conosce in anticipo, perché nascono solo dall'incontro decentrato tra domanda e offerta.",
+      "puntiChiave": [
+        "L'economia del benessere studia se il mercato assicura un'allocazione efficiente e quale ruolo resti allo Stato.",
+        "Per Smith la mano invisibile porta il tornaconto individuale a produrre benessere collettivo, senza coordinamento dello Stato.",
+        "Oggi prevale l'economia mista, perché il mercato funziona bene solo se i prezzi trasmettono tutte le informazioni: altrimenti ci sono fallimenti del mercato.",
+        "Pareto: un'allocazione è ottima se non si può migliorare qualcuno senza peggiorare altri; ogni punto della frontiera delle utilità è un ottimo.",
+        "Un miglioramento paretiano è un cambiamento che avvantaggia qualcuno senza danneggiare nessuno; l'efficienza non dice nulla sull'equità.",
+        "Primo teorema: l'equilibrio concorrenziale è un ottimo paretiano; secondo teorema: ogni ottimo si raggiunge con opportune dotazioni iniziali.",
+        "I trasferimenti in somma fissa necessari al secondo teorema esistono solo nel modello: le imposte reali sono distorsive."
+      ],
+      "memoria": [
+        {
+          "voce": "Mano invisibile",
+          "dettaglio": "il tornaconto individuale produce benessere collettivo"
+        },
+        {
+          "voce": "Ottimo paretiano",
+          "dettaglio": "nessuno migliora senza che altri peggiorino"
+        },
+        {
+          "voce": "Frontiera delle utilità",
+          "dettaglio": "tutti i punti sono ottimi paretiani"
+        },
+        {
+          "voce": "Primo teorema",
+          "dettaglio": "mercato concorrenziale ottimo paretiano"
+        },
+        {
+          "voce": "Secondo teorema",
+          "dettaglio": "redistribuzione iniziale senza distorsioni"
+        },
+        {
+          "voce": "Trasferimenti in somma fissa",
+          "dettaglio": "solo nel modello teorico"
+        }
+      ],
+      "concetti": [
+        "economia-del-benessere",
+        "adam-smith",
+        "mano-invisibile",
+        "vilfredo-pareto",
+        "frontiera-delle-utilita",
+        "miglioramento-paretiano",
+        "primo-teorema-dell-economia-del-benessere",
+        "secondo-teorema-dell-economia-del-benessere",
+        "trasferimenti-in-somma-fissa",
+        "economia-mista",
+        "efficienza-paretiana",
+        "fallimenti-del-mercato"
+      ]
+    },
+    {
+      "id": "u09-l2",
+      "titolo": "I fallimenti del mercato e la misura della concorrenza",
+      "pagine": [
+        73,
+        74
+      ],
+      "minuti": 36,
+      "sintesi": "### Che cos'è un fallimento del mercato\nIn un mercato di concorrenza perfetta il segnale dei prezzi porta all'efficienza, perché costi marginali e benefici marginali si eguagliano. Quando il segnale è distorto, per qualunque ragione, l'eguaglianza viene meno e si ha un [[fallimenti-del-mercato|fallimento del mercato]]. È l'eguaglianza tra benefici e costi marginali a rendere massimi sia il surplus del consumatore sia quello del produttore, e quindi il benessere sociale. In sintesi: se BMg = CMg il mercato è in equilibrio e il benessere è massimo; se BMg ≠ CMg il mercato fallisce.\n\n### Le quattro ipotesi di fallimento\nSi distinguono quattro cause di fallimento.\n| Ipotesi | In che cosa consiste |\n|---|---|\n| Assenza di concorrenza perfetta | viene meno qualcuno degli elementi che fanno funzionare il mercato concorrenziale |\n| Asimmetrie informative | una parte del mercato sa più dell'altra |\n| Beni pubblici | beni che il mercato non riesce a produrre in modo efficiente |\n| Esternalità | effetti dell'attività di qualcuno su terzi, non compensati dai prezzi |\nIl primo caso comprende ogni situazione in cui manca uno dei requisiti della concorrenza: l'offerta frammentata in molte imprese, la domanda frammentata in molti compratori, l'informazione perfetta veicolata dai prezzi, la condizione di [[impresa-price-taker|price taker]] dei produttori. Le altre tre ipotesi, [[asimmetria-informativa|asimmetrie informative]], [[bene-pubblico-puro|beni pubblici]] ed [[esternalita|esternalità]], si studiano in una delle unità successive; qui si approfondisce come si misura la concorrenza.\n\n### Come si misura il potere di mercato\nSe manca qualche elemento della concorrenza perfetta, il mercato è imperfetto, e occorre misurare la concorrenza o, all'inverso, il potere monopolistico. Il mercato può distorcersi in vari modi. C'è potere di [[monopolio|monopolio]] quando un venditore può influire sul prezzo: il venditore unico è un monopolista, mentre se i venditori sono pochi c'è oligopolio. C'è potere di [[monopsonio|monopsonio]] quando è l'acquirente a poter influire sul prezzo: l'acquirente unico è il monopsonista, come un'impresa che sia il solo datore di lavoro di una zona. Ancora, la variabile strategica può essere la quantità, come nell'oligopolio di Cournot, o il prezzo, come in quello di Bertrand.\nAltri elementi incidono sul grado di concorrenza. Uno è l'omogeneità dei beni: in concorrenza sono identici e intercambiabili, e se l'omogeneità viene meno si creano nicchie di mercato, legate alle caratteristiche del prodotto o a fattori esterni come la pubblicità, che rendono diversi agli occhi del consumatore beni in origine uguali. In una nicchia il produttore può incidere sul prezzo e sulle quantità. Un altro è il numero delle imprese presenti (per esempio nel mercato dell'automobile) e la loro dimensione. Contare le imprese è immediato, misurarne la dimensione richiede un indicatore: di solito si usa la quota di mercato, basata sui ricavi, ma si possono scegliere anche altri criteri, come il numero dei dipendenti.\n\n### L'intensità della concorrenza\nIl terzo elemento è l'intensità, cioè il grado di interazione strategica tra i produttori. Prima di verificarla bisogna accertare che le imprese siano sullo stesso mercato, guardando ai loro prodotti: se sono [[beni-sostituti|beni sostituti]], l'[[elasticita-incrociata|elasticità incrociata]] è positiva, tra loro c'è un alto grado di sostituzione e dunque concorrenza; se è negativa, i beni non sono nello stesso mercato ma possono essere [[beni-complementari|complementari]]. Per misurare l'intensità si usano tre indicatori: la contendibilità, la presenza di monopoli legali, l'esistenza di barriere all'ingresso di ogni genere. Un [[mercato-contendibile|mercato contendibile]] è privo di [[barriere-all-entrata|barriere all'entrata]] e all'uscita: le imprese presenti possono tenere bassi i prezzi per limitare gli extraprofitti e scoraggiare l'ingresso di nuovi concorrenti.\n\n### L'indice di Herfindahl\nLa misura più tipica della concentrazione è l'[[indice-di-herfindahl|indice di Herfindahl]]: elevando al quadrato la quota di mercato di ciascuna impresa, cioè il rapporto tra i suoi ricavi e quelli totali del settore, e sommando i risultati, H = Σ (si)². Il valore va da 0 a 1: vicino a zero la concentrazione è minima, vicino a uno è massima, e vale 1 per il [[monopolio|monopolio]]. Con quattro imprese che hanno quote del 50%, 30%, 10% e 10% si ha H = 0,25 + 0,09 + 0,01 + 0,01 = 0,36; con dieci imprese uguali, ciascuna al 10%, H = 10 × 0,01 = 0,10.\n\n### La collusione e l'autorità antitrust\nC'è [[collusione|collusione]] quando due o più produttori si intendono per falsare la concorrenza e tengono segreta l'intesa all'autorità che vigila sul mercato. Le imprese non si fondono, ma si accordano per comportarsi come un'unica impresa, per esempio decidendo d'intesa le quantità o i prezzi. Il rischio si controlla con gli indici di concentrazione e con la sorveglianza sui prezzi dell'Autorità antitrust, per evitare che si arrivi al [[monopolio|monopolio]], con prezzi più alti e quantità non ottimali. In Italia vigila l'[[autorita-garante-della-concorrenza-e-del-mercato|Autorità garante della concorrenza e del mercato]], istituita dalla l. n. 287/1990, che vieta tra l'altro le intese restrittive della concorrenza (art. 2 l. n. 287/1990), come a livello europeo fa l'art. 101 TFUE. Gli aspetti giuridici si studiano in Diritto commerciale.",
+      "puntiChiave": [
+        "Fallimento del mercato: BMg ≠ CMg per distorsione del segnale dei prezzi; il mercato non massimizza il benessere sociale.",
+        "Le quattro cause sono assenza di concorrenza perfetta, asimmetrie informative, beni pubblici ed esternalità.",
+        "Potere di monopolio: un venditore influisce sul prezzo; potere di monopsonio: lo fa l'acquirente.",
+        "Nell'oligopolio di Cournot la variabile strategica è la quantità, in quello di Bertrand il prezzo.",
+        "Beni sostituti hanno elasticità incrociata positiva e sono nello stesso mercato; negativa indica beni complementari.",
+        "Indicatori di intensità: contendibilità, monopoli legali, barriere all'entrata di ogni genere.",
+        "Indice di Herfindahl: somma dei quadrati delle quote di mercato, da 0 a 1; la collusione è un accordo occulto per comportarsi come un'unica impresa."
+      ],
+      "memoria": [
+        {
+          "voce": "Mercato in equilibrio",
+          "dettaglio": "BMg = CMg"
+        },
+        {
+          "voce": "Fallimento",
+          "dettaglio": "BMg ≠ CMg"
+        },
+        {
+          "voce": "Indice di Herfindahl",
+          "dettaglio": "H = Σ (si)², da 0 a 1"
+        },
+        {
+          "voce": "Quota di mercato",
+          "dettaglio": "ricavi dell'impresa ÷ ricavi del settore"
+        },
+        {
+          "voce": "Antitrust italiana",
+          "dettaglio": "l. n. 287/1990"
+        },
+        {
+          "voce": "Intese",
+          "dettaglio": "art. 2 l. n. 287/1990; art. 101 TFUE"
+        }
+      ],
+      "concetti": [
+        "fallimenti-del-mercato",
+        "monopsonio",
+        "mercato-contendibile",
+        "indice-di-herfindahl",
+        "collusione",
+        "autorita-garante-della-concorrenza-e-del-mercato",
+        "asimmetria-informativa",
+        "esternalita",
+        "bene-pubblico-puro",
+        "elasticita-incrociata",
+        "beni-sostituti",
+        "impresa-price-taker",
+        "barriere-all-entrata",
+        "monopolio"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "economia-del-benessere",
+      "nome": "Economia del benessere",
+      "tipo": "concetto",
+      "alias": [
+        "teoria del benessere"
+      ],
+      "breve": "Parte della teoria economica che valuta con il criterio dell'efficienza paretiana gli esiti del mercato e il ruolo dello Stato.",
+      "definizione": "L'**economia del benessere** è il ramo dell'economia che studia in che misura le diverse allocazioni delle risorse, e in particolare quella di mercato, aumentino il benessere della collettività. Il suo criterio è l'efficienza paretiana, e i suoi risultati principali sono il primo teorema, secondo cui il mercato concorrenziale è efficiente, e il secondo, che affida a un pianificatore la redistribuzione delle dotazioni iniziali. Mostra quando il mercato riesce a coordinare le scelte e quando fallisce, e perciò dà la base teorica all'intervento dello Stato nell'economia mista.",
+      "pagine": [
+        71,
+        71
+      ]
+    },
+    {
+      "id": "adam-smith",
+      "nome": "Adam Smith",
+      "tipo": "persona",
+      "alias": [],
+      "breve": "Economista e filosofo scozzese (1723–1790), autore della «Ricchezza delle nazioni» e teorico della mano invisibile.",
+      "definizione": "**Adam Smith** (1723–1790) è un economista e filosofo scozzese, considerato il fondatore dell'economia classica, e autore della «Ricchezza delle nazioni» (1776). Nell'economia politica è il punto di riferimento classico della superiorità del mercato come meccanismo di allocazione delle risorse, con il principio della mano invisibile: il tornaconto individuale conduce al benessere collettivo, senza coordinamento dello Stato, che in questa lettura deve solo tutelare la proprietà e difendere i confini (Smith gli affidava anche le opere pubbliche che ai privati non conviene realizzare). Non analizzò il caso di prezzi che trasmettono informazioni incomplete: da qui nascono i fallimenti del mercato.",
+      "pagine": [
+        71,
+        71
+      ]
+    },
+    {
+      "id": "mano-invisibile",
+      "nome": "Mano invisibile",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Principio di Smith: se ciascuno persegue il proprio tornaconto, i prezzi coordinano le scelte e il benessere nasce senza pianificatore.",
+      "definizione": "La **mano invisibile** è il principio con cui Adam Smith sostiene che il benessere sociale nasce dal tornaconto individuale degli operatori, senza coordinamento centrale: ogni agente decide in modo decentrato, guidato dal meccanismo dei prezzi, e il risultato complessivo è efficiente. Richiede condizioni precise (concorrenza, informazione perfetta, prezzi che trasmettono tutte le informazioni); quando mancano si hanno i fallimenti del mercato, che giustificano l'intervento dello Stato. Il primo teorema dell'economia del benessere ne è la formalizzazione moderna.",
+      "pagine": [
+        71,
+        71
+      ]
+    },
+    {
+      "id": "vilfredo-pareto",
+      "nome": "Vilfredo Pareto",
+      "tipo": "persona",
+      "alias": [],
+      "breve": "Economista e sociologo italiano (1848–1923), cui si deve il concetto di ottimo paretiano.",
+      "definizione": "**Vilfredo Pareto** (1848–1923) è un economista e sociologo italiano, autore del «Manuale di economia politica» (1906). Gli si deve il concetto di ottimo paretiano: un'allocazione delle risorse in cui non si può migliorare la condizione di un individuo senza peggiorare quella di un altro. Il criterio, fondamentale per l'economia del benessere, serve a giudicare mercati e politiche pubbliche in termini di efficienza, senza dover confrontare le utilità di individui diversi; da lui prendono il nome i miglioramenti paretiani e l'efficienza paretiana.",
+      "pagine": [
+        71,
+        71
+      ]
+    },
+    {
+      "id": "frontiera-delle-utilita",
+      "nome": "Frontiera delle utilità",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Curva che, con le utilità di due individui sugli assi, riunisce le allocazioni efficienti: ogni suo punto è un ottimo paretiano.",
+      "definizione": "La **frontiera delle utilità** si ottiene ponendo sugli assi le utilità di due individui, per esempio Tizio e Caio: i suoi punti sono le combinazioni massime di utilità raggiungibili e sono tutti ottimi paretiani, perché da ciascuno non ci si può spostare senza ridurre l'utilità di uno dei due. I punti interni sono inefficienti, perché entrambi gli individui possono guadagnare avvicinandosi alla frontiera. Non dice quale punto sia più equo: l'allocazione in cui un solo individuo possiede tutto sta anch'essa sulla frontiera. Il secondo teorema dell'economia del benessere serve a scegliere il punto.",
+      "pagine": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "miglioramento-paretiano",
+      "nome": "Miglioramento paretiano",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Passaggio da un'allocazione a un'altra che avvantaggia qualcuno senza danneggiare nessuno; solo alcuni punti della frontiera lo sono.",
+      "definizione": "Un **miglioramento paretiano** è un cambiamento dell'allocazione delle risorse che rende migliore la situazione di almeno una persona senza peggiorare quella di nessun'altra. Sul grafico della frontiera delle utilità, dal punto di partenza si tracciano le parallele agli assi: solo i punti compresi nell'area così delimitata sono miglioramenti paretiani, mentre altri punti della frontiera riducono l'utilità di uno dei due soggetti. Una volta raggiunta la frontiera non esistono più miglioramenti paretiani: l'efficienza dipende però dallo stato iniziale, e può convivere con forti disuguaglianze.",
+      "pagine": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "primo-teorema-dell-economia-del-benessere",
+      "nome": "Primo teorema dell'economia del benessere",
+      "tipo": "concetto",
+      "alias": [
+        "primo teorema del benessere"
+      ],
+      "breve": "Il mercato concorrenziale, con il meccanismo dei prezzi, porta a un'allocazione efficiente in senso paretiano.",
+      "definizione": "Il **primo teorema dell'economia del benessere** afferma che l'equilibrio di un mercato di concorrenza perfetta, raggiunto tramite il meccanismo dei prezzi, è un'allocazione paretianamente ottima. È la formalizzazione moderna della mano invisibile: senza alcun pianificatore, le scelte decentrate di consumatori e imprese conducono alla frontiera. Vale a condizione che il mercato sia concorrenziale e che i prezzi trasmettano tutte le informazioni; quando queste condizioni mancano, si hanno i fallimenti del mercato. Non garantisce che l'allocazione sia equa, e per questo si aggiunge il secondo teorema.",
+      "pagine": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "secondo-teorema-dell-economia-del-benessere",
+      "nome": "Secondo teorema dell'economia del benessere",
+      "tipo": "concetto",
+      "alias": [
+        "secondo teorema del benessere"
+      ],
+      "breve": "Il mercato può raggiungere ogni punto della frontiera se le dotazioni iniziali sono adatte: serve una redistribuzione non distorsiva.",
+      "definizione": "Il **secondo teorema dell'economia del benessere** afferma che il meccanismo di mercato può raggiungere, in linea di principio, qualsiasi punto della frontiera attraverso i prezzi, purché si possano stabilire in modo opportuno le dotazioni iniziali. Se l'allocazione di partenza è molto iniqua, un'istituzione, il cosiddetto social planner, redistribuisce prima che il mercato operi, poi lascia agire i prezzi. Sembra così giustificare l'intervento pubblico, ma richiede trasferimenti in somma fissa, possibili solo nel modello; inoltre il pianificatore non conosce in anticipo i prezzi, che nascono solo dal dialogo decentrato tra domanda e offerta.",
+      "pagine": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "trasferimenti-in-somma-fissa",
+      "nome": "Trasferimenti in somma fissa",
+      "tipo": "concetto",
+      "alias": [
+        "trasferimenti in forma fissa",
+        "somma fissa"
+      ],
+      "breve": "Trasferimenti di risorse tra individui che non dipendono dal loro comportamento e perciò non distorcono: esistono solo nel modello teorico.",
+      "definizione": "I **trasferimenti in somma fissa** sono i trasferimenti di risorse tra individui il cui importo non dipende da ciò che i soggetti fanno, e che quindi non alterano i loro incentivi. Servono al secondo teorema dell'economia del benessere per redistribuire le dotazioni iniziali senza distorcere. Esistono però solo nel modello teorico: nella realtà gli strumenti disponibili, come le imposte, sono sempre distorsivi, perché cambiano la convenienza di lavorare, consumare o investire. Un tentativo di tributo di questo tipo è la poll tax del governo Thatcher.",
+      "pagine": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "fallimenti-del-mercato",
+      "nome": "Fallimenti del mercato",
+      "tipo": "concetto",
+      "alias": [
+        "fallimento del mercato"
+      ],
+      "breve": "Situazioni in cui il segnale dei prezzi è distorto e il mercato non raggiunge l'efficienza: BMg ≠ CMg.",
+      "definizione": "I **fallimenti del mercato** sono le situazioni in cui il mercato non produce un'allocazione efficiente perché il segnale dei prezzi è distorto, per cui il beneficio marginale non eguaglia il costo marginale (BMg ≠ CMg) e il benessere sociale non è massimo. Si distinguono quattro cause: l'assenza di concorrenza perfetta, le asimmetrie informative, i beni pubblici e le esternalità. Possono essere macroeconomici, come le crisi, o microeconomici, come l'inquinamento o la posizione dominante. Giustificano l'intervento dello Stato nell'economia mista e sono la ragione dell'economia del benessere come disciplina.",
+      "pagine": [
+        73,
+        73
+      ]
+    },
+    {
+      "id": "monopsonio",
+      "nome": "Monopsonio",
+      "tipo": "concetto",
+      "alias": [
+        "potere di monopsonio"
+      ],
+      "breve": "Mercato con un solo acquirente, che può influire sul prezzo; speculare al monopolio, in cui l'unico è il venditore.",
+      "definizione": "Il **monopsonio** è la situazione in cui, in un mercato, c'è un solo acquirente (il monopsonista), che può quindi influire sul prezzo pagato: poiché i venditori hanno un solo compratore, devono accettare il prezzo che egli sceglie. È speculare al monopolio, in cui il venditore è unico. Un esempio è un'impresa che sia l'unico datore di lavoro in una zona. Insieme al potere di monopolio è uno dei modi in cui il mercato si allontana dalla concorrenza perfetta, nella quale nessuno, né venditore né compratore, influisce sul prezzo.",
+      "pagine": [
+        73,
+        73
+      ]
+    },
+    {
+      "id": "mercato-contendibile",
+      "nome": "Mercato contendibile",
+      "tipo": "concetto",
+      "alias": [
+        "contendibilità"
+      ],
+      "breve": "Mercato privo di barriere all'entrata e all'uscita, in cui le imprese presenti tengono bassi i prezzi per scoraggiare nuovi entranti.",
+      "definizione": "Un **mercato contendibile** è un mercato senza barriere all'entrata e all'uscita: chiunque può entrarvi e uscirne senza ostacoli. Le imprese già presenti, per scoraggiare l'ingresso di nuovi produttori, possono tenere bassi i prezzi e ridurre gli extraprofitti, perché prezzi alti attirerebbero concorrenti. La contendibilità è uno dei tre indicatori dell'intensità della concorrenza, accanto alla presenza di monopoli legali e di barriere di ogni genere: un mercato può quindi comportarsi in modo concorrenziale anche con poche imprese.",
+      "pagine": [
+        74,
+        74
+      ]
+    },
+    {
+      "id": "indice-di-herfindahl",
+      "nome": "Indice di Herfindahl",
+      "tipo": "concetto",
+      "alias": [
+        "indice di concentrazione"
+      ],
+      "breve": "Misura della concentrazione di un mercato: somma dei quadrati delle quote di mercato di tutte le imprese, da 0 a 1.",
+      "definizione": "L'**indice di Herfindahl** è la misura tipica della concentrazione di un mercato: si calcola come H = Σ (si)², cioè la somma dei quadrati delle quote di mercato di tutte le imprese del settore, dove la quota è il rapporto tra i ricavi dell'impresa e quelli totali. Varia da 0 a 1: vicino a zero indica una concentrazione minima del potere di mercato, vicino a uno una concentrazione massima, e vale 1 per un monopolio. Con n imprese uguali vale 1/n. Le autorità lo usano per sorvegliare i rischi di collusione.",
+      "pagine": [
+        74,
+        74
+      ]
+    },
+    {
+      "id": "collusione",
+      "nome": "Collusione",
+      "tipo": "concetto",
+      "alias": [
+        "cartello"
+      ],
+      "breve": "Accordo tra imprese che non si fondono ma si comportano come un'unica impresa per ridurre la concorrenza, tenuto nascosto all'autorità.",
+      "definizione": "La **collusione** è l'accordo con cui due o più produttori, senza fondersi, decidono di comportarsi come un'unica impresa, per esempio concordando quantità o prezzi, così da compromettere la concorrenza; l'intesa è tenuta nascosta all'autorità che vigila sul mercato. Può condurre a una situazione simile al monopolio, con prezzi più alti e quantità non ottimali. Si sorveglia con gli indici di concentrazione e con il controllo dei prezzi da parte dell'Autorità antitrust. Le intese restrittive della concorrenza sono vietate dall'art. 2 l. n. 287/1990 e dall'art. 101 TFUE.",
+      "pagine": [
+        74,
+        74
+      ]
+    },
+    {
+      "id": "autorita-garante-della-concorrenza-e-del-mercato",
+      "nome": "Autorità garante della concorrenza e del mercato",
+      "tipo": "organo",
+      "alias": [
+        "AGCM",
+        "Antitrust",
+        "Autorità antitrust"
+      ],
+      "breve": "Autorità indipendente istituita dalla l. n. 287/1990 per difendere la concorrenza da intese, abusi e concentrazioni dannose.",
+      "definizione": "L'**Autorità garante della concorrenza e del mercato** (AGCM, detta anche Antitrust) è l'autorità indipendente istituita in Italia dalla l. n. 287/1990 per vigilare sulla concorrenza. Interviene contro le intese restrittive (art. 2 l. n. 287/1990), gli abusi di posizione dominante (art. 3 l. n. 287/1990) e le concentrazioni che ostacolano la concorrenza. Dal punto di vista economico il suo compito è diverso da quello della banca centrale: non sorveglia il livello generale dei prezzi, ma impedisce cartelli e monopoli che farebbero pagare prezzi più alti di quelli concorrenziali. La disciplina giuridica si studia in Diritto commerciale.",
+      "pagine": [
+        74,
+        74
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "economia-del-benessere",
+      "a": "efficienza-paretiana",
+      "tipo": "esempio-di",
+      "etichetta": "usa come criterio l'"
+    },
+    {
+      "da": "primo-teorema-dell-economia-del-benessere",
+      "a": "economia-del-benessere",
+      "tipo": "parte-di",
+      "etichetta": "è un teorema fondamentale dell'"
+    },
+    {
+      "da": "secondo-teorema-dell-economia-del-benessere",
+      "a": "economia-del-benessere",
+      "tipo": "parte-di",
+      "etichetta": "è l'altro teorema dell'"
+    },
+    {
+      "da": "adam-smith",
+      "a": "economia-mista",
+      "tipo": "contrasta",
+      "etichetta": "prevede meno Stato dell'"
+    },
+    {
+      "da": "adam-smith",
+      "a": "primo-teorema-dell-economia-del-benessere",
+      "tipo": "influenza",
+      "etichetta": "ispira il"
+    },
+    {
+      "da": "primo-teorema-dell-economia-del-benessere",
+      "a": "mano-invisibile",
+      "tipo": "interpreta",
+      "etichetta": "formalizza la"
+    },
+    {
+      "da": "mano-invisibile",
+      "a": "fallimenti-del-mercato",
+      "tipo": "contrasta",
+      "etichetta": "trova un limite nei"
+    },
+    {
+      "da": "vilfredo-pareto",
+      "a": "efficienza-paretiana",
+      "tipo": "crea",
+      "etichetta": "formula l'"
+    },
+    {
+      "da": "vilfredo-pareto",
+      "a": "economia-del-benessere",
+      "tipo": "influenza",
+      "etichetta": "dà il criterio all'"
+    },
+    {
+      "da": "frontiera-delle-utilita",
+      "a": "efficienza-paretiana",
+      "tipo": "interpreta",
+      "etichetta": "rappresenta le allocazioni dell'"
+    },
+    {
+      "da": "efficienza-paretiana",
+      "a": "miglioramento-paretiano",
+      "tipo": "contrasta",
+      "etichetta": "esclude ogni"
+    },
+    {
+      "da": "miglioramento-paretiano",
+      "a": "frontiera-delle-utilita",
+      "tipo": "influenza",
+      "etichetta": "avvicina alla"
+    },
+    {
+      "da": "primo-teorema-dell-economia-del-benessere",
+      "a": "concorrenza-perfetta",
+      "tipo": "interpreta",
+      "etichetta": "descrive l'efficienza della"
+    },
+    {
+      "da": "primo-teorema-dell-economia-del-benessere",
+      "a": "efficienza-paretiana",
+      "tipo": "causa",
+      "etichetta": "garantisce l'"
+    },
+    {
+      "da": "secondo-teorema-dell-economia-del-benessere",
+      "a": "primo-teorema-dell-economia-del-benessere",
+      "tipo": "influenza",
+      "etichetta": "completa il"
+    },
+    {
+      "da": "secondo-teorema-dell-economia-del-benessere",
+      "a": "trasferimenti-in-somma-fissa",
+      "tipo": "influenza",
+      "etichetta": "si regge sui"
+    },
+    {
+      "da": "secondo-teorema-dell-economia-del-benessere",
+      "a": "frontiera-delle-utilita",
+      "tipo": "influenza",
+      "etichetta": "porta a ogni punto della"
+    },
+    {
+      "da": "trasferimenti-in-somma-fissa",
+      "a": "economia-del-benessere",
+      "tipo": "parte-di",
+      "etichetta": "è uno strumento teorico dell'"
+    },
+    {
+      "da": "fallimenti-del-mercato",
+      "a": "efficienza-paretiana",
+      "tipo": "contrasta",
+      "etichetta": "impedisce l'"
+    },
+    {
+      "da": "fallimenti-del-mercato",
+      "a": "economia-mista",
+      "tipo": "causa",
+      "etichetta": "giustifica l'"
+    },
+    {
+      "da": "monopsonio",
+      "a": "fallimenti-del-mercato",
+      "tipo": "esempio-di",
+      "etichetta": "è un caso di"
+    },
+    {
+      "da": "monopsonio",
+      "a": "monopolio",
+      "tipo": "contrasta",
+      "etichetta": "è speculare al"
+    },
+    {
+      "da": "mercato-contendibile",
+      "a": "barriere-all-entrata",
+      "tipo": "contrasta",
+      "etichetta": "esclude le"
+    },
+    {
+      "da": "mercato-contendibile",
+      "a": "extraprofitto",
+      "tipo": "contrasta",
+      "etichetta": "ridimensiona gli"
+    },
+    {
+      "da": "indice-di-herfindahl",
+      "a": "collusione",
+      "tipo": "influenza",
+      "etichetta": "segnala il rischio di"
+    },
+    {
+      "da": "collusione",
+      "a": "monopolio",
+      "tipo": "causa",
+      "etichetta": "può portare al"
+    },
+    {
+      "da": "autorita-garante-della-concorrenza-e-del-mercato",
+      "a": "collusione",
+      "tipo": "contrasta",
+      "etichetta": "persegue la"
+    },
+    {
+      "da": "autorita-garante-della-concorrenza-e-del-mercato",
+      "a": "indice-di-herfindahl",
+      "tipo": "influenza",
+      "etichetta": "usa l'"
+    },
+    {
+      "da": "impresa-price-taker",
+      "a": "monopsonio",
+      "tipo": "contrasta",
+      "etichetta": "non ha il potere del"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-autorita-garante-della-concorrenza-e-del-mercato",
+      "anno": 1990,
+      "data": "10 ottobre 1990",
+      "titolo": "Legge italiana sulla tutela della concorrenza e del mercato",
+      "descrizione": "La legge n. 287 del 1990 introduce in Italia la disciplina antitrust: vieta le intese restrittive della concorrenza (art. 2 l. n. 287/1990) e gli abusi di posizione dominante (art. 3 l. n. 287/1990), prevede il controllo sulle concentrazioni e istituisce l'Autorità garante della concorrenza e del mercato (art. 10 l. n. 287/1990), che sorveglia che cartelli e monopoli non facciano pagare prezzi più alti di quelli concorrenziali.",
+      "tipo": "legge",
+      "pagine": [
+        71,
+        74
+      ],
+      "concetti": [
+        "autorita-garante-della-concorrenza-e-del-mercato",
+        "collusione"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u09-q001",
+      "lezione": "u09-l1",
+      "livello": "base",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "economia-del-benessere",
+        "economia-mista",
+        "mano-invisibile"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché nelle economie di oggi lo Stato svolge un ruolo economico più ampio di quello che la mano invisibile di Adam Smith gli assegnava?",
+      "risposta": "Per Smith il mercato basta a produrre benessere e lo Stato deve soltanto tutelare la proprietà e difendere i confini. L'analisi successiva e l'esperienza hanno mostrato che il mercato funziona perfettamente solo a certe condizioni, che garantiscono trasparenza e buon funzionamento dei prezzi. Quando mancano, come nelle crisi, nell'inquinamento o nel monopolio, ci sono fallimenti del mercato, e lo Stato interviene nell'economia mista."
+    },
+    {
+      "id": "u09-q002",
+      "lezione": "u09-l1",
+      "livello": "base",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "efficienza-paretiana",
+        "frontiera-delle-utilita"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si legge la frontiera delle utilità di due individui e che cosa dice sull'efficienza di un'allocazione?",
+      "risposta": "Sugli assi si pongono le utilità dei due individui. Ogni punto sulla frontiera è un ottimo paretiano: da lì non ci si può spostare senza ridurre l'utilità di uno dei due. Un punto interno non è ottimo, perché entrambi possono guadagnare avvicinandosi alla frontiera. La frontiera però non dice quale punto sia più giusto: anche l'allocazione in cui tutto è nelle mani di uno solo vi appartiene."
+    },
+    {
+      "id": "u09-q003",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "miglioramento-paretiano",
+        "frontiera-delle-utilita"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Partendo da un punto della frontiera delle utilità, quali punti sono miglioramenti paretiani e come si riconoscono sul grafico?",
+      "risposta": "Si tracciano dal punto di partenza le parallele agli assi: l'area compresa è la zona dei miglioramenti paretiani. Solo i punti della frontiera che cadono in questa area aumentano l'utilità di qualcuno senza ridurre quella di nessuno. Gli altri punti della frontiera, pur essendo efficienti, riducono l'utilità di uno dei due individui e quindi non sono miglioramenti paretiani rispetto a quel punto di partenza."
+    },
+    {
+      "id": "u09-q004",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "primo-teorema-dell-economia-del-benessere",
+        "secondo-teorema-dell-economia-del-benessere"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa affermano i due teoremi dell'economia del benessere e che differenza c'è tra l'uno e l'altro?",
+      "risposta": "Il primo teorema afferma che il mercato concorrenziale, con il meccanismo dei prezzi, raggiunge un'allocazione ottima in senso paretiano, senza pianificatore. Il secondo afferma che il mercato può raggiungere qualsiasi punto della frontiera, purché si fissino opportunamente le dotazioni iniziali: serve una redistribuzione non distorsiva prima che il mercato operi. Il primo riguarda l'efficienza, il secondo la scelta tra gli ottimi."
+    },
+    {
+      "id": "u09-q005",
+      "lezione": "u09-l1",
+      "livello": "avanzato",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "trasferimenti-in-somma-fissa",
+        "secondo-teorema-dell-economia-del-benessere"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché il secondo teorema dell'economia del benessere sembra giustificare l'intervento dello Stato, ma nella pratica trova un limite?",
+      "risposta": "Perché la redistribuzione delle dotazioni iniziali spetta a un soggetto esterno al mercato, il pianificatore sociale, cioè lo Stato. Il limite è che richiede trasferimenti in somma fissa, che non distorcono i comportamenti, mentre nella realtà non esistono strumenti simili: le imposte sono sempre distorsive. Inoltre il pianificatore non conosce in anticipo i prezzi, che nascono solo dal dialogo decentrato tra domanda e offerta."
+    },
+    {
+      "id": "u09-q006",
+      "lezione": "u09-l1",
+      "livello": "base",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "vilfredo-pareto",
+        "efficienza-paretiana"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un'allocazione di risorse è efficiente in senso paretiano quando:",
+      "opzioni": [
+        "non si può migliorare qualcuno senza peggiorare altri",
+        "le utilità di tutti gli individui sono uguali tra loro",
+        "il prezzo di mercato è il più basso possibile per i consumatori",
+        "lo Stato ha redistribuito le risorse in modo equo"
+      ],
+      "corretta": 0,
+      "spiegazione": "L'efficienza paretiana non guarda all'uguaglianza né al livello del prezzo: dice solo che ogni cambiamento avvantaggerebbe qualcuno a spese di qualcun altro. Un'allocazione molto iniqua può essere efficiente, e un'allocazione equa può non esserlo."
+    },
+    {
+      "id": "u09-q007",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "trasferimenti-in-somma-fissa",
+        "secondo-teorema-dell-economia-del-benessere"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale ostacolo pratico incontra il secondo teorema dell'economia del benessere nel prevedere una redistribuzione delle dotazioni iniziali?",
+      "opzioni": [
+        "Lo Stato non può mai conoscere le preferenze dei singoli consumatori",
+        "Non esistono trasferimenti reali che non distorcano i comportamenti",
+        "La frontiera delle utilità non contiene punti equi per i soggetti",
+        "Il mercato concorrenziale non è mai efficiente in senso paretiano"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il teorema richiede trasferimenti in somma fissa, che esistono solo nel modello: le imposte reali alterano le scelte di lavoro, consumo e investimento. Le altre risposte sono sbagliate: l'ostacolo non è la mancanza di punti equi sulla frontiera, né l'inefficienza del mercato, che è garantita dal primo teorema."
+    },
+    {
+      "id": "u09-q008",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "mano-invisibile",
+        "adam-smith"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Secondo la mano invisibile di Smith, il benessere sociale è massimo quando lo Stato coordina le scelte dei singoli, che devono quindi accordarsi tra loro.",
+      "vero": false,
+      "spiegazione": "È l'opposto: nel meccanismo descritto da Smith ogni agente decide in modo decentrato e senza accordarsi con gli altri, guidato dal tornaconto personale e dai prezzi. Lo Stato, in questa visione, si limita a tutelare la proprietà e a difendere i confini; il benessere collettivo nasce proprio dall'assenza di coordinamento."
+    },
+    {
+      "id": "u09-q009",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "miglioramento-paretiano",
+        "frontiera-delle-utilita"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Tutti i punti della frontiera delle utilità sono miglioramenti paretiani rispetto a qualsiasi punto interno di partenza.",
+      "vero": false,
+      "spiegazione": "I punti della frontiera sono tutti ottimi paretiani, ma sono miglioramenti paretiani rispetto al punto di partenza solo quelli compresi nell'area delimitata dalle parallele agli assi passanti per quel punto. Gli altri aumentano l'utilità di uno dei due soggetti e riducono quella dell'altro, e quindi non sono miglioramenti paretiani."
+    },
+    {
+      "id": "u09-q010",
+      "lezione": "u09-l1",
+      "livello": "base",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "mano-invisibile",
+        "adam-smith"
+      ],
+      "tipo": "completa",
+      "testo": "Per Adam Smith, il motore del benessere sociale è il tornaconto individuale degli operatori economici, che agiscono in modo {{decentrato}} guidati dai prezzi, senza il coordinamento dello Stato.",
+      "spiegazione": "Il termine indica che ogni agente decide in autonomia, senza accordarsi con gli altri: è la forma di coordinamento propria della mano invisibile, opposta a quella di un pianificatore."
+    },
+    {
+      "id": "u09-q011",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "primo-teorema-dell-economia-del-benessere",
+        "secondo-teorema-dell-economia-del-benessere",
+        "efficienza-paretiana"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi illustri i due teoremi dell'economia del benessere e il rapporto con l'ottimo paretiano e con l'intervento pubblico.",
+      "traccia": "L'ottimo paretiano è un'allocazione in cui non si può migliorare la condizione di qualcuno senza peggiorare quella di un altro. Sulla frontiera delle utilità ogni punto è un ottimo, ma non necessariamente equo.\n\nIl primo teorema afferma che il mercato concorrenziale, con il meccanismo dei prezzi, porta a un ottimo paretiano senza pianificatore: è la formalizzazione della mano invisibile.\n\nIl secondo teorema afferma che qualsiasi punto della frontiera si può raggiungere con il mercato, purché si fissino opportunamente le dotazioni iniziali: serve una redistribuzione prima che il mercato operi, che sembra affidata allo Stato.\n\nIl limite è che i trasferimenti in somma fissa esistono solo nel modello: le imposte reali sono distorsive, e il pianificatore non conosce i prezzi, che nascono dal dialogo tra domanda e offerta.\n\nIl confronto tra i due teoremi aiuta a ricordare la loro funzione: il primo giustifica la fiducia nel mercato come meccanismo di efficienza, il secondo separa il problema dell'efficienza da quello dell'equità, lasciando alla politica la scelta del punto desiderato sulla frontiera. Resta però aperto il problema pratico di come redistribuire senza alterare i comportamenti.",
+      "punti": [
+        {
+          "testo": "L'ottimo paretiano esclude miglioramenti senza danno altrui",
+          "chiavi": [
+            "miglior",
+            "peggior"
+          ]
+        },
+        {
+          "testo": "Il primo teorema dice che il mercato concorrenziale è efficiente",
+          "chiavi": [
+            "primo",
+            "concorrenzial"
+          ]
+        },
+        {
+          "testo": "Il secondo richiede una redistribuzione iniziale delle dotazioni",
+          "chiavi": [
+            "secondo",
+            "dotazioni"
+          ]
+        },
+        {
+          "testo": "I trasferimenti in somma fissa esistono solo nel modello",
+          "chiavi": [
+            "somma fissa",
+            "modello"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q012",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "mano-invisibile",
+        "fallimenti-del-mercato",
+        "economia-mista"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi perché la mano invisibile di Smith non basta a spiegare l'economia di oggi e quali sono le funzioni dello Stato che ne derivano.",
+      "traccia": "La mano invisibile sostiene che il tornaconto individuale e il meccanismo dei prezzi, in modo decentrato, portano al benessere collettivo. Nella lettura classica lo Stato si limita a tutelare la proprietà e difendere i confini.\n\nOggi si sa che il mercato funziona perfettamente solo a certe condizioni, che garantiscono trasparenza e buon funzionamento dei prezzi. Quando mancano ci sono fallimenti del mercato, macroeconomici (le crisi) o microeconomici (singoli mercati o rapporti tra operatori), come l'inquinamento, il riscaldamento globale, la posizione dominante e il monopolio.\n\nPer questo lo Stato svolge funzioni più ampie nell'economia mista, correggendo i fallimenti e, in teoria, redistribuendo le dotazioni iniziali.\n\nNe deriva che l'intervento pubblico non è per forza contrario al mercato: dove le condizioni di concorrenza perfetta mancano, correggere i fallimenti serve proprio a riavvicinarsi all'ottimo. Lo Stato può farlo con regole antitrust, imposte e sussidi, offerta di beni pubblici, informazioni obbligatorie, sempre confrontando i costi dell'intervento con i danni del fallimento che vuole correggere.",
+      "punti": [
+        {
+          "testo": "La mano invisibile porta il tornaconto individuale a produrre benessere",
+          "chiavi": [
+            "tornaconto",
+            "benessere"
+          ]
+        },
+        {
+          "testo": "Funziona solo se i prezzi trasmettono tutte le informazioni",
+          "chiavi": [
+            "prezzi",
+            "informazion"
+          ]
+        },
+        {
+          "testo": "Quando mancano ci sono fallimenti del mercato",
+          "chiavi": [
+            "fallimenti"
+          ]
+        },
+        {
+          "testo": "Lo Stato interviene nell'economia mista",
+          "chiavi": [
+            "stato",
+            "mista"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q013",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "secondo-teorema-dell-economia-del-benessere",
+        "trasferimenti-in-somma-fissa"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine i passaggi con cui, secondo il secondo teorema dell'economia del benessere, si raggiunge un punto della frontiera partendo da un'allocazione iniziale molto iniqua.",
+      "elementi": [
+        "Si parte da un'allocazione iniziale molto iniqua",
+        "Si sceglie il punto più equo della frontiera che si vuole raggiungere",
+        "Il social planner redistribuisce le dotazioni con trasferimenti in somma fissa",
+        "Si lascia operare il mercato, con i prezzi formati in modo decentrato",
+        "Il sistema raggiunge un punto della frontiera"
+      ],
+      "spiegazione": "Prima si sceglie la meta più equa, poi la si prepara redistribuendo le dotazioni senza distorsioni; soltanto dopo i prezzi coordinano le scelte decentrate e portano il sistema sulla frontiera."
+    },
+    {
+      "id": "u09-q014",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        71,
+        72
+      ],
+      "concetti": [
+        "frontiera-delle-utilita",
+        "miglioramento-paretiano",
+        "primo-teorema-dell-economia-del-benessere",
+        "secondo-teorema-dell-economia-del-benessere",
+        "trasferimenti-in-somma-fissa"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun concetto dell'economia del benessere, dalla frontiera delle utilità ai due teoremi, alla sua definizione.",
+      "coppie": [
+        [
+          "Frontiera delle utilità",
+          "Insieme delle allocazioni efficienti per due individui"
+        ],
+        [
+          "Miglioramento paretiano",
+          "Cambiamento che avvantaggia qualcuno senza danneggiare nessuno"
+        ],
+        [
+          "Primo teorema",
+          "Il mercato concorrenziale è efficiente in senso paretiano"
+        ],
+        [
+          "Secondo teorema",
+          "Con dotazioni iniziali adatte si raggiunge qualsiasi ottimo"
+        ],
+        [
+          "Trasferimenti in somma fissa",
+          "Spostamenti di risorse che non distorcono i comportamenti"
+        ]
+      ]
+    },
+    {
+      "id": "u09-q015",
+      "lezione": "u09-l2",
+      "livello": "base",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "fallimenti-del-mercato"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quando si ha un fallimento del mercato e perché in quel caso il benessere sociale non è massimo?",
+      "risposta": "Si ha un fallimento del mercato quando il segnale dei prezzi è distorto e il beneficio marginale non è uguale al costo marginale (BMg ≠ CMg). Solo l'uguaglianza tra benefici e costi marginali rende massimi sia il surplus del consumatore sia quello del produttore, e quindi il benessere sociale. Quando viene meno, qualche scambio utile non avviene oppure avviene troppo o troppo poco, e il benessere sociale è inferiore al massimo possibile."
+    },
+    {
+      "id": "u09-q016",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "fallimenti-del-mercato",
+        "asimmetria-informativa",
+        "esternalita",
+        "bene-pubblico-puro"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono le quattro principali ipotesi di fallimento del mercato e quale tra queste comprende il venir meno di uno dei requisiti della concorrenza perfetta?",
+      "risposta": "Sono l'assenza di concorrenza perfetta, le asimmetrie informative, i beni pubblici e le esternalità. La prima comprende ogni caso in cui viene meno uno dei requisiti della concorrenza: offerta frammentata, domanda frammentata, informazione perfetta trasmessa dai prezzi, condizione di price taker dei produttori. Le altre tre riguardano la distribuzione dell'informazione, i beni non escludibili e gli effetti sui terzi."
+    },
+    {
+      "id": "u09-q017",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "monopsonio",
+        "fallimenti-del-mercato"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra potere di monopolio e potere di monopsonio e in che modo entrambi allontanano il mercato dalla concorrenza perfetta?",
+      "risposta": "Il potere di monopolio è quello del venditore che può influire sul prezzo; se è un venditore unico è un monopolista, se sono pochi c'è oligopolio. Il potere di monopsonio è quello dell'acquirente che può influire sul prezzo; se è un acquirente unico è un monopsonista. In entrambi i casi uno dei due lati del mercato non è più price taker e il prezzo non rispecchia più costi e benefici marginali."
+    },
+    {
+      "id": "u09-q018",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "indice-di-herfindahl"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si calcola l'indice di Herfindahl, che valori assume e come si interpretano gli estremi?",
+      "risposta": "Si calcola elevando al quadrato la quota di mercato di ciascuna impresa, cioè il rapporto tra i suoi ricavi e quelli totali del settore, e sommando i risultati: H = Σ (si)². Il valore va da 0 a 1: vicino a zero la concentrazione del potere di mercato è minima, con molte piccole imprese; vicino a uno è massima, fino a valere 1 se una sola impresa fa tutto il mercato (monopolio)."
+    },
+    {
+      "id": "u09-q019",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "indice-di-herfindahl"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In un mercato operano quattro imprese con quote del 50%, 30%, 10% e 10%. Quanto vale l'indice di Herfindahl e quanto varrebbe con dieci imprese uguali?",
+      "risposta": "Con le quote in frazione: H = 0,5² + 0,3² + 0,1² + 0,1² = 0,25 + 0,09 + 0,01 + 0,01 = 0,36. Con dieci imprese uguali ciascuna ha il 10%: H = 10 × 0,1² = 10 × 0,01 = 0,10. Con n imprese uguali l'indice vale 1/n. Il mercato a quattro imprese è dunque molto più concentrato: 0,36 contro 0,10, perché la quota maggiore pesa di più al quadrato."
+    },
+    {
+      "id": "u09-q020",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "collusione",
+        "autorita-garante-della-concorrenza-e-del-mercato"
+      ],
+      "tipo": "multipla",
+      "domanda": "Due imprese non si fondono ma concordano in segreto prezzi e quantità, così da comportarsi come un'unica impresa. Come si chiama questa condotta?",
+      "opzioni": [
+        "Contendibilità",
+        "Monopsonio",
+        "Discriminazione di prezzo",
+        "Collusione"
+      ],
+      "corretta": 3,
+      "spiegazione": "La collusione è l'accordo con cui imprese autonome, senza fondersi, agiscono come un'impresa sola, nascondendolo all'autorità. La contendibilità riguarda l'assenza di barriere all'entrata; il monopsonio ha un solo acquirente; la discriminazione di prezzo è una strategia di un monopolista che pratica prezzi diversi a clienti diversi."
+    },
+    {
+      "id": "u09-q021",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "mercato-contendibile",
+        "barriere-all-entrata"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cosa caratterizza un mercato contendibile?",
+      "opzioni": [
+        "Assenza di barriere all'entrata e all'uscita dal mercato",
+        "Presenza di un solo venditore protetto da un brevetto",
+        "Un unico acquirente in grado di fissare il prezzo",
+        "Accordo tra imprese per mantenere alti i prezzi"
+      ],
+      "corretta": 0,
+      "spiegazione": "Un mercato contendibile è privo di barriere all'entrata e all'uscita: le imprese già presenti tengono bassi i prezzi per scoraggiare i nuovi entranti. Il brevetto è una barriera legale tipica del monopolio, l'unico acquirente è il monopsonio, e l'accordo sui prezzi è una collusione."
+    },
+    {
+      "id": "u09-q022",
+      "lezione": "u09-l2",
+      "livello": "avanzato",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "elasticita-incrociata",
+        "beni-sostituti",
+        "beni-complementari"
+      ],
+      "tipo": "multipla",
+      "domanda": "Per capire se due imprese operano sullo stesso mercato si guarda all'elasticità incrociata dei loro prodotti. Quale conclusione è corretta?",
+      "opzioni": [
+        "Se è positiva, i prodotti sono complementari e appartengono a mercati diversi",
+        "Se è negativa, i prodotti sono sostituti e c'è forte concorrenza",
+        "Se è positiva, i prodotti sono sostituti e stanno nello stesso mercato",
+        "Se è nulla, i prodotti sono sostituti perfetti"
+      ],
+      "corretta": 2,
+      "spiegazione": "Con l'elasticità incrociata positiva, quando sale il prezzo di un bene la domanda dell'altro cresce: i beni sono sostituti, tra loro c'è concorrenza e dunque sono sullo stesso mercato. Se è negativa, sono complementari: non sono sostituti e non concorrono. Elasticità nulla indica che i beni sono indipendenti."
+    },
+    {
+      "id": "u09-q023",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "indice-di-herfindahl"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Un indice di Herfindahl vicino a uno indica che il potere di mercato è molto concentrato, mentre un valore vicino a zero indica una concentrazione minima.",
+      "vero": true,
+      "spiegazione": "L'indice somma i quadrati delle quote di mercato e va da 0 a 1. Se è vicino a zero ci sono molte piccole imprese e il potere di mercato è disperso; se è vicino a uno una sola impresa o pochissime dominano il mercato; il valore è 1 nel monopolio."
+    },
+    {
+      "id": "u09-q024",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "collusione",
+        "autorita-garante-della-concorrenza-e-del-mercato"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La collusione si ha quando due imprese si fondono in una sola, e per questo viene sorvegliata dall'autorità antitrust.",
+      "vero": false,
+      "spiegazione": "Nella collusione le imprese non si fondono: restano autonome ma si accordano, per esempio su prezzi o quantità, per comportarsi come un'impresa sola, nascondendo l'intesa all'autorità. La fusione è un'operazione diversa, soggetta a controllo come concentrazione."
+    },
+    {
+      "id": "u09-q025",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "monopsonio"
+      ],
+      "tipo": "completa",
+      "testo": "Si ha potere di {{monopsonio}} quando è l'acquirente di un prodotto a poter influire sul prezzo; il compratore unico è detto monopsonista, in modo speculare al monopolista.",
+      "spiegazione": "Il termine indica il potere di mercato dal lato della domanda, in contrapposizione al monopolio, che è potere dal lato dell'offerta."
+    },
+    {
+      "id": "u09-q026",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "fallimenti-del-mercato",
+        "indice-di-herfindahl",
+        "collusione"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli degli strumenti per misurare la concorrenza di un mercato e della loro utilità per l'autorità antitrust.",
+      "traccia": "Per misurare la concorrenza si guarda al potere di monopolio e di monopsonio, all'omogeneità dei beni (la sua perdita crea nicchie), al numero delle imprese e alla loro dimensione, di solito misurata con la quota di mercato, cioè il rapporto tra i ricavi dell'impresa e quelli del settore.\n\nL'intensità si valuta con l'interazione strategica e con tre indicatori: la contendibilità, i monopoli legali, le barriere all'entrata.\n\nLa misura tipica della concentrazione è l'indice di Herfindahl, somma dei quadrati delle quote di mercato, da 0 a 1.\n\nL'autorità antitrust usa questi indici per sorvegliare il rischio di collusione e di monopolio, con prezzi più alti e quantità non ottimali.\n\nPer l'autorità antitrust il passaggio decisivo è definire il mercato rilevante: due imprese sono concorrenti solo se i loro prodotti sono sostituti, e questo si verifica con l'elasticità incrociata. Una volta definito il mercato, le quote e l'indice di Herfindahl dicono quanto è concentrato, e l'esame delle barriere all'entrata dice quanto è realmente contendibile.",
+      "punti": [
+        {
+          "testo": "Si guarda al potere di monopolio e di monopsonio",
+          "chiavi": [
+            "monopolio",
+            "monopsonio"
+          ]
+        },
+        {
+          "testo": "La quota di mercato misura la dimensione dell'impresa",
+          "chiavi": [
+            "quota",
+            "ricavi"
+          ]
+        },
+        {
+          "testo": "L'indice di Herfindahl somma i quadrati delle quote",
+          "chiavi": [
+            "quadrat",
+            "herfindahl"
+          ]
+        },
+        {
+          "testo": "L'autorità sorveglia collusione e monopolio",
+          "chiavi": [
+            "autorità",
+            "collusione"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q027",
+      "lezione": "u09-l2",
+      "livello": "avanzato",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "mercato-contendibile",
+        "barriere-all-entrata",
+        "extraprofitto"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi spieghi che cosa è un mercato contendibile e perché le imprese già presenti possono comportarsi in modo concorrenziale anche se sono poche.",
+      "traccia": "Un mercato contendibile è privo di barriere all'entrata e all'uscita: chiunque può entrare e uscire senza ostacoli. In un mercato così le imprese già presenti sanno che prezzi alti, e quindi extraprofitti elevati, attirerebbero nuovi produttori.\n\nPer scoraggiare l'ingresso tengono bassi i prezzi e limitano gli extraprofitti. Perciò il mercato può comportarsi in modo concorrenziale anche con poche imprese.\n\nLa contendibilità è uno dei tre indicatori dell'intensità della concorrenza, insieme alla presenza di monopoli legali e di barriere all'ingresso di ogni genere: se esistono barriere, la minaccia dei nuovi entranti non funziona e le imprese possono mantenere un potere di mercato.\n\nIn conclusione, la contendibilità sposta l'attenzione dalla struttura del mercato al comportamento: il numero di imprese presenti conta meno della possibilità di entrata. Un mercato con poche imprese può comportarsi in modo concorrenziale se i potenziali entranti vincolano i prezzi, mentre un mercato con molte imprese può non farlo se un accordo le porta ad agire come un'impresa sola.",
+      "punti": [
+        {
+          "testo": "Il mercato contendibile non ha barriere all'entrata e all'uscita",
+          "chiavi": [
+            "barriere",
+            "uscita"
+          ]
+        },
+        {
+          "testo": "Prezzi alti attirerebbero nuovi produttori",
+          "chiavi": [
+            "attirer",
+            "nuovi"
+          ]
+        },
+        {
+          "testo": "Le imprese presenti tengono bassi i prezzi",
+          "chiavi": [
+            "bassi",
+            "prezzi"
+          ]
+        },
+        {
+          "testo": "Le barriere riducono la contendibilità",
+          "chiavi": [
+            "barriere",
+            "contendibilit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q028",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "indice-di-herfindahl"
+      ],
+      "tipo": "ordina",
+      "consegna": "Metti in ordine i passaggi per misurare la concentrazione di un settore con l'indice di Herfindahl, partendo dai dati sui ricavi delle imprese.",
+      "elementi": [
+        "Si rilevano i ricavi di ciascuna impresa e quelli totali del settore",
+        "Si calcola la quota di mercato di ciascuna impresa come rapporto dei ricavi",
+        "Si eleva al quadrato ogni quota",
+        "Si sommano i quadrati di tutte le imprese",
+        "Si interpreta il valore tra 0 e 1"
+      ],
+      "spiegazione": "Il calcolo parte dai ricavi, passa per le quote, i loro quadrati e la somma; solo alla fine si legge il valore: vicino a 0 concentrazione minima, vicino a 1 massima."
+    },
+    {
+      "id": "u09-q029",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        73,
+        74
+      ],
+      "concetti": [
+        "monopsonio",
+        "mercato-contendibile",
+        "indice-di-herfindahl",
+        "collusione",
+        "autorita-garante-della-concorrenza-e-del-mercato"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ciascun concetto usato per misurare la concorrenza e il potere di mercato alla sua definizione.",
+      "coppie": [
+        [
+          "Monopsonio",
+          "Un solo acquirente può influire sul prezzo"
+        ],
+        [
+          "Mercato contendibile",
+          "Assenza di barriere all'entrata e all'uscita"
+        ],
+        [
+          "Indice di Herfindahl",
+          "Somma dei quadrati delle quote di mercato"
+        ],
+        [
+          "Collusione",
+          "Accordo occulto tra imprese per comportarsi come una sola"
+        ],
+        [
+          "Autorità antitrust",
+          "Autorità istituita in Italia dalla l. n. 287/1990"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Economia del benessere e fallimenti del mercato",
+    "figli": [
+      {
+        "testo": "Il problema del ruolo dello Stato",
+        "figli": [
+          {
+            "testo": "Quesito di fondo",
+            "nota": "se il mercato è efficiente, che ruolo ha lo Stato?"
+          },
+          {
+            "testo": "Economia del benessere",
+            "nota": "criterio: efficienza paretiana",
+            "concetto": "economia-del-benessere"
+          },
+          {
+            "testo": "Economia mista",
+            "nota": "mercato e Stato insieme",
+            "concetto": "economia-mista"
+          },
+          {
+            "testo": "Mano invisibile",
+            "nota": "il tornaconto individuale produce benessere",
+            "concetto": "mano-invisibile",
+            "figli": [
+              {
+                "testo": "Adam Smith",
+                "nota": "Stato limitato a proprietà e confini",
+                "concetto": "adam-smith"
+              }
+            ]
+          },
+          {
+            "testo": "Scelte decentrate",
+            "nota": "guidate dai prezzi, senza coordinamento"
+          }
+        ]
+      },
+      {
+        "testo": "Efficienza paretiana",
+        "figli": [
+          {
+            "testo": "Vilfredo Pareto",
+            "nota": "ha dato il nome all'ottimo",
+            "concetto": "vilfredo-pareto"
+          },
+          {
+            "testo": "Efficienza paretiana",
+            "nota": "nessuno migliora senza danno altrui",
+            "concetto": "efficienza-paretiana",
+            "figli": [
+              {
+                "testo": "Frontiera delle utilità",
+                "nota": "tutti i punti sono ottimi",
+                "concetto": "frontiera-delle-utilita"
+              },
+              {
+                "testo": "Miglioramento paretiano",
+                "nota": "qualcuno guadagna, nessuno perde",
+                "concetto": "miglioramento-paretiano"
+              },
+              {
+                "testo": "Punti interni",
+                "nota": "inefficienti: entrambi possono guadagnare"
+              }
+            ]
+          },
+          {
+            "testo": "Stato iniziale",
+            "nota": "l'efficienza può convivere con l'iniquità"
+          }
+        ]
+      },
+      {
+        "testo": "I due teoremi",
+        "figli": [
+          {
+            "testo": "Primo teorema",
+            "nota": "mercato concorrenziale efficiente",
+            "concetto": "primo-teorema-dell-economia-del-benessere"
+          },
+          {
+            "testo": "Secondo teorema",
+            "nota": "ogni ottimo con dotazioni adatte",
+            "concetto": "secondo-teorema-dell-economia-del-benessere",
+            "figli": [
+              {
+                "testo": "Dotazioni iniziali",
+                "nota": "da redistribuire prima del mercato"
+              },
+              {
+                "testo": "Trasferimenti in somma fissa",
+                "nota": "esistono solo nel modello",
+                "concetto": "trasferimenti-in-somma-fissa",
+                "figli": [
+                  {
+                    "testo": "Poll tax",
+                    "nota": "tentativo di tributo in somma fissa"
+                  }
+                ]
+              },
+              {
+                "testo": "Social planner",
+                "nota": "redistribuisce prima del mercato"
+              }
+            ]
+          },
+          {
+            "testo": "Limite pratico",
+            "nota": "le imposte reali sono distorsive"
+          }
+        ]
+      },
+      {
+        "testo": "Fallimenti del mercato",
+        "figli": [
+          {
+            "testo": "Fallimenti del mercato",
+            "nota": "BMg ≠ CMg",
+            "concetto": "fallimenti-del-mercato",
+            "figli": [
+              {
+                "testo": "Fallimenti macroeconomici",
+                "nota": "le crisi"
+              },
+              {
+                "testo": "Fallimenti microeconomici",
+                "nota": "inquinamento, posizione dominante"
+              }
+            ]
+          },
+          {
+            "testo": "Assenza di concorrenza perfetta",
+            "nota": "manca un requisito della concorrenza"
+          },
+          {
+            "testo": "Asimmetrie informative",
+            "nota": "una parte sa più dell'altra",
+            "concetto": "asimmetria-informativa"
+          },
+          {
+            "testo": "Beni pubblici",
+            "nota": "il mercato non li produce in modo efficiente",
+            "concetto": "bene-pubblico-puro"
+          },
+          {
+            "testo": "Esternalità",
+            "nota": "effetti su terzi non compensati",
+            "concetto": "esternalita"
+          }
+        ]
+      },
+      {
+        "testo": "Misura della concorrenza",
+        "figli": [
+          {
+            "testo": "Potere di monopolio",
+            "nota": "un venditore influisce sul prezzo"
+          },
+          {
+            "testo": "Monopsonio",
+            "nota": "un acquirente influisce sul prezzo",
+            "concetto": "monopsonio"
+          },
+          {
+            "testo": "Omogeneità dei beni",
+            "nota": "la sua perdita crea nicchie"
+          },
+          {
+            "testo": "Numero e dimensione delle imprese",
+            "nota": "la dimensione si misura con la quota"
+          },
+          {
+            "testo": "Variabile strategica",
+            "nota": "quantità (Cournot) o prezzo (Bertrand)"
+          },
+          {
+            "testo": "Quota di mercato",
+            "nota": "ricavi dell'impresa su ricavi del settore"
+          },
+          {
+            "testo": "Intensità della concorrenza",
+            "nota": "grado di interazione strategica",
+            "figli": [
+              {
+                "testo": "Beni sostituti",
+                "nota": "stesso mercato",
+                "concetto": "beni-sostituti"
+              },
+              {
+                "testo": "Elasticità incrociata",
+                "nota": "positiva per i sostituti",
+                "concetto": "elasticita-incrociata"
+              },
+              {
+                "testo": "Mercato contendibile",
+                "nota": "senza barriere in entrata e uscita",
+                "concetto": "mercato-contendibile"
+              },
+              {
+                "testo": "Barriere all'entrata",
+                "nota": "di ogni genere",
+                "concetto": "barriere-all-entrata"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Concentrazione e collusione",
+        "figli": [
+          {
+            "testo": "Indice di Herfindahl",
+            "nota": "somma dei quadrati delle quote",
+            "concetto": "indice-di-herfindahl",
+            "figli": [
+              {
+                "testo": "Formula",
+                "nota": "H = Σ (si)²"
+              },
+              {
+                "testo": "Valori",
+                "nota": "0 concentrazione minima, 1 massima"
+              }
+            ]
+          },
+          {
+            "testo": "Collusione",
+            "nota": "accordo occulto tra imprese",
+            "concetto": "collusione"
+          },
+          {
+            "testo": "Autorità garante della concorrenza e del mercato",
+            "nota": "l. n. 287/1990",
+            "concetto": "autorita-garante-della-concorrenza-e-del-mercato",
+            "figli": [
+              {
+                "testo": "Intese restrittive",
+                "nota": "vietate dall'art. 2 l. n. 287/1990"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

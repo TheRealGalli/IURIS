@@ -1,0 +1,1044 @@
+{
+  "voci": [
+    {
+      "id": "certificato-digitale",
+      "oltre": "Un ente riceve due documenti. Il primo reca la firma di una persona, il secondo è munito di un sigillo riferito a un’organizzazione. Per interpretarli conviene individuare anzitutto il tipo di certificato. Quello di firma identifica il firmatario, che è una persona fisica. Quello di sigillo si riferisce alla persona giuridica da cui provengono i dati.\n\nUna seconda domanda riguarda il potere esercitato. Se il direttore firma un contratto per conto di una società, la verifica della firma riguarda la persona che ha sottoscritto. Per stabilire se potesse impegnare la società occorre accertare anche i poteri di rappresentanza, per esempio esaminando la procura ed eventuali limiti di importo.",
+      "daSapere": [
+        "Il certificato di firma riguarda una persona fisica.",
+        "La rappresentanza richiede una verifica distinta."
+      ],
+      "fonti": [
+        {
+          "titolo": "AgID, Firme e sigilli elettronici",
+          "url": "https://www.agid.gov.it/sites/default/files/repository_files/tipologie_di_firme_e_sigilli_elettronici_v1_dicembre_2019.pdf#page=8"
+        },
+        {
+          "titolo": "EUR-Lex, Regolamento eIDAS",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A02014R0910-20241018#page=40"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "certificato-digitale",
+          "a": "regolamento-eidas",
+          "tipo": "collegato",
+          "etichetta": "è disciplinato dal"
+        }
+      ]
+    },
+    {
+      "id": "autorita-di-certificazione",
+      "oltre": "Un’impresa presenta un’offerta dichiarando che il fornitore della sua firma elettronica è qualificato. Il controllo richiede di individuare sia il soggetto sia il servizio offerto. Lo stesso operatore può svolgere più attività e la qualifica riguarda i servizi per i quali è stata riconosciuta. Gli elenchi di fiducia pubblicati dalle autorità competenti consentono di ricostruire questa informazione.\n\nNel controllo di una pratica è utile annotare il nome esatto del servizio, il prestatore indicato nel certificato e il periodo rilevante. Un marchio commerciale può riunire più prodotti. Il riferimento al solo marchio lascia quindi incerto quale prestazione sia stata utilizzata per quello specifico documento.",
+      "daSapere": [
+        "Il controllo riguarda lo specifico servizio.",
+        "L’elenco di fiducia identifica prestatore e servizi qualificati."
+      ],
+      "fonti": [
+        {
+          "titolo": "AgID, Firme e sigilli elettronici",
+          "url": "https://www.agid.gov.it/sites/default/files/repository_files/tipologie_di_firme_e_sigilli_elettronici_v1_dicembre_2019.pdf#page=8"
+        },
+        {
+          "titolo": "AgID, Firma elettronica qualificata",
+          "url": "https://www.agid.gov.it/it/notizie/firma-elettronica-qualificata-aggiornati-i-certificati-la-verifica-della-lista-dei"
+        }
+      ]
+    },
+    {
+      "id": "revoca-e-sospensione-dei-certificati",
+      "oltre": "Una verifica svolta a novembre segnala che un certificato è stato revocato a settembre. Il documento, secondo il mittente, era stato firmato a giugno. L’ordine delle date è importante perché il regolamento europeo fa decorrere la perdita di validità dal momento della revoca. Per valutare la firma precedente occorre stabilire con elementi affidabili quando sia stata apposta e quale fosse allora lo stato del certificato.\n\nLa sospensione pone un problema simile ma delimitato nel tempo. Dove è prevista, il certificato perde validità per il periodo indicato. È quindi utile tracciare su una linea temporale l’istante della firma, l’inizio della sospensione, la sua eventuale fine e il momento del controllo.",
+      "daSapere": [
+        "La revoca è definitiva dal momento in cui opera.",
+        "La sospensione ha un intervallo identificabile."
+      ],
+      "fonti": [
+        {
+          "titolo": "EUR-Lex, Regolamento eIDAS",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A02014R0910-20241018#page=40"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "revoca-e-sospensione-dei-certificati",
+          "a": "firma-digitale",
+          "tipo": "collegato",
+          "etichetta": "incidono sulla verifica della"
+        }
+      ]
+    },
+    {
+      "id": "firma-digitale",
+      "oltre": "Un contratto è stato sottoscritto e inviato insieme a una tabella con il dettaglio dei prezzi. Il destinatario apre il contratto e trova un’indicazione di firma valida. Prima di attribuire lo stesso risultato alla tabella deve capire se questa fosse incorporata nel documento sottoscritto oppure allegata come file distinto al messaggio.\n\nLa firma si riferisce ai dati ai quali è associata. Un allegato esterno può avere una propria sottoscrizione o essere richiamato nel contratto con modalità che ne rendano identificabile il contenuto. Per ricostruire l’accordo occorre quindi conservare la versione ricevuta e distinguere i dati effettivamente sottoscritti dal contesto in cui sono stati trasmessi.",
+      "daSapere": [
+        "Individuare il contenuto coperto da ogni firma.",
+        "Tenere distinti sottoscrizione e invio degli allegati."
+      ],
+      "fonti": [
+        {
+          "titolo": "AgID, Firme e sigilli elettronici",
+          "url": "https://www.agid.gov.it/sites/default/files/repository_files/tipologie_di_firme_e_sigilli_elettronici_v1_dicembre_2019.pdf#page=8"
+        },
+        {
+          "titolo": "Gazzetta Ufficiale, CAD, art. 20",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2019/06/14/138/sg/pdf#page=15"
+        }
+      ]
+    },
+    {
+      "id": "documento-informatico",
+      "oltre": "Un’amministrazione riceve una dichiarazione formata sul proprio portale e una scansione di un modulo scritto a mano. Entrambe si possono leggere su uno schermo, ma sono nate in modo diverso. Nel primo caso è possibile ricostruire il processo di identificazione dell’autore e di formazione della dichiarazione. Nel secondo occorre valutare anche il rapporto fra il file e il foglio da cui proviene.\n\nQuesta differenza suggerisce quali informazioni conservare assieme all’atto. La data di acquisizione, il soggetto che lo ha formato e il collegamento alla pratica aiutano a interpretarlo nel tempo. Il formato del file, considerato isolatamente, dice poco sulle modalità con cui il contenuto è stato prodotto.",
+      "daSapere": [
+        "Ricostruire come è nato il documento.",
+        "Conservare il collegamento tra atto, autore e pratica."
+      ],
+      "fonti": [
+        {
+          "titolo": "Gazzetta Ufficiale, CAD, art. 20",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2019/06/14/138/sg/pdf#page=15"
+        },
+        {
+          "titolo": "AgID, Documento informatico",
+          "url": "https://www.agid.gov.it/it/piattaforme/sistema-gestione-procedimenti-amministrativi/documento-informatico"
+        }
+      ]
+    },
+    {
+      "id": "firme-elettroniche",
+      "oltre": "Un esercizio chiede se la firma avanzata sia sufficiente per un contratto. La prima verifica riguarda il tipo di atto. La disciplina generale del documento informatico riconosce alla firma avanzata determinati effetti sulla forma e sulla prova. Alcuni atti sono però soggetti a una regola più specifica.\n\nPer le scritture private informatiche indicate ai numeri da 1 a 12 del primo comma dell’art. 1350 c.c., salva la sottoscrizione autenticata, il Codice dell’amministrazione digitale richiede la firma qualificata o digitale a pena di nullità. In un caso di trasferimento della proprietà di un immobile bisogna quindi partire dalla disciplina di quel contratto prima di valutare lo strumento adoperato.",
+      "daSapere": [
+        "Verificare prima il requisito di forma dell’atto.",
+        "Per le scritture indicate opera la disciplina speciale del CAD."
+      ],
+      "fonti": [
+        {
+          "titolo": "Gazzetta Ufficiale, CAD, art. 20",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2019/06/14/138/sg/pdf#page=15"
+        },
+        {
+          "titolo": "Gazzetta Ufficiale, CAD, art. 21",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2019/06/14/138/sg/pdf#page=15"
+        },
+        {
+          "titolo": "AgID, Firme e sigilli elettronici",
+          "url": "https://www.agid.gov.it/sites/default/files/repository_files/tipologie_di_firme_e_sigilli_elettronici_v1_dicembre_2019.pdf#page=8"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "firme-elettroniche",
+          "a": "scrittura-privata",
+          "tipo": "collegato",
+          "etichetta": "possono dare efficacia di"
+        }
+      ]
+    },
+    {
+      "id": "regolamento-eidas",
+      "oltre": "Un cittadino si identifica sul portale di un altro Stato membro, sottoscrive una dichiarazione e riceve una ricevuta. La sequenza riunisce problemi differenti. L’identificazione riguarda l’accesso al servizio, la firma lega la persona alla dichiarazione, la ricevuta documenta un passaggio della pratica. Il regolamento offre un quadro comune per riconoscere e valutare strumenti elettronici anche oltre i confini nazionali.\n\nLa riforma del 2024 ha esteso il quadro europeo ai portafogli di identità digitale e alle attestazioni elettroniche di attributi. L’interessato può così dover dimostrare una qualità specifica, come il possesso di un titolo, separatamente dalla necessità di sottoscrivere una domanda o di ricevere una comunicazione.",
+      "daSapere": [
+        "Separare l’identificazione dalla sottoscrizione.",
+        "Il quadro riformato comprende gli attestati elettronici di attributi."
+      ],
+      "fonti": [
+        {
+          "titolo": "AgID, Firme e sigilli elettronici",
+          "url": "https://www.agid.gov.it/sites/default/files/repository_files/tipologie_di_firme_e_sigilli_elettronici_v1_dicembre_2019.pdf#page=8"
+        },
+        {
+          "titolo": "EUR-Lex, Regolamento eIDAS",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A02014R0910-20241018#page=40"
+        },
+        {
+          "titolo": "EUR-Lex, Regolamento (UE) 2024/1183",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=celex%3A32024R1183"
+        }
+      ]
+    },
+    {
+      "id": "codice-dell-amministrazione-digitale",
+      "oltre": "Per risolvere un problema di forma elettronica conviene leggere insieme tre livelli di disciplina. Il codice civile indica quali atti richiedono la forma scritta e quale efficacia probatoria può avere una scrittura riconosciuta. Il Codice dell’amministrazione digitale stabilisce a quali condizioni il documento informatico soddisfa quei requisiti. Le linee guida precisano come realizzare i processi tecnici richiamati dalla legge.\n\nSi immagini un modulo formato dopo che l’utente è stato identificato sul portale. Per valutarlo occorre ancora accertare come il testo sia stato associato a quella persona e quali garanzie ne assicurino integrità e immodificabilità. Registrare il solo accesso al portale non risolve questi ulteriori passaggi.",
+      "daSapere": [
+        "Coordinare codice civile, CAD e regole tecniche.",
+        "Esaminare l’intero processo di formazione dell’atto."
+      ],
+      "fonti": [
+        {
+          "titolo": "Gazzetta Ufficiale, CAD, art. 20",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2019/06/14/138/sg/pdf#page=15"
+        },
+        {
+          "titolo": "Gazzetta Ufficiale, CAD, art. 21",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2019/06/14/138/sg/pdf#page=15"
+        },
+        {
+          "titolo": "AgID, Documento informatico",
+          "url": "https://www.agid.gov.it/it/piattaforme/sistema-gestione-procedimenti-amministrativi/documento-informatico"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "codice-dell-amministrazione-digitale",
+          "a": "scrittura-privata",
+          "tipo": "collegato",
+          "etichetta": "disciplina gli effetti di"
+        }
+      ]
+    },
+    {
+      "id": "agenzia-per-l-italia-digitale",
+      "oltre": "Un comune deve aggiornare il proprio manuale di gestione documentale. Nel reperire i materiali pubblicati dall’Agenzia incontra documenti con funzioni diverse. Le linee guida sulla formazione, gestione e conservazione indicano i requisiti da rispettare nel ciclo di vita del documento. Gli elenchi dei prestatori qualificati consentono invece di verificare a quale operatore e servizio si riferisce una determinata attestazione.\n\nLa differenza orienta la ricerca della fonte. Per capire come organizzare i metadati di un fascicolo occorre individuare la versione pertinente delle linee guida e i relativi allegati. Per verificare un servizio fiduciario bisogna consultare l’elenco, identificare il servizio e controllarne lo stato nel periodo interessato.",
+      "daSapere": [
+        "Le linee guida descrivono requisiti e processi.",
+        "Gli elenchi qualificano servizi individuati."
+      ],
+      "fonti": [
+        {
+          "titolo": "AgID, Firma elettronica qualificata",
+          "url": "https://www.agid.gov.it/it/notizie/firma-elettronica-qualificata-aggiornati-i-certificati-la-verifica-della-lista-dei"
+        },
+        {
+          "titolo": "AgID, Documento informatico",
+          "url": "https://www.agid.gov.it/it/piattaforme/sistema-gestione-procedimenti-amministrativi/documento-informatico"
+        },
+        {
+          "titolo": "AgID, Domicilio digitale",
+          "url": "https://www.agid.gov.it/it/piattaforme/inad.html"
+        }
+      ]
+    },
+    {
+      "id": "portafoglio-europeo-di-identita-digitale",
+      "oltre": "Un servizio riservato ai maggiorenni deve accertare che l’utente abbia superato una soglia di età. Il documento di identità completo contiene molte altre informazioni, tra cui la data di nascita esatta. La comunicazione selettiva degli attributi permette di ragionare sulla sola informazione necessaria per quella operazione.\n\nSi possono distinguere tre soggetti. Un emittente attendibile attesta la caratteristica, il titolare gestisce la presentazione tramite il portafoglio e il soggetto che offre il servizio verifica l’attestazione ricevuta. Questo esempio spiega il rapporto con la minimizzazione dei dati. La qualità dell’accertamento dipende dalla fonte dell’attributo, mentre la quantità di informazioni da comunicare dipende dalla finalità del controllo.",
+      "daSapere": [
+        "Un attributo può bastare a dimostrare un requisito.",
+        "Emittente, titolare e verificatore svolgono compiti diversi."
+      ],
+      "fonti": [
+        {
+          "titolo": "EUR-Lex, Regolamento (UE) 2024/1183",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=celex%3A32024R1183"
+        },
+        {
+          "titolo": "Commissione europea, Portafoglio europeo di identità digitale",
+          "url": "https://ec.europa.eu/digital-building-blocks/sites/pages/viewpage.action?pageId=930450955"
+        }
+      ]
+    },
+    {
+      "id": "scrittura-privata",
+      "oltre": "Un fornitore sottoscrive una dichiarazione secondo cui tutte le prestazioni sono state eseguite entro il termine concordato. La controparte ammette che il documento provenga dal fornitore ma contesta la data effettiva di consegna. Per analizzare la lite occorre distinguere la provenienza della dichiarazione dalla corrispondenza del suo contenuto ai fatti.\n\nL’efficacia richiamata dall’art. 2702 c.c. riguarda la provenienza delle dichiarazioni. La consegna può richiedere l’esame di altri elementi, come i verbali di ricevimento e la corrispondenza intercorsa tra le parti. Nel caso di un documento informatico si verifica preliminarmente se la sottoscrizione o il processo di formazione gli attribuiscano l’efficacia prevista per la scrittura privata.",
+      "daSapere": [
+        "Provenienza e verità del fatto dichiarato sono questioni distinte.",
+        "Verificare anche la modalità di formazione del documento."
+      ],
+      "fonti": [
+        {
+          "titolo": "Gazzetta Ufficiale, CAD, art. 20",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2019/06/14/138/sg/pdf#page=15"
+        },
+        {
+          "titolo": "Gazzetta Ufficiale, Codice civile, art. 2702",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2005/05/16/112/so/93/sg/pdf#page=39"
+        }
+      ]
+    },
+    {
+      "id": "posta-elettronica",
+      "oltre": "Una studentessa spedisce una domanda alle 19 e spegne il computer. Il docente la legge il mattino dopo da un altro dispositivo. La differenza fra i due orari dipende dal carattere asincrono del servizio. Una volta affidato al sistema di posta, il messaggio può raggiungere la casella del destinatario anche se quest’ultimo non sta utilizzando un programma di lettura.\n\nÈ utile distinguere l’interfaccia visibile dal servizio sottostante. Sul portale di posta l’utente usa un browser e compie tutte le operazioni dalla stessa pagina. Dietro quell’interfaccia restano distinti il trasferimento verso altri sistemi di posta e la successiva consultazione dei messaggi che si trovano nella casella.",
+      "daSapere": [
+        "Mittente e destinatario possono collegarsi in momenti diversi.",
+        "Ricezione nella casella e lettura sono eventi separati."
+      ],
+      "fonti": [
+        {
+          "titolo": "IETF, Simple Mail Transfer Protocol, RFC 5321",
+          "url": "https://www.rfc-editor.org/rfc/rfc5321"
+        },
+        {
+          "titolo": "IETF, Post Office Protocol, RFC 1939",
+          "url": "https://www.rfc-editor.org/rfc/rfc1939"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "posta-elettronica",
+          "a": "modello-client-server",
+          "tipo": "collegato",
+          "etichetta": "si avvale del"
+        }
+      ]
+    },
+    {
+      "id": "protocolli-smtp-e-pop3",
+      "oltre": "Un utente riesce a scaricare i messaggi ma non a spedirli. Il risultato è compatibile con il funzionamento di due servizi separati. SMTP disciplina il trasferimento della posta e le risposte che accompagnano la presa in carico di un messaggio. POP3 consente al programma dell’utente di operare sui messaggi già disponibili nella casella remota.\n\nAnche il prelievo e la cancellazione sono operazioni diverse. In POP3 la richiesta di scaricare un messaggio si distingue dal comando che lo contrassegna per l’eliminazione. La rimozione viene eseguita nella fase di aggiornamento prevista dal protocollo. Questo spiega perché un messaggio già scaricato possa talvolta restare disponibile anche sul server.",
+      "daSapere": [
+        "SMTP trasferisce la posta tra sistemi.",
+        "In POP3 scaricare e cancellare sono operazioni distinte."
+      ],
+      "fonti": [
+        {
+          "titolo": "IETF, Simple Mail Transfer Protocol, RFC 5321",
+          "url": "https://www.rfc-editor.org/rfc/rfc5321"
+        },
+        {
+          "titolo": "IETF, Post Office Protocol, RFC 1939",
+          "url": "https://www.rfc-editor.org/rfc/rfc1939"
+        }
+      ]
+    },
+    {
+      "id": "posta-elettronica-certificata",
+      "oltre": "Uno studio deve dimostrare di avere comunicato una disdetta. La prima verifica riguarda l’indirizzo al quale il messaggio è stato spedito. La seconda riguarda la sequenza di attestazioni generate dai gestori. La terza riguarda il contenuto effettivamente trasmesso, compresa la versione della disdetta che figurava tra gli allegati.\n\nLa disponibilità di una conferma di consegna aiuta a ricostruire il momento in cui il messaggio ha raggiunto la casella indicata. Rimangono da esaminare la correttezza dell’indirizzo rispetto al rapporto e l’eventuale requisito di sottoscrizione dell’atto. Conservare il messaggio e le ricevute nel loro formato originario agevola queste verifiche e permette di confrontare le informazioni prodotte dai gestori.",
+      "daSapere": [
+        "Accertare l’indirizzo pertinente alla comunicazione.",
+        "Esaminare insieme messaggio, allegati e ricevute."
+      ],
+      "fonti": [
+        {
+          "titolo": "AgID, Posta elettronica certificata",
+          "url": "https://www.agid.gov.it/it/piattaforme/posta-elettronica-certificata"
+        },
+        {
+          "titolo": "Gazzetta Ufficiale, Regole tecniche PEC, art. 13",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2005/11/15/266/sg/pdf#page=21"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "posta-elettronica-certificata",
+          "a": "ricevute-pec",
+          "tipo": "collegato",
+          "etichetta": "produce le"
+        }
+      ]
+    },
+    {
+      "id": "gestore-pec",
+      "oltre": "Il mittente e il destinatario possono utilizzare fornitori diversi. Per ricostruire un invio si possono allora disegnare quattro colonne sul foglio, una per il mittente, una per ciascuno dei due gestori e una per il destinatario. Ogni attestazione ha un autore e un destinatario che si possono collocare in queste colonne.\n\nL’accettazione torna al mittente dal proprio gestore. La presa in carico viaggia fra i due gestori. La conferma finale proviene dal lato del destinatario ed è destinata al mittente. La distinzione aiuta a capire perché chi accede alla propria casella vede normalmente due ricevute positive anche quando nel circuito sono stati scambiati più messaggi di servizio.",
+      "daSapere": [
+        "La presa in carico è uno scambio tra gestori.",
+        "L’utente conserva le ricevute che gli sono destinate."
+      ],
+      "fonti": [
+        {
+          "titolo": "AgID, Posta elettronica certificata",
+          "url": "https://www.agid.gov.it/it/piattaforme/posta-elettronica-certificata"
+        },
+        {
+          "titolo": "Gazzetta Ufficiale, Regole tecniche PEC, art. 13",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2005/11/15/266/sg/pdf#page=21"
+        }
+      ]
+    },
+    {
+      "id": "ricevute-pec",
+      "oltre": "Una pratica contiene due ricevute con orari differenti. Per capire quale usare occorre prima stabilire quale fatto si vuole documentare. L’accettazione attesta che il gestore del mittente ha preso il messaggio per l’invio. La ricevuta di avvenuta consegna riguarda il recapito nella casella di destinazione, che può avvenire alcuni istanti dopo.\n\nSupponiamo che l’invio abbia tre destinatari. L’esito verso ciascuna casella va ricostruito separatamente, perché una consegna positiva non dimostra l’arrivo alle altre due. Una tabella con indirizzo, identificativo del messaggio, orario e tipo di ricevuta consente di rilevare un eventuale esito mancante senza confonderlo con una conferma riferita a un’altra persona.",
+      "daSapere": [
+        "Verificare quale evento documenta ciascuna ricevuta.",
+        "Per più destinatari controllare ogni singolo esito."
+      ],
+      "fonti": [
+        {
+          "titolo": "AgID, Posta elettronica certificata",
+          "url": "https://www.agid.gov.it/it/piattaforme/posta-elettronica-certificata"
+        },
+        {
+          "titolo": "Gazzetta Ufficiale, Regole tecniche PEC, art. 13",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2005/11/15/266/sg/pdf#page=21"
+        }
+      ]
+    },
+    {
+      "id": "mancata-consegna-pec",
+      "oltre": "Un invio è stato accettato alle otto del mattino. Il gestore del mittente non riceve né la presa in carico né la ricevuta di consegna nelle dodici ore successive all’inoltro, avvenuto nello stesso momento. Alle venti scatta il primo avviso previsto dalle regole tecniche. Il messaggio potrebbe ancora arrivare.\n\nPer il controllo successivo conta se sia pervenuta la conferma di consegna entro ventiquattro ore dall’inoltro. Se manca, il mittente riceve l’avviso di mancata consegna. L’esempio mostra perché l’arrivo della sola presa in carico cambia la valutazione al primo controllo ma lascia aperta la questione al secondo. Un rifiuto iniziale in fase di accettazione segue invece un percorso diverso.",
+      "daSapere": [
+        "Dopo dodici ore rileva l’assenza di entrambe le ricevute.",
+        "Dopo ventiquattro ore rileva la conferma di consegna."
+      ],
+      "fonti": [
+        {
+          "titolo": "Gazzetta Ufficiale, Regole tecniche PEC, art. 13",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2005/11/15/266/sg/pdf#page=21"
+        },
+        {
+          "titolo": "AgID, Posta elettronica certificata",
+          "url": "https://www.agid.gov.it/it/piattaforme/posta-elettronica-certificata"
+        }
+      ]
+    },
+    {
+      "id": "domicilio-digitale",
+      "oltre": "Uno stesso professionista riceve comunicazioni relative all’attività e altre che riguardano la sua vita privata. Per scegliere il recapito da consultare occorre identificare la veste in cui la persona è destinataria dell’atto e le regole applicabili alla singola comunicazione. La presenza di un indirizzo nella firma di un messaggio ordinario lascia irrisolta questa domanda.\n\nPer le persone fisiche l’indice nazionale consente di rendere conoscibile il domicilio eletto. Le linee guida disciplinano anche la gestione e le variazioni. Per ricostruire un invio avvenuto in passato è perciò utile documentare quando è stata eseguita la consultazione. Una ricerca ripetuta mesi dopo potrebbe restituire un indirizzo aggiornato.",
+      "daSapere": [
+        "Individuare la qualità in cui si riceve l’atto.",
+        "Annotare la data di consultazione del recapito."
+      ],
+      "fonti": [
+        {
+          "titolo": "AgID, Linee guida INAD",
+          "url": "https://www.agid.gov.it/sites/default/files/repository_files/linee_guida_inad_ex_art._6quater_cad_0.pdf#page=7"
+        },
+        {
+          "titolo": "AgID, Domicilio digitale",
+          "url": "https://www.agid.gov.it/it/piattaforme/inad.html"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "domicilio-digitale",
+          "a": "identita-digitale",
+          "tipo": "collegato",
+          "etichetta": "si elegge online mediante"
+        }
+      ]
+    },
+    {
+      "id": "indice-nazionale-domicili-digitali",
+      "oltre": "Per risolvere un esercizio sugli indici si può partire da tre comunicazioni. La prima è indirizzata a un cittadino che ha eletto il proprio domicilio digitale. La seconda è diretta a una società iscritta nel registro delle imprese. La terza riguarda un ufficio comunale. L’individuazione dell’elenco pertinente precede la ricerca del singolo indirizzo.\n\nPer il cittadino si consulta INAD, per l’impresa INI-PEC, per l’amministrazione IPA. La posizione dei professionisti richiede un passaggio aggiuntivo, perché i dati professionali possono concorrere anche alla formazione delle posizioni presenti in INAD. La disciplina dello specifico invio determina quale elenco sia utilizzabile per lo scopo concreto.",
+      "daSapere": [
+        "Distinguere persona, attività professionale e ufficio pubblico.",
+        "Gli indici hanno ambiti che possono intersecarsi."
+      ],
+      "fonti": [
+        {
+          "titolo": "AgID, Domicilio digitale",
+          "url": "https://www.agid.gov.it/it/piattaforme/inad.html"
+        },
+        {
+          "titolo": "AgID, Linee guida INAD",
+          "url": "https://www.agid.gov.it/sites/default/files/repository_files/linee_guida_inad_ex_art._6quater_cad_0.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "identita-digitale",
+      "oltre": "Sul portale di un ente compaiono due passaggi successivi. Il primo chiede alla persona di identificarsi. Il secondo le permette di scegliere se operare in proprio oppure per un’organizzazione. Il primo passaggio stabilisce chi sta accedendo. Il secondo presuppone che il servizio disponga anche delle informazioni necessarie per riconoscere una delega o una funzione.\n\nSi capisce così perché una persona correttamente autenticata possa vedere soltanto una parte delle pratiche. L’identificazione e l’autorizzazione rispondono a domande diverse. Lo stesso criterio vale quando il portale permette di preparare una domanda e, con un’operazione successiva, di confermarne il contenuto secondo la procedura richiesta dall’amministrazione.",
+      "daSapere": [
+        "L’autenticazione riconosce l’utente.",
+        "L’abilitazione determina quali operazioni può compiere."
+      ],
+      "fonti": [
+        {
+          "titolo": "Dipartimento per la trasformazione digitale, SPID",
+          "url": "https://www.spid.gov.it/cos-e-spid/"
+        },
+        {
+          "titolo": "AgID, Domicilio digitale",
+          "url": "https://www.agid.gov.it/it/piattaforme/inad.html"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "identita-digitale",
+          "a": "firme-elettroniche",
+          "tipo": "collegato",
+          "etichetta": "si distingue dalle"
+        }
+      ]
+    },
+    {
+      "id": "spid",
+      "oltre": "Nella procedura di elezione del domicilio digitale il cittadino può usare SPID per farsi riconoscere dal portale. Una volta effettuato l’accesso, sceglie l’indirizzo destinato alle comunicazioni. Può quindi incontrare due indirizzi di posta con funzioni diverse, quello utilizzato nei rapporti con il gestore dell’identità e quello che intende rendere disponibile come recapito legale.\n\nLa distinzione permette di rispondere a una domanda pratica. Se cambia il recapito scelto per le comunicazioni aventi valore legale, la persona dovrà verificare la propria posizione nell’indice e utilizzare la procedura di aggiornamento prevista. Modificare soltanto l’indirizzo di contatto nel profilo del gestore riguarda un rapporto diverso.",
+      "daSapere": [
+        "Il gestore dell’identità consente l’accesso al servizio.",
+        "Il recapito legale si gestisce nell’indice pertinente."
+      ],
+      "fonti": [
+        {
+          "titolo": "Dipartimento per la trasformazione digitale, SPID",
+          "url": "https://www.spid.gov.it/cos-e-spid/"
+        },
+        {
+          "titolo": "AgID, Domicilio digitale",
+          "url": "https://www.agid.gov.it/it/piattaforme/inad.html"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "spid",
+          "a": "domicilio-digitale",
+          "tipo": "collegato",
+          "etichetta": "permette di eleggere il"
+        }
+      ]
+    },
+    {
+      "id": "informatica-giuridica",
+      "oltre": "Per distinguere le applicazioni informatiche al diritto dalle regole giuridiche sulla tecnologia, si può partire da un unico caso. Un avvocato cerca il testo di una disposizione, prepara una memoria e la inserisce in un procedimento telematico. La classificazione delle fonti, la ricerca per data e la gestione del fascicolo sono problemi di organizzazione dell’informazione giuridica.\n\nSe l’attenzione si sposta sulle condizioni per la validità del deposito o sulla legittimazione a consultare i documenti, la tecnologia diventa anche oggetto di regole. I due piani si incontrano quando una prescrizione giuridica viene tradotta in una funzione del servizio, come la distinzione tra profili di accesso per ruoli differenti.",
+      "daSapere": [
+        "Individuare il compito svolto dallo strumento.",
+        "Distinguere l’organizzazione tecnica dalla regola che la disciplina."
+      ],
+      "fonti": [
+        {
+          "titolo": "Normattiva, Guida all’uso",
+          "url": "https://www.normattiva.it/staticPage/guidaAllUso_Normattiva"
+        },
+        {
+          "titolo": "Ministero della Giustizia, Consultazione dei registri",
+          "url": "https://pst.giustizia.it/PST/it/dettaglio_schede_utente.page?contentId=ACC426&modelId=12"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "informatica-giuridica",
+          "a": "normattiva",
+          "tipo": "collegato",
+          "etichetta": "studia strumenti come"
+        }
+      ]
+    },
+    {
+      "id": "informatica-giuridica-documentale",
+      "oltre": "Un ricercatore vuole sapere come la Corte costituzionale abbia affrontato un tema. Può cominciare dalle massime per ricavare le espressioni giuridiche ricorrenti e gli estremi delle decisioni. Per comprendere i fatti e le ragioni che sorreggono una conclusione dovrà poi tornare alla pronuncia pertinente.\n\nIl passaggio dalla sintesi al documento completo è un esempio di come si organizza un archivio giuridico. Una stessa decisione può dare origine a più massime perché affronta questioni differenti. Contare le massime come se ciascuna corrispondesse a una sentenza autonoma altererebbe il risultato di una ricerca quantitativa. Prima di contare occorre pertanto stabilire quale sia l’unità documentale da considerare.",
+      "daSapere": [
+        "Una decisione può dare origine a più massime.",
+        "Definire l’unità di analisi prima di contare i risultati."
+      ],
+      "fonti": [
+        {
+          "titolo": "Normattiva, Guida all’uso",
+          "url": "https://www.normattiva.it/staticPage/guidaAllUso_Normattiva"
+        },
+        {
+          "titolo": "Corte costituzionale, Ricerca delle pronunce",
+          "url": "https://www.cortecostituzionale.it/ricerca-massime"
+        }
+      ]
+    },
+    {
+      "id": "banca-dati-giuridica",
+      "oltre": "Due archivi restituiscono numeri diversi per una ricerca sul principio di uguaglianza. Prima di attribuire il divario a un errore si confrontano gli insiemi di documenti interrogati. Un archivio può contenere testi normativi, un altro massime di pronunce. Altre differenze possono derivare dall’intervallo temporale coperto o dai campi sui quali opera la ricerca.\n\nPer rendere verificabile il risultato di una tesi conviene indicare la raccolta utilizzata, la data della consultazione, le parole cercate e i filtri. Se si contano provvedimenti, è utile registrare anche gli estremi utilizzati per eliminare i duplicati. Chi ripete la ricerca potrà così spiegare eventuali differenze dovute a successivi aggiornamenti.",
+      "daSapere": [
+        "Verificare il tipo di documento indicizzato.",
+        "Conservare data, termini e filtri della ricerca."
+      ],
+      "fonti": [
+        {
+          "titolo": "Corte costituzionale, Ricerca delle pronunce",
+          "url": "https://www.cortecostituzionale.it/ricerca-massime"
+        },
+        {
+          "titolo": "Normattiva, Guida all’uso",
+          "url": "https://www.normattiva.it/staticPage/guidaAllUso_Normattiva"
+        }
+      ]
+    },
+    {
+      "id": "ricerca-per-estremi-e-testuale",
+      "oltre": "In una nota a sentenza si trova il riferimento alla legge n. 241 del 1990. In questo caso tipo di atto, anno e numero consentono di circoscrivere subito la ricerca. Se invece si parte da un problema, per esempio come conoscere i documenti di un procedimento, occorre individuare il lessico usato dal legislatore.\n\nSi può partire dall’espressione “accesso ai documenti” e controllare i titoli degli atti restituiti. Individuato il testo pertinente, si passa alla ricerca per estremi per ritrovarlo e confrontarne le versioni. Il percorso inverso è altrettanto utile. Un atto già noto offre termini tecnici con i quali cercare disposizioni collegate che non erano citate nella nota iniziale.",
+      "daSapere": [
+        "Gli estremi identificano un provvedimento noto.",
+        "Il lessico del primo risultato può orientare nuove ricerche."
+      ],
+      "fonti": [
+        {
+          "titolo": "Normattiva, Guida all’uso",
+          "url": "https://www.normattiva.it/staticPage/guidaAllUso_Normattiva"
+        },
+        {
+          "titolo": "Corte costituzionale, Ricerca delle pronunce",
+          "url": "https://www.cortecostituzionale.it/ricerca-massime"
+        }
+      ]
+    },
+    {
+      "id": "operatori-booleani",
+      "oltre": "In un piccolo archivio ci sono venti documenti che contengono la parola “locazione” e dodici che contengono “sfratto”. Sette contengono entrambi i termini. Cercare tutte le parole restituisce quei sette documenti. Cercarne almeno una ne restituisce venticinque, perché sommando venti e dodici si contano due volte i sette documenti comuni.\n\nSe si escludono dai risultati sulla locazione quelli che citano lo sfratto, rimangono tredici documenti. È importante sapere anche dove il portale cerca i termini. Una ricerca nel solo titolo può restituire un insieme molto diverso da quella sul testo completo. Le interfacce che propongono campi separati permettono di applicare queste operazioni senza scrivere formule.",
+      "daSapere": [
+        "L’unione conta una volta sola i documenti comuni.",
+        "Richiedere tutte le parole differisce dal cercare una frase esatta."
+      ],
+      "fonti": [
+        {
+          "titolo": "Normattiva, Guida all’uso",
+          "url": "https://www.normattiva.it/staticPage/guidaAllUso_Normattiva"
+        }
+      ]
+    },
+    {
+      "id": "normattiva",
+      "oltre": "Uno studente ha salvato il collegamento al testo vigente di una legge e lo riapre alla fine del semestre. Trova un comma diverso da quello trascritto nelle sue note. Il primo controllo riguarda la versione visualizzata. Se il collegamento richiama ogni volta il testo corrente, una modifica successiva può spiegare la differenza.\n\nPer documentare l’origine di una citazione conviene registrare il tipo di atto, la data, il numero, l’articolo e il giorno al quale si riferisce la versione consultata. Nel portale è possibile passare alla ricostruzione delle modifiche espresse e risalire all’atto che ha inciso sul comma. Va infine esaminata la disciplina transitoria pertinente al caso.",
+      "daSapere": [
+        "Conservare la data di vigenza insieme alla citazione.",
+        "Controllare anche la disposizione modificatrice."
+      ],
+      "fonti": [
+        {
+          "titolo": "Normattiva, Guida all’uso",
+          "url": "https://www.normattiva.it/staticPage/guidaAllUso_Normattiva"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "normattiva",
+          "a": "codice-dell-amministrazione-digitale",
+          "tipo": "collegato",
+          "etichetta": "consente di consultare il"
+        }
+      ]
+    },
+    {
+      "id": "multivigenza",
+      "oltre": "Un contratto è stato concluso in febbraio, la disposizione rilevante è stata modificata in giugno e la causa viene introdotta in ottobre. Scegliere una di queste tre date senza motivazione rischia di condurre al testo sbagliato. La questione sostanziale può richiedere di considerare il momento della stipulazione, mentre una questione processuale può dipendere da un momento diverso.\n\nLa ricostruzione delle versioni offre il materiale per il confronto. Il passo successivo spetta all’interprete, che deve leggere le norme transitorie e stabilire quale fatto determina l’applicabilità della nuova disciplina. È utile riportare in due colonne il testo prima e dopo l’intervento, segnalando la disposizione che governa il passaggio.",
+      "daSapere": [
+        "Distinguere il testo vigente dalla disciplina applicabile al caso.",
+        "Le disposizioni transitorie possono assegnare rilievo a date differenti."
+      ],
+      "fonti": [
+        {
+          "titolo": "Normattiva, Guida all’uso",
+          "url": "https://www.normattiva.it/staticPage/guidaAllUso_Normattiva"
+        }
+      ]
+    },
+    {
+      "id": "banche-dati-pubbliche-gratuite",
+      "oltre": "Una ricerca sulla legittimità costituzionale di un articolo richiede almeno due controlli. Nell’archivio della Corte si individuano la pronuncia, il dispositivo e i passaggi della motivazione che riguardano il dubbio sollevato. Sul portale della legislazione si identifica il testo della disposizione oggetto del giudizio e lo si confronta con quello oggi consultabile.\n\nOgni archivio risponde a una parte della domanda. La scheda di una massima aiuta a trovare la decisione, mentre la versione corrente della disposizione può incorporare interventi legislativi successivi. Nella citazione finale è utile distinguere l’anno e il numero della pronuncia dagli estremi della norma e dalla data alla quale se ne ricostruisce la formulazione.",
+      "daSapere": [
+        "Usare l’archivio pertinente a ogni fonte.",
+        "Controllare il dispositivo prima di riassumere la decisione."
+      ],
+      "fonti": [
+        {
+          "titolo": "Normattiva, Guida all’uso",
+          "url": "https://www.normattiva.it/staticPage/guidaAllUso_Normattiva"
+        },
+        {
+          "titolo": "Corte costituzionale, Ricerca delle pronunce",
+          "url": "https://www.cortecostituzionale.it/ricerca-massime"
+        }
+      ]
+    },
+    {
+      "id": "processo-civile-telematico",
+      "oltre": "Un difensore non riesce a effettuare il deposito dal proprio computer alla vigilia della scadenza. La causa dell’impedimento è decisiva. L’indisponibilità della propria postazione e un malfunzionamento dei sistemi del dominio giustizia sono fatti diversi. La disposizione sulle eccezioni al deposito telematico individua chi deve certificare il malfunzionamento e quale autorità può autorizzare il ricorso a modalità diverse in presenza di urgenza.\n\nVa tenuta distinta l’ipotesi in cui il giudice, con uno specifico provvedimento motivato, dispone modalità diverse per le ragioni consentite dalla disciplina. Nel ricostruire il caso si cercheranno quindi la certificazione, le comunicazioni dell’ufficio e l’eventuale provvedimento relativo a quella pratica.",
+      "daSapere": [
+        "Individuare l’origine dell’impedimento.",
+        "Distinguere l’autorizzazione del capo dell’ufficio dal provvedimento del giudice."
+      ],
+      "fonti": [
+        {
+          "titolo": "Gazzetta Ufficiale, Disposizioni di attuazione del codice di procedura civile",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2024/11/11/264/sg/pdf#page=39"
+        },
+        {
+          "titolo": "Ministero della Giustizia, Consultazione dei registri",
+          "url": "https://pst.giustizia.it/PST/it/dettaglio_schede_utente.page?contentId=ACC426&modelId=12"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "processo-civile-telematico",
+          "a": "documento-informatico",
+          "tipo": "collegato",
+          "etichetta": "comporta il deposito di un"
+        }
+      ]
+    },
+    {
+      "id": "processo-penale-telematico",
+      "oltre": "Un fascicolo comprende un documento il cui esame richiede l’osservazione delle caratteristiche materiali dell’originale. Una riproduzione digitale potrebbe mostrare le parole senza consentire gli accertamenti necessari sul supporto. Per decidere come acquisirlo, l’art. 111-bis c.p.p. invita a considerare sia la natura del documento sia le esigenze del procedimento.\n\nUna diversa eccezione riguarda gli atti che le parti e la persona offesa dal reato compiono personalmente. In questo caso rileva chi compie l’atto e in quale veste. La distinzione impedisce di trasferire automaticamente al difensore una facoltà riconosciuta per gli atti personali. Prima di risolvere un caso concreto va inoltre verificata la decorrenza prevista per il relativo ufficio.",
+      "daSapere": [
+        "Un documento può richiedere l’esame dell’originale.",
+        "Per gli atti personali rileva la qualità di chi li compie."
+      ],
+      "fonti": [
+        {
+          "titolo": "Gazzetta Ufficiale, Art. 111-bis c.p.p.",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2024/03/20/67/sg/pdf#page=16"
+        }
+      ]
+    },
+    {
+      "id": "fascicolo-informatico",
+      "oltre": "Un consulente incaricato dal giudice e un avvocato che rappresenta una parte possono accedere allo stesso servizio e vedere pratiche diverse. Il portale della giustizia collega i profili di consultazione al ruolo del soggetto e al suo rapporto con il procedimento. Per spiegare la differenza occorre quindi controllare sia l’identificazione della persona sia la funzione che le è riconosciuta in quella causa.\n\nOccorre inoltre distinguere le informazioni di registro dai documenti associati. Conoscere la data dell’ultima udienza e poter leggere il testo di una memoria sono operazioni diverse. Una consultazione sullo stato della causa può essere utile anche quando il contenuto del singolo atto richiede ulteriori condizioni di accesso.",
+      "daSapere": [
+        "Ruolo e rapporto con il procedimento determinano la consultazione.",
+        "Dati di registro e allegati hanno funzioni diverse."
+      ],
+      "fonti": [
+        {
+          "titolo": "Ministero della Giustizia, Consultazione dei registri",
+          "url": "https://pst.giustizia.it/PST/it/dettaglio_schede_utente.page?contentId=ACC426&modelId=12"
+        },
+        {
+          "titolo": "AgID, Documento informatico",
+          "url": "https://www.agid.gov.it/it/piattaforme/sistema-gestione-procedimenti-amministrativi/documento-informatico"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "fascicolo-informatico",
+          "a": "identita-digitale",
+          "tipo": "collegato",
+          "etichetta": "richiede la verifica dell’"
+        }
+      ]
+    },
+    {
+      "id": "testo-unico-sicurezza",
+      "oltre": "Due dipendenti hanno lo stesso orario e usano lo stesso modello di computer. Il primo alterna colloqui, archiviazione cartacea e inserimento di dati. Il secondo esamina continuativamente fascicoli elettronici. Per individuare le misure di prevenzione occorre ricostruire l’organizzazione concreta delle due attività, compresa la durata dell’impiego dello schermo.\n\nLa disciplina combina interventi che rispondono a problemi diversi. I requisiti tecnici riguardano il posto di lavoro, le interruzioni agiscono sulla durata dell’applicazione continuativa e la sorveglianza sanitaria considera la situazione individuale. Una buona sedia può migliorare le condizioni di lavoro, ma lascia aperta la verifica delle pause e dei controlli previsti per la singola persona.",
+      "daSapere": [
+        "Il titolo VII si legge insieme all’allegato XXXIV.",
+        "Postazione, organizzazione e controlli sanitari sono piani distinti."
+      ],
+      "fonti": [
+        {
+          "titolo": "INAIL, Lavoro ai videoterminali",
+          "url": "https://www.inail.it/content/dam/inail-hub-site/documenti/2016/02/Il%20lavoro%20al%20videoterminale.pdf#page=43"
+        },
+        {
+          "titolo": "INAIL, Requisiti della postazione, allegato XXXIV",
+          "url": "https://www.inail.it/content/dam/prevenzione-e-sicurezza/documenti/2017/Dlgs-81-08-IntegratoMaggio2017.pdf#page=372"
+        },
+        {
+          "titolo": "INAIL, Controlli sanitari per gli addetti ai videoterminali",
+          "url": "https://www.inail.it/content/dam/inail-hub-site/documenti/2016/02/Il%20lavoro%20al%20videoterminale.pdf#page=44"
+        }
+      ]
+    },
+    {
+      "id": "lavoro-al-videoterminale",
+      "oltre": "Un addetto è presente in ufficio per trenta ore settimanali. Ne dedica otto ai colloqui con il pubblico e due ad attività di archivio cartaceo. Se le venti ore restanti rappresentano il tempo effettivo già depurato dalle interruzioni previste, raggiunge la soglia quantitativa della disciplina. Va verificato anche che l’uso dello schermo sia sistematico o abituale.\n\nSe quelle venti ore includono invece periodi che per legge devono essere dedotti, il risultato può cambiare. L’esempio mostra perché il solo orario di servizio sia un dato insufficiente. La soglia su base settimanale risponde inoltre a un quesito diverso da quello sulla durata della singola sessione continuativa.",
+      "daSapere": [
+        "Sottrarre le interruzioni una sola volta.",
+        "Verificare sia la durata settimanale sia l’abitualità."
+      ],
+      "fonti": [
+        {
+          "titolo": "INAIL, Lavoro ai videoterminali",
+          "url": "https://www.inail.it/content/dam/inail-hub-site/documenti/2016/02/Il%20lavoro%20al%20videoterminale.pdf#page=43"
+        },
+        {
+          "titolo": "INAIL, Pause al videoterminale",
+          "url": "https://www.inail.it/content/dam/inail-hub-site/documenti/2016/02/Il%20lavoro%20al%20videoterminale.pdf#page=43"
+        }
+      ]
+    },
+    {
+      "id": "requisiti-della-postazione-al-videoterminale",
+      "oltre": "Un dipendente lavora a lungo con un portatile appoggiato sul tavolo. Alzando il computer migliora la posizione dello schermo, ma la tastiera integrata si alza insieme al monitor. Per valutare la postazione occorre considerare come i diversi elementi possano essere regolati indipendentemente gli uni dagli altri.\n\nPer l’impiego prolungato del portatile l’allegato XXXIV prevede una tastiera esterna, un mouse o altro dispositivo di puntamento e un supporto che consenta di sistemare correttamente lo schermo. La verifica riguarda anche lo spazio disponibile sul piano e la possibilità di evitare riflessi. Una soluzione adatta per una breve consultazione in riunione richiede dunque un esame ulteriore quando diventa la postazione abituale.",
+      "daSapere": [
+        "Il criterio specifico riguarda l’impiego prolungato.",
+        "Considerare insieme supporto, tastiera e dispositivo di puntamento."
+      ],
+      "fonti": [
+        {
+          "titolo": "INAIL, Requisiti della postazione, allegato XXXIV",
+          "url": "https://www.inail.it/content/dam/prevenzione-e-sicurezza/documenti/2017/Dlgs-81-08-IntegratoMaggio2017.pdf#page=372"
+        }
+      ]
+    },
+    {
+      "id": "pause-del-videoterminalista",
+      "oltre": "Per risolvere un esercizio sugli intervalli occorre distinguere il tempo di applicazione continuativa allo schermo dalla durata complessiva della giornata. Una persona può lavorare per sei ore alternando compiti diversi senza raggiungere in ciascun periodo la medesima durata di esposizione. La ricostruzione delle attività effettive precede il calcolo.\n\nSi verifica poi se la contrattazione collettiva, anche aziendale, regoli le interruzioni. In assenza di una disposizione contrattuale opera la regola di quindici minuti ogni centoventi minuti di applicazione continuativa. La pausa fa parte dell’orario di lavoro. Concentrarla tutta all’inizio o alla fine del turno vanificherebbe la funzione di interrompere l’esposizione durante lo svolgimento dell’attività.",
+      "daSapere": [
+        "Il criterio di riferimento è la continuità dell’applicazione.",
+        "La pausa rientra nell’orario di lavoro."
+      ],
+      "fonti": [
+        {
+          "titolo": "INAIL, Pause al videoterminale",
+          "url": "https://www.inail.it/content/dam/inail-hub-site/documenti/2016/02/Il%20lavoro%20al%20videoterminale.pdf#page=43"
+        },
+        {
+          "titolo": "INAIL, Controlli sanitari per gli addetti ai videoterminali",
+          "url": "https://www.inail.it/content/dam/inail-hub-site/documenti/2016/02/Il%20lavoro%20al%20videoterminale.pdf#page=44"
+        }
+      ]
+    },
+    {
+      "id": "sorveglianza-sanitaria-videoterminalisti",
+      "oltre": "Per ricordare la periodicità ordinaria delle visite si possono confrontare tre addetti. La prima persona ha quarantadue anni ed è stata giudicata idonea senza limitazioni. La seconda ha la stessa età ma è idonea con prescrizioni. La terza ha già compiuto cinquanta anni. Salve diverse indicazioni del medico competente per casi particolari, il controllo è quinquennale per la prima e biennale per le altre due.\n\nIl confronto evita di considerare l’età come l’unico elemento decisivo. Anche il giudizio di idoneità incide sulla frequenza. Inoltre il controllo su richiesta del lavoratore segue le condizioni previste dalla disciplina generale e va distinto dalla scadenza ordinaria della visita periodica.",
+      "daSapere": [
+        "Due anni con prescrizioni o limitazioni oppure dai cinquant’anni.",
+        "Negli altri casi il termine ordinario è di cinque anni."
+      ],
+      "fonti": [
+        {
+          "titolo": "INAIL, Controlli sanitari per gli addetti ai videoterminali",
+          "url": "https://www.inail.it/content/dam/inail-hub-site/documenti/2016/02/Il%20lavoro%20al%20videoterminale.pdf#page=44"
+        }
+      ]
+    },
+    {
+      "id": "regolamento-generale-protezione-dati",
+      "oltre": "Uno studio raccoglie i recapiti di una persona per organizzare un appuntamento e vorrebbe poi usarli per inviare una newsletter. La disponibilità materiale dello stesso indirizzo in entrambe le situazioni può nascondere la differenza tra le finalità. Occorre stabilire lo scopo della raccolta, le informazioni fornite alla persona e la base giuridica che consente ciascun utilizzo.\n\nIl regolamento chiede anche di poter dimostrare la conformità delle scelte. La descrizione del trattamento, le regole di accesso e i tempi di conservazione aiutano a ricostruire quello che accade al dato dopo la raccolta. L’esame segue quindi l’intero ciclo delle informazioni, compresi gli eventuali usi successivi.",
+      "daSapere": [
+        "Individuare la finalità di ogni utilizzo.",
+        "La conformità deve essere dimostrabile."
+      ],
+      "fonti": [
+        {
+          "titolo": "EUR-Lex, Regolamento (UE) 2016/679",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32016R0679"
+        },
+        {
+          "titolo": "Garante, Guida al regolamento europeo",
+          "url": "https://www.garanteprivacy.it/regolamentoue/guida-all-applicazione-del-regolamento-europeo-in-materia-di-protezione-dei-dati-personali"
+        },
+        {
+          "titolo": "Garante, Principi generali del trattamento",
+          "url": "https://www.garanteprivacy.it/it/home/principi-fondamentali-del-trattamento"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "regolamento-generale-protezione-dati",
+          "a": "garante-privacy",
+          "tipo": "collegato",
+          "etichetta": "affida compiti di vigilanza al"
+        }
+      ]
+    },
+    {
+      "id": "dato-personale",
+      "oltre": "In un elenco di esiti universitari il nome è sostituito da un codice. La segreteria conserva una tabella che permette di risalire dal codice alla matricola e poi allo studente. Per chi dispone di quel collegamento, eliminare il nome dal primo elenco non ha reso anonime le informazioni.\n\nLa pseudonimizzazione riduce l’esposizione diretta dell’identità ma conserva, tramite informazioni aggiuntive, la possibilità di attribuzione. Per valutare il rischio di identificazione si considerano anche gli elementi che possono essere combinati. In un corso con pochi iscritti, la data della prova e la descrizione di una circostanza eccezionale possono rendere riconoscibile una persona anche in assenza del codice.",
+      "daSapere": [
+        "La rimozione del nome può lasciare identificatori indiretti.",
+        "Valutare le combinazioni di informazioni ragionevolmente utilizzabili."
+      ],
+      "fonti": [
+        {
+          "titolo": "EUR-Lex, Regolamento (UE) 2016/679",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32016R0679"
+        },
+        {
+          "titolo": "Garante, Principi generali del trattamento",
+          "url": "https://www.garanteprivacy.it/it/home/principi-fondamentali-del-trattamento"
+        }
+      ]
+    },
+    {
+      "id": "titolare-del-trattamento",
+      "oltre": "Un ente affida la gestione tecnica di un archivio a una società esterna. L’ente decide perché raccogliere i dati, quali categorie di persone includere e a chi consentire l’accesso. La società realizza il servizio secondo istruzioni documentate. Per attribuire i ruoli si esamina chi prende le decisioni essenziali rispetto a quella specifica operazione.\n\nSe il fornitore decidesse di utilizzare le stesse informazioni per una propria finalità commerciale, si dovrebbe valutare separatamente il suo ruolo per questa ulteriore attività e la relativa liceità. La qualifica indicata nel contratto di servizio iniziale non risolve automaticamente il secondo problema. Uno stesso soggetto può infatti svolgere funzioni diverse rispetto a operazioni differenti.",
+      "daSapere": [
+        "Distinguere ogni operazione e la relativa finalità.",
+        "Esaminare chi assume le decisioni essenziali."
+      ],
+      "fonti": [
+        {
+          "titolo": "EUR-Lex, Regolamento (UE) 2016/679",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32016R0679"
+        },
+        {
+          "titolo": "Garante, Guida al regolamento europeo",
+          "url": "https://www.garanteprivacy.it/regolamentoue/guida-all-applicazione-del-regolamento-europeo-in-materia-di-protezione-dei-dati-personali"
+        },
+        {
+          "titolo": "Garante, Violazioni di dati personali",
+          "url": "https://www.garanteprivacy.it/regolamentoue/databreach"
+        }
+      ]
+    },
+    {
+      "id": "principi-del-trattamento-dei-dati",
+      "oltre": "Un modulo per prenotare un colloquio chiede il recapito, l’indirizzo di casa, il titolo di studio e una descrizione dettagliata della vicenda. Per applicare il criterio di necessità è utile interrogarsi su ciascun campo. Si potrebbe fissare l’appuntamento disponendo di un recapito e di una breve indicazione del servizio richiesto? Quali informazioni occorreranno solo nella fase successiva?\n\nIl controllo prosegue nel tempo. Una volta fissato l’incontro, si valuta per quanto conservare i dati della prenotazione e chi debba continuare a consultarli. Se la persona corregge il recapito, l’aggiornamento riguarda anche gli elenchi effettivamente utilizzati per le comunicazioni. La stessa pratica mette in relazione più principi senza confonderne le funzioni.",
+      "daSapere": [
+        "Verificare la necessità di ogni campo rispetto allo scopo.",
+        "Stabilire quando riesaminare la conservazione."
+      ],
+      "fonti": [
+        {
+          "titolo": "Garante, Principi generali del trattamento",
+          "url": "https://www.garanteprivacy.it/it/home/principi-fondamentali-del-trattamento"
+        },
+        {
+          "titolo": "EUR-Lex, Regolamento (UE) 2016/679",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32016R0679"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "principi-del-trattamento-dei-dati",
+          "a": "portafoglio-europeo-di-identita-digitale",
+          "tipo": "collegato",
+          "etichetta": "orientano l’uso del"
+        }
+      ]
+    },
+    {
+      "id": "diritti-dell-interessato",
+      "oltre": "Una persona vuole conoscere quali recapiti siano presenti nell’archivio di un ente e correggere quelli inesatti. La prima parte della richiesta riguarda l’accesso ai dati, la seconda la rettifica. Tenere distinte le due richieste aiuta a valutare se la risposta ricevuta sia completa.\n\nIl termine ordinario di risposta è di un mese dal ricevimento. Per complessità o numero delle richieste può rendersi necessaria una proroga fino a due ulteriori mesi. Entro il primo mese occorre informare la persona del prolungamento e delle ragioni del ritardo. La distinzione tra termine per dare notizia della proroga e termine finale per rispondere è spesso decisiva quando si ricostruisce la sequenza delle comunicazioni.",
+      "daSapere": [
+        "Il termine ordinario si misura in mesi.",
+        "La proroga richiede una comunicazione motivata entro il primo mese."
+      ],
+      "fonti": [
+        {
+          "titolo": "Garante, I diritti degli interessati",
+          "url": "https://www.garanteprivacy.it/regolamentoue/diritti-degli-interessati"
+        },
+        {
+          "titolo": "EUR-Lex, Regolamento (UE) 2016/679",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32016R0679"
+        }
+      ]
+    },
+    {
+      "id": "garante-privacy",
+      "oltre": "In un caso di invio di documenti a un destinatario errato possono arrivare all’autorità due comunicazioni differenti. La prima proviene dall’organizzazione che ha accertato l’incidente e, valutato il rischio, deve effettuare la notifica. La seconda può provenire dalla persona coinvolta che ritiene lesi i propri diritti e propone un reclamo.\n\nI documenti hanno scopi diversi. L’organizzazione ricostruisce le circostanze, le conseguenze probabili e le misure adottate. La persona indica la condotta contestata e gli elementi utili a esaminarla. Individuare chi presenta l’atto e in quale veste evita di applicare al reclamo il termine previsto per la notifica della violazione da parte del titolare.",
+      "daSapere": [
+        "La notifica spetta al titolare quando ricorrono i presupposti.",
+        "Il reclamo è uno strumento di tutela della persona."
+      ],
+      "fonti": [
+        {
+          "titolo": "Garante, I diritti degli interessati",
+          "url": "https://www.garanteprivacy.it/regolamentoue/diritti-degli-interessati"
+        },
+        {
+          "titolo": "Garante, Violazioni di dati personali",
+          "url": "https://www.garanteprivacy.it/regolamentoue/databreach"
+        },
+        {
+          "titolo": "Garante, Guida al regolamento europeo",
+          "url": "https://www.garanteprivacy.it/regolamentoue/guida-all-applicazione-del-regolamento-europeo-in-materia-di-protezione-dei-dati-personali"
+        }
+      ]
+    },
+    {
+      "id": "violazione-dei-dati-personali",
+      "oltre": "Un ufficio invia per errore un allegato a un omonimo del destinatario. Per valutare l’accaduto occorre identificare quali informazioni siano state comunicate, quante persone riguardino e quali conseguenze siano plausibili. L’incidente va documentato anche quando la valutazione conclude che il rischio è improbabile.\n\nIl titolare notifica la violazione all’autorità salvo che il rischio per i diritti e le libertà sia improbabile. Se possibile procede entro settantadue ore da quando ne ha avuto conoscenza e motiva l’eventuale ritardo. Per la comunicazione agli interessati il presupposto ordinario è invece un rischio elevato, con le eccezioni previste dal regolamento. Sono dunque due valutazioni collegate ma distinte.",
+      "daSapere": [
+        "Documentare anche gli incidenti che non richiedono notifica.",
+        "La comunicazione alle persone riguarda di regola il rischio elevato."
+      ],
+      "fonti": [
+        {
+          "titolo": "Garante, Violazioni di dati personali",
+          "url": "https://www.garanteprivacy.it/regolamentoue/databreach"
+        },
+        {
+          "titolo": "EUR-Lex, Regolamento (UE) 2016/679",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32016R0679"
+        }
+      ]
+    },
+    {
+      "id": "regolamento-sull-intelligenza-artificiale",
+      "oltre": "Un ufficio giudiziario valuta due strumenti. Il primo ordina le comunicazioni per data e genera un calendario interno. Il secondo esamina i fatti di una controversia e suggerisce quali disposizioni applicare al caso concreto. Per capire quale disciplina europea interessi ciascuno, il punto di partenza è la funzione effettiva del sistema e il contesto in cui viene utilizzato.\n\nL’attività amministrativa accessoria che lascia intatta la valutazione del singolo caso si distingue dall’assistenza nell’interpretazione del diritto da parte dell’autorità giudiziaria. Occorre poi identificare chi fornisce lo strumento e chi lo impiega. La classificazione del rischio e la ripartizione degli obblighi tra operatori sono passaggi consecutivi dell’analisi.",
+      "daSapere": [
+        "Esaminare la finalità prevista del sistema.",
+        "Individuare il ruolo di ciascun operatore."
+      ],
+      "fonti": [
+        {
+          "titolo": "Commissione europea, AI Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "titolo": "EUR-Lex, Regolamento europeo sull’intelligenza artificiale, considerando sulla giustizia",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A32024R1689#page=18"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "regolamento-sull-intelligenza-artificiale",
+          "a": "giustizia-predittiva",
+          "tipo": "collegato",
+          "etichetta": "disciplina anche impieghi di"
+        }
+      ]
+    },
+    {
+      "id": "sistemi-di-ia-ad-alto-rischio",
+      "oltre": "Nell’esame di uno strumento che suggerisce l’esito di controversie non basta sapere che un operatore leggerà il risultato. Una supervisione effettiva richiede che la persona possa comprenderne i limiti, accorgersi di errori e decidere di discostarsi dal suggerimento. A questo scopo sono importanti sia le informazioni messe a disposizione dal fornitore sia l’organizzazione concreta dell’ufficio.\n\nSi immagini un caso nel quale manchi un allegato decisivo. L’operatore deve poter confrontare le premesse usate dal sistema con gli atti della pratica. La documentazione sulle condizioni d’impiego e la registrazione delle operazioni possono aiutare a ricostruire perché un risultato apparentemente plausibile sia inadatto al singolo caso.",
+      "daSapere": [
+        "La supervisione deve consentire un controllo effettivo.",
+        "Valutare possibili errori e informazioni mancanti."
+      ],
+      "fonti": [
+        {
+          "titolo": "EUR-Lex, Regolamento europeo sull’intelligenza artificiale, considerando sulla giustizia",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A32024R1689#page=18"
+        },
+        {
+          "titolo": "Commissione europea, AI Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        }
+      ]
+    },
+    {
+      "id": "legge-132-2025",
+      "oltre": "Un avvocato utilizza uno strumento per organizzare i riferimenti di una memoria. Un magistrato usa un servizio di ricerca per individuare precedenti. In entrambi i casi la disciplina italiana richiede di distinguere l’assistenza strumentale dalle attività che devono restare affidate alla persona. Le regole rilevanti riflettono però il diverso ruolo esercitato.\n\nPer il professionista assumono rilievo la prevalenza dell’attività intellettuale e l’informazione al cliente sui sistemi utilizzati. Al magistrato restano riservate le decisioni sull’interpretazione e applicazione della legge, sulla valutazione dei fatti e delle prove e sui provvedimenti. Nell’esporre il caso conviene indicare esattamente quale operazione è stata affidata allo strumento e chi ne valuta l’esito.",
+      "daSapere": [
+        "Nelle professioni conta anche l’informazione al cliente.",
+        "La decisione giudiziaria resta riservata al magistrato."
+      ],
+      "fonti": [
+        {
+          "titolo": "Gazzetta Ufficiale, Legge italiana sull’intelligenza artificiale",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf#page=7"
+        },
+        {
+          "titolo": "Gazzetta Ufficiale, Legge 132/2025, art. 26",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf#page=12"
+        }
+      ]
+    },
+    {
+      "id": "giustizia-predittiva",
+      "oltre": "Un archivio contiene cento pronunce relative a una certa domanda. Settanta l’hanno accolta. Prima di attribuire quel dato a una nuova controversia occorre capire come è stato formato l’archivio. Potrebbero essere presenti soltanto le pronunce pubblicate, oppure decisioni anteriori a una riforma che ha cambiato i presupposti dell’azione.\n\nSono quindi necessarie due verifiche. La prima riguarda la rappresentatività dei casi osservati. La seconda riguarda la comparabilità giuridica, comprese le prove disponibili, le questioni processuali e il testo normativo applicabile. Una percentuale ricavata dall’archivio descrive il campione selezionato. Per giustificare la decisione sul nuovo caso occorre motivare il rapporto tra fatti accertati e regole applicabili.",
+      "daSapere": [
+        "Distinguere frequenza osservata e previsione individuale.",
+        "Controllare le modifiche della disciplina nel tempo."
+      ],
+      "fonti": [
+        {
+          "titolo": "EUR-Lex, Regolamento europeo sull’intelligenza artificiale, considerando sulla giustizia",
+          "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX%3A32024R1689#page=18"
+        },
+        {
+          "titolo": "Gazzetta Ufficiale, Legge italiana sull’intelligenza artificiale",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf#page=7"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "giustizia-predittiva",
+          "a": "banca-dati-giuridica",
+          "tipo": "collegato",
+          "etichetta": "può usare una"
+        }
+      ]
+    },
+    {
+      "id": "illecita-diffusione-di-contenuti-generati-con-ia",
+      "oltre": "Per esaminare una registrazione alterata attribuita a una persona è utile ricostruire separatamente la creazione del contenuto e la condotta di chi lo ha fatto circolare. La fattispecie dell’art. 612-quater c.p. prende in considerazione la cessione, la pubblicazione e le altre forme di diffusione prive del consenso richiesto.\n\nOccorre poi distinguere due accertamenti. Il primo riguarda l’idoneità del contenuto falsificato a ingannare sulla sua genuinità. Il secondo riguarda il danno ingiusto effettivamente cagionato alla persona. Nell’analisi di un caso la sola capacità del materiale di apparire autentico lascia ancora da dimostrare la conseguenza dannosa e il suo collegamento con la condotta considerata.",
+      "daSapere": [
+        "Individuare la condotta di circolazione del contenuto.",
+        "Distinguere idoneità a ingannare e danno effettivo."
+      ],
+      "fonti": [
+        {
+          "titolo": "Gazzetta Ufficiale, Legge 132/2025, art. 26",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf#page=12"
+        }
+      ],
+      "collegamenti": [
+        {
+          "da": "illecita-diffusione-di-contenuti-generati-con-ia",
+          "a": "diffamazione-online",
+          "tipo": "collegato",
+          "etichetta": "è distinta dalla"
+        }
+      ]
+    },
+    {
+      "id": "smart-contract",
+      "oltre": "Due imprese concordano che al verificarsi di un evento registrato sia avviata una prestazione automatica. Se nasce una controversia occorre stabilire prima di tutto cosa avessero concordato. L’esecuzione di una sequenza programmata può essere provata anche quando le parti discutono sul significato della clausola o sulla correttezza dell’informazione che ha fatto scattare l’operazione.\n\nIl legislatore italiano tiene separati il requisito della forma scritta e l’effetto di validazione temporale. Per il primo richiama l’identificazione informatica delle parti mediante un processo conforme ai requisiti previsti. Per il secondo considera la memorizzazione del documento sul registro e gli standard pertinenti. La presenza di una registrazione da sola non esaurisce entrambi gli accertamenti.",
+      "daSapere": [
+        "Distinguere volontà negoziale ed esecuzione automatica.",
+        "Verificare separatamente forma scritta e validazione temporale."
+      ],
+      "fonti": [
+        {
+          "titolo": "Gazzetta Ufficiale, D.l. 135/2018, art. 8-ter",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2019/02/12/36/sg/pdf#page=17"
+        }
+      ]
+    }
+  ]
+}

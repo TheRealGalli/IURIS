@@ -1,0 +1,1424 @@
+{
+  "id": "u32",
+  "ordine": 32,
+  "titolo": "IVA: gli adempimenti",
+  "capitolo": "IVA, cap. XXII §§ 9-11",
+  "pagine": [
+    205,
+    210
+  ],
+  "abstract": "Come si applica in concreto l'IVA: partita IVA, fatture, registri, inversione contabile, note di variazione, liquidazioni, rimborsi, scissione dei pagamenti, dichiarazione annuale e presunzioni di cessione e acquisto.",
+  "note": "Per le violazioni dal 1° settembre 2024 il cliente professionale segnala le fatture omesse o irregolari entro novanta giorni. In inversione contabile deve anche regolarizzare il documento e assolvere l’imposta.",
+  "noteRedazione": [
+    "Pagine usate: 205-210 del testo IURIS (= pp. 13-18 della dispensa sull'IVA); nessuna integrazione testuale da extra.txt, ma confronto con il Compendio (pp. 2164-2169) e con il riassunto Uricchio (pp. 1078-1082) per i punti dubbi.",
+    "p. 205: la fonte dice che le fatture attive si annotano «entro 15 giorni dall'emissione»; l'art. 23 d.P.R. n. 633/1972 vigente prevede il giorno 15 del mese successivo a quello di effettuazione. Corretto nel testo IURIS e nelle unità. Il termine di emissione è di dodici giorni dall'effettuazione (art. 21, comma 4, d.P.R. n. 633/1972), 15 del mese successivo per la fattura differita (lett. a).",
+    "p. 205, art. 1, comma 3, d.lgs. n. 127/2015 e art. 18 d.l. n. 36/2022, circolare Agenzia delle entrate 32/E del 2023. Soglia ordinaria della fattura semplificata innalzata dal d.m. 10 maggio 2019.",
+    "p. 206, art. 6, comma 8, d.lgs. n. 471/1997 come modificato dal d.lgs. n. 87/2024. Dal 1° settembre 2024 superata la regolarizzazione dopo quattro mesi con pagamento. Corretta anche la confusione fra identificazione e stabilimento del fornitore estero alla luce dell’art. 17 d.P.R. n. 633/1972.",
+    "p. 206: elenco dell'art. 17, comma 6, d.P.R. n. 633/1972 riletto su Norme/dpr-633-1972 (testo vigente al 15 dicembre 2026): le lettere b), c), d-bis), d-ter) e d-quater) si applicano alle operazioni fino al 31 dicembre 2026.",
+    "p. 207: art. 26 d.P.R. n. 633/1972 riletto sul testo vigente: comma 3-bis (mancato pagamento: procedura concorsuale o esecutiva infruttuosa), comma 5, ultimo periodo (nessuna registrazione del cessionario nelle procedure concorsuali), comma 10-bis (nozione di procedura concorsuale; il testo non è stato aggiornato al codice della crisi, quindi «fallimento» si legge come liquidazione giudiziale). Data 26 maggio 2021: d.l. n. 73/2021, dal 26 maggio 2021 (la fonte dice «dopo il 25 maggio»).",
+    "p. 208, distinti bollettario e opzione trimestrale per effetto dell’art. 14, comma 11, l. n. 183/2011 e dell’art. 18 d.P.R. n. 600/1973. Regime forfetario secondo l’art. 1, commi 54, 58 e 71, l. n. 190/2014.",
+    "pp. 208-209, aggiornate soglie e condizioni del rimborso (artt. 30 e 38-bis d.P.R. n. 633/1972), acconto secondo l’art. 6 l. n. 405/1990 e calendario dell’Agenzia delle entrate.",
+    "agg-20 (g17) richiamato: aliquote e Testo unico IVA (d.lgs. n. 10/2026, dal 1° gennaio 2027).",
+    "p. 209, art. 17-ter d.P.R. n. 633/1972 e decisione di esecuzione (UE) 2026/1728 su EUR-Lex. La destinazione commerciale da sola non esclude la scissione. Eliminato il criterio della sola quotazione FTSE MIB dal 1° luglio 2025.",
+    "pp. 209-210, dichiarazione annuale secondo l’art. 8 d.P.R. n. 322/1998. Distinta la prova del credito dal riporto ordinario in caso di omissione.",
+    "Verifica (dicembre 2026): distinti il VIES e le banche dati nazionali, il debito da fattura e il caso C-378/21, i commi 8 e 9-bis dell’art. 6 d.lgs. n. 471/1997 e i due termini modificati dall’art. 12 d.lgs. n. 148/2026. Precisati note di variazione, soglia dei versamenti minori, scadenza effettiva dell’acconto al 28 dicembre, aliquote medie, scissione ed esoneri dichiarativi secondo le fonti nel resoconto g18."
+  ],
+  "lezioni": [
+    {
+      "id": "u32-l1",
+      "titolo": "Fatturazione, comunicazioni, inversione contabile e note di variazione",
+      "pagine": [
+        205,
+        207
+      ],
+      "minuti": 52,
+      "sintesi": "### L'identificazione del contribuente e l'archivio VIES\nIl primo obbligo di chi avvia un'attività soggetta a IVA è farsi identificare: il [[soggetti-passivi-iva|soggetto passivo]] presenta all'[[agenzia-delle-entrate|Agenzia delle entrate]] la dichiarazione di inizio attività e riceve il numero di [[partita-iva|partita IVA]], che lo accompagna in ogni fattura, registrazione e dichiarazione. Anche la cessazione dell'attività va dichiarata. Chi intende compiere scambi con altri Stati dell'Unione europea deve in più essere inserito nell'archivio **VIES** (*VAT Information Exchange System*, sistema di scambio di informazioni sull'IVA), il motore di ricerca che interroga le banche dati nazionali. La verifica della partita IVA non dimostra da sola il trasporto dei beni necessario per la non imponibilità della [[operazioni-intracomunitarie|cessione intracomunitaria]].\n\n### La fattura: contenuto, momento e valore\nIl soggetto passivo deve emettere fattura di regola per tutte le operazioni che rientrano nel campo dell'imposta, non soltanto per quelle imponibili: anche le operazioni non imponibili e quelle [[operazioni-esenti|esenti]] vanno fatturate, con l'annotazione di legge al posto dell'imposta (art. 21 d.P.R. n. 633/1972). Fanno eccezione i commercianti al minuto e le attività assimilate, che possono non fatturare se il cliente non lo chiede entro il momento dell'operazione (art. 22 d.P.R. n. 633/1972). In generale non occorre la firma del fornitore. Il documento deve avere data e numero progressivo univoco, i dati di cedente e cessionario con i rispettivi identificativi fiscali, la descrizione di natura, qualità e quantità dei beni o servizi, la [[base-imponibile-iva|base imponibile]], l'[[aliquote-iva|aliquota]] e l'imposta. Se l'operazione è soggetta a [[rivalsa-iva|rivalsa]], il documento è il veicolo con cui l'IVA viene addebitata al cliente.\n\nPer il cliente la [[fatturazione-elettronica|fattura elettronica]] è il presupposto documentale della [[detrazione-iva|detrazione]]. In linea di principio chi espone un’imposta eccessiva ne risponde per il rischio di indebita detrazione. La Corte di giustizia, nella causa C-378/21, ha escluso il debito per la differenza in caso di aliquota errata su servizi resi esclusivamente a consumatori finali senza diritto di detrarre e senza rischio per il gettito. La fattura immediata va emessa entro dodici giorni dall'[[momento-impositivo|effettuazione]]. Si può emettere quella differita, che riepiloga più consegne documentate nello stesso mese verso lo stesso cliente, entro il giorno 15 del mese successivo. Chi fattura non può addebitare al cliente le spese dell'emissione. La soglia generale della fattura semplificata è di 400 euro, salve deroghe ed esclusioni (art. 21-bis d.P.R. n. 633/1972 e d.m. 10 maggio 2019).\n\n### La fatturazione elettronica\nDal 1° gennaio 2019, salvo eccezioni, le fatture tra soggetti residenti o stabiliti in Italia passano dal Sistema di Interscambio per la [[fatturazione-elettronica|fatturazione elettronica]], gestito dall'Agenzia delle entrate, che le controlla e le recapita al destinatario. Una fattura cartacea si considera emessa alla consegna o spedizione, una elettronica alla trasmissione. L'obbligo si è esteso ai contribuenti in regime forfetario dal 1° luglio 2022, se nel 2021 avevano ricavi o compensi ragguagliati ad anno superiori a 25.000 euro, e dal 1° gennaio 2024 a tutti. La trasmissione telematica serve anche a combattere l'[[evasione-fiscale|evasione]], come si vedrà per le [[emissione-di-fatture-false|fatture false]].\n\n### I registri IVA\nNel regime ordinario il soggetto passivo tiene due [[registri-iva|registri IVA]]. Dal registro delle fatture emesse risulta l'IVA a debito, dal registro degli acquisti l'IVA a credito; la differenza, [[liquidazioni-periodiche-iva|liquidata]] ogni mese o trimestre, indica se vi sia un debito da versare o un credito da riportare.\n\n| Registro | Che cosa vi si annota | Termine |\n|---|---|---|\n| Fatture emesse (art. 23 d.P.R. n. 633/1972) | fatture, autofatture, note di variazione | giorno 15 del mese successivo all'effettuazione |\n| Acquisti (art. 25 d.P.R. n. 633/1972) | fatture ricevute, autofatture, bollette doganali | prima della liquidazione in cui si detrae e comunque entro il termine dichiarativo del secondo anno successivo alla ricezione |\n| Corrispettivi (art. 24 d.P.R. n. 633/1972) | importo complessivo giornaliero dei commercianti al minuto | entro il giorno non festivo successivo |\n\nLa registrazione degli acquisti precede la [[detrazione-iva|detrazione]]. Il termine riguarda la registrazione. Per esercitare il diritto conta invece la dichiarazione relativa al secondo anno successivo a quello in cui il diritto è sorto, secondo l’art. 19 d.P.R. n. 633/1972. La distinzione rileva se l’[[esigibilita-dell-iva|esigibilità]] e la ricezione del documento cadono in anni diversi. Per i commercianti al minuto la memorizzazione elettronica e la trasmissione telematica dei corrispettivi sostituiscono di regola l’annotazione giornaliera.\n\n### La comunicazione dei dati delle liquidazioni\nPer consentire all'Agenzia di contrastare l'evasione, i soggetti passivi comunicano in via telematica i dati riepilogativi delle [[liquidazioni-periodiche-iva|liquidazioni periodiche]], anche quando c'è un credito. Sono esonerati coloro che non sono tenuti alla [[dichiarazione-iva|dichiarazione annuale]] o alle liquidazioni periodiche, finché permane l’esonero. L'Agenzia mette a disposizione del contribuente o del suo intermediario le valutazioni sulla coerenza tra dati e versamenti; se risulta una differenza, il contribuente è informato e può fornire chiarimenti o indicare elementi non considerati o valutati in modo errato.\n\n### L'inversione contabile\nDi regola chi [[cessioni-di-beni|cede un bene]] o [[prestazioni-di-servizi|presta un servizio]] emette fattura con l'imposta. Nell'[[inversione-contabile|inversione contabile]] (*reverse charge*) l'obbligo è invece del cessionario o committente, che emette la fattura o integra quella ricevuta con aliquota e imposta, e la registra sia tra le fatture emesse sia tra gli acquisti. Se la detrazione è integrale, l’IVA a debito è pari all'IVA detraibile e l'operazione resta neutrale ([[neutralita-dell-iva|neutralità dell'IVA]]). Anche qui il diritto di detrarre richiede l'inerenza all'attività: se il nesso manca, l’imposta detratta va recuperata. È esclusa pure se il cessionario indica un fornitore fittizio pur sapendo, o dovendo sapere con la normale diligenza, di partecipare a un meccanismo evasivo.\n\nL'inversione si applica per le operazioni compiute in Italia da un non residente verso un soggetto passivo stabilito in Italia (art. 17, comma 2, d.P.R. n. 633/1972); nel caso di prestatore di un altro Stato membro il cliente italiano segue le regole sugli [[operazioni-intracomunitarie|acquisti intracomunitari]]. La sola [[partita-iva|identificazione]] in Italia o la nomina di un [[rappresentante-fiscale|rappresentante fiscale]] non escludono l’inversione. Cambia la regola se il fornitore opera tramite una [[stabile-organizzazione|stabile organizzazione]] italiana che interviene nella prestazione. Serve anche contro l'evasione, quando si teme che il fornitore incassi l'IVA e non la versi: è il caso dealcuni servizi dei subappaltatori nell'edilizia e di alcune cessioni di oro, di console e di computer portatili (art. 17, commi 5 e 6, d.P.R. n. 633/1972). Per i casi del comma 6, lettere b), c), d-bis), d-ter) e d-quater), l'efficacia arriva fino al 31 dicembre 2026. Se il cessionario tratta l'operazione come fuori campo IVA, omettendo autofattura e registrazioni, commette una violazione sostanziale, perché impedisce il controllo.\n\n### Omessa fattura e note di variazione\nPer le violazioni commesse dal 1° settembre 2024, nella disciplina ordinaria il cliente che acquista nell’esercizio di impresa, arte o professione deve comunicare all’Agenzia delle entrate l’omessa o irregolare fatturazione tramite gli strumenti messi a disposizione. Ha **novanta giorni** dal termine in cui la fattura andava emessa oppure dalla data di emissione del documento irregolare. Se omette la comunicazione rischia una [[sanzioni-amministrative-tributarie|sanzione]] pari al 70% dell’imposta, con minimo di 250 euro (art. 6, comma 8, d.lgs. n. 471/1997). Rimane autonoma la responsabilità del fornitore. Nel regime ordinario il cliente non deve sindacare i giudizi dell’emittente su esenzione, esclusione o non imponibilità fondati su requisiti soggettivi dell’emittente che non può verificare direttamente. In caso di [[inversione-contabile|inversione contabile]] la sola comunicazione non basta. Entro i medesimi termini occorre anche emettere o regolarizzare la fattura e assolvere l’imposta, secondo l’art. 6, comma 9-bis, d.lgs. n. 471/1997.\n\nLe [[note-di-variazione|note di variazione]] correggono una fattura già emessa e registrata. In aumento (art. 26, comma 1, d.P.R. n. 633/1972) servono quando l'imponibile cresce; in diminuzione (art. 26, comma 2, d.P.R. n. 633/1972) quando l'operazione viene meno o si riduce per nullità, annullamento, risoluzione, rescissione, sconti o abbuoni contrattuali: la [[fatturazione-elettronica|fattura]] resta, e si emette una nota di segno opposto che consente al cedente di detrarre l'imposta. Se la causa è un accordo successivo tra le parti, la nota non può essere emessa dopo un anno dall'effettuazione. Il cliente che aveva detratto registra a sua volta la variazione e restituisce la detrazione.\n\nLa nota si usa anche per il mancato pagamento, perché il cedente che fattura è debitore dell'imposta anche se non è rimborsato dal cliente, compromettendo la [[neutralita-dell-iva|neutralità]]. L’art. 26, comma 3-bis, d.P.R. n. 633/1972 la consente se il cliente è assoggettato a [[procedure-concorsuali-e-imposte|procedura concorsuale]] o a un accordo di ristrutturazione omologato, o se la procedura esecutiva individuale resta infruttuosa. Dal 26 maggio 2021 la nota può essere emessa già all'apertura della procedura, in linea con la Corte di giustizia, senza attendere il riparto; il «fallimento» dell'art. 26 d.P.R. n. 633/1972 va letto come liquidazione giudiziale. Per le procedure concorsuali il cliente è dispensato dall’annotare la variazione. Nel caso di un piano attestato rileva la pubblicazione nel registro delle imprese. Se il creditore recupera poi il corrispettivo, anche solo in parte, deve operare la variazione in aumento per la somma riscossa. Il termine annuale riguarda anche la rettifica delle inesattezze di fatturazione previste dall’art. 21, comma 7, d.P.R. n. 633/1972. Invece, per gli errori materiali o di calcolo nelle registrazioni si annotano rettifiche nei registri; per l’imposta non dovuta occorre distinguere la rettifica della fattura dalla [[rimborso-iva|restituzione dell’imposta]] chiesta all’erario.",
+      "puntiChiave": [
+        "Il numero di partita IVA identifica il soggetto passivo; chi compie scambi intracomunitari deve essere inserito nell'archivio VIES.",
+        "Salvi gli esoneri, si emette fattura per ogni operazione nel campo IVA, comprese quelle non imponibili ed esenti, entro dodici giorni dall'effettuazione (entro il 15 del mese seguente se differita).",
+        "La fattura documenta l’addebito e serve alla detrazione. Dal 2019 la modalità ordinaria è elettronica e dal 2024 vi rientrano tutti i forfetari.",
+        "Le fatture emesse si registrano entro il 15 del mese successivo all'effettuazione; la registrazione degli acquisti condiziona la detrazione.",
+        "Nell’inversione contabile il cliente integra la fattura o emette autofattura. La doppia registrazione azzera il saldo se la detrazione è integrale.",
+        "Di regola il cliente professionale segnala la fattura omessa o irregolare entro novanta giorni dalla scadenza per emetterla o dall’emissione. In inversione contabile occorre anche regolarizzare l’operazione.",
+        "La nota di variazione in diminuzione ristabilisce la neutralità: un anno di termine se l'accordo è successivo, questo limite non vale per gli aumenti.",
+        "Dal 26 maggio 2021 la nota per mancato pagamento si emette già all'apertura della procedura concorsuale."
+      ],
+      "memoria": [
+        {
+          "voce": "art. 21 d.P.R. n. 633/1972",
+          "dettaglio": "contenuto e termine di emissione della fattura (dodici giorni; 15 del mese seguente se differita)"
+        },
+        {
+          "voce": "art. 23 d.P.R. n. 633/1972",
+          "dettaglio": "registro delle fatture emesse, entro il giorno 15 del mese successivo"
+        },
+        {
+          "voce": "art. 17, comma 2, d.P.R. n. 633/1972",
+          "dettaglio": "inversione contabile per i non residenti"
+        },
+        {
+          "voce": "art. 26 d.P.R. n. 633/1972",
+          "dettaglio": "note di variazione, un anno per l'accordo successivo"
+        },
+        {
+          "voce": "1° gennaio 2019",
+          "dettaglio": "obbligo generale di fatturazione elettronica, esteso agli ultimi forfetari il 1° gennaio 2024"
+        },
+        {
+          "voce": "26 maggio 2021",
+          "dettaglio": "nota di variazione già all'apertura della procedura concorsuale"
+        }
+      ],
+      "concetti": [
+        "partita-iva",
+        "fatturazione-elettronica",
+        "registri-iva",
+        "inversione-contabile",
+        "note-di-variazione",
+        "soggetti-passivi-iva",
+        "rivalsa-iva",
+        "detrazione-iva",
+        "neutralita-dell-iva",
+        "agenzia-delle-entrate",
+        "sanzioni-amministrative-tributarie",
+        "emissione-di-fatture-false",
+        "operazioni-intracomunitarie",
+        "liquidazioni-periodiche-iva",
+        "procedure-concorsuali-e-imposte"
+      ]
+    },
+    {
+      "id": "u32-l2",
+      "titolo": "Volume d'affari, versamenti, rimborsi, split payment e dichiarazione",
+      "pagine": [
+        208,
+        210
+      ],
+      "minuti": 42,
+      "sintesi": "### Che cosa misura il volume d'affari\nUn’impresa fattura 300.000 euro di servizi imponibili, 50.000 di servizi esenti e 20.000 per la cessione di un vecchio macchinario ammortizzabile. Tutte le cifre sono al netto dell’IVA. Una [[note-di-variazione|nota di credito]] riduce di 5.000 euro i servizi imponibili. Quanto vale il [[volume-d-affari|volume d’affari]]? Si sommano 300.000 e 50.000 e si sottraggono 5.000. Il risultato è **345.000 euro**. L’art. 20 d.P.R. n. 633/1972 esclude infatti le cessioni dei beni ammortizzabili. Entrano invece nel calcolo le [[operazioni-esenti|operazioni esenti]] e le operazioni non imponibili soggette a registrazione, come le [[esportazioni-iva|esportazioni]].\n\nConta ciò che è registrato o deve esserlo nell’anno solare. Omettere una fattura non riduce il parametro. Per la stessa ragione è inutile cercare fra gli incassi sul conto corrente o sottrarre gli acquisti. Rilevano le operazioni attive e le relative variazioni, anche se il corrispettivo non è ancora entrato in cassa.\n\n### Quali semplificazioni dipendono dalle dimensioni\nPer optare per le [[liquidazioni-periodiche-iva|liquidazioni trimestrali]] si confronta il volume d’affari dell’anno precedente con i limiti previsti per la contabilità semplificata. Il rinvio dell’art. 14, comma 11, l. n. 183/2011 spiega perché non si applicano automaticamente le cifre indicate per il bollettario a madre e figlia dall’art. 32 d.P.R. n. 633/1972. La [[fatturazione-elettronica|fatturazione elettronica]] conserva le sue regole.\n\n| Istituto | Servizi | Altre attività |\n|---|---|---|\n| Bollettario previsto dal decreto IVA | 400.000 euro | 700.000 euro |\n| Opzione per il trimestre | 500.000 euro | 800.000 euro |\n\nUn professionista che abbia raggiunto 460.000 euro rientra dunque nel secondo limite. La scelta del trimestre comporta una maggiorazione dell’1% per interessi. Diversa è la logica del [[regime-forfetario|regime forfetario]] per persone fisiche. Tra i requisiti si esaminano i ricavi o compensi dell’anno precedente, entro 85.000 euro, ragguagliati ad anno. Per le operazioni interne ordinarie manca la [[rivalsa-iva|rivalsa]] e l’imposta pagata sugli acquisti rimane a carico dell’operatore. Se i ricavi o compensi percepiti superano 100.000 euro nell’anno, il regime cessa immediatamente e l’IVA colpisce già l’operazione che fa superare il limite. Un produttore agricolo può invece usufruire, alle condizioni di legge, della detrazione forfetaria. Una disciplina speciale vale anche per le agenzie di viaggio.\n\n### Dai registri al versamento\nNella liquidazione mensile si confrontano l’imposta divenuta [[esigibilita-dell-iva|esigibile]] sulle operazioni attive e quella per cui si esercita la [[detrazione-iva|detrazione]] sugli acquisti, considerando anche il credito riportato. Con 2.200 euro a debito, 900 detraibili e 300 riportati, il [[versamento-diretto|versamento]] ammonta a 1.000 euro. Di regola scade il 16 del mese successivo. Se prevale il credito, si porta la differenza nella liquidazione seguente.\n\nPer chi opta per il trimestre, le prime tre scadenze ordinarie cadono il 16 maggio, il 20 agosto e il 16 novembre. Il quarto trimestre confluisce nel conguaglio annuale. Per un debito non superiore a 100 euro si cumula il versamento con quello del periodo successivo, al più tardi il 16 dicembre per i mensili e il 16 novembre per i trimestrali su opzione. Per il mese di dicembre resta la scadenza del 16 gennaio (art. 1 d.P.R. n. 100/1998 e art. 7 d.P.R. n. 542/1999).\n\nDi regola l’acconto si paga entro il 27 dicembre. Nel 2026 la data slitta a lunedì 28 dicembre. Con il metodo storico il calcolo parte dal versamento di riferimento dell’anno precedente e ne prende l’88%. La [[dichiarazione-iva|dichiarazione annuale]] ricostruisce il risultato dell’intero anno solare e tiene conto di quanto già pagato, acconto compreso. Il termine ordinario del saldo è il 16 marzo seguente.\n\n### Che cosa si può fare del credito\nL’eccedenza può essere utilizzata per le liquidazioni successive oppure, nei limiti previsti, in [[compensazione-tributaria|compensazione]] con altri debiti. Per ottenere denaro dall’erario serve invece uno dei presupposti dell’art. 30 d.P.R. n. 633/1972. La cessazione dell’attività dà titolo al [[rimborso-iva|rimborso]]. Quando tre dichiarazioni consecutive terminano a credito, la parte rimborsabile per questa ragione è il minore dei tre importi. Con 1.800, 1.100 e 1.600 euro si possono quindi recuperare 1.100 euro.\n\nSe l’eccedenza supera 2.582,28 euro, fra le ipotesi previste figurano operazioni non imponibili qualificate superiori al 25% del totale e acquisti di beni ammortizzabili, in questo secondo caso entro il limite dell’imposta su tali acquisti. Rilevano anche lo squilibrio fra [[aliquote-iva|aliquote]] quando la media su acquisti e importazioni supera la media sulle operazioni attive maggiorata del 10%, la prevalenza di operazioni fuori territorio e la posizione di particolari operatori non residenti.\n\nL’erario rimborsa prima che si esaurisca il potere di controllo. Oltre 30.000 euro occorrono di regola il visto di conformità o la sottoscrizione alternativa, accompagnati dalla dichiarazione sostitutiva sui requisiti richiesti. Nei casi di rischio stabiliti dall’art. 38-bis d.P.R. n. 633/1972 la garanzia è obbligatoria. Per certe categorie è possibile ottenere anche rimborsi infrannuali.\n\n### Quando il cliente pubblico separa i pagamenti\nUna fornitura al Comune costa 1.000 euro più 220 di imposta. Se opera la [[split-payment|scissione dei pagamenti]], il venditore espone entrambi gli importi in fattura con l’apposita annotazione. Il Comune paga 1.000 al venditore e versa 220 all’erario. Il venditore registra l’operazione fra quelle attive ed esclude i 220 dal debito della liquidazione. Ne può derivare un credito se continuano gli acquisti con IVA detraibile.\n\nL’art. 17-ter d.P.R. n. 633/1972 riguarda anche determinati enti e società a partecipazione o controllo pubblico. Se l’acquirente è già debitore per [[inversione-contabile|inversione contabile]], prevale quest’ultima. La semplice destinazione commerciale dell’acquisto non basta a escludere la scissione. Restano fuori anche le prestazioni con compensi soggetti alle ritenute previste dalla norma. Dal 1° luglio 2025 la sola appartenenza all’indice FTSE MIB ha perso rilievo. La decisione di esecuzione (UE) 2026/1728 autorizza l’Italia a proseguire fino al 30 giugno 2029.\n\n### Dichiarazione e prova del credito\nLa [[dichiarazione-iva|dichiarazione]] telematica si presenta fra il 1° febbraio e il 30 aprile dell’anno successivo. L’obbligo può sussistere anche senza operazioni imponibili, salvi gli esoneri, fra cui in via generale quello per chi registra soltanto [[operazioni-esenti|operazioni esenti]]. Quest’ultimo esonero cade se occorre rettificare detrazioni o se sono state registrate [[operazioni-intracomunitarie|operazioni intracomunitarie]]. Si riepilogano i [[registri-iva|registri]], le detrazioni, i versamenti e il risultato finale. L’[[agenzia-delle-entrate|Agenzia]] offre agli operatori ammessi bozze che essi possono verificare e integrare. Vi si comunica anche la scelta di applicare separatamente l’imposta a più attività. Per le opzioni di regime rileva di regola il comportamento concretamente tenuto.\n\nL’[[omessa-dichiarazione|omissione]] interrompe la normale documentazione del riporto. Il contribuente può però provare anche in giudizio i requisiti sostanziali e la tempestività della detrazione. Contano le fatture, le [[scritture-contabili|scritture]] e la ricostruzione delle operazioni effettive.\n\n### La verifica delle scorte\nNel corso di una [[accessi-ispezioni-e-verifiche|verifica]] la merce acquistata, importata o prodotta che manca dai luoghi dell’attività si presume ceduta. Si supera la presunzione documentando, nei modi prescritti, l’impiego nella produzione, la perdita, la distruzione o la consegna a terzi per lavorazione o deposito. In senso inverso, la merce trovata nei locali si presume acquistata. Può appartenere a un cliente che l’ha affidata per riparazioni. Le [[presunzioni-di-cessione-e-acquisto|due presunzioni]] del d.P.R. n. 441/1997 ammettono dunque prova contraria nei limiti stabiliti per ciascuna situazione.",
+      "puntiChiave": [
+        "Il volume d’affari comprende operazioni esenti e non imponibili soggette a registrazione ed esclude le cessioni di beni ammortizzabili.",
+        "Il trimestre è un’opzione entro 500.000 euro per i servizi e 800.000 nelle altre attività.",
+        "Il saldo periodico confronta debito e detrazione tenendo conto dei crediti riportati.",
+        "Riporto e compensazione consentono di usare il credito. Per il rimborso serve un presupposto di legge.",
+        "Nella scissione il fornitore indica l’imposta ma il cliente pubblico la versa all’erario.",
+        "Dichiarazione e saldo hanno scadenze diverse. La prova del credito è possibile anche se manca la dichiarazione.",
+        "L’assenza di beni può indicare una vendita, la presenza un acquisto. È ammessa prova contraria tipizzata."
+      ],
+      "memoria": [
+        {
+          "voce": "art. 20 d.P.R. n. 633/1972",
+          "dettaglio": "calcolo del volume d’affari"
+        },
+        {
+          "voce": "art. 30 d.P.R. n. 633/1972",
+          "dettaglio": "presupposti del rimborso annuale"
+        },
+        {
+          "voce": "art. 38-bis d.P.R. n. 633/1972",
+          "dettaglio": "cautele nell’esecuzione del rimborso"
+        },
+        {
+          "voce": "art. 17-ter d.P.R. n. 633/1972",
+          "dettaglio": "scissione dei pagamenti"
+        },
+        {
+          "voce": "27 dicembre",
+          "dettaglio": "acconto IVA, 88% con il metodo storico"
+        },
+        {
+          "voce": "16 marzo",
+          "dettaglio": "termine ordinario del saldo annuale"
+        },
+        {
+          "voce": "1° febbraio – 30 aprile",
+          "dettaglio": "finestra per la dichiarazione IVA"
+        },
+        {
+          "voce": "d.P.R. n. 441/1997",
+          "dettaglio": "presunzioni relative alle scorte"
+        }
+      ],
+      "concetti": [
+        "volume-d-affari",
+        "liquidazioni-periodiche-iva",
+        "rimborso-iva",
+        "split-payment",
+        "dichiarazione-iva",
+        "presunzioni-di-cessione-e-acquisto",
+        "regime-forfetario",
+        "compensazione-tributaria",
+        "omessa-dichiarazione",
+        "presunzioni-tributarie",
+        "accessi-ispezioni-e-verifiche",
+        "detrazione-iva",
+        "inversione-contabile",
+        "registri-iva",
+        "versamento-diretto"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "partita-iva",
+      "nome": "Partita IVA",
+      "tipo": "istituto",
+      "alias": [],
+      "breve": "Numero che identifica l’operatore nei rapporti relativi all’imposta sul valore aggiunto.",
+      "definizione": "L’Agenzia delle entrate attribuisce la partita IVA a chi dichiara di iniziare un’attività rilevante per l’imposta. Il numero permette di ricondurre allo stesso operatore le fatture emesse e ricevute, i dati comunicati e le dichiarazioni presentate. Anche la cessazione dell’attività va comunicata. Per effettuare operazioni intracomunitarie è prevista inoltre l’inclusione nell’archivio VIES. Il controllo della validità del numero del cliente tramite il VIES, che interroga le banche dati nazionali, aiuta a identificarlo, mentre servono altre prove per dimostrare che la merce ha effettivamente lasciato il territorio nazionale ed è arrivata in un altro Stato membro.",
+      "pagine": [
+        205,
+        205
+      ]
+    },
+    {
+      "id": "fatturazione-elettronica",
+      "nome": "Fatturazione elettronica",
+      "tipo": "istituto",
+      "alias": [
+        "fattura elettronica"
+      ],
+      "breve": "Emissione di fatture in formato elettronico strutturato attraverso il Sistema di Interscambio.",
+      "definizione": "Nel sistema italiano il fornitore compila un documento informatico con i dati delle parti e dell’operazione e lo trasmette al Sistema di Interscambio. Il sistema effettua controlli e recapita la fattura al destinatario. Una copia di cortesia inviata per posta elettronica non sostituisce la trasmissione obbligatoria. La fattura documenta l’addebito dell’imposta e permette all’acquirente di giustificare la detrazione, se ne ricorrono le condizioni. Dal 2019 questa è la modalità ordinaria per le operazioni interne tra residenti o stabiliti. L’obbligo è stato esteso per tappe ai forfetari, completando l’estensione nel 2024.",
+      "pagine": [
+        205,
+        205
+      ]
+    },
+    {
+      "id": "inversione-contabile",
+      "nome": "Inversione contabile (reverse charge)",
+      "tipo": "istituto",
+      "alias": [
+        "reverse charge"
+      ],
+      "breve": "Meccanismo che pone il debito IVA sull’acquirente o committente per determinate operazioni.",
+      "definizione": "L’acquirente assolve l’imposta integrando la fattura del fornitore o emettendo un’autofattura, secondo l’operazione. Registra il debito e annota l’acquisto per esercitare l’eventuale detrazione. Il saldo è nullo se l’imposta è interamente detraibile. Il meccanismo permette di assoggettare al tributo italiano operazioni territorialmente rilevanti rese da fornitori esteri a clienti soggetti passivi stabiliti in Italia. Si applica anche a operazioni interne tassativamente individuate, per esempio ad alcuni subappalti edili. In tal modo si evita che il fornitore incassi l’imposta in rivalsa e poi ometta di versarla all’erario.",
+      "pagine": [
+        206,
+        206
+      ]
+    },
+    {
+      "id": "note-di-variazione",
+      "nome": "Note di variazione",
+      "tipo": "istituto",
+      "alias": [
+        "nota di credito",
+        "nota di debito"
+      ],
+      "breve": "Documenti che rettificano l’imponibile o l’imposta di un’operazione già fatturata.",
+      "definizione": "Un aumento del corrispettivo o dell’imposta comporta l’obbligo di integrare la fatturazione. In diminuzione il fornitore può invece recuperare l’imposta già addebitata se, per esempio, il contratto si risolve o scatta uno sconto pattuito. La nota si riferisce alla fattura originaria e rettifica soltanto la parte interessata. Chi aveva detratto l’imposta registra in via ordinaria la riduzione entro i limiti della detrazione effettuata. Se la causa è un accordo sopravvenuto vale il limite di un anno dall’operazione. Il mancato pagamento consente la variazione nelle specifiche circostanze previste dalla legge.",
+      "pagine": [
+        207,
+        207
+      ]
+    },
+    {
+      "id": "registri-iva",
+      "nome": "Registri IVA",
+      "tipo": "istituto",
+      "alias": [
+        "registro delle fatture emesse",
+        "registro degli acquisti"
+      ],
+      "breve": "Scritture che raccolgono le operazioni attive e passive necessarie per liquidare l’IVA.",
+      "definizione": "Il registro delle fatture emesse ordina i documenti delle operazioni attive e consente di ricostruire il debito verso l’erario. Il registro degli acquisti accoglie le fatture ricevute e le bollette doganali, da annotare prima della liquidazione in cui si esercita la detrazione. Una stessa operazione compare su entrambi i registri quando il compratore assolve l’imposta con l’inversione contabile e può detrarla. Per il commercio al minuto la documentazione giornaliera dei corrispettivi segue regole proprie, oggi imperniate di regola sulla memorizzazione elettronica e sulla trasmissione telematica dei dati.",
+      "pagine": [
+        205,
+        205
+      ]
+    },
+    {
+      "id": "volume-d-affari",
+      "nome": "Volume d'affari",
+      "tipo": "concetto",
+      "alias": [],
+      "breve": "Valore annuo delle operazioni attive registrate o soggette a registrazione, con le esclusioni di legge.",
+      "definizione": "La grandezza misura l’attività del soggetto passivo nell’anno solare sommando le cessioni e le prestazioni, al netto dell’IVA e tenuto conto delle note di variazione. Vi concorrono anche operazioni esenti e non imponibili per cui la registrazione è prescritta. Sono escluse, fra l’altro, le cessioni di beni ammortizzabili. Il valore degli acquisti non si sottrae, perché qui si misura la dimensione delle operazioni attive e non il reddito prodotto. Il dato dell’anno precedente consente di verificare, per esempio, se il soggetto può scegliere di liquidare l’imposta ogni trimestre.",
+      "pagine": [
+        208,
+        208
+      ]
+    },
+    {
+      "id": "liquidazioni-periodiche-iva",
+      "nome": "Liquidazioni e versamenti periodici IVA",
+      "tipo": "procedura",
+      "alias": [
+        "liquidazione periodica IVA"
+      ],
+      "breve": "Calcolo mensile o trimestrale del saldo IVA e pagamento dell’eventuale debito.",
+      "definizione": "Il contribuente ricostruisce dai registri l’imposta esigibile sulle operazioni attive del periodo, sottrae l’imposta detraibile sugli acquisti e considera il credito eventualmente riportato. Se il risultato è positivo, esegue il versamento nei termini previsti. Se invece prevale il credito, lo utilizza nella liquidazione seguente. La periodicità ordinaria è mensile. Entro i limiti di volume d’affari stabiliti è possibile optare per il trimestre con una maggiorazione dell’1% per interessi. La comunicazione telematica dei dati riepilogativi consente all’Agenzia delle entrate di confrontare le somme dichiarate con quelle versate e rilevare possibili scostamenti.",
+      "pagine": [
+        205,
+        208
+      ]
+    },
+    {
+      "id": "rimborso-iva",
+      "nome": "Rimborso dell'IVA",
+      "tipo": "istituto",
+      "alias": [
+        "rimborso IVA"
+      ],
+      "breve": "Pagamento al contribuente dell’eccedenza detraibile nei casi previsti dalla disciplina IVA.",
+      "definizione": "L’impresa con imposta detraibile superiore al debito può accumulare un credito che le liquidazioni successive non riescono ad assorbire. Per chiederne la restituzione occorre un titolo previsto dalla legge. Sono esempi la cessazione dell’attività e, sopra la soglia prescritta, l’acquisto di beni ammortizzabili nei limiti dell’imposta relativa. Un credito che emerge per tre dichiarazioni consecutive è rimborsabile per tale ragione fino al minore dei tre importi. La procedura può richiedere un visto di conformità e dichiarazioni sui requisiti del contribuente oppure, nei casi di rischio previsti, una garanzia.",
+      "pagine": [
+        209,
+        210
+      ]
+    },
+    {
+      "id": "split-payment",
+      "nome": "Scissione dei pagamenti (split payment)",
+      "tipo": "istituto",
+      "alias": [
+        "split payment",
+        "scissione dei pagamenti"
+      ],
+      "breve": "Il cliente paga al fornitore il corrispettivo netto e versa all’erario l’IVA indicata in fattura.",
+      "definizione": "Per le forniture alle amministrazioni e agli enti o società individuati dalla legge, il venditore espone l’IVA in fattura e indica che il pagamento è scisso. Registra la vendita ma esclude quell’imposta dal debito della propria liquidazione, poiché l’acquirente la versa direttamente all’erario. Il meccanismo limita il rischio che il fornitore trattenga quanto incassato per conto del fisco. Può tuttavia determinare un credito persistente per il venditore che continua a pagare l’imposta sugli acquisti. Se il committente è già debitore per inversione contabile, la scissione non trova applicazione.",
+      "pagine": [
+        209,
+        209
+      ]
+    },
+    {
+      "id": "dichiarazione-iva",
+      "nome": "Dichiarazione annuale IVA",
+      "tipo": "istituto",
+      "alias": [
+        "dichiarazione IVA"
+      ],
+      "breve": "Riepilogo telematico delle operazioni dell’anno solare, dell’imposta, dei versamenti e del saldo.",
+      "definizione": "Con la dichiarazione il soggetto passivo ricostruisce dalle registrazioni le operazioni attive e passive, quantifica il debito e le detrazioni, tiene conto dei pagamenti periodici e dell’acconto e determina il conguaglio. Un’eccedenza può essere riportata o, se ne esistono i presupposti, chiesta a rimborso. La presentazione avviene dal primo febbraio al trenta aprile dell’anno seguente. Il termine ordinario per pagare il saldo cade già il sedici marzo. L’obbligo dichiarativo può sussistere anche senza operazioni imponibili. Il contribuente che ha omesso la dichiarazione può ancora provare il credito nei limiti di legge.",
+      "pagine": [
+        209,
+        210
+      ]
+    },
+    {
+      "id": "presunzioni-di-cessione-e-acquisto",
+      "nome": "Presunzioni di cessione e di acquisto",
+      "tipo": "concetto",
+      "alias": [
+        "presunzione di cessione",
+        "presunzione di acquisto"
+      ],
+      "breve": "Regole che permettono di desumere vendite o acquisti non documentati dalla consistenza delle scorte.",
+      "definizione": "Il controllo confronta i beni risultanti dalle scritture con quelli presenti nei luoghi dell’attività. Una mancanza di merci acquistate, importate o prodotte fa presumere una cessione. L’operatore può dimostrare nei modi prescritti che le ha usate nella produzione, che sono andate perdute o che si trovano presso un terzo per lavorazione. La presenza di beni nei locali fonda invece la presunzione di acquisto. Il contribuente può provare, per esempio, che il proprietario li ha consegnati in deposito. Si tratta di presunzioni legali relative con prova contraria disciplinata dalla legge.",
+      "pagine": [
+        210,
+        210
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "partita-iva",
+      "a": "soggetti-passivi-iva",
+      "tipo": "collegato",
+      "etichetta": "identifica i"
+    },
+    {
+      "da": "partita-iva",
+      "a": "operazioni-intracomunitarie",
+      "tipo": "collegato",
+      "etichetta": "si verifica nel VIES per le"
+    },
+    {
+      "da": "fatturazione-elettronica",
+      "a": "partita-iva",
+      "tipo": "collegato",
+      "etichetta": "identifica il cedente con la"
+    },
+    {
+      "da": "fatturazione-elettronica",
+      "a": "registri-iva",
+      "tipo": "influenza",
+      "etichetta": "alimenta i"
+    },
+    {
+      "da": "inversione-contabile",
+      "a": "registri-iva",
+      "tipo": "influenza",
+      "etichetta": "richiede di annotare in entrambi i"
+    },
+    {
+      "da": "inversione-contabile",
+      "a": "rivalsa-iva",
+      "tipo": "contrasta",
+      "etichetta": "sostituisce l’ordinaria"
+    },
+    {
+      "da": "inversione-contabile",
+      "a": "neutralita-dell-iva",
+      "tipo": "influenza",
+      "etichetta": "può assicurare la"
+    },
+    {
+      "da": "inversione-contabile",
+      "a": "evasione-fiscale",
+      "tipo": "contrasta",
+      "etichetta": "riduce il rischio di"
+    },
+    {
+      "da": "note-di-variazione",
+      "a": "detrazione-iva",
+      "tipo": "influenza",
+      "etichetta": "incidono sulla"
+    },
+    {
+      "da": "note-di-variazione",
+      "a": "base-imponibile-iva",
+      "tipo": "influenza",
+      "etichetta": "rettificano la"
+    },
+    {
+      "da": "registri-iva",
+      "a": "scritture-contabili",
+      "tipo": "esempio-di",
+      "etichetta": "rientrano fra le"
+    },
+    {
+      "da": "operazioni-esenti",
+      "a": "volume-d-affari",
+      "tipo": "influenza",
+      "etichetta": "possono concorrere al"
+    },
+    {
+      "da": "volume-d-affari",
+      "a": "liquidazioni-periodiche-iva",
+      "tipo": "influenza",
+      "etichetta": "condiziona la cadenza delle"
+    },
+    {
+      "da": "registri-iva",
+      "a": "liquidazioni-periodiche-iva",
+      "tipo": "influenza",
+      "etichetta": "forniscono i dati per le"
+    },
+    {
+      "da": "liquidazioni-periodiche-iva",
+      "a": "versamento-diretto",
+      "tipo": "influenza",
+      "etichetta": "se a debito possono richiedere il"
+    },
+    {
+      "da": "rimborso-iva",
+      "a": "dichiarazione-iva",
+      "tipo": "collegato",
+      "etichetta": "può essere chiesto nella"
+    },
+    {
+      "da": "rimborso-iva",
+      "a": "compensazione-tributaria",
+      "tipo": "collegato",
+      "etichetta": "è alternativo alla"
+    },
+    {
+      "da": "split-payment",
+      "a": "inversione-contabile",
+      "tipo": "contrasta",
+      "etichetta": "è esclusa in presenza di"
+    },
+    {
+      "da": "split-payment",
+      "a": "liquidazioni-periodiche-iva",
+      "tipo": "influenza",
+      "etichetta": "esclude l’IVA scissa dalle"
+    },
+    {
+      "da": "dichiarazione-iva",
+      "a": "dichiarazione-tributaria",
+      "tipo": "esempio-di",
+      "etichetta": "è una forma di"
+    },
+    {
+      "da": "liquidazioni-periodiche-iva",
+      "a": "dichiarazione-iva",
+      "tipo": "influenza",
+      "etichetta": "concorrono al saldo della"
+    },
+    {
+      "da": "presunzioni-di-cessione-e-acquisto",
+      "a": "presunzioni-tributarie",
+      "tipo": "esempio-di",
+      "etichetta": "sono esempi di"
+    },
+    {
+      "da": "presunzioni-di-cessione-e-acquisto",
+      "a": "accessi-ispezioni-e-verifiche",
+      "tipo": "influenza",
+      "etichetta": "guidano il controllo negli"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-fatturazione-elettronica",
+      "anno": 2019,
+      "data": "1° gennaio 2019",
+      "titolo": "Fattura elettronica nelle operazioni interne",
+      "descrizione": "La trasmissione attraverso il Sistema di Interscambio diventa la modalità ordinaria per le fatture fra operatori residenti o stabiliti in Italia e per le vendite ai consumatori soggette all’obbligo.",
+      "tipo": "legge",
+      "pagine": [
+        205,
+        210
+      ],
+      "concetti": [
+        "fatturazione-elettronica"
+      ]
+    },
+    {
+      "id": "ev-variazione-concorsuale",
+      "anno": 2021,
+      "data": "26 maggio 2021",
+      "titolo": "Recupero dell’IVA nelle procedure concorsuali",
+      "descrizione": "Per le procedure aperte da questa data il creditore può rettificare l’imposta fin dall’apertura senza aspettare che il riparto finale dimostri l’impossibilità di ottenere il pagamento.",
+      "tipo": "legge",
+      "pagine": [
+        205,
+        210
+      ],
+      "concetti": [
+        "note-di-variazione"
+      ]
+    },
+    {
+      "id": "ev-fatturazione-forfetari",
+      "anno": 2024,
+      "data": "1° gennaio 2024",
+      "titolo": "Completata l’estensione ai forfetari",
+      "descrizione": "Anche gli operatori in regime forfetario rimasti fuori dalla prima estensione del luglio 2022 entrano nel sistema di fatturazione elettronica, ferme le eccezioni legate alle singole operazioni.",
+      "tipo": "legge",
+      "pagine": [
+        205,
+        210
+      ],
+      "concetti": [
+        "fatturazione-elettronica",
+        "regime-forfetario"
+      ]
+    },
+    {
+      "id": "ev-fatture-omesse",
+      "anno": 2024,
+      "data": "1° settembre 2024",
+      "titolo": "Nuova comunicazione per fatture omesse o irregolari",
+      "descrizione": "Per le violazioni commesse da questa data il cliente professionale deve segnalare l’irregolarità entro novanta giorni secondo la nuova disciplina che sostituisce il precedente obbligo di regolarizzazione con versamento.",
+      "tipo": "legge",
+      "pagine": [
+        205,
+        210
+      ],
+      "concetti": [
+        "fatturazione-elettronica",
+        "sanzioni-amministrative-tributarie"
+      ]
+    },
+    {
+      "id": "ev-split-quotate",
+      "anno": 2025,
+      "data": "1° luglio 2025",
+      "titolo": "Scissione dei pagamenti e società quotate",
+      "descrizione": "La sola inclusione nell’indice FTSE MIB cessa di essere titolo per la scissione dei pagamenti. Occorre controllare se la società rientri fra i destinatari per altri requisiti.",
+      "tipo": "legge",
+      "pagine": [
+        205,
+        210
+      ],
+      "concetti": [
+        "split-payment"
+      ]
+    },
+    {
+      "id": "ev-split-proroga",
+      "anno": 2026,
+      "data": "10 luglio 2026",
+      "titolo": "Proroga europea della scissione dei pagamenti",
+      "descrizione": "Il Consiglio dell’Unione europea autorizza l’Italia a proseguire nell’applicazione della misura speciale fino al 30 giugno 2029, mantenendo la separazione fra pagamento del prezzo e versamento dell’imposta.",
+      "tipo": "legge",
+      "pagine": [
+        205,
+        210
+      ],
+      "concetti": [
+        "split-payment"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u32-q001",
+      "lezione": "u32-l1",
+      "livello": "base",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "partita-iva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali adempimenti identificano un nuovo operatore italiano che intenda commerciare con altri Stati membri?",
+      "risposta": "L’operatore presenta la dichiarazione di inizio attività all’Agenzia delle entrate, che assegna la partita IVA. Per le operazioni intracomunitarie chiede anche l’inclusione nel VIES. Attraverso questo sistema i partner commerciali possono controllare la validità dei numeri identificativi ai fini degli scambi europei. La prova del trasporto della merce resta distinta."
+    },
+    {
+      "id": "u32-q002",
+      "lezione": "u32-l1",
+      "livello": "base",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "fatturazione-elettronica"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si distinguono l’emissione della fattura immediata e quella della fattura differita per consegne documentate?",
+      "risposta": "Il termine ordinario è di dodici giorni dall’effettuazione dell’operazione. Per consegne dello stesso mese allo stesso cliente, provate da documenti idonei, si può emettere una fattura riepilogativa entro il giorno quindici del mese successivo. Quando è obbligatoria la fattura elettronica, la trasmissione avviene mediante il Sistema di Interscambio."
+    },
+    {
+      "id": "u32-q003",
+      "lezione": "u32-l1",
+      "livello": "base",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "registri-iva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In quali registri si annotano le vendite e gli acquisti e a quali scadenze?",
+      "risposta": "Il registro delle fatture emesse accoglie di regola le vendite entro il quindici del mese successivo all’effettuazione. Nel registro degli acquisti si annotano fatture ricevute e bollette doganali prima della liquidazione in cui si detrae e comunque entro il termine della dichiarazione relativa al secondo anno successivo alla ricezione della fattura. Resta fermo il termine autonomo per detrarre, legato all’anno in cui sorge il diritto."
+    },
+    {
+      "id": "u32-q004",
+      "lezione": "u32-l1",
+      "livello": "medio",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "fatturazione-elettronica",
+        "sanzioni-amministrative-tributarie"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Nel 2026 un imprenditore riceve una fattura con un errore evidente sull’imponibile di un acquisto interno soggetto a IVA ordinaria, senza inversione contabile. Come evita la sanzione prevista per il cliente?",
+      "risposta": "Deve comunicare l’irregolarità all’Agenzia con gli strumenti predisposti entro novanta giorni dall’emissione. Se invece manca del tutto la fattura, i novanta giorni decorrono dalla scadenza per emetterla. L’omessa comunicazione espone a una sanzione del 70% dell’imposta, con un minimo di 250 euro. La responsabilità del fornitore resta autonoma. In caso di inversione contabile occorrerebbe anche regolarizzare la fattura e assolvere l’imposta entro lo stesso termine."
+    },
+    {
+      "id": "u32-q005",
+      "lezione": "u32-l1",
+      "livello": "medio",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "note-di-variazione"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Da quale momento può rettificare l’IVA il creditore di un cliente posto in liquidazione giudiziale nel 2026?",
+      "risposta": "Il creditore può emettere la nota in diminuzione già all’apertura della procedura, senza aspettare l’esito del riparto. La regola anticipata interessa le procedure aperte dal 26 maggio 2021 e consente di recuperare l’imposta sulla parte rimasta insoluta. In questa ipotesi il cessionario assoggettato alla procedura è dispensato dalla registrazione della variazione."
+    },
+    {
+      "id": "u32-q006",
+      "lezione": "u32-l1",
+      "livello": "medio",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "inversione-contabile",
+        "detrazione-iva"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un acquisto da 1.000 euro in inversione contabile sconta il 22% di IVA detraibile per metà. Qual è l’effetto netto?",
+      "opzioni": [
+        "Un credito di 110 euro per il cliente",
+        "Un debito di 110 euro",
+        "Un debito di 220 euro per il venditore",
+        "Nessun saldo perché le annotazioni si compensano sempre"
+      ],
+      "corretta": 1,
+      "spiegazione": "L’acquirente registra 220 euro a debito e può sottrarne soltanto 110. La differenza aumenta il suo debito di periodo. L’annullamento reciproco delle annotazioni presuppone che l’imposta sull’acquisto sia ammessa integralmente in detrazione."
+    },
+    {
+      "id": "u32-q007",
+      "lezione": "u32-l1",
+      "livello": "avanzato",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "inversione-contabile"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un prestatore estero senza stabile organizzazione, identificato in Italia, rende un servizio generico imponibile a un’impresa italiana. Chi assolve l’IVA?",
+      "opzioni": [
+        "Il fornitore perché ha un numero italiano",
+        "L’intermediario incaricato del pagamento del prezzo",
+        "L’impresa italiana committente",
+        "Il fornitore nel proprio Stato di stabilimento"
+      ],
+      "corretta": 2,
+      "spiegazione": "L’identificazione diretta permette al non residente di eseguire adempimenti in Italia. Non equivale però allo stabilimento. La prestazione territorialmente rilevante in Italia verso il committente qui stabilito comporta quindi l’applicazione dell’inversione contabile da parte di quest’ultimo."
+    },
+    {
+      "id": "u32-q008",
+      "lezione": "u32-l1",
+      "livello": "base",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "registri-iva",
+        "liquidazioni-periodiche-iva"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Chi deve trasmettere i dati delle liquidazioni periodiche li comunica anche quando dal calcolo risulta un credito.",
+      "vero": true,
+      "spiegazione": "Il controllo dell’Agenzia riguarda la coerenza dei dati contabili e dei versamenti. Un periodo chiuso a credito può incidere sul risultato dei mesi successivi e rientra a sua volta nella comunicazione."
+    },
+    {
+      "id": "u32-q009",
+      "lezione": "u32-l1",
+      "livello": "medio",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "note-di-variazione"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il limite di un anno dall’operazione si applica a tutte le variazioni in diminuzione, qualunque ne sia la causa.",
+      "vero": false,
+      "spiegazione": "Conta il titolo della variazione. Il limite annuale vale in particolare per l’accordo sopravvenuto tra le parti. La rettifica dovuta a una procedura concorsuale dipende invece dai presupposti e dai tempi specifici di quella procedura."
+    },
+    {
+      "id": "u32-q010",
+      "lezione": "u32-l1",
+      "livello": "base",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "fatturazione-elettronica"
+      ],
+      "tipo": "completa",
+      "testo": "Il canale telematico attraverso cui si trasmette ordinariamente la fattura elettronica italiana si chiama {{Sistema di Interscambio}}.",
+      "spiegazione": "Il sistema controlla il documento e lo recapita al destinatario. Anche gli operatori forfetari inizialmente esonerati sono entrati nel sistema con il completamento dell’estensione nel 2024."
+    },
+    {
+      "id": "u32-q011",
+      "lezione": "u32-l1",
+      "livello": "medio",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "inversione-contabile",
+        "registri-iva",
+        "detrazione-iva"
+      ],
+      "esame": [
+        "selicato"
+      ],
+      "tipo": "aperta",
+      "domanda": "Inversione contabile. Chi è debitore dell’imposta, come si registra l’operazione e perché il meccanismo contrasta l’evasione?",
+      "traccia": "Nell’applicazione ordinaria dell’IVA il fornitore espone l’imposta, la addebita al cliente in rivalsa e ne risponde verso l’erario. Con l’inversione contabile il debitore diventa il cessionario o committente. A seconda dei casi integra la fattura ricevuta con aliquota e imposta oppure emette un’autofattura.\n\nL’acquirente annota l’operazione tra le fatture emesse e fra gli acquisti. L’imposta a debito si compensa integralmente solo se spetta la piena detrazione. Su 1.000 euro al 22% emergono 220 euro a debito. Se ne sono detraibili soltanto 110, il saldo aumenta di 110 euro. Rimangono fermi i requisiti dell’inerenza e i limiti relativi alla frode di cui il cliente era o avrebbe dovuto essere a conoscenza.\n\nIl sistema si applica fra l’altro alle operazioni territorialmente rilevanti rese da fornitori non stabiliti a soggetti passivi stabiliti in Italia. La sola identificazione italiana del fornitore non modifica il risultato. In settori interni come determinati subappalti edili prevale una ragione antievasiva. Il fornitore non incassa l’IVA e quindi non può trattenerla omettendone il versamento.",
+      "punti": [
+        {
+          "testo": "Il debitore diventa il cessionario o committente in luogo del fornitore",
+          "chiavi": [
+            "debitore",
+            "cessionario",
+            "committente"
+          ]
+        },
+        {
+          "testo": "Il cliente integra la fattura ricevuta o emette autofattura",
+          "chiavi": [
+            "integra",
+            "autofattura"
+          ]
+        },
+        {
+          "testo": "La doppia registrazione produce neutralità soltanto con la piena detrazione",
+          "chiavi": [
+            "acquisti",
+            "detrazione"
+          ]
+        },
+        {
+          "testo": "Rientrano le operazioni italiane di fornitori esteri non stabiliti",
+          "chiavi": [
+            "stabiliti",
+            "italia"
+          ]
+        },
+        {
+          "testo": "Il meccanismo evita che il fornitore trattenga l’imposta riscossa",
+          "chiavi": [
+            "antievasiva",
+            "versamento"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u32-q012",
+      "lezione": "u32-l1",
+      "livello": "avanzato",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "note-di-variazione",
+        "detrazione-iva"
+      ],
+      "tipo": "aperta",
+      "domanda": "Una vendita viene risolta per accordo successivo dopo otto mesi. Come si corregge l’imposta e che cosa cambia se il cliente è insolvente?",
+      "traccia": "Se la vendita è stata fatturata e registrata, la risoluzione può giustificare una variazione in diminuzione dell’imponibile e dell’imposta. L’accordo deve riguardare le parti dell’operazione originaria e determinare il venir meno della vendita. Poiché sono trascorsi otto mesi, è ancora possibile rispettare il limite di un anno dall’effettuazione previsto per l’accordo sopravvenuto.\n\nIl venditore conserva la fattura originaria ed emette una nota di credito riferita a quella vendita. Recupera mediante detrazione l’imposta corrispondente alla parte venuta meno. Il compratore registra a sua volta la variazione nei limiti in cui aveva detratto l’imposta, evitando che resti un credito privo di giustificazione.\n\nSe il problema è il mancato pagamento, il semplice ritardo del cliente non basta. Occorre un presupposto specifico, come una procedura esecutiva individuale rimasta infruttuosa. Per una procedura concorsuale aperta dal 26 maggio 2021 il creditore può emettere la nota già dall’apertura senza aspettare il riparto finale. In quest’ultima ipotesi il debitore non deve registrare la variazione.",
+      "punti": [
+        {
+          "testo": "L’accordo successivo ammette la rettifica entro un anno dall’operazione",
+          "chiavi": [
+            "accordo",
+            "anno"
+          ]
+        },
+        {
+          "testo": "Il fornitore recupera l’imposta emettendo una nota di credito",
+          "chiavi": [
+            "nota",
+            "credito"
+          ]
+        },
+        {
+          "testo": "Il compratore adegua la detrazione già esercitata nei limiti effettivi",
+          "chiavi": [
+            "compratore",
+            "detratto"
+          ]
+        },
+        {
+          "testo": "Per la procedura concorsuale recente basta già la sua apertura",
+          "chiavi": [
+            "procedura",
+            "apertura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u32-q013",
+      "lezione": "u32-l1",
+      "livello": "medio",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "registri-iva",
+        "note-di-variazione"
+      ],
+      "tipo": "ordina",
+      "consegna": "Ordina i passaggi di una vendita poi risolta dopo che il cliente ha detratto integralmente l’imposta.",
+      "elementi": [
+        "Il venditore emette la fattura originaria",
+        "Il cliente registra la fattura e detrae l’imposta",
+        "Le parti concordano la risoluzione della vendita",
+        "Il venditore emette una nota di credito",
+        "Il cliente registra la riduzione della detrazione"
+      ],
+      "spiegazione": "La nota si riferisce alla fattura originaria e presuppone il successivo accordo risolutivo. L’acquirente adegua la detrazione dopo aver ricevuto la nota relativa alla parte di vendita venuta meno."
+    },
+    {
+      "id": "u32-q014",
+      "lezione": "u32-l1",
+      "livello": "medio",
+      "pagine": [
+        205,
+        207
+      ],
+      "concetti": [
+        "partita-iva",
+        "fatturazione-elettronica",
+        "registri-iva",
+        "inversione-contabile"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ogni adempimento al documento o allo strumento che ne permette l’esecuzione.",
+      "coppie": [
+        [
+          "Verificare il numero IVA di un cliente europeo",
+          "Archivio VIES"
+        ],
+        [
+          "Trasmettere la fattura elettronica interna",
+          "Sistema di Interscambio"
+        ],
+        [
+          "Annotare la bolletta doganale per detrarre",
+          "Registro degli acquisti"
+        ],
+        [
+          "Assolvere in Italia l’IVA su un servizio generico fatturato a un’impresa italiana da un fornitore stabilito solo in Francia",
+          "Integrazione della fattura ricevuta"
+        ]
+      ]
+    },
+    {
+      "id": "u32-q015",
+      "lezione": "u32-l2",
+      "livello": "base",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "volume-d-affari"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali operazioni concorrono al volume d’affari e come incidono le note di credito?",
+      "risposta": "Si sommano le operazioni attive registrate o soggette a registrazione nell’anno solare, comprese quelle non imponibili ed esenti, al netto dell’imposta. Le note di credito diminuiscono il valore per la parte rettificata. Vanno escluse fra l’altro le cessioni dei beni ammortizzabili. Non si sottraggono gli acquisti effettuati per produrre i ricavi."
+    },
+    {
+      "id": "u32-q016",
+      "lezione": "u32-l2",
+      "livello": "base",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "liquidazioni-periodiche-iva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali passaggi portano dalle registrazioni contabili al versamento dell’IVA di un mese ordinario?",
+      "risposta": "Si determina l’imposta esigibile sulle operazioni attive, si sottrae l’imposta detraibile sugli acquisti e si considera il credito riportato. L’eventuale debito si versa di regola entro il sedici del mese successivo. Se il risultato è invece a credito, lo si riporta alla liquidazione seguente. I dati alimentano anche la comunicazione periodica. Un debito fino a 100 euro si cumula con il successivo, comunque entro il 16 dicembre. Per il mese di dicembre si versa entro il 16 gennaio."
+    },
+    {
+      "id": "u32-q017",
+      "lezione": "u32-l2",
+      "livello": "medio",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "rimborso-iva",
+        "compensazione-tributaria"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali alternative offre l’ordinamento a chi chiude la dichiarazione annuale con un credito IVA?",
+      "risposta": "L’eccedenza può essere utilizzata per ridurre il debito IVA dei periodi successivi oppure, nel rispetto delle condizioni previste, per compensare debiti diversi. Per ottenere un pagamento dall’erario è necessario un titolo di rimborso, come la cessazione dell’attività. Tre dichiarazioni consecutive a credito permettono il rimborso del minore dei tre importi."
+    },
+    {
+      "id": "u32-q018",
+      "lezione": "u32-l2",
+      "livello": "base",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "dichiarazione-iva"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa riepiloga la dichiarazione annuale IVA e quali sono le scadenze di presentazione e pagamento?",
+      "risposta": "La dichiarazione riepiloga operazioni attive e passive, debito e detrazioni, versamenti già eseguiti e conguaglio finale. La trasmissione è telematica e avviene dal primo febbraio al trenta aprile dell’anno seguente. Per l’eventuale debito la scadenza ordinaria è il sedici marzo, quindi può precedere la presentazione della dichiarazione annuale."
+    },
+    {
+      "id": "u32-q019",
+      "lezione": "u32-l2",
+      "livello": "medio",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "presunzioni-di-cessione-e-acquisto"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Perché la merce affidata a un terzo per lavorazione richiede particolare attenzione durante una verifica?",
+      "risposta": "Il proprietario rischia che l’assenza della merce dai suoi locali faccia presumere una vendita. Il terzo rischia che la presenza nei propri locali faccia presumere un acquisto. Entrambi possono dimostrare nelle forme prescritte il titolo della consegna e quindi che i beni hanno cambiato luogo senza alcun passaggio della proprietà."
+    },
+    {
+      "id": "u32-q020",
+      "lezione": "u32-l2",
+      "livello": "medio",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "volume-d-affari",
+        "liquidazioni-periodiche-iva"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un’impresa presta soltanto servizi e ha realizzato 460.000 euro di volume d’affari nell’anno precedente. Che cosa può scegliere?",
+      "opzioni": [
+        "La liquidazione trimestrale con interessi",
+        "Il trimestre solo scendendo sotto 400.000 euro",
+        "Il regime forfetario senza altri requisiti di accesso",
+        "La liquidazione annuale senza versamenti periodici"
+      ],
+      "corretta": 0,
+      "spiegazione": "La soglia per l’opzione trimestrale nei servizi è di 500.000 euro. Il limite di 400.000 riguarda un diverso istituto, il bollettario. Il regime forfetario segue invece criteri propri e richiede ulteriori condizioni soggettive e quantitative."
+    },
+    {
+      "id": "u32-q021",
+      "lezione": "u32-l2",
+      "livello": "medio",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "rimborso-iva"
+      ],
+      "tipo": "multipla",
+      "domanda": "Tre dichiarazioni annuali consecutive presentano crediti di 1.800, 1.100 e 1.600 euro. Se le eccedenze sono ancora disponibili, quanto si può chiedere a rimborso per questa sola ragione?",
+      "opzioni": [
+        "La somma delle tre eccedenze",
+        "L’intero ultimo credito di 1.600 euro",
+        "Nulla perché manca la soglia di 2.582,28 euro",
+        "Il minimo di 1.100 euro"
+      ],
+      "corretta": 3,
+      "spiegazione": "La ripetizione del credito per tre anni consecutivi consente di restituire la parte comune alle tre eccedenze. Si considera quindi l’importo più basso. La soglia ordinaria richiamata in altre ipotesi di rimborso non ostacola questa richiesta."
+    },
+    {
+      "id": "u32-q022",
+      "lezione": "u32-l2",
+      "livello": "medio",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "split-payment"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Il fornitore che applica la scissione dei pagamenti espone l’imposta ma la esclude dal debito della propria liquidazione.",
+      "vero": true,
+      "spiegazione": "La fattura indica l’imposta e l’applicazione della scissione. Il cliente pubblico paga il prezzo netto al venditore e versa l’imposta all’erario. Includerla anche nel debito del venditore produrrebbe una duplicazione del pagamento."
+    },
+    {
+      "id": "u32-q023",
+      "lezione": "u32-l2",
+      "livello": "avanzato",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "dichiarazione-iva",
+        "omessa-dichiarazione"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "L’omissione della dichiarazione annuale impedisce in ogni caso di provare in giudizio un credito IVA effettivamente maturato.",
+      "vero": false,
+      "spiegazione": "L’assenza della dichiarazione rende necessario ricostruire il credito con la documentazione delle operazioni. Il contribuente può dimostrare la sussistenza dei requisiti sostanziali e la tempestività dell’esercizio della detrazione anche in giudizio."
+    },
+    {
+      "id": "u32-q024",
+      "lezione": "u32-l2",
+      "livello": "base",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "liquidazioni-periodiche-iva"
+      ],
+      "tipo": "completa",
+      "testo": "Con il metodo storico l’acconto da versare di regola entro il 27 dicembre è pari all’{{88}} per cento del versamento di riferimento dell’anno precedente.",
+      "spiegazione": "Si prende a riferimento il periodo corrispondente dell’anno precedente. L’acconto anticipa una parte dell’imposta e viene conteggiato nel calcolo dell’importo ancora da versare per il periodo interessato. Nel 2026 il 27 dicembre è domenica. Il termine effettivo è il 28 dicembre."
+    },
+    {
+      "id": "u32-q025",
+      "lezione": "u32-l2",
+      "livello": "medio",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "split-payment",
+        "inversione-contabile",
+        "liquidazioni-periodiche-iva"
+      ],
+      "tipo": "aperta",
+      "domanda": "Come si fattura una fornitura al Comune con scissione dei pagamenti e in che cosa si distingue dall’inversione contabile?",
+      "traccia": "Occorre verificare che il cliente e l’operazione rientrino nell’art. 17-ter d.P.R. n. 633/1972. Se il Comune è già debitore dell’imposta per inversione contabile, la scissione è esclusa. La semplice destinazione commerciale dell’acquisto non basta a produrre questo effetto. Sono inoltre escluse le prestazioni con compensi soggetti alle ritenute indicate dalla legge.\n\nSupponiamo che la scissione si applichi. Per una fornitura di 1.000 euro al 22% il venditore indica 220 euro di IVA in fattura e aggiunge l’annotazione relativa alla scissione. Il Comune paga 1.000 euro al venditore e 220 all’erario. Il fornitore registra la vendita ma non conteggia quei 220 euro nel proprio debito periodico. Se continua a sostenere acquisti con imposta detraibile, può accumulare un credito.\n\nCon l’inversione contabile, invece, il cliente diventa debitore dell’imposta. Integra la fattura o emette autofattura e procede alla doppia registrazione. Entrambi i meccanismi impediscono che il venditore incassi l’imposta senza versarla. Solo nel primo il venditore continua a esporla nella fattura.",
+      "punti": [
+        {
+          "testo": "La scissione presuppone che il Comune non sia già debitore",
+          "chiavi": [
+            "debitore",
+            "comune"
+          ]
+        },
+        {
+          "testo": "Il fornitore indica l’imposta e la scissione in fattura",
+          "chiavi": [
+            "fattura",
+            "scissione"
+          ]
+        },
+        {
+          "testo": "Il Comune paga il prezzo al venditore e l’imposta all’erario",
+          "chiavi": [
+            "venditore",
+            "erario"
+          ]
+        },
+        {
+          "testo": "Il fornitore esclude l’imposta dal proprio debito della liquidazione",
+          "chiavi": [
+            "debito",
+            "periodico"
+          ]
+        },
+        {
+          "testo": "Nell’inversione il cliente integra la fattura o emette autofattura",
+          "chiavi": [
+            "integra",
+            "autofattura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u32-q026",
+      "lezione": "u32-l2",
+      "livello": "avanzato",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "rimborso-iva",
+        "dichiarazione-iva"
+      ],
+      "tipo": "aperta",
+      "domanda": "Un’impresa acquista un macchinario e chiude l’anno a credito. Come distingue il diritto al rimborso dalle cautele per ottenerlo?",
+      "traccia": "Anzitutto si determina il credito annuale considerando il debito sulle operazioni attive, le detrazioni e i versamenti eseguiti. Se emerge un’eccedenza l’impresa può riportarla, oppure utilizzarla in compensazione alle condizioni previste. Per chiederla a rimborso deve individuare uno dei presupposti dell’art. 30 d.P.R. n. 633/1972.\n\nSe l’eccedenza supera 2.582,28 euro, l’acquisto di un bene ammortizzabile consente di chiedere il rimborso fino a concorrenza dell’imposta sul bene. Per esempio, con un credito annuale di 9.000 euro e IVA sul macchinario di 6.000 euro, questo titolo giustifica da solo la restituzione di 6.000 euro. Il credito residuo potrà essere riportato.\n\nSi passa poi all’esecuzione del rimborso. L’art. 38-bis d.P.R. n. 633/1972 prevede cautele perché l’amministrazione paga mentre può ancora verificare la dichiarazione. Oltre 30.000 euro, in via ordinaria, il visto di conformità o la sottoscrizione alternativa si accompagnano alla dichiarazione sostitutiva sui requisiti richiesti. Nei casi di rischio stabiliti dalla legge occorre prestare garanzia.",
+      "punti": [
+        {
+          "testo": "Il credito può essere riportato o impiegato in compensazione",
+          "chiavi": [
+            "credito",
+            "compensazione"
+          ]
+        },
+        {
+          "testo": "L’acquisto del bene ammortizzabile è titolo sopra la soglia prevista",
+          "chiavi": [
+            "ammortizzabile",
+            "2.582"
+          ]
+        },
+        {
+          "testo": "Il rimborso così ottenibile incontra il limite dell’imposta sul bene",
+          "chiavi": [
+            "imposta",
+            "bene"
+          ]
+        },
+        {
+          "testo": "Per i rimborsi maggiori si distinguono visto e garanzia obbligatoria",
+          "chiavi": [
+            "visto",
+            "garanzia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u32-q027",
+      "lezione": "u32-l2",
+      "livello": "medio",
+      "pagine": [
+        208,
+        210
+      ],
+      "concetti": [
+        "volume-d-affari",
+        "dichiarazione-iva",
+        "liquidazioni-periodiche-iva",
+        "rimborso-iva"
+      ],
+      "tipo": "abbina",
+      "consegna": "Associa ciascun valore alla funzione specifica che svolge nella gestione degli adempimenti IVA.",
+      "coppie": [
+        [
+          "500.000 euro",
+          "Limite per il trimestre nelle prestazioni di servizi"
+        ],
+        [
+          "88 per cento",
+          "Percentuale dell’acconto storico"
+        ],
+        [
+          "30 aprile",
+          "Termine ordinario di presentazione della dichiarazione"
+        ],
+        [
+          "16 marzo",
+          "Termine ordinario del saldo annuale"
+        ],
+        [
+          "30.000 euro",
+          "Soglia oltre cui operano specifiche cautele per i rimborsi"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Come si applica l’IVA",
+    "figli": [
+      {
+        "testo": "Chi inizia l’attività",
+        "concetto": "soggetti-passivi-iva",
+        "figli": [
+          {
+            "testo": "Dichiarazione all’Agenzia",
+            "concetto": "agenzia-delle-entrate"
+          },
+          {
+            "testo": "Numero identificativo",
+            "concetto": "partita-iva"
+          },
+          {
+            "testo": "Verifica VIES per gli scambi UE",
+            "concetto": "operazioni-intracomunitarie"
+          }
+        ]
+      },
+      {
+        "testo": "Come si documenta la vendita",
+        "concetto": "fatturazione-elettronica",
+        "figli": [
+          {
+            "testo": "Dall’effettuazione decorre il termine",
+            "concetto": "momento-impositivo",
+            "figli": [
+              {
+                "testo": "Immediata entro dodici giorni"
+              },
+              {
+                "testo": "Differita entro il 15 del mese seguente"
+              }
+            ]
+          },
+          {
+            "testo": "Imposta addebitata al cliente",
+            "concetto": "rivalsa-iva",
+            "figli": [
+              {
+                "testo": "Valore dell’operazione",
+                "concetto": "base-imponibile-iva"
+              },
+              {
+                "testo": "Percentuale applicabile",
+                "concetto": "aliquote-iva"
+              }
+            ]
+          },
+          {
+            "testo": "Omessa fattura",
+            "concetto": "sanzioni-amministrative-tributarie",
+            "figli": [
+              {
+                "testo": "Segnalazione entro novanta giorni"
+              },
+              {
+                "testo": "Contenuto della comunicazione",
+                "nota": "Individuare il fornitore e l’operazione che non risulta documentata"
+              }
+            ]
+          },
+          {
+            "testo": "Rettifica dell’operazione",
+            "concetto": "note-di-variazione",
+            "figli": [
+              {
+                "testo": "In aumento si integra la fattura"
+              },
+              {
+                "testo": "In diminuzione si recupera l’imposta"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Chi assolve l’imposta",
+        "figli": [
+          {
+            "testo": "Il cliente diventa debitore",
+            "concetto": "inversione-contabile",
+            "figli": [
+              {
+                "testo": "Anche con rappresentante in Italia",
+                "concetto": "rappresentante-fiscale"
+              },
+              {
+                "testo": "Doppia annotazione",
+                "concetto": "registri-iva"
+              },
+              {
+                "testo": "Saldo nullo con detrazione piena",
+                "concetto": "neutralita-dell-iva"
+              }
+            ]
+          },
+          {
+            "testo": "Cliente pubblico che separa il pagamento",
+            "concetto": "split-payment",
+            "figli": [
+              {
+                "testo": "Netto al fornitore"
+              },
+              {
+                "testo": "Imposta fatturata versata all’erario"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Quanto si versa",
+        "concetto": "liquidazioni-periodiche-iva",
+        "figli": [
+          {
+            "testo": "Dimensione dell’attività",
+            "concetto": "volume-d-affari",
+            "figli": [
+              {
+                "testo": "Incluse anche le operazioni esenti",
+                "concetto": "operazioni-esenti"
+              },
+              {
+                "testo": "Esclusi i beni ammortizzabili ceduti"
+              },
+              {
+                "testo": "Possibile opzione per il trimestre"
+              }
+            ]
+          },
+          {
+            "testo": "Regole autonome per i forfetari",
+            "concetto": "regime-forfetario"
+          },
+          {
+            "testo": "Imposta divenuta esigibile",
+            "concetto": "esigibilita-dell-iva"
+          },
+          {
+            "testo": "Si sottrae l’imposta detraibile",
+            "concetto": "detrazione-iva",
+            "figli": [
+              {
+                "testo": "Possibile limitazione proporzionale",
+                "concetto": "pro-rata"
+              },
+              {
+                "testo": "Imposta indetraibile",
+                "nota": "La parte esclusa dal recupero resta fuori dal calcolo del credito",
+                "concetto": "indetraibilita-oggettiva"
+              }
+            ]
+          },
+          {
+            "testo": "Debito da pagare",
+            "concetto": "versamento-diretto",
+            "figli": [
+              {
+                "testo": "Di regola il 16 del mese seguente"
+              },
+              {
+                "testo": "Acconto di regola entro il 27 dicembre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Come si chiude l’anno",
+        "concetto": "dichiarazione-iva",
+        "figli": [
+          {
+            "testo": "Saldo ordinario entro il 16 marzo"
+          },
+          {
+            "testo": "Invio entro il 30 aprile"
+          },
+          {
+            "testo": "Credito riportabile o compensabile",
+            "concetto": "compensazione-tributaria"
+          },
+          {
+            "testo": "Restituzione nei casi previsti",
+            "concetto": "rimborso-iva",
+            "figli": [
+              {
+                "testo": "Cessazione dell’attività"
+              },
+              {
+                "testo": "Tre eccedenze consecutive"
+              },
+              {
+                "testo": "Acquisti di beni ammortizzabili"
+              }
+            ]
+          },
+          {
+            "testo": "Prova del credito in caso di omissione",
+            "concetto": "omessa-dichiarazione"
+          }
+        ]
+      },
+      {
+        "testo": "Come si controllano le scorte",
+        "concetto": "accessi-ispezioni-e-verifiche",
+        "figli": [
+          {
+            "testo": "Confronto con la contabilità",
+            "concetto": "scritture-contabili"
+          },
+          {
+            "testo": "Presunzioni legali relative",
+            "concetto": "presunzioni-di-cessione-e-acquisto",
+            "figli": [
+              {
+                "testo": "Merce mancante, possibile vendita"
+              },
+              {
+                "testo": "Merce presente, possibile acquisto"
+              },
+              {
+                "testo": "Prova contraria nei modi previsti"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1836 @@
+{
+ "id": "u07",
+ "ordine": 7,
+ "titolo": "Vincolo di bilancio e domanda del consumatore",
+ "capitolo": "cap. 11, sez. B–C (§§ 76–83)",
+ "pagine": [
+  51,
+  60
+ ],
+ "abstract": "L'unità traduce il reddito e i prezzi in un limite per il consumatore, il vincolo di bilancio, e lo sovrappone alle curve di indifferenza per trovare l'equilibrio. Da qui ricava come cambia la scelta al variare del reddito (curva reddito-consumo e curva di Engel) e del prezzo (curva prezzo-consumo e curva di domanda individuale), distingue beni normali, inferiori e di Giffen e scompone l'effetto prezzo in effetto di sostituzione ed effetto di reddito con i metodi di Hicks e di Slutsky.",
+ "note": "Solo i beni di Giffen, caso estremo di bene inferiore, hanno una curva di domanda crescente: per i comuni beni inferiori la quantità aumenta quando il prezzo scende. L'uguaglianza tra SMS e rapporto tra i prezzi vale nel punto di equilibrio.",
+ "noteRedazione": [
+  "Pagine 51-60 del testo IURIS (riscrittura delle pp. 51-60 di fonte.txt, pp. 57-66 del PDF). Grafici descritti a parole con assi, pendenze, spostamenti ed equilibri; il PDF non è stato consultato visivamente (nessun strumento per renderizzare le pagine): le descrizioni derivano dal testo estratto e dalla teoria standard.",
+  "p. 51 (fonte): m ≤ somma delle spese (verso invertito); corretto: la spesa non supera il reddito (m ≥ somma). L'esempio delle 5 e 10 unità è reso con numeri illustrativi (m = 20, P1 = 2, P2 = 4); la fonte non dà i prezzi.",
+  "p. 52 (fonte): «quali panieri sono impossibili, quali impossibili» corretto in possibili e impossibili.",
+  "p. 54 (fonte): la curva di Engel è definita «domanda di mercato in funzione del reddito»; nel testo IURIS è la domanda del consumatore (quella di mercato è la somma). pp. 53-54: il paragrafo duplicato sulla curva di Engel (ripetuto nella fonte) è reso una volta sola.",
+  "p. 56 (fonte): i beni inferiori comuni non hanno domanda crescente: solo i beni di Giffen (effetto di reddito opposto e più forte). Frase della fonte «la curva di domanda è sempre decrescente (figura a destra)» resa in una tabella a parole.",
+  "p. 58-60 (fonte): segno degli effetti spiegato con chiarezza: effetto di sostituzione sempre opposto al prezzo; effetto di reddito concorde nei beni normali, opposto e più debole nei comuni inferiori, opposto e più forte nei beni di Giffen. Nella fonte il «segno negativo» dell'effetto di reddito dei beni normali è una convenzione di segno rispetto al prezzo; qui descritto come concorde con l'effetto di sostituzione.",
+  "Domanda compensata: nel testo si dice che esclude l'effetto di reddito (come nella fonte); la domanda compensata hicksiana e quella di Slutsky differiscono in modo sottile, non trattato.",
+  "Esempi numerici (m = 20, 60 euro, tabella +4/+2/+6, +4/−3/+1, +2/−5/−3, 10→16 unità) inventati a scopo illustrativo.",
+  "Eventi non presenti nella fonte: Engel 1857 (Zeitschrift des Statistischen Bureaus des Königlich Sächsischen Ministeriums des Innern) e Slutsky 1915 (Giornale degli Economisti, pp. 1-26) verificati con ricerca in rete; Hicks 1939 (Value and Capital, Oxford, Clarendon Press) verificato in rete a dicembre 2026.",
+  "Nessun aggiornamento normativo del piano per il blocco g3.",
+  "Verifica (dicembre 2026): testo IURIS, sintesi, voci e 47 domande riletti contro le pp. 51-60 della fonte; ricontrollati esempi numerici e descrizioni delle compensazioni di Hicks e Slutsky. Corretti: alias impropri (reddito, sostituzione, nomi di persona), relazione bene di Giffen → effetto di sostituzione (non lo «ribalta»: lo supera l'effetto di reddito), abbina u07-q029 (doppie soluzioni), spiegazione u07-q042, rimando all'unità 2 senza collegamenti nel titolo."
+ ],
+ "lezioni": [
+  {
+   "id": "u07-l1",
+   "titolo": "Vincolo di bilancio ed equilibrio del consumatore",
+   "pagine": [
+    51,
+    53
+   ],
+   "minuti": 30,
+   "sintesi": "### Il vincolo di bilancio\nIl consumatore sceglie quanto consumare in base ai propri gusti, ma entro i limiti delle risorse di cui dispone. Questi limiti si riassumono nel [[vincolo-di-bilancio|vincolo di bilancio]]. Dati due beni X1 e X2, con prezzi P1 e P2, e un reddito m, la spesa complessiva non può superare il reddito. Se una parte del reddito viene risparmiata la spesa è inferiore; in questa trattazione si considera un consumatore che non risparmia e spende tutto in due soli beni, quindi vale m = X1 × P1 + X2 × P2. Isolando X1 si ottiene l'equazione della retta di bilancio: X1 = m ÷ P1 − (P2 ÷ P1) × X2.\n\nSul grafico, con X1 sull'asse verticale e X2 su quello orizzontale, la retta ha due punti estremi: se il consumatore spende tutto il reddito nel solo X1 ne compra m ÷ P1; se lo spende nel solo X2 ne compra m ÷ P2. Esempio con numeri illustrativi: con m = 20 euro, P1 = 2 euro e P2 = 4 euro si possono comprare al massimo 10 unità di X1 oppure 5 di X2. Le altre combinazioni che esauriscono il reddito stanno sulla retta che unisce i due estremi.\n\n### Prezzo relativo e panieri possibili\nLa pendenza della retta, in valore assoluto, è P2 ÷ P1, il [[prezzo-relativo|prezzo relativo]]: indica quante unità del bene 1 bisogna cedere per avere una unità in più del bene 2. Nell'esempio è 4 ÷ 2 = 2: ogni unità di X2 costa due unità di X1. Il grafico distingue tre zone.\n\n| Zona del grafico | Che cosa rappresenta | Per il consumatore |\n|---|---|---|\n| Sulla retta | [[paniere-di-beni|panieri]] che esauriscono esattamente il reddito | possibili, senza risparmio |\n| Sotto la retta | panieri che costano meno del reddito | possibili, con una parte di reddito non spesa |\n| Sopra la retta | panieri che costano più del reddito | impossibili: mancano le risorse |\n\nQuando cambia il reddito la retta si sposta parallelamente a sé stessa (verso l'esterno se cresce); quando cambia il prezzo di un solo bene la retta ruota attorno al punto estremo dell'altro bene, perché la quantità massima acquistabile dell'altro non cambia ma cambia la pendenza.\n\n### L'equilibrio del consumatore\nLe [[curva-di-indifferenza|curve di indifferenza]] sono molte, una per ogni livello di [[utilita|utilità]]; il [[vincolo-di-bilancio|vincolo di bilancio]] è uno solo, perché uno solo è il reddito. Per trovare la scelta ottima bisogna sovrapporre le due rappresentazioni: il consumatore cerca la curva di indifferenza più alta che tocchi ancora la retta di bilancio. Questa curva è quella tangente alla retta, e il punto di tangenza è l'[[equilibrio-del-consumatore|equilibrio del consumatore]], con le quantità X1* e X2*. Si può ragionare così: in ogni punto in cui la curva taglia la retta esiste un [[paniere-di-beni|paniere]] vicino, ancora acquistabile, su una curva più alta; solo nella tangenza non ci sono più spostamenti convenienti.\n\nIn quel punto la pendenza del vincolo, che è il rapporto tra i prezzi, uguaglia la pendenza della curva, che è il [[saggio-marginale-di-sostituzione|saggio marginale di sostituzione]]: |SMS| = P2 ÷ P1. Poiché l'SMS è uguale al rapporto tra le utilità marginali, la condizione si può scrivere anche come UMrg2 ÷ UMrg1 = P2 ÷ P1, cioè UMrg1 ÷ P1 = UMrg2 ÷ P2: è la stessa condizione di uguaglianza delle [[utilita-marginali-ponderate|utilità marginali ponderate]]. L'equilibrio, in sintesi, si legge in tre modi equivalenti.\n- Graficamente: tangenza tra retta di bilancio e curva di indifferenza più alta.\n- Con le pendenze: l'SMS è uguale al rapporto tra i prezzi.\n- Con le utilità marginali: l'[[utilita-marginale|utilità marginale]] per euro speso è uguale per i due beni.\n\n### Reddito e quantità domandata\nDi norma, se il reddito aumenta, il vincolo si sposta in parallelo verso l'esterno e il consumatore può permettersi [[paniere-di-beni|panieri]] che prima erano fuori portata. Non è detto però che aumenti il consumo di ogni bene, né che aumenti nella stessa proporzione: dipende dalle preferenze. In generale la quantità domandata di un bene cresce con il reddito (beni normali); per i [[bene-inferiore|beni inferiori]] accade l'opposto.\n\nPer i beni normali, a ogni aumento di reddito corrisponde una nuova retta e un nuovo punto di equilibrio: E, poi E', poi E''. Congiungendo questi punti si ottiene la [[curva-reddito-consumo|curva reddito-consumo]], che mostra come cambiano le scelte di consumo ai vari livelli di reddito: per esempio, il peso di un bene nel paniere può smettere di essere prevalente quando il reddito sale da un livello basso a uno alto. Per un [[bene-normale|bene normale]] la quantità domandata sale con il reddito, e la curva sale nella direzione di quel bene; per un bene inferiore, come si vedrà più avanti, la curva si piega in senso opposto.",
+   "puntiChiave": [
+    "Vincolo di bilancio: m = X1 × P1 + X2 × P2 (senza risparmio); retta X1 = m ÷ P1 − (P2 ÷ P1) × X2.",
+    "Intercette: m ÷ P1 e m ÷ P2, quantità massime acquistabili; pendenza −P2 ÷ P1, il prezzo relativo.",
+    "Panieri sulla retta o sotto: possibili; sopra la retta: impossibili.",
+    "Reddito che cresce: retta che trasla in parallelo; prezzo che cambia: retta che ruota.",
+    "Equilibrio: tangenza tra retta di bilancio e curva di indifferenza più alta.",
+    "Condizione di ottimo: |SMS| = P2 ÷ P1, cioè UMrg1 ÷ P1 = UMrg2 ÷ P2.",
+    "Curva reddito-consumo: unisce gli equilibri al variare del reddito.",
+    "Per i beni normali la quantità domandata cresce con il reddito."
+   ],
+   "memoria": [
+    {
+     "voce": "Vincolo",
+     "dettaglio": "m = X1 × P1 + X2 × P2; senza risparmio"
+    },
+    {
+     "voce": "Intercette",
+     "dettaglio": "m ÷ P1 e m ÷ P2"
+    },
+    {
+     "voce": "Pendenza",
+     "dettaglio": "−P2 ÷ P1, il prezzo relativo"
+    },
+    {
+     "voce": "Equilibrio",
+     "dettaglio": "tangenza con la curva di indifferenza più alta"
+    },
+    {
+     "voce": "Condizione di ottimo",
+     "dettaglio": "|SMS| = P2 ÷ P1"
+    },
+    {
+     "voce": "Reddito che cresce",
+     "dettaglio": "retta che trasla in parallelo"
+    }
+   ],
+   "concetti": [
+    "vincolo-di-bilancio",
+    "prezzo-relativo",
+    "equilibrio-del-consumatore",
+    "curva-di-indifferenza",
+    "saggio-marginale-di-sostituzione",
+    "utilita-marginali-ponderate",
+    "paniere-di-beni",
+    "curva-reddito-consumo",
+    "bene-normale"
+   ]
+  },
+  {
+   "id": "u07-l2",
+   "titolo": "Reddito, curva di Engel e curva di domanda individuale",
+   "pagine": [
+    54,
+    56
+   ],
+   "minuti": 27,
+   "sintesi": "### I beni inferiori nella curva reddito-consumo\nSi immagini che, con un reddito più alto, il consumatore acquisti meno del bene X1 e più del bene X2. Allora X1 è un [[bene-inferiore|bene inferiore]], come potrebbero essere le patate, e X2 è un [[bene-normale|bene normale]]. L'interpretazione è intuitiva: con più risorse i [[bisogni-economici|bisogni]] di base sono già appagati e si possono soddisfare con sostituti più costosi e di maggior pregio (la carne al posto delle patate). Nel diagramma la [[curva-reddito-consumo|curva reddito-consumo]] si piega: il consumo del bene inferiore cala mentre quello del bene normale sale.\n\nPerché una curva reddito-consumo possa mostrare un bene inferiore, l'altro bene deve essere normale, o comunque non inferiore. Le ipotesi sulle preferenze del consumatore impongono infatti che, con più reddito, aumenti la quantità richiesta di almeno uno dei due beni: se entrambi calassero, il consumatore starebbe peggio con più risorse.\n\n### La curva di Engel\nSe interessa soltanto la natura di un bene, senza guardare anche l'altro, conviene la [[curva-di-engel|curva di Engel]]: mette il reddito sull'asse orizzontale e la quantità domandata di quel solo bene su quello verticale. Sale per i [[bene-normale|beni normali]] e scende per quelli inferiori; per i [[bene-di-lusso|beni di lusso]] sale più che in proporzione (si veda l'[[elasticita-della-domanda-al-reddito|elasticità al reddito]] dell'unità 2, *I beni, l'equilibrio di mercato e l'elasticità*).\n\n| | Bene normale | [[bene-inferiore|Bene inferiore]] |\n|---|---|---|\n| Quantità domandata al crescere del reddito | aumenta | diminuisce |\n| Curva di Engel | crescente | decrescente |\n| Esempio | carne | patate |\n\n### Dal prezzo alla curva di domanda individuale\nChe cosa consuma una persona dipende da tre elementi: i gusti (la funzione di [[utilita|utilità]] o la mappa delle [[curva-di-indifferenza|curve di indifferenza]]), il [[reddito-monetario-e-reddito-reale|reddito monetario]] e i prezzi dei beni, che con il reddito fissano la [[vincolo-di-bilancio|retta di bilancio]]. Si parte da un equilibrio E, con le quantità X1* e X2*, e si chiede che cosa accade se il prezzo di X2 diminuisce. La retta ruota verso l'esterno e il consumatore raggiunge un nuovo equilibrio; la posizione dipende dai gusti, ma è intuitivo che sia spinto a comprare più X2, divenuto relativamente più economico, e meno X1, ora relativamente più caro.\n\nRiportando su un grafico prezzo-quantità i valori di X2 scelti ai diversi prezzi, mantenendo costanti reddito, gusti e prezzo dell'altro bene, si ricava la [[curva-di-domanda-individuale|curva di domanda individuale]]. Il processo si può ripetere punto per punto: a ogni prezzo corrisponde una retta di bilancio e quindi un equilibrio, e l'insieme di questi equilibri traccia il sentiero di cui si parlerà più avanti. La domanda di mercato è poi la somma delle domande individuali.\n\n### Beni normali e beni inferiori\nPer i [[bene-normale|beni normali]], il calo del prezzo di uno dei due beni aumenta il potere d'acquisto, e il consumatore compra di più di entrambi, ma soprattutto del bene diventato più conveniente. La [[curva-di-domanda|curva di domanda]] ottenuta è inclinata verso il basso: a prezzo minore corrisponde quantità maggiore.\n\nPer i comuni [[bene-inferiore|beni inferiori]] il discorso non cambia: se il prezzo scende, la quantità domandata aumenta ugualmente. Solo in un caso estremo, il paradosso di Giffen, la quantità domandata diminuisce quando il prezzo scende: accade quando l'[[effetto-di-reddito|effetto di reddito]], cioè quello dovuto al mutato potere d'acquisto, ha segno opposto all'[[effetto-di-sostituzione|effetto di sostituzione]], che nasce dai soli [[prezzo-relativo|prezzi relativi]], e lo supera in intensità. Il [[bene-di-giffen|bene di Giffen]] ha dunque una curva di domanda crescente.\n\n| Tipo di bene | Effetto di reddito rispetto a quello di sostituzione | Curva di domanda ordinaria |\n|---|---|---|\n| Bene normale | stessa direzione | decrescente |\n| Bene inferiore comune | direzione opposta, ma più debole | decrescente |\n| Bene di Giffen | direzione opposta e più forte | crescente |\n\n### Un'apparente contraddizione\nLa curva crescente è solo apparentemente in contrasto con la [[legge-della-domanda|legge della domanda]], perché la curva ordinaria mescola i due effetti. Se si considera invece la [[domanda-compensata|domanda compensata]], cioè quella che esclude l'[[effetto-di-reddito|effetto di reddito]], il contrasto non c'è mai: la curva compensata resta sempre decrescente. In sintesi, la [[curva-di-domanda|curva di domanda]] ordinaria scende per i [[bene-normale|beni normali]] e per i comuni [[bene-inferiore|beni inferiori]], e sale soltanto per un [[bene-di-giffen|bene di Giffen]].",
+   "puntiChiave": [
+    "Bene inferiore: la quantità domandata cala quando il reddito sale; richiede un altro bene normale.",
+    "Curva di Engel: quantità domandata di un bene in funzione del reddito; crescente (normali), decrescente (inferiori).",
+    "Curva di domanda individuale: quantità scelta a ciascun prezzo, con reddito e gusti costanti.",
+    "Beni normali: domanda decrescente; comuni beni inferiori: domanda decrescente.",
+    "Bene di Giffen: effetto di reddito opposto e più forte di quello di sostituzione; domanda crescente.",
+    "Domanda compensata: esclude l'effetto di reddito ed è sempre decrescente.",
+    "Il paradosso è solo apparente rispetto alla legge della domanda."
+   ],
+   "memoria": [
+    {
+     "voce": "Bene inferiore",
+     "dettaglio": "consumo che cala con il reddito"
+    },
+    {
+     "voce": "Curva di Engel",
+     "dettaglio": "crescente per i normali, decrescente per gli inferiori"
+    },
+    {
+     "voce": "Domanda individuale",
+     "dettaglio": "quantità scelta a ciascun prezzo"
+    },
+    {
+     "voce": "Bene di Giffen",
+     "dettaglio": "effetto di reddito opposto e più forte"
+    },
+    {
+     "voce": "Domanda compensata",
+     "dettaglio": "esclude l'effetto di reddito; sempre decrescente"
+    }
+   ],
+   "concetti": [
+    "bene-inferiore",
+    "bene-normale",
+    "curva-di-engel",
+    "curva-di-domanda-individuale",
+    "bene-di-giffen",
+    "domanda-compensata",
+    "curva-reddito-consumo",
+    "curva-di-domanda",
+    "legge-della-domanda",
+    "elasticita-della-domanda-al-reddito"
+   ]
+  },
+  {
+   "id": "u07-l3",
+   "titolo": "Effetto di sostituzione ed effetto di reddito",
+   "pagine": [
+    57,
+    60
+   ],
+   "minuti": 36,
+   "sintesi": "### Il sentiero di espansione del reddito\nLa crescita del reddito produce una nuova [[vincolo-di-bilancio|retta di bilancio]], più lontana dall'origine, che incontra una [[curva-di-indifferenza|curva di indifferenza]] più alta e garantisce quindi un'[[utilita|utilità]] maggiore. Con beni normali cresce il consumo di entrambi i beni, in proporzioni che dipendono dai gusti; con un [[bene-normale|bene normale]] e uno inferiore sale il primo e scende il secondo. Ogni variazione del reddito disegna una nuova retta e un nuovo equilibrio, e l'unione di tutti gli equilibri è il sentiero di espansione del reddito, cioè la [[curva-reddito-consumo|curva reddito-consumo]] già introdotta. Per un [[bene-inferiore|bene inferiore]] il sentiero ha una forma particolare, e almeno uno dei due beni dev'essere normale. Quando invece interessa un solo bene, si usa la [[curva-di-engel|curva di Engel]], che associa la quantità domandata al reddito.\n\n### L'effetto prezzo: due componenti\nLa variazione del prezzo di un bene modifica la quantità domandata dello stesso bene, e questo effetto si scompone in due parti.\n- L'[[effetto-di-sostituzione|effetto di sostituzione]] è lo scostamento che nasce soltanto dalla modifica dei [[prezzo-relativo|prezzi relativi]]: un bene diventato più conveniente rispetto agli altri viene consumato di più.\n- L'[[effetto-di-reddito|effetto di reddito]] è lo scostamento che dipende dal cambiamento del potere d'acquisto: una riduzione di prezzo allarga di fatto le possibilità di spesa. Ha segno diverso a seconda che il bene sia normale o inferiore.\n\nPer i [[bene-normale|beni normali]] i due effetti vanno nella stessa direzione; per i [[bene-inferiore|beni inferiori]] vanno in direzioni opposte. L'effetto di sostituzione ha un solo verso, mentre quello di reddito può averne due. Per vedere che la [[legge-della-domanda|legge della domanda]] vale occorre isolare l'effetto di reddito dopo una variazione dei prezzi relativi, e ci sono due procedimenti: la [[compensazione-hicksiana|compensazione hicksiana]] e la [[compensazione-di-slutsky|compensazione di Slutsky]].\n\n### La compensazione hicksiana\nNel metodo di Hicks si disegnano i due beni sugli assi e il primo [[vincolo-di-bilancio|vincolo di bilancio]], con il suo equilibrio E1. Il prezzo del bene X2 poi si riduce: il vincolo ruota verso l'esterno, tenendo fermo X1, e dà un nuovo equilibrio E2. Lo spostamento da E1 a E2 contiene i due effetti insieme. Per separarli si suppone che il [[prezzo-relativo|prezzo relativo]] sia cambiato ma che il benessere resti costante: si traccia un vincolo fittizio, parallelo al vincolo finale ma tangente alla [[curva-di-indifferenza|curva di indifferenza]] iniziale, con un punto di equilibrio E'. Il tratto da E1 a E' è l'[[effetto-di-sostituzione|effetto di sostituzione]], dovuto soltanto al prezzo relativo; il tratto da E' a E2 è l'[[effetto-di-reddito|effetto di reddito]]. La [[compensazione-hicksiana|compensazione hicksiana]] lascia quindi invariata l'[[utilita|utilità]]. Ne deriva la [[domanda-compensata|domanda compensata]], che mostra solo l'effetto di sostituzione.\n\n### La compensazione di Slutsky\nNel metodo di Slutsky si tiene costante, invece del benessere, il potere d'acquisto. Si parte da un vincolo e da una [[curva-di-indifferenza|curva di indifferenza]] che danno E1; se il prezzo di X2 scende il vincolo si sposta verso l'esterno e incontra una curva più alta nel nuovo equilibrio E2. Per scomporre i due effetti si traccia un vincolo fittizio con due caratteristiche: è parallelo al vincolo finale e passa per il [[paniere-di-beni|paniere]] iniziale E1, perché si ipotizza che il consumatore possa ancora acquistarlo. Il vincolo fittizio è tangente a una nuova curva, nel paniere E'. Proiettando E1, E' ed E2 sull'asse orizzontale si ricavano per differenza l'[[effetto-di-sostituzione|effetto di sostituzione]] (da E1 a E') e l'[[effetto-di-reddito|effetto di reddito]] (da E' a E2). La [[compensazione-di-slutsky|compensazione di Slutsky]] lascia quindi invariato il potere d'acquisto, e si può calcolare con i prezzi e le quantità osservati.\n\n| | Hicks | Slutsky |\n|---|---|---|\n| Che cosa resta costante | l'[[utilita|utilità]] del consumatore | il potere d'acquisto (si può ancora comprare E1) |\n| Vincolo fittizio | parallelo al finale, tangente alla curva iniziale | parallelo al finale, passa per E1 |\n| Punto E' | sulla curva di indifferenza iniziale | su una curva più alta di quella iniziale |\n\n### Il verso dei due effetti\nIl segno dell'[[effetto-di-sostituzione|effetto di sostituzione]] è fisso: se il prezzo del bene sale la quantità domandata scende, se il prezzo scende la quantità sale. Il segno dell'[[effetto-di-reddito|effetto di reddito]] dipende dal tipo di bene. Nell'esempio numerico seguente, illustrativo, il prezzo di un bene scende e si guarda come cambia la quantità acquistata.\n\n| Bene | Effetto di sostituzione | Effetto di reddito | Variazione totale | Tipo |\n|---|---|---|---|---|\n| Normale | +4 | +2 | +6 | stessa direzione, somma |\n| Inferiore comune | +4 | −3 | +1 | opposto ma più debole |\n| Di Giffen | +2 | −5 | −3 | opposto e più forte: domanda crescente col prezzo |\n\nPer i [[bene-normale|beni normali]] l'effetto di reddito va nella stessa direzione di quello di sostituzione e i due si sommano; per la maggior parte dei [[bene-inferiore|beni inferiori]] va in senso opposto ma è troppo debole per annullare l'effetto di sostituzione, e la domanda cala comunque quando il prezzo sale; per i [[bene-di-giffen|beni di Giffen]] l'effetto di reddito è così forte da superare del tutto quello di sostituzione, e il saldo ha il segno dell'effetto di reddito: la quantità domandata cresce se il prezzo sale e cala se il prezzo scende.\n\n### Il sentiero di espansione del prezzo\nOgni variazione del prezzo crea un nuovo vincolo e un nuovo equilibrio. Se si uniscono tutti i [[paniere-di-beni|panieri]] ottenuti al diminuire del prezzo di un bene si ricava la [[curva-prezzo-consumo|curva prezzo-consumo]], o sentiero di espansione del prezzo, che indica come cambia la quantità domandata di un bene quando varia il suo prezzo. Da essa, riportando prezzo e quantità su un nuovo grafico, si ottiene la [[curva-di-domanda-individuale|curva di domanda individuale]].",
+   "puntiChiave": [
+    "Effetto prezzo = effetto di sostituzione + effetto di reddito.",
+    "Effetto di sostituzione: solo variazione dei prezzi relativi; verso sempre opposto al prezzo.",
+    "Effetto di reddito: variazione del potere d'acquisto; segno diverso per beni normali e inferiori.",
+    "Hicks: costante l'utilità; vincolo fittizio parallelo al finale e tangente alla curva iniziale.",
+    "Slutsky: costante il potere d'acquisto; vincolo fittizio parallelo al finale e passante per il paniere iniziale.",
+    "Beni normali: i due effetti si sommano; inferiori comuni: reddito opposto ma più debole.",
+    "Beni di Giffen: l'effetto di reddito più che compensa quello di sostituzione.",
+    "Curva prezzo-consumo: unisce gli equilibri al variare del prezzo di un bene."
+   ],
+   "memoria": [
+    {
+     "voce": "Effetto prezzo",
+     "dettaglio": "sostituzione + reddito"
+    },
+    {
+     "voce": "Hicks",
+     "dettaglio": "utilità costante; vincolo tangente alla curva iniziale"
+    },
+    {
+     "voce": "Slutsky",
+     "dettaglio": "potere d'acquisto costante; vincolo per E1"
+    },
+    {
+     "voce": "Beni normali",
+     "dettaglio": "effetti concordi"
+    },
+    {
+     "voce": "Beni di Giffen",
+     "dettaglio": "reddito opposto e più forte"
+    },
+    {
+     "voce": "Curva prezzo-consumo",
+     "dettaglio": "sentiero di espansione del prezzo"
+    }
+   ],
+   "concetti": [
+    "effetto-di-sostituzione",
+    "effetto-di-reddito",
+    "compensazione-hicksiana",
+    "compensazione-di-slutsky",
+    "curva-prezzo-consumo",
+    "domanda-compensata",
+    "bene-di-giffen",
+    "curva-reddito-consumo",
+    "curva-di-engel",
+    "curva-di-domanda-individuale"
+   ]
+  }
+ ],
+ "concetti": [
+  {
+   "id": "vincolo-di-bilancio",
+   "nome": "Vincolo di bilancio",
+   "tipo": "concetto",
+   "alias": [
+    "retta di bilancio"
+   ],
+   "breve": "Insieme dei panieri acquistabili con il reddito, dati i prezzi: la retta m = X1 × P1 + X2 × P2.",
+   "definizione": "Il **vincolo di bilancio** descrive le risorse del consumatore: dati due beni X1 e X2 con prezzi P1 e P2 e un reddito m, la spesa non può superare il reddito. Senza risparmio vale m = X1 × P1 + X2 × P2, cioè la retta di bilancio X1 = m ÷ P1 − (P2 ÷ P1) × X2. Le intercette m ÷ P1 e m ÷ P2 sono le quantità massime acquistabili di ciascun bene; la pendenza, in valore assoluto, è il prezzo relativo. I panieri sulla retta o al di sotto sono possibili, quelli sopra sono impossibili. Il reddito che cresce sposta la retta in parallelo; il prezzo di un bene che cambia la fa ruotare.",
+   "pagine": [
+    51,
+    52
+   ]
+  },
+  {
+   "id": "prezzo-relativo",
+   "nome": "Prezzo relativo",
+   "tipo": "concetto",
+   "alias": [
+    "tasso di cambio",
+    "rapporto tra i prezzi"
+   ],
+   "breve": "Rapporto tra i prezzi di due beni: unità di un bene da cedere per avere una unità in più dell'altro.",
+   "definizione": "Il **prezzo relativo** è il rapporto tra il prezzo di un bene e quello di un altro, per esempio P2 ÷ P1: indica quante unità del bene 1 il consumatore deve cedere per ottenere una unità in più del bene 2, cioè il tasso al quale il mercato scambia i due beni. Geometricamente è la pendenza, in valore assoluto, della retta di bilancio. Conta più dei prezzi assoluti nella scelta del consumatore: se tutti i prezzi e il reddito variano nella stessa proporzione, le possibilità di scelta non cambiano. Nel punto di equilibrio è uguale al saggio marginale di sostituzione.",
+   "pagine": [
+    51,
+    51
+   ]
+  },
+  {
+   "id": "curva-reddito-consumo",
+   "nome": "Curva reddito-consumo (sentiero di espansione del reddito)",
+   "tipo": "concetto",
+   "alias": [
+    "curva reddito-consumo",
+    "sentiero di espansione del reddito"
+   ],
+   "breve": "Curva che unisce gli equilibri del consumatore ottenuti al variare del reddito, a prezzi costanti.",
+   "definizione": "La **curva reddito-consumo**, detta anche **sentiero di espansione del reddito**, è la curva che unisce i punti di equilibrio del consumatore ottenuti facendo variare il reddito, mentre i prezzi restano costanti: a ogni reddito corrisponde una retta di bilancio parallela alle altre e un nuovo equilibrio. Mostra come cambia la composizione del paniere ai vari livelli di reddito. Con beni normali cresce il consumo di entrambi; con un bene inferiore il consumo di questo cala mentre quello dell'altro bene, che deve essere normale, cresce. Se si guarda a un solo bene, si usa la curva di Engel.",
+   "pagine": [
+    53,
+    57
+   ]
+  },
+  {
+   "id": "curva-di-engel",
+   "nome": "Curva di Engel",
+   "tipo": "concetto",
+   "alias": [],
+   "breve": "Curva che lega la quantità domandata di un bene al reddito: crescente per i beni normali, decrescente per gli inferiori.",
+   "definizione": "La **curva di Engel** rappresenta la quantità domandata di un singolo bene in funzione del reddito del consumatore, senza considerare gli altri beni del paniere: il reddito sta sull'asse orizzontale, la quantità sull'asse verticale. È crescente per i beni normali e decrescente per quelli inferiori, e per questo serve a riconoscere la natura di un bene; per un bene di lusso cresce più che proporzionalmente. Rispetto alla curva reddito-consumo, che mostra insieme i due beni, ne isola uno solo; è legata all'elasticità della domanda al reddito.",
+   "pagine": [
+    54,
+    54
+   ]
+  },
+  {
+   "id": "curva-di-domanda-individuale",
+   "nome": "Curva di domanda individuale",
+   "tipo": "concetto",
+   "alias": [
+    "domanda individuale"
+   ],
+   "breve": "Curva che mostra la quantità di un bene scelta da un consumatore a ciascun prezzo, a parità di reddito e gusti.",
+   "definizione": "La **curva di domanda individuale** mostra la quantità di un bene che un singolo consumatore sceglie di acquistare a ciascun prezzo, tenendo costanti il reddito, i gusti e il prezzo degli altri beni. Si ricava dalla teoria della scelta: a ogni prezzo corrisponde una retta di bilancio e quindi un equilibrio, e riportando prezzi e quantità su un grafico prezzo-quantità si disegna la curva. Per beni normali e comuni beni inferiori è decrescente, come vuole la legge della domanda; per un bene di Giffen è crescente. La somma delle domande individuali dà la curva di domanda di mercato.",
+   "pagine": [
+    54,
+    56
+   ]
+  },
+  {
+   "id": "effetto-di-sostituzione",
+   "nome": "Effetto di sostituzione",
+   "tipo": "concetto",
+   "alias": [],
+   "breve": "Variazione della quantità domandata dovuta soltanto al cambiamento dei prezzi relativi.",
+   "definizione": "L'**effetto di sostituzione** è la variazione della quantità domandata di un bene che nasce soltanto dal cambiamento dei prezzi relativi, senza tenere conto della variazione del potere d'acquisto. Ha sempre lo stesso verso: se il prezzo del bene scende, il consumatore ne compra di più perché è più conveniente rispetto agli altri; se sale, ne compra meno, e quindi quantità e prezzo si muovono in senso opposto. Si isola con una compensazione del reddito (hicksiana o di Slutsky). Insieme all'effetto di reddito compone l'effetto totale di una variazione di prezzo.",
+   "pagine": [
+    58,
+    58
+   ]
+  },
+  {
+   "id": "effetto-di-reddito",
+   "nome": "Effetto di reddito",
+   "tipo": "concetto",
+   "alias": [],
+   "breve": "Variazione della quantità domandata dovuta al cambiamento del potere d'acquisto causato dal prezzo.",
+   "definizione": "L'**effetto di reddito** è la variazione della quantità domandata di un bene dovuta alla variazione del potere d'acquisto del consumatore provocata dal cambiamento di un prezzo: se il prezzo scende, con lo stesso reddito monetario si può comprare di più. Il suo segno dipende dal tipo di bene: per i beni normali è concorde con quello di sostituzione e i due si sommano; per i comuni beni inferiori è opposto ma più debole; per i beni di Giffen è opposto e più forte. Si ricava per differenza una volta isolato l'effetto di sostituzione.",
+   "pagine": [
+    58,
+    58
+   ]
+  },
+  {
+   "id": "domanda-compensata",
+   "nome": "Domanda compensata",
+   "tipo": "concetto",
+   "alias": [
+    "domanda hicksiana"
+   ],
+   "breve": "Curva di domanda che esclude l'effetto di reddito perché compensa il reddito: è sempre decrescente.",
+   "definizione": "La **domanda compensata** è la curva di domanda che mostra come varia la quantità domandata di un bene al variare del suo prezzo quando l'effetto di reddito è escluso, cioè dopo avere compensato il consumatore della variazione del potere d'acquisto. Poiché resta soltanto l'effetto di sostituzione, è sempre inclinata verso il basso e rispetta la legge della domanda, anche per un bene di Giffen. La curva di domanda ordinaria, invece, somma i due effetti e può risultare crescente. La compensazione può avvenire con il metodo di Hicks o con quello di Slutsky.",
+   "pagine": [
+    56,
+    59
+   ]
+  },
+  {
+   "id": "compensazione-hicksiana",
+   "nome": "Compensazione hicksiana",
+   "tipo": "concetto",
+   "alias": [
+    "metodo di Hicks"
+   ],
+   "breve": "Metodo che separa i due effetti tenendo costante l'utilità: vincolo fittizio tangente alla curva di indifferenza iniziale.",
+   "definizione": "La **compensazione hicksiana** è il procedimento che isola l'effetto di reddito mantenendo costante il benessere del consumatore al variare dei prezzi relativi. Si traccia un vincolo di bilancio fittizio, parallelo al vincolo finale e tangente alla curva di indifferenza iniziale, che individua un paniere E'. Il passaggio dall'equilibrio iniziale E1 a E' è l'effetto di sostituzione; quello da E' al nuovo equilibrio E2 è l'effetto di reddito. Il metodo richiede un reddito fittizio non osservabile; si distingue dalla compensazione di Slutsky, che tiene costante il potere d'acquisto.",
+   "pagine": [
+    59,
+    59
+   ]
+  },
+  {
+   "id": "compensazione-di-slutsky",
+   "nome": "Compensazione di Slutsky",
+   "tipo": "concetto",
+   "alias": [
+    "metodo di Slutsky"
+   ],
+   "breve": "Metodo che separa i due effetti tenendo costante il potere d'acquisto: vincolo fittizio per il paniere iniziale.",
+   "definizione": "La **compensazione di Slutsky** è il procedimento che separa l'effetto di sostituzione da quello di reddito mantenendo costante il potere d'acquisto del consumatore, cioè lasciandogli la possibilità di acquistare ancora il paniere iniziale. Si traccia un vincolo fittizio parallelo al vincolo finale e passante per l'equilibrio iniziale E1, tangente a una curva di indifferenza più alta in un paniere E'. Da E1 a E' si ha l'effetto di sostituzione, da E' al nuovo equilibrio E2 l'effetto di reddito. A differenza del metodo di Hicks, si può calcolare con prezzi e quantità osservati.",
+   "pagine": [
+    59,
+    60
+   ]
+  },
+  {
+   "id": "bene-di-giffen",
+   "nome": "Bene di Giffen",
+   "tipo": "concetto",
+   "alias": [
+    "paradosso di Giffen"
+   ],
+   "breve": "Caso estremo di bene inferiore con effetto di reddito opposto e più forte di quello di sostituzione: domanda crescente.",
+   "definizione": "Il **bene di Giffen** è un caso estremo di bene inferiore per cui, in una variazione di prezzo, l'effetto di reddito ha segno opposto all'effetto di sostituzione e lo supera in intensità: la quantità domandata aumenta quando il prezzo sale e diminuisce quando il prezzo scende. È il cosiddetto paradosso di Giffen. La curva di domanda ordinaria è dunque crescente, ma solo apparentemente in contrasto con la legge della domanda: la domanda compensata, che esclude l'effetto di reddito, resta sempre decrescente. I comuni beni inferiori non sono beni di Giffen.",
+   "pagine": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "curva-prezzo-consumo",
+   "nome": "Curva prezzo-consumo (sentiero di espansione del prezzo)",
+   "tipo": "concetto",
+   "alias": [
+    "curva prezzo-consumo",
+    "sentiero di espansione del prezzo"
+   ],
+   "breve": "Curva che unisce gli equilibri ottenuti al variare del prezzo di un bene: da essa si ricava la domanda individuale.",
+   "definizione": "La **curva prezzo-consumo**, o **sentiero di espansione del prezzo**, è la curva che unisce i panieri di equilibrio del consumatore ottenuti quando varia il prezzo di un bene e restano costanti reddito e prezzo dell'altro bene: a ogni prezzo corrisponde un vincolo di bilancio diverso, che ruota attorno all'intercetta dell'altro bene, e un nuovo equilibrio. Indica come cambia la quantità domandata del bene al variare del suo prezzo; riportando prezzi e quantità su un grafico si ottiene la curva di domanda individuale.",
+   "pagine": [
+    60,
+    60
+   ]
+  }
+ ],
+ "relazioni": [
+  {
+   "da": "prezzo-relativo",
+   "a": "vincolo-di-bilancio",
+   "tipo": "causa",
+   "etichetta": "dà la pendenza al"
+  },
+  {
+   "da": "vincolo-di-bilancio",
+   "a": "paniere-di-beni",
+   "tipo": "causa",
+   "etichetta": "delimita i possibili"
+  },
+  {
+   "da": "vincolo-di-bilancio",
+   "a": "equilibrio-del-consumatore",
+   "tipo": "causa",
+   "etichetta": "limita l'"
+  },
+  {
+   "da": "curva-di-indifferenza",
+   "a": "equilibrio-del-consumatore",
+   "tipo": "causa",
+   "etichetta": "tangente al vincolo dà l'"
+  },
+  {
+   "da": "saggio-marginale-di-sostituzione",
+   "a": "prezzo-relativo",
+   "tipo": "collegato",
+   "etichetta": "in equilibrio è uguale al"
+  },
+  {
+   "da": "vincolo-di-bilancio",
+   "a": "curva-reddito-consumo",
+   "tipo": "causa",
+   "etichetta": "traslato dal reddito, genera la"
+  },
+  {
+   "da": "curva-di-engel",
+   "a": "curva-reddito-consumo",
+   "tipo": "interpreta",
+   "etichetta": "scompone per un solo bene la"
+  },
+  {
+   "da": "bene-normale",
+   "a": "curva-di-engel",
+   "tipo": "causa",
+   "etichetta": "dà una curva crescente alla"
+  },
+  {
+   "da": "bene-inferiore",
+   "a": "curva-di-engel",
+   "tipo": "causa",
+   "etichetta": "dà una curva decrescente alla"
+  },
+  {
+   "da": "curva-di-domanda-individuale",
+   "a": "curva-di-domanda",
+   "tipo": "parte-di",
+   "etichetta": "concorre a formare la"
+  },
+  {
+   "da": "curva-prezzo-consumo",
+   "a": "curva-di-domanda-individuale",
+   "tipo": "causa",
+   "etichetta": "dà la"
+  },
+  {
+   "da": "effetto-di-sostituzione",
+   "a": "curva-di-domanda-individuale",
+   "tipo": "causa",
+   "etichetta": "rende decrescente la"
+  },
+  {
+   "da": "effetto-di-reddito",
+   "a": "curva-di-domanda-individuale",
+   "tipo": "causa",
+   "etichetta": "può invertire la"
+  },
+  {
+   "da": "effetto-di-reddito",
+   "a": "effetto-di-sostituzione",
+   "tipo": "contrasta",
+   "etichetta": "si distingue dall'"
+  },
+  {
+   "da": "effetto-di-reddito",
+   "a": "bene-normale",
+   "tipo": "collegato",
+   "etichetta": "rafforza la sostituzione nel"
+  },
+  {
+   "da": "bene-di-giffen",
+   "a": "curva-di-domanda-individuale",
+   "tipo": "causa",
+   "etichetta": "dà una curva crescente alla"
+  },
+  {
+   "da": "bene-di-giffen",
+   "a": "effetto-di-sostituzione",
+   "tipo": "contrasta",
+   "etichetta": "vede sopraffatto dal reddito l'"
+  },
+  {
+   "da": "domanda-compensata",
+   "a": "effetto-di-reddito",
+   "tipo": "contrasta",
+   "etichetta": "esclude l'"
+  },
+  {
+   "da": "compensazione-hicksiana",
+   "a": "domanda-compensata",
+   "tipo": "causa",
+   "etichetta": "dà la"
+  },
+  {
+   "da": "compensazione-di-slutsky",
+   "a": "effetto-di-reddito",
+   "tipo": "causa",
+   "etichetta": "isola l'"
+  },
+  {
+   "da": "compensazione-hicksiana",
+   "a": "compensazione-di-slutsky",
+   "tipo": "contrasta",
+   "etichetta": "si distingue dalla"
+  },
+  {
+   "da": "compensazione-hicksiana",
+   "a": "curva-di-indifferenza",
+   "tipo": "collegato",
+   "etichetta": "mantiene la stessa"
+  },
+  {
+   "da": "compensazione-di-slutsky",
+   "a": "vincolo-di-bilancio",
+   "tipo": "collegato",
+   "etichetta": "fa passare per E1 il"
+  },
+  {
+   "da": "prezzo-relativo",
+   "a": "effetto-di-sostituzione",
+   "tipo": "causa",
+   "etichetta": "genera l'"
+  },
+  {
+   "da": "equilibrio-del-consumatore",
+   "a": "curva-prezzo-consumo",
+   "tipo": "causa",
+   "etichetta": "al variare del prezzo traccia la"
+  },
+  {
+   "da": "equilibrio-del-consumatore",
+   "a": "curva-reddito-consumo",
+   "tipo": "causa",
+   "etichetta": "al variare del reddito traccia la"
+  },
+  {
+   "da": "legge-della-domanda",
+   "a": "curva-di-domanda-individuale",
+   "tipo": "causa",
+   "etichetta": "dà di norma pendenza negativa alla"
+  },
+  {
+   "da": "bene-di-giffen",
+   "a": "legge-della-domanda",
+   "tipo": "contrasta",
+   "etichetta": "è l'eccezione alla"
+  },
+  {
+   "da": "curva-di-engel",
+   "a": "elasticita-della-domanda-al-reddito",
+   "tipo": "collegato",
+   "etichetta": "mostra il segno dell'"
+  },
+  {
+   "da": "bene-inferiore",
+   "a": "curva-reddito-consumo",
+   "tipo": "causa",
+   "etichetta": "fa calare un bene lungo la"
+  },
+  {
+   "da": "compensazione-di-slutsky",
+   "a": "effetto-di-sostituzione",
+   "tipo": "causa",
+   "etichetta": "isola l'"
+  }
+ ],
+ "eventi": [
+  {
+   "id": "ev-curva-di-engel",
+   "anno": 1857,
+   "data": "1857",
+   "titolo": "Engel studia come la spesa varia con il reddito",
+   "descrizione": "Nel 1857 lo statistico tedesco Ernst Engel pubblica un'indagine sui bilanci delle famiglie sassoni da cui emerge che la quota di spesa per i beni di prima necessità cala al crescere del reddito. Da quello studio prende il nome la curva che lega la quantità domandata di un bene al reddito.",
+   "tipo": "opera",
+   "concetti": [
+    "curva-di-engel",
+    "bene-normale",
+    "bene-inferiore"
+   ],
+   "pagine": [
+    54,
+    54
+   ]
+  },
+  {
+   "id": "ev-compensazione-di-slutsky",
+   "anno": 1915,
+   "data": "1915",
+   "titolo": "Slutsky scompone l'effetto di un cambio di prezzo",
+   "descrizione": "Nel 1915 l'economista russo Evgenij Slutskij pubblica sul Giornale degli Economisti uno studio sulla teoria del bilancio del consumatore in cui scompone l'effetto di una variazione di prezzo in effetto di sostituzione ed effetto di reddito, mantenendo costante il potere d'acquisto.",
+   "tipo": "opera",
+   "concetti": [
+    "compensazione-di-slutsky",
+    "effetto-di-sostituzione",
+    "effetto-di-reddito"
+   ],
+   "pagine": [
+    60,
+    60
+   ]
+  },
+  {
+   "id": "ev-compensazione-hicksiana",
+   "anno": 1939,
+   "data": "1939",
+   "titolo": "Hicks formula la domanda compensata",
+   "descrizione": "Con il libro Value and Capital, pubblicato nel 1939, l'economista britannico John Hicks propone di scomporre l'effetto di un cambio di prezzo tenendo costante l'utilità del consumatore. Ne nasce la domanda compensata, o hicksiana, che mostra il solo effetto di sostituzione.",
+   "tipo": "opera",
+   "concetti": [
+    "compensazione-hicksiana",
+    "domanda-compensata"
+   ],
+   "pagine": [
+    59,
+    59
+   ]
+  }
+ ],
+ "mappa": {
+  "testo": "Vincolo di bilancio e domanda del consumatore",
+  "figli": [
+   {
+    "testo": "Le risorse del consumatore",
+    "nota": "che cosa può permettersi",
+    "figli": [
+     {
+      "testo": "Vincolo di bilancio",
+      "nota": "m = X1 × P1 + X2 × P2",
+      "concetto": "vincolo-di-bilancio",
+      "figli": [
+       {
+        "testo": "Intercette",
+        "nota": "m ÷ P1 e m ÷ P2: quantità massime"
+       },
+       {
+        "testo": "Pendenza",
+        "nota": "−P2 ÷ P1"
+       },
+       {
+        "testo": "Panieri sulla retta",
+        "nota": "esauriscono il reddito"
+       },
+       {
+        "testo": "Panieri sopra la retta",
+        "nota": "impossibili"
+       },
+       {
+        "testo": "Paniere di beni",
+        "nota": "combinazione di quantità",
+        "concetto": "paniere-di-beni"
+       }
+      ]
+     },
+     {
+      "testo": "Prezzo relativo",
+      "nota": "P2 ÷ P1: quanto bene 1 per una unità di bene 2",
+      "concetto": "prezzo-relativo"
+     },
+     {
+      "testo": "Come si sposta la retta",
+      "nota": "reddito o prezzo che cambiano",
+      "figli": [
+       {
+        "testo": "Reddito che cresce",
+        "nota": "traslazione parallela verso l'esterno"
+       },
+       {
+        "testo": "Prezzo che cambia",
+        "nota": "rotazione attorno all'altra intercetta"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La scelta ottima",
+    "nota": "vincolo e preferenze insieme",
+    "figli": [
+     {
+      "testo": "Equilibrio del consumatore",
+      "nota": "utilità massima con il reddito",
+      "concetto": "equilibrio-del-consumatore",
+      "figli": [
+       {
+        "testo": "Tangenza",
+        "nota": "retta di bilancio e curva più alta"
+       },
+       {
+        "testo": "Curva di indifferenza",
+        "nota": "la più alta raggiungibile",
+        "concetto": "curva-di-indifferenza"
+       },
+       {
+        "testo": "Saggio marginale di sostituzione",
+        "nota": "|SMS| = P2 ÷ P1",
+        "concetto": "saggio-marginale-di-sostituzione"
+       },
+       {
+        "testo": "Utilità marginali ponderate",
+        "nota": "UMrg1 ÷ P1 = UMrg2 ÷ P2",
+        "concetto": "utilita-marginali-ponderate"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Effetto del reddito",
+    "nota": "come cambia la domanda con il reddito",
+    "figli": [
+     {
+      "testo": "Curva reddito-consumo",
+      "nota": "sentiero di espansione del reddito",
+      "concetto": "curva-reddito-consumo",
+      "figli": [
+       {
+        "testo": "Bene normale",
+        "nota": "consumo che cresce con il reddito",
+        "concetto": "bene-normale"
+       },
+       {
+        "testo": "Bene inferiore",
+        "nota": "consumo che cala con il reddito",
+        "concetto": "bene-inferiore"
+       }
+      ]
+     },
+     {
+      "testo": "Curva di Engel",
+      "nota": "un solo bene in funzione del reddito",
+      "concetto": "curva-di-engel",
+      "figli": [
+       {
+        "testo": "Crescente",
+        "nota": "beni normali"
+       },
+       {
+        "testo": "Decrescente",
+        "nota": "beni inferiori"
+       },
+       {
+        "testo": "Elasticità della domanda al reddito",
+        "nota": "ne mostra il segno",
+        "concetto": "elasticita-della-domanda-al-reddito"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Effetto del prezzo",
+    "nota": "come cambia la domanda con il prezzo",
+    "figli": [
+     {
+      "testo": "Curva prezzo-consumo",
+      "nota": "sentiero di espansione del prezzo",
+      "concetto": "curva-prezzo-consumo"
+     },
+     {
+      "testo": "Curva di domanda individuale",
+      "nota": "quantità scelta a ciascun prezzo",
+      "concetto": "curva-di-domanda-individuale",
+      "figli": [
+       {
+        "testo": "Normale e comune inferiore",
+        "nota": "domanda decrescente"
+       },
+       {
+        "testo": "Bene di Giffen",
+        "nota": "domanda crescente",
+        "concetto": "bene-di-giffen"
+       },
+       {
+        "testo": "Legge della domanda",
+        "nota": "prezzo e quantità in senso opposto",
+        "concetto": "legge-della-domanda"
+       },
+       {
+        "testo": "Curva di domanda di mercato",
+        "nota": "somma delle domande individuali",
+        "concetto": "curva-di-domanda"
+       }
+      ]
+     },
+     {
+      "testo": "Effetto di sostituzione",
+      "nota": "solo prezzi relativi",
+      "concetto": "effetto-di-sostituzione"
+     },
+     {
+      "testo": "Effetto di reddito",
+      "nota": "potere d'acquisto",
+      "concetto": "effetto-di-reddito"
+     },
+     {
+      "testo": "Domanda compensata",
+      "nota": "senza effetto di reddito",
+      "concetto": "domanda-compensata"
+     },
+     {
+      "testo": "Come separare i due effetti",
+      "nota": "due compensazioni",
+      "figli": [
+       {
+        "testo": "Compensazione hicksiana",
+        "nota": "utilità costante",
+        "concetto": "compensazione-hicksiana",
+        "figli": [
+         {
+          "testo": "Vincolo fittizio tangente",
+          "nota": "alla curva di indifferenza iniziale"
+         }
+        ]
+       },
+       {
+        "testo": "Compensazione di Slutsky",
+        "nota": "potere d'acquisto costante",
+        "concetto": "compensazione-di-slutsky",
+        "figli": [
+         {
+          "testo": "Vincolo fittizio per E1",
+          "nota": "si può ancora comprare il paniere iniziale"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "testo": "Verso dei due effetti",
+      "nota": "tre casi",
+      "figli": [
+       {
+        "testo": "Bene normale",
+        "nota": "effetti concordi, si sommano"
+       },
+       {
+        "testo": "Bene inferiore comune",
+        "nota": "reddito opposto ma più debole"
+       },
+       {
+        "testo": "Bene di Giffen",
+        "nota": "reddito opposto e più forte"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "domande": [
+  {
+   "id": "u07-q001",
+   "lezione": "u07-l1",
+   "livello": "base",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "vincolo-di-bilancio"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cos'è il vincolo di bilancio del consumatore e come si scrive, nel caso di due beni e di un consumatore che non risparmia?",
+   "risposta": "Il vincolo di bilancio esprime le risorse a disposizione del consumatore: la spesa complessiva non può superare il reddito. Con due beni X1 e X2, prezzi P1 e P2, reddito m e senza risparmio, vale m = X1 × P1 + X2 × P2. Sul grafico è una retta, la retta di bilancio, che mostra tutte le combinazioni di beni che esauriscono esattamente il reddito."
+  },
+  {
+   "id": "u07-q002",
+   "lezione": "u07-l1",
+   "livello": "medio",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "vincolo-di-bilancio",
+    "prezzo-relativo"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Quali sono le due intercette della retta di bilancio e quanto vale la sua pendenza, con che significato economico?",
+   "risposta": "Le intercette sono le quantità massime acquistabili di ciascun bene spendendo tutto il reddito in quel solo bene: m ÷ P1 per il bene 1 e m ÷ P2 per il bene 2. La pendenza, in valore assoluto, è il rapporto tra i prezzi P2 ÷ P1, detto prezzo relativo: indica quante unità del bene 1 bisogna cedere per avere una unità in più del bene 2."
+  },
+  {
+   "id": "u07-q003",
+   "lezione": "u07-l1",
+   "livello": "medio",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "vincolo-di-bilancio",
+    "prezzo-relativo"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Un consumatore ha un reddito di 60 euro; il bene 1 costa 3 euro e il bene 2 costa 6 euro. Quali sono le quantità massime e il prezzo relativo?",
+   "risposta": "Il massimo acquistabile del bene 1 è m ÷ P1 = 60 ÷ 3 = 20 unità; del bene 2 è m ÷ P2 = 60 ÷ 6 = 10 unità. Il prezzo relativo, che dà la pendenza della retta, è P2 ÷ P1 = 6 ÷ 3 = 2: ogni unità del bene 2 costa due unità del bene 1. Lo si controlla perché 20 diviso 10 dà ancora 2."
+  },
+  {
+   "id": "u07-q004",
+   "lezione": "u07-l1",
+   "livello": "medio",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "equilibrio-del-consumatore",
+    "curva-di-indifferenza",
+    "vincolo-di-bilancio"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Dove si trova l'equilibrio del consumatore sul grafico che sovrappone retta di bilancio e curve di indifferenza, e perché proprio lì?",
+   "risposta": "Si trova nel punto di tangenza tra la retta di bilancio e la curva di indifferenza più alta che essa raggiunge. Quel punto dà la massima utilità compatibile con il reddito: le curve più alte non sono acquistabili, e in ogni punto in cui la curva taglia la retta esiste un paniere vicino, ancora acquistabile, su una curva più alta, che quindi sarebbe preferito."
+  },
+  {
+   "id": "u07-q005",
+   "lezione": "u07-l1",
+   "livello": "avanzato",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "equilibrio-del-consumatore",
+    "saggio-marginale-di-sostituzione",
+    "prezzo-relativo"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Quale condizione sulle pendenze caratterizza l'equilibrio del consumatore e come si riscrive con le utilità marginali dei due beni?",
+   "risposta": "In equilibrio la pendenza del vincolo di bilancio, cioè il rapporto tra i prezzi, uguaglia la pendenza della curva di indifferenza, cioè il saggio marginale di sostituzione: |SMS| = P2 ÷ P1. Poiché |SMS| è il rapporto tra le utilità marginali, UMrg2 ÷ UMrg1 = P2 ÷ P1, che equivale a UMrg1 ÷ P1 = UMrg2 ÷ P2: le utilità marginali ponderate dai prezzi sono uguali."
+  },
+  {
+   "id": "u07-q006",
+   "lezione": "u07-l1",
+   "livello": "medio",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "curva-reddito-consumo",
+    "bene-normale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cos'è la curva reddito-consumo e che cosa mostra per un consumatore che acquista due beni normali al variare del reddito?",
+   "risposta": "È la curva che unisce i punti di equilibrio ottenuti facendo variare il reddito, a prezzi costanti: a ogni reddito corrisponde una retta di bilancio parallela alle altre e un nuovo equilibrio. Con due beni normali il consumo di entrambi cresce al crescere del reddito, in proporzioni che dipendono dai gusti, e la curva mostra come cambia la composizione del paniere."
+  },
+  {
+   "id": "u07-q007",
+   "lezione": "u07-l1",
+   "livello": "base",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "vincolo-di-bilancio"
+   ],
+   "tipo": "multipla",
+   "domanda": "Nel grafico del vincolo di bilancio con due beni, come sono i panieri che si trovano sopra la retta di bilancio?",
+   "opzioni": [
+    "Possibili, perché esauriscono tutto il reddito",
+    "Possibili, ma con una parte di reddito non spesa",
+    "Impossibili, perché costano più del reddito",
+    "Indifferenti rispetto a quelli sulla retta"
+   ],
+   "corretta": 2,
+   "spiegazione": "La retta contiene i panieri che esauriscono il reddito; quelli sotto costano meno e sono possibili con una parte di reddito non spesa; quelli sopra costano più di quanto il consumatore possa spendere e sono impossibili. L'indifferenza riguarda le curve di utilità, non la posizione rispetto al vincolo."
+  },
+  {
+   "id": "u07-q008",
+   "lezione": "u07-l1",
+   "livello": "medio",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "vincolo-di-bilancio"
+   ],
+   "tipo": "multipla",
+   "domanda": "Che cosa accade alla retta di bilancio se aumenta il reddito del consumatore mentre i prezzi dei due beni restano invariati?",
+   "opzioni": [
+    "Si sposta in parallelo verso l'esterno",
+    "Si sposta in parallelo verso l'origine",
+    "Cambia pendenza ma non intercette",
+    "Ruota attorno a una delle due intercette"
+   ],
+   "corretta": 0,
+   "spiegazione": "Con prezzi costanti la pendenza, che è il rapporto tra i prezzi, non cambia, mentre le quantità massime m ÷ P1 e m ÷ P2 crescono in proporzione: la retta trasla in parallelo verso l'esterno. La rotazione è invece l'effetto della variazione del prezzo di un solo bene."
+  },
+  {
+   "id": "u07-q009",
+   "lezione": "u07-l1",
+   "livello": "avanzato",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "equilibrio-del-consumatore",
+    "saggio-marginale-di-sostituzione"
+   ],
+   "tipo": "multipla",
+   "domanda": "Quando il consumatore raggiunge l'equilibrio, a quale grandezza è uguale il valore assoluto del suo saggio marginale di sostituzione?",
+   "opzioni": [
+    "Al rapporto tra i redditi del consumatore",
+    "Alla differenza tra le due quantità consumate",
+    "Al valore del reddito diviso il prezzo",
+    "Al rapporto tra i prezzi dei due beni"
+   ],
+   "corretta": 3,
+   "spiegazione": "In equilibrio la curva di indifferenza è tangente alla retta di bilancio: le due pendenze coincidono, quindi |SMS| = P2 ÷ P1. L'uguaglianza vale solo in quel punto: negli altri punti della curva l'SMS differisce dal rapporto tra i prezzi, e al consumatore conviene cambiare paniere."
+  },
+  {
+   "id": "u07-q010",
+   "lezione": "u07-l1",
+   "livello": "base",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "vincolo-di-bilancio",
+    "prezzo-relativo"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "La pendenza della retta di bilancio è data dal rapporto tra i prezzi dei due beni e non dipende dal reddito del consumatore.",
+   "vero": true,
+   "spiegazione": "La pendenza è −P2 ÷ P1, cioè il prezzo relativo: dipende soltanto dai prezzi. Il reddito determina invece le intercette, cioè la posizione della retta: se cresce la retta si sposta in parallelo, senza cambiare pendenza. Per questo reddito e prezzo agiscono in modo diverso sul vincolo."
+  },
+  {
+   "id": "u07-q011",
+   "lezione": "u07-l1",
+   "livello": "medio",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "equilibrio-del-consumatore",
+    "curva-di-indifferenza"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Il consumatore massimizza l'utilità scegliendo il paniere in cui la retta di bilancio taglia una curva di indifferenza, perché ogni intersezione è un paniere possibile.",
+   "vero": false,
+   "spiegazione": "Se la retta taglia la curva esistono panieri ancora acquistabili su curve più alte, che sono preferiti. Il consumatore massimizza l'utilità nel punto di tangenza con la curva più alta raggiungibile, dove la retta tocca la curva senza attraversarla. Ogni intersezione è possibile ma non ottima."
+  },
+  {
+   "id": "u07-q012",
+   "lezione": "u07-l1",
+   "livello": "medio",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "curva-reddito-consumo",
+    "bene-normale"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Se il consumatore acquista due beni normali, un aumento del reddito fa crescere, in proporzioni che dipendono dai gusti, il consumo di entrambi i beni.",
+   "vero": true,
+   "spiegazione": "Un bene normale è un bene la cui quantità domandata cresce con il reddito. Con due beni normali, il nuovo equilibrio dopo l'aumento del reddito sta su una curva di indifferenza più alta e contiene più di entrambi i beni, ma la proporzione tra i due dipende dalle preferenze."
+  },
+  {
+   "id": "u07-q013",
+   "lezione": "u07-l1",
+   "livello": "medio",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "equilibrio-del-consumatore",
+    "vincolo-di-bilancio"
+   ],
+   "tipo": "completa",
+   "testo": "L'equilibrio del consumatore si trova nel punto di {{tangenza}} tra la retta di bilancio e la curva di indifferenza più alta raggiungibile con il reddito disponibile.",
+   "spiegazione": "In quel punto la pendenza del vincolo, cioè il rapporto tra i prezzi, coincide con quella della curva, cioè il saggio marginale di sostituzione. Gli altri punti della retta stanno su curve più basse, mentre quelle più alte non sono acquistabili."
+  },
+  {
+   "id": "u07-q014",
+   "lezione": "u07-l1",
+   "livello": "medio",
+   "pagine": [
+    51,
+    53
+   ],
+   "concetti": [
+    "equilibrio-del-consumatore",
+    "vincolo-di-bilancio",
+    "curva-di-indifferenza",
+    "saggio-marginale-di-sostituzione"
+   ],
+   "tipo": "aperta",
+   "domanda": "Mi spieghi come il consumatore sceglie il paniere ottimo, mettendo insieme vincolo di bilancio e curve di indifferenza.",
+   "traccia": "Il **vincolo di bilancio** descrive ciò che il consumatore può permettersi: dati reddito m e prezzi P1 e P2 vale m = X1 × P1 + X2 × P2, una retta con intercette m ÷ P1 e m ÷ P2 e pendenza pari al prezzo relativo. I panieri sulla retta esauriscono il reddito, quelli sotto sono possibili ma lasciano reddito non speso, quelli sopra sono impossibili.\n\nLe **curve di indifferenza** esprimono le preferenze. Per trovare la scelta ottima si cerca la curva più alta che tocca ancora la retta: è quella **tangente** al vincolo, e il punto di tangenza è l'equilibrio del consumatore.\n\nIn quel punto la pendenza del vincolo e quella della curva coincidono: **|SMS| = P2 ÷ P1**, cioè UMrg1 ÷ P1 = UMrg2 ÷ P2, l'uguaglianza delle utilità marginali ponderate. Se la retta tagliasse la curva ci sarebbe un paniere acquistabile su una curva più alta; solo nella tangenza non esistono più spostamenti convenienti.",
+   "punti": [
+    {
+     "testo": "Il vincolo di bilancio è la retta m = X1 × P1 + X2 × P2 con pendenza pari al prezzo relativo",
+     "chiavi": [
+      "retta",
+      "prezzo relativo"
+     ]
+    },
+    {
+     "testo": "I panieri sopra la retta sono impossibili e quelli sulla retta esauriscono il reddito",
+     "chiavi": [
+      "impossibil",
+      "reddito"
+     ]
+    },
+    {
+     "testo": "L'equilibrio è la tangenza tra retta e curva di indifferenza più alta",
+     "chiavi": [
+      "tangenza",
+      "più alta"
+     ]
+    },
+    {
+     "testo": "In equilibrio il saggio marginale di sostituzione è uguale al rapporto tra i prezzi",
+     "chiavi": [
+      "sms",
+      "prezzi"
+     ]
+    },
+    {
+     "testo": "Equivale all'uguaglianza delle utilità marginali ponderate dai prezzi",
+     "chiavi": [
+      "utilità marginali",
+      "ponderat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u07-q015",
+   "lezione": "u07-l2",
+   "livello": "base",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "bene-inferiore",
+    "curva-reddito-consumo"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cosa caratterizza un bene inferiore nel sentiero di espansione del reddito e perché è necessario che l'altro bene non sia inferiore?",
+   "risposta": "Per un bene inferiore la quantità domandata diminuisce quando il reddito cresce, perché con più risorse il consumatore passa a beni sostituti più costosi e pregiati, come dalle patate alla carne. L'altro bene deve essere normale, o comunque non inferiore, perché con più reddito la domanda di almeno uno dei due beni deve aumentare."
+  },
+  {
+   "id": "u07-q016",
+   "lezione": "u07-l2",
+   "livello": "base",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "curva-di-engel"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cos'è la curva di Engel, quali grandezze porta sugli assi e come si presenta per un bene normale e per un bene inferiore?",
+   "risposta": "È la curva che mostra la quantità domandata di un singolo bene in funzione del reddito, senza considerare gli altri beni del paniere: il reddito sta sull'asse orizzontale e la quantità sull'asse verticale. È crescente per un bene normale, perché la quantità sale con il reddito, e decrescente per un bene inferiore, la cui quantità cala quando il reddito sale."
+  },
+  {
+   "id": "u07-q017",
+   "lezione": "u07-l2",
+   "livello": "medio",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "curva-di-domanda-individuale",
+    "curva-prezzo-consumo"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Come si ricava la curva di domanda individuale di un bene dalla teoria della scelta, mantenendo costanti reddito, gusti e prezzo dell'altro bene?",
+   "risposta": "Si fa variare il prezzo del bene: a ogni prezzo corrisponde una retta di bilancio diversa e quindi un nuovo equilibrio, con una certa quantità del bene. Riportando su un grafico prezzo-quantità le coppie così ottenute si disegna la curva di domanda individuale. Quella di mercato si ottiene sommando le curve dei singoli consumatori."
+  },
+  {
+   "id": "u07-q018",
+   "lezione": "u07-l2",
+   "livello": "medio",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "curva-di-domanda-individuale",
+    "bene-normale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cosa accade alla quantità domandata di due beni normali se diminuisce il prezzo di uno solo dei due e perché la curva di domanda è decrescente?",
+   "risposta": "La riduzione del prezzo aumenta il potere d'acquisto, quindi il consumatore compra di più di entrambi i beni, ma soprattutto del bene diventato più conveniente: la quantità di quest'ultimo aumenta mentre l'altro, relativamente più caro, può calare. La curva di domanda è decrescente perché a prezzi minori corrispondono quantità maggiori."
+  },
+  {
+   "id": "u07-q019",
+   "lezione": "u07-l2",
+   "livello": "medio",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "bene-di-giffen",
+    "effetto-di-reddito",
+    "effetto-di-sostituzione"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Quando si verifica il paradosso di Giffen e perché in quel caso la curva di domanda ordinaria risulta crescente?",
+   "risposta": "Si verifica quando, per un bene inferiore, l'effetto di reddito, dovuto al mutato potere d'acquisto, ha segno opposto all'effetto di sostituzione, dovuto ai soli prezzi relativi, e lo supera in intensità. Il saldo ha allora il segno dell'effetto di reddito: la quantità domandata cala quando il prezzo scende e cresce quando il prezzo sale, e la curva risulta crescente."
+  },
+  {
+   "id": "u07-q020",
+   "lezione": "u07-l2",
+   "livello": "avanzato",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "domanda-compensata",
+    "bene-di-giffen"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Perché la curva di domanda crescente di un bene di Giffen è solo apparentemente in contrasto con la legge della domanda e che cosa mostra la domanda compensata?",
+   "risposta": "La curva ordinaria mescola l'effetto di sostituzione e quello di reddito: nel bene di Giffen il secondo prevale e fa crescere la quantità al salire del prezzo. La domanda compensata esclude l'effetto di reddito e conserva soltanto quello di sostituzione, che è sempre di verso opposto al prezzo: essa è sempre decrescente e rispetta quindi la legge della domanda."
+  },
+  {
+   "id": "u07-q021",
+   "lezione": "u07-l2",
+   "livello": "base",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "curva-di-engel",
+    "bene-inferiore"
+   ],
+   "tipo": "multipla",
+   "domanda": "Come si presenta la curva di Engel di un bene inferiore, cioè la curva che lega la quantità domandata al reddito del consumatore?",
+   "opzioni": [
+    "Orizzontale, perché il reddito non influenza il consumo",
+    "Decrescente, perché con più reddito si compra meno",
+    "A forma di cupola, con un massimo nel punto di sazietà",
+    "Crescente, perché con più reddito si compra di più"
+   ],
+   "corretta": 1,
+   "spiegazione": "Per un bene inferiore la quantità domandata diminuisce quando il reddito aumenta, perché il consumatore passa a beni più pregiati: la curva di Engel è quindi decrescente. È crescente per i beni normali. Una curva orizzontale descriverebbe un consumo indipendente dal reddito, e la cupola riguarda l'utilità totale, non la domanda."
+  },
+  {
+   "id": "u07-q022",
+   "lezione": "u07-l2",
+   "livello": "medio",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "bene-di-giffen",
+    "curva-di-domanda-individuale"
+   ],
+   "tipo": "multipla",
+   "domanda": "Quale caratteristica distingue un bene di Giffen dai comuni beni inferiori per quanto riguarda la curva di domanda ordinaria?",
+   "opzioni": [
+    "La curva di domanda coincide con quella compensata",
+    "La curva di domanda è decrescente come per tutti i beni normali",
+    "La curva è crescente perché prevale l'effetto di reddito",
+    "La curva di domanda è orizzontale perché il prezzo non conta"
+   ],
+   "corretta": 2,
+   "spiegazione": "Nei comuni beni inferiori l'effetto di reddito è opposto a quello di sostituzione ma più debole, per cui la domanda ordinaria resta decrescente. Solo nel bene di Giffen l'effetto di reddito lo supera e la curva ordinaria è crescente. Una curva coincidente con la compensata non è crescente."
+  },
+  {
+   "id": "u07-q023",
+   "lezione": "u07-l2",
+   "livello": "avanzato",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "curva-di-domanda-individuale",
+    "legge-della-domanda"
+   ],
+   "tipo": "multipla",
+   "domanda": "Per i beni normali e per i comuni beni inferiori, in che modo la riduzione del prezzo di un bene influisce sulla quantità domandata dello stesso bene?",
+   "opzioni": [
+    "La quantità domandata aumenta in entrambi i casi",
+    "La quantità domandata resta invariata nei beni inferiori",
+    "La quantità domandata aumenta solo nei beni normali",
+    "La quantità domandata diminuisce sempre"
+   ],
+   "corretta": 0,
+   "spiegazione": "Per i beni normali i due effetti vanno nella stessa direzione, e per i comuni beni inferiori l'effetto di reddito è più debole di quello di sostituzione: in entrambi i casi la quantità aumenta quando il prezzo scende, e la domanda è decrescente. Solo il bene di Giffen fa eccezione."
+  },
+  {
+   "id": "u07-q024",
+   "lezione": "u07-l2",
+   "livello": "base",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "bene-inferiore",
+    "curva-di-domanda-individuale"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Un comune bene inferiore ha una curva di domanda crescente, perché il consumo del bene cala quando il reddito sale.",
+   "vero": false,
+   "spiegazione": "Che il consumo cali al crescere del reddito riguarda la curva di Engel, non la curva di domanda rispetto al prezzo. Per un comune bene inferiore la quantità aumenta comunque quando il prezzo scende, perché l'effetto di reddito è più debole di quello di sostituzione. Solo il bene di Giffen ha una curva di domanda crescente."
+  },
+  {
+   "id": "u07-q025",
+   "lezione": "u07-l2",
+   "livello": "medio",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "domanda-compensata",
+    "effetto-di-reddito"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "La domanda compensata mostra la quantità domandata dopo avere escluso l'effetto di reddito, ed è quindi sempre inclinata verso il basso.",
+   "vero": true,
+   "spiegazione": "La compensazione toglie la variazione del potere d'acquisto, e resta soltanto l'effetto di sostituzione, che ha sempre verso opposto al prezzo. Per questo la curva compensata è sempre decrescente, anche per un bene di Giffen, la cui curva ordinaria è invece crescente."
+  },
+  {
+   "id": "u07-q026",
+   "lezione": "u07-l2",
+   "livello": "avanzato",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "bene-normale",
+    "curva-di-engel"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Per un bene normale la curva di Engel, che lega la quantità domandata al reddito, è decrescente: quando il reddito cresce se ne compra meno.",
+   "vero": false,
+   "spiegazione": "Un bene normale è per definizione un bene il cui consumo cresce con il reddito: la curva di Engel è crescente. La curva decrescente è quella dei beni inferiori, la cui quantità cala quando il reddito sale perché il consumatore passa a beni più pregiati."
+  },
+  {
+   "id": "u07-q027",
+   "lezione": "u07-l2",
+   "livello": "medio",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "bene-di-giffen"
+   ],
+   "tipo": "completa",
+   "testo": "Nel caso del bene di {{Giffen}} l'effetto di reddito ha segno opposto all'effetto di sostituzione e lo supera, per cui la curva di domanda ordinaria è crescente.",
+   "spiegazione": "Il paradosso di Giffen è solo apparente rispetto alla legge della domanda: se si considera la domanda compensata, che esclude l'effetto di reddito, la curva è decrescente. Nei comuni beni inferiori l'effetto di reddito è più debole e la domanda scende."
+  },
+  {
+   "id": "u07-q028",
+   "lezione": "u07-l2",
+   "livello": "medio",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "curva-di-domanda-individuale",
+    "bene-di-giffen",
+    "bene-inferiore",
+    "domanda-compensata"
+   ],
+   "tipo": "aperta",
+   "domanda": "Mi spieghi come si ricava la curva di domanda individuale e in che caso un bene ha una domanda crescente al crescere del prezzo.",
+   "traccia": "La **curva di domanda individuale** si ricava facendo variare il prezzo di un bene, con reddito, gusti e prezzo dell'altro bene costanti: a ogni prezzo corrisponde una retta di bilancio e un equilibrio, e riportando prezzo e quantità su un grafico si disegna la curva. Per i beni normali, la riduzione del prezzo aumenta il potere d'acquisto e la quantità domandata sale: la curva è decrescente.\n\nPer i **comuni beni inferiori** la quantità aumenta comunque quando il prezzo scende, perché l'effetto di reddito, opposto, è più debole di quello di sostituzione. Solo per un **bene di Giffen**, caso estremo di bene inferiore, l'effetto di reddito ha segno opposto e supera l'effetto di sostituzione: la quantità cala se il prezzo scende e la curva ordinaria è crescente.\n\nLa contraddizione con la legge della domanda è solo apparente: la curva ordinaria mescola i due effetti, mentre la **domanda compensata**, che esclude l'effetto di reddito, è sempre decrescente.",
+   "punti": [
+    {
+     "testo": "La curva di domanda individuale si ricava facendo variare il prezzo con reddito e gusti costanti",
+     "chiavi": [
+      "prezzo",
+      "costant"
+     ]
+    },
+    {
+     "testo": "Per i beni normali la quantità sale al calare del prezzo e la curva è decrescente",
+     "chiavi": [
+      "normal",
+      "decresc"
+     ]
+    },
+    {
+     "testo": "Nei comuni beni inferiori l'effetto di reddito è più debole e la domanda è decrescente",
+     "chiavi": [
+      "inferior",
+      "debole"
+     ]
+    },
+    {
+     "testo": "Nel bene di Giffen l'effetto di reddito supera quello di sostituzione e la curva è crescente",
+     "chiavi": [
+      "giffen",
+      "crescent"
+     ]
+    },
+    {
+     "testo": "La domanda compensata esclude l'effetto di reddito ed è sempre decrescente",
+     "chiavi": [
+      "compensat",
+      "sempre"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u07-q029",
+   "lezione": "u07-l2",
+   "livello": "base",
+   "pagine": [
+    54,
+    56
+   ],
+   "concetti": [
+    "bene-normale",
+    "bene-inferiore",
+    "bene-di-giffen",
+    "curva-di-engel"
+   ],
+   "tipo": "abbina",
+   "consegna": "Nella teoria del consumatore, abbina ciascuna curva, riferita a un tipo di bene, alla forma che assume al variare del reddito o del prezzo.",
+   "coppie": [
+    [
+     "Curva di Engel di un bene normale",
+     "crescente: con più reddito si compra di più"
+    ],
+    [
+     "Curva di Engel di un bene inferiore",
+     "decrescente: con più reddito si compra di meno"
+    ],
+    [
+     "Domanda ordinaria di un comune bene inferiore",
+     "decrescente rispetto al prezzo del bene"
+    ],
+    [
+     "Domanda ordinaria di un bene di Giffen",
+     "crescente rispetto al prezzo del bene"
+    ]
+   ]
+  },
+  {
+   "id": "u07-q030",
+   "lezione": "u07-l3",
+   "livello": "base",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "effetto-di-sostituzione",
+    "effetto-di-reddito"
+   ],
+   "tipo": "flashcard",
+   "domanda": "In quali due componenti si scompone la variazione della quantità domandata di un bene dovuta a una variazione del suo prezzo e che cosa misura ciascuna?",
+   "risposta": "Si scompone nell'effetto di sostituzione, che misura la variazione dovuta soltanto al cambiamento dei prezzi relativi, cioè al fatto che il bene è diventato più o meno conveniente rispetto agli altri, e nell'effetto di reddito, che misura la variazione dovuta al cambiamento del potere d'acquisto del consumatore. Sommati danno l'effetto totale del cambiamento di prezzo."
+  },
+  {
+   "id": "u07-q031",
+   "lezione": "u07-l3",
+   "livello": "medio",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "compensazione-hicksiana"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Come funziona la compensazione hicksiana per separare effetto di sostituzione e di reddito dopo la riduzione del prezzo di un bene?",
+   "risposta": "Si tiene costante il benessere del consumatore. Dal primo equilibrio E1 e dal nuovo E2 si traccia un vincolo fittizio parallelo al vincolo finale ma tangente alla curva di indifferenza iniziale, che individua il paniere E'. Il tratto da E1 a E' è l'effetto di sostituzione, causato dai soli prezzi relativi; quello da E' a E2 è l'effetto di reddito."
+  },
+  {
+   "id": "u07-q032",
+   "lezione": "u07-l3",
+   "livello": "medio",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "compensazione-di-slutsky"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Come funziona la compensazione di Slutsky e in che cosa differisce dalla compensazione hicksiana per la grandezza che resta costante?",
+   "risposta": "Tiene costante il potere d'acquisto: il vincolo fittizio è parallelo al vincolo finale e passa per il paniere iniziale E1, perché si ipotizza che il consumatore possa ancora acquistarlo. Il punto di tangenza E' dà l'effetto di sostituzione (da E1 a E') e per differenza quello di reddito (da E' a E2). Nel metodo di Hicks, invece, resta costante l'utilità."
+  },
+  {
+   "id": "u07-q033",
+   "lezione": "u07-l3",
+   "livello": "avanzato",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "effetto-di-sostituzione",
+    "effetto-di-reddito",
+    "bene-normale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Il prezzo di un bene normale scende e la quantità acquistata passa da 10 a 16 unità; con la compensazione si trova che a utilità invariata sarebbe 14. Quanto valgono i due effetti?",
+   "risposta": "L'effetto totale è 16 − 10 = +6 unità. L'effetto di sostituzione è il passaggio dall'equilibrio iniziale al paniere compensato: 14 − 10 = +4. L'effetto di reddito è il resto, dal paniere compensato al nuovo equilibrio: 16 − 14 = +2. Per un bene normale i due effetti hanno lo stesso segno e si sommano: 4 + 2 = 6."
+  },
+  {
+   "id": "u07-q034",
+   "lezione": "u07-l3",
+   "livello": "avanzato",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "effetto-di-reddito",
+    "bene-di-giffen",
+    "effetto-di-sostituzione"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Quando il prezzo di un bene di Giffen scende, l'effetto di sostituzione è +2 unità e quello di reddito è −5 unità. Come varia la quantità e che cosa significa?",
+   "risposta": "L'effetto totale è +2 − 5 = −3: la quantità domandata diminuisce di 3 unità benché il prezzo sia sceso. L'effetto di reddito, opposto a quello di sostituzione e più forte, domina il saldo: è il paradosso di Giffen, per cui la curva di domanda ordinaria è crescente. La domanda compensata mostrerebbe invece soltanto il +2 di sostituzione."
+  },
+  {
+   "id": "u07-q035",
+   "lezione": "u07-l3",
+   "livello": "medio",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "curva-prezzo-consumo",
+    "curva-di-domanda-individuale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cos'è la curva prezzo-consumo, o sentiero di espansione del prezzo, e che cosa indica sul comportamento del consumatore?",
+   "risposta": "È la curva che unisce i panieri di equilibrio ottenuti facendo diminuire il prezzo di un bene, con reddito e prezzo dell'altro bene costanti: a ogni prezzo corrisponde un vincolo diverso e un equilibrio diverso. Indica come cambia la quantità domandata di un bene al variare del suo prezzo, e da essa si ricava la curva di domanda individuale."
+  },
+  {
+   "id": "u07-q036",
+   "lezione": "u07-l3",
+   "livello": "medio",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "effetto-di-sostituzione"
+   ],
+   "tipo": "multipla",
+   "domanda": "Quale caratteristica ha l'effetto di sostituzione quando il prezzo di un bene aumenta, a parità di potere d'acquisto del consumatore?",
+   "opzioni": [
+    "Fa aumentare la quantità domandata del bene",
+    "Fa diminuire la quantità domandata del bene",
+    "Può aumentare o diminuire a seconda del bene",
+    "Resta nullo perché il reddito non cambia"
+   ],
+   "corretta": 1,
+   "spiegazione": "L'effetto di sostituzione ha un verso fisso: se il prezzo del bene sale, il bene diventa meno conveniente rispetto agli altri e la quantità domandata cala. Può avere segni diversi l'effetto di reddito, non quello di sostituzione. Non è nullo, perché dipende dal cambiamento dei prezzi relativi e non dal reddito."
+  },
+  {
+   "id": "u07-q037",
+   "lezione": "u07-l3",
+   "livello": "avanzato",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "compensazione-hicksiana",
+    "compensazione-di-slutsky"
+   ],
+   "tipo": "multipla",
+   "domanda": "Quale grandezza viene tenuta costante nella compensazione di Slutsky per isolare l'effetto di sostituzione da quello di reddito?",
+   "opzioni": [
+    "Il prezzo relativo tra i due beni",
+    "La quantità consumata del bene più caro",
+    "Il livello di utilità del consumatore",
+    "Il potere d'acquisto del consumatore"
+   ],
+   "corretta": 3,
+   "spiegazione": "Nel metodo di Slutsky il vincolo fittizio passa per il paniere iniziale, quindi il consumatore può ancora comprarlo: è costante il potere d'acquisto. È la compensazione hicksiana a mantenere costante l'utilità. Il prezzo relativo cambia in entrambi i metodi, perché è l'origine dell'effetto di sostituzione."
+  },
+  {
+   "id": "u07-q038",
+   "lezione": "u07-l3",
+   "livello": "medio",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "effetto-di-reddito",
+    "bene-inferiore"
+   ],
+   "tipo": "multipla",
+   "domanda": "In un comune bene inferiore, di cui il prezzo scende, come si confrontano l'effetto di reddito e l'effetto di sostituzione?",
+   "opzioni": [
+    "Vanno in senso opposto, ma il reddito è più debole",
+    "Vanno in senso opposto e il reddito è più forte",
+    "Si annullano esattamente e la quantità non cambia",
+    "Vanno nella stessa direzione e si sommano"
+   ],
+   "corretta": 0,
+   "spiegazione": "Nei beni inferiori l'effetto di reddito è opposto a quello di sostituzione, ma nella maggior parte dei casi è troppo debole per controbilanciarlo, e la quantità aumenta comunque. Se fosse più forte, come nei beni di Giffen, la domanda sarebbe crescente. Nei beni normali i due effetti si sommano."
+  },
+  {
+   "id": "u07-q039",
+   "lezione": "u07-l3",
+   "livello": "base",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "effetto-di-sostituzione"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "L'effetto di sostituzione ha sempre lo stesso verso: se il prezzo del bene diminuisce, la quantità domandata dovuta a questo effetto aumenta.",
+   "vero": true,
+   "spiegazione": "L'effetto di sostituzione nasce dal cambiamento dei prezzi relativi: un bene che diventa più economico rispetto agli altri viene consumato di più, mentre uno più caro viene consumato di meno. Il suo verso non dipende dal tipo di bene, a differenza dell'effetto di reddito, che può avere segno diverso."
+  },
+  {
+   "id": "u07-q040",
+   "lezione": "u07-l3",
+   "livello": "medio",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "compensazione-hicksiana",
+    "compensazione-di-slutsky"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Nel metodo di Hicks il vincolo fittizio passa per il paniere iniziale, mentre in quello di Slutsky è tangente alla curva di indifferenza iniziale.",
+   "vero": false,
+   "spiegazione": "I due metodi sono scambiati: in quello di Hicks resta costante l'utilità, quindi il vincolo fittizio è tangente alla curva di indifferenza iniziale; in quello di Slutsky resta costante il potere d'acquisto, quindi il vincolo fittizio passa per il paniere iniziale. In entrambi è parallelo al vincolo finale."
+  },
+  {
+   "id": "u07-q041",
+   "lezione": "u07-l3",
+   "livello": "medio",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "effetto-di-reddito",
+    "bene-normale"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Per i beni normali l'effetto di reddito va nella stessa direzione dell'effetto di sostituzione e i due effetti si sommano.",
+   "vero": true,
+   "spiegazione": "Quando il prezzo di un bene normale scende, il potere d'acquisto cresce e il consumatore ne compra di più, nella stessa direzione dell'effetto di sostituzione. I due effetti si sommano: per questo la curva di domanda dei beni normali è decrescente e la quantità reagisce al prezzo con particolare forza."
+  },
+  {
+   "id": "u07-q042",
+   "lezione": "u07-l3",
+   "livello": "avanzato",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "bene-di-giffen",
+    "effetto-di-reddito"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Per i comuni beni inferiori l'effetto di reddito supera l'effetto di sostituzione, per cui la quantità cala quando il prezzo scende.",
+   "vero": false,
+   "spiegazione": "Solo per i beni di Giffen l'effetto di reddito supera quello di sostituzione. Nella maggior parte dei beni inferiori è opposto ma troppo debole per controbilanciarlo, e la quantità aumenta comunque quando il prezzo scende. L'affermazione confonde i comuni beni inferiori con il caso estremo dei beni di Giffen."
+  },
+  {
+   "id": "u07-q043",
+   "lezione": "u07-l3",
+   "livello": "medio",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "effetto-di-sostituzione",
+    "effetto-di-reddito"
+   ],
+   "tipo": "completa",
+   "testo": "La variazione della quantità domandata dovuta a un cambiamento di prezzo si scompone in effetto di {{sostituzione}}, dovuto ai prezzi relativi, e in effetto di reddito, dovuto al potere d'acquisto.",
+   "spiegazione": "I due effetti si isolano con una compensazione del reddito, secondo Hicks o secondo Slutsky: dopo avere separato quello di sostituzione, l'effetto di reddito si ricava per differenza dall'effetto totale."
+  },
+  {
+   "id": "u07-q044",
+   "lezione": "u07-l3",
+   "livello": "avanzato",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "effetto-di-sostituzione",
+    "effetto-di-reddito",
+    "compensazione-hicksiana",
+    "compensazione-di-slutsky"
+   ],
+   "tipo": "aperta",
+   "domanda": "Illustri come si scompone l'effetto di una variazione di prezzo secondo Hicks e secondo Slutsky e come cambiano i segni dei due effetti per i diversi beni.",
+   "traccia": "L'effetto totale di una variazione di prezzo sulla quantità domandata si scompone in **effetto di sostituzione**, dovuto ai soli prezzi relativi, ed **effetto di reddito**, dovuto al potere d'acquisto.\n\nPer isolarli si traccia un vincolo fittizio, parallelo a quello finale. Nella **compensazione hicksiana** resta costante l'utilità: il vincolo è tangente alla curva di indifferenza iniziale e dà il paniere E'. Nella **compensazione di Slutsky** resta costante il potere d'acquisto: il vincolo passa per il paniere iniziale E1. In entrambi i casi da E1 a E' si ha l'effetto di sostituzione e da E' a E2 quello di reddito.\n\nL'effetto di sostituzione ha un verso fisso, opposto al prezzo. L'effetto di reddito dipende dal bene: per i **beni normali** concorda e si somma; per i **comuni beni inferiori** è opposto ma più debole; per i **beni di Giffen** è opposto e più forte, e la quantità sale quando il prezzo sale.",
+   "punti": [
+    {
+     "testo": "L'effetto totale si scompone in effetto di sostituzione e effetto di reddito",
+     "chiavi": [
+      "sostituzione",
+      "reddito"
+     ]
+    },
+    {
+     "testo": "Nel metodo di Hicks resta costante l'utilità e il vincolo fittizio è tangente alla curva iniziale",
+     "chiavi": [
+      "hicks",
+      "utilità"
+     ]
+    },
+    {
+     "testo": "Nel metodo di Slutsky resta costante il potere d'acquisto e il vincolo passa per il paniere iniziale",
+     "chiavi": [
+      "slutsky",
+      "potere"
+     ]
+    },
+    {
+     "testo": "L'effetto di sostituzione ha un verso fisso, opposto a quello del prezzo",
+     "chiavi": [
+      "verso",
+      "opposto"
+     ]
+    },
+    {
+     "testo": "L'effetto di reddito si somma nei normali, è più debole negli inferiori e più forte nei beni di Giffen",
+     "chiavi": [
+      "normal",
+      "giffen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u07-q045",
+   "lezione": "u07-l3",
+   "livello": "avanzato",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "compensazione-di-slutsky",
+    "effetto-di-sostituzione",
+    "effetto-di-reddito"
+   ],
+   "tipo": "ordina",
+   "consegna": "Metti in ordine i passaggi con cui, dopo la riduzione del prezzo del bene X2, si scompone l'effetto prezzo con il metodo di Slutsky.",
+   "elementi": [
+    "Si individua l'equilibrio iniziale E1 con il primo vincolo di bilancio",
+    "Il prezzo di X2 scende e si trova il nuovo equilibrio E2",
+    "Si traccia il vincolo fittizio parallelo al finale e passante per E1",
+    "Si individua il paniere E' dove il vincolo fittizio è tangente a una curva",
+    "Per differenza si ricavano effetto di sostituzione e effetto di reddito"
+   ],
+   "spiegazione": "Si parte dal primo equilibrio, si osserva il nuovo dopo il cambio di prezzo, si costruisce il vincolo fittizio che conserva il potere d'acquisto, si trova il punto di tangenza E' e solo allora si calcolano i due effetti come differenze tra E1, E' ed E2."
+  },
+  {
+   "id": "u07-q046",
+   "lezione": "u07-l3",
+   "livello": "medio",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "effetto-di-sostituzione",
+    "effetto-di-reddito",
+    "bene-normale",
+    "bene-di-giffen"
+   ],
+   "tipo": "abbina",
+   "consegna": "Abbina ciascun tipo di bene al comportamento dei due effetti che si osserva quando il suo prezzo varia.",
+   "coppie": [
+    [
+     "Bene normale",
+     "effetti nella stessa direzione, che si sommano"
+    ],
+    [
+     "Comune bene inferiore",
+     "effetto di reddito opposto e più debole"
+    ],
+    [
+     "Bene di Giffen",
+     "effetto di reddito opposto e più forte"
+    ],
+    [
+     "Effetto di sostituzione",
+     "verso fisso, opposto a quello del prezzo"
+    ]
+   ]
+  },
+  {
+   "id": "u07-q047",
+   "lezione": "u07-l3",
+   "livello": "medio",
+   "pagine": [
+    57,
+    60
+   ],
+   "concetti": [
+    "compensazione-hicksiana",
+    "compensazione-di-slutsky"
+   ],
+   "tipo": "abbina",
+   "consegna": "Abbina ciascun metodo di compensazione alla grandezza che esso mantiene costante e alle caratteristiche del vincolo di bilancio fittizio.",
+   "coppie": [
+    [
+     "Compensazione hicksiana",
+     "utilità costante, vincolo tangente alla curva iniziale"
+    ],
+    [
+     "Compensazione di Slutsky",
+     "potere d'acquisto costante, vincolo per il paniere iniziale"
+    ],
+    [
+     "Effetto di sostituzione",
+     "da E1 al paniere E' del vincolo fittizio"
+    ],
+    [
+     "Effetto di reddito",
+     "dal paniere E' al nuovo equilibrio E2"
+    ]
+   ]
+  }
+ ]
+}

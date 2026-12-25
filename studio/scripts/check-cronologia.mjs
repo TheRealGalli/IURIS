@@ -109,7 +109,7 @@ for (const slug of fs.readdirSync(base)) {
   const eventi = JSON.parse(fs.readFileSync(file, 'utf8')).eventi;
   const periodi = eventi.filter((e) => e.tipo === 'periodo' && e.annoFine != null).sort((a, b) => a.anno - b.anno);
   const inizio = periodi[0]?.anno ?? -Infinity;
-  const striscia = eventi.filter((e) => e.tipo !== 'periodo' && e.anno >= inizio);
+  const striscia = eventi.filter((e) => !(e.tipo === 'periodo' && e.annoFine != null) && e.anno >= inizio);
   // stesso titolo due volte nella stessa materia = doppione rimasto (va unito sotto un solo id)
   const titoli = new Map();
   for (const e of eventi) {

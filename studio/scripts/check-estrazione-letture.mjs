@@ -13,11 +13,14 @@ const read = async (file) => JSON.parse(await readFile(path.join(root, file), 'u
 const docs = await read('src/lib/letture-catalogo.json');
 const originali = await read('src/lib/originali-catalogo.json');
 const report = await read('letture-src/estrazione-verifica.json');
+// Attese: una riga per documento (scripts/attese-originali.json); numero di documenti e di pagine si calcolano da lì.
+const attese = (await read('scripts/attese-originali.json')).documenti;
 const senzaLink = (s) => s.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, id, label) => label || id.replace(/-/g, ' '));
 const plain = (s) => senzaLink(s).replace(/^#{1,6}\s+/gm, '');
 const tokens = (s) => s.match(/[\p{L}\p{N}_]+/gu) ?? [];
 let pages = 0, blocks = 0, sections = 0, pilot = 0;
 let soloTesto = 0;
+const SENZA_TITOLO_INIZIALE = new Set(['costituzionale-iuris-v1']);
 // Testi scritti da IURIS (testoMarkdown nel catalogo): misure dell'impaginazione per documento.
 const iuris = new Map();
 const titoliFonte = new Map();
@@ -63,15 +66,16 @@ for (const doc of docs) {
     assert.equal(data.da, sec.da); assert.equal(data.a, sec.a);
     assert.equal(!!data.soloTitolo, !!sec.soloTitolo);
     assert(data.blocchi.length > 0);
-    // Testi IURIS di romano, privato e filosofia A-L, M-Z e SSG: ogni sezione si apre con il titolo della sua lezione (confini-sezioni.json).
-    if (['romano-iuris-v1', 'privato-iuris-v1', 'filosofia-al-iuris-v1', 'filosofia-mz-iuris-v1', 'filosofia-ssg-iuris-v1', 'storia-italiano-iuris-v1'].includes(doc.id)) assert.match(data.blocchi[0].markdown, /^#{2,3} /, `${doc.id}/${sec.id}: la sezione deve cominciare con un titolo`);
+    // Testi IURIS (testoMarkdown): ogni sezione si apre con il titolo della sua lezione (confini-sezioni.json).
+    // Unica eccezione storica: costituzionale, le cui sezioni seguono i confini del riassunto Martines.
+    if (pdf.testoMarkdown && !SENZA_TITOLO_INIZIALE.has(doc.id)) assert.match(data.blocchi[0].markdown, /^#{2,3} /, `${doc.id}/${sec.id}: la sezione deve cominciare con un titolo`);
     for (const b of data.blocchi) {
       assert(!seen.has(b.id), 'ID del blocco unico nel documento'); seen.add(b.id);
       assert.match(b.id, /^p\d{3}-b\d{3}$/); assert.equal(Number(b.id.slice(1, 4)), b.pagina);
       assert(b.pagina >= sec.da && b.pagina <= sec.a);
       assert(b.markdown.trim()); assert(Array.isArray(b.concetti));
       if (baseIuris) {
-        assert.deepEqual(tokens(plain(b.markdown).replace(/<[^>]+>/g, '')), tokens(plain(baseIuris.get(b.id) ?? '')),
+        assert.deepEqual(tokens(plain(b.markdown).replace(/<\/?[A-Za-z][A-Za-z0-9-]*(?:\s[^<>]*)?\/?>/g, '')), tokens(plain(baseIuris.get(b.id) ?? '')),
           `${doc.id}/${b.id}: l'impaginazione conserva tutte le parole della fonte, nello stesso ordine`);
         const html = documento.createElement('div'); html.innerHTML = marked.parse(senzaLink(b.markdown));
         if (!iuris.has(doc.id)) iuris.set(doc.id, { titoli: 0, tabelle: 0, capoversi: 0, voci: 0, parole: [] });
@@ -118,15 +122,20 @@ for (const doc of docs) {
   assert.equal(seen.size, audit.blocchi);
   pages += doc.pagine;
 }
-// Pagine: 1.440 = 1.254 + le pp. 236–250 di Romano (unità 16, età regia, aggiunta il 23 novembre 2026) + 171 di
-// Storia del diritto italiano (30 novembre 2026).
-assert.equal(docs.length, 7); assert.equal(pages, 1440); assert.equal(soloTesto, 7); assert(pilot >= 2);
+// Documenti, pagine e testi senza PDF come nelle attese (si contano da lì: nessun numero scritto a mano).
+assert.deepEqual(docs.map((d) => d.id).sort(), attese.map((a) => a.id).sort(), 'documenti degli Originali diversi da scripts/attese-originali.json');
+for (const a of attese) {
+  const d = docs.find((x) => x.id === a.id);
+  assert.equal(d.materia, a.materia, `${a.id}: materia`); assert.equal(d.pagine, a.pagine, `${a.id}: pagine`);
+  assert.equal(!!originali.find((x) => x.id === a.id)?.file, a.pdf, `${a.id}: PDF pubblicato o solo testo`);
+}
+assert.equal(pages, attese.reduce((s, a) => s + a.pagine, 0)); assert.equal(soloTesto, attese.filter((a) => !a.pdf).length); assert(pilot >= 2);
 assert(!docs.some((d) => d.id === 'romano-manuale-integrazioni-v1'), 'Romano: un solo testo, le unità 14 e 15 sono nel testo IURIS');
 assert.deepEqual(docs.filter((d) => d.materia === 'filosofia-del-diritto').map((d) => d.id), ['filosofia-al-iuris-v1'], 'Filosofia A-L: un solo testo (Incampo pp. 1–100, Moro pp. 101–131, Cotta pp. 132–161)');
 assert.deepEqual(docs.filter((d) => d.materia === 'filosofia-del-diritto-mz').map((d) => d.id), ['filosofia-mz-iuris-v1'], 'Filosofia M-Z: un solo testo (Barberis pp. 1–56, Schauer pp. 57–132)');
 assert.deepEqual(docs.filter((d) => d.materia === 'filosofia-del-diritto-ssg').map((d) => d.id), ['filosofia-ssg-iuris-v1'], 'Filosofia SSG: un solo testo (lezioni del corso pp. 1–192, Incampo pp. 193–221)');
 assert.deepEqual(docs.filter((d) => d.materia === 'storia-del-diritto-italiano').map((d) => d.id), ['storia-italiano-iuris-v1'], 'Storia del diritto italiano: un solo testo (parte generale pp. 1–126, parte speciale sul Regno di Napoli pp. 127–171)');
-assert.equal(originali.filter((d) => d.file).length, 0, 'nessun PDF pubblicato: tutti gli Originali sono testi IURIS');
+assert.equal(originali.filter((d) => d.file).length, attese.filter((a) => a.pdf).length, 'PDF pubblicati come nelle attese');
 // Soglie minime per testo IURIS: titoli distinti dal corpo, capoversi e voci separati, mediana breve.
 // Costituzionale: 1.297 titoli, 6 tabelle, ~4.080 capoversi e voci. Romano: vedi piani/fase-romano/originali.md.
 // Privato: vedi piani/fase-privato/originali.md. Filosofia A-L, M-Z e SSG: piani/fase-filosofie/originali-al.md, originali-mz.md e originali-ssg.md.
@@ -139,10 +148,14 @@ const SOGLIE_IURIS = {
   'filosofia-ssg-iuris-v1': { titoli: 600, tabelle: 0, capoversiEVoci: 1600, mediana: 60 },
   'storia-italiano-iuris-v1': { titoli: 300, tabelle: 0, capoversiEVoci: 1000, mediana: 80 },
 };
-assert.deepEqual([...iuris.keys()].sort(), Object.keys(SOGLIE_IURIS).sort(), 'testi IURIS attesi: costituzionale, romano, privato, filosofia A-L, M-Z e SSG, storia del diritto italiano');
+// Materie nuove (anni 2–5): soglie predefinite in proporzione alle pagine, senza righe da aggiungere a mano.
+// Mediana fino a 100 parole: la prosa densa dei testi nuovi sta fra 80 e 85; capoversi fusi darebbero diverse centinaia.
+const sogliePredefinite = (pagine) => ({ titoli: Math.ceil(1.5 * pagine), tabelle: 0, capoversiEVoci: 4 * pagine, mediana: 100 });
+for (const id of Object.keys(SOGLIE_IURIS)) assert(iuris.has(id), `${id}: testo IURIS atteso tra gli Originali`);
+assert.deepEqual([...iuris.keys()].sort(), docs.filter((d) => originali.find((o) => o.id === d.id)?.testoMarkdown).map((d) => d.id).sort(), 'ogni testo IURIS (testoMarkdown) è misurato');
 const misureIuris = [];
 for (const [id, m] of iuris) {
-  const s = SOGLIE_IURIS[id];
+  const s = SOGLIE_IURIS[id] ?? sogliePredefinite(docs.find((d) => d.id === id).pagine);
   const mediana = m.parole.sort((x, y) => x - y)[Math.floor(m.parole.length / 2)];
   assert.equal(m.titoli, titoliFonte.get(id), `${id}: ogni titolo «#» del testo resta un titolo nel testo pubblicato`);
   assert(m.titoli >= s.titoli, `${id}: i titoli «###» devono restare distinti dal corpo del testo (${m.titoli})`);
@@ -162,7 +175,8 @@ for (const [id, m] of iuris) {
   assert.deepEqual([...sezioniFuoriPagina(romano)].sort(), romano.filter((s) => /^u1[456]-/.test(s.id)).map((s) => s.id).sort(), 'Romano: il lettore indica come «pagine aggiunte» solo u14, u15 e u16');
   for (const [id, sezioni] of ordineLettura) if (id !== 'romano-iuris-v1') assert.equal(sezioniFuoriPagina(sezioni).size, 0, `${id}: ordine di lettura uguale a quello delle pagine`);
 }
-for (const materia of ['diritto-romano', 'filosofia-del-diritto', 'filosofia-del-diritto-ssg', 'diritto-costituzionale', 'diritto-privato', 'filosofia-del-diritto-mz', 'storia-del-diritto-italiano']) {
+// Copertura delle lezioni: ogni materia con un Originale nelle attese ha un testo per ogni lezione del Percorso.
+for (const materia of [...new Set(attese.map((a) => a.materia))]) {
   const corso = await read(`public/content/${materia}/corso.json`);
   for (const l of corso.unita.flatMap((u) => u.lezioni)) assert(lezioniCorso.has(`${materia}:${l.id}`), `testo completo accessibile per ${materia}/${l.id}`);
 }

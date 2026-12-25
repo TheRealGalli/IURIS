@@ -153,7 +153,8 @@ export async function giroDispositivi() {
       await p.screenshot({ path: process.env.IURIS_DEBUG_PNG ?? '/dev/null' }).catch(() => {});
       throw new Error(`il ripristino non dà esito: «${(await p.locator('.main').innerText()).slice(0, 300)}» ${e.message.split('\n')[0]}`);
     });
-    assert.equal(await p.locator('.backup-errore').count(), 0, `ripristino rifiutato: ${await p.locator('.backup-errore').textContent().catch(() => '')}`);
+    const errori = await p.locator('.backup-errore').allTextContents();
+    assert.equal(errori.length, 0, `ripristino rifiutato: ${errori.join(' ')}`);
     assert.match(await p.locator('.backup-esito').innerText(), /ripristinato/i);
   };
   const studiate = (m) => Object.entries(m?.lezioni ?? {}).filter(([, l]) => l.studiata).map(([id]) => id).sort();
@@ -171,8 +172,12 @@ export async function giroDispositivi() {
       corso = altri.filter((x) => x !== attuale).pop() ?? attuale;
       if (corso !== attuale) { await scelta.selectOption(corso); await pronto(pc); }
       assert.equal((await stato(pc)).pref.corso ?? attuale, corso);
-      materie = await pc.locator('header.topbar select.select option:not([disabled])').evaluateAll((o) => o.map((x) => x.value));
-      assert(materie.length >= 1, 'il corso non ha materie');
+      // Studia entrambi gli anni. Usa il secondo anche per voti, segni e backup di una sola materia.
+      const perAnno = (anno) => pc.locator(`header.topbar select.select optgroup[label="${anno} anno"] option:enabled`)
+        .evaluateAll((opzioni) => opzioni.map((x) => x.value));
+      const primoAnno = await perAnno('Primo'), secondoAnno = await perAnno('Secondo');
+      assert(primoAnno.length && secondoAnno.length, 'mancano le materie del primo o del secondo anno');
+      materie = [...secondoAnno, ...primoAnno];
       for (const m of materie) dati[m] = await corsoJson(pc, m);
     });
     await passo('PC: una lezione studiata in ogni materia del corso', async () => {

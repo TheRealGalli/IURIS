@@ -1,0 +1,1292 @@
+{
+ "id": "u05",
+ "ordine": 5,
+ "titolo": "Ricavi e massimizzazione del profitto",
+ "capitolo": "cap. 10 (§§ 58–60)",
+ "pagine": [
+  39,
+  42
+ ],
+ "abstract": "L'unità mostra come l'impresa trasforma le vendite in incasso e come sceglie quanto produrre. Definisce ricavo totale, medio e marginale, distingue l'impresa price taker (concorrenza perfetta, prezzo dato) da quella price maker (monopolio, prezzo influenzabile) e descrive le curve dei ricavi nei due casi. Introduce poi il profitto, differenza tra ricavo e costo totale, e la regola di massimizzazione: il profitto è massimo dove il ricavo marginale eguaglia il costo marginale.",
+ "note": "Nei grafici di questa unità il costo totale e il ricavo totale si leggono come distanze verticali: il profitto è massimo dove la distanza è più grande, non dove il ricavo è più alto. Gli esempi con numeri sono semplificati per mostrare il procedimento.",
+ "noteRedazione": [
+  "Pagine 39-42 del testo IURIS (riscrittura delle pp. 39-42 di fonte.txt, pp. 45-48 del PDF). Grafici descritti a parole; la fonte non porta tabelle numeriche: gli esempi numerici (prezzo 5 e 8 euro, domanda P = 10 − q, CT = 3 + 2q, CT = q² + 4) sono inventati a scopo illustrativo e non sono dati reali.",
+  "p. 42 (fonte): il massimo del profitto vale nel punto di incrocio con costo marginale crescente (oltre il flesso del costo totale), come ricordato dalle avvertenze del primo blocco; aggiunta la precisazione che il massimo ricavo non coincide con il massimo profitto.",
+  "Tabella del ricavo marginale della lezione 1: calcolata come differenza discreta del ricavo totale tra quantità successive; la formula continua a − 2m × q dà valori sul punto medio dell'intervallo.",
+  "Il legame tra ricavo marginale ed elasticità (positivo se la domanda è elastica, nullo a elasticità unitaria, negativo se rigida) è teoria standard, non presente alla lettera nelle pp. 39-42; riprende il tema dell'unità 2.",
+  "Nessun aggiornamento normativo del piano assegnato al blocco g3 (agg-01..03 sono di g5).",
+  "Verifica (dicembre 2026): testo IURIS, sintesi, voci e 32 domande riletti contro le pp. 39-42 della fonte; calcoli degli esempi ricontrollati (tutti corretti). Corretti: domanda ordina u05-q031 (sequenza non univoca), affermazione u05-q012; mappa arricchita con 8 voci collegate (prezzo di equilibrio, domanda perfettamente elastica, legge della domanda, costi fissi e variabili, costo medio, costo opportunità, profitto normale, mark-up, prezzo di chiusura). Nessuna norma giuridica nel blocco: nessun aggiornamento da applicare. Tolta la relazione impresa-price-maker → monopolio, già presente nell'unità 10 (una relazione per coppia)."
+ ],
+ "lezioni": [
+  {
+   "id": "u05-l1",
+   "titolo": "Ricavo totale, medio e marginale: imprese price taker e price maker",
+   "pagine": [
+    39,
+    40
+   ],
+   "minuti": 40,
+   "sintesi": "### Che cosa si intende per ricavo\nQuando l'impresa vende ciò che ha prodotto ottiene un incasso, che in economia si chiama ricavo. È l'altra metà dei conti dell'impresa: dopo aver studiato quanto costa produrre ([[costo-totale|costo totale]], [[costo-marginale|costo marginale]]), ora si guarda quanto si incassa vendendo. Il confronto tra le due metà dirà quanto produrre. Le grandezze che descrivono l'incasso sono tre, e ciascuna risponde a una domanda diversa.\n- Il [[ricavo-totale|ricavo totale]] (RT) è l'incasso complessivo: la quantità venduta moltiplicata per il prezzo unitario, RT = q × P.\n- Il [[ricavo-medio|ricavo medio]] (RMe) è l'incasso per unità venduta: RMe = RT ÷ q. Se tutte le unità si vendono allo stesso prezzo, il ricavo medio coincide con il prezzo, perché RT ÷ q = (q × P) ÷ q = P.\n- Il [[ricavo-marginale|ricavo marginale]] (RMrg) è l'incasso aggiuntivo che deriva dalla vendita di una unità in più: RMrg = ΔRT ÷ Δq. È la grandezza decisiva per le scelte di produzione, perché dice che cosa guadagna l'impresa spingendosi un passo più in là.\n\n### Perché il mercato cambia i ricavi\nL'andamento dei tre ricavi al crescere della produzione non è uguale per tutte le imprese: dipende dal potere che l'impresa ha sul prezzo, cioè dal mercato in cui vende. Le due situazioni estreme sono quelle che la teoria usa come riferimento, e i loro nomi sono entrati nell'uso anche in italiano.\n\n| | Impresa [[impresa-price-taker|price taker]] | Impresa [[impresa-price-maker|price maker]] |\n|---|---|---|\n| Mercato | [[concorrenza-perfetta|concorrenza perfetta]] | [[monopolio|monopolio]] |\n| Potere sul prezzo | nessuno: lo subisce | lo influenza con la quantità offerta |\n| [[curva-di-domanda|Curva di domanda]] vista dall'impresa | retta orizzontale | curva decrescente (tutta la domanda di mercato) |\n| [[ricavo-totale|Ricavo totale]] | retta con pendenza uguale a P | curva a cupola |\n| [[ricavo-marginale|Ricavo marginale]] | uguale al prezzo | sempre inferiore al prezzo |\n\n### L'impresa price taker\nL'[[impresa-price-taker|impresa price taker]], in [[concorrenza-perfetta|concorrenza perfetta]], è così piccola rispetto al mercato che il prezzo le è dato: è quello che si forma incontrando domanda e offerta di tutto il mercato ([[prezzo-di-equilibrio|prezzo di equilibrio]]), e a quel prezzo riesce a vendere tutto ciò che è in grado di produrre. Poiché il prezzo non cambia con la quantità, tre conseguenze sono immediate.\n- Il [[ricavo-totale|ricavo totale]] RT = q × P è una retta che parte dall'origine, con pendenza pari al prezzo: ogni unità in più aggiunge sempre lo stesso importo.\n- La curva di domanda che il singolo produttore vede davanti a sé è una retta orizzontale all'altezza del prezzo di mercato. È diversa dalla [[curva-di-domanda|curva di domanda]] del mercato intero, che scende, e corrisponde a una domanda perfettamente elastica rispetto al prezzo che quel produttore pratica.\n- Il [[ricavo-medio|ricavo medio]], che è RT ÷ q, è uguale al prezzo e dunque è anch'esso orizzontale; poiché la grandezza totale è una retta, anche il [[ricavo-marginale|ricavo marginale]], che ne misura la pendenza, è costante e uguale al prezzo. In sintesi, RMe = RMrg = P.\n\nEsempio numerico, con un prezzo di 5 euro: vendendo 10 unità si incassano 50 euro; vendendone 11 se ne incassano 55. L'undicesima unità porta quindi un ricavo marginale di 5 euro, identico al prezzo e al ricavo medio (50 ÷ 10 = 55 ÷ 11 = 5).\n\n### L'impresa price maker\nL'[[impresa-price-maker|impresa price maker]] è l'impresa che, come il [[monopolio|monopolista]], può influire sul prezzo con la quantità che sceglie di mettere in vendita. Di fronte a sé non ha un prezzo dato, ma l'intera [[curva-di-domanda|curva di domanda]] del mercato, che è inclinata verso il basso: per vendere di più deve accettare un prezzo più basso, e il ribasso vale per tutte le unità vendute, non soltanto per quella aggiunta. La formula del [[ricavo-totale|ricavo totale]] non cambia, RT = q × P, ma P non è più costante, e quindi RT non è più una retta.\n\nPer vedere che cosa accade si prenda una domanda lineare, P = a − m × q, dove a è il prezzo a cui la domanda si annulla e m è la pendenza. Allora RT = q × (a − m × q) = a × q − m × q². Dividendo per q si ottiene il [[ricavo-medio|ricavo medio]], RMe = a − m × q, che coincide con la curva di domanda stessa: il prezzo è sempre uguale al ricavo medio. Il [[ricavo-marginale|ricavo marginale]], che è la pendenza del ricavo totale, vale RMrg = a − 2m × q. Ne seguono tre fatti.\n- Il ricavo marginale è sempre inferiore al prezzo: l'impresa incassa il prezzo della nuova unità, ma perde sulle unità precedenti che adesso vende a un prezzo più basso.\n- La curva di ricavo marginale è una retta con pendenza doppia rispetto alla domanda; per questo, a parità di assi, scende più in fretta.\n- Il ricavo totale, che contiene un termine al quadrato, ha forma di cupola: sale finché il ricavo marginale è positivo, tocca il massimo quando il ricavo marginale vale zero, poi scende perché il ricavo marginale è diventato negativo.\n\n### Un esempio e il legame con l'elasticità\nCon la domanda P = 10 − q si ha RT = 10q − q². La tabella mostra come il [[ricavo-marginale|ricavo marginale]], calcolato come variazione di RT tra due quantità successive, si riduca fino a cambiare segno.\n\n| Quantità | Prezzo | [[ricavo-totale|Ricavo totale]] | Ricavo marginale |\n|---|---|---|---|\n| 1 | 9 | 9 | 9 |\n| 2 | 8 | 16 | 7 |\n| 3 | 7 | 21 | 5 |\n| 4 | 6 | 24 | 3 |\n| 5 | 5 | 25 | 1 |\n| 6 | 4 | 24 | −1 |\n| 7 | 3 | 21 | −3 |\n\nIl massimo ricavo totale, 25, si raggiunge intorno a q = 5, dove il ricavo marginale passa da positivo a negativo. Questo si collega all'elasticità della domanda: quando la domanda è elastica (la quantità reagisce più del prezzo) il ricavo marginale è positivo, e ribassare il prezzo fa crescere l'incasso; nel punto di massimo l'elasticità è unitaria; quando è rigida il ricavo marginale è negativo, e vendere di più riduce l'incasso (unità 2, *I beni, l'equilibrio di mercato e l'elasticità*, spiega il legame tra [[elasticita-della-domanda-al-prezzo|elasticità della domanda al prezzo]] e ricavo). Un [[monopolio|monopolista]] che vuole massimizzare il [[profitto|profitto]] non si ferma mai nel tratto rigido, perché lì aumentare la produzione abbassa il ricavo e ne alza anche il costo.",
+   "puntiChiave": [
+    "Ricavo totale RT = q × P; ricavo medio RMe = RT ÷ q (uguale al prezzo se c'è un solo prezzo); ricavo marginale RMrg = ΔRT ÷ Δq.",
+    "L'impresa price taker opera in concorrenza perfetta, subisce il prezzo e vede una domanda orizzontale.",
+    "Per l'impresa price taker RT è una retta con pendenza uguale a P e vale RMe = RMrg = P.",
+    "L'impresa price maker (monopolista) vede l'intera curva di domanda, inclinata verso il basso.",
+    "Con domanda lineare P = a − m × q: RT = a × q − m × q², RMe = a − m × q, RMrg = a − 2m × q.",
+    "Per il price maker RMrg è inferiore al prezzo e ha pendenza doppia; RT è una cupola e RMrg diventa negativo oltre il massimo.",
+    "RMrg è positivo dove la domanda è elastica, nullo a elasticità unitaria, negativo dove è rigida."
+   ],
+   "memoria": [
+    {
+     "voce": "RT, RMe, RMrg",
+     "dettaglio": "RT = q × P; RMe = RT ÷ q; RMrg = ΔRT ÷ Δq"
+    },
+    {
+     "voce": "Price taker",
+     "dettaglio": "RMe = RMrg = P; domanda orizzontale"
+    },
+    {
+     "voce": "Price maker",
+     "dettaglio": "RMrg minore di P; RT a cupola"
+    },
+    {
+     "voce": "Domanda lineare",
+     "dettaglio": "P = a − m × q; RMrg = a − 2m × q"
+    },
+    {
+     "voce": "Massimo di RT",
+     "dettaglio": "dove RMrg = 0; elasticità unitaria"
+    }
+   ],
+   "concetti": [
+    "ricavo-totale",
+    "ricavo-medio",
+    "ricavo-marginale",
+    "impresa-price-taker",
+    "impresa-price-maker",
+    "concorrenza-perfetta",
+    "monopolio",
+    "curva-di-domanda",
+    "elasticita-della-domanda-al-prezzo",
+    "costo-totale",
+    "prezzo-di-equilibrio"
+   ]
+  },
+  {
+   "id": "u05-l2",
+   "titolo": "Il profitto e la regola ricavo marginale = costo marginale",
+   "pagine": [
+    41,
+    42
+   ],
+   "minuti": 35,
+   "sintesi": "### La definizione di profitto\nIl [[profitto|profitto]], indicato con la lettera greca π, è la differenza tra il [[ricavo-totale|ricavo totale]] e il [[costo-totale|costo totale]]: π = RT − CT. È positivo se l'impresa incassa più di quanto spende, nullo se i due importi si equivalgono, negativo se l'impresa lavora in perdita. Quando il costo totale comprende anche il [[costo-opportunita|costo opportunità]] dei fattori impiegati (unità 3, *L'impresa e la funzione di produzione*), un profitto positivo coincide con l'[[extraprofitto|extraprofitto]]: guadagno superiore a quello che l'impresa otterrebbe nel migliore impiego alternativo. Il tema di questa lezione è quanto produrre perché π sia il più alto possibile, e la risposta si legge in due modi equivalenti.\n- Il primo mette a confronto i totali: ricavo totale e costo totale in funzione della quantità.\n- Il secondo mette a confronto le grandezze marginali: [[ricavo-marginale|ricavo marginale]] e [[costo-marginale|costo marginale]].\n\n### Il confronto tra ricavo totale e costo totale\nSi disegni il [[ricavo-totale|ricavo totale]] come una cupola (è il caso del [[monopolio|monopolista]]; per un [[impresa-price-taker|price taker]] sarebbe una retta crescente) e il [[costo-totale|costo totale]] con il tipico andamento a «S» allungata: all'inizio cresce a ritmo decrescente, poi, dopo il punto di flesso, cresce a ritmo sempre più rapido. Le due curve si incrociano in due punti. Tra questi il ricavo sta sopra il costo e l'impresa ha un [[profitto|profitto]] positivo; prima del primo incrocio e dopo il secondo il costo supera il ricavo e c'è una perdita.\n\nLa quantità che dà il profitto più alto, q*, è quella in cui la distanza verticale tra le due curve è massima. Spostarsi in avanti accorcia la distanza fino ad annullarla e a renderla negativa. L'imprenditore razionale quindi non cerca né il ricavo massimo né il costo minimo, ma la distanza massima tra i due: il ricavo massimo può cadere a una quantità diversa da quella del profitto massimo, perché a quantità elevate il costo è già salito molto.\n\n### La regola RMrg = CMrg\nGuardando il grafico dei totali si capisce dove sta il massimo, ma per capire perché lo si raggiunge in quel punto bisogna passare alle grandezze marginali. La distanza tra ricavo e costo è massima dove le due curve hanno la stessa pendenza: e la pendenza del [[ricavo-totale|ricavo totale]] è il [[ricavo-marginale|ricavo marginale]], quella del [[costo-totale|costo totale]] è il [[costo-marginale|costo marginale]]. La [[massimizzazione-del-profitto|massimizzazione del profitto]] richiede dunque RMrg = CMrg, nel punto in cui le due curve marginali si incrociano. La logica si coglie confrontando incasso e spesa dell'ultima unità.\n\n| Situazione | Che cosa accade all'ultima unità | Scelta dell'impresa |\n|---|---|---|\n| RMrg > CMrg | incassa più di quanto costa | conviene aumentare la produzione |\n| RMrg = CMrg | incasso e spesa si equivalgono | quantità ottima, [[profitto|profitto]] massimo |\n| RMrg < CMrg | costa più di quanto incassa | conviene ridurre la produzione |\n\nSe l'impresa produce una quantità inferiore a q*, ogni unità aggiuntiva fa guadagnare più di quanto costa, e il profitto cresce; se supera q*, ogni unità in più fa perdere, e il profitto si assottiglia fino a trasformarsi in perdita.\n\n### Che cosa conta davvero nella regola\nLa regola vale per ogni impresa, ma prende forma diversa nei due mercati.\n- Per l'impresa [[impresa-price-taker|price taker]] il [[ricavo-marginale|ricavo marginale]] è uguale al prezzo, quindi la condizione diventa P = CMrg: l'impresa produce fino a che il costo dell'ultima unità eguaglia il prezzo di mercato.\n- Per il [[monopolio|monopolista]] il ricavo marginale è inferiore al prezzo, quindi RMrg = CMrg individua una quantità che si vende a un prezzo più alto del [[costo-marginale|costo marginale]].\n\nIl punto di incrocio che interessa è quello in cui il costo marginale è crescente (e il ricavo marginale non cresce più rapidamente), che sta oltre il flesso della curva del [[costo-totale|costo totale]]. Esiste anche un incrocio nel tratto in cui il costo marginale è ancora decrescente, ma lì l'impresa non ha convenienza a fermarsi: potrebbe guadagnare producendo di più.\n\n### Due esempi di calcolo\n[[monopolio|Monopolista]] con domanda P = 10 − q (quindi RMrg = 10 − 2q) e [[costo-totale|costo totale]] CT = 3 + 2q (costo fisso di 3 euro e [[costo-marginale|costo marginale]] costante di 2 euro). Si pone RMrg = CMrg: 10 − 2q = 2, da cui q = 4. Il prezzo è P = 10 − 4 = 6, il ricavo è 4 × 6 = 24 euro, il costo è 3 + 8 = 11 euro e il [[profitto|profitto]] è 24 − 11 = 13 euro. Provando con una unità in meno o in più il profitto cala: con q = 3 si ha 21 − 9 = 12 euro, con q = 5 si ha 25 − 13 = 12 euro.\n\nImpresa [[impresa-price-taker|price taker]] con prezzo P = 6 e costo totale CT = q² + 4 (quindi CMrg = 2q). Si pone P = CMrg: 6 = 2q, da cui q = 3. Il ricavo è 18 euro, il costo è 9 + 4 = 13 euro e il profitto è 5 euro. Con q = 2 si ottiene 12 − 8 = 4 euro, con q = 4 si ottiene 24 − 20 = 4 euro: il massimo è proprio in q = 3.\n\n### Che cosa resta da dire\nLa regola dice quale quantità conviene produrre, ma non dice se conviene produrre qualcosa: se anche al suo massimo il [[profitto|profitto]] è negativo, l'impresa deve decidere se continuare o chiudere. Questo problema si affronta nei capitoli sulle forme di mercato, a partire dalla [[concorrenza-perfetta|concorrenza perfetta]] (unità 8, *Concorrenza perfetta ed efficienza paretiana*) e dal [[monopolio|monopolio]] (unità 10, *Il monopolio*).",
+   "puntiChiave": [
+    "Profitto π = RT − CT: positivo, nullo o negativo (perdita).",
+    "Il profitto è massimo dove è massima la distanza tra ricavo totale e costo totale.",
+    "Condizione di massimo: RMrg = CMrg, nel tratto in cui il costo marginale è crescente.",
+    "Se RMrg > CMrg conviene produrre di più; se RMrg < CMrg conviene produrre meno.",
+    "Price taker: RMrg = P, quindi la regola diventa P = CMrg.",
+    "Monopolista: RMrg < P, quindi vende a un prezzo superiore al costo marginale.",
+    "Il massimo ricavo totale può non coincidere con il massimo profitto."
+   ],
+   "memoria": [
+    {
+     "voce": "Profitto",
+     "dettaglio": "π = RT − CT"
+    },
+    {
+     "voce": "Condizione di massimo",
+     "dettaglio": "RMrg = CMrg, con CMrg crescente"
+    },
+    {
+     "voce": "RMrg > CMrg",
+     "dettaglio": "produrre di più"
+    },
+    {
+     "voce": "RMrg < CMrg",
+     "dettaglio": "produrre di meno"
+    },
+    {
+     "voce": "Price taker",
+     "dettaglio": "P = CMrg"
+    },
+    {
+     "voce": "Esempio monopolista",
+     "dettaglio": "P = 10 − q, CMrg = 2: q = 4, P = 6, π = 13"
+    }
+   ],
+   "concetti": [
+    "profitto",
+    "massimizzazione-del-profitto",
+    "ricavo-marginale",
+    "costo-marginale",
+    "costo-totale",
+    "extraprofitto",
+    "impresa-price-taker",
+    "impresa-price-maker"
+   ]
+  }
+ ],
+ "concetti": [
+  {
+   "id": "ricavo-totale",
+   "nome": "Ricavo totale",
+   "tipo": "concetto",
+   "alias": [
+    "RT",
+    "ricavo"
+   ],
+   "breve": "Incasso complessivo dell'impresa: quantità venduta per prezzo unitario, RT = q × P.",
+   "definizione": "Il **ricavo totale** (RT) è l'incasso complessivo che un'impresa ottiene vendendo il proprio prodotto sul mercato: si calcola moltiplicando la quantità venduta (q) per il prezzo unitario (P), cioè RT = q × P. È la grandezza da cui si parte per misurare il profitto, che è la differenza tra ricavo totale e costo totale. La sua forma dipende dal mercato: per un'impresa price taker è una retta crescente, con pendenza uguale al prezzo; per un'impresa price maker è una curva a cupola, perché per vendere di più occorre abbassare il prezzo. Va distinto dal ricavo medio e dal ricavo marginale, che ne derivano.",
+   "pagine": [
+    39,
+    40
+   ]
+  },
+  {
+   "id": "ricavo-medio",
+   "nome": "Ricavo medio",
+   "tipo": "concetto",
+   "alias": [
+    "RMe"
+   ],
+   "breve": "Incasso per unità venduta: ricavo totale diviso quantità; coincide con il prezzo se tutte le unità si vendono allo stesso prezzo.",
+   "definizione": "Il **ricavo medio** (RMe) è l'incasso che l'impresa ottiene in media per ogni unità venduta ed è dato dal rapporto tra il ricavo totale e la quantità venduta: RMe = RT ÷ q. Se ogni unità è venduta allo stesso prezzo, il ricavo medio è uguale al prezzo, perché RT ÷ q = (q × P) ÷ q = P: perciò la curva del ricavo medio coincide con la curva di domanda che l'impresa fronteggia. Per l'impresa price taker è una retta orizzontale; per il monopolista scende con la domanda. Non va confuso con il ricavo marginale, che misura l'incasso dell'ultima unità.",
+   "pagine": [
+    39,
+    40
+   ]
+  },
+  {
+   "id": "ricavo-marginale",
+   "nome": "Ricavo marginale",
+   "tipo": "concetto",
+   "alias": [
+    "RMrg"
+   ],
+   "breve": "Incasso aggiuntivo dalla vendita di una unità in più: variazione del ricavo totale diviso variazione di quantità.",
+   "definizione": "Il **ricavo marginale** (RMrg) è l'incasso aggiuntivo che l'impresa ottiene vendendo una unità in più di prodotto, cioè il rapporto tra la variazione del ricavo totale e quella della quantità: RMrg = ΔRT ÷ Δq. Corrisponde alla pendenza della curva del ricavo totale. Per l'impresa price taker è costante e uguale al prezzo; per quella price maker è inferiore al prezzo, scende più rapidamente della domanda e diventa negativo oltre il massimo del ricavo totale. Insieme al costo marginale determina la quantità che rende massimo il profitto: l'impresa produce finché RMrg ≥ CMrg.",
+   "pagine": [
+    39,
+    42
+   ]
+  },
+  {
+   "id": "impresa-price-taker",
+   "nome": "Impresa price taker",
+   "tipo": "concetto",
+   "alias": [
+    "price taker"
+   ],
+   "breve": "Impresa che opera in concorrenza perfetta e subisce il prezzo di mercato senza poterlo influenzare.",
+   "definizione": "L'**impresa price taker** (letteralmente «che prende il prezzo») è l'impresa che opera in concorrenza perfetta: è troppo piccola per influire sul prezzo, che le è dato dal mercato, e a quel prezzo può vendere tutto ciò che produce. La domanda che essa vede è una retta orizzontale; il ricavo totale è una retta con pendenza pari al prezzo; ricavo medio e ricavo marginale sono costanti e uguali al prezzo (RMe = RMrg = P). Di conseguenza il suo profitto è massimo dove il costo marginale eguaglia il prezzo. Si contrappone all'impresa price maker, che ha potere sul prezzo.",
+   "pagine": [
+    39,
+    40
+   ]
+  },
+  {
+   "id": "impresa-price-maker",
+   "nome": "Impresa price maker",
+   "tipo": "concetto",
+   "alias": [
+    "price maker"
+   ],
+   "breve": "Impresa, come il monopolista, che può influire sul prezzo scegliendo la quantità da vendere.",
+   "definizione": "L'**impresa price maker** (letteralmente «che fa il prezzo») è l'impresa dotata di potere sul prezzo, il cui caso estremo è il monopolista: essa fronteggia l'intera curva di domanda del mercato, inclinata verso il basso, e per vendere di più deve ridurre il prezzo. Il suo ricavo totale ha forma di cupola; il suo ricavo marginale è inferiore al prezzo e può diventare negativo; il ricavo medio coincide con il prezzo. Per questo, quando massimizza il profitto ponendo RMrg = CMrg, venderà a un prezzo superiore al costo marginale. Si contrappone all'impresa price taker, che subisce il prezzo.",
+   "pagine": [
+    39,
+    40
+   ]
+  },
+  {
+   "id": "profitto",
+   "nome": "Profitto",
+   "tipo": "concetto",
+   "alias": [
+    "π",
+    "utile"
+   ],
+   "breve": "Differenza tra ricavo totale e costo totale: π = RT − CT; può essere positivo, nullo o negativo.",
+   "definizione": "Il **profitto** (π) è la differenza tra il ricavo totale e il costo totale dell'impresa: π = RT − CT. È positivo quando l'impresa incassa più di quanto spende, nullo quando i due importi coincidono, negativo quando produce in perdita. Sul grafico dei totali si legge come distanza verticale tra la curva del ricavo e quella del costo; è massimo alla quantità in cui tale distanza è massima, cioè dove il ricavo marginale eguaglia il costo marginale. Se il costo totale include il costo opportunità dei fattori impiegati, un profitto positivo si chiama extraprofitto.",
+   "pagine": [
+    41,
+    42
+   ]
+  },
+  {
+   "id": "massimizzazione-del-profitto",
+   "nome": "Massimizzazione del profitto",
+   "tipo": "concetto",
+   "alias": [
+    "massimo profitto",
+    "massimizzare il profitto"
+   ],
+   "breve": "Scelta della quantità che rende massimo il profitto: si produce fino a RMrg = CMrg, nel tratto a costo marginale crescente.",
+   "definizione": "La **massimizzazione del profitto** è l'obiettivo che la teoria attribuisce all'impresa: scegliere la quantità da produrre che rende più grande la differenza tra ricavo totale e costo totale. Si ottiene quando il ricavo marginale eguaglia il costo marginale (RMrg = CMrg), nel punto in cui il costo marginale è crescente: se RMrg supera CMrg conviene produrre di più, se è inferiore conviene produrre meno. Per l'impresa price taker, dove RMrg = P, la regola diventa P = CMrg; per il monopolista il prezzo di vendita risulta superiore al costo marginale.",
+   "pagine": [
+    41,
+    42
+   ]
+  }
+ ],
+ "relazioni": [
+  {
+   "da": "ricavo-totale",
+   "a": "ricavo-medio",
+   "tipo": "causa",
+   "etichetta": "diviso per q, dà il"
+  },
+  {
+   "da": "ricavo-marginale",
+   "a": "costo-marginale",
+   "tipo": "collegato",
+   "etichetta": "si confronta con il"
+  },
+  {
+   "da": "ricavo-medio",
+   "a": "ricavo-marginale",
+   "tipo": "contrasta",
+   "etichetta": "si distingue dal"
+  },
+  {
+   "da": "impresa-price-taker",
+   "a": "impresa-price-maker",
+   "tipo": "contrasta",
+   "etichetta": "si distingue dall'"
+  },
+  {
+   "da": "impresa-price-taker",
+   "a": "ricavo-totale",
+   "tipo": "causa",
+   "etichetta": "rende rettilineo il"
+  },
+  {
+   "da": "impresa-price-taker",
+   "a": "ricavo-medio",
+   "tipo": "causa",
+   "etichetta": "rende uguale al prezzo il"
+  },
+  {
+   "da": "impresa-price-maker",
+   "a": "ricavo-marginale",
+   "tipo": "causa",
+   "etichetta": "rende inferiore al prezzo il"
+  },
+  {
+   "da": "ricavo-totale",
+   "a": "profitto",
+   "tipo": "causa",
+   "etichetta": "meno il costo totale, dà il"
+  },
+  {
+   "da": "costo-totale",
+   "a": "profitto",
+   "tipo": "causa",
+   "etichetta": "sottratto al ricavo, riduce il"
+  },
+  {
+   "da": "massimizzazione-del-profitto",
+   "a": "ricavo-marginale",
+   "tipo": "causa",
+   "etichetta": "pone uguale al costo marginale il"
+  },
+  {
+   "da": "massimizzazione-del-profitto",
+   "a": "costo-marginale",
+   "tipo": "causa",
+   "etichetta": "richiede che sia crescente il"
+  },
+  {
+   "da": "massimizzazione-del-profitto",
+   "a": "profitto",
+   "tipo": "causa",
+   "etichetta": "rende massimo il"
+  },
+  {
+   "da": "impresa-price-taker",
+   "a": "massimizzazione-del-profitto",
+   "tipo": "collegato",
+   "etichetta": "massimizza dove P = CMrg"
+  },
+  {
+   "da": "elasticita-della-domanda-al-prezzo",
+   "a": "ricavo-marginale",
+   "tipo": "causa",
+   "etichetta": "determina il segno del"
+  },
+  {
+   "da": "impresa-price-maker",
+   "a": "curva-di-domanda",
+   "tipo": "collegato",
+   "etichetta": "affronta l'intera"
+  }
+ ],
+ "eventi": [],
+ "mappa": {
+  "testo": "Ricavi e massimizzazione del profitto",
+  "figli": [
+   {
+    "testo": "I tre ricavi",
+    "nota": "dall'incasso totale all'incasso dell'ultima unità",
+    "figli": [
+     {
+      "testo": "Ricavo totale",
+      "nota": "RT = q × P",
+      "concetto": "ricavo-totale",
+      "figli": [
+       {
+        "testo": "Prodotto di quantità e prezzo",
+        "nota": "dipende dal mercato"
+       }
+      ]
+     },
+     {
+      "testo": "Ricavo medio",
+      "nota": "RMe = RT ÷ q; uguale al prezzo",
+      "concetto": "ricavo-medio",
+      "figli": [
+       {
+        "testo": "Coincide con la domanda",
+        "nota": "vista dall'impresa"
+       },
+       {
+        "testo": "Relazione tra medie e marginali",
+        "nota": "se il marginale è sotto, la media scende",
+        "concetto": "relazione-tra-medie-e-marginali"
+       }
+      ]
+     },
+     {
+      "testo": "Ricavo marginale",
+      "nota": "RMrg = ΔRT ÷ Δq",
+      "concetto": "ricavo-marginale",
+      "figli": [
+       {
+        "testo": "Pendenza del ricavo totale",
+        "nota": "dice se vendere di più conviene"
+       },
+       {
+        "testo": "Elasticità della domanda",
+        "nota": "ne decide il segno",
+        "concetto": "elasticita-della-domanda-al-prezzo",
+        "figli": [
+         {
+          "testo": "Domanda elastica",
+          "nota": "RMrg positivo"
+         },
+         {
+          "testo": "Elasticità unitaria",
+          "nota": "RMrg nullo, RT massimo"
+         },
+         {
+          "testo": "Domanda rigida",
+          "nota": "RMrg negativo"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il potere sul prezzo",
+    "nota": "cambia la forma dei ricavi",
+    "figli": [
+     {
+      "testo": "Impresa price taker",
+      "nota": "subisce il prezzo di mercato",
+      "concetto": "impresa-price-taker",
+      "figli": [
+       {
+        "testo": "Concorrenza perfetta",
+        "nota": "mercato in cui opera",
+        "concetto": "concorrenza-perfetta"
+       },
+       {
+        "testo": "Prezzo di equilibrio",
+        "nota": "fissato da domanda e offerta dell'intero mercato",
+        "concetto": "prezzo-di-equilibrio"
+       },
+       {
+        "testo": "Forme di mercato",
+        "nota": "i due casi estremi",
+        "concetto": "forme-di-mercato"
+       },
+       {
+        "testo": "Domanda perfettamente elastica",
+        "nota": "retta orizzontale: ogni quantità allo stesso prezzo",
+        "concetto": "domanda-perfettamente-elastica"
+       },
+       {
+        "testo": "Ricavo totale rettilineo",
+        "nota": "pendenza uguale al prezzo"
+       },
+       {
+        "testo": "RMe = RMrg = P",
+        "nota": "tutte e tre le grandezze coincidono"
+       }
+      ]
+     },
+     {
+      "testo": "Impresa price maker",
+      "nota": "influenza il prezzo con la quantità",
+      "concetto": "impresa-price-maker",
+      "figli": [
+       {
+        "testo": "Monopolio",
+        "nota": "mercato in cui opera",
+        "concetto": "monopolio"
+       },
+       {
+        "testo": "Domanda decrescente",
+        "nota": "per vendere di più si ribassa",
+        "figli": [
+         {
+          "testo": "Legge della domanda",
+          "nota": "prezzo e quantità si muovono in senso opposto",
+          "concetto": "legge-della-domanda"
+         }
+        ]
+       },
+       {
+        "testo": "Ricavo totale a cupola",
+        "nota": "massimo dove RMrg = 0"
+       },
+       {
+        "testo": "RMrg sotto il prezzo",
+        "nota": "pendenza doppia con domanda lineare"
+       },
+       {
+        "testo": "Curva di domanda",
+        "nota": "coincide con il ricavo medio",
+        "concetto": "curva-di-domanda"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il profitto",
+    "nota": "ricavo meno costo",
+    "figli": [
+     {
+      "testo": "Profitto",
+      "nota": "π = RT − CT",
+      "concetto": "profitto",
+      "figli": [
+       {
+        "testo": "Costo totale",
+        "nota": "da sottrarre al ricavo",
+        "concetto": "costo-totale",
+        "figli": [
+         {
+          "testo": "Costi fissi",
+          "nota": "non variano con la quantità prodotta",
+          "concetto": "costi-fissi"
+         },
+         {
+          "testo": "Costi variabili",
+          "nota": "crescono con la quantità prodotta",
+          "concetto": "costi-variabili"
+         },
+         {
+          "testo": "Costo medio",
+          "nota": "CMe = CT ÷ q",
+          "concetto": "costo-medio"
+         }
+        ]
+       },
+       {
+        "testo": "Extraprofitto",
+        "nota": "profitto oltre il costo opportunità",
+        "concetto": "extraprofitto",
+        "figli": [
+         {
+          "testo": "Costo opportunità",
+          "nota": "rendimento del miglior impiego alternativo, incluso nei costi",
+          "concetto": "costo-opportunita"
+         }
+        ]
+       },
+       {
+        "testo": "Profitto normale",
+        "nota": "remunera i fattori al costo opportunità: extraprofitto nullo",
+        "concetto": "profitto-normale"
+       },
+       {
+        "testo": "Area dei profitti",
+        "nota": "dove il ricavo supera il costo"
+       },
+       {
+        "testo": "Area delle perdite",
+        "nota": "dove il costo supera il ricavo"
+       }
+      ]
+     },
+     {
+      "testo": "Massimizzazione del profitto",
+      "nota": "scelta della quantità ottima",
+      "concetto": "massimizzazione-del-profitto",
+      "figli": [
+       {
+        "testo": "Distanza massima tra RT e CT",
+        "nota": "lettura sul grafico dei totali"
+       },
+       {
+        "testo": "Costo marginale",
+        "nota": "deve essere crescente",
+        "concetto": "costo-marginale"
+       },
+       {
+        "testo": "Regola RMrg = CMrg",
+        "nota": "lettura sul grafico marginale",
+        "figli": [
+         {
+          "testo": "RMrg maggiore di CMrg",
+          "nota": "conviene produrre di più"
+         },
+         {
+          "testo": "RMrg uguale a CMrg",
+          "nota": "quantità ottima"
+         },
+         {
+          "testo": "RMrg minore di CMrg",
+          "nota": "conviene produrre di meno"
+         }
+        ]
+       },
+       {
+        "testo": "Equilibrio concorrenziale di breve periodo",
+        "nota": "price taker: P = CMrg perché RMrg = P",
+        "concetto": "equilibrio-di-breve-periodo-concorrenziale"
+       },
+       {
+        "testo": "Equilibrio del monopolista",
+        "nota": "RMrg = CMrg, prezzo oltre il costo marginale",
+        "concetto": "equilibrio-del-monopolista",
+        "figli": [
+         {
+          "testo": "Mark-up",
+          "nota": "scarto tra prezzo e costo marginale",
+          "concetto": "mark-up"
+         }
+        ]
+       },
+       {
+        "testo": "Prezzo di chiusura",
+        "nota": "se anche al massimo π < 0: continuare o chiudere",
+        "concetto": "prezzo-di-chiusura"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "domande": [
+  {
+   "id": "u05-q001",
+   "lezione": "u05-l1",
+   "livello": "base",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "ricavo-totale",
+    "ricavo-medio",
+    "ricavo-marginale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Nella teoria dell'impresa, che differenza c'è tra ricavo totale, ricavo medio e ricavo marginale, e come si calcola ciascuno?",
+   "risposta": "Il ricavo totale è l'incasso complessivo e si calcola moltiplicando la quantità venduta per il prezzo, RT = q × P. Il ricavo medio è l'incasso per unità venduta, cioè il ricavo totale diviso la quantità, RMe = RT ÷ q. Il ricavo marginale è l'incasso aggiuntivo ottenuto vendendo una unità in più, cioè la variazione del ricavo totale diviso la variazione di quantità, RMrg = ΔRT ÷ Δq."
+  },
+  {
+   "id": "u05-q002",
+   "lezione": "u05-l1",
+   "livello": "base",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "impresa-price-taker",
+    "concorrenza-perfetta"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cosa significa che un'impresa che opera in concorrenza perfetta è price taker, e quale conseguenza ha sulla curva di domanda che essa vede?",
+   "risposta": "Significa che l'impresa non ha alcun potere sul prezzo, che le è dato dal mercato, e lo subisce. Poiché a quel prezzo vende tutto ciò che produce, la curva di domanda che il singolo produttore vede è una retta orizzontale all'altezza del prezzo di mercato: qualunque quantità decida di vendere, il prezzo resta lo stesso."
+  },
+  {
+   "id": "u05-q003",
+   "lezione": "u05-l1",
+   "livello": "medio",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "impresa-price-taker",
+    "ricavo-totale",
+    "ricavo-medio",
+    "ricavo-marginale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Perché per un'impresa price taker il ricavo medio e il ricavo marginale sono uguali al prezzo e il ricavo totale è una retta?",
+   "risposta": "Il prezzo non dipende dalla quantità, quindi ogni unità in più porta sempre lo stesso incasso. Il ricavo totale RT = q × P cresce in modo proporzionale ed è una retta con pendenza pari al prezzo. Dividendo per q si ottiene un ricavo medio uguale a P; e poiché la pendenza di una retta è costante, anche il ricavo marginale è costante e uguale a P. Vale quindi RMe = RMrg = P."
+  },
+  {
+   "id": "u05-q004",
+   "lezione": "u05-l1",
+   "livello": "medio",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "impresa-price-maker",
+    "monopolio",
+    "ricavo-marginale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Perché per un monopolista il ricavo marginale è sempre inferiore al prezzo di vendita, mentre per un'impresa price taker è uguale al prezzo?",
+   "risposta": "Il monopolista affronta una domanda decrescente: per vendere un'unità in più deve abbassare il prezzo, e il ribasso si applica anche a tutte le unità che avrebbe venduto a prezzo più alto. L'unità aggiuntiva porta quindi il suo prezzo, ma fa perdere qualcosa sulle altre, e il ricavo marginale risulta inferiore al prezzo. Il price taker non ribassa mai, perché il prezzo gli è dato."
+  },
+  {
+   "id": "u05-q005",
+   "lezione": "u05-l1",
+   "livello": "medio",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "ricavo-totale",
+    "ricavo-medio",
+    "ricavo-marginale",
+    "impresa-price-taker"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Un'impresa vende in concorrenza perfetta a un prezzo di mercato di 8 euro. Quanto valgono ricavo totale, ricavo medio e ricavo marginale se vende 25 unità? Mostri il procedimento.",
+   "risposta": "Il ricavo totale è quantità per prezzo: 25 × 8 = 200 euro. Il ricavo medio è il ricavo totale diviso la quantità: 200 ÷ 25 = 8 euro, uguale al prezzo. Il ricavo marginale è la variazione del ricavo per una unità in più: vendendone 26 si incassano 208 euro, quindi 208 − 200 = 8 euro. Per un price taker ricavo medio e marginale coincidono con il prezzo."
+  },
+  {
+   "id": "u05-q006",
+   "lezione": "u05-l1",
+   "livello": "avanzato",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "ricavo-totale",
+    "ricavo-medio",
+    "ricavo-marginale",
+    "impresa-price-maker"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Un monopolista affronta la domanda lineare P = 10 − q. Quanto valgono ricavo totale e ricavo marginale se passa da 4 a 5 unità vendute? Mostri il procedimento.",
+   "risposta": "Con q = 4 il prezzo è 6 e il ricavo totale è 4 × 6 = 24 euro; con q = 5 il prezzo è 5 e il ricavo totale è 5 × 5 = 25 euro. Il ricavo marginale è la variazione del ricavo diviso la variazione di quantità: (25 − 24) ÷ 1 = 1 euro. È molto inferiore al prezzo di 5 euro, perché per vendere la quinta unità il monopolista ha abbassato il prezzo di tutte le altre."
+  },
+  {
+   "id": "u05-q007",
+   "lezione": "u05-l1",
+   "livello": "medio",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "impresa-price-maker",
+    "ricavo-marginale"
+   ],
+   "tipo": "multipla",
+   "domanda": "Un monopolista affronta una domanda lineare decrescente. Che cosa si può dire, rispetto al prezzo, del suo ricavo marginale al crescere della quantità venduta?",
+   "opzioni": [
+    "È sempre superiore al prezzo perché cresce con le vendite",
+    "È costante e coincide con il ricavo medio come per il price taker",
+    "È sempre inferiore al prezzo e scende con pendenza doppia",
+    "È uguale al prezzo come per un'impresa price taker"
+   ],
+   "corretta": 2,
+   "spiegazione": "Con domanda lineare P = a − m × q il ricavo marginale vale a − 2m × q: sta sotto il prezzo e scende con pendenza doppia, fino a diventare negativo. L'uguaglianza con il prezzo vale invece per l'impresa price taker. Dire che sia superiore al prezzo o costante è errato, perché il ribasso necessario per vendere di più riduce anche l'incasso delle unità già vendute."
+  },
+  {
+   "id": "u05-q008",
+   "lezione": "u05-l1",
+   "livello": "base",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "ricavo-totale",
+    "impresa-price-taker"
+   ],
+   "tipo": "multipla",
+   "domanda": "Come si presenta il grafico del ricavo totale di un'impresa che opera in concorrenza perfetta e subisce il prezzo di mercato, all'aumentare della quantità venduta?",
+   "opzioni": [
+    "Una retta crescente con pendenza pari al prezzo",
+    "Una retta orizzontale all'altezza del prezzo",
+    "Una curva sempre decrescente verso l'asse delle quantità",
+    "Una cupola con un massimo e poi decrescente"
+   ],
+   "corretta": 0,
+   "spiegazione": "Poiché il prezzo non cambia con la quantità, ogni unità in più aggiunge lo stesso importo, e il ricavo totale RT = q × P è una retta crescente uscente dall'origine, con pendenza uguale al prezzo. La cupola è propria del monopolista; la retta orizzontale è la domanda che il price taker vede, non il suo ricavo totale; una curva sempre decrescente non ha senso economico."
+  },
+  {
+   "id": "u05-q009",
+   "lezione": "u05-l1",
+   "livello": "avanzato",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "ricavo-marginale",
+    "elasticita-della-domanda-al-prezzo",
+    "ricavo-totale"
+   ],
+   "tipo": "multipla",
+   "domanda": "Quando la domanda che un'impresa affronta è rigida, cioè la quantità reagisce poco al prezzo, che cosa accade se l'impresa ribassa il prezzo per vendere di più?",
+   "opzioni": [
+    "Il ricavo totale resta uguale perché il prezzo è ininfluente",
+    "Il ricavo totale raddoppia perché la domanda resta del tutto stabile",
+    "Il ricavo totale aumenta perché la quantità venduta cresce molto di più",
+    "Il ricavo totale diminuisce perché il ricavo marginale è negativo"
+   ],
+   "corretta": 3,
+   "spiegazione": "Se la domanda è rigida (elasticità inferiore a uno in valore assoluto) il ribasso del prezzo fa crescere la quantità in proporzione minore: il guadagno sulle unità in più non compensa la perdita sulle altre, e il ricavo marginale è negativo. Nei casi elastici accade l'opposto. Il ricavo totale non resta mai invariato se non nel punto di elasticità unitaria."
+  },
+  {
+   "id": "u05-q010",
+   "lezione": "u05-l1",
+   "livello": "base",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "impresa-price-taker",
+    "ricavo-medio"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Per un'impresa che opera in concorrenza perfetta, il ricavo medio è uguale al prezzo di mercato qualunque sia la quantità venduta.",
+   "vero": true,
+   "spiegazione": "Il ricavo medio è il ricavo totale diviso la quantità. Se il prezzo non cambia con la quantità, il ricavo totale è q × P e il rapporto con q dà esattamente P. Per questo la curva del ricavo medio è una retta orizzontale, uguale alla domanda che il singolo produttore vede, e coincide anche con il ricavo marginale."
+  },
+  {
+   "id": "u05-q011",
+   "lezione": "u05-l1",
+   "livello": "medio",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "impresa-price-maker",
+    "ricavo-totale"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Il ricavo totale di un monopolista con domanda lineare è una retta crescente, perché ogni unità in più venduta aggiunge lo stesso incasso.",
+   "vero": false,
+   "spiegazione": "Il ricavo totale del monopolista ha forma di cupola, non di retta: il prezzo diminuisce al crescere della quantità, e quindi ogni unità in più aggiunge un incasso sempre minore, fino a diventare negativo. La retta crescente è il ricavo totale dell'impresa price taker, che vende tutto al prezzo di mercato."
+  },
+  {
+   "id": "u05-q012",
+   "lezione": "u05-l1",
+   "livello": "medio",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "ricavo-marginale",
+    "impresa-price-maker"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Nel punto in cui il ricavo totale di un monopolista è massimo, il ricavo marginale è uguale a zero e, oltre quel punto, diventa negativo.",
+   "vero": true,
+   "spiegazione": "Il ricavo marginale è la pendenza del ricavo totale. Alla sommità della cupola la pendenza è nulla, quindi RMrg = 0; oltre quel punto il ricavo totale scende e la pendenza, cioè il ricavo marginale, è negativa: vendere ancora riduce l'incasso complessivo. Per questo il monopolista non produce mai in quel tratto."
+  },
+  {
+   "id": "u05-q013",
+   "lezione": "u05-l1",
+   "livello": "avanzato",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "impresa-price-taker",
+    "curva-di-domanda"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "La curva di domanda che il singolo produttore in concorrenza perfetta vede davanti a sé è inclinata verso il basso, come quella del mercato intero.",
+   "vero": false,
+   "spiegazione": "Il singolo produttore è troppo piccolo per influire sul prezzo, che è fissato dall'incontro di domanda e offerta dell'intero mercato; a quel prezzo vende ciò che vuole. La domanda che egli vede è dunque una retta orizzontale. È la curva di domanda del mercato intero, non quella del singolo produttore, a essere inclinata verso il basso."
+  },
+  {
+   "id": "u05-q014",
+   "lezione": "u05-l1",
+   "livello": "medio",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "ricavo-medio",
+    "ricavo-totale"
+   ],
+   "tipo": "completa",
+   "testo": "Il ricavo {{medio}} si ottiene dividendo il ricavo totale per la quantità venduta, e coincide con il prezzo quando tutte le unità vengono vendute allo stesso prezzo unitario.",
+   "spiegazione": "Il ricavo medio è RT ÷ q e, quando il prezzo è uniforme, è uguale a P. Va distinto dal ricavo marginale, che misura l'incasso della sola unità aggiuntiva, e dal ricavo totale, che è l'incasso complessivo."
+  },
+  {
+   "id": "u05-q015",
+   "lezione": "u05-l1",
+   "livello": "medio",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "impresa-price-taker",
+    "impresa-price-maker",
+    "ricavo-totale",
+    "ricavo-medio",
+    "ricavo-marginale"
+   ],
+   "tipo": "aperta",
+   "domanda": "Confronti le curve di ricavo totale, medio e marginale dell'impresa price taker e di quella price maker, spiegando che cosa causa la differenza.",
+   "traccia": "Il punto di partenza è il potere sul prezzo. L'**impresa price taker** opera in concorrenza perfetta: il prezzo le è dato e vende a quel prezzo tutto ciò che produce. Il ricavo totale RT = q × P è quindi una retta con pendenza pari al prezzo; la domanda che vede è una retta orizzontale; ricavo medio e marginale sono costanti e uguali al prezzo, RMe = RMrg = P.\n\nL'**impresa price maker**, il monopolista, fronteggia l'intera domanda di mercato, inclinata verso il basso: per vendere di più abbassa il prezzo. Con una domanda lineare P = a − m × q, il ricavo totale è a × q − m × q², una cupola; il ricavo medio coincide con la domanda; il ricavo marginale a − 2m × q è inferiore al prezzo e ha pendenza doppia.\n\nIl ricavo marginale si annulla nel massimo del ricavo totale e poi diventa negativo. La differenza nasce dal fatto che il ribasso necessario per vendere di più riduce l'incasso anche sulle unità già vendute: il price taker non ribassa, il monopolista sì.",
+   "punti": [
+    {
+     "testo": "L'impresa price taker ha ricavo totale rettilineo e domanda orizzontale",
+     "chiavi": [
+      "retta",
+      "orizzontal"
+     ]
+    },
+    {
+     "testo": "Per il price taker ricavo medio e marginale sono costanti e uguali al prezzo",
+     "chiavi": [
+      "prezzo",
+      "uguali"
+     ]
+    },
+    {
+     "testo": "Il monopolista vede l'intera domanda decrescente e ribassa il prezzo per vendere di più",
+     "chiavi": [
+      "decresc",
+      "ribass"
+     ]
+    },
+    {
+     "testo": "Con domanda lineare il ricavo marginale è sotto il prezzo con pendenza doppia",
+     "chiavi": [
+      "doppia",
+      "inferiore"
+     ]
+    },
+    {
+     "testo": "Il ricavo totale del monopolista è una cupola e il ricavo marginale diventa negativo oltre il massimo",
+     "chiavi": [
+      "cupola",
+      "negativ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u05-q016",
+   "lezione": "u05-l1",
+   "livello": "base",
+   "pagine": [
+    39,
+    40
+   ],
+   "concetti": [
+    "ricavo-totale",
+    "ricavo-medio",
+    "ricavo-marginale",
+    "impresa-price-taker"
+   ],
+   "tipo": "abbina",
+   "consegna": "Nella teoria dell'impresa, abbina ciascuna grandezza alla sua formula oppure alla sua caratteristica per un'impresa che vende in concorrenza perfetta.",
+   "coppie": [
+    [
+     "Ricavo totale",
+     "q × P"
+    ],
+    [
+     "Ricavo medio",
+     "RT ÷ q, uguale al prezzo"
+    ],
+    [
+     "Ricavo marginale",
+     "ΔRT ÷ Δq, uguale al prezzo"
+    ],
+    [
+     "Curva di domanda del singolo produttore",
+     "retta orizzontale"
+    ]
+   ]
+  },
+  {
+   "id": "u05-q017",
+   "lezione": "u05-l2",
+   "livello": "base",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "profitto"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Come si definisce il profitto di un'impresa e in quali tre situazioni può trovarsi in base al segno della differenza tra ricavo totale e costo totale?",
+   "risposta": "Il profitto è la differenza tra ricavo totale e costo totale, π = RT − CT. Se è positivo l'impresa incassa più di quanto spende e ha un guadagno; se è nullo ricavi e costi si equivalgono e l'impresa copre esattamente le spese; se è negativo l'impresa lavora in perdita, perché i costi superano i ricavi."
+  },
+  {
+   "id": "u05-q018",
+   "lezione": "u05-l2",
+   "livello": "base",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "massimizzazione-del-profitto",
+    "ricavo-marginale",
+    "costo-marginale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Qual è la condizione che identifica la quantità che rende massimo il profitto di un'impresa, e come si esprime con le grandezze marginali?",
+   "risposta": "Il profitto è massimo quando il ricavo marginale è uguale al costo marginale, RMrg = CMrg, cioè nel punto in cui le due curve marginali si incrociano, con il costo marginale crescente. Fino a quel punto ogni unità in più fa guadagnare più di quanto costa; oltre, ogni unità in più costa più di quanto incassa, e il profitto si riduce."
+  },
+  {
+   "id": "u05-q019",
+   "lezione": "u05-l2",
+   "livello": "medio",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "massimizzazione-del-profitto",
+    "ricavo-marginale",
+    "costo-marginale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Che cosa deve fare un imprenditore se, alla quantità prodotta, il ricavo marginale è maggiore del costo marginale, e perché?",
+   "risposta": "Deve aumentare la produzione, perché l'ultima unità prodotta incassa più di quanto costa: produrne ancora fa crescere il profitto. Continua ad aumentare finché il costo marginale, che cresce, non raggiunge il ricavo marginale. Solo allora, con RMrg = CMrg, non c'è più convenienza a spostarsi e il profitto è massimo."
+  },
+  {
+   "id": "u05-q020",
+   "lezione": "u05-l2",
+   "livello": "medio",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "massimizzazione-del-profitto",
+    "profitto"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Perché sul grafico dei totali il profitto massimo corrisponde alla massima distanza verticale tra la curva del ricavo totale e quella del costo totale?",
+   "risposta": "Il profitto è proprio la differenza RT − CT, cioè la distanza verticale tra le due curve quando il ricavo sta sopra il costo. La quantità che la rende massima è quella in cui le due curve hanno la stessa pendenza. Spostandosi oltre, la distanza si riduce fino ad annullarsi e a diventare negativa, ed entra l'area delle perdite."
+  },
+  {
+   "id": "u05-q021",
+   "lezione": "u05-l2",
+   "livello": "medio",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "impresa-price-taker",
+    "massimizzazione-del-profitto",
+    "costo-marginale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Un'impresa vende in concorrenza perfetta a 6 euro e ha un costo totale CT = q² + 4. Che quantità massimizza il profitto e quanto vale? Mostri i passaggi.",
+   "risposta": "Per un price taker RMrg = P = 6. Il costo marginale di CT = q² + 4 è CMrg = 2q. Ponendo RMrg = CMrg: 6 = 2q, quindi q = 3. Il ricavo è 3 × 6 = 18 euro, il costo è 9 + 4 = 13 euro, il profitto è 18 − 13 = 5 euro. Con 2 o 4 unità il profitto sarebbe 4 euro, quindi 3 è davvero il massimo."
+  },
+  {
+   "id": "u05-q022",
+   "lezione": "u05-l2",
+   "livello": "avanzato",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "impresa-price-maker",
+    "massimizzazione-del-profitto",
+    "ricavo-marginale"
+   ],
+   "tipo": "flashcard",
+   "domanda": "Un monopolista affronta la domanda P = 10 − q e ha costo marginale costante di 2 euro. Quale prezzo e quale quantità sceglie? Mostri i passaggi.",
+   "risposta": "Con domanda P = 10 − q il ricavo marginale è RMrg = 10 − 2q. Si pone RMrg = CMrg: 10 − 2q = 2, da cui q = 4. Il prezzo si legge sulla domanda: P = 10 − 4 = 6 euro. Il monopolista vende quindi 4 unità a 6 euro, un prezzo superiore al costo marginale di 2 euro: è questo il segno del suo potere di mercato."
+  },
+  {
+   "id": "u05-q023",
+   "lezione": "u05-l2",
+   "livello": "medio",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "massimizzazione-del-profitto",
+    "ricavo-marginale",
+    "costo-marginale"
+   ],
+   "tipo": "multipla",
+   "domanda": "Se un'impresa produce una quantità in cui il ricavo marginale è inferiore al costo marginale, quale scelta conviene per aumentare il profitto?",
+   "opzioni": [
+    "Mantenere la produzione, perché i costi sono già coperti",
+    "Ridurre la produzione perché l'ultima unità costa troppo",
+    "Chiudere subito l'attività perché il profitto è negativo",
+    "Aumentare la produzione, perché l'ultima unità costa meno"
+   ],
+   "corretta": 1,
+   "spiegazione": "Quando RMrg < CMrg l'ultima unità produce un costo superiore all'incasso: tagliare la produzione evita quella perdita e fa salire il profitto. Aumentarla lo ridurrebbe ancora; mantenerla significa restare sopra la quantità ottima; chiudere non è giustificato dal solo confronto marginale, che dice soltanto di produrre meno fino a RMrg = CMrg."
+  },
+  {
+   "id": "u05-q024",
+   "lezione": "u05-l2",
+   "livello": "avanzato",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "massimizzazione-del-profitto",
+    "impresa-price-taker",
+    "costo-marginale"
+   ],
+   "tipo": "multipla",
+   "domanda": "Per un'impresa price taker, in che cosa si trasforma la regola RMrg = CMrg che dà la quantità di massimo profitto?",
+   "opzioni": [
+    "Nell'uguaglianza tra prezzo e ricavo totale",
+    "Nell'uguaglianza tra prezzo e costo totale",
+    "Nell'uguaglianza tra prezzo e costo marginale",
+    "Nell'uguaglianza tra ricavo totale e costo medio"
+   ],
+   "corretta": 2,
+   "spiegazione": "Poiché per il price taker il ricavo marginale coincide con il prezzo, la regola diventa P = CMrg: l'impresa produce fino a che il costo dell'ultima unità eguaglia il prezzo di mercato. Le altre uguaglianze mettono a confronto grandezze di tipo diverso (prezzo e costo totale) o prive di significato per la scelta della quantità."
+  },
+  {
+   "id": "u05-q025",
+   "lezione": "u05-l2",
+   "livello": "medio",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "profitto",
+    "ricavo-totale"
+   ],
+   "tipo": "multipla",
+   "domanda": "Che cosa indica una quantità di produzione in cui il costo totale supera il ricavo totale nel grafico dei totali di un'impresa?",
+   "opzioni": [
+    "Un'area di perdite per l'impresa",
+    "Un ricavo marginale uguale al costo",
+    "Un prezzo uguale al costo medio",
+    "Un profitto massimo per l'impresa"
+   ],
+   "corretta": 0,
+   "spiegazione": "Il profitto è RT − CT: se il costo totale è superiore al ricavo totale la differenza è negativa e l'impresa produce in perdita. Il profitto massimo si ha dove la distanza tra le curve, con il ricavo sopra il costo, è più grande; l'uguaglianza tra marginali e quella tra prezzo e costo medio sono altre condizioni, che non descrivono questa situazione."
+  },
+  {
+   "id": "u05-q026",
+   "lezione": "u05-l2",
+   "livello": "base",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "massimizzazione-del-profitto",
+    "ricavo-totale"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "La quantità che rende massimo il ricavo totale coincide con la quantità che rende massimo il profitto, perché il profitto cresce con i ricavi.",
+   "vero": false,
+   "spiegazione": "Il profitto è ricavo meno costo: a quantità elevate il costo è già salito molto, quindi il massimo del profitto cade a una quantità inferiore a quella del massimo ricavo. Il ricavo marginale è nullo nel massimo del ricavo, mentre nel massimo del profitto è uguale al costo marginale, che è positivo."
+  },
+  {
+   "id": "u05-q027",
+   "lezione": "u05-l2",
+   "livello": "medio",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "massimizzazione-del-profitto",
+    "ricavo-marginale",
+    "costo-marginale"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Se il ricavo marginale è maggiore del costo marginale, ogni unità aggiuntiva prodotta fa aumentare il profitto e quindi l'imprenditore ha convenienza ad aumentare il volume di produzione.",
+   "vero": true,
+   "spiegazione": "Il ricavo marginale è l'incasso dell'ultima unità, il costo marginale la sua spesa: se il primo supera il secondo, la differenza è un guadagno netto e il profitto sale. Proseguendo, il costo marginale cresce fino a raggiungere il ricavo marginale, e in quel punto il profitto è massimo."
+  },
+  {
+   "id": "u05-q028",
+   "lezione": "u05-l2",
+   "livello": "avanzato",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "impresa-price-maker",
+    "massimizzazione-del-profitto"
+   ],
+   "tipo": "verofalso",
+   "affermazione": "Un monopolista che massimizza il profitto vende al prezzo che risulta uguale al suo costo marginale, come fa l'impresa in concorrenza perfetta.",
+   "vero": false,
+   "spiegazione": "Per il monopolista la regola RMrg = CMrg dà la quantità, ma il prezzo si legge sulla curva di domanda, e poiché RMrg è inferiore al prezzo il prezzo risulta più alto del costo marginale. È l'impresa price taker che, avendo RMrg = P, vende al prezzo uguale al costo marginale."
+  },
+  {
+   "id": "u05-q029",
+   "lezione": "u05-l2",
+   "livello": "medio",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "massimizzazione-del-profitto",
+    "ricavo-marginale"
+   ],
+   "tipo": "completa",
+   "testo": "L'impresa raggiunge il massimo profitto alla quantità in cui il ricavo {{marginale}} è uguale al costo marginale, nel tratto in cui quest'ultimo è crescente.",
+   "spiegazione": "Il confronto marginale dice se l'ultima unità conviene: finché l'incasso aggiuntivo supera la spesa aggiuntiva si produce di più; dove si eguagliano, il profitto è massimo. Per il price taker il ricavo marginale coincide con il prezzo."
+  },
+  {
+   "id": "u05-q030",
+   "lezione": "u05-l2",
+   "livello": "medio",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "massimizzazione-del-profitto",
+    "profitto",
+    "ricavo-marginale",
+    "costo-marginale"
+   ],
+   "tipo": "aperta",
+   "domanda": "Spieghi come un'impresa sceglie la quantità che rende massimo il profitto e perché la condizione RMrg = CMrg è quella giusta.",
+   "traccia": "Il **profitto** è la differenza tra ricavo totale e costo totale. Sul grafico dei totali è massimo dove la distanza tra la curva del ricavo e quella del costo è la più grande; oltre quel punto la distanza si riduce, si annulla e diventa negativa, ed è l'area delle perdite.\n\nLo stesso punto si legge sul grafico delle grandezze marginali: il profitto è massimo dove **RMrg = CMrg**, nel tratto in cui il costo marginale cresce. La ragione sta nel confronto tra incasso e spesa dell'ultima unità. Se il ricavo marginale supera il costo marginale conviene produrre di più; se è inferiore conviene produrre meno; se sono uguali non c'è più convenienza a cambiare.\n\nPer l'impresa price taker RMrg = P e la regola è P = CMrg; per il monopolista RMrg è inferiore al prezzo, che risulta quindi più alto del costo marginale. Il massimo ricavo non coincide con il massimo profitto, perché a quantità elevate il costo è già salito.",
+   "punti": [
+    {
+     "testo": "Il profitto è la differenza tra ricavo totale e costo totale",
+     "chiavi": [
+      "differenza",
+      "ricavo"
+     ]
+    },
+    {
+     "testo": "Sul grafico dei totali il profitto è massimo alla distanza massima tra le curve",
+     "chiavi": [
+      "distanza",
+      "massim"
+     ]
+    },
+    {
+     "testo": "Il massimo si ha dove ricavo marginale è uguale al costo marginale",
+     "chiavi": [
+      "uguale",
+      "marginal"
+     ]
+    },
+    {
+     "testo": "Se RMrg supera CMrg conviene produrre di più, se è inferiore conviene produrre meno",
+     "chiavi": [
+      "più",
+      "meno"
+     ]
+    },
+    {
+     "testo": "Per il price taker la regola diventa prezzo uguale a costo marginale",
+     "chiavi": [
+      "prezzo",
+      "price taker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u05-q031",
+   "lezione": "u05-l2",
+   "livello": "medio",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "massimizzazione-del-profitto",
+    "ricavo-marginale",
+    "costo-marginale",
+    "profitto"
+   ],
+   "tipo": "ordina",
+   "consegna": "Metti in ordine i passaggi con cui un monopolista ricava la quantità e il profitto massimo partendo dalla domanda e dal costo totale.",
+   "elementi": [
+    "Si scrive la curva di domanda e se ne ricava il ricavo totale",
+    "Dal ricavo totale si ricava il ricavo marginale",
+    "Si eguaglia il ricavo marginale al costo marginale e si trova la quantità",
+    "Si legge il prezzo sulla curva di domanda a quella quantità",
+    "Si calcola il profitto come ricavo totale meno costo totale"
+   ],
+   "spiegazione": "Dalla domanda si ottiene il ricavo totale (prezzo per quantità) e da questo il ricavo marginale; eguagliandolo al costo marginale si trova la quantità, il prezzo si legge poi sulla domanda (non sul ricavo marginale) e solo alla fine si calcola il profitto."
+  },
+  {
+   "id": "u05-q032",
+   "lezione": "u05-l2",
+   "livello": "medio",
+   "pagine": [
+    41,
+    42
+   ],
+   "concetti": [
+    "impresa-price-taker",
+    "impresa-price-maker",
+    "massimizzazione-del-profitto",
+    "ricavo-marginale"
+   ],
+   "tipo": "abbina",
+   "consegna": "Abbina ciascun tipo di impresa alla regola di massimizzazione del profitto e al rapporto tra ricavo marginale e prezzo che ne caratterizza la scelta.",
+   "coppie": [
+    [
+     "Impresa price taker",
+     "RMrg = P, quindi P = CMrg"
+    ],
+    [
+     "Impresa price maker",
+     "RMrg minore di P, prezzo oltre CMrg"
+    ],
+    [
+     "RMrg maggiore di CMrg",
+     "conviene produrre di più"
+    ],
+    [
+     "RMrg minore di CMrg",
+     "conviene produrre di meno"
+    ]
+   ]
+  }
+ ]
+}

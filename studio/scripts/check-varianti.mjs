@@ -31,7 +31,9 @@ function semeCasuale(seme) {
 const ORDINE = /\bordine\b|\bordinat|rispettiv|sequenz|succession|cronolog|gerarch|crescent|\bprim[oaie]\b|\bpoi\b|\bdopo\b|\bprima\b|\bultim[oaie]\b|\bfasi?\b|dal più|dal meno|corrispond/i;
 const sacco = (s) => s.replace(/\.$/, '').split(/[\s,]+/).filter((w) => w && w !== 'e' && w !== 'ed').map((w) => w.toLocaleLowerCase('it')).sort().join(' ');
 /** Parole con maiuscola non in prima posizione: devono restare maiuscole (nomi propri). */
-const maiuscoleInterne = (s) => s.split(/[\s,]+/).slice(1).filter((w) => /^\p{Lu}/u.test(w));
+// Il punto chiude l’intera opzione e cambia parola quando l’elenco viene riordinato.
+const paroleElenco = (s) => s.replace(/\.$/, '').split(/[\s,]+/);
+const maiuscoleInterne = (s) => paroleElenco(s).slice(1).filter((w) => /^\p{Lu}/u.test(w));
 
 function violazioni(q, originale, variata) {
   const v = [];
@@ -47,7 +49,7 @@ function violazioni(q, originale, variata) {
   if (/ e [eèé]/i.test(variata) && !/ e [eèé]/i.test(originale)) v.push('« e » davanti a «e» introdotta');
   // Un nome proprio (maiuscolo dentro l'opzione) resta maiuscolo dovunque finisca.
   for (const w of maiuscoleInterne(originale)) {
-    if (!variata.split(/[\s,]+/).includes(w)) v.push(`nome proprio «${w}» minuscolato`);
+    if (!paroleElenco(variata).includes(w)) v.push(`nome proprio «${w}» minuscolato`);
   }
   return v;
 }
@@ -71,6 +73,14 @@ try {
     for (let s = 1; s <= giri; s++) opzioniVariate(q, semeCasuale(s), lessico).forEach((t, i) => viste[i].add(t));
     return viste;
   };
+
+  prova('punto finale e nomi propri negli elenchi', () => {
+    const q = { domanda: 'Quali sono le istituzioni?' };
+    const originale = 'Commissione, Consiglio e Parlamento.';
+    assert.deepEqual(violazioni(q, originale, 'Commissione, Parlamento e Consiglio.'), []);
+    assert(violazioni(q, originale, 'Commissione, parlamento e Consiglio.').some(v => v.includes('minuscolato')));
+    assert(violazioni(q, originale, 'Commissione, Parlamento e Consiglio').some(v => v.includes('punto finale')));
+  });
 
   // ── Prove unitarie ────────────────────────────────────────────────────────────────────────
   prova('triade di giuristi: i nomi cambiano posto, le parole restano', () => {

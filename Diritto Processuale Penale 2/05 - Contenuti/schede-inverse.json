@@ -1,0 +1,914 @@
+[
+  {
+    "concetto": "indagini-preliminari",
+    "definizione": "Fase del procedimento che prende avvio dalla notizia di reato e raccoglie gli elementi necessari alla scelta della procura fra azione e archiviazione."
+  },
+  {
+    "concetto": "pubblico-ministero",
+    "definizione": "Organo dell’accusa che dirige la polizia giudiziaria, svolge anche verifiche a discarico e formula l’imputazione o richiede l’archiviazione."
+  },
+  {
+    "concetto": "giudice-per-le-indagini-preliminari",
+    "definizione": "Magistrato che nel corso della fase investigativa decide su misure cautelari, incidente probatorio e richiesta di archiviazione, senza dirigere le ricerche."
+  },
+  {
+    "concetto": "accertamenti-a-favore-dell-indagato",
+    "definizione": "Verifiche a discarico che l’art. 358 c.p.p. impone all’organo dell’accusa, anche se la difesa potrebbe svolgere ricerche proprie."
+  },
+  {
+    "concetto": "segreto-investigativo",
+    "definizione": "Vincolo sugli atti di ricerca della prova che dura di regola fino a quando l’indagato può conoscerli e comunque entro la chiusura della fase preliminare."
+  },
+  {
+    "concetto": "denuncia-penale",
+    "definizione": "Atto tipico che porta un fatto penalmente rilevante a conoscenza della procura o di un ufficiale di polizia giudiziaria. Di regola è facoltativo per il privato e si distingue dalla querela."
+  },
+  {
+    "concetto": "referto",
+    "definizione": "Comunicazione tipica dovuta dal sanitario che abbia prestato assistenza o opera in un caso suscettibile di integrare un delitto perseguibile d’ufficio."
+  },
+  {
+    "concetto": "registro-delle-notizie-di-reato",
+    "definizione": "Strumento tenuto dalla procura che documenta i fatti penalmente rilevanti e le attribuzioni nominative. I modelli 21 e 44 distinguono autori noti e ignoti."
+  },
+  {
+    "concetto": "iscrizione-della-notizia-di-reato",
+    "definizione": "Operazione che il pubblico ministero deve effettuare subito per un fatto determinato e non inverosimile di possibile rilievo penale, aggiungendo il nome appena vi siano indizi individualizzanti."
+  },
+  {
+    "concetto": "retrodatazione-dell-iscrizione",
+    "definizione": "Rimedio che corregge la decorrenza di una registrazione tardiva. Su richiesta dell’indagato il giudice lo dispone se il ritardo è inequivocabile e ingiustificato."
+  },
+  {
+    "concetto": "informativa-di-reato",
+    "definizione": "Comunicazione con cui la polizia giudiziaria riferisce alla procura l’accaduto, quando lo ha appreso, le prime attività e le fonti individuate."
+  },
+  {
+    "concetto": "identificazione-dell-indagato",
+    "definizione": "Operazione diretta a stabilire le generalità della persona coinvolta nelle indagini. Può richiedere fotografie, impronte digitali e il controllo dei documenti."
+  },
+  {
+    "concetto": "sommarie-informazioni-dell-indagato",
+    "definizione": "Dichiarazioni che gli ufficiali di polizia giudiziaria sollecitano alla persona cui si attribuisce il fatto, di regola con l’assistenza necessaria del difensore, secondo l’art. 350 c.p.p."
+  },
+  {
+    "concetto": "sommarie-informazioni-da-persone-informate",
+    "definizione": "Dichiarazioni raccolte dalla polizia giudiziaria ai sensi dell’art. 351 c.p.p. da chi può ricostruire l’accaduto, compresa la vittima."
+  },
+  {
+    "concetto": "perquisizione-della-polizia-giudiziaria",
+    "definizione": "Ricerca d’iniziativa su una persona o in un luogo, consentita ad esempio in flagranza per trovare cose nascoste esposte a dispersione. L’atto a sorpresa richiede un successivo controllo della procura."
+  },
+  {
+    "concetto": "documentazione-degli-atti-di-indagine",
+    "definizione": "Disciplina dell’art. 357 c.p.p. che distingue annotazione, verbale e riproduzione fonografica o audiovisiva delle attività svolte dalla polizia giudiziaria."
+  },
+  {
+    "concetto": "accertamenti-tecnici-non-ripetibili",
+    "definizione": "Esami specialistici della procura che anticipano la partecipazione della difesa perché la persona, il luogo o la cosa muteranno, anche per effetto dell’operazione."
+  },
+  {
+    "concetto": "riserva-di-incidente-probatorio",
+    "definizione": "Dichiarazione dell’indagato anteriore all’incarico tecnico irripetibile che preannuncia il ricorso al giudice, sospende di regola le operazioni e perde effetto se la domanda non segue entro dieci giorni."
+  },
+  {
+    "concetto": "prelievo-coattivo-di-campioni-biologici",
+    "definizione": "Operazione che consente di procurarsi senza consenso materiale di una persona vivente per una verifica probatoria indispensabile, con autorizzazione del giudice o convalida del decreto urgente."
+  },
+  {
+    "concetto": "invito-a-presentarsi",
+    "definizione": "Convocazione formale con cui la procura indica all’indagato l’atto da compiere, il luogo e il momento e lo avverte delle conseguenze dell’assenza ingiustificata."
+  },
+  {
+    "concetto": "informazione-di-garanzia",
+    "definizione": "Comunicazione che raggiunge indagato e persona offesa per un atto della procura cui il difensore può assistere e contiene la descrizione sommaria del fatto e l’invito a scegliere un legale."
+  },
+  {
+    "concetto": "avocazione-delle-indagini",
+    "definizione": "Provvedimento motivato con cui nei casi previsti dalla legge la procura generale o il procuratore nazionale assume la conduzione di indagini iniziate da un altro ufficio."
+  },
+  {
+    "concetto": "procura-europea",
+    "definizione": "Organo indipendente dell’Unione con un livello centrale e magistrati delegati negli Stati partecipanti, incaricato di indagare e sostenere l’accusa per reati lesivi degli interessi finanziari dell’Unione."
+  },
+  {
+    "concetto": "investigazioni-difensive",
+    "definizione": "Attività che il legale e gli ausiliari incaricati svolgono nell’interesse dell’assistito per ricercare elementi di prova favorevoli anche in vista della revisione."
+  },
+  {
+    "concetto": "colloquio-non-documentato",
+    "definizione": "Conversazione esplorativa ammessa anche per l’investigatore autorizzato o il consulente della difesa, soggetta ad avvertimenti ma priva di un verbale da depositare."
+  },
+  {
+    "concetto": "accesso-ai-luoghi-del-difensore",
+    "definizione": "Sopralluogo investigativo della difesa per osservare e descrivere ambienti e cose, soggetto a decreto del giudice se manca il consenso di chi dispone dello spazio privato."
+  },
+  {
+    "concetto": "investigazioni-difensive-preventive",
+    "definizione": "Ricerche del legale prima dell’eventuale procedimento penale sulla base di un mandato con firma autenticata e fatti individuati, senza ricorrere all’intervento di un giudice."
+  },
+  {
+    "concetto": "incidente-probatorio",
+    "definizione": "Procedimento che consente alle parti di formare anticipatamente la prova in contraddittorio davanti al giudice durante le indagini o nell’udienza preliminare."
+  },
+  {
+    "concetto": "incidente-probatorio-per-le-persone-vulnerabili",
+    "definizione": "Anticipazione dell’ascolto riservata nei reati elencati al testimone minorenne o alla vittima adulta e in ogni altro caso alla persona offesa in condizione di particolare fragilità."
+  },
+  {
+    "concetto": "utilizzabilita-dei-risultati-dell-incidente-probatorio",
+    "definizione": "Regime che limita l’impiego in dibattimento della prova anticipata contro chi era privo di difensore partecipante, con eccezione per gli indizi emersi quando l’atto era già irripetibile."
+  },
+  {
+    "concetto": "proroga-dei-termini-delle-indagini",
+    "definizione": "Prolungamento giudiziale del periodo investigativo ordinario, richiesto dalla procura prima della scadenza per verifiche complesse e concedibile una sola volta entro il limite di sei mesi."
+  },
+  {
+    "concetto": "inutilizzabilita-degli-atti-tardivi",
+    "definizione": "Divieto che colpisce i risultati delle attività investigative ordinarie svolte oltre la scadenza effettiva, anche quando il limite massimo previsto in astratto sarebbe più ampio."
+  },
+  {
+    "concetto": "avviso-di-conclusione-delle-indagini",
+    "definizione": "Comunicazione della procura che rende conoscibile la contestazione sommaria e il fascicolo prima dell’azione ordinaria, aprendo venti giorni per memorie, produzioni e richiesta di interrogatorio."
+  },
+  {
+    "concetto": "rimedi-alla-stasi-del-procedimento",
+    "definizione": "Strumenti che consentono di reagire al ritardo della procura nella scelta fra azione e archiviazione attraverso accesso agli atti, ordine di provvedere o intervento della procura generale."
+  },
+  {
+    "concetto": "archiviazione",
+    "definizione": "Provvedimento del giudice che, su richiesta della procura, chiude il procedimento nella fase delle indagini senza che venga esercitata l’azione penale. Può assumere la forma di decreto o di ordinanza."
+  },
+  {
+    "concetto": "ragionevole-previsione-di-condanna",
+    "definizione": "Prognosi richiesta dalla disciplina delle indagini per valutare se gli elementi acquisiti giustifichino il processo in vista di un esito sfavorevole all’imputato o di una misura di sicurezza diversa dalla confisca."
+  },
+  {
+    "concetto": "opposizione-all-archiviazione",
+    "definizione": "Atto con cui la vittima contesta la proposta della procura di chiudere il procedimento e, nella disciplina ordinaria, indica l’indagine suppletiva e i relativi elementi di prova."
+  },
+  {
+    "concetto": "udienza-camerale-di-archiviazione",
+    "definizione": "Sede del contraddittorio prevista dall’art. 409 c.p.p. quando il giudice non accoglie direttamente la proposta di chiusura o la persona offesa vi si oppone in modo ammissibile."
+  },
+  {
+    "concetto": "imputazione-coatta",
+    "definizione": "Ordine con cui il giudice, dopo la discussione sulla richiesta di archiviazione e senza disporre ulteriori indagini, vincola il pubblico ministero a formulare l’accusa entro dieci giorni."
+  },
+  {
+    "concetto": "particolare-tenuita-del-fatto",
+    "definizione": "Causa di esclusione della punibilità che richiede un’offesa di minima entità e un comportamento non abituale, valutati entro i limiti edittali e le esclusioni dell’art. 131-bis c.p."
+  },
+  {
+    "concetto": "riapertura-delle-indagini",
+    "definizione": "Procedura che consente alla procura di investigare di nuovo sul medesimo fatto attribuito alla stessa persona dopo l’archiviazione, previa autorizzazione motivata del giudice e nuova iscrizione."
+  },
+  {
+    "concetto": "azione-penale",
+    "definizione": "Iniziativa con cui la procura sottopone a un giudice terzo un’accusa formulata in una delle forme previste dal codice, determinando il passaggio dalle indagini al processo."
+  },
+  {
+    "concetto": "obbligatorieta-azione-penale",
+    "definizione": "Principio costituzionale che vieta al pubblico ministero di selezionare secondo convenienza i casi da perseguire e richiede indagini sufficientemente complete per decidere se agire."
+  },
+  {
+    "concetto": "condizioni-di-procedibilita-penale",
+    "definizione": "Presupposti ulteriori dell’iniziativa della procura richiesti dalla legge in specifiche ipotesi, come l’istanza della vittima, la querela, la richiesta del ministro o l’autorizzazione."
+  },
+  {
+    "concetto": "querela",
+    "definizione": "Dichiarazione con cui la vittima manifesta la volontà che si proceda penalmente per l’episodio descritto, anche se ne ignora l’autore. Di regola va presentata entro tre mesi dalla conoscenza del fatto."
+  },
+  {
+    "concetto": "remissione-della-querela",
+    "definizione": "Atto o comportamento con cui la vittima abbandona la volontà di perseguire il responsabile dopo averne già chiesto la punizione. Nei casi consentiti estingue il reato se il destinatario non lo ricusa."
+  },
+  {
+    "concetto": "autorizzazione-a-procedere-penale",
+    "definizione": "Atto di assenso che rimuove un ostacolo all’esercizio dell’azione penale. Nei casi ordinari la procura deve richiederlo entro trenta giorni dall’iscrizione del nome dell’interessato ed è irrevocabile una volta concesso."
+  },
+  {
+    "concetto": "criteri-di-priorita",
+    "definizione": "Parametri trasparenti e predeterminati che vincolano il magistrato nell’ordine di trattazione dei fascicoli, tenendo conto anche delle risorse disponibili e della criminalità nel territorio."
+  },
+  {
+    "concetto": "forme-di-esercizio-dell-azione-penale",
+    "definizione": "Atti con cui la procura formula l’accusa e instaura il processo secondo il rito applicabile. Comprendono la richiesta di rinvio a giudizio, la citazione diretta e le iniziative proprie dei procedimenti speciali."
+  },
+  {
+    "concetto": "udienza-preliminare",
+    "definizione": "Fase in camera di consiglio che segue la richiesta di rinvio a giudizio e serve a valutare se l’accusa giustifichi il dibattimento. Vi si possono chiedere anche riti alternativi."
+  },
+  {
+    "concetto": "richiesta-di-rinvio-a-giudizio",
+    "definizione": "Atto con cui la procura esercita l’azione penale chiedendo al giudice di disporre il dibattimento. Contiene l’accusa formulata in modo chiaro e preciso e l’indicazione delle fonti di prova."
+  },
+  {
+    "concetto": "processo-in-assenza",
+    "definizione": "Disciplina che consente di giudicare l’imputato che non compare, per esempio quando risulta che conosce effettivamente la pendenza del giudizio e ha scelto consapevolmente di non partecipare."
+  },
+  {
+    "concetto": "sentenza-di-non-doversi-procedere-per-mancata-conoscenza",
+    "definizione": "Decisione inappellabile che dà avvio alle ricerche dell’imputato quando, esauriti i tentativi di notifica, non si può proseguire senza di lui. Può essere revocata se viene ritrovato in tempo."
+  },
+  {
+    "concetto": "impedimento-a-comparire",
+    "definizione": "Ostacolo che rende assolutamente impossibile la partecipazione all’udienza e ne determina il rinvio nei casi stabiliti dal codice. Per il difensore occorre una comunicazione tempestiva."
+  },
+  {
+    "concetto": "controllo-sull-imputazione",
+    "definizione": "Verifica del giudice sulla precisione dell’accusa e sulla corrispondenza tra quanto contestato e quanto emerge dagli atti. Se riscontra un difetto invita la procura a intervenire."
+  },
+  {
+    "concetto": "integrazione-probatoria-del-gup",
+    "definizione": "Potere del giudice di assumere in udienza preliminare, anche di propria iniziativa, una prova di cui appaia evidente la decisività per evitare il rinvio a giudizio."
+  },
+  {
+    "concetto": "sentenza-di-non-luogo-a-procedere",
+    "definizione": "Pronuncia motivata che chiude l’udienza preliminare senza disporre il dibattimento, anche quando manca una ragionevole previsione di condanna. Nuove fonti qualificate possono determinarne la revoca."
+  },
+  {
+    "concetto": "doppio-fascicolo",
+    "definizione": "Sistema che ripartisce gli atti fra la raccolta destinata al giudice del dibattimento e quella conservata dalla procura. Protegge la formazione della prova nel confronto fra le parti."
+  },
+  {
+    "concetto": "attivita-integrativa-di-indagine",
+    "definizione": "Ricerca di elementi svolta da accusa e difesa dopo il decreto che dispone il giudizio per preparare le richieste dibattimentali. La procura può anche individuare i beni soggetti a confisca obbligatoria."
+  },
+  {
+    "concetto": "revoca-della-sentenza-di-non-luogo-a-procedere",
+    "definizione": "Rimedio chiesto dalla procura al giudice delle indagini quando emergono nuove fonti che possono giustificare il rinvio a giudizio dopo il proscioglimento in udienza preliminare."
+  },
+  {
+    "concetto": "dibattimento",
+    "definizione": "Fase centrale del giudizio ordinario in cui le parti partecipano alla formazione delle prove davanti al giudice del merito. All’istruzione segue la discussione finale."
+  },
+  {
+    "concetto": "lista-dei-testimoni",
+    "definizione": "Atto da depositare in cancelleria almeno sette giorni prima del dibattimento che indica le persone da sentire e le circostanze dell’esame. Consente alla controparte di predisporre la prova contraria."
+  },
+  {
+    "concetto": "proscioglimento-prima-del-dibattimento",
+    "definizione": "Sentenza inappellabile ai sensi dell’art. 469 c.p.p. che consente di chiudere il processo in camera di consiglio, per esempio per estinzione del reato, quando non occorre svolgere l’istruzione e manca l’opposizione sia della procura sia dell’imputato."
+  },
+  {
+    "concetto": "pubblicita-del-processo",
+    "definizione": "Principio che permette alla collettività di assistere alla trattazione dibattimentale e controllare l’esercizio della giurisdizione. La sua osservanza è prevista a pena di nullità."
+  },
+  {
+    "concetto": "udienza-a-porte-chiuse",
+    "definizione": "Modalità di trattazione che esclude gli spettatori per uno o più atti oppure per l’intero dibattimento. Il giudice la dispone con ordinanza dopo aver ascoltato le parti."
+  },
+  {
+    "concetto": "sospensione-e-rinvio-del-dibattimento",
+    "definizione": "Interruzione dei lavori per assoluta necessità o per altre ragioni disciplinate separatamente, come l’attesa del giudicato civile su una controversia complessa decisiva per l’esistenza del reato."
+  },
+  {
+    "concetto": "costituzione-delle-parti-in-dibattimento",
+    "definizione": "Controllo affidato al presidente prima dell’apertura del giudizio per verificare la regolare partecipazione dei soggetti processuali e assicurare la difesa tecnica. Al suo primo compimento si collegano le preclusioni dell’art. 491 c.p.p."
+  },
+  {
+    "concetto": "questioni-preliminari-al-dibattimento",
+    "definizione": "Contestazioni sulla regolare instaurazione e organizzazione del giudizio, come quelle sulla competenza territoriale e sul contenuto del fascicolo. Di regola vanno sollevate subito dopo il primo controllo delle parti."
+  },
+  {
+    "concetto": "ammissione-della-prova",
+    "definizione": "Decisione con ordinanza che, sentite le parti, stabilisce quali mezzi istruttori possano entrare nel processo penale. Il vaglio ordinario esclude quelli vietati dalla legge, manifestamente superflui o irrilevanti."
+  },
+  {
+    "concetto": "esame-incrociato",
+    "definizione": "Tecnica di formazione orale della prova penale in cui chi ha chiesto il testimone pone le prime domande, le altre parti possono interrogarlo e chi ha iniziato può rivolgergli ulteriori quesiti."
+  },
+  {
+    "concetto": "domande-suggestive",
+    "definizione": "Quesiti che indirizzano il testimone verso la risposta voluta. Nel dibattimento penale sono vietati a chi lo ha citato e alle parti che condividono l’interesse di chi lo ha citato."
+  },
+  {
+    "concetto": "poteri-probatori-d-ufficio",
+    "definizione": "Facoltà del giudice penale di ordinare anche di propria iniziativa l’assunzione di nuovi mezzi di prova quando sia assolutamente necessario, nel rispetto del contraddittorio."
+  },
+  {
+    "concetto": "esame-delle-parti",
+    "definizione": "Mezzo di prova dichiarativa che consente di ascoltare nel dibattimento penale l’imputato e le altre parti private nei casi stabiliti dalla legge, su loro richiesta o con il loro consenso."
+  },
+  {
+    "concetto": "contestazioni-nell-esame",
+    "definizione": "Tecnica del dibattimento penale con cui, dopo che il teste ha deposto sul punto, una parte gli oppone una dichiarazione precedente difforme per verificare la tenuta del racconto."
+  },
+  {
+    "concetto": "letture-di-atti-irripetibili",
+    "definizione": "Meccanismo dell’art. 512 c.p.p. che consente al giudice, su richiesta di parte, di recuperare determinati atti precedenti quando circostanze imprevedibili ne abbiano reso impossibile la ripetizione."
+  },
+  {
+    "concetto": "sottrazione-volontaria-all-esame",
+    "definizione": "Condotta di chi, per libera scelta, ha sempre evitato le domande dell’imputato o del suo difensore. Le sue dichiarazioni incontrano il divieto probatorio del comma 1-bis dell’art. 526 c.p.p."
+  },
+  {
+    "concetto": "nuove-contestazioni",
+    "definizione": "Atti con cui il pubblico ministero modifica o integra l’imputazione alla luce dell’istruzione in aula, consentendo alla difesa di riconsiderare richieste istruttorie e scelte del rito."
+  },
+  {
+    "concetto": "fatto-diverso",
+    "definizione": "Risultato dell’istruzione penale che impone al pubblico ministero di modificare la descrizione dell’episodio già attribuito all’imputato. La vicenda rimane riconoscibile ma la difesa deve poter rispondere alle modalità emerse."
+  },
+  {
+    "concetto": "reato-concorrente-e-circostanze-aggravanti",
+    "definizione": "Aggiunta all’imputazione penale di un’aggravante o di un altro illecito legato al primo da concorso formale o continuazione. Vi provvede in aula la procura nei limiti dell’art. 517 c.p.p."
+  },
+  {
+    "concetto": "correlazione-tra-accusa-e-sentenza",
+    "definizione": "Vincolo della decisione penale alla vicenda storica portata a conoscenza dell’imputato, che tutela il diritto di difendersi e lascia al giudice la possibilità di applicare allo stesso episodio una qualificazione giuridica diversa entro i limiti di legge."
+  },
+  {
+    "concetto": "immutabilita-del-giudice",
+    "definizione": "Regola per cui, a pena di nullità assoluta, a deliberare la sentenza penale devono essere le stesse persone fisiche che hanno partecipato al dibattimento."
+  },
+  {
+    "concetto": "deliberazione-della-sentenza",
+    "definizione": "Attività immediatamente successiva alla chiusura del dibattimento penale in cui il giudice risolve le questioni processuali e di merito sulle prove legittimamente acquisite. Nel collegio segue un ordine di votazione."
+  },
+  {
+    "concetto": "sentenza-di-condanna",
+    "definizione": "Pronuncia con cui, superata la soglia del ragionevole dubbio, il giudice penale riconosce la colpevolezza dell’imputato, applica la pena e decide sulle ulteriori conseguenze previste dalla legge."
+  },
+  {
+    "concetto": "motivazione-della-sentenza-penale",
+    "definizione": "Parte del provvedimento che spiega le ragioni di fatto e di diritto del dispositivo, indica i risultati probatori e i criteri di valutazione e rende conto delle prove contrarie."
+  },
+  {
+    "concetto": "condanna-alle-restituzioni-e-al-risarcimento",
+    "definizione": "Statuizione con cui il giudice penale accoglie le pretese della parte civile per quanto deve essere restituito e per i pregiudizi del reato. La liquidazione può essere rimessa al giudice civile."
+  },
+  {
+    "concetto": "giudizio-abbreviato",
+    "definizione": "Rito che l’imputato può scegliere per ottenere una decisione sul merito basata sugli atti disponibili, con eventuali integrazioni probatorie e con una diminuzione obbligatoria di pena in caso di condanna."
+  },
+  {
+    "concetto": "richiesta-di-giudizio-abbreviato",
+    "definizione": "Atto con cui l’imputato manifesta personalmente o mediante procuratore speciale la scelta di essere giudicato sugli atti. Nell’udienza preliminare può intervenire fino alle conclusioni definitive della propria difesa."
+  },
+  {
+    "concetto": "giudizio-abbreviato-condizionato",
+    "definizione": "Variante del rito sugli atti nella quale l’imputato vincola la scelta all’acquisizione di una prova. Il giudice verifica necessità e risparmio di tempo, mentre l’accusa ha diritto alla prova contraria."
+  },
+  {
+    "concetto": "riduzione-di-pena-nell-abbreviato",
+    "definizione": "Diminuzione che il giudice della cognizione applica alla pena dopo aver considerato le circostanze. Nel rito sugli atti ammonta a un terzo per il delitto e alla metà per la contravvenzione."
+  },
+  {
+    "concetto": "sconto-per-mancata-impugnazione",
+    "definizione": "Beneficio che il giudice dell’esecuzione applica sulla pena già diminuita per il rito sugli atti se né il condannato né il difensore hanno impugnato. Il calcolo si effettua sulla pena inflitta."
+  },
+  {
+    "concetto": "applicazione-della-pena-su-richiesta",
+    "definizione": "Procedimento speciale nel quale accusa e imputato concordano specie e misura della sanzione con una diminuzione fino a un terzo. Il giudice valuta l’accordo, la qualificazione del fatto e la congruità della pena."
+  },
+  {
+    "concetto": "patteggiamento-allargato",
+    "definizione": "Forma dell’accordo sulla sanzione in cui la pena detentiva finale supera due anni e arriva al massimo a cinque, da sola o insieme a una pena pecuniaria. Si applicano ulteriori limiti oggettivi e soggettivi."
+  },
+  {
+    "concetto": "sentenza-di-patteggiamento",
+    "definizione": "Decisione che recepisce la pena concordata dalle parti. Lascia impregiudicata la domanda risarcitoria, regola le spese della parte civile e può essere impugnata per cassazione nei casi stabiliti dalla legge."
+  },
+  {
+    "concetto": "esclusioni-dal-patteggiamento",
+    "definizione": "Limiti che, per alcuni delitti e per determinate condizioni personali dell’imputato, impediscono l’accordo su una pena detentiva superiore a due anni anche se il risultato finale rientra nei cinque."
+  },
+  {
+    "concetto": "messa-alla-prova",
+    "definizione": "Percorso volontario che sospende il processo degli adulti durante l’affidamento ai servizi sociali e il lavoro di pubblica utilità. Una valutazione finale favorevole permette al giudice di dichiarare estinto il reato."
+  },
+  {
+    "concetto": "programma-di-trattamento",
+    "definizione": "Piano individuale elaborato dall’imputato con il servizio esterno. Specifica lavoro gratuito, condotte riparatorie e prescrizioni di vita che il giudice valuta prima di sospendere il processo."
+  },
+  {
+    "concetto": "proposta-di-messa-alla-prova-del-pubblico-ministero",
+    "definizione": "Iniziativa con cui la procura, insieme all’avviso conclusivo delle indagini, indica durata e contenuti di un percorso soggetto all’adesione dell’indagato. In udienza l’imputato può ottenere fino a venti giorni per presentare la propria richiesta."
+  },
+  {
+    "concetto": "esito-della-messa-alla-prova",
+    "definizione": "Valutazione giudiziale che conclude il percorso dell’imputato affidato ai servizi. Se favorevole conduce a una sentenza estintiva, altrimenti un’ordinanza fa riprendere il procedimento."
+  },
+  {
+    "concetto": "oblazione",
+    "definizione": "Causa di estinzione di determinate contravvenzioni che si ottiene versando una frazione del massimo dell’ammenda oltre alle spese, previa ammissione del giudice."
+  },
+  {
+    "concetto": "procedimento-per-decreto",
+    "definizione": "Procedimento speciale che consente alla procura di chiedere al giudice delle indagini l’applicazione di una pena pecuniaria senza udienza, lasciando alla difesa la possibilità di attivare il contraddittorio dopo la notifica."
+  },
+  {
+    "concetto": "decreto-penale-di-condanna",
+    "definizione": "Provvedimento motivato del giudice delle indagini che applica una pena senza udienza su richiesta dell’accusa e deve contenere gli avvisi sulle scelte da compiere dopo la notifica."
+  },
+  {
+    "concetto": "opposizione-al-decreto-penale",
+    "definizione": "Rimedio da proporre entro quindici giorni che impedisce il consolidamento della condanna pronunciata senza udienza e consente di chiedere anche un rito alternativo."
+  },
+  {
+    "concetto": "giudizio-direttissimo",
+    "definizione": "Rito speciale promosso dalla procura direttamente davanti al giudice del dibattimento, tipicamente in presenza di un arresto in flagranza o di una confessione in interrogatorio, senza un previo decreto di ammissione."
+  },
+  {
+    "concetto": "convalida-e-giudizio-direttissimo",
+    "definizione": "Sequenza che porta l’arrestato davanti al giudice dibattimentale per il controllo della privazione della libertà e per l’eventuale celebrazione contestuale del processo, possibile anche con il consenso di entrambe le parti se il controllo ha esito negativo."
+  },
+  {
+    "concetto": "giudizio-immediato",
+    "definizione": "Procedimento speciale che consente di saltare l’udienza preliminare mediante decreto del giudice, su iniziativa della procura per evidenza probatoria o custodia, oppure per rinuncia dell’imputato."
+  },
+  {
+    "concetto": "prova-evidente",
+    "definizione": "Consistenza degli elementi raccolti che, dopo aver offerto all’indagato la possibilità di difendersi sui fatti rilevanti, permette alla procura di considerare superfluo il passaggio per l’udienza preliminare nell’immediato ordinario."
+  },
+  {
+    "concetto": "giudizio-immediato-custodiale",
+    "definizione": "Variante del rito senza udienza preliminare chiesta dalla procura entro centottanta giorni dall’esecuzione della misura restrittiva per l’addebito in esame, dopo il riesame o la scadenza del relativo termine."
+  },
+  {
+    "concetto": "giudizio-immediato-su-richiesta-dell-imputato",
+    "definizione": "Via al dibattimento aperta dalla rinuncia personale o per procuratore speciale all’udienza preliminare già fissata, con dichiarazione da presentare almeno tre giorni prima e da notificare all’accusa e all’offeso."
+  },
+  {
+    "concetto": "estinzione-per-condotte-riparatorie",
+    "definizione": "Causa estintiva che per determinati reati a querela rimettibile richiede la riparazione integrale del danno e, ove possibile, l’eliminazione delle conseguenze, anche in presenza di un’offerta reale congrua rifiutata."
+  },
+  {
+    "concetto": "citazione-diretta-a-giudizio",
+    "definizione": "Forma di esercizio dell’azione penale in cui, per i reati individuati dall’art. 550 c.p.p., l’accusa convoca l’imputato davanti al giudice della comparizione predibattimentale senza chiedere il rinvio a giudizio."
+  },
+  {
+    "concetto": "udienza-predibattimentale",
+    "definizione": "Udienza camerale successiva alla citazione diretta in cui il giudice esamina questioni preliminari, richieste alternative e ragionevole previsione di condanna prima dell’eventuale dibattimento davanti ad altro magistrato."
+  },
+  {
+    "concetto": "giustizia-riparativa",
+    "definizione": "Modello di gestione delle conseguenze dell’offesa che consente alla vittima, alla persona indicata come autrice e alla comunità di cercare insieme soluzioni volontarie con l’aiuto di mediatori imparziali."
+  },
+  {
+    "concetto": "principi-della-giustizia-riparativa",
+    "definizione": "Insieme di garanzie che richiedono adesione libera, considerazione equilibrata dei partecipanti, riservatezza, gratuità e proporzione dell’accordo nel dialogo mediato sulle conseguenze del reato."
+  },
+  {
+    "concetto": "accesso-ai-programmi-di-giustizia-riparativa",
+    "definizione": "Possibilità di entrare volontariamente in un percorso di mediazione sull’offesa, anche prima della querela o dopo la pena, che durante il procedimento può essere agevolata da un invio dell’autorità giudiziaria."
+  },
+  {
+    "concetto": "mediatore-esperto",
+    "definizione": "Professionista iscritto nell’elenco ministeriale che, insieme ad almeno un collega, verifica la fattibilità degli incontri e facilita il dialogo sulle conseguenze del reato con indipendenza ed equiprossimità."
+  },
+  {
+    "concetto": "esito-riparativo",
+    "definizione": "Accordo simbolico o materiale nato dal dialogo mediato sulle conseguenze dell’offesa, che può incidere sulla querela e sulla pena, con effetti condizionati all’adempimento degli eventuali impegni comportamentali."
+  },
+  {
+    "concetto": "accertamenti-sulla-personalita-del-minorenne",
+    "definizione": "Indagine sulle risorse familiari, personali e sociali del ragazzo per valutare responsabilità, significato del fatto e interventi adeguati."
+  },
+  {
+    "concetto": "assistenza-affettiva-e-psicologica",
+    "definizione": "Sostegno personale del ragazzo durante gli atti, assicurato dai genitori o da un’altra persona idonea e distinto dalla difesa tecnica."
+  },
+  {
+    "concetto": "accertamento-dell-eta",
+    "definizione": "Perizia disposta anche d’ufficio in caso di dubbio sul superamento dei quattordici o dei diciotto anni, con presunzione favorevole se resta l’incertezza."
+  },
+  {
+    "concetto": "inammissibilita-dell-azione-civile-nel-processo-minorile",
+    "definizione": "Regola che impedisce di domandare restituzioni o risarcimento al giudice penale del minore e preserva l’autonomia del giudizio davanti al giudice civile."
+  },
+  {
+    "concetto": "arresto-e-fermo-del-minorenne",
+    "definizione": "Coppia di interventi urgenti, uno facoltativo in flagranza e l’altro fondato su gravi indizi e pericolo di fuga, entrambi collegati ai delitti che consentono la custodia minorile."
+  },
+  {
+    "concetto": "accompagnamento-a-seguito-di-flagranza",
+    "definizione": "Conduzione del ragazzo sorpreso durante uno dei reati previsti negli uffici della polizia giudiziaria per la consegna a un adulto, con limite di dodici ore."
+  },
+  {
+    "concetto": "permanenza-in-casa",
+    "definizione": "Cautela minorile eseguita nell’abitazione familiare o in altra dimora privata, con vigilanza di chi ospita il ragazzo e possibili uscite educative autorizzate."
+  },
+  {
+    "concetto": "collocamento-in-comunita",
+    "definizione": "Affidamento cautelare del ragazzo a una struttura pubblica o autorizzata, con collaborazione del responsabile e dei servizi minorili ed eventuali impegni educativi."
+  },
+  {
+    "concetto": "sentenza-di-irrilevanza-del-fatto",
+    "definizione": "Proscioglimento minorile che richiede tenuità dell’episodio, occasionalità del comportamento e pregiudizio educativo derivante dalla prosecuzione del processo."
+  },
+  {
+    "concetto": "percorso-di-rieducazione-del-minore",
+    "definizione": "Definizione anticipata proposta dalla procura nelle indagini minorili, con programma di attività sociali di due a otto mesi sottoposto al collegio preliminare."
+  },
+  {
+    "concetto": "messa-alla-prova-minorile",
+    "definizione": "Osservazione giudiziale dell’evoluzione personale del ragazzo mediante un progetto affidato ai servizi, con sospensione fino a uno o tre anni ed estinzione del reato in caso di successo."
+  },
+  {
+    "concetto": "competenza-penale-del-giudice-di-pace",
+    "definizione": "Attribuzione al magistrato onorario di un catalogo di delitti e contravvenzioni, con esclusioni per particolari aggravanti, rapporti familiari e minore età dell’autore."
+  },
+  {
+    "concetto": "indagini-nel-procedimento-davanti-al-giudice-di-pace",
+    "definizione": "Attività preliminare del rito onorario in cui la polizia riferisce con relazione scritta entro quattro mesi e l’iscrizione determina un distinto termine della stessa durata."
+  },
+  {
+    "concetto": "citazione-a-giudizio-davanti-al-giudice-di-pace",
+    "definizione": "Atto della procura che introduce il rito onorario ordinario indicando accusa, fonti di prova, convocazione e avvisi difensivi, da notificare almeno trenta giorni prima dell’udienza."
+  },
+  {
+    "concetto": "presentazione-immediata-a-giudizio",
+    "definizione": "Via accelerata del rito di pace per reati d’ufficio in flagranza o con prova evidente, promossa dalla polizia e autorizzata dalla procura entro la cornice dei quindici giorni."
+  },
+  {
+    "concetto": "ricorso-immediato-della-persona-offesa",
+    "definizione": "Iniziativa privata che per un reato a querela chiede al giudice onorario di convocare il presunto autore, previa comunicazione dell’atto alla procura."
+  },
+  {
+    "concetto": "tentativo-di-conciliazione-penale",
+    "definizione": "Intervento del giudice onorario alla comparizione per favorire l’accordo fra le parti nei reati perseguibili a querela, con rinvio possibile fino a due mesi."
+  },
+  {
+    "concetto": "improcedibilita-per-particolare-tenuita-davanti-al-giudice-di-pace",
+    "definizione": "Causa speciale che arresta il rito onorario per offesa esigua e occasionale, tenendo conto della colpevolezza e delle conseguenze personali del processo."
+  },
+  {
+    "concetto": "estinzione-per-condotte-riparatorie-davanti-al-giudice-di-pace",
+    "definizione": "Esito favorevole del rito onorario fondato su restituzioni o risarcimento, eliminazione delle conseguenze e giudizio di adeguatezza rispetto a riprovazione e prevenzione."
+  },
+  {
+    "concetto": "permanenza-domiciliare",
+    "definizione": "Pena del magistrato onorario che obbliga a restare normalmente il sabato e la domenica in un luogo determinato, per un periodo complessivo da sei a quarantacinque giorni."
+  },
+  {
+    "concetto": "lavoro-di-pubblica-utilita",
+    "definizione": "Prestazione gratuita a favore della collettività che nel rito di pace si applica a richiesta, con due ore effettive corrispondenti a un giorno di pena."
+  },
+  {
+    "concetto": "responsabilita-da-reato-degli-enti",
+    "definizione": "Addebito autonomo all’organizzazione per un illecito dipendente da un fatto della persona fisica, accertabile anche quando l’autore resta ignoto."
+  },
+  {
+    "concetto": "interesse-o-vantaggio-dell-ente",
+    "definizione": "Criteri alternativi che collegano il reato alla finalità perseguita a favore dell’organizzazione oppure al beneficio concretamente ottenuto da questa."
+  },
+  {
+    "concetto": "modello-di-organizzazione-e-gestione",
+    "definizione": "Sistema preventivo che individua le attività esposte a reato, regola i processi decisionali e i flussi finanziari e prevede controlli, segnalazioni e conseguenze disciplinari."
+  },
+  {
+    "concetto": "sanzioni-per-l-ente",
+    "definizione": "Conseguenze dell’illecito collettivo che incidono sul patrimonio e, nei casi di legge, limitano l’attività, i rapporti con l’amministrazione o la pubblicità."
+  },
+  {
+    "concetto": "rappresentante-legale-dell-ente",
+    "definizione": "Persona fisica che agisce per la società nel procedimento, con una specifica incompatibilità quando è imputata del reato da cui deriva l’addebito collettivo."
+  },
+  {
+    "concetto": "misure-cautelari-interdittive-per-l-ente",
+    "definizione": "Limitazioni provvisorie delle attività aziendali disposte dal giudice in presenza di gravi indizi e di un concreto rischio di altri illeciti della stessa indole."
+  },
+  {
+    "concetto": "commissario-giudiziale-dell-ente",
+    "definizione": "Soggetto incaricato di assicurare temporaneamente la prosecuzione dell’attività aziendale quando il blocco avrebbe conseguenze che la legge intende evitare."
+  },
+  {
+    "concetto": "annotazione-dell-illecito-amministrativo",
+    "definizione": "Registrazione da cui decorre il termine per accertare l’addebito alla società anche quando il reato della persona fisica risulta già iscritto."
+  },
+  {
+    "concetto": "impugnazioni-dell-ente",
+    "definizione": "Rimedi contro la decisione sull’illecito collettivo che comprendono una speciale facoltà di appello quando la condanna impone anche un divieto."
+  },
+  {
+    "concetto": "tassativita-delle-impugnazioni",
+    "definizione": "Principio che riserva alla legge l’individuazione delle decisioni contestabili, dei rimedi utilizzabili e dei soggetti che possono servirsene."
+  },
+  {
+    "concetto": "conversione-dell-impugnazione",
+    "definizione": "Regole che permettono di qualificare un gravame dal contenuto oppure di trasformare il rimedio originariamente scelto quando lo richiede la legge."
+  },
+  {
+    "concetto": "impugnazione-del-pubblico-ministero",
+    "definizione": "Iniziativa di controllo della decisione affidata all’accusa anche in difformità dalle conclusioni formulate in udienza e con limiti particolari per il procuratore generale."
+  },
+  {
+    "concetto": "impugnazione-della-parte-civile",
+    "definizione": "Rimedio del danneggiato costituito che può contestare i capi relativi alla propria domanda o il proscioglimento ai soli effetti della responsabilità civile."
+  },
+  {
+    "concetto": "specificita-dei-motivi",
+    "definizione": "Requisito della critica che collega ciascuna richiesta dell’appellante a precise ragioni della decisione contestata, illustrando l’errore di fatto o di diritto."
+  },
+  {
+    "concetto": "mandato-specifico-a-impugnare",
+    "definizione": "Incarico rilasciato dopo la pronuncia dall’imputato giudicato in assenza al suo difensore d’ufficio, contenente la dichiarazione o elezione di domicilio per la citazione."
+  },
+  {
+    "concetto": "termini-per-impugnare",
+    "definizione": "Intervalli previsti a pena di decadenza per contestare una decisione, di durata diversa secondo le modalità di redazione della motivazione."
+  },
+  {
+    "concetto": "effetto-estensivo",
+    "definizione": "Beneficio che può raggiungere anche altri imputati rimasti inattivi in ragione del carattere comune delle censure accolte sul gravame di uno solo."
+  },
+  {
+    "concetto": "inammissibilita-dell-impugnazione",
+    "definizione": "Esito che preclude l’esame delle censure per difetti del soggetto, del provvedimento o dell’atto, oppure per il successivo ritiro del gravame."
+  },
+  {
+    "concetto": "decisione-sugli-effetti-civili",
+    "definizione": "Disciplina che individua il giudice competente per la domanda risarcitoria secondo l’oggetto del gravame e la ragione per cui termina il processo penale."
+  },
+  {
+    "concetto": "improcedibilita-per-durata-del-giudizio",
+    "definizione": "Causa processuale che arresta l’azione penale se l’appello o la Cassazione non si concludono nei tempi previsti, salva la richiesta dell’imputato di proseguire."
+  },
+  {
+    "concetto": "appello-penale",
+    "definizione": "Impugnazione ordinaria che porta un giudice di secondo grado a riesaminare nel merito i punti censurati di una sentenza di primo grado."
+  },
+  {
+    "concetto": "casi-di-appello",
+    "definizione": "Ipotesi di riesame della sentenza nel merito individuate in funzione della decisione, del soggetto che impugna e delle particolarità del rito."
+  },
+  {
+    "concetto": "limiti-all-appello-del-pubblico-ministero",
+    "definizione": "Vincoli speciali imposti all’accusa per contestare nel merito condanne e proscioglimenti, tra cui la preclusione per i reati a citazione diretta."
+  },
+  {
+    "concetto": "appello-incidentale-penale",
+    "definizione": "Gravame subordinato a quello principale, proposto dall’imputato rimasto inizialmente inattivo entro quindici giorni dalla notifica dell’impugnazione altrui."
+  },
+  {
+    "concetto": "divieto-di-reformatio-in-peius",
+    "definizione": "Garanzia che impedisce di aggravare la sanzione, le misure di sicurezza o la formula liberatoria quando impugna il solo imputato."
+  },
+  {
+    "concetto": "appello-in-camera-di-consiglio",
+    "definizione": "Trattazione ordinaria di secondo grado affidata allo scambio scritto di richieste, motivi e memorie, senza intervento delle parti in udienza."
+  },
+  {
+    "concetto": "concordato-in-appello",
+    "definizione": "Accordo delle parti per ottenere l’accoglimento di alcuni motivi di secondo grado, con rinuncia agli altri ed eventuale indicazione della pena concordata."
+  },
+  {
+    "concetto": "rinnovazione-dopo-proscioglimento",
+    "definizione": "Nuovo ascolto della fonte dichiarativa decisiva prima di trasformare l’assoluzione in condanna sulla base di una diversa valutazione chiesta dall’accusa."
+  },
+  {
+    "concetto": "corte-di-cassazione",
+    "definizione": "Organo al vertice della giurisdizione ordinaria con sede a Roma, che garantisce l’uniformità dell’interpretazione della legge sul territorio nazionale."
+  },
+  {
+    "concetto": "sezioni-unite-penali",
+    "definizione": "Collegio di nove magistrati che in Cassazione risolve i contrasti interpretativi e le questioni penali di speciale importanza."
+  },
+  {
+    "concetto": "provvedimenti-ricorribili-per-cassazione",
+    "definizione": "Insieme delle decisioni soggette al controllo di legittimità, comprese le sentenze di appello, quelle inappellabili e alcune ordinanze."
+  },
+  {
+    "concetto": "error-in-procedendo",
+    "definizione": "Violazione di una disposizione processuale assistita da nullità, inutilizzabilità, inammissibilità o decadenza, per cui la Cassazione può verificare direttamente il fatto processuale."
+  },
+  {
+    "concetto": "travisamento-della-prova",
+    "definizione": "Errore decisivo che si verifica quando la sentenza utilizza un’informazione incompatibile con il contenuto effettivo di un atto del processo."
+  },
+  {
+    "concetto": "vizio-di-motivazione",
+    "definizione": "Difetto decisivo dell’argomentazione giudiziale che può consistere nella mancanza della spiegazione, nella sua contraddittorietà o nella manifesta illogicità."
+  },
+  {
+    "concetto": "inammissibilita-del-ricorso-per-cassazione",
+    "definizione": "Esito che impedisce l’esame delle censure di legittimità, anche per motivi fuori catalogo o manifestamente infondati."
+  },
+  {
+    "concetto": "procedimento-in-cassazione",
+    "definizione": "Fase di legittimità che comprende l’esame preliminare del ricorso, la sua assegnazione e la trattazione di regola scritta davanti al collegio."
+  },
+  {
+    "concetto": "annullamento-parziale",
+    "definizione": "Eliminazione di alcune statuizioni della sentenza che lascia divenire irrevocabili le parti prive di connessione essenziale con quelle colpite."
+  },
+  {
+    "concetto": "annullamento-senza-rinvio",
+    "definizione": "Decisione che rimuove la pronuncia viziata senza affidare ad altro giudice un nuovo esame del merito penale."
+  },
+  {
+    "concetto": "giudizio-di-rinvio",
+    "definizione": "Fase rescissoria nella quale il giudice designato dalla Cassazione riesamina le questioni rimaste aperte rispettando la regola di diritto stabilita."
+  },
+  {
+    "concetto": "impugnazioni-straordinarie",
+    "definizione": "Categoria di rimedi tipici che permettono di rimuovere un pregiudizio anche dopo che la decisione penale è divenuta irrevocabile."
+  },
+  {
+    "concetto": "ricorso-straordinario-per-errore-materiale-o-di-fatto",
+    "definizione": "Rimedio dell’art. 625-bis c.p.p. che consente di correggere una svista della Cassazione a vantaggio del condannato."
+  },
+  {
+    "concetto": "errore-di-fatto",
+    "definizione": "Svista decisiva con cui la Cassazione suppone presente o assente un dato che gli atti del suo giudizio mostrano in modo inequivoco."
+  },
+  {
+    "concetto": "provvedimenti-soggetti-a-revisione",
+    "definizione": "Sentenze penali di condanna, pronunce di applicazione concordata della pena e decreti penali che hanno acquisito piena irrevocabilità."
+  },
+  {
+    "concetto": "conflitto-tra-giudicati",
+    "definizione": "Incompatibilità tra fatti storici accertati da due sentenze penali definitive, una delle quali contiene la condanna da rimuovere."
+  },
+  {
+    "concetto": "prova-nuova",
+    "definizione": "Elemento non valutato nemmeno implicitamente nel processo concluso che, da solo o insieme al materiale già esaminato, può giustificare il proscioglimento."
+  },
+  {
+    "concetto": "revisione-per-falsita-o-fatto-reato",
+    "definizione": "Rimedio della lettera d) dell’art. 630 c.p.p. contro una condanna determinata da un illecito penale, ad esempio dalla falsa testimonianza."
+  },
+  {
+    "concetto": "inammissibilita-della-revisione",
+    "definizione": "Chiusura preliminare con ordinanza della corte d’appello quando la domanda contro la condanna definitiva manca dei presupposti o è manifestamente infondata."
+  },
+  {
+    "concetto": "sospensione-dell-esecuzione-nella-revisione",
+    "definizione": "Ordinanza facoltativa della corte d’appello che interrompe provvisoriamente la pena o la misura di sicurezza in attesa della decisione sulla condanna definitiva."
+  },
+  {
+    "concetto": "rescissione-del-giudicato",
+    "definizione": "Impugnazione straordinaria con cui la corte d’appello del distretto originario revoca la sentenza irrevocabile per assenza illegittima e restituisce gli atti al giudice della fase o del grado viziato."
+  },
+  {
+    "concetto": "restituzione-nel-termine-dell-imputato-assente",
+    "definizione": "Strumento dell’art. 175, comma 2.1, c.p.p. che consente di impugnare una sentenza dopo la scadenza ordinaria nei casi dei commi 2 e 3 dell’art. 420-bis c.p.p., lasciando al giudice successivo il controllo sul titolo."
+  },
+  {
+    "concetto": "riparazione-dell-errore-giudiziario",
+    "definizione": "Indennizzo solidaristico per chi ottiene il proscioglimento in revisione e non ha causato la condanna con dolo o colpa grave. Tiene conto anche delle conseguenze personali e familiari."
+  },
+  {
+    "concetto": "procedimento-di-riparazione-dell-errore-giudiziario",
+    "definizione": "Giudizio camerale autonomo che segue il proscioglimento in revisione. La stessa corte d’appello, su domanda scritta entro due anni dal giudicato, decide con ordinanza sull’indennizzo dovuto dallo Stato."
+  },
+  {
+    "concetto": "articolo-46-cedu",
+    "definizione": "Disposizione della Convenzione che obbliga gli Stati a conformarsi alle sentenze definitive nelle controversie di cui sono parti e affida al Comitato dei ministri la vigilanza sull’esecuzione."
+  },
+  {
+    "concetto": "rimedio-per-l-esecuzione-delle-decisioni-europee",
+    "definizione": "Procedura straordinaria con cui la Cassazione valuta l’incidenza concreta sul titolo penale della violazione riconosciuta a Strasburgo e sceglie come eliminarne le conseguenze per il ricorrente."
+  },
+  {
+    "concetto": "riapertura-del-processo",
+    "definizione": "Misura con cui, per dare esecuzione a una decisione di Strasburgo, la Cassazione riporta il giudizio al grado e alla fase della violazione e delimita gli atti precedenti ancora efficaci."
+  },
+  {
+    "concetto": "irrevocabilita-della-sentenza-penale",
+    "definizione": "Qualità della decisione che si forma quando si esauriscono le impugnazioni ordinarie. La possibilità di una revisione rimane compatibile con questa qualità."
+  },
+  {
+    "concetto": "relativita-del-giudicato",
+    "definizione": "Carattere della stabilità penale che ammette interventi successivi tassativi e attribuisce agli accertamenti un peso diverso a seconda del processo in cui vengono invocati."
+  },
+  {
+    "concetto": "esecutivita-della-sentenza-penale",
+    "definizione": "Attitudine del provvedimento a ricevere attuazione anche coattiva. Per il capo che assegna una provvisionale sorge già prima dell’esaurimento delle impugnazioni."
+  },
+  {
+    "concetto": "ne-bis-in-idem",
+    "definizione": "Garanzia che impedisce di sottoporre una persona a un altro processo penale per la medesima vicenda materiale già decisa con pronuncia definitiva, anche cambiando il titolo del reato."
+  },
+  {
+    "concetto": "identita-del-fatto",
+    "definizione": "Corrispondenza storico-naturalistica tra due contestazioni, valutata in base alla condotta, alle conseguenze materiali e al nesso causale, tenendo conto di tempo e luogo."
+  },
+  {
+    "concetto": "sospensione-del-processo-civile-per-pregiudizialita-penale",
+    "definizione": "Arresto della causa di danno in attesa dell’esito dell’accusa, previsto di regola anche per chi ripropone davanti al giudice ordinario la stessa pretesa contro l’imputato dopo essersi costituito parte civile."
+  },
+  {
+    "concetto": "giudicato-di-condanna-nel-giudizio-di-danno",
+    "definizione": "Vincolo che, nella successiva causa risarcitoria, fissa contro il reo la sussistenza dell’episodio, la sua rilevanza come reato e l’autore, lasciando da provare le perdite non ancora liquidate."
+  },
+  {
+    "concetto": "giudicato-di-assoluzione-nel-giudizio-di-danno",
+    "definizione": "Vincolo favorevole all’imputato che può impedire al danneggiato di contestare l’insussistenza del fatto o l’estraneità del suo presunto autore, purché vi sia un accertamento effettivo."
+  },
+  {
+    "concetto": "giudicato-penale-nel-giudizio-disciplinare",
+    "definizione": "Effetto della decisione definitiva che impone all’autorità pubblica di rispettare l’accertamento sull’episodio e sull’autore, lasciandole la valutazione dei doveri di servizio."
+  },
+  {
+    "concetto": "giudicato-penale-in-altri-giudizi",
+    "definizione": "Vincolo disciplinato dall’art. 654 c.p.p. per le controversie su diritti o interessi legittimi diverse da quelle risarcitorie, circoscritto alle risultanze materiali rilevanti e ai partecipanti effettivi."
+  },
+  {
+    "concetto": "ordine-di-esecuzione-della-pena",
+    "definizione": "Provvedimento della procura che identifica il condannato e indica come attuare la sentenza. In caso di detenzione può essere accompagnato da un distinto decreto che ne differisce gli effetti."
+  },
+  {
+    "concetto": "sospensione-dell-ordine-di-esecuzione",
+    "definizione": "Provvedimento della procura che lascia temporaneamente inattuata la carcerazione per consentire di chiedere un’alternativa. Per la stessa condanna il beneficio può essere accordato una volta sola."
+  },
+  {
+    "concetto": "fungibilita-della-custodia-cautelare",
+    "definizione": "Operazione con cui la procura detrae dal tempo da scontare una privazione della libertà già sofferta, anche per altra vicenda, purché successiva al reato per cui procede."
+  },
+  {
+    "concetto": "esecuzione-delle-pene-pecuniarie",
+    "definizione": "Procedura che inizia con l’ingiunzione della procura per multa o ammenda e può sfociare, dopo l’accertamento delle risorse del condannato, nella conversione della parte insoluta."
+  },
+  {
+    "concetto": "esecuzione-delle-pene-sostitutive",
+    "definizione": "Attuazione delle sanzioni applicate nella sentenza al posto della detenzione breve. Il giudice che ha disposto il lavoro ne cura l’avvio, mentre per la semilibertà interviene la magistratura di sorveglianza."
+  },
+  {
+    "concetto": "pene-sostitutive",
+    "definizione": "Gruppo di sanzioni che il giudice può applicare al posto della reclusione o dell’arresto entro soglie di quattro, tre o un anno. Comprende anche il lavoro di pubblica utilità e la pena pecuniaria."
+  },
+  {
+    "concetto": "giudice-dell-esecuzione",
+    "definizione": "Autorità individuata secondo l’art. 665 c.p.p. che decide dopo il giudicato se la pronuncia sia attuabile e risolve i conflitti pratici fra più condanne definitive."
+  },
+  {
+    "concetto": "procedimento-di-esecuzione",
+    "definizione": "Rito dell’art. 666 c.p.p. per risolvere una questione sorta nell’attuare un provvedimento penale. Richiede la partecipazione della procura e del difensore e si conclude di regola con ordinanza."
+  },
+  {
+    "concetto": "continuazione-in-sede-esecutiva",
+    "definizione": "Operazione con cui si ridetermina dopo il giudicato la pena per più reati decisi in processi distinti, quando si riconosce che fin dall’inizio erano compresi in un disegno criminoso comune."
+  },
+  {
+    "concetto": "magistrato-di-sorveglianza",
+    "definizione": "Organo monocratico che controlla gli istituti penitenziari, approva il programma di trattamento e può riesaminare la pericolosità in vista della revoca di una misura di sicurezza."
+  },
+  {
+    "concetto": "tribunale-di-sorveglianza",
+    "definizione": "Collegio specializzato formato da due giudici ordinari e due esperti. Decide sulle misure alternative e sugli appelli in materia di sicurezza personale. In caso di parità prevale il presidente."
+  },
+  {
+    "concetto": "procedimento-di-sorveglianza",
+    "definizione": "Modello processuale dell’art. 678 c.p.p., anche a iniziativa d’ufficio, che adatta il contraddittorio camerale alla valutazione del trattamento penitenziario e della pericolosità."
+  },
+  {
+    "concetto": "affidamento-in-prova-al-servizio-sociale",
+    "definizione": "Misura alternativa che permette di espiare la pena all’esterno con prescrizioni individualizzate, sotto il controllo e con il sostegno del servizio sociale. Può seguire anche una detenzione domiciliare sostitutiva."
+  },
+  {
+    "concetto": "riabilitazione",
+    "definizione": "Beneficio concesso dopo prove costanti ed effettive di buona condotta che rimuove, nei limiti di legge, pene accessorie e altri effetti penali. Per le sanzioni accessorie perpetue occorre una successiva decisione."
+  },
+  {
+    "concetto": "grazia",
+    "definizione": "Provvedimento individuale del Capo dello Stato che rimette in tutto o in parte la pena oppure la commuta. È possibile anche in assenza di domanda o proposta."
+  },
+  {
+    "concetto": "certificati-del-casellario",
+    "definizione": "Documenti ufficiali che attestano le iscrizioni comunicabili per legge secondo la qualità del richiedente e lo scopo della richiesta. Si distinguono dalla visura, che ha soltanto valore informativo."
+  },
+  {
+    "concetto": "cooperazione-giudiziaria-in-materia-penale",
+    "definizione": "Settore nel quale l’Unione coordina l’azione delle autorità nazionali per indagini, giudizi e attuazione delle decisioni sui reati. L’art. 82 TFUE lo fonda sul riconoscimento reciproco."
+  },
+  {
+    "concetto": "estradizione-passiva",
+    "definizione": "Procedimento in cui l’Italia riceve da un altro Stato una domanda di consegna di una persona presente sul suo territorio per sottoporla a un titolo restrittivo o eseguire una condanna."
+  },
+  {
+    "concetto": "doppia-incriminazione",
+    "definizione": "Requisito che impone di controllare se il medesimo fatto concreto costituisca reato sia per la legge dello Stato che chiede la consegna sia per quella dello Stato che riceve la domanda."
+  },
+  {
+    "concetto": "principio-di-specialita-estradizionale",
+    "definizione": "Garanzia che impedisce di sfruttare la consegna per imporre restrizioni della libertà in relazione a un fatto diverso e anteriore. Le convenzioni possono estendere il limite allo stesso giudizio."
+  },
+  {
+    "concetto": "misure-cautelari-ai-fini-estradizionali",
+    "definizione": "Provvedimenti coercitivi funzionali alla futura consegna a uno Stato straniero. La richiesta ordinaria spetta al Ministro e i presupposti escludono l’applicazione diretta degli artt. 273 e 280 c.p.p."
+  },
+  {
+    "concetto": "decreto-ministeriale-di-estradizione",
+    "definizione": "Atto amministrativo con cui il Guardasigilli decide sulla domanda straniera di consegna. Se lo Stato richiedente lascia inutilmente scadere il termine per ritirare la persona, il provvedimento favorevole perde efficacia."
+  },
+  {
+    "concetto": "rogatoria-passiva",
+    "definizione": "Richiesta di assistenza processuale proveniente dall’estero e destinata all’Italia. Se riguarda acquisizioni probatorie spetta alla procura distrettuale provvedere o rivolgersi al giudice per le indagini preliminari."
+  },
+  {
+    "concetto": "rogatoria-attiva",
+    "definizione": "Domanda con cui l’autorità procedente italiana chiede di compiere all’estero attività probatorie, notifiche o comunicazioni per un processo interno. Il canale diretto con l’autorità estera richiede un accordo."
+  },
+  {
+    "concetto": "utilizzabilita-degli-atti-rogati",
+    "definizione": "Verifica della possibilità di impiegare una prova raccolta all’estero su richiesta italiana. Si considerano i limiti fissati dallo Stato esecutore e le difformità per cui la legge prevede l’esclusione."
+  },
+  {
+    "concetto": "ordine-europeo-di-indagine",
+    "definizione": "Provvedimento previsto dalla direttiva 2014/41/UE con cui si richiede a un altro Stato membro vincolato di compiere attività investigative o probatorie oppure di trasmettere prove già disponibili."
+  }
+]

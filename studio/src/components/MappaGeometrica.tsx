@@ -177,9 +177,22 @@ function Strato({ archi, sem, visibili, luce, evidenza, geo }: { archi: ArcoConc
       const c = curvaFra(A, B);
       // Oltre alla curva: gli spazi sopra e sotto le due schede (fra le righe), anche un po' di lato.
       const h = ALTEZZA_ETICHETTA / 2 + 4, extra: [number, number][] = [];
-      for (const dx of [0, -0.3, 0.3, -0.6, 0.6]) for (const [R, y] of [[B, B.t - h], [A, A.b + h], [A, A.t - h], [B, B.b + h]] as const) extra.push([(R.l + R.r) / 2 + dx * (R.r - R.l), y]);
+      const provaLati = (distanze: number[]) => {
+        for (const dx of distanze) {
+          for (const [R, y] of [[B, B.t - h], [A, A.b + h], [A, A.t - h], [B, B.b + h]] as const) {
+            extra.push([(R.l + R.r) / 2 + dx * (R.r - R.l), y]);
+          }
+        }
+      };
+      provaLati([0, -0.3, 0.3, -0.6, 0.6]);
       let q = posaEtichetta(c.punto, larghezzaEtichetta(testoEtichetta(a, sem)), ALTEZZA_ETICHETTA, ostacoli, fatte, extra, limiti), pieno = true;
-      if (!q) { q = posaEtichetta(c.punto, LARGHEZZA_NUMERO, ALTEZZA_ETICHETTA, ostacoli, fatte, extra, limiti); pieno = false; }
+      if (!q) {
+        // Sul telefono una scheda aperta può occupare l'intero spazio sotto la freccia.
+        // Per il solo numero prova anche la parte libera della stessa riga, a lato.
+        provaLati([-1, 1, -1.3, 1.3]);
+        q = posaEtichetta(c.punto, LARGHEZZA_NUMERO, ALTEZZA_ETICHETTA, ostacoli, fatte, extra, limiti);
+        pieno = false;
+      }
       if (q) fatte.push(q);
       out.push({ i, d: c.d, q, pieno });
     }
@@ -394,10 +407,13 @@ function Lezione({ s, modo, chiusi, alterna, onApri, significato, piena, compatt
     for (const x of el.querySelectorAll<HTMLElement>('[data-concetto]')) if (luce.concetti.has(x.dataset.concetto!)) { x.classList.add('mg-c-acceso'); toccati.push(x); }
     return () => { el.classList.remove('mg-in-fuoco'); for (const x of toccati) x.classList.remove('mg-n-centro', 'mg-n-collegato', 'mg-c-acceso'); };
   }, [luce]);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = radice.current, x = aperta && el?.querySelector(`.mg-scheda[data-nodo="${CSS.escape(aperta)}"]`);
     if (!x) return;
     x.classList.add('mg-aperta');
+    // Strato ha misurato prima che la classe fosse applicata. Riposiziona le
+    // etichette con la scheda espansa prima di mostrare il risultato del tocco.
+    setGeo((g) => g && { ...g });
     return () => x.classList.remove('mg-aperta');
   }, [aperta]);
   const annulla = useCallback(() => { setFisso(null); setAperta(null); setFuoco(null); }, []);

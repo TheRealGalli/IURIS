@@ -4,9 +4,12 @@ import { useCorso } from '../lib/data';
 import { contestoCompleta, valutaLacuna } from '../lib/completa';
 import { vociOrdina } from '../lib/ordina';
 import { renderMd } from '../lib/md';
+import { collegaArticoliHtml } from '../lib/letture-client';
+import { useConceptPop } from '../components/ConceptPop';
+import { createPortal } from 'react-dom';
 import { href } from '../lib/router';
 import type { Voto } from '../lib/srs';
-import { ascolta, leggiAdAltaVoce, puntiDetti, puoAscoltare, puoParlare, zitto, type Ascolto } from '../lib/speech';
+import { ascolta, leggiAdAltaVoce, linguaDi, puntiDetti, puoAscoltare, puoParlare, zitto, type Ascolto } from '../lib/speech';
 import type { Domanda } from '../lib/types';
 import { mescolaSenzaPuntiFissi, rifPagine, shuffle } from '../lib/util';
 import { lessicoDelCorso, opzioniVariate } from '../lib/varianti';
@@ -70,9 +73,15 @@ function useTasti(map: Record<string, () => void>, deps: unknown[]) {
   }, deps);
 }
 
+/** Testo di una risposta o di una traccia: le citazioni di articoli («art. 575 c.p.») mostrano la scheda dell'articolo
+ *  sul posto, senza lasciare l'allenamento. */
 function Md({ text, className }: { text: string; className?: string }) {
   const idx = useCorso();
-  return <div className={`prose ${className ?? ''}`} style={{ fontSize: 15.5 }} dangerouslySetInnerHTML={{ __html: renderMd(text, idx.concettoById) }} />;
+  const ref = useRef<HTMLDivElement>(null);
+  // la scheda va nel body: dentro la domanda (animata con transform) la posizione fissa sarebbe sbagliata
+  const pop = useConceptPop(ref, { soloArticoli: true });
+  const html = useMemo(() => collegaArticoliHtml(renderMd(text, idx.concettoById), idx.corso.norme, { soloScheda: true }), [text, idx]);
+  return <><div ref={ref} className={`prose ${className ?? ''}`} style={{ fontSize: 15.5 }} dangerouslySetInnerHTML={{ __html: html }} />{pop && createPortal(pop, document.body)}</>;
 }
 
 function Dopo({ q, ok, testo, voto, onVoto, etichetta }: {
@@ -350,6 +359,7 @@ function Aperta({ q, onVoto, orale }: { q: Q<'aperta'>; onVoto: (v: Voto) => voi
     const a = ascolta(
       (fin, pr) => { const t = (base ? base + ' ' : '') + fin; testoRef.current = t; setTesto(t); setProvv(pr); },
       (e) => { setAscolto(null); setProvv(''); if (e) setErrMic(e); },
+      linguaDi(q.domanda),
     );
     setAscolto(a);
   };

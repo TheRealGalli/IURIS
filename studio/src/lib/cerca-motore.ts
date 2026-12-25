@@ -14,6 +14,22 @@ export interface FileIndice {
   v: number; materia: string; generato: string;
   documenti: [string, string][]; sezioni: [string, string][];
   gruppi: Record<TipoCerca, (RecordGenerico | RecordOriginale)[]>;
+  /** raccolte di norme condivise della materia (codice penale, TFUE…): indici a parte in cerca/_norme/<id>.json,
+   *  uniti alla materia dopo lo scaricamento (unisciRaccolte), una volta sola anche se più materie le hanno */
+  raccolte?: string[];
+}
+
+const indiciRaccolte = new Map<string, Promise<FileIndice['gruppi']['norme']>>();
+/** Aggiunge alle norme della materia gli articoli delle sue raccolte (url = indirizzo dell'indice della materia). */
+export async function unisciRaccolte(file: FileIndice, url: string): Promise<FileIndice> {
+  if (!file.raccolte?.length) return file;
+  const parti = await Promise.all(file.raccolte.map((id) => {
+    const u = url.replace(/[^/]+\.json(?:\?.*)?$/, `_norme/${id}.json`);
+    if (!indiciRaccolte.has(u)) indiciRaccolte.set(u, fetch(u).then((r) => { if (!r.ok) throw new Error(`indice ${id} (${r.status})`); return r.json(); })
+      .then((d: { norme: FileIndice['gruppi']['norme'] }) => d.norme).catch((e) => { indiciRaccolte.delete(u); throw e; }));
+    return indiciRaccolte.get(u)!;
+  }));
+  return { ...file, gruppi: { ...file.gruppi, norme: [...(file.gruppi.norme ?? []), ...parti.flat()] } };
 }
 
 /** Pezzi di testo: [testo, evidenziato]. */

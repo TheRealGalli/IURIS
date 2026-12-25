@@ -1,0 +1,256 @@
+{
+  "documento": "informatica-iuris-v1",
+  "edizione": 1,
+  "id": "u01-l2",
+  "titolo": "Software, sistema operativo e sicurezza informatica",
+  "da": 2,
+  "a": 3,
+  "lezione": "u01-l2",
+  "revisionata": true,
+  "blocchi": [
+    {
+      "id": "p002-b001",
+      "pagina": 2,
+      "markdown": "### Scheda madre, periferiche e sistema binario",
+      "concetti": []
+    },
+    {
+      "id": "p002-b002",
+      "pagina": 2,
+      "markdown": "La **scheda madre** raccoglie i circuiti del sistema e ne coordina l'attività. I singoli componenti sono governati dal *chipset*, composto dal northbridge e dal southbridge: il primo gestisce i dispositivi veloci (RAM, CPU, scheda video), il secondo le unità di ingresso e uscita, facendo da intermediario.",
+      "concetti": []
+    },
+    {
+      "id": "p002-b003",
+      "pagina": 2,
+      "markdown": "Le **periferiche** permettono ai dati di entrare nella macchina e di uscirne. Sono dispositivi di ingresso la tastiera, il mouse, lo scanner e la webcam; sono dispositivi di uscita il monitor e le stampanti (ad impatto, ad aghi, a getto d'inchiostro, laser).",
+      "concetti": []
+    },
+    {
+      "id": "p002-b004",
+      "pagina": 2,
+      "markdown": "I circuiti del computer distinguono solo due livelli di tensione, alto e basso. Per questo vale il **sistema binario**: ogni cifra, detta *bit*, vale 0 oppure 1. Otto bit formano un *[[sistema-binario|byte]]*, e le unità successive si moltiplicano per 1024.",
+      "concetti": [
+        "sistema-binario"
+      ]
+    },
+    {
+      "id": "p002-b005",
+      "pagina": 2,
+      "markdown": "| Unità | Valore |\n|---|---|\n| Byte | 8 bit |\n| Kilobyte (KB) | 1024 byte |\n| Megabyte (MB) | 1024 KB |\n| Gigabyte (GB) | 1024 MB |\n| Terabyte (TB) | 1024 GB |",
+      "concetti": [
+        "sistema-binario"
+      ]
+    },
+    {
+      "id": "p002-b006",
+      "pagina": 2,
+      "markdown": "Le misure non vanno confuse: la frequenza del processore si esprime in hertz (per esempio 4 GHz), mentre la capacità di RAM e dischi si esprime in byte e multipli (16 GB di RAM, 2 TB di disco).",
+      "concetti": [
+        "sistema-binario"
+      ]
+    },
+    {
+      "id": "p002-b007",
+      "pagina": 2,
+      "markdown": "### Software operativo e software applicativo",
+      "concetti": [
+        "software-operativo-e-applicativo"
+      ]
+    },
+    {
+      "id": "p002-b008",
+      "pagina": 2,
+      "markdown": "Con **software** si intende tutto ciò che è fatto di programmi eseguibili dal calcolatore, e si divide in due categorie. Il software **operativo** governa l'intero sistema dialogando con l'hardware collegato; il software **applicativo** serve a compiti specifici, come i programmi per l'ufficio o la posta elettronica. Il rapporto è gerarchico: un'[[software-operativo-e-applicativo|applicazione]] parla con la macchina solo tramite il [[sistema-operativo|sistema operativo]].",
+      "concetti": [
+        "software-operativo-e-applicativo",
+        "sistema-operativo"
+      ]
+    },
+    {
+      "id": "p002-b009",
+      "pagina": 2,
+      "markdown": "Il principale software operativo è il **sistema operativo**, per esempio Windows, che fa da ponte tra macchina e persona. Gestisce le risorse hardware e software mettendole a disposizione dei programmi applicativi e rende all'utente più semplici operazioni complesse.",
+      "concetti": [
+        "sistema-operativo"
+      ]
+    },
+    {
+      "id": "p002-b010",
+      "pagina": 2,
+      "markdown": "### Kernel e shell",
+      "concetti": [
+        "kernel-e-shell"
+      ]
+    },
+    {
+      "id": "p002-b011",
+      "pagina": 2,
+      "markdown": "Il sistema operativo ha due parti. Il **kernel** è il nucleo: governa direttamente processore, memoria e dispositivi di ingresso e uscita, a contatto con la macchina fisica. La **shell** sta all'esterno, vicina all'utente, e ne riceve e interpreta i comandi. Spesso è un'interfaccia grafica (GUI, quella a finestre), ma può essere a riga di comando. [[kernel-e-shell|Kernel e shell]] collaborano, ma sono indipendenti: si può cambiare l'una senza toccare l'altro, e il sistema continua a funzionare.",
+      "concetti": [
+        "kernel-e-shell",
+        "sistema-operativo"
+      ]
+    },
+    {
+      "id": "p002-b012",
+      "pagina": 2,
+      "markdown": "### Multitasking, programmi e processi",
+      "concetti": [
+        "processo-informatico"
+      ]
+    },
+    {
+      "id": "p002-b013",
+      "pagina": 2,
+      "markdown": "Un sistema **[[multitasking|monotasking]]** esegue i programmi uno alla volta; uno **multitasking** ne svolge più insieme, ed è la scelta della quasi totalità dei sistemi attuali, che dividono l'uso della CPU tra i programmi.",
+      "concetti": [
+        "multitasking"
+      ]
+    },
+    {
+      "id": "p002-b014",
+      "pagina": 2,
+      "markdown": "Il **programma** è un insieme statico di istruzioni da eseguire in ordine; il **[[processo-informatico|processo]]** è un'entità dinamica, cioè un programma in esecuzione, a cui il sistema assegna uno spazio di memoria, i dati da elaborare e le variabili. Ogni programma avviato dà vita a un processo, e in un sistema multitasking più processi coesistono. Il Task Manager, richiamabile da Windows con la combinazione CTRL+ALT+CANC, mostra quali processi sono attivi: serve quando il sistema rallenta o si blocca, perché permette di chiudere il processo che causa il problema.",
+      "concetti": [
+        "processo-informatico"
+      ]
+    },
+    {
+      "id": "p003-b001",
+      "pagina": 3,
+      "markdown": "### La struttura a strati del sistema operativo",
+      "concetti": [
+        "sistema-operativo"
+      ]
+    },
+    {
+      "id": "p003-b002",
+      "pagina": 3,
+      "markdown": "La risorsa principale della macchina è il processore. Il sistema operativo organizza perciò una gerarchia di macchine virtuali, in cui ogni strato sfrutta le risorse di quello sottostante. Dal basso verso l'alto troviamo:",
+      "concetti": [
+        "sistema-operativo"
+      ]
+    },
+    {
+      "id": "p003-b003",
+      "pagina": 3,
+      "markdown": "- la macchina fisica reale, con il suo processore e la sua memoria;\n- il gestore dei processi (il kernel), che divide la CPU tra i processi in esecuzione simulando una macchina con più processori;\n- il gestore della memoria, che assegna a ciascuno una quota di RAM;\n- il gestore delle periferiche, che offre ai livelli superiori l'illusione di una macchina in cui a ogni programma spettano un processore, una memoria e alcune periferiche;\n- il [[file-system|file system]], che a sua volta simula una macchina virtuale;\n- le applicazioni, che girano ciascuna sulla propria macchina virtuale.",
+      "concetti": [
+        "file-system",
+        "processo-informatico",
+        "kernel-e-shell"
+      ]
+    },
+    {
+      "id": "p003-b004",
+      "pagina": 3,
+      "markdown": "Tra tutte, la macchina virtuale decisiva è quella dei processi, perché lavora a stretto contatto con l'hardware e ne sfrutta il processore.",
+      "concetti": [
+        "processo-informatico"
+      ]
+    },
+    {
+      "id": "p003-b005",
+      "pagina": 3,
+      "markdown": "### La gestione dei processi e della memoria",
+      "concetti": [
+        "processo-informatico"
+      ]
+    },
+    {
+      "id": "p003-b006",
+      "pagina": 3,
+      "markdown": "Il tempo che la CPU dedica a ciascun programma si chiama **time slice**. Quando scade, il sistema operativo ne memorizza lo stato (il contesto) e passa all'attenzione del processo successivo. Il processo pronto è messo nella coda di **Ready** e, quando tocca a lui, passa allo stato di **Running**, quello di esecuzione. Se per proseguire gli serve una periferica o un dato esterno, finisce in una coda di **Waiting**.",
+      "concetti": [
+        "sistema-operativo",
+        "multitasking",
+        "processo-informatico"
+      ]
+    },
+    {
+      "id": "p003-b007",
+      "pagina": 3,
+      "markdown": "La gerarchia delle memorie comprende cache, RAM e archiviazione persistente. Se il dato manca nella cache può essere già presente in RAM. Se la pagina necessaria è stata spostata su disco, il sistema deve riportarla in memoria. La **memoria virtuale** consente a ciascun processo di usare un proprio spazio di indirizzi, che vengono tradotti in indirizzi fisici. Lo spazio su disco è un possibile supporto alla gestione delle pagine.",
+      "concetti": [
+        "processo-informatico"
+      ]
+    },
+    {
+      "id": "p003-b008",
+      "pagina": 3,
+      "markdown": "### Il file system",
+      "concetti": [
+        "file-system"
+      ]
+    },
+    {
+      "id": "p003-b009",
+      "pagina": 3,
+      "markdown": "I dati della memoria di massa sono gestiti attraverso il **file**, mentre il **file system** è il componente del sistema operativo incaricato di questa gestione. Assegna a ogni file un nome identificativo e una posizione sul supporto. I dati sono organizzati in contenitori virtuali: il più ampio è la radice, che racchiude contenitori più piccoli, le directory (cartelle).",
+      "concetti": [
+        "sistema-operativo",
+        "file-system"
+      ]
+    },
+    {
+      "id": "p003-b010",
+      "pagina": 3,
+      "markdown": "### Sicurezza informatica: virus e malware",
+      "concetti": [
+        "virus-informatico"
+      ]
+    },
+    {
+      "id": "p003-b011",
+      "pagina": 3,
+      "markdown": "La causa principale dei malfunzionamenti è il **virus informatico**, che attiva meccanismi per rendersi invisibile, aggira le protezioni, corrompe i dati e si diffonde in rete. Il *trigger* è la condizione che fa partire l'azione del virus; il *payload* è l'azione vera e propria. **[[virus-informatico|Malware]]** è il termine per tutti i programmi dannosi (da *malicious software*).",
+      "concetti": [
+        "virus-informatico"
+      ]
+    },
+    {
+      "id": "p003-b012",
+      "pagina": 3,
+      "markdown": "Un virus è un programma capace di infettarne altri, modificandoli in modo da inserirvi una propria copia. Se ne distinguono vari tipi:",
+      "concetti": [
+        "virus-informatico"
+      ]
+    },
+    {
+      "id": "p003-b013",
+      "pagina": 3,
+      "markdown": "- il virus macro colpisce i file creati da applicazioni che usano le macro;\n- il virus polimorfo ha una parte cifrata (il virus vero e proprio) e una che la decifra e la esegue;\n- il virus stealth usa tecniche per sfuggire ai controlli degli [[antivirus-e-firewall|antivirus]];\n- il retrovirus attacca gli antivirus per neutralizzarli.",
+      "concetti": [
+        "antivirus-e-firewall",
+        "virus-informatico",
+        "file-system"
+      ]
+    },
+    {
+      "id": "p003-b014",
+      "pagina": 3,
+      "markdown": "I **worm** si propagano rapidamente in rete, ma non sono considerati virus perché non devono agganciarsi ad altri programmi: sono indipendenti. I **cavalli di Troia** sono invece programmi che operano di nascosto per produrre effetti dannosi; si presentano come software utile, ma sono in realtà strumenti di attacco.",
+      "concetti": [
+        "virus-informatico"
+      ]
+    },
+    {
+      "id": "p003-b015",
+      "pagina": 3,
+      "markdown": "### Antivirus e firewall",
+      "concetti": [
+        "antivirus-e-firewall"
+      ]
+    },
+    {
+      "id": "p003-b016",
+      "pagina": 3,
+      "markdown": "L'**antivirus** cerca i virus in due modi: consulta un archivio dei virus già noti e compie una ricerca euristica, che intercetta quelli non ancora conosciuti. Il *behavior blocker* protegge il sistema dalle azioni tipiche dei programmi malevoli. Il **firewall**, hardware o software, si colloca tra internet e la rete locale: filtra i pacchetti in transito e blocca quelli pericolosi.",
+      "concetti": [
+        "antivirus-e-firewall",
+        "virus-informatico"
+      ]
+    }
+  ]
+}

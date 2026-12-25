@@ -34,3 +34,11 @@
 .norme-ris-abrogato { opacity: .55; }
 .norme-libro { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 14px 0 0; }
 .norme-libro .select { flex: 1; min-width: 220px; }
+/* raccolte di norme condivise (codice penale, TFUE…) accanto all'atto della materia */
+.norme-raccolte { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.norme-raccolte .chip { text-decoration: none; }
+.norme-avviso { margin: 4px 0 10px; padding: 10px 12px; border-radius: 10px; background: var(--gold-soft); color: var(--ink); font-size: 14.5px; line-height: 1.5; }
+/* commi già numerati nel testo («1.», «1-bis.»): niente numero automatico */
+.norma-commi.norma-numerati { list-style: none; padding-left: 0; }
+.norma-numerati .norma-lettera { margin-left: 1.2em; }
+.norma-ex { margin: 8px 0 0; }

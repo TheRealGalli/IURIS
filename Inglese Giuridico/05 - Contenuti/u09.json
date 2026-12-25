@@ -1,0 +1,2334 @@
+{
+  "id": "u09",
+  "ordine": 9,
+  "titolo": "Professioni legali, property, contract e tort",
+  "capitolo": "English for Law, capp. 2 (fine) e 3",
+  "pagine": [
+    48,
+    52
+  ],
+  "abstract": "Il diritto dei beni (ownership e possession), il contratto di common law (formazione, consideration, vizi, estinzione) e l'illecito civile (tort): negligence, trespass, nuisance e defamation, con il lessico per esporli in inglese.",
+  "note": "Unità integrativa: serve per il lessico e per le tracce dell'esame. Attenzione: il contract e il tort inglesi non coincidono con il contratto e con la responsabilità extracontrattuale del codice civile.",
+  "noteRedazione": [
+    "Pagine IURIS 48-52 (testo IURIS g4), che riscrivono le pp. 48-52 dell'ossatura (riassunto di «English for Law», cap. 2 in fine e cap. 3). Nessuna integrazione da extra.txt.",
+    "p. 48: la fonte scrive «possess by consens»; nel testo IURIS: possession acquisita con e senza consenso del proprietario. Errori di lingua della fonte (consensus ad idem, iuridic, etc.) non riportati: inglese citato solo in forma corretta.",
+    "p. 49: la fonte chiama «executor consideration» quella che sarà eseguita in futuro: corretto in executory consideration. La frase «a contract is cancelled when there are vitiating factors» è resa con set aside (annullato) e void/voidable, che sono le conseguenze descritte alla p. 50.",
+    "p. 50: la fonte dice che nella misrepresentation il contratto è voidable e nell'errore sull'oggetto void: riportati. Errore: «mistake as to subject matter» è il caso in cui le parti intendono cose diverse (mistake sull'oggetto, impedisce il consensus ad idem). Estinzione: performance, agreement, breach, frustration.",
+    "p. 50: la traccia d'esame Rizzi 01 (conditions/warranties) non è nelle fonti: nella lezione u09-l2 è stato aggiunto un breve paragrafo da manuale (condition: clausola essenziale, la cui violazione consente di risolvere il contratto e di chiedere i damages; warranty: clausola accessoria, la cui violazione dà solo diritto ai damages). Non verificato su fonti ufficiali: formulazione prudente, vedi file dei dubbi.",
+    "p. 51: la «negligence» è definita nella fonte come interferenza non intenzionale con la persona o i beni altrui, con violazione del dovere di diligenza. Gli elementi sono quattro (duty, breach, causation, foreseeability): resi nella sintesi.",
+    "p. 52: la fonte distingue libel (forma permanente) e slander (forma temporanea, di solito orale). Defamation Act 2013, s. 1: la dichiarazione è diffamatoria solo se ha causato o può causare un danno serio alla reputazione, in vigore dal 1 gennaio 2014 (legislation.gov.uk, verificato il 15 dicembre 2026).",
+    "Verifica (dicembre 2026): testo IURIS confrontato con le pp. 48-52 (p. 50: tolto un titoletto senza contenuto; «omissione» corretto in «violazione» tra gli elementi della negligence); controllati Defamation Act 2013 e Donoghue v Stevenson. Corrette quattro relazioni (verso di negligence, assault e battery, duty of care), una risposta sulla capacity e le chiuse generiche delle tracce aperte.",
+    "Riscontro d3 (15 dicembre 2026): il paragrafo su conditions e warranties corrisponde alla Sale of Goods Act 1979, s. 11(3) (legislation.gov.uk/ukpga/1979/54/section/11): condition = violazione che consente di trattare il contratto come risolto; warranty = solo damages."
+  ],
+  "lezioni": [
+    {
+      "id": "u09-l1",
+      "titolo": "Professioni legali, property e formazione del contratto",
+      "pagine": [
+        48,
+        49
+      ],
+      "minuti": 55,
+      "sintesi": "### Magistrates e judges\nNel sistema inglese esistono due figure di giudice. I *magistrates* sono giudici onorari che siedono nelle *Magistrates' Courts*, le corti inferiori che trattano la maggior parte dei procedimenti penali; i *judges* siedono nelle corti superiori, cioè la *High Court*, la *Court of Appeal* e la *Supreme Court*. Per il resto delle professioni (*lawyer*, *solicitor*, *barrister*) si veda l'unità 8, *Il linguaggio giuridico e le partizioni del diritto*.\n\n### Il property law: ownership e possession\nIl [[property-law|*property law*]] (diritto dei beni) regola le varie forme di appartenenza dei beni immobili (*real property*) e dei beni mobili (*personal property*). Due concetti vanno tenuti distinti. L'[[ownership|*ownership*]] è il diritto esclusivo di usare, possedere e disporre di un bene. Si fonda sul titolo legittimo di chi ha sulla cosa un interesse superiore, derivante dalla legge o da un accordo. Può avere per oggetto cose materiali o immateriali, e il proprietario può trasferire (*alienate*) il proprio diritto, per esempio disponendone per il tempo successivo alla morte.\n\nLa [[possession|*possession*]] è invece il grado di controllo effettivo sul bene unito all'intenzione di usarlo, la *intention to possess*. Si può controllare in questo modo soltanto una cosa materiale. Se Anna presta la sua bicicletta a Marco, Anna resta proprietaria (*owner*) e Marco ha la *possession*: controlla di fatto la bici e la usa, ma non ne è titolare. Un interesse sul bene si acquista di solito con una transazione consensuale con il precedente proprietario (*possession by consent*). Ma il bene può passare da una persona all'altra senza il consenso del proprietario (*possession without consent*): succede, per esempio, quando il proprietario fallisce o quando il bene è preso in esecuzione di una sentenza di condanna.\n\n| | Ownership | Possession |\n|---|---|---|\n| Natura | diritto giuridico sul bene | controllo di fatto sul bene |\n| Fondamento | titolo legittimo (*rightful title*) | controllo più *intention to possess* |\n| Oggetto | cose materiali e immateriali | solo cose materiali |\n| Trasferimento | alienazione, anche per testamento | con o senza il consenso del proprietario |\n\n### Il contratto e il consensus ad idem\nIl *contract* è un accordo giuridicamente vincolante tra due parti, cioè un accordo che la legge tutela. Il suo tratto essenziale è la promessa di A a B di compiere o non compiere certi atti: l'offerta di una promessa diventa promessa vincolante con l'accettazione. L'accordo si dice [[consensus-ad-idem|*consensus ad idem*]] («consenso sulla stessa cosa»), perché occorre il consenso comune delle parti perché abbia effetto vincolante: se le parti intendono cose diverse, non c'è contratto.\n\nUn esempio: A scrive a B «ti vendo la mia auto per 5.000 sterline». È un'offerta (*offer*). Se B risponde «accetto», c'è accettazione (*acceptance*) e l'accordo è concluso; se risponde «te ne do 4.000», non accetta, ma formula una controfferta (*counter-offer*), che a sua volta può essere accettata o respinta. L'accettazione deve quindi coincidere con l'offerta, altrimenti manca il consensus ad idem.\n\n### I requisiti per formare un contratto\nPer formare un contratto servono alcuni elementi essenziali. Il primo è l'[[offer-and-acceptance|*offer and acceptance*]]: una parte deve fare un'offerta chiara e l'altra accettarla in modo altrettanto chiaro. Il secondo è l'[[intention-to-create-legal-relations|*intention to create legal relations*]]: entrambe le parti devono voler concludere un contratto giuridicamente vincolante, e non un semplice accordo amichevole o sociale: di regola gli accordi tra familiari o amici non sono vincolanti, mentre quelli commerciali sì. Seguono:\n- la *capacity* (capacità legale): non l'hanno pienamente i minori, gli incapaci di intendere e chi è talmente ubriaco o drogato da non capire quel che fa;\n- il *consent* (consenso): deve essere genuino e dato liberamente, senza [[duress|*duress*]] né *undue influence*;\n- la [[consideration|*consideration*]], cioè il corrispettivo;\n- la liceità dello scopo (*legality of purpose*): è escluso il contratto il cui fine sia commettere un reato, un illecito civile o una frode;\n- la forma richiesta dalla legge: il contratto può essere *simple* o *parol*, in parte orale e in parte scritto, implicito o *quasi-contract*; in generale il diritto inglese non impone una forma particolare, ma alcuni contratti, come quelli che trasferiscono diritti sulla terra, devono essere scritti;\n- l'assenza di [[vitiating-factors|*vitiating factors*]] (fattori viziati): se manca uno dei requisiti il contratto sarà [[void-and-voidable|*void*]] o *voidable*.\n\n### La consideration\nL'accordo deve essere sostenuto dalla [[consideration|*consideration*]]: ciò che le parti danno o accettano in cambio della promessa. Può consistere nella fornitura di beni, nella prestazione di servizi o nel pagamento di denaro. Si distingue in *executed consideration*, già eseguita, in *executory consideration*, che sarà eseguita in futuro, e in *past consideration*, cioè una promessa mantenuta prima della formazione del contratto: quest'ultima non basta a vincolare l'altra parte. Esempio: se il venditore consegna un'auto oggi e il compratore promette di pagarla domani, la consegna è *executed* e la promessa di pagamento *executory*; se invece il compratore promette di pagare un'auto già consegnata la settimana prima senza alcun accordo, il pagamento promesso è *past consideration*.\n\n### Lessico essenziale\n| Termine | Traduzione | Frase modello |\n|---|---|---|\n| [[ownership|*ownership*]] | proprietà | Ownership is the exclusive right to use and dispose of property. |\n| [[possession|*possession*]] | possesso | Possession requires actual control and the intention to possess. |\n| *offer* | offerta | The seller made an offer to sell the car for £5,000. |\n| *acceptance* | accettazione | The buyer's acceptance made the agreement binding. |\n| [[consideration|*consideration*]] | corrispettivo | A promise must be supported by consideration. |\n| *capacity* | capacità legale | Minors do not have full contractual capacity. |\n| [[void-and-voidable|*void*]] | nullo | A void contract has no legal effect. |\n| *voidable* | annullabile | A voidable contract may be set aside by the injured party. |",
+      "puntiChiave": [
+        "Il property law regola beni immobili (real property) e beni mobili (personal property); il diritto esclusivo di usare, possedere e disporre è l'ownership.",
+        "La possession è controllo effettivo del bene più intention to possess; può essere acquisita con il consenso del proprietario o senza.",
+        "Il contract è un accordo giuridicamente vincolante, formato da offer and acceptance, con il consensus ad idem delle parti.",
+        "Gli elementi del contratto sono: offerta e accettazione, intenzione di creare rapporti legali, capacità, consenso genuino, consideration, liceità dello scopo, forma e assenza di vizi.",
+        "La consideration è ciò che si dà in cambio della promessa e può essere executed, executory o past; la past consideration non vincola l'altra parte.",
+        "Se manca un requisito il contratto è void (nullo) o voidable (annullabile).",
+        "Non hanno piena capacità i minori, gli incapaci di intendere e chi è ubriaco o drogato a tal punto da non capire."
+      ],
+      "memoria": [
+        {
+          "voce": "real property e personal property",
+          "dettaglio": "beni immobili e beni mobili"
+        },
+        {
+          "voce": "intention to possess",
+          "dettaglio": "elemento soggettivo della possession"
+        },
+        {
+          "voce": "consensus ad idem",
+          "dettaglio": "consenso comune delle parti"
+        },
+        {
+          "voce": "offer and acceptance",
+          "dettaglio": "primo requisito del contratto"
+        },
+        {
+          "voce": "executed, executory, past consideration",
+          "dettaglio": "tre tipi di corrispettivo"
+        },
+        {
+          "voce": "void o voidable",
+          "dettaglio": "conseguenza della mancanza di un requisito"
+        }
+      ],
+      "concetti": [
+        "property-law",
+        "ownership",
+        "possession",
+        "contract-law",
+        "consensus-ad-idem",
+        "offer-and-acceptance",
+        "intention-to-create-legal-relations",
+        "consideration",
+        "vitiating-factors",
+        "void-and-voidable"
+      ]
+    },
+    {
+      "id": "u09-l2",
+      "titolo": "Vizi, inadempimento ed estinzione del contratto",
+      "pagine": [
+        50,
+        50
+      ],
+      "minuti": 40,
+      "sintesi": "### Come finisce un contratto\nUn contratto non dura per sempre né è sempre valido: può finire perché viene annullato (*set aside*) a causa di un vizio nella sua formazione, oppure perché si estingue ([[discharge-of-contract|*discharge*]]) dopo essere stato validamente concluso. Sono due situazioni diverse: nella prima il problema nasce al momento della conclusione, nella seconda dopo. La differenza decide quali rimedi sono disponibili e, soprattutto, se il contratto ha mai prodotto effetti. Per questo conviene sempre chiedersi prima se il contratto è valido, poi se è stato eseguito.\n\n### I vitiating factors: duress, undue influence, mistake, misrepresentation\nI [[vitiating-factors|*vitiating factors*]] sono i fattori che viziano il consenso e rendono il contratto [[void-and-voidable|*void*]] o *voidable*. Il primo è la [[duress|*duress*]] (coercizione): una pressione, con forza fisica effettiva o minacciata, esercitata su chi non ha alcuna alternativa concreta all'accettazione delle condizioni dettate da chi la esercita. Vi si affianca l'*undue influence* (influenza indebita): una pressione impropria esercitata da una persona nella quale l'altra parte aveva riposto fiducia a proposito di un negozio. Qui si abusa di una posizione di influenza privilegiata: pensiamo al consulente di fiducia che spinge un cliente anziano a firmare un atto a proprio favore.\n\nIl secondo fattore è il [[mistake-in-contract|*mistake*]] (errore): una convinzione erronea su una questione di fatto o di diritto. Il diritto ne riconosce tre tipi:\n- l'errore sull'oggetto, che impedisce il [[consensus-ad-idem|*consensus ad idem*]] delle parti e rende il contratto *void*;\n- l'errore sull'esistenza dell'oggetto, quando questo non esiste più al momento della conclusione del contratto: anche qui il contratto è *void*;\n- l'errore sull'identità dell'altra parte, quando si crede di trattare con una persona e invece si tratta con un'altra: il contratto è *void* se l'intenzione era di contrattare solo con quella persona.\n\nIl *mistake* sull'identità si vede con un esempio: Paolo offre un quadro a Carla convinto di trattare con un noto collezionista, mentre Carla è un'altra persona che si è finta tale; se Paolo voleva vendere solo a quel collezionista, il contratto è *void*. Se invece l'errore riguarda soltanto una qualità secondaria del bene, di norma non basta.\n\nIl terzo fattore è la [[misrepresentation|*misrepresentation*]]: una falsa dichiarazione di fatti, fatta da una parte durante le trattative, che induce l'altra a concludere. Rende il contratto *voidable*: chi l'ha subita può chiedere l'annullamento (*rescission*), cioè di essere riportato alla situazione di prima, e in certi casi anche il risarcimento dei danni. Per esempio, chi vende un'auto affermando falsamente che non ha mai subìto incidenti e induce così l'acquisto commette una *misrepresentation*.\n\n### Void e voidable a confronto\nLa differenza tra contratto [[void-and-voidable|*void*]] e *voidable* è decisiva. Un contratto *void* non ha mai prodotto effetti: nessuno può pretenderne l'esecuzione e la situazione è come se non fosse mai stato concluso. Un contratto *voidable* è invece valido finché la parte lesa non lo annulla: spetta a lei scegliere se confermarlo o chiederne l'annullamento, e se aspetta troppo o lo conferma con il proprio comportamento perde il rimedio.\n\n| | *Void* | *Voidable* |\n|---|---|---|\n| Effetti | nessuno, fin dall'inizio | validi finché non si annulla |\n| Chi decide | nessuno: l'invalidità è oggettiva | la parte lesa |\n| Casi tipici | [[mistake-in-contract|*mistake*]] | [[misrepresentation|*misrepresentation*]], [[duress|*duress*]], *undue influence* |\n\n| Vizio | Che cosa è | Effetto sul contratto |\n|---|---|---|\n| *duress* | pressione fisica o minacciata, senza alternative | annullabile (*voidable*) |\n| *undue influence* | pressione impropria da chi gode di fiducia | annullabile |\n| *mistake* (sull'oggetto, esistenza, identità) | convinzione erronea su fatto o diritto | nullo (*void*) |\n| *misrepresentation* | falsa dichiarazione di fatto che induce a contrarre | annullabile |\n\n### Il discharge: le quattro vie\nIl *discharge of contract* libera le parti dalle obbligazioni e chiude il contratto. Avviene in quattro modi:\n- per *performance*, l'esecuzione: entrambe le parti adempiono le obbligazioni; è il modo normale e più frequente, come quando il venditore consegna e il compratore paga;\n- per *agreement*: le parti convengono di modificare il contratto e si forma un nuovo contratto, che sostituisce il precedente, per esempio spostando la data di consegna;\n- per [[breach-of-contract|*breach of contract*]], l'inadempimento: una parte rifiuta di eseguire le proprie obbligazioni; la parte lesa ha diritto ai [[damages|*damages*]] e, se la clausola violata è essenziale, può considerare chiuso il contratto;\n- per [[frustration-of-contract|*frustration*]]: gli obblighi diventano impossibili da eseguire, senza colpa di nessuna parte.\n\nLa *frustration* ricorre, per esempio, quando un concerto affittato per una sera non si può tenere perché il teatro è distrutto da un incendio: nessuna delle due parti ha colpa e il contratto si estingue. È una soluzione eccezionale: non basta che l'esecuzione sia diventata più costosa o più gravosa, perché l'evento deve rendere l'adempimento impossibile o radicalmente diverso da ciò che le parti avevano previsto.\n\n### Conditions e warranties\nLe clausole di un contratto non hanno tutte lo stesso peso. Una *condition* è un termine essenziale: se è violata, la parte lesa può considerare finito il contratto e chiedere anche il risarcimento ([[damages|*damages*]]). Una *warranty* è un termine accessorio: la sua violazione dà diritto soltanto ai *damages*, ma non permette di sciogliere il contratto. Il tema conta nell'inadempimento e nel discharge: ne dipendono i rimedi. Se in un contratto di vendita il termine di consegna è essenziale e il venditore consegna con un mese di ritardo, il compratore può rifiutare la merce e chiedere i *damages*; se la violazione riguarda solo una clausola accessoria, come un dettaglio dell'imballaggio, deve tenere il contratto e chiedere soltanto il risarcimento.\n\n### Lessico essenziale\n| Termine | Traduzione | Frase modello |\n|---|---|---|\n| [[duress|*duress*]] | coercizione | The contract was signed under duress. |\n| *undue influence* | influenza indebita | The court found undue influence by the adviser. |\n| [[mistake-in-contract|*mistake*]] | errore | A fundamental mistake may make a contract void. |\n| [[misrepresentation|*misrepresentation*]] | falsa dichiarazione | The contract is voidable for misrepresentation. |\n| [[discharge-of-contract|*discharge*]] | estinzione | Performance is the normal way of discharge. |\n| [[breach-of-contract|*breach of contract*]] | inadempimento | The buyer sued for breach of contract. |\n| [[frustration-of-contract|*frustration*]] | sopravvenuta impossibilità | The war frustrated the contract. |\n| *to set aside* | annullare | The court set the contract aside. |",
+      "puntiChiave": [
+        "Un contratto può essere annullato per un vizio della formazione (set aside) oppure estinguersi dopo la conclusione (discharge).",
+        "I vitiating factors sono duress, undue influence, mistake e misrepresentation: rendono il contratto void o voidable.",
+        "Duress e undue influence sono pressioni: la prima fisica o minacciata, la seconda esercitata da chi gode di fiducia.",
+        "Il mistake può riguardare l'oggetto, la sua esistenza o l'identità dell'altra parte: in questi casi il contratto è void.",
+        "La misrepresentation è una falsa dichiarazione di fatto durante le trattative: il contratto è voidable.",
+        "Il discharge avviene per performance, agreement, breach of contract o frustration.",
+        "Una condition è un termine essenziale; una warranty è accessoria e dà diritto soltanto ai damages."
+      ],
+      "memoria": [
+        {
+          "voce": "duress",
+          "dettaglio": "pressione fisica effettiva o minacciata"
+        },
+        {
+          "voce": "tre mistakes",
+          "dettaglio": "oggetto, esistenza dell'oggetto, identità della parte"
+        },
+        {
+          "voce": "misrepresentation",
+          "dettaglio": "contratto voidable"
+        },
+        {
+          "voce": "quattro discharge",
+          "dettaglio": "performance, agreement, breach, frustration"
+        },
+        {
+          "voce": "condition e warranty",
+          "dettaglio": "termine essenziale e accessorio"
+        }
+      ],
+      "concetti": [
+        "vitiating-factors",
+        "duress",
+        "mistake-in-contract",
+        "misrepresentation",
+        "void-and-voidable",
+        "discharge-of-contract",
+        "breach-of-contract",
+        "frustration-of-contract",
+        "consensus-ad-idem"
+      ]
+    },
+    {
+      "id": "u09-l3",
+      "titolo": "Il tort e le sue figure",
+      "pagine": [
+        51,
+        52
+      ],
+      "minuti": 50,
+      "sintesi": "### Che cos'è il tort\nIl [[tort|*tort*]] è un illecito civile, cioè un torto che deriva da un'azione o da un'omissione e per il quale la legge prevede come rimedio più comune e importante il risarcimento in denaro. Si tratta di *unliquidated damages*, somme non fissate in anticipo ma determinate dal giudice, in contrapposizione ai *liquidated damages*, stabiliti prima (per esempio da una clausola penale). Lo scopo del risarcimento nel *tort* è riportare la persona lesa nella posizione in cui si sarebbe trovata se l'illecito non fosse avvenuto. La maggior parte dei *torts* dà luogo ad azione solo se ha causato un danno. Il diritto inglese non conosce un unico principio generale di responsabilità, ma tante figure distinte: negligence, trespass, nuisance, defamation. Lo stesso fatto può essere anche un reato: chi colpisce una persona commette [[assault-and-battery|*battery*]], illecito civile, e può essere processato anche in sede penale, con regole di prova più rigorose (unità 11, *Processo penale, processo civile e diritto dell'Unione*).\n\n### La negligence e il duty of care\nLa [[negligence|*negligence*]] è l'interferenza non intenzionale con la persona o con i beni altrui. Mette l'accento sulla violazione di un dovere di diligenza ([[duty-of-care|*duty of care*]]), cioè dell'obbligo di tenere il comportamento adeguato, che provoca un danno o una perdita a un altro. Chi agisce in giudizio, il [[claimant-and-defendant|*claimant*]], deve dimostrare quattro cose:\n- c'era un dovere di agire con diligenza;\n- il dovere non è stato rispettato (*breach*);\n- la violazione ha causato direttamente il danno (*causation*);\n- il danno era ragionevolmente prevedibile (*foreseeability*).\n\nIl *duty of care* non esiste in ogni rapporto: esiste quando una persona, con la sua condotta, può ragionevolmente danneggiare un'altra, come il medico verso il paziente o il produttore verso il consumatore. Il parametro è quello di una persona ragionevole e prudente nella stessa situazione. L'esempio classico è il guidatore che, per distrazione, investe un pedone: ha il dovere di guidare con attenzione, non l'ha fatto, il danno è la conseguenza diretta e prevedibile. Nella sentenza *Donoghue v Stevenson* (1932) la *House of Lords* affermò che chi produce un bene deve diligenza al consumatore finale: è la base del dovere di diligenza moderno.\n\n### Il trespass\nIl [[trespass|*trespass*]] è l'interferenza intenzionale e diretta con la persona, la terra o i beni di un altro. Ha tre forme. Il *trespass to person* comprende l'[[assault-and-battery|*assault*]] (mettere qualcuno nel timore di subire immediata violenza fisica), la *battery* (applicare direttamente la forza fisica a qualcuno, anche senza produrre una lesione) e la *false imprisonment* (impedire a qualcuno di muoversi liberamente). Il *trespass to goods* è l'interferenza intenzionale o negligente con beni che appartengono a un altro o sono in suo possesso. Il *trespass to land* è l'interferenza intenzionale o negligente con un terreno in possesso altrui e può consistere in tre cose: entrare nel terreno, rimanervi o collocare o gettare oggetti.\n\n### Le difese del trespasser\nChi è convenuto per [[trespass|*trespass*]] ha tre difese. Il *consent*: nell'azione per [[assault-and-battery|*battery*]] il convenuto non risponde se l'attore era d'accordo e l'atto aveva uno scopo socialmente utile (pensiamo a un intervento chirurgico). La *necessity*: non risponde se prova di essere stato costretto dalle circostanze a evitare un danno maggiore. L'*inevitable accident*: non risponde se dimostra che l'incidente non si sarebbe potuto evitare con la diligenza e l'abilità ordinarie.\n\n### Nuisance e defamation\nLa [[nuisance|*nuisance*]] è l'interferenza indiretta e irragionevole con il fondo altrui: non si entra nel terreno, ma se ne compromette il godimento. Si distingue in *private nuisance*, quando l'uso o il godimento del fondo di una persona è compromesso in modo irragionevole dalle attività del vicino (un'officina rumorosa), e *public nuisance*, quando il vicino compie un atto che incide in modo materiale su comodità, salute o sicurezza della collettività, come chi blocca una strada pubblica o scarica fumi nocivi su un intero quartiere.\n\nLa [[defamation|*defamation*]] è la pubblicazione di una dichiarazione che può ledere la buona reputazione di un'altra persona. Per esempio, un articolo di giornale che afferma falsamente che un commerciante froda i clienti è *libel*; la stessa accusa pronunciata a voce davanti a un gruppo di persone è *slander*. Le forme sono due: il *libel*, dichiarazione diffamatoria in forma permanente (per esempio scritta), e lo *slander*, dichiarazione in forma temporanea, quasi sempre pronunciata a voce. Aggiornamento: il *Defamation Act 2013* richiede, dal 1° gennaio 2014, che la dichiarazione abbia causato o possa causare un danno serio (*serious harm*) alla reputazione.\n\n| Figura | Tipo di interferenza | Oggetto |\n|---|---|---|\n| [[negligence|*negligence*]] | non intenzionale, violazione del dovere di diligenza | persona o beni |\n| [[trespass|*trespass*]] | intenzionale e diretta | persona, beni, terreno |\n| *nuisance* | indiretta e irragionevole | uso del fondo o sicurezza pubblica |\n| *defamation* | pubblicazione lesiva | reputazione (libel o slander) |\n\n### Lessico essenziale\n| Termine | Traduzione | Frase modello |\n|---|---|---|\n| [[tort|*tort*]] | illecito civile | A tort is a civil wrong that leads to compensation. |\n| [[negligence|*negligence*]] | negligenza | The claimant sued the driver in negligence. |\n| [[duty-of-care|*duty of care*]] | dovere di diligenza | Doctors owe a duty of care to their patients. |\n| [[trespass|*trespass*]] | violazione della sfera altrui | Entering another's land without permission is trespass. |\n| [[assault-and-battery|*assault*]] | minaccia di violenza | Assault means putting someone in fear of immediate force. |\n| *battery* | percossa | Battery is the direct application of physical force. |\n| [[nuisance|*nuisance*]] | molestia al godimento del fondo | The noise from the factory was a nuisance. |\n| *libel* | diffamazione in forma permanente | The newspaper article was libel. |",
+      "puntiChiave": [
+        "Il tort è un illecito civile: il rimedio tipico sono i damages, qui di regola unliquidated, per riportare la parte lesa alla posizione di prima.",
+        "La negligence richiede un duty of care, una breach, un nesso causale diretto e un danno prevedibile.",
+        "Il trespass è interferenza intenzionale e diretta con persona, beni o terreno: assault, battery e false imprisonment sono le forme contro la persona.",
+        "Le difese al trespass sono consent, necessity e inevitable accident.",
+        "La nuisance è un'interferenza indiretta e irragionevole con il fondo altrui: private se colpisce un vicino, public se colpisce la collettività.",
+        "La defamation può essere libel (forma permanente) o slander (forma temporanea, di solito orale).",
+        "Dal 2014 il Defamation Act 2013 richiede un serious harm alla reputazione."
+      ],
+      "memoria": [
+        {
+          "voce": "unliquidated damages",
+          "dettaglio": "risarcimento determinato dal giudice"
+        },
+        {
+          "voce": "quattro elementi",
+          "dettaglio": "duty, breach, causation, foreseeability"
+        },
+        {
+          "voce": "Donoghue v Stevenson (1932)",
+          "dettaglio": "dovere di diligenza verso il consumatore"
+        },
+        {
+          "voce": "assault, battery, false imprisonment",
+          "dettaglio": "trespass to person"
+        },
+        {
+          "voce": "libel e slander",
+          "dettaglio": "forma permanente e temporanea"
+        },
+        {
+          "voce": "Defamation Act 2013",
+          "dettaglio": "serious harm"
+        }
+      ],
+      "concetti": [
+        "tort",
+        "negligence",
+        "duty-of-care",
+        "trespass",
+        "assault-and-battery",
+        "nuisance",
+        "defamation",
+        "damages"
+      ]
+    }
+  ],
+  "concetti": [
+    {
+      "id": "property-law",
+      "nome": "Property law",
+      "tipo": "concetto",
+      "alias": [
+        "diritto dei beni",
+        "diritto di proprietà inglese",
+        "law of property"
+      ],
+      "breve": "Branca del diritto privato inglese che regola le varie forme di proprietà dei beni immobili (real) e mobili (personal).",
+      "definizione": "Il *property law* (diritto dei beni) è la branca del diritto privato inglese che regola le varie forme di appartenenza dei beni: i beni immobili (*real property*, soprattutto i terreni) e i beni mobili (*personal property*). Disciplina i diritti che possono sorgere in relazione alle diverse forme di proprietà e il loro trasferimento, in vita o dopo la morte. Le due nozioni fondamentali sono *ownership* e *possession*, che l'inglese tiene distinte. Insieme a *contract law* e *tort law* è una delle tre aree del diritto privato. Non coincide con la nostra «proprietà» del codice civile, perché il vocabolario e le categorie inglesi sono diversi.",
+      "pagine": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "ownership",
+      "nome": "Ownership",
+      "tipo": "istituto",
+      "alias": [
+        "proprietà (nel diritto inglese)",
+        "titolo di proprietà"
+      ],
+      "breve": "Diritto esclusivo di usare, possedere e disporre di un bene, fondato su un titolo legittimo.",
+      "definizione": "L'*ownership* è il diritto esclusivo di usare, possedere e disporre di un bene. Si fonda sul titolo legittimo (*rightful title*) di chi ha sulla cosa un interesse superiore, derivante dalla legge o da un accordo. Può riguardare cose materiali (*corporeal*) o immateriali (*incorporeal*), e il proprietario può trasferire (*alienate*) il proprio diritto, per esempio anche per il tempo successivo alla sua morte. Va distinto dalla *possession*, che è il controllo di fatto sul bene: chi possiede non è necessariamente proprietario. Indica la proprietà del diritto inglese, che non coincide con quella del nostro codice civile.",
+      "pagine": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "possession",
+      "nome": "Possession",
+      "tipo": "istituto",
+      "alias": [
+        "possesso (nel diritto inglese)",
+        "intention to possess"
+      ],
+      "breve": "Controllo effettivo di una cosa materiale unito all'intenzione di usarla; si acquista con o senza consenso del proprietario.",
+      "definizione": "La *possession* è il grado di controllo effettivo (*factual control*) su un bene unito all'intenzione di usarlo, la *intention to possess*. Si può controllare in questo modo soltanto una cosa materiale. Un interesse sul bene si acquista di solito con una transazione consensuale con il precedente proprietario (*possession by consent*), ma può passare anche senza il consenso del proprietario, per esempio se questi fallisce o se il bene è preso in esecuzione di una sentenza (*possession without consent*). Si distingue dall'*ownership*: chi possiede non è necessariamente proprietario. Corrisponde al nostro possesso, con importanti differenze tecniche.",
+      "pagine": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "contract-law",
+      "nome": "Contract law",
+      "tipo": "concetto",
+      "alias": [
+        "diritto dei contratti inglese",
+        "contract",
+        "contratto di common law"
+      ],
+      "breve": "Branca del diritto privato inglese sugli accordi giuridicamente vincolanti tra le parti, fondati su promessa, accettazione e consideration.",
+      "definizione": "Il *contract law* è la branca del diritto privato inglese che disciplina le obbligazioni assunte dalle parti. Il *contract* è un accordo giuridicamente vincolante tra due parti, cioè tutelato dalla legge: il suo tratto essenziale è la promessa di A a B di compiere o non compiere certi atti, che diventa vincolante con l'accettazione. Per formarlo servono offerta e accettazione, intenzione di creare rapporti legali, capacità, consenso, *consideration*, liceità dello scopo e forma; se manca un requisito il contratto è *void* o *voidable*. Il contratto di *common law* non coincide con il contratto del codice civile: manca per esempio la causa.",
+      "pagine": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "consensus-ad-idem",
+      "nome": "Consensus ad idem",
+      "tipo": "concetto",
+      "alias": [
+        "incontro delle volontà",
+        "consenso comune",
+        "meeting of minds"
+      ],
+      "breve": "Consenso comune delle parti sullo stesso oggetto, necessario perché l'accordo sia vincolante.",
+      "definizione": "Il *consensus ad idem* («consenso sulla stessa cosa») è il consenso comune delle parti sul medesimo oggetto del contratto, richiesto perché l'accordo abbia effetto vincolante. Nasce dall'incontro tra una promessa e la sua accettazione: l'offerta di una promessa diventa promessa vincolante con l'accettazione. Se le parti intendono cose diverse non c'è accordo: l'errore sull'oggetto del contratto impedisce proprio il *consensus ad idem* e rende il contratto *void*. Corrisponde, in sostanza, all'incontro delle volontà dei sistemi di *civil law*, ma nel *common law* la sua valutazione è oggettiva, cioè fondata su ciò che le parti hanno manifestato.",
+      "pagine": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "offer-and-acceptance",
+      "nome": "Offer and acceptance",
+      "tipo": "istituto",
+      "alias": [
+        "offerta e accettazione",
+        "offer",
+        "acceptance"
+      ],
+      "breve": "Primo requisito del contratto inglese: un'offerta chiara di una parte e un'accettazione chiara dell'altra.",
+      "definizione": "L'*offer and acceptance* è il primo elemento essenziale del contratto di *common law*: dev'esserci un'offerta (*offer*) chiara di una parte e un'accettazione (*acceptance*) altrettanto chiara dell'altra. L'offerta è la promessa di vincolarsi a certe condizioni; l'accettazione la trasforma in promessa vincolante. È il meccanismo con cui si realizza il *consensus ad idem* e con cui si conclude il contratto (*conclusion of contract*). Va distinto dall'invito a trattare, che non è offerta. Corrisponde alla proposta e all'accettazione del diritto civile italiano, ma le regole sul momento e sul luogo di conclusione sono diverse.",
+      "pagine": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "intention-to-create-legal-relations",
+      "nome": "Intention to create legal relations",
+      "tipo": "concetto",
+      "alias": [
+        "intenzione di creare rapporti giuridici",
+        "animus contrahendi"
+      ],
+      "breve": "Intenzione di entrambe le parti di concludere un contratto giuridicamente vincolante, non un semplice accordo sociale o amichevole.",
+      "definizione": "L'*intention to create legal relations* è l'intenzione di entrambe le parti di concludere un contratto giuridicamente vincolante. È un requisito del contratto inglese che serve a distinguere gli accordi giuridici da quelli puramente sociali o amichevoli, come un invito a cena tra amici, che di regola non producono obblighi azionabili. Si aggiunge all'*offer and acceptance* e alla *consideration*: senza di essa l'accordo, pur chiaro e corrisposto, non è un contratto. Nel *civil law* manca un requisito autonomo equivalente, perché la volontà di obbligarsi è assorbita nel consenso.",
+      "pagine": [
+        49,
+        49
+      ]
+    },
+    {
+      "id": "consideration",
+      "nome": "Consideration",
+      "tipo": "istituto",
+      "alias": [
+        "corrispettivo",
+        "controprestazione",
+        "valuable consideration"
+      ],
+      "breve": "Ciò che ciascuna parte dà o accetta in cambio della promessa dell'altra: beni, servizi, denaro o promessa di fornirli in futuro.",
+      "definizione": "La *consideration* è ciò che le parti danno o accettano in cambio di una promessa: l'accordo, per essere vincolante, dev'essere da essa sostenuto. Può consistere nella fornitura di beni, nella prestazione di servizi, nel pagamento di denaro o nella promessa di fornirli in futuro. Si distingue in *executed consideration* (promessa già mantenuta), *executory consideration* (da mantenere in futuro) e *past consideration* (promessa mantenuta prima della formazione del contratto, che non basta a vincolare l'altra parte). Non coincide con la causa del contratto dei sistemi di *civil law*, ma ne svolge in parte la funzione di giustificazione dell'obbligo.",
+      "pagine": [
+        49,
+        49
+      ]
+    },
+    {
+      "id": "vitiating-factors",
+      "nome": "Vitiating factors",
+      "tipo": "concetto",
+      "alias": [
+        "fattori viziati",
+        "vizi del consenso",
+        "vizi del contratto"
+      ],
+      "breve": "Circostanze che viziano il consenso e rendono il contratto void o voidable: duress, undue influence, mistake e misrepresentation.",
+      "definizione": "I *vitiating factors* sono le circostanze che viziano il consenso e quindi il contratto: *duress* (coercizione), *undue influence* (influenza indebita), *mistake* (errore) e *misrepresentation* (falsa dichiarazione). Se manca uno dei requisiti essenziali o se opera un fattore di questo tipo, il contratto non produce gli effetti normali: sarà *void*, privo di effetti fin dall'inizio, o *voidable*, valido finché la parte lesa non lo fa annullare. Il contratto così viziato è annullato (*set aside*), a differenza dell'estinzione (*discharge*), che presuppone un contratto valido. Corrispondono, con differenze, ai vizi della volontà dei sistemi continentali.",
+      "pagine": [
+        49,
+        49
+      ]
+    },
+    {
+      "id": "duress",
+      "nome": "Duress",
+      "tipo": "istituto",
+      "alias": [
+        "coercizione",
+        "violenza",
+        "undue influence"
+      ],
+      "breve": "Pressione, con forza fisica effettiva o minacciata, su chi non ha alternative concrete ad accettare le condizioni imposte.",
+      "definizione": "La *duress* è la pressione, con forza fisica effettiva o minacciata, esercitata sulla parte lesa, che non ha alternative concrete all'accettazione delle condizioni dettate da chi la esercita. È un *vitiating factor*: il consenso non è libero e il contratto è annullabile. Vi si affianca l'*undue influence* (influenza indebita), cioè la pressione impropria o l'influenza esercitata da chi gode della fiducia dell'altro rispetto a un negozio, con abuso di una posizione privilegiata. Entrambe incidono sul requisito del *consent*, che dev'essere genuino e dato liberamente. Corrisponde alla violenza dei sistemi di *civil law*, ma l'influenza indebita non ha un equivalente preciso.",
+      "pagine": [
+        49,
+        49
+      ]
+    },
+    {
+      "id": "mistake-in-contract",
+      "nome": "Mistake",
+      "tipo": "istituto",
+      "alias": [
+        "errore",
+        "mistake",
+        "errore nel contratto"
+      ],
+      "breve": "Convinzione erronea su un fatto o su un punto di diritto; sull'oggetto, l'esistenza o l'identità della parte rende il contratto void.",
+      "definizione": "Il *mistake* è l'errore, cioè la convinzione erronea su una questione di fatto o di diritto. Nel contratto inglese ne sono riconosciuti tre tipi: l'errore sull'oggetto del contratto, che impedisce il *consensus ad idem* e rende il contratto *void*; l'errore sull'esistenza dell'oggetto, quando questo non esiste più al momento della conclusione; l'errore sull'identità dell'altra parte, quando si crede di trattare con una persona e invece si tratta con un'altra, che rende il contratto *void* se si voleva contrattare solo con quella persona. È uno dei *vitiating factors*. Si distingue dalla *misrepresentation*, che nasce da una dichiarazione falsa dell'altra parte.",
+      "pagine": [
+        50,
+        50
+      ]
+    },
+    {
+      "id": "misrepresentation",
+      "nome": "Misrepresentation",
+      "tipo": "istituto",
+      "alias": [
+        "falsa dichiarazione",
+        "dichiarazione ingannevole",
+        "falsa rappresentazione"
+      ],
+      "breve": "Falsa dichiarazione di fatto fatta da una parte durante le trattative, che induce l'altra a concludere il contratto; lo rende voidable.",
+      "definizione": "La *misrepresentation* è la falsa dichiarazione di fatti, fatta da una parte durante le trattative, che induce l'altra parte a concludere il contratto. È un *vitiating factor* e rende il contratto *voidable*: la parte ingannata può chiedere di annullarlo, ottenendo di essere riportata alla situazione di prima, ed eventualmente il risarcimento. Va distinta dal *mistake*, in cui l'errore non è provocato da una dichiarazione dell'altra parte. Per esempio, chi vende un'auto affermando falsamente che non ha mai subìto incidenti commette una *misrepresentation*, e il compratore ingannato può far annullare l'acquisto.",
+      "pagine": [
+        50,
+        50
+      ]
+    },
+    {
+      "id": "void-and-voidable",
+      "nome": "Void e voidable",
+      "tipo": "concetto",
+      "alias": [
+        "nullo e annullabile",
+        "void",
+        "voidable"
+      ],
+      "breve": "Un contratto void è privo di effetti fin dall'inizio; uno voidable è valido finché la parte lesa non lo annulla.",
+      "definizione": "Un contratto *void* (nullo) è privo di effetti giuridici fin dall'inizio, come se non fosse mai stato concluso: così accade per i tre casi di *mistake*. Un contratto *voidable* (annullabile) è invece valido e produce effetti finché la parte lesa non decide di annullarlo (*set aside*): è l'effetto della *misrepresentation* e di *duress* e *undue influence*. La distinzione dipende dal vizio e decide chi può far valere l'invalidità e quando. Corrisponde, con alcune differenze, alla distinzione tra nullità e annullabilità, e va sempre ricordata insieme ai *vitiating factors*.",
+      "pagine": [
+        49,
+        49
+      ]
+    },
+    {
+      "id": "discharge-of-contract",
+      "nome": "Discharge of contract",
+      "tipo": "istituto",
+      "alias": [
+        "estinzione del contratto",
+        "discharge",
+        "scioglimento del contratto"
+      ],
+      "breve": "Evento che libera le parti dalle obbligazioni e chiude il contratto: performance, agreement, breach o frustration.",
+      "definizione": "Il *discharge* è l'evento che libera le parti dalle obbligazioni e chiude il contratto. Può avvenire in quattro modi: per *performance* (entrambe le parti adempiono), per *agreement* (le parti convengono di modificarlo e si forma un nuovo contratto), per *breach of contract* (una parte rifiuta di eseguire le proprie obbligazioni) o per *frustration* (gli obblighi diventano impossibili senza colpa di nessuno). Presuppone un contratto valido, a differenza dell'annullamento (*set aside*) dovuto ai *vitiating factors*. Corrisponde all'estinzione del rapporto contrattuale, di cui comprende sia l'adempimento sia l'impossibilità sopravvenuta sia lo scioglimento per inadempimento.",
+      "pagine": [
+        50,
+        50
+      ]
+    },
+    {
+      "id": "breach-of-contract",
+      "nome": "Breach of contract",
+      "tipo": "istituto",
+      "alias": [
+        "inadempimento",
+        "violazione del contratto",
+        "condition e warranty"
+      ],
+      "breve": "Inadempimento di una parte che rifiuta di eseguire le proprie obbligazioni; dà diritto ai damages e, se grave, alla risoluzione.",
+      "definizione": "Il *breach of contract* è l'inadempimento: una parte rifiuta di eseguire, o non esegue correttamente, le obbligazioni assunte con il contratto. È uno dei modi di estinzione del contratto (*discharge*). Il rimedio tipico è il risarcimento (*damages*). Le clausole non hanno lo stesso peso: la violazione di una *condition*, termine essenziale, consente alla parte lesa di considerare chiuso il contratto e di chiedere anche i *damages*; quella di una *warranty*, termine accessorio, dà diritto soltanto ai *damages*. Corrisponde all'inadempimento del diritto civile, ma i rimedi e le categorie sono diversi.",
+      "pagine": [
+        50,
+        50
+      ]
+    },
+    {
+      "id": "frustration-of-contract",
+      "nome": "Frustration",
+      "tipo": "istituto",
+      "alias": [
+        "sopravvenuta impossibilità",
+        "frustration of contract",
+        "impossibilità sopravvenuta"
+      ],
+      "breve": "Estinzione del contratto perché gli obblighi diventano impossibili da eseguire senza colpa di nessuna parte.",
+      "definizione": "La *frustration* è il modo di estinzione del contratto che si ha quando, dopo la conclusione, gli obblighi diventano impossibili da eseguire senza colpa di nessuna delle parti: un evento sopravvenuto rende impossibile l'adempimento o ne cambia radicalmente il senso. In questo caso il contratto è *discharged* automaticamente, e le parti sono libere dagli obblighi futuri. Si distingue dal *breach*, che presuppone l'inadempimento di una parte, e dal *mistake*, che riguarda circostanze già esistenti al momento della conclusione. Corrisponde, con differenze, all'impossibilità sopravvenuta della prestazione dei sistemi di *civil law*.",
+      "pagine": [
+        50,
+        50
+      ]
+    },
+    {
+      "id": "tort",
+      "nome": "Tort",
+      "tipo": "istituto",
+      "alias": [
+        "illecito civile",
+        "civil wrong",
+        "tort law"
+      ],
+      "breve": "Illecito civile inglese, derivante da un'azione o un'omissione, che dà diritto di norma a un risarcimento in denaro.",
+      "definizione": "Il *tort* è l'illecito civile del diritto inglese: un torto che deriva da un'azione o da un'omissione e per il quale la legge prevede come rimedio più comune e importante il risarcimento in denaro (*unliquidated damages*). Lo scopo del risarcimento è riportare la parte lesa nella posizione in cui si sarebbe trovata se l'illecito non fosse avvenuto. La maggior parte dei *torts* dà luogo ad azione solo se ha causato un danno. Comprende figure distinte, come *negligence*, *trespass*, *nuisance* e *defamation*. Non coincide con la responsabilità extracontrattuale del codice civile, che parte da una clausola generale di danno ingiusto.",
+      "pagine": [
+        50,
+        50
+      ]
+    },
+    {
+      "id": "negligence",
+      "nome": "Negligence",
+      "tipo": "istituto",
+      "alias": [
+        "negligenza",
+        "colpa",
+        "tort of negligence"
+      ],
+      "breve": "Tort che consiste nel violare un dovere di diligenza provocando un danno prevedibile a un'altra persona o ai suoi beni.",
+      "definizione": "La *negligence* è l'interferenza non intenzionale con la persona o con i beni altrui. Mette l'accento sulla violazione di un dovere di diligenza (*duty of care*), cioè dell'obbligo di tenere un comportamento adeguato, che provoca un danno o una perdita. Chi agisce deve dimostrare quattro cose: l'esistenza del dovere, la sua violazione, il nesso causale diretto con il danno e la prevedibilità ragionevole del danno. Il rimedio è il risarcimento (*damages*). È il *tort* più importante; la sentenza *Donoghue v Stevenson* (1932) ne ha fissato la base moderna. Nel penale la *negligence* è invece uno stato mentale, il meno grave.",
+      "pagine": [
+        51,
+        51
+      ]
+    },
+    {
+      "id": "duty-of-care",
+      "nome": "Duty of care",
+      "tipo": "concetto",
+      "alias": [
+        "dovere di diligenza",
+        "obbligo di diligenza",
+        "standard of care"
+      ],
+      "breve": "Obbligo giuridico di tenere il comportamento adeguato per non arrecare danno ad altri; presupposto del tort of negligence.",
+      "definizione": "Il *duty of care* è l'obbligo giuridico di tenere il comportamento adeguato, con la diligenza richiesta dalle circostanze, per non arrecare danno a chi può essere ragionevolmente colpito dalla propria condotta. È il primo elemento della *negligence*: l'attore deve provare che esisteva un dovere di agire, che è stato violato, che la violazione è la causa diretta del danno e che questo era ragionevolmente prevedibile. Il parametro è quello della persona ragionevole e prudente. Non ogni danno dà luogo a responsabilità: serve che il dovere esista nel caso concreto, come tra produttore e consumatore, o medico e paziente.",
+      "pagine": [
+        51,
+        51
+      ]
+    },
+    {
+      "id": "trespass",
+      "nome": "Trespass",
+      "tipo": "istituto",
+      "alias": [
+        "violazione della proprietà",
+        "interferenza diretta",
+        "trespass to land"
+      ],
+      "breve": "Tort di interferenza intenzionale e diretta con la persona, i beni o il terreno di un altro, in tre forme.",
+      "definizione": "Il *trespass* è il *tort* che consiste nell'interferenza intenzionale e diretta con la persona, la terra o i beni di un altro. Ha tre forme: *trespass to person* (che comprende *assault*, *battery* e *false imprisonment*), *trespass to goods* (interferenza intenzionale o negligente con beni di altri) e *trespass to land* (entrare, rimanere o gettare oggetti su un terreno in possesso altrui). Le difese sono *consent*, *necessity* e *inevitable accident*. Si distingue dalla *nuisance*, che è interferenza indiretta, e dalla *negligence*, che è non intenzionale.",
+      "pagine": [
+        51,
+        51
+      ]
+    },
+    {
+      "id": "assault-and-battery",
+      "nome": "Assault e battery",
+      "tipo": "istituto",
+      "alias": [
+        "minaccia e percossa",
+        "assault",
+        "battery",
+        "false imprisonment"
+      ],
+      "breve": "Forme di trespass contro la persona: assault è il timore di violenza immediata; battery l'uso diretto della forza fisica.",
+      "definizione": "Con *assault* e *battery* si indicano due forme del *trespass to person*. L'*assault* consiste nel mettere qualcuno nel timore di subire immediata violenza fisica, anche senza toccarlo; la *battery* è l'applicazione diretta della forza fisica a una persona, che può essere o non essere abbastanza forte da causare una lesione. Il *trespass to person* comprende anche la *false imprisonment*, cioè l'impedire a qualcuno di muoversi liberamente. Nel *tort* rilevano come illecito civile, con diritto al risarcimento, ma gli stessi fatti possono costituire anche un reato. Una difesa tipica della *battery* è il *consent*, se l'atto aveva scopo socialmente utile.",
+      "pagine": [
+        51,
+        51
+      ]
+    },
+    {
+      "id": "nuisance",
+      "nome": "Nuisance",
+      "tipo": "istituto",
+      "alias": [
+        "molestia",
+        "turbativa del godimento del fondo",
+        "private nuisance",
+        "public nuisance"
+      ],
+      "breve": "Tort di interferenza indiretta e irragionevole con il fondo altrui, privata o pubblica.",
+      "definizione": "La *nuisance* è il *tort* che consiste nell'interferenza indiretta e irragionevole con il fondo altrui. Si distingue in due tipi. La *private nuisance* si ha quando l'uso o il godimento del fondo di una persona è compromesso in modo irragionevole dalle attività di un vicino, per esempio rumori o odori. La *public nuisance* si ha quando un soggetto compie un atto che incide in modo materiale su comodità, salute o sicurezza della collettività. A differenza del *trespass*, l'interferenza non è diretta: non si entra nel terreno, ma se ne rovina il godimento. È una forma di responsabilità vicina alle immissioni del diritto civile italiano.",
+      "pagine": [
+        51,
+        52
+      ]
+    },
+    {
+      "id": "defamation",
+      "nome": "Defamation",
+      "tipo": "istituto",
+      "alias": [
+        "diffamazione",
+        "libel",
+        "slander"
+      ],
+      "breve": "Pubblicazione di una dichiarazione che può ledere la reputazione altrui: libel (forma permanente) e slander (forma temporanea).",
+      "definizione": "La *defamation* è la pubblicazione di una dichiarazione che può ledere la buona reputazione di un'altra persona. Si distingue in *libel*, dichiarazione diffamatoria in forma permanente (per esempio scritta o stampata), e *slander*, dichiarazione in forma temporanea, quasi sempre pronunciata a voce. Dal 1° gennaio 2014, con il *Defamation Act 2013*, la dichiarazione è diffamatoria solo se ha causato o può causare un danno serio (*serious harm*) alla reputazione. È un *tort*, con rimedio risarcitorio, e non va confusa con la diffamazione penale del nostro codice, che è un reato.",
+      "pagine": [
+        52,
+        52
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "da": "property-law",
+      "a": "diritto-privato",
+      "tipo": "parte-di",
+      "etichetta": "è un ramo del"
+    },
+    {
+      "da": "contract-law",
+      "a": "diritto-privato",
+      "tipo": "parte-di",
+      "etichetta": "è un ramo del"
+    },
+    {
+      "da": "ownership",
+      "a": "property-law",
+      "tipo": "parte-di",
+      "etichetta": "è una nozione base del"
+    },
+    {
+      "da": "possession",
+      "a": "property-law",
+      "tipo": "parte-di",
+      "etichetta": "è una nozione base del"
+    },
+    {
+      "da": "ownership",
+      "a": "possession",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "contract-law",
+      "a": "consensus-ad-idem",
+      "tipo": "causa",
+      "etichetta": "richiede il"
+    },
+    {
+      "da": "offer-and-acceptance",
+      "a": "consensus-ad-idem",
+      "tipo": "causa",
+      "etichetta": "realizza il"
+    },
+    {
+      "da": "offer-and-acceptance",
+      "a": "contract-law",
+      "tipo": "parte-di",
+      "etichetta": "è un requisito del"
+    },
+    {
+      "da": "intention-to-create-legal-relations",
+      "a": "contract-law",
+      "tipo": "parte-di",
+      "etichetta": "è un requisito del"
+    },
+    {
+      "da": "consideration",
+      "a": "contract-law",
+      "tipo": "parte-di",
+      "etichetta": "è un requisito del"
+    },
+    {
+      "da": "consideration",
+      "a": "offer-and-acceptance",
+      "tipo": "collegato",
+      "etichetta": "sostiene l'"
+    },
+    {
+      "da": "intention-to-create-legal-relations",
+      "a": "offer-and-acceptance",
+      "tipo": "collegato",
+      "etichetta": "si aggiunge all'"
+    },
+    {
+      "da": "vitiating-factors",
+      "a": "contract-law",
+      "tipo": "causa",
+      "etichetta": "rendono invalido il contratto del"
+    },
+    {
+      "da": "duress",
+      "a": "vitiating-factors",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "mistake-in-contract",
+      "a": "vitiating-factors",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "misrepresentation",
+      "a": "vitiating-factors",
+      "tipo": "esempio-di",
+      "etichetta": "è una"
+    },
+    {
+      "da": "duress",
+      "a": "void-and-voidable",
+      "tipo": "causa",
+      "etichetta": "rende il contratto"
+    },
+    {
+      "da": "mistake-in-contract",
+      "a": "consensus-ad-idem",
+      "tipo": "contrasta",
+      "etichetta": "esclude il"
+    },
+    {
+      "da": "mistake-in-contract",
+      "a": "misrepresentation",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "misrepresentation",
+      "a": "void-and-voidable",
+      "tipo": "causa",
+      "etichetta": "rende il contratto"
+    },
+    {
+      "da": "mistake-in-contract",
+      "a": "void-and-voidable",
+      "tipo": "causa",
+      "etichetta": "rende il contratto"
+    },
+    {
+      "da": "void-and-voidable",
+      "a": "vitiating-factors",
+      "tipo": "collegato",
+      "etichetta": "è l'effetto dei"
+    },
+    {
+      "da": "discharge-of-contract",
+      "a": "vitiating-factors",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dai"
+    },
+    {
+      "da": "breach-of-contract",
+      "a": "discharge-of-contract",
+      "tipo": "esempio-di",
+      "etichetta": "è un modo di"
+    },
+    {
+      "da": "frustration-of-contract",
+      "a": "discharge-of-contract",
+      "tipo": "esempio-di",
+      "etichetta": "è un modo di"
+    },
+    {
+      "da": "frustration-of-contract",
+      "a": "breach-of-contract",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "breach-of-contract",
+      "a": "damages",
+      "tipo": "causa",
+      "etichetta": "dà diritto ai"
+    },
+    {
+      "da": "negligence",
+      "a": "tort",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "trespass",
+      "a": "tort",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "nuisance",
+      "a": "tort",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "defamation",
+      "a": "tort",
+      "tipo": "esempio-di",
+      "etichetta": "è un"
+    },
+    {
+      "da": "duty-of-care",
+      "a": "negligence",
+      "tipo": "parte-di",
+      "etichetta": "è il primo elemento della"
+    },
+    {
+      "da": "negligence",
+      "a": "damages",
+      "tipo": "causa",
+      "etichetta": "dà diritto ai"
+    },
+    {
+      "da": "assault-and-battery",
+      "a": "trespass",
+      "tipo": "parte-di",
+      "etichetta": "è una forma del"
+    },
+    {
+      "da": "nuisance",
+      "a": "trespass",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "trespass",
+      "a": "negligence",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "trespass",
+      "a": "possession",
+      "tipo": "collegato",
+      "etichetta": "lede la"
+    },
+    {
+      "da": "nuisance",
+      "a": "ownership",
+      "tipo": "collegato",
+      "etichetta": "turba il godimento della"
+    },
+    {
+      "da": "assault-and-battery",
+      "a": "damages",
+      "tipo": "causa",
+      "etichetta": "dà diritto ai"
+    },
+    {
+      "da": "duty-of-care",
+      "a": "tort",
+      "tipo": "parte-di",
+      "etichetta": "è un presupposto del"
+    },
+    {
+      "da": "void-and-voidable",
+      "a": "discharge-of-contract",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dall'"
+    },
+    {
+      "da": "breach-of-contract",
+      "a": "contract-law",
+      "tipo": "parte-di",
+      "etichetta": "è un'ipotesi di"
+    },
+    {
+      "da": "ownership",
+      "a": "contract-law",
+      "tipo": "collegato",
+      "etichetta": "si trasferisce con il"
+    },
+    {
+      "da": "misrepresentation",
+      "a": "damages",
+      "tipo": "causa",
+      "etichetta": "dà diritto ai"
+    },
+    {
+      "da": "consideration",
+      "a": "void-and-voidable",
+      "tipo": "collegato",
+      "etichetta": "se manca rende il contratto"
+    },
+    {
+      "da": "tort",
+      "a": "contract-law",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dal"
+    },
+    {
+      "da": "negligence",
+      "a": "mens-rea",
+      "tipo": "contrasta",
+      "etichetta": "si distingue dalla"
+    },
+    {
+      "da": "defamation",
+      "a": "damages",
+      "tipo": "causa",
+      "etichetta": "dà diritto ai"
+    },
+    {
+      "da": "contract-law",
+      "a": "remedy",
+      "tipo": "collegato",
+      "etichetta": "prevede il"
+    }
+  ],
+  "eventi": [
+    {
+      "id": "ev-donoghue-v-stevenson",
+      "anno": 1932,
+      "data": "26 maggio 1932",
+      "titolo": "Sentenza Donoghue v Stevenson sul dovere di diligenza",
+      "descrizione": "La House of Lords decide il caso Donoghue v Stevenson e afferma che il produttore deve diligenza al consumatore finale: nasce il neighbour principle, base della negligence moderna. Per studiare il tort of negligence è la sentenza di riferimento, perché fissa quando esiste un dovere di diligenza.",
+      "tipo": "giurisprudenza",
+      "pagine": [
+        48,
+        52
+      ],
+      "concetti": [
+        "negligence",
+        "duty-of-care",
+        "tort"
+      ]
+    },
+    {
+      "id": "ev-defamation",
+      "anno": 2014,
+      "data": "1 gennaio 2014",
+      "titolo": "Entrata in vigore del requisito del serious harm",
+      "descrizione": "Il Defamation Act 2013 (Royal Assent il 25 aprile 2013) entra in vigore per la sezione 1: una dichiarazione è diffamatoria solo se ha causato o può causare un danno serio alla reputazione del claimant. Il requisito limita le cause per libel e slander ai casi di vera lesione.",
+      "tipo": "legge",
+      "pagine": [
+        48,
+        52
+      ],
+      "concetti": [
+        "defamation"
+      ]
+    }
+  ],
+  "domande": [
+    {
+      "id": "u09-q001",
+      "lezione": "u09-l1",
+      "livello": "base",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "ownership",
+        "possession"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che differenza c'è tra ownership e possession nel diritto inglese dei beni e a quale tipo di beni si applica la possession?",
+      "risposta": "L'*ownership* è il diritto esclusivo di usare, possedere e disporre di un bene, fondato sul titolo legittimo di chi ha su di esso un interesse superiore; può riguardare cose materiali e immateriali e il proprietario può alienarlo. La *possession* è il grado di controllo effettivo sul bene unito all'intenzione di usarlo (*intention to possess*) e si esercita soltanto su cose materiali."
+    },
+    {
+      "id": "u09-q002",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "possession",
+        "ownership"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In quali due modi un bene può passare da una persona all'altra rispetto al consenso del proprietario e quali esempi fa il diritto inglese del secondo caso?",
+      "risposta": "Il bene può passare con il consenso del proprietario, per mezzo di una transazione consensuale con il precedente proprietario, che è il modo normale di acquisto di un interesse sul bene. Oppure senza il suo consenso (*possession without consent*), come quando il proprietario fallisce o quando il bene è preso in esecuzione di una sentenza di condanna."
+    },
+    {
+      "id": "u09-q003",
+      "lezione": "u09-l1",
+      "livello": "base",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "contract-law",
+        "consensus-ad-idem"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è un contratto per il diritto inglese e che cosa significa che serve il consensus ad idem perché l'accordo sia vincolante?",
+      "risposta": "È un accordo giuridicamente vincolante tra due parti, cioè tutelato dalla legge: nasce dalla promessa di A a B di compiere o non compiere certi atti, e l'offerta di una promessa diventa promessa vincolante con l'accettazione. Il *consensus ad idem*, consenso sulla stessa cosa, richiede il consenso comune delle parti: se intendono cose diverse non c'è accordo vincolante."
+    },
+    {
+      "id": "u09-q004",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "consideration"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è la consideration in un contratto inglese e in quali tre forme, rispetto al tempo dell'esecuzione, può presentarsi?",
+      "risposta": "È ciò che ciascuna parte dà o accetta in cambio della promessa dell'altra: beni, servizi, denaro, o promessa di fornirli in futuro. Rispetto al tempo si distingue in *executed*, se la promessa è già mantenuta, *executory*, se sarà mantenuta in futuro, e *past*, se è mantenuta prima della formazione del contratto: quest'ultima non basta a vincolare l'altra parte."
+    },
+    {
+      "id": "u09-q005",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "contract-law",
+        "vitiating-factors"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali persone non hanno piena capacità di concludere un contratto nel diritto inglese e perché il requisito della capacity è importante?",
+      "risposta": "Non hanno piena capacità i minori, le persone mentalmente incapaci o con disturbi psichici e chi è talmente ubriaco o sotto l'effetto di droghe da non capire quel che fa. La *capacity* è importante perché è uno dei requisiti essenziali: chi non l'ha pienamente non può vincolarsi come un adulto capace, e il contratto rischia di essere *void* o *voidable*."
+    },
+    {
+      "id": "u09-q006",
+      "lezione": "u09-l1",
+      "livello": "base",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "contract-law"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale di questi requisiti serve per formare un contratto valido secondo il diritto inglese dei contratti?",
+      "opzioni": [
+        "Una dichiarazione resa sempre davanti a un notaio",
+        "Offerta chiara e relativa accettazione chiara",
+        "La registrazione obbligatoria in un pubblico registro ufficiale",
+        "La firma di almeno due testimoni indipendenti"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il primo requisito è l'offer and acceptance: l'offerta di una parte e l'accettazione dell'altra devono essere chiare. Il contratto inglese non richiede in generale né un notaio né una registrazione né testimoni; la forma, dove prevista, dipende dal tipo di contratto."
+    },
+    {
+      "id": "u09-q007",
+      "lezione": "u09-l1",
+      "livello": "avanzato",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "consideration"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che cosa si intende per past consideration in un contratto di common law e quale effetto produce?",
+      "opzioni": [
+        "Promessa mantenuta prima del contratto, non vincola l'altra",
+        "Promessa che sarà mantenuta in futuro e vincola entrambe le parti",
+        "Pagamento in denaro sempre vincolante per il venditore stesso",
+        "Promessa mantenuta nello stesso momento della conclusione del contratto"
+      ],
+      "corretta": 0,
+      "spiegazione": "La past consideration è la promessa mantenuta prima della formazione del contratto e non può essere usata per vincolare l'altra parte. La promessa da mantenere in futuro è executory; quella mantenuta contestualmente è executed. Il denaro è solo una delle forme di consideration, non l'effetto della past."
+    },
+    {
+      "id": "u09-q008",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "possession",
+        "property-law"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La possession, nel diritto inglese dei beni, può avere per oggetto tanto cose materiali quanto cose immateriali, purché l'interessato abbia l'intenzione di usarle.",
+      "vero": false,
+      "spiegazione": "È falso: si può controllare in questo modo, con controllo effettivo e intention to possess, soltanto una cosa materiale. L'ownership invece può riguardare sia cose materiali (corporeal) sia immateriali (incorporeal)."
+    },
+    {
+      "id": "u09-q009",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "void-and-voidable",
+        "vitiating-factors"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Se manca uno dei requisiti essenziali per la formazione del contratto inglese, il contratto sarà void oppure voidable, secondo il requisito mancante.",
+      "vero": true,
+      "spiegazione": "È vero: il contratto privo di un requisito, per esempio per la presenza di un vitiating factor, sarà void, privo di effetti fin dall'inizio, o voidable, valido finché la parte lesa non lo fa annullare."
+    },
+    {
+      "id": "u09-q010",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "consideration"
+      ],
+      "tipo": "completa",
+      "testo": "In English contract law, an agreement must be supported by {{consideration}}, which is what each party gives or accepts in return for the other party's promise.",
+      "spiegazione": "La consideration è il corrispettivo della promessa: può consistere in beni, servizi, denaro o nella promessa di fornirli in futuro. Senza di essa, nel contratto di common law, l'accordo non è di regola vincolante."
+    },
+    {
+      "id": "u09-q011",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "ownership",
+        "possession"
+      ],
+      "esame": [
+        "rizzi"
+      ],
+      "tipo": "aperta",
+      "domanda": "Answer in English: Explain the concept of possession in English property law and how it differs from ownership.",
+      "traccia": "Possession describes the degree of actual or factual control over a thing, combined with the intention to use it, which is known as the intention to possess. Only tangible things can be controlled in this way.\nOwnership is different: it is the exclusive right to use, possess and dispose of property. It is based on the rightful title of a person who has a superior interest in the thing, arising from law or from an agreement. The owner may alienate the right, for example by will.\nPossession can be acquired by consent, usually through a transaction with the previous owner. It can also pass without the owner's consent. This happens, for example, where the owner goes bankrupt or the property is taken in execution of a court judgment.\nTherefore a person may possess a thing without being its owner, and an owner may not possess it.\nFor example, if Anna lends her bicycle to Mark, Anna remains the owner, while Mark has possession, because he actually controls the bicycle and uses it.",
+      "punti": [
+        {
+          "testo": "Possession is factual control of a thing plus intention to possess",
+          "chiavi": [
+            "control",
+            "intention",
+            "possess"
+          ]
+        },
+        {
+          "testo": "Only tangible things can be possessed",
+          "chiavi": [
+            "tangible"
+          ]
+        },
+        {
+          "testo": "Ownership is the exclusive right to use and dispose of property",
+          "chiavi": [
+            "ownership",
+            "exclusive",
+            "dispose"
+          ]
+        },
+        {
+          "testo": "Possession can pass by consent or without the owner's consent",
+          "chiavi": [
+            "consent",
+            "without"
+          ]
+        },
+        {
+          "testo": "A possessor is not necessarily the owner",
+          "chiavi": [
+            "owner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q012",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "contract-law",
+        "offer-and-acceptance",
+        "consideration",
+        "intention-to-create-legal-relations",
+        "vitiating-factors"
+      ],
+      "esame": [
+        "rizzi"
+      ],
+      "tipo": "aperta",
+      "domanda": "Answer in English: What are the requirements of a valid contract in English law, and what happens if one of them is missing?",
+      "traccia": "A contract is a legally binding agreement between two parties. To be valid, it needs several essential elements.\nFirst, offer and acceptance: there must be a clear offer by one party and a clear acceptance by the other. Second, an intention to create legal relations: both parties must intend to be legally bound. Third, legal capacity: minors, people who are mentally incapable and those too intoxicated to understand what they are doing lack full capacity. Fourth, genuine consent, given freely, without duress or undue influence. Fifth, valuable consideration, which may be goods, services or money, or a promise to provide them in future. Sixth, legality of purpose: the contract must not aim at a crime, a tort or a fraud. Finally, the form required by law, and no vitiating factors.\nIf one of these requirements is missing, the contract will be void, with no legal effect from the beginning, or voidable, so that the injured party may set it aside.\nFor example, an agreement between friends to meet for dinner lacks the intention to create legal relations, and a contract made by someone too drunk to understand what he is doing may fail for lack of capacity.",
+      "punti": [
+        {
+          "testo": "A contract needs offer and acceptance and intention to create legal relations",
+          "chiavi": [
+            "offer",
+            "acceptance",
+            "intention"
+          ]
+        },
+        {
+          "testo": "The parties must have legal capacity and genuine consent",
+          "chiavi": [
+            "capacity",
+            "consent"
+          ]
+        },
+        {
+          "testo": "Valuable consideration must support the promise",
+          "chiavi": [
+            "consideration"
+          ]
+        },
+        {
+          "testo": "The purpose must be lawful and the form required by law observed",
+          "chiavi": [
+            "lawful",
+            "legality",
+            "form"
+          ]
+        },
+        {
+          "testo": "Without a requirement the contract is void or voidable",
+          "chiavi": [
+            "void",
+            "voidable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q013",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "contract-law",
+        "consensus-ad-idem",
+        "consideration"
+      ],
+      "esame": [
+        "rizzi"
+      ],
+      "tipo": "aperta",
+      "domanda": "Answer in English: What are the general principles of contract law, and why is consensus ad idem important?",
+      "traccia": "Contract law regulates the legally binding agreements made between two parties. A contract is an agreement enforceable in law.\nIts basic feature is a promise by A to B to do, or to refrain from doing, certain acts. The offer of a promise becomes a promise by acceptance. This type of agreement is called consensus ad idem, because it requires the common consent of the parties in order to have binding effect: if they mean different things, there is no contract.\nThe agreement must be supported by consideration, that is, what is given or accepted in return for the promise. It can be executed, executory or past; past consideration cannot bind the other party. The parties must also intend to create legal relations, have legal capacity and give genuine consent.\nA contract that lacks a requirement is void or voidable.\nFor example, if A offers to sell his car for £5,000 and B replies that he will pay £4,000, there is no acceptance but a counter-offer, so the parties have not yet reached consensus ad idem.",
+      "punti": [
+        {
+          "testo": "A contract is a legally binding agreement between two parties",
+          "chiavi": [
+            "binding",
+            "agreement"
+          ]
+        },
+        {
+          "testo": "It rests on a promise that becomes binding by acceptance",
+          "chiavi": [
+            "promise",
+            "acceptance"
+          ]
+        },
+        {
+          "testo": "Consensus ad idem means the common consent of the parties",
+          "chiavi": [
+            "consensus",
+            "common"
+          ]
+        },
+        {
+          "testo": "Consideration supports the agreement and cannot be a promise already performed in the past",
+          "chiavi": [
+            "consideration"
+          ]
+        },
+        {
+          "testo": "Past consideration cannot bind the other party",
+          "chiavi": [
+            "past"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q014",
+      "lezione": "u09-l1",
+      "livello": "avanzato",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "property-law",
+        "ownership",
+        "possession"
+      ],
+      "esame": [
+        "rizzi"
+      ],
+      "tipo": "aperta",
+      "domanda": "Answer in English: Describe the law of property: what it regulates and what the main categories of property and rights are.",
+      "traccia": "The law of property regulates the various forms of ownership in real property and in personal property. Real property is land and buildings; personal property covers movable things.\nTwo notions must be distinguished. Ownership is the exclusive right to use, possess and dispose of property, based on a rightful title. It may concern corporeal or incorporeal things and the owner may alienate the right, for instance after his death. Possession is actual control of a tangible thing together with the intention to possess it.\nAn interest in property is usually acquired by a consensual transaction with the previous owner. It may also pass without the owner's consent, as when a person goes bankrupt or the property is taken in execution of a court judgment.\nProperty law is one of the three areas of private law, together with contract law and tort law.\nFor example, a house is real property, while a car or a painting is personal property; a tenant who lives in the house has possession, but the landlord keeps the ownership.",
+      "punti": [
+        {
+          "testo": "Property law regulates ownership in real property and personal property",
+          "chiavi": [
+            "real",
+            "personal"
+          ]
+        },
+        {
+          "testo": "Ownership is the exclusive right to use, possess and dispose of property",
+          "chiavi": [
+            "ownership",
+            "exclusive"
+          ]
+        },
+        {
+          "testo": "Possession is actual control with the intention to possess",
+          "chiavi": [
+            "possession",
+            "control",
+            "intention"
+          ]
+        },
+        {
+          "testo": "Property may pass with or without the owner's consent",
+          "chiavi": [
+            "consent",
+            "bankrupt"
+          ]
+        },
+        {
+          "testo": "Property law is part of private law with contract and tort",
+          "chiavi": [
+            "private",
+            "contract",
+            "tort"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q015",
+      "lezione": "u09-l1",
+      "livello": "medio",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "offer-and-acceptance",
+        "consensus-ad-idem"
+      ],
+      "esame": [
+        "rizzi"
+      ],
+      "tipo": "aperta",
+      "domanda": "Answer in English: Describe how a contract is concluded in English law, with the roles of offer, acceptance and consensus ad idem.",
+      "traccia": "A contract is concluded when the parties reach an agreement. The process begins with an offer: one party makes a clear promise, setting out the terms on which he is ready to be bound.\nThe other party must give a clear acceptance of those terms. At that moment the offer of a promise becomes a binding promise. The two parties have then reached consensus ad idem, the common consent that gives the agreement binding effect; if they mean different things, there is no contract.\nOffer and acceptance are not enough. The agreement must also be supported by consideration, the parties must intend to create legal relations, and they must have capacity and give genuine consent, without duress or undue influence. The purpose must be lawful and the form required by law must be respected.\nIf a vitiating factor is present, the contract may be void or voidable.\nFor example, if A writes to B that he will sell his car for £5,000 and B answers that he accepts, the contract is concluded; if B offers £4,000 instead, he makes a counter-offer, which A may accept or reject.",
+      "punti": [
+        {
+          "testo": "The offer is a clear promise of one party",
+          "chiavi": [
+            "offer",
+            "promise"
+          ]
+        },
+        {
+          "testo": "The acceptance must be clear and must match the offer",
+          "chiavi": [
+            "acceptance",
+            "clear"
+          ]
+        },
+        {
+          "testo": "Acceptance turns the offer into a binding promise",
+          "chiavi": [
+            "binding",
+            "promise"
+          ]
+        },
+        {
+          "testo": "Consensus ad idem means common consent",
+          "chiavi": [
+            "consensus",
+            "common"
+          ]
+        },
+        {
+          "testo": "Consideration and intention to create legal relations are also required",
+          "chiavi": [
+            "consideration",
+            "intention"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q016",
+      "lezione": "u09-l1",
+      "livello": "base",
+      "pagine": [
+        48,
+        49
+      ],
+      "concetti": [
+        "ownership",
+        "possession",
+        "consideration",
+        "void-and-voidable"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ogni termine inglese del diritto dei beni e dei contratti al suo significato in italiano.",
+      "coppie": [
+        [
+          "ownership",
+          "proprietà"
+        ],
+        [
+          "possession",
+          "possesso"
+        ],
+        [
+          "consideration",
+          "corrispettivo"
+        ],
+        [
+          "void",
+          "nullo"
+        ],
+        [
+          "voidable",
+          "annullabile"
+        ]
+      ]
+    },
+    {
+      "id": "u09-q017",
+      "lezione": "u09-l2",
+      "livello": "base",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "vitiating-factors",
+        "duress"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cosa sono i vitiating factors e quali fattori comprendono nel diritto inglese dei contratti?",
+      "risposta": "Sono le circostanze che viziano il consenso e quindi il contratto: *duress*, la coercizione con forza fisica effettiva o minacciata; *undue influence*, la pressione impropria di chi gode della fiducia dell'altro; *mistake*, l'errore su una questione di fatto o di diritto; *misrepresentation*, la falsa dichiarazione di fatti che induce a contrarre. Rendono il contratto *void* o *voidable*."
+    },
+    {
+      "id": "u09-q018",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "mistake-in-contract"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali tre tipi di mistake riconosce il diritto inglese dei contratti e quale effetto producono sul contratto?",
+      "risposta": "Il mistake sull'oggetto, che impedisce il *consensus ad idem*; il mistake sull'esistenza dell'oggetto, quando questo non esiste più alla conclusione del contratto; il mistake sull'identità dell'altra parte, che conta se si voleva contrattare solo con quella persona. In tutti e tre i casi il contratto è *void*, cioè privo di effetti giuridici fin dall'inizio."
+    },
+    {
+      "id": "u09-q019",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "misrepresentation",
+        "void-and-voidable"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è la misrepresentation, in quale fase del rapporto avviene e quale effetto ha sul contratto?",
+      "risposta": "È la falsa dichiarazione di fatti, fatta da una parte durante le trattative, che induce l'altra a concludere il contratto. Si distingue dall'errore, perché è provocata dalla dichiarazione di un'altra persona. Rende il contratto *voidable*: la parte ingannata può chiedere di annullarlo, e il contratto resta valido finché non lo fa."
+    },
+    {
+      "id": "u09-q020",
+      "lezione": "u09-l2",
+      "livello": "base",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "discharge-of-contract"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono i quattro modi in cui un contratto inglese può essere estinto e che cosa li distingue dall'annullamento per vizio?",
+      "risposta": "I modi sono *performance*, cioè l'esecuzione da entrambe le parti; *agreement*, quando le parti convengono di modificarlo e si forma un nuovo contratto; *breach of contract*, inadempimento; *frustration*, impossibilità senza colpa. Il *discharge* presuppone un contratto valido che si estingue, mentre i vizi riguardano la formazione e portano all'annullamento (*set aside*)."
+    },
+    {
+      "id": "u09-q021",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "breach-of-contract",
+        "frustration-of-contract"
+      ],
+      "tipo": "flashcard",
+      "domanda": "In che cosa si differenziano breach of contract e frustration come modi di estinzione del contratto, rispetto alla colpa delle parti?",
+      "risposta": "Nel *breach of contract* una parte rifiuta di eseguire le proprie obbligazioni: c'è un inadempimento imputabile e la parte lesa può chiedere i *damages*. Nella *frustration* gli obblighi diventano impossibili da eseguire senza colpa di nessuna delle parti, per esempio per un evento sopravvenuto, e il contratto si estingue senza responsabilità di alcuno."
+    },
+    {
+      "id": "u09-q022",
+      "lezione": "u09-l2",
+      "livello": "base",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "duress"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale vizio del contratto consiste in una pressione, con forza fisica effettiva o minacciata, che lascia senza alternative?",
+      "opzioni": [
+        "Misrepresentation, falsa dichiarazione durante le trattative",
+        "Mistake, convinzione erronea su un fatto",
+        "Duress, cioè la coercizione",
+        "Frustration, impossibilità sopravvenuta"
+      ],
+      "corretta": 2,
+      "spiegazione": "La duress è la pressione, con forza fisica effettiva o minacciata, su chi non ha alternative concrete. La misrepresentation è una falsa dichiarazione; il mistake è un errore; la frustration non è un vizio ma un modo di estinzione di un contratto valido."
+    },
+    {
+      "id": "u09-q023",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "mistake-in-contract",
+        "void-and-voidable"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che effetto ha sul contratto l'errore sull'identità dell'altra parte, se si voleva contrattare solo con quella persona?",
+      "opzioni": [
+        "Il contratto è void, privo di effetti giuridici",
+        "Il contratto è sempre valido e vincolante",
+        "Il contratto è voidable, annullabile dalla parte",
+        "Il contratto è risolto per frustration"
+      ],
+      "corretta": 0,
+      "spiegazione": "Se si voleva contrattare solo con una persona specifica, l'errore sull'identità rende il contratto void. L'annullabilità è invece l'effetto della misrepresentation, della duress e della undue influence; la frustration riguarda un evento sopravvenuto e non un errore."
+    },
+    {
+      "id": "u09-q024",
+      "lezione": "u09-l2",
+      "livello": "avanzato",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "breach-of-contract"
+      ],
+      "tipo": "multipla",
+      "domanda": "Che differenza c'è, per la parte lesa, tra la violazione di una condition e quella di una warranty?",
+      "opzioni": [
+        "Nessuna differenza: in entrambi i casi spettano soltanto i damages",
+        "La condition permette lo scioglimento; la warranty solo i damages",
+        "La warranty permette lo scioglimento, la condition soltanto i damages",
+        "Entrambe fanno annullare il contratto con effetto retroattivo dall'inizio"
+      ],
+      "corretta": 1,
+      "spiegazione": "La condition è un termine essenziale: se violata consente di considerare finito il contratto e di chiedere i damages. La warranty è accessoria: dà diritto ai soli damages. Né l'una né l'altra rendono il contratto void, perché riguardano l'esecuzione."
+    },
+    {
+      "id": "u09-q025",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "misrepresentation",
+        "void-and-voidable"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Se una parte è indotta a concludere il contratto da una falsa dichiarazione di fatto dell'altra, durante le trattative, il contratto è voidable e non void.",
+      "vero": true,
+      "spiegazione": "È vero: la misrepresentation rende il contratto voidable, cioè valido ma annullabile dalla parte ingannata. Sono invece void i tre casi di mistake, per cui manca il consensus ad idem."
+    },
+    {
+      "id": "u09-q026",
+      "lezione": "u09-l2",
+      "livello": "avanzato",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "frustration-of-contract",
+        "breach-of-contract"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "La frustration del contratto si ha quando una parte, per sua scelta, rifiuta di eseguire le proprie obbligazioni, e perciò il contratto si estingue per colpa sua.",
+      "vero": false,
+      "spiegazione": "È falso: questa è la descrizione del breach of contract. Nella frustration gli obblighi diventano impossibili da eseguire senza colpa di nessuna delle parti, per esempio per un evento sopravvenuto."
+    },
+    {
+      "id": "u09-q027",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "discharge-of-contract"
+      ],
+      "tipo": "completa",
+      "testo": "A contract may come to an end through {{discharge}}, which can occur by performance, by agreement, by breach, or by frustration, and it frees both parties from their obligations.",
+      "spiegazione": "Il discharge libera le parti dalle obbligazioni e chiude il contratto, a differenza dell'annullamento per vizi che riguarda la formazione. Le quattro vie sono performance, agreement, breach e frustration; il discharge presuppone un contratto valido."
+    },
+    {
+      "id": "u09-q028",
+      "lezione": "u09-l2",
+      "livello": "medio",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "discharge-of-contract",
+        "breach-of-contract",
+        "frustration-of-contract"
+      ],
+      "esame": [
+        "rizzi"
+      ],
+      "tipo": "aperta",
+      "domanda": "Answer in English: Explain what discharge of contract means and describe the four ways in which a contract can be discharged.",
+      "traccia": "Discharge of a contract means that the parties are free from their contractual obligations and the contract comes to an end. It presupposes a valid contract, unlike the setting aside of a contract affected by a vitiating factor.\nThere are four ways of discharge. The first is performance: both parties carry out the obligations set out in the contract, which is the normal and most common way. The second is agreement: the parties agree to vary the contract, and a new contract is formed. The third is breach of contract: one party refuses to carry out his obligations; the injured party can claim damages and, if the broken term is a condition, can treat the contract as ended. The fourth is frustration: the obligations become impossible to carry out through no fault of either party, for example because the subject matter has been destroyed.\nIn the last two cases the contract ends without both parties having performed.\nFor example, a contract is discharged by performance when the seller delivers the goods and the buyer pays the price, and by agreement when both parties decide to replace it with a new contract.",
+      "punti": [
+        {
+          "testo": "Discharge frees the parties from their obligations",
+          "chiavi": [
+            "free",
+            "obligations"
+          ]
+        },
+        {
+          "testo": "Performance means both parties carry out the contract",
+          "chiavi": [
+            "performance",
+            "carry out"
+          ]
+        },
+        {
+          "testo": "Agreement creates a new contract",
+          "chiavi": [
+            "agreement",
+            "new contract"
+          ]
+        },
+        {
+          "testo": "Breach means one party refuses to perform",
+          "chiavi": [
+            "breach",
+            "refuses"
+          ]
+        },
+        {
+          "testo": "Frustration means performance becomes impossible without fault",
+          "chiavi": [
+            "frustration",
+            "impossible",
+            "fault"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q029",
+      "lezione": "u09-l2",
+      "livello": "avanzato",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "vitiating-factors",
+        "duress",
+        "mistake-in-contract",
+        "misrepresentation",
+        "void-and-voidable"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli dei vizi del contratto nel diritto inglese: duress, undue influence, mistake e misrepresentation, con l'effetto di ciascuno sul contratto.",
+      "traccia": "I vitiating factors sono le circostanze che viziano il consenso e rendono il contratto void o voidable: se un contratto è viziato si annulla (set aside).\nLa duress è la pressione, con forza fisica effettiva o minacciata, su chi non ha alternative concrete a quanto gli è imposto; l'undue influence è la pressione impropria di chi gode della fiducia dell'altro, con abuso di una posizione di influenza. Rendono il contratto annullabile.\nIl mistake è l'errore su una questione di fatto o di diritto: sull'oggetto, sull'esistenza dell'oggetto, sull'identità dell'altra parte. Impedisce il consensus ad idem e rende il contratto void.\nLa misrepresentation è la falsa dichiarazione di fatti fatta durante le trattative che induce a contrarre: rende il contratto voidable. La differenza tra void e voidable dipende dal vizio e decide quando e da chi l'invalidità si può far valere.\nUn esempio di misrepresentation è il venditore che afferma falsamente che l'auto non ha mai avuto incidenti: il compratore ingannato può chiedere l'annullamento del contratto (rescission) e, in certi casi, i danni.",
+      "punti": [
+        {
+          "testo": "I vitiating factors viziano il consenso e rendono il contratto void o voidable",
+          "chiavi": [
+            "vizian",
+            "void",
+            "voidable"
+          ]
+        },
+        {
+          "testo": "La duress è una pressione fisica effettiva o minacciata",
+          "chiavi": [
+            "duress",
+            "pressione"
+          ]
+        },
+        {
+          "testo": "L'undue influence è una pressione impropria di chi gode di fiducia",
+          "chiavi": [
+            "undue",
+            "fiducia"
+          ]
+        },
+        {
+          "testo": "Il mistake su oggetto, esistenza o identità rende il contratto void",
+          "chiavi": [
+            "mistake",
+            "void"
+          ]
+        },
+        {
+          "testo": "La misrepresentation è una falsa dichiarazione che rende il contratto voidable",
+          "chiavi": [
+            "misrepresentation",
+            "voidable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q030",
+      "lezione": "u09-l2",
+      "livello": "base",
+      "pagine": [
+        50,
+        50
+      ],
+      "concetti": [
+        "vitiating-factors",
+        "void-and-voidable",
+        "duress",
+        "mistake-in-contract",
+        "misrepresentation"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ogni vizio o situazione del contratto inglese all'effetto che produce sul contratto.",
+      "coppie": [
+        [
+          "duress",
+          "contratto annullabile"
+        ],
+        [
+          "mistake sull'esistenza dell'oggetto",
+          "contratto nullo"
+        ],
+        [
+          "misrepresentation",
+          "contratto annullabile"
+        ],
+        [
+          "mistake sull'identità voluta",
+          "contratto nullo"
+        ],
+        [
+          "frustration",
+          "estinzione senza colpa"
+        ]
+      ]
+    },
+    {
+      "id": "u09-q031",
+      "lezione": "u09-l3",
+      "livello": "base",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "tort",
+        "damages"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Che cos'è un tort nel diritto inglese, qual è il rimedio tipico e a quale scopo mira il risarcimento?",
+      "risposta": "Il *tort* è l'illecito civile derivante da un'azione o da un'omissione, per il quale la legge prevede come rimedio più comune il risarcimento in denaro, di regola in forma di *unliquidated damages*, cioè somme non fissate in anticipo. Lo scopo è riportare la parte lesa nella posizione in cui si sarebbe trovata se l'illecito non fosse avvenuto. Di solito serve che sia stato causato un danno."
+    },
+    {
+      "id": "u09-q032",
+      "lezione": "u09-l3",
+      "livello": "medio",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "negligence",
+        "duty-of-care"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali quattro cose deve dimostrare il claimant per vincere una causa di negligence e che cosa sottolinea questo tort?",
+      "risposta": "Deve dimostrare che esisteva un dovere di agire con diligenza, che non è stato rispettato, che la violazione ha causato direttamente il danno e che questo era ragionevolmente prevedibile. Il tort sottolinea la violazione del *duty of care*, l'obbligo di tenere il comportamento adeguato; è l'interferenza non intenzionale con la persona o con i beni altrui."
+    },
+    {
+      "id": "u09-q033",
+      "lezione": "u09-l3",
+      "livello": "base",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "trespass",
+        "assault-and-battery"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali sono le tre forme del trespass e che cosa comprende il trespass to person nel diritto inglese?",
+      "risposta": "Le forme sono il *trespass to person*, il *trespass to goods* e il *trespass to land*. Il trespass to person comprende *assault* (mettere qualcuno nel timore di violenza fisica immediata), *battery* (applicare direttamente la forza fisica) e *false imprisonment* (impedire a qualcuno di muoversi liberamente). Il trespass è l'interferenza intenzionale e diretta con persona, beni o terreno altrui."
+    },
+    {
+      "id": "u09-q034",
+      "lezione": "u09-l3",
+      "livello": "medio",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "trespass"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Quali difese ha chi è convenuto per trespass nel diritto inglese e in quali circostanze ciascuna esclude la responsabilità?",
+      "risposta": "Il *consent*: nella *battery* il convenuto non risponde se l'attore era d'accordo e l'atto aveva scopo socialmente utile. La *necessity*: non risponde se era costretto dalle circostanze a evitare un danno maggiore. L'*inevitable accident*: non risponde se l'incidente non si poteva evitare con la diligenza e l'abilità ordinarie."
+    },
+    {
+      "id": "u09-q035",
+      "lezione": "u09-l3",
+      "livello": "medio",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "nuisance",
+        "defamation"
+      ],
+      "tipo": "flashcard",
+      "domanda": "Come si distinguono private nuisance e public nuisance e quali forme ha la defamation nel diritto inglese?",
+      "risposta": "La *private nuisance* si ha quando l'uso o il godimento del fondo di una persona è compromesso in modo irragionevole dalle attività del vicino; la *public nuisance* quando un atto incide in modo materiale su comodità, salute o sicurezza della collettività. La *defamation* è la pubblicazione di una dichiarazione lesiva della reputazione: *libel* se in forma permanente, *slander* se temporanea, di solito orale."
+    },
+    {
+      "id": "u09-q036",
+      "lezione": "u09-l3",
+      "livello": "base",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "negligence",
+        "trespass"
+      ],
+      "tipo": "multipla",
+      "domanda": "Quale caratteristica distingue il trespass dalla negligence nel diritto inglese degli illeciti civili?",
+      "opzioni": [
+        "Il trespass richiede un danno economico documentato",
+        "La negligence è sempre un illecito penale",
+        "Il trespass è un'interferenza intenzionale e diretta",
+        "La negligence richiede sempre la presenza di una giuria"
+      ],
+      "corretta": 2,
+      "spiegazione": "Il trespass è interferenza intenzionale e diretta; la negligence è non intenzionale e si fonda sulla violazione di un dovere di diligenza. Entrambi sono torts, illeciti civili, e nessuno dei due richiede una giuria o è per sé un reato."
+    },
+    {
+      "id": "u09-q037",
+      "lezione": "u09-l3",
+      "livello": "medio",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "defamation"
+      ],
+      "tipo": "multipla",
+      "domanda": "Come si chiama la diffamazione commessa con una dichiarazione in forma permanente, per esempio scritta o stampata?",
+      "opzioni": [
+        "Slander, cioè diffamazione in forma temporanea",
+        "Libel, cioè diffamazione in forma permanente",
+        "Battery, cioè applicazione diretta della forza",
+        "Nuisance, cioè turbativa indiretta del godimento"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il libel è la dichiarazione diffamatoria in forma permanente; lo slander è in forma temporanea, quasi sempre orale. Battery e nuisance sono altri torts, che non riguardano la reputazione."
+    },
+    {
+      "id": "u09-q038",
+      "lezione": "u09-l3",
+      "livello": "avanzato",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "nuisance",
+        "trespass"
+      ],
+      "tipo": "multipla",
+      "domanda": "Un vicino avvia un'officina che con rumori e odori compromette in modo irragionevole il godimento del fondo accanto. Quale tort si configura?",
+      "opzioni": [
+        "Public nuisance, perché la collettività non è toccata",
+        "Trespass to land, perché nessuno è entrato",
+        "Private nuisance, cioè interferenza indiretta",
+        "Defamation, per la lesione della reputazione"
+      ],
+      "corretta": 2,
+      "spiegazione": "Si tratta di private nuisance: interferenza indiretta e irragionevole con il fondo altrui. Non è trespass to land, che richiede interferenza diretta (entrare, rimanere, gettare oggetti), né public nuisance, che colpisce la collettività, né defamation."
+    },
+    {
+      "id": "u09-q039",
+      "lezione": "u09-l3",
+      "livello": "medio",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "negligence",
+        "duty-of-care"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "Perché sorga la responsabilità per negligence il claimant deve provare che esisteva un dovere di diligenza, che è stato violato e che il danno era prevedibile.",
+      "vero": true,
+      "spiegazione": "È vero: gli elementi sono il duty of care, la violazione, il nesso causale diretto con il danno e la prevedibilità ragionevole del danno. Mancando uno di essi l'azione non ha successo."
+    },
+    {
+      "id": "u09-q040",
+      "lezione": "u09-l3",
+      "livello": "avanzato",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "assault-and-battery",
+        "trespass"
+      ],
+      "tipo": "verofalso",
+      "affermazione": "L'assault consiste nell'applicare direttamente la forza fisica a una persona, e la battery nel metterla nel timore di subire una violenza immediata.",
+      "vero": false,
+      "spiegazione": "È falso: i due termini sono invertiti. L'assault è mettere qualcuno nel timore di subire immediata violenza fisica; la battery è applicare direttamente la forza, anche senza causare una lesione."
+    },
+    {
+      "id": "u09-q041",
+      "lezione": "u09-l3",
+      "livello": "medio",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "duty-of-care",
+        "negligence"
+      ],
+      "tipo": "completa",
+      "testo": "In the tort of negligence the claimant must show that the defendant owed a {{duty of care}}, that it was broken, and that the harm was caused by the breach and was foreseeable.",
+      "spiegazione": "Il duty of care è il dovere di tenere il comportamento adeguato per non danneggiare altri; è il primo elemento della negligence. Gli altri sono la violazione, il nesso causale diretto e la prevedibilità del danno."
+    },
+    {
+      "id": "u09-q042",
+      "lezione": "u09-l3",
+      "livello": "medio",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "negligence",
+        "duty-of-care",
+        "damages"
+      ],
+      "esame": [
+        "rizzi"
+      ],
+      "tipo": "aperta",
+      "domanda": "Answer in English: Explain the tort of negligence and what the claimant must prove in order to succeed.",
+      "traccia": "Negligence is the unintentional interference with another person or with another person's property. It emphasises the breach of a duty to exercise the appropriate standard of care, which causes damage or loss to someone else.\nTo succeed, the claimant must show four things. First, that the defendant owed him a duty of care, that is, a legal duty to act with the care that a reasonable and prudent person would show. Second, that this duty was broken. Third, that the breach was the direct cause of the harm. Fourth, that the harm was reasonably foreseeable.\nA classic example is a driver who, being distracted, hits a pedestrian: he had a duty to drive carefully, he failed, and the injury was a direct and foreseeable result. In the case Donoghue v Stevenson (1932) the House of Lords held that a manufacturer owes a duty of care to the final consumer.\nThe usual remedy is damages, which aim to put the injured party back in the position he would have been in if the tort had not been committed.",
+      "punti": [
+        {
+          "testo": "Negligence is unintentional interference with a person or property",
+          "chiavi": [
+            "unintentional",
+            "interference"
+          ]
+        },
+        {
+          "testo": "The defendant must have owed a duty of care",
+          "chiavi": [
+            "duty of care"
+          ]
+        },
+        {
+          "testo": "The duty must have been breached",
+          "chiavi": [
+            "breach",
+            "failure"
+          ]
+        },
+        {
+          "testo": "The breach must directly cause the harm",
+          "chiavi": [
+            "cause",
+            "direct"
+          ]
+        },
+        {
+          "testo": "The harm must be reasonably foreseeable",
+          "chiavi": [
+            "foreseeable"
+          ]
+        },
+        {
+          "testo": "The usual remedy is damages, which restore the injured party to his earlier position",
+          "chiavi": [
+            "damages"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q043",
+      "lezione": "u09-l3",
+      "livello": "avanzato",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "tort",
+        "trespass",
+        "nuisance",
+        "defamation"
+      ],
+      "tipo": "aperta",
+      "domanda": "Mi parli delle principali figure di tort del diritto inglese: negligence, trespass, nuisance e defamation, mettendo in rilievo come si distinguono.",
+      "traccia": "Il tort è un illecito civile per il quale il rimedio più comune è il risarcimento in denaro (unliquidated damages), per riportare la parte lesa alla posizione di prima. Di solito serve un danno.\nLa negligence è un'interferenza non intenzionale, fondata sulla violazione del duty of care: il claimant deve provare dovere, violazione, nesso causale e prevedibilità del danno.\nIl trespass è un'interferenza intenzionale e diretta con persona, beni o terreno. Contro la persona comprende assault, battery e false imprisonment. Le difese sono consent, necessity e inevitable accident.\nLa nuisance è un'interferenza indiretta e irragionevole con il fondo altrui, privata o pubblica.\nLa defamation è la pubblicazione di una dichiarazione che lede la reputazione: libel se in forma permanente, slander se temporanea; dal 2014 serve un danno serio.\nUn esempio aiuta a distinguere: chi entra senza permesso nel giardino del vicino commette trespass to land; chi lo disturba con i rumori della propria officina commette private nuisance, perché l'interferenza è indiretta.",
+      "punti": [
+        {
+          "testo": "Il tort è un illecito civile con rimedio risarcitorio (damages)",
+          "chiavi": [
+            "illecito",
+            "damages"
+          ]
+        },
+        {
+          "testo": "La negligence è non intenzionale e richiede duty of care, violazione, nesso e prevedibilità",
+          "chiavi": [
+            "negligence",
+            "duty"
+          ]
+        },
+        {
+          "testo": "Il trespass è intenzionale e diretto con assault, battery e false imprisonment",
+          "chiavi": [
+            "trespass",
+            "diretto",
+            "assault"
+          ]
+        },
+        {
+          "testo": "La nuisance è un'interferenza indiretta e irragionevole con il fondo, privata o pubblica",
+          "chiavi": [
+            "nuisance",
+            "indiretta"
+          ]
+        },
+        {
+          "testo": "La defamation è libel o slander, con serious harm dal 2014",
+          "chiavi": [
+            "libel",
+            "slander",
+            "serious"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-q044",
+      "lezione": "u09-l3",
+      "livello": "medio",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "negligence",
+        "duty-of-care"
+      ],
+      "tipo": "ordina",
+      "consegna": "Nel tort of negligence, metti in ordine logico i quattro elementi che il claimant deve dimostrare per ottenere un risarcimento in giudizio.",
+      "elementi": [
+        "Esistenza di un duty of care",
+        "Violazione del dovere (breach)",
+        "Nesso causale diretto con il danno",
+        "Prevedibilità ragionevole del danno"
+      ],
+      "spiegazione": "Il percorso logico parte dall'esistenza del dovere, prosegue con la sua violazione, collega la violazione al danno con il nesso causale e verifica che il danno fosse ragionevolmente prevedibile."
+    },
+    {
+      "id": "u09-q045",
+      "lezione": "u09-l3",
+      "livello": "base",
+      "pagine": [
+        51,
+        52
+      ],
+      "concetti": [
+        "trespass",
+        "assault-and-battery",
+        "nuisance",
+        "defamation"
+      ],
+      "tipo": "abbina",
+      "consegna": "Abbina ogni figura di tort al suo significato, usando i termini inglesi del diritto inglese.",
+      "coppie": [
+        [
+          "assault",
+          "mettere qualcuno nel timore di violenza immediata"
+        ],
+        [
+          "battery",
+          "applicare direttamente la forza fisica"
+        ],
+        [
+          "false imprisonment",
+          "impedire a qualcuno di muoversi liberamente"
+        ],
+        [
+          "libel",
+          "diffamazione in forma permanente"
+        ],
+        [
+          "slander",
+          "diffamazione in forma temporanea"
+        ]
+      ]
+    }
+  ],
+  "mappa": {
+    "testo": "Diritto privato: property, contract, tort",
+    "concetto": "diritto-privato",
+    "figli": [
+      {
+        "testo": "Property law",
+        "concetto": "property-law",
+        "figli": [
+          {
+            "testo": "Real property"
+          },
+          {
+            "testo": "Personal property"
+          },
+          {
+            "testo": "Ownership",
+            "nota": "diritto esclusivo; titolo legittimo",
+            "concetto": "ownership"
+          },
+          {
+            "testo": "Possession",
+            "nota": "controllo più intention to possess",
+            "concetto": "possession",
+            "figli": [
+              {
+                "testo": "Con il consenso del proprietario"
+              },
+              {
+                "testo": "Senza consenso: fallimento, esecuzione"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Contract law",
+        "concetto": "contract-law",
+        "figli": [
+          {
+            "testo": "Formazione",
+            "figli": [
+              {
+                "testo": "Offer and acceptance",
+                "concetto": "offer-and-acceptance"
+              },
+              {
+                "testo": "Consensus ad idem",
+                "concetto": "consensus-ad-idem"
+              },
+              {
+                "testo": "Intention to create legal relations",
+                "concetto": "intention-to-create-legal-relations"
+              },
+              {
+                "testo": "Capacità legale",
+                "figli": [
+                  {
+                    "testo": "Minori e incapaci"
+                  },
+                  {
+                    "testo": "Ubriachi o drogati"
+                  }
+                ]
+              },
+              {
+                "testo": "Consenso genuino"
+              },
+              {
+                "testo": "Consideration",
+                "nota": "executed, executory, past",
+                "concetto": "consideration"
+              },
+              {
+                "testo": "Liceità dello scopo e forma"
+              }
+            ]
+          },
+          {
+            "testo": "Vizi",
+            "concetto": "vitiating-factors",
+            "figli": [
+              {
+                "testo": "Duress e undue influence",
+                "concetto": "duress"
+              },
+              {
+                "testo": "Mistake",
+                "nota": "oggetto, esistenza, identità",
+                "concetto": "mistake-in-contract"
+              },
+              {
+                "testo": "Misrepresentation",
+                "concetto": "misrepresentation"
+              },
+              {
+                "testo": "Void e voidable",
+                "concetto": "void-and-voidable"
+              }
+            ]
+          },
+          {
+            "testo": "Estinzione",
+            "concetto": "discharge-of-contract",
+            "figli": [
+              {
+                "testo": "Performance"
+              },
+              {
+                "testo": "Agreement"
+              },
+              {
+                "testo": "Breach of contract",
+                "nota": "condition e warranty",
+                "concetto": "breach-of-contract"
+              },
+              {
+                "testo": "Frustration",
+                "concetto": "frustration-of-contract"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Tort",
+        "concetto": "tort",
+        "figli": [
+          {
+            "testo": "Remedy",
+            "concetto": "remedy"
+          },
+          {
+            "testo": "Damages (unliquidated)",
+            "concetto": "damages"
+          },
+          {
+            "testo": "Negligence",
+            "concetto": "negligence",
+            "figli": [
+              {
+                "testo": "Duty of care",
+                "concetto": "duty-of-care"
+              },
+              {
+                "testo": "Breach, causation, foreseeability"
+              },
+              {
+                "testo": "Claimant",
+                "concetto": "claimant-and-defendant"
+              },
+              {
+                "testo": "Donoghue v Stevenson (1932)"
+              }
+            ]
+          },
+          {
+            "testo": "Trespass",
+            "concetto": "trespass",
+            "figli": [
+              {
+                "testo": "Trespass to person",
+                "concetto": "assault-and-battery",
+                "figli": [
+                  {
+                    "testo": "Assault"
+                  },
+                  {
+                    "testo": "Battery"
+                  },
+                  {
+                    "testo": "False imprisonment"
+                  }
+                ]
+              },
+              {
+                "testo": "Trespass to goods"
+              },
+              {
+                "testo": "Trespass to land"
+              },
+              {
+                "testo": "Difesa: consent"
+              },
+              {
+                "testo": "Difesa: necessity"
+              },
+              {
+                "testo": "Difesa: inevitable accident"
+              }
+            ]
+          },
+          {
+            "testo": "Nuisance",
+            "concetto": "nuisance",
+            "figli": [
+              {
+                "testo": "Private nuisance"
+              },
+              {
+                "testo": "Public nuisance"
+              }
+            ]
+          },
+          {
+            "testo": "Defamation",
+            "concetto": "defamation",
+            "figli": [
+              {
+                "testo": "Libel"
+              },
+              {
+                "testo": "Slander"
+              },
+              {
+                "testo": "Serious harm dal 2014"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

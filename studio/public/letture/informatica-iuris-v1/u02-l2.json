@@ -1,0 +1,155 @@
+{
+  "documento": "informatica-iuris-v1",
+  "edizione": 1,
+  "id": "u02-l2",
+  "titolo": "Le presentazioni multimediali con Impress",
+  "da": 6,
+  "a": 6,
+  "lezione": "u02-l2",
+  "revisionata": true,
+  "blocchi": [
+    {
+      "id": "p006-b001",
+      "pagina": 6,
+      "markdown": "### Gli oggetti, le interruzioni e le didascalie",
+      "concetti": []
+    },
+    {
+      "id": "p006-b002",
+      "pagina": 6,
+      "markdown": "Il menu Inserisci permette di aggiungere oggetti grafici (immagini, clipart, caselle di testo) e campi di testo dinamici, blocchi che si aggiornano da soli, come le didascalie e i numeri di pagina.",
+      "concetti": []
+    },
+    {
+      "id": "p006-b003",
+      "pagina": 6,
+      "markdown": "Le **interruzioni** spostano il testo. Si inseriscono dal menu Inserisci, voce [[interruzioni-di-riga-colonna-pagina|Interruzione manuale]].",
+      "concetti": [
+        "interruzioni-di-riga-colonna-pagina"
+      ]
+    },
+    {
+      "id": "p006-b004",
+      "pagina": 6,
+      "markdown": "| Interruzione | Effetto |\n|---|---|\n| Di riga | forza l'a capo dal punto scelto, senza creare un nuovo paragrafo |\n| Di colonna | porta il testo seguente nella colonna successiva |\n| Di pagina | porta il testo seguente all'inizio della pagina successiva |",
+      "concetti": []
+    },
+    {
+      "id": "p006-b005",
+      "pagina": 6,
+      "markdown": "La **[[modello-di-documento|didascalia]]** è un'etichetta numerata che si associa a figure, disegni e tabelle e permette di richiamarli nel testo. È formata da una parte fissa iniziale (la categoria, predefinita come tabella o illustrazione), da un numero progressivo e da un testo descrittivo.",
+      "concetti": [
+        "modello-di-documento"
+      ]
+    },
+    {
+      "id": "p006-b006",
+      "pagina": 6,
+      "markdown": "### I modelli di documento",
+      "concetti": []
+    },
+    {
+      "id": "p006-b007",
+      "pagina": 6,
+      "markdown": "Un **modello di documento** è un file di riferimento con gli elementi di formattazione necessari al proprio lavoro, come intestazioni e stili di pagina e di paragrafo. Si usa come base per altri documenti, che avranno aspetto simile.",
+      "concetti": [
+        "modello-di-documento"
+      ]
+    },
+    {
+      "id": "p006-b008",
+      "pagina": 6,
+      "markdown": "### Le presentazioni con Impress",
+      "concetti": [
+        "presentazione-multimediale"
+      ]
+    },
+    {
+      "id": "p006-b009",
+      "pagina": 6,
+      "markdown": "**[[presentazione-multimediale|Impress]]** è il modulo di OpenOffice (ora anche di LibreOffice) per le presentazioni multimediali, alternativa gratuita a Microsoft PowerPoint. L'interfaccia si apre premendo il pulsante Crea e comprende:",
+      "concetti": [
+        "presentazione-multimediale"
+      ]
+    },
+    {
+      "id": "p006-b010",
+      "pagina": 6,
+      "markdown": "- un'area di lavoro centrale, con la [[diapositiva|diapositiva]] corrente;\n- un riquadro delle diapositive a sinistra, per raggiungere in fretta le slide;\n- un pannello delle attività a destra, con le categorie Pagine [[pagina-master|master]], [[layout-della-diapositiva|Layout]], Struttura tabella, [[animazione-personalizzata|Animazione personalizzata]] e [[effetto-di-transizione|Cambio diapositiva]];\n- una barra di disegno in basso, con i pulsanti per gli oggetti grafici;\n- una fila di pulsanti per scegliere il tipo di vista;\n- la solita barra dei menu e la barra degli strumenti.",
+      "concetti": [
+        "diapositiva",
+        "pagina-master",
+        "layout-della-diapositiva",
+        "animazione-personalizzata",
+        "effetto-di-transizione"
+      ]
+    },
+    {
+      "id": "p006-b011",
+      "pagina": 6,
+      "markdown": "Il pannello può essere chiuso e riaperto dal menu Visualizza. Una **presentazione** è un insieme di **diapositive** (pagine o slide), semplici o complesse, con testi, immagini e oggetti, che si guardano in più modalità dal menu Visualizza: la modalità normale mostra l'elenco a sinistra e la diapositiva corrente al centro; la modalità struttura permette di modificare solo i testi; la modalità di ordinamento serve a cambiare la sequenza delle diapositive.",
+      "concetti": [
+        "presentazione-multimediale",
+        "diapositiva"
+      ]
+    },
+    {
+      "id": "p006-b012",
+      "pagina": 6,
+      "markdown": "### Creare e organizzare le diapositive",
+      "concetti": []
+    },
+    {
+      "id": "p006-b013",
+      "pagina": 6,
+      "markdown": "La presentazione si può creare da modello, cioè da lavori predefiniti, oppure vuota: in questo caso l'utente personalizza tutto e gestisce a mano ogni elemento grafico. Per aggiungere una diapositiva si usa la voce Nuova diapositiva, dal menu Inserisci o con il tasto destro nel riquadro delle diapositive.",
+      "concetti": [
+        "presentazione-multimediale",
+        "diapositiva",
+        "modello-di-documento"
+      ]
+    },
+    {
+      "id": "p006-b014",
+      "pagina": 6,
+      "markdown": "La **pagina master** è lo sfondo comune a tutte le diapositive: un'immagine grafica più un testo con formato e dimensioni stabiliti. Un master si applica con un clic a tutto l'insieme, oppure a poche diapositive selezionate. Il **layout** è invece la disposizione degli elementi testuali o grafici dentro la diapositiva; per i contenuti grafici c'è una barra con quattro pulsanti per altrettanti oggetti.",
+      "concetti": [
+        "pagina-master",
+        "diapositiva",
+        "layout-della-diapositiva"
+      ]
+    },
+    {
+      "id": "p006-b015",
+      "pagina": 6,
+      "markdown": "### Transizioni, animazioni e interazioni",
+      "concetti": []
+    },
+    {
+      "id": "p006-b016",
+      "pagina": 6,
+      "markdown": "Gli **effetti di transizione** riguardano il passaggio tra due diapositive consecutive e si impostano con la voce Cambio diapositiva. Il relativo pannello regola effetti come la velocità e la modalità di avanzamento: al clic oppure in automatico dopo un certo numero di secondi. La transizione agisce tra la diapositiva selezionata e quella precedente.",
+      "concetti": [
+        "effetto-di-transizione",
+        "diapositiva"
+      ]
+    },
+    {
+      "id": "p006-b017",
+      "pagina": 6,
+      "markdown": "L'**animazione personalizzata** si applica a un oggetto selezionato: gli si possono dare uno o più effetti di entrata (per esempio da destra), di uscita (per esempio in dissolvenza) o di enfasi, oppure percorsi di movimento come una rotazione.",
+      "concetti": [
+        "animazione-personalizzata"
+      ]
+    },
+    {
+      "id": "p006-b018",
+      "pagina": 6,
+      "markdown": "Per collocare su una diapositiva un pulsante che porti a un'altra si usa la funzione di **[[interazione-tra-diapositive|interazione]]**, che salta alla diapositiva voluta. Si traccia un rettangolo con la barra di disegno, vi si scrive con un doppio clic e si attiva il comando. Si possono anche collegare documenti esterni, avviare musica o eseguire programmi.",
+      "concetti": [
+        "interazione-tra-diapositive",
+        "diapositiva"
+      ]
+    }
+  ]
+}
