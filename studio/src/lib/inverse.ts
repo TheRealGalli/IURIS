@@ -1,9 +1,23 @@
 import type { Concetto, Corso, Domanda } from './types';
 
+const chiaveNome = (s: string) => s.normalize('NFC').trim().replace(/\s+/g, ' ').replace(/[’‘]/g, "'").toLocaleLowerCase('it');
+export function nomiAlternativi(c: Concetto) {
+  const visti = new Set([chiaveNome(c.nome)]);
+  const distinti = (nome?: string) => {
+    const k = nome && chiaveNome(nome);
+    if (!k || visti.has(k)) return false;
+    visti.add(k);
+    return true;
+  };
+  const latino = distinti(c.latino) ? c.latino : undefined;
+  const alias = c.alias.filter(distinti);
+  return { latino, alias, tutti: latino ? [latino, ...alias] : alias };
+}
+
 /** Solo definizioni curate, non l'inversione automatica di testi che svelano il termine. */
 export function creaSchedeInverse(corso: Corso): Domanda[] {
   return corso.concetti.filter((c) => c.schedaInversa).map((c) => {
-    const altriNomi = [...new Set([c.latino, ...c.alias].filter((n): n is string => !!n && n !== c.nome))];
+    const altriNomi = nomiAlternativi(c).tutti;
     return {
       id: `glossario-inversa-${c.id}`, ...(c.secondaria ? { facoltativa: true } : {}),
       tipo: 'flashcard', inversa: c.id, glossario: c.id, livello: 'base',

@@ -58,6 +58,28 @@ try {
     assert.equal(storage.getItem('iuris:v1:prog:materia-in-memoria'), null);
     storage.failAlways = false;
   });
+  await check('Un archivio per tutte le materie anche dopo un cambio di classe', async () => {
+    await fresh();
+    const { readFile } = await import('node:fs/promises');
+    const json = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
+    const catalogo = (await json('../src/data/catalogo-materie.json')).materie.filter(m => m.stato === 'pronta');
+    const letture = await json('../src/lib/letture-catalogo.json');
+    for (const { slug, classi } of catalogo) {
+      store.scriviPref({ corso: Object.keys(classi)[0], materia: slug });
+      const sezione = letture.find(d => d.materia === slug)?.sezioni.find(s => s.lezione || s.lezioni?.length);
+      assert(sezione, slug);
+      const lezione = sezione.lezione ?? sezione.lezioni[0];
+      store.segnaStudiata(slug, lezione, true, ['q1']);
+      srs.registraRisposta(slug, 'q1', srs.Rating.Good);
+      store.aggiungiSegnoOriginale(slug, originali.originaliMateria(slug)[0], originalSign);
+    }
+    const prima = snapshot(), file = store.esportaTutto();
+    assert.deepEqual(Object.keys(prima.materie).sort(), catalogo.map(m => m.slug).sort());
+    assert.equal(store.ispezionaBackup(file).segni, catalogo.length);
+    await fresh();
+    store.importaTutto(file);
+    assert.deepEqual(snapshot(), prima);
+  });
   await check('Roundtrip totale conserva FSRS, preferenze, Originali e cronologie', async () => {
     await fresh();
     const doc = originali.originaliMateria('diritto-romano')[0];

@@ -1,3 +1,4 @@
+import { nomiAlternativi } from '../lib/inverse';
 import { useCallback, useEffect, useRef, useState, type RefObject } from 'react';
 import { useCorso } from '../lib/data';
 import { padronanza } from '../lib/srs';
@@ -156,7 +157,7 @@ export function useConceptPop(ref: RefObject<HTMLElement>, opzioni?: { hover?: b
         {m.totali > 0 && <LivelloDot valore={m.media} viste={m.viste} />}
       </div>
       <h4>{c.nome}</h4>
-      {c.latino && c.latino !== c.nome && <div className="faint small" style={{ fontStyle: 'italic', marginBottom: 4 }}>{c.latino}</div>}
+      {nomiAlternativi(c).latino && <div className="faint small" style={{ fontStyle: 'italic', marginBottom: 4 }}>{c.latino}</div>}
       <div className="muted">{c.breve}</div>
       <div className="row" style={{ marginTop: 10 }}>
         <a className="btn btn-sm" href={href(`/concetto/${c.id}`)}>Apri la scheda</a>

@@ -50,7 +50,7 @@ export const RUOLI: Record<Ruolo, { etichetta: string; titolo: string }> = {
   essenziale: { etichetta: 'Essenziale', titolo: 'Concetto centrale per l\'esame: entra per primo nel ripasso' },
   programma: { etichetta: 'Programma', titolo: 'Nel programma di ripasso: serve per un\'esposizione completa' },
   approfondimento: { etichetta: 'Approfondimento', titolo: 'Dettaglio messo da parte: non entra da solo nel ripasso, lo ritrovi solo se lo provi dal quiz libero' },
-  glossario: { etichetta: 'Glossario', titolo: 'Scheda del glossario: si attiva con le lezioni che citano la voce' },
+  glossario: { etichetta: 'Glossario', titolo: 'Scheda del glossario: si attiva quando studi la lezione che spiega la voce' },
   cronologia: { etichetta: 'Cronologia', titolo: 'Scheda della cronologia: si attiva con le lezioni che trattano l\'evento' },
 };
 

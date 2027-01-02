@@ -1,3 +1,4 @@
+import { nomiAlternativi } from '../lib/inverse';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { hierarchy, tree, type HierarchyPointNode } from 'd3-hierarchy';
 import { norm, useCorso } from '../lib/data';
@@ -80,7 +81,7 @@ function PannelloConcetto({ id, onClose, onFocus, foglio = false }: { id: string
         <button className="btn btn-sm btn-ghost" onClick={onClose} aria-label="Chiudi"><Icon n="x" size={16} /></button>
       </div>}
       <h3 className="title-m" style={{ margin: '2px 0 4px' }}>{c.nome}</h3>
-      {c.latino && c.latino !== c.nome && <div className="faint small" style={{ fontStyle: 'italic' }}>{c.latino}</div>}
+      {nomiAlternativi(c).latino && <div className="faint small" style={{ fontStyle: 'italic' }}>{c.latino}</div>}
       <p className="muted small">{c.breve}</p>
       <div className="row small" style={{ gap: 6, marginBottom: 10 }}>
         <LivelloDot valore={m.media} viste={m.viste} />

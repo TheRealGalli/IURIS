@@ -42,9 +42,10 @@ export function integraRipasso(salvata: Salvata, disponibili: Domanda[], verific
   });
   const risposte = salvata.coda.slice(0, salvata.i);
   const giaRisposte = new Set(risposte.map((q) => q.id));
-  const ammesse = new Set(disponibili.map((q) => q.id));
+  const ammesse = new Map(disponibili.map((q) => [q.id, q]));
   // Il mix può cambiare dopo risposte manuali o un nuovo giorno: le vecchie nuove non prenotano posti aggiuntivi.
-  const codaValida = salvata.coda.slice(salvata.i).filter((q) => !progresso || (!fuoriProgramma(progresso, q.id) && (progresso.carte[q.id] || ammesse.has(q.id))));
+  const codaValida = salvata.coda.slice(salvata.i).filter((q) => !progresso || (!fuoriProgramma(progresso, q.id) && (progresso.carte[q.id] || ammesse.has(q.id))))
+    .map(q => ammesse.get(q.id) ?? q);
   const rimanenti = ordinaRipasso([...codaValida, ...aggiunte], verifiche.filter((q) => !giaRisposte.has(q.id)));
   if (!aggiunte.length && rimanenti.length === salvata.coda.length - salvata.i && rimanenti.every((q, i) => q === salvata.coda[salvata.i + i])) return salvata;
   return { ...salvata,

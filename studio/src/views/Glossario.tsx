@@ -1,3 +1,4 @@
+import { nomiAlternativi } from '../lib/inverse';
 import { useMemo, useState } from 'react';
 import { norm, useCorso } from '../lib/data';
 import { href } from '../lib/router';
@@ -105,7 +106,7 @@ export default function Glossario() {
                 {m.totali > 0 && <LivelloDot valore={m.media} viste={m.viste} />}
               </div>
               <span className="term-name">{c.nome}</span>
-              {c.latino && c.latino !== c.nome && <span className="faint small" style={{ fontStyle: 'italic', marginTop: -4 }}>{c.latino}</span>}
+              {nomiAlternativi(c).latino && <span className="faint small" style={{ fontStyle: 'italic', marginTop: -4 }}>{c.latino}</span>}
               <span className="muted small">{c.breve}</span>
             </a>
           );

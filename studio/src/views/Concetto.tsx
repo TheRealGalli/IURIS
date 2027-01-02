@@ -1,3 +1,4 @@
+import { nomiAlternativi } from '../lib/inverse';
 import { useMemo, useRef } from 'react';
 import { useCorso } from '../lib/data';
 import { renderMd as renderMdBase } from '../lib/md';
@@ -24,6 +25,7 @@ export default function ConcettoView({ id }: { id: string }) {
   const html = useMemo(() => (c ? renderMd(c.definizione, idx.concettoById) : ''), [c, idx]);
   if (!c) return <div className="empty"><h3>Voce non trovata</h3><a className="btn" href={href('/glossario')}>Al glossario</a></div>;
 
+  const nomi = nomiAlternativi(c);
   const qs = idx.domandePerConcetto.get(c.id) ?? [];
   const haDomande = qs.some((q) => !q.inversa);
   const m = padronanza(p, qs);
@@ -60,8 +62,8 @@ export default function ConcettoView({ id }: { id: string }) {
       <div className="lesson-layout">
         <div style={{ minWidth: 0 }}>
           <h1 className="title-xl">{c.nome}</h1>
-          {c.latino && c.latino !== c.nome && <div className="muted" style={{ fontStyle: 'italic', fontFamily: 'var(--serif)', fontSize: 19, marginTop: 4 }}>{c.latino}</div>}
-          {c.alias.length > 0 && <div className="faint small" style={{ marginTop: 6 }}>Anche: {c.alias.join(', ')}</div>}
+          {nomi.latino && <div className="muted" style={{ fontStyle: 'italic', fontFamily: 'var(--serif)', fontSize: 19, marginTop: 4 }}>{c.latino}</div>}
+          {nomi.alias.length > 0 && <div className="faint small" style={{ marginTop: 6 }}>Anche: {nomi.alias.join(', ')}</div>}
           {tracce.length > 0 && <div className="row" style={{ gap: 6, marginTop: 8 }}><BadgeEsame fonti={tracce.map((t) => t.fonte)} /></div>}
           {c.oltreAppunti && <div style={{ marginTop: 8 }}><span className="chip oltre-chip">voce aggiunta: negli appunti non c'è</span></div>}
           {c.rettificato && <div style={{ marginTop: 8 }}><span className="chip oltre-chip">definizione corretta · spiegazione e fonti qui sotto</span></div>}

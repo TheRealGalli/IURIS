@@ -1,3 +1,4 @@
+import { lezioniDellaVoce } from './progressione';
 import { createContext, useContext } from 'react';
 import type { Concetto, Corso, Domanda, Evento, FonteEsame, Lezione, Manifest, Relazione, TracciaEsame, Unita } from './types';
 import { creaDomandeGlossario, creaSchedeInverse } from './inverse';
@@ -77,7 +78,7 @@ export function indicizza(corso: Corso): Indice {
   for (const q of corso.domande) requisitiDomanda.set(q.id, { lezioni: lessonIds.has(q.lezione) ? [q.lezione] : [], unita: [q.unita] });
   for (const q of domandeGlossario) {
     const c = corso.concetti.find((c) => c.id === q.glossario)!;
-    requisitiDomanda.set(q.id, { lezioni: [...riferimentiConcetti.get(c.id)!], unita: c.unita });
+    requisitiDomanda.set(q.id, { lezioni: lezioniDellaVoce(c, lezioni, riferimentiConcetti.get(c.id)!, domandePerConcetto.get(c.id) ?? []), unita: c.unita });
   }
   const requisitoEvento = (e: Evento): RequisitiDomanda => {
     const pertinenti = lezioni.filter((l) => l.unita === e.unita && (!e.fonteNome || l.fonteNome === e.fonteNome));

@@ -248,9 +248,20 @@ export function ripassoDiOggi(idx: Indice, p: Progresso, now = new Date()) {
   // prima le domande che sai peggio: ultimo voto più basso, poi quelle che stai dimenticando di più
   // A parità di voto e di ricordo (per decimi) prima le essenziali; poi l'ordine cambia a ogni sessione: non si impara
   // la sequenza delle carte. Il grado non decide mai quali carte sono scadute.
+  // A parità di urgenza e grado, riprendi i concetti centrali che ritornano
+  // nelle lezioni di oggi. Le scadenze e il numero di carte restano invariati.
+  const richiami = new Set<string>();
+  for (const l of idx.lezioni) {
+    if (giorno(p.lezioni[l.id]?.studiata) !== oggi) continue;
+    for (const q of idx.domandePerLezione.get(l.id) ?? []) {
+      if (!q.facoltativa && !fuoriProgramma(p, q.id) && (q.essenziale || q.esame?.length))
+        for (const c of q.concetti ?? []) richiami.add(c);
+    }
+  }
   const pesi = new Map(scadute.map((q) => [q.id, { voto: p.esiti[q.id]?.ultimo ?? 3,
-    r: Math.round((scheduler.retrievability(daSalvata(p.carte[q.id]), now) as number) * 10), g: grado(q), caso: Math.random() }]));
-  scadute.sort((a, b) => { const x = pesi.get(a.id)!, y = pesi.get(b.id)!; return x.voto - y.voto || x.r - y.r || x.g - y.g || x.caso - y.caso; });
+    r: Math.round((scheduler.retrievability(daSalvata(p.carte[q.id]), now) as number) * 10), g: grado(q),
+    collegata: q.concetti?.some(c => richiami.has(c)) ? 1 : 0, caso: Math.random() }]));
+  scadute.sort((a, b) => { const x = pesi.get(a.id)!, y = pesi.get(b.id)!; return x.voto - y.voto || x.r - y.r || x.g - y.g || y.collegata - x.collegata || x.caso - y.caso; });
   const limite = Math.max(0, p.nuovePerGiorno - nuoveFatteOggi);
   const ordinarie = mescolaFamiglie(nuove, idx, p, limite, grado);
   const incluse = new Set(ordinarie.map((q) => q.id));

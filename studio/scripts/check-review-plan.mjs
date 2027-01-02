@@ -551,6 +551,44 @@ try {
     assert(ids(ripassoDiOggi(idx, f.read(), now).scadute).includes(q.id));
   });
 
+  check('Passaggio al ripasso progressivo con archivio unico e sessione interrotta', () => {
+    const f = fixture([3, 2], 2);
+    const corso = structuredClone(f.idx.corso);
+    const [prima, dopo] = corso.unita[0].lezioni;
+    prima.pagine = [1, 2]; dopo.pagine = [3, 4];
+    prima.concetti = dopo.concetti = ['c1', 'c2'];
+    for (const c of corso.concetti) c.pagine = [{ unita: 'u1', pagine: [3, 4] }];
+    const [votata, rimandata] = f.idx.domandeGlossario;
+    const [fatta, facoltativa, nuova] = corso.domande;
+    f.mark(0, yesterday);
+    f.answer(votata, yesterday); f.answer(fatta, yesterday);
+    store.aggiorna(f.slug, p => { p.carte[votata.id].due = yesterday.toISOString(); });
+    const coda = [fatta, rimandata, facoltativa, nuova, votata];
+    const salvata = { origine: 'modo=ripasso', s: { titolo: 'Ripasso del giorno', domande: coda, registra: true },
+      coda, i: 1, voti: [4], quando: now.toISOString() };
+    const key = 'iuris:v1:sessione:' + f.slug;
+    storage.setItem(key, JSON.stringify(salvata));
+    const primaDelCambio = f.read();
+    const archivio = store.esportaTutto();
+    storage.clear();
+    store.importaTutto(archivio);
+    assert.deepEqual(f.read(), primaDelCambio);
+    assert.deepEqual(JSON.parse(storage.getItem(key)), salvata);
+    corso.domande = corso.domande.map(q => q.id === facoltativa.id ? { ...q, facoltativa: true }
+      : q.id === nuova.id ? { ...q, risposta: 'Risposta rivista' } : q);
+    const idx = indicizza(corso), p = f.read(), piano = ripassoDiOggi(idx, p, now);
+    assert(ids(piano.scadute).includes(votata.id));
+    const ripresa = integraRipasso(JSON.parse(storage.getItem(key)), [...piano.scadute, ...piano.nuove], piano.verifiche, p);
+    assert.deepEqual(ripresa.voti, [4]); assert.equal(ripresa.i, 1);
+    assert.equal(ripresa.coda[0].id, fatta.id);
+    assert(!ids(ripresa.coda).includes(rimandata.id));
+    assert(!ids(ripresa.coda).includes(facoltativa.id));
+    assert.equal(ripresa.coda.find(q => q.id === nuova.id).risposta, 'Risposta rivista');
+    assert.deepEqual(p, primaDelCambio);
+    p.lezioni.l2 = { studiata: now.toISOString() };
+    assert(ids(domandeSbloccate(idx, p)).includes(rimandata.id));
+  });
+
   check('Carte manuali entrano in FSRS senza sbloccare gli altri contenuti non studiati', () => {
     const f = fixture([8], 4, 4);
     assert.equal(f.plan().nuove.length, 0);
